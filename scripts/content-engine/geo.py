@@ -10,19 +10,61 @@ def hav_km(a, b):
     return 2 * radius * math.asin(math.sqrt(math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2))
 
 
-def main_line(pieces):
+def main_line(pieces, snap_km=0.15, bridge_km=3.0):
     """The longest end-to-end path through a route's mapped pieces.
 
     OSM route relations arrive as pieces that meet at junctions, with small loops,
     spurs and sometimes both directions of a road. The route a rider follows is the
     longest shortest-path between two ends of that network.
+
+    Mapping is rarely perfect: piece ends that should meet can be a few metres apart,
+    and long routes have gaps where a stretch is not mapped yet. Ends closer than
+    snap_km count as one junction; separate parts are then joined across their
+    closest ends when the gap is at most bridge_km (the gap is drawn straight).
     Returns (ordered [lon, lat] list, share of all mapped length that lies on it).
     """
-    key = lambda c: (round(c[0], 5), round(c[1], 5))
     lengths = [sum(hav_km(p[i], p[i + 1]) for i in range(len(p) - 1)) for p in pieces]
-    adj = {}
+
+    # 1. Junctions: piece ends within snap_km share one node.
+    ends = []  # (node index, coordinate)
+    nodes = []  # representative coordinate per node
+    for piece in pieces:
+        for c in (piece[0], piece[-1]):
+            hit = next((n for n, rep in enumerate(nodes) if hav_km(rep, c) <= snap_km), None)
+            if hit is None:
+                nodes.append(c)
+                hit = len(nodes) - 1
+            ends.append(hit)
+    edges = []  # (a, b, length, coordinates a -> b)
     for i, piece in enumerate(pieces):
-        a, b = key(piece[0]), key(piece[-1])
+        a, b = ends[2 * i], ends[2 * i + 1]
+        if a != b or lengths[i] > snap_km * 4:
+            edges.append((a, b, lengths[i], piece))
+
+    # 2. Gaps: join separate parts across their closest ends, nearest gaps first.
+    parent = list(range(len(nodes)))
+
+    def root(n):
+        while parent[n] != n:
+            parent[n] = parent[parent[n]]
+            n = parent[n]
+        return n
+
+    for a, b, _, _ in edges:
+        parent[root(a)] = root(b)
+    gaps = sorted(
+        (hav_km(nodes[a], nodes[b]), a, b)
+        for a in range(len(nodes))
+        for b in range(a + 1, len(nodes))
+        if hav_km(nodes[a], nodes[b]) <= bridge_km
+    )
+    for gap, a, b in gaps:
+        if root(a) != root(b):
+            parent[root(a)] = root(b)
+            edges.append((a, b, gap, [nodes[a], nodes[b]]))
+
+    adj = {}
+    for i, (a, b, _, _) in enumerate(edges):
         adj.setdefault(a, []).append((b, i, False))
         adj.setdefault(b, []).append((a, i, True))
 
@@ -33,15 +75,15 @@ def main_line(pieces):
             if d > dist.get(u, 1e18):
                 continue
             for v, i, rev in adj[u]:
-                nd = d + lengths[i]
+                nd = d + edges[i][2]
                 if nd < dist.get(v, 1e18):
                     dist[v], prev[v] = nd, (u, i, rev)
                     heapq.heappush(heap, (nd, v))
         return dist, prev
 
-    ends = [n for n, edges in adj.items() if len(edges) == 1] or list(adj)
+    leaves = [n for n, e in adj.items() if len(e) == 1] or list(adj)
     best = (0.0, None, None, None)
-    for src in ends[:60]:
+    for src in leaves[:120]:
         dist, prev = dijkstra(src)
         far = max(dist, key=dist.get)
         if dist[far] > best[0]:
@@ -50,7 +92,8 @@ def main_line(pieces):
     path = []
     while node != src:
         u, i, rev = prev[node]
-        seg = pieces[i][::-1] if rev else pieces[i]
+        coords = edges[i][3]
+        seg = coords[::-1] if rev else coords
         path = list(seg) + path[1:] if path else list(seg)
         node = u
     share = total / sum(lengths) if sum(lengths) else 0

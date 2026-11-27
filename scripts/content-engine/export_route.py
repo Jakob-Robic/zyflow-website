@@ -21,6 +21,7 @@ import re
 import sys
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 from datetime import date
 from urllib.parse import urlparse
@@ -44,8 +45,15 @@ FOOD_KIND = {"restaurant": "Restaurant", "cafe": "Café"}
 SIGHT_KIND = {"historic": "Historic site", "attraction": "Attraction", "viewpoint": "Viewpoint", "waterfall": "Waterfall", "gorge": "Gorge", "cave": "Cave", "museum": "Museum"}
 
 
-def get(url):
-    return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=45))
+def get(url, tries=6):
+    """GET a JSON url; on 429 (rate limit) wait and try again, longer each time."""
+    for attempt in range(tries):
+        try:
+            return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=45))
+        except urllib.error.HTTPError as exc:
+            if exc.code != 429 or attempt == tries - 1:
+                raise
+            time.sleep(20 * (attempt + 1))
 
 
 def strip_tags(text):
@@ -239,7 +247,7 @@ def export(entry):
     for i in range(0, len(samples), 100):
         chunk = samples[i : i + 100]
         elevation += get("https://api.open-meteo.com/v1/elevation?" + urllib.parse.urlencode({"latitude": ",".join(f"{c[1]:.5f}" for c in chunk), "longitude": ",".join(f"{c[0]:.5f}" for c in chunk)}))["elevation"]
-        time.sleep(0.6)
+        time.sleep(2)
     smooth = [sum(elevation[max(0, i - 2) : i + 3]) / len(elevation[max(0, i - 2) : i + 3]) for i in range(len(elevation))]
     up = down = 0.0
     ref = smooth[0]
