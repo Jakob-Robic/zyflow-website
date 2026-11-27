@@ -1,6 +1,6 @@
 # Zyflow Terms of Service
 
-**Version:** 2.2.0 · **Effective date:** 30 November 2026 · Replaces version 2.1.0 of 26 October 2026
+**Version:** 2.2.1 · **Effective date:** 30 November 2026 · Replaces version 2.2.0 (adds the photo credits paragraph in section 14)
 
 ## 1. Who we are and what these Terms cover
 

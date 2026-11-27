@@ -1,6 +1,6 @@
 # Splošni pogoji uporabe Zyflow
 
-**Različica:** 2.2.0 · **Datum začetka veljavnosti:** 30. 11. 2026 · Nadomešča različico 2.1.0 z dne 26. 10. 2026
+**Različica:** 2.2.1 · **Datum začetka veljavnosti:** 30. 11. 2026 · Nadomešča različico 2.2.0 (dodan odstavek o avtorjih fotografij v točki 14)
 
 ## 1. Kdo smo in kaj urejajo ti pogoji
 
