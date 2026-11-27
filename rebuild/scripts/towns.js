@@ -1511,7 +1511,7 @@ function injectTown(html, page) {
 module.exports = {
   townOgSources,
   // Shared with signed-routes.js, which builds route pages from the same parts.
-  parts: { esc, readableHours, spokenName, cap, listAnd, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, photoCredit, iconFor, TEXT, TOWN_LANGS },
+  parts: { esc, readableHours, spokenName, cap, listAnd, listAndSl, slPl, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, photoCredit, iconFor, TEXT, TOWN_LANGS },
   showDrafts: () => SHOW_DRAFTS,
   townPath,
   townLangs,
