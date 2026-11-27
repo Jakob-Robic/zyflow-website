@@ -45,15 +45,34 @@ FOOD_KIND = {"restaurant": "Restaurant", "cafe": "Café"}
 SIGHT_KIND = {"historic": "Historic site", "attraction": "Attraction", "viewpoint": "Viewpoint", "waterfall": "Waterfall", "gorge": "Gorge", "cave": "Cave", "museum": "Museum"}
 
 
-def get(url, tries=6):
-    """GET a JSON url; on 429 (rate limit) wait and try again, longer each time."""
+def get(url, tries=10):
+    """GET a JSON url; on 429 (rate limit) wait and try again. open-meteo's limit is hourly, so waits grow to 10 minutes."""
     for attempt in range(tries):
         try:
             return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=45))
         except urllib.error.HTTPError as exc:
             if exc.code != 429 or attempt == tries - 1:
                 raise
-            time.sleep(20 * (attempt + 1))
+            wait = min(600, 30 * 2**attempt)
+            print(f"   (rate limited, waiting {wait} s)", flush=True)
+            time.sleep(wait)
+
+
+# Elevations do not change: keep every looked-up point so a re-run asks open-meteo only for new ones.
+ELEVATION_CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".elevation-cache.json")
+
+
+def elevations(points):
+    cache = json.load(open(ELEVATION_CACHE)) if os.path.exists(ELEVATION_CACHE) else {}
+    key = lambda c: f"{c[1]:.5f},{c[0]:.5f}"
+    missing = [c for c in dict.fromkeys(map(tuple, points)) if key(c) not in cache]
+    for i in range(0, len(missing), 100):
+        chunk = missing[i : i + 100]
+        values = get("https://api.open-meteo.com/v1/elevation?" + urllib.parse.urlencode({"latitude": ",".join(f"{c[1]:.5f}" for c in chunk), "longitude": ",".join(f"{c[0]:.5f}" for c in chunk)}))["elevation"]
+        cache.update({key(c): v for c, v in zip(chunk, values)})
+        json.dump(cache, open(ELEVATION_CACHE, "w"))
+        time.sleep(2)
+    return [cache[key(c)] for c in points]
 
 
 def strip_tags(text):
@@ -243,11 +262,7 @@ def export(entry):
     # Climb: elevation every ~250 m along the line, lightly smoothed, counting rises of 5 m or more.
     steps = max(2, int(line.km / 0.25))
     samples = [line.at_km(line.km * i / steps) for i in range(steps + 1)]
-    elevation = []
-    for i in range(0, len(samples), 100):
-        chunk = samples[i : i + 100]
-        elevation += get("https://api.open-meteo.com/v1/elevation?" + urllib.parse.urlencode({"latitude": ",".join(f"{c[1]:.5f}" for c in chunk), "longitude": ",".join(f"{c[0]:.5f}" for c in chunk)}))["elevation"]
-        time.sleep(2)
+    elevation = elevations(samples)
     smooth = [sum(elevation[max(0, i - 2) : i + 3]) / len(elevation[max(0, i - 2) : i + 3]) for i in range(len(elevation))]
     up = down = 0.0
     ref = smooth[0]

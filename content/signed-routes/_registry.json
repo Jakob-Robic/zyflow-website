@@ -102,6 +102,470 @@
       "records": [
         "c57898f0-5bc0-4415-8c71-3b78c9d576c0"
       ]
+    },
+    {
+      "slug": "trans-karavanke",
+      "tier": 3,
+      "records": [
+        "d3d566df-ca30-45f2-8039-95cb9c0dd638"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "medvedova-dezela",
+      "tier": 3,
+      "records": [
+        "1530c5b5-c07c-4bbb-ad9b-7df34564327b"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "si-c-sicai-ciclo",
+      "tier": 3,
+      "records": [
+        "d0ba6b00-e3ab-481b-a49b-bccdfaa64021"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "g10-ljubljana-skofljica-zuzemberk-novo-mesto",
+      "tier": 3,
+      "records": [
+        "ae779d4d-ec65-477e-94cc-96dba5b1c630"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k13-the-challenge-of-istria",
+      "tier": 3,
+      "records": [
+        "9a443552-0a64-4d69-a122-44f35092a199"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "postojna",
+      "tier": 3,
+      "records": [
+        "2b023dd5-a9ef-42bf-876b-cd075cc900a0"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "nanos",
+      "tier": 3,
+      "records": [
+        "100c9121-822a-4351-9c36-effacbee0dd9"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k9-on-socerb-to-enjoy-the-view",
+      "tier": 3,
+      "records": [
+        "acf16fc6-1e24-4548-b8e8-950e7815194d"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "lg-1-mojstrana-bohinjsko-jezero-bohinska-bistrica",
+      "tier": 3,
+      "records": [
+        "8a7277e4-0d7a-46cc-8465-010e363b4bea"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "grajska",
+      "tier": 3,
+      "records": [
+        "f4e99964-e77a-4428-a2ea-04c7631db033"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "g3-ljubljana-skofja-loka-cerkno-zelin",
+      "tier": 3,
+      "records": [
+        "61b54e45-03f3-4c13-ba32-1998816e3b3d"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "kungoska-kolesarska-pot",
+      "tier": 3,
+      "records": [
+        "0145d8d0-98b8-4ffd-8184-2419aed8656b"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "dezela-presihajocih-jezer",
+      "tier": 3,
+      "records": [
+        "88d242cd-ff2f-4183-9774-40f2502692c5"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k8-through-the-hinterland-of-izola",
+      "tier": 3,
+      "records": [
+        "807f84bf-6175-47f9-b099-cc760cd20e17"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "pohorski-drvarji",
+      "tier": 3,
+      "records": [
+        "86bb7354-702c-4da8-bdf7-8fdc1cbe9dea"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "vipava-ucna-pot-ob-reki-vipavi",
+      "tier": 3,
+      "records": [
+        "a4f286ec-bb02-496f-acb9-099171420764"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "cerknisko-jezero-rakov-skocjan",
+      "tier": 3,
+      "records": [
+        "dc252e84-0213-4ede-93f9-cb7338aa1b60"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k6-along-the-dragonja-river",
+      "tier": 3,
+      "records": [
+        "61e5804b-d279-47e4-8aed-c31bae9138d6"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k1-with-a-bike-along-the-land-of-refosk-wine",
+      "tier": 3,
+      "records": [
+        "1d072ec6-bfb9-4185-9d8c-e2a0c3c6e6ab"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "sv-trojica",
+      "tier": 3,
+      "records": [
+        "bd9a2ac9-afc3-4c20-bc98-2c9316e160f6"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k7-along-the-path-of-truffles-and-asparagus",
+      "tier": 3,
+      "records": [
+        "98b62037-e53d-4430-b1bd-49a94c67e7cd"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k2-around-tinjan",
+      "tier": 3,
+      "records": [
+        "25ad84aa-9158-4510-8e51-bce61fbd5d36"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k15-who-seeks-will-find",
+      "tier": 3,
+      "records": [
+        "de8a2bee-07f2-41a8-965a-8175411ba514"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "jamska",
+      "tier": 3,
+      "records": [
+        "7312abba-96d5-4094-8590-ecca62b5afc7"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k10-passing-the-krkavce-stone",
+      "tier": 3,
+      "records": [
+        "0e2c0815-c577-4a5a-910b-cd1677deade7"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "l-043-domzale-psata-bericevo-laze-pri-dolskem",
+      "tier": 3,
+      "records": [
+        "e9c01ff6-df53-4a7f-891f-eb62e98de45c"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "pot-spominov-in-tovaristva",
+      "tier": 3,
+      "records": [
+        "af8ba498-7b43-4b16-87e6-8bba80486ff3"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "g7-kranj-cerklje-na-gorenjskem-kamnik",
+      "tier": 3,
+      "records": [
+        "29014672-2fbb-423f-8ed6-9fecd003798c"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k3-along-the-istrian-villages-of-the-karst-edge",
+      "tier": 3,
+      "records": [
+        "a85e15c2-0fc9-4d86-9b45-5ae55554a61e"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "d1-ljubljana-vrhnika",
+      "tier": 3,
+      "records": [
+        "b17c4d8e-2451-4420-ba62-8efbbdb4ae9a"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "d1-koper-secovlje",
+      "tier": 3,
+      "records": [
+        "3e2a80d6-f406-4c34-a3dc-f3871c8ff60e"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "veliki-javornik",
+      "tier": 3,
+      "records": [
+        "805df760-15e5-42e1-b8cc-ddb52e4eac6a"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k12-from-portoroz-for-a-coffee-to-izola",
+      "tier": 3,
+      "records": [
+        "66a6350d-40ce-4b33-a44f-a2e99c6cd8dc"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "lg10-kriz-medvode",
+      "tier": 3,
+      "records": [
+        "d381e21b-e44e-4246-b55d-253740375709"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "l-039-podutik-topol-trboje",
+      "tier": 3,
+      "records": [
+        "422c1bc9-2460-43b1-b554-5582706b7f4a"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "lg3-slovenski-javornik-trzic",
+      "tier": 3,
+      "records": [
+        "4741560a-1238-4d3d-8a5d-868f47f21a5e"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "r16-litija-mirna-mokronog-otocec",
+      "tier": 3,
+      "records": [
+        "fc58bdd5-c97b-40a8-aa59-7d75881a1e48"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "lg6-bled-podblica",
+      "tier": 3,
+      "records": [
+        "54008a6b-b8e5-46b4-b0e5-a1521f384909"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "jesenice",
+      "tier": 3,
+      "records": [
+        "b8f4903a-c1a1-4bd2-8e43-c207cc7b5a9a"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "okoli-pohorskih-smucisc",
+      "tier": 3,
+      "records": [
+        "e995ef5d-f3b0-442d-be1e-b6e2da8c0800"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k5-the-path-to-tinjan-from-sea-to-stone",
+      "tier": 3,
+      "records": [
+        "0ece73b2-d5d5-4efa-8246-25c8c35d45f4"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "d7-robic-kobarid-most-na-soci-nova-gorica-komen",
+      "tier": 3,
+      "records": [
+        "5859d782-9474-4efb-9512-277388b8db17"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "geomob-sezana-komen",
+      "tier": 3,
+      "records": [
+        "4ea8c9ec-28ca-46ce-bcbb-b74edca93173"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "lg4-krize-velesovo",
+      "tier": 3,
+      "records": [
+        "d3ebb8b1-b718-401f-8cf5-16e77cbd10c2"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "geomob-sezana-volcji-grad",
+      "tier": 3,
+      "records": [
+        "c3a26e4e-1ff7-4d1d-b7ec-39baa0ccf4d2"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "plecnikova-pot",
+      "tier": 3,
+      "records": [
+        "811364f7-b7b1-4026-a572-17db349fe973"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "l-045-rudnik-ig-barje-rudnik",
+      "tier": 3,
+      "records": [
+        "fcc1cb81-81c1-4a76-9bcc-cfc837ebb481"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "geomob-sezana-tomacevica",
+      "tier": 3,
+      "records": [
+        "6459988a-cf96-401b-86f8-623dcc41a323"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "d10-dolenja-pirosica-obrezje",
+      "tier": 3,
+      "records": [
+        "a0877201-61f2-407d-b80a-1df53c0c4123"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "geomob-sezana-kobjeglava",
+      "tier": 3,
+      "records": [
+        "8eaf6005-a03d-4f80-a8dc-072016d49991"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "g1-soska-kolesarska-pot",
+      "tier": 3,
+      "records": [
+        "e6e4f173-712e-47e0-b82a-d4121f7660f5"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "k14-over-the-slopes-of-korte",
+      "tier": 3,
+      "records": [
+        "433bb9df-0d01-4df9-81cb-f15788f34d43"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "g13-ljubljana-kamnik-vransko-celje",
+      "tier": 3,
+      "records": [
+        "6d35699f-dafd-4312-8380-f582b10023c3"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "l-041-mekinje-kamniska-bistrica",
+      "tier": 3,
+      "records": [
+        "325221be-c788-4ebc-ad0b-f8129d75c650"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "l-038-sentvid-sora",
+      "tier": 3,
+      "records": [
+        "7910ec34-a8bd-48ac-a0ce-58a6a77a7ebe"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "kolesarska-pot-bohinj",
+      "tier": 3,
+      "records": [
+        "e4a246d0-697a-4267-82c6-7a09f2136b88"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "lg2-moste-krnica",
+      "tier": 3,
+      "records": [
+        "8f84b099-e317-4851-9871-8b675e0abd5b"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
+    },
+    {
+      "slug": "meranovo",
+      "tier": 3,
+      "records": [
+        "c881f195-9803-4887-8a46-ba4e399aeaf7"
+      ],
+      "note": "Added 2026-11-27 from route_candidates.py --batch 1 (passes the page rule). Data only; no page until a text file is written."
     }
   ],
   "_not_here": {
