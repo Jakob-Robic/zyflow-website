@@ -3123,7 +3123,7 @@
  "counts": {
   "towns": 28,
   "stays": 74,
-  "food": 118,
+  "food": 117,
   "water": 30,
   "repair": 29,
   "chargers": 3
@@ -3308,20 +3308,20 @@
    "hours": null
   },
   {
-   "id": "8ef773e5-cba5-46f2-8028-aa9a8e1b73e9",
-   "name": "Gostilna Ribič",
-   "kind": "Restaurant",
-   "pin": "restaurant",
-   "lon": 15.8681617,
-   "lat": 46.4183435,
+   "id": "f08f95b2-7f2a-4a36-a538-3b82561e5ee2",
+   "name": "Pomaranča",
+   "kind": "Café",
+   "pin": "cafe",
+   "lon": 15.8917885,
+   "lat": 46.4266617,
    "town": "Ptuj",
-   "km": 182,
-   "m": 23,
+   "km": 185,
+   "m": 44,
    "site": {
-    "url": "https://pan-restavracija.si/gostilna_ribic/",
-    "label": "pan-restavracija.si"
+    "url": "https://www.pomaranca.si/",
+    "label": "pomaranca.si"
    },
-   "hours": null
+   "hours": "Mo–Sa 08:00–21:00"
   }
  ],
  "sights": [

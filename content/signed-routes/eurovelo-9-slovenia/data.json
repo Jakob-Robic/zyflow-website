@@ -3293,29 +3293,13 @@
  ],
  "counts": {
   "towns": 13,
-  "stays": 14,
+  "stays": 12,
   "food": 41,
   "water": 9,
   "repair": 15,
   "chargers": 1
  },
  "stays": [
-  {
-   "id": "0aac2c8c-263b-4c7a-98e0-5640ae5429fb",
-   "name": "Hotel Betnava",
-   "kind": "Hotel",
-   "pin": "accommodation",
-   "lon": 15.6412232,
-   "lat": 46.5377772,
-   "town": "Maribor",
-   "km": 29,
-   "m": 394,
-   "site": {
-    "url": "https://www.betnava.si/",
-    "label": "betnava.si"
-   },
-   "hours": null
-  },
   {
    "id": "ef6ef2fc-08ba-408d-8ac4-daac4ded1fed",
    "name": "Lesjak",
@@ -3329,22 +3313,6 @@
    "site": {
     "url": "https://gostilna-lesjak.si/",
     "label": "gostilna-lesjak.si"
-   },
-   "hours": null
-  },
-  {
-   "id": "44068577-8a28-4a2c-9300-51a4e99da14f",
-   "name": "Hotel Celeia",
-   "kind": "Hotel",
-   "pin": "accommodation",
-   "lon": 15.2673756,
-   "lat": 46.2330736,
-   "town": "Celje",
-   "km": 121,
-   "m": 321,
-   "site": {
-    "url": "https://www.hotel-celeia.si/",
-    "label": "hotel-celeia.si"
    },
    "hours": null
   },

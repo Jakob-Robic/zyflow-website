@@ -1,0 +1,49 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker before publishing. The page covers only the part mapped so far, Šentilj to Celje. Place lines written from data only: f15b3b81 (reused from the Drava page, where it was also from data only), 6e51efab (Spomenik NOB: no website or Wikipedia entry). Sight lines from Wikipedia or well-known facts: cc609cb3, 8df9b7f3. Lines reused from the Drava page: 419dde37, feccd4d3, 078fa7b7. Hotel Betnava in Hotel Celeia sta izločena (curation.json): njuni spletni strani nista več njuni.",
+  "title": "EV9: od Šentilja do Celja",
+  "lede": "121 km poti EuroVelo 9 od avstrijske meje v Šentilju skozi Maribor do Celja, z le približno 390 m vzpona.",
+  "intro": "EuroVelo 9 je evropska kolesarska pot od Baltskega morja do Jadrana. V Slovenijo pride iz Avstrije v Šentilju. Ta stran opisuje del, ki je doslej vrisan: 121 km od Šentilja v Slovenskih goricah skozi Maribor, Slovensko Bistrico, Poljčane in Rogaško Slatino do Celja. Vožnja je lahka. Začneš na 271 m, najvišjo točko, 383 m, dosežeš v Belem Potoku pri Lembergu okoli 87. kilometra in končaš na 243 m, s skupaj približno 390 m vzpona. Preostanek poti skozi Slovenijo proti morju dodamo, ko bo vrisan.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Pelješ se skozi 13 občin. Za Šentiljem in Pesnico prideš v Maribor na 20. kilometru, ki ima 12 km poti. Dva kratka odseka južno od mesta te pripeljeta do Slovenske Bistrice na 47. kilometru, ki ima najdaljši del poti, 20 km. Sledita Makole in Poljčane, nato Rogaška Slatina na 86. kilometru in Šmarje pri Jelšah s 15 km. Šentjur in Štore te pripeljeta do Celja na 118. kilometru."
+  },
+  "stays": {
+    "title": "Kje prespati ob EV9",
+    "body": "Ob poti je 12 nastanitev. Gostilna Lesjak v Orehovi vasi, družinska gostilna s sobami, je 29 metrov od poti na 37. kilometru. V Celju je Hotel Evropa na 121. kilometru, blizu pa je tudi postajališče za avtodome ob Savinji."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Ob poti je 41 krajev, kjer lahko ješ, večina v Mariboru. Sedem, šolska restavracija mariborske višje šole za gostinstvo, je 65 metrov od poti na 26. kilometru. La Cantina, restavracija Interspar in čokoladna kavarna Teta Frida so vse na 27. kilometru; La Cantina in Interspar sta ob nedeljah zaprti. Gostilna Krpan v Šmarju pri Jelšah je na 97. kilometru in odprta vsak dan. V Celju je Stari pisker na 121. kilometru."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Vode je malo: mimo te pelje le 9 javnih točk s pitno vodo. Maribor jih ima 3, Šmarje pri Jelšah 2, po ena pa je v vsaki od obeh občin tik južno od Maribora, v Poljčanah in v Šentjurju. Šentilj, Pesnica, Slovenska Bistrica in Celje nimajo nobene, zato vzemi dovolj s seboj. Javna servisna stojala so v Pesnici na 16. kilometru, v Mariboru na 26., v Rogaški Slatini na 87. in v Celju na 121. kilometru. Maribor ima več kolesarskih trgovin med 26. in 30. kilometrom, Celje pa tri na 120. in 121. kilometru. Voziš e-kolo? Edina polnilnica ob poti je v Mariboru na 27. kilometru."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Šest postankov, po vrsti, kot prideš do njih. V Mariboru na 27. kilometru sta mariborski grad in stara sinagoga 202 in 234 metrov od poti, Stara trta na Lentu pa 495 metrov. Spomenik NOB v Slovenski Bistrici je na 53. kilometru. Grad Štatenberg v občini Makole je 211 metrov od poti na 72. kilometru. Celjski grad stoji na svojem griču 1,1 km od poti na cilju."
+  },
+  "from": "Šentilj",
+  "to": "Celje",
+  "from_gen": "Šentilja",
+  "to_gen": "Celja",
+  "places": {
+    "_note": "Ena ali dve povedi na kraj, slovenska različica vrstic iz text.en.json.",
+    "ef6ef2fc": "Družinska gostilna v Orehovi vasi, ki jo ista družina vodi od leta 1908, s sobami in domačo slovensko hrano.",
+    "ffb9f658": "Hotel v starem mestnem jedru Celja, blizu gradu, zgrajen okoli srednjeveškega stolpa mestnega obzidja. Njegova kavarna slovi po domačih tortah.",
+    "90495994": "Postajališče za avtodome ob mostu čez Savinjo, približno 200 metrov od središča Celja in blizu železniške postaje.",
+    "dbdafc96": "Šolska restavracija mariborske višje šole za gostinstvo in turizem, kjer študenti pod mentorstvom kuhajo sezonski degustacijski meni.",
+    "19045aec": "Picerija in špageterija v Mariboru, odprta od ponedeljka do sobote od 7.00 do 23.00.",
+    "f15b3b81": "Restavracija v Mariboru, odprta od ponedeljka do sobote od 9.00 do 20.00.",
+    "122c5184": "Kavarna slovenske čokoladnice Teta Frida, z ročno izdelanimi pralinami in čokolado.",
+    "416f5512": "Gostilna v Šmarju pri Jelšah z domačo slovensko in avstro-ogrsko kuhinjo iz slovenskih sestavin.",
+    "a397a30d": "Steakhouse in gostilna v starem jedru Celja, z zorenimi zrezki, burgerji, rebrci in pico.",
+    "419dde37": "Mariborski mestni grad iz 15. stoletja, v katerem je pokrajinski muzej.",
+    "feccd4d3": "Srednjeveška mariborska sinagoga, ena najstarejših ohranjenih v Evropi, danes kulturni center.",
+    "078fa7b7": "Stara trta na Lentu, stara več kot 400 let, znana kot najstarejša trta na svetu, ki še rodi.",
+    "6e51efab": "Spomenik narodnoosvobodilnemu boju v Slovenski Bistrici.",
+    "cc609cb3": "Velik baročni dvorec iz 18. stoletja v gričih pri Makolah.",
+    "8df9b7f3": "Grad na griču nad Celjem, nekdanji sedež celjskih grofov in največji grad v Sloveniji."
+  }
+}

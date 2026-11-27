@@ -1,0 +1,47 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Start named Šentilj (data: Šentilj v Slovenskih Goricah). The page covers only the part mapped so far, Šentilj to Celje. Place lines written from data only: f15b3b81 (reused from the Drava page, where it was also from data only), 6e51efab (Spomenik NOB: no website or Wikipedia entry). Sight lines from Wikipedia or well-known facts: cc609cb3, 8df9b7f3. Lines reused from the Drava page: 419dde37, feccd4d3, 078fa7b7. Hotel Betnava and Hotel Celeia were dropped as picks (curation.json): their websites no longer belong to them.",
+  "title": "EV9: Šentilj to Celje",
+  "lede": "121 km of EuroVelo 9 from the Austrian border at Šentilj through Maribor to Celje, with only about 390 m of climbing.",
+  "intro": "EuroVelo 9 is the European cycle route from the Baltic Sea to the Adriatic. In Slovenia it comes in from Austria at Šentilj. This page covers the part mapped so far: 121 km from Šentilj v Slovenskih Goricah through Maribor, Slovenska Bistrica, Poljčane and Rogaška Slatina to Celje. It is easy riding. You start at 271 m, reach the highest point of 383 m at Beli Potok pri Lembergu around kilometre 87 and finish at 243 m, with about 390 m of climbing in all. The rest of the route through Slovenia towards the sea will follow when it is mapped.",
+  "towns": {
+    "title": "Towns along the route",
+    "body": "You ride through 13 municipalities. After Šentilj and Pesnica you reach Maribor at kilometre 20, with 12 km of the route. Two short stretches south of the city lead to Slovenska Bistrica at kilometre 47, which has the longest stretch, 20 km. Makole and Poljčane follow, then Rogaška Slatina at kilometre 86 and Šmarje pri Jelšah with 15 km. Šentjur and Štore bring you to Celje at kilometre 118."
+  },
+  "stays": {
+    "title": "Where to stay along EV9",
+    "body": "12 places to stay lie near the route. Gostilna Lesjak in Orehova vas, a family inn with rooms, is 29 metres from the route at kilometre 37. In Celje, Hotel Evropa is at kilometre 121 and a motorhome stop by the Savinja is close by."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "41 places to eat lie near the route, most of them in Maribor. Sedem, the school restaurant of the city's college of hospitality, is 65 metres from the route at kilometre 26. La Cantina, the Interspar restaurant and the chocolate café Teta Frida are all at kilometre 27; La Cantina and Interspar are closed on Sundays. Gostilna Krpan in Šmarje pri Jelšah is at kilometre 97 and open every day. In Celje, Stari pisker is at kilometre 121."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "Water is scarce: you pass only 9 public water points. Maribor has 3 and Šmarje pri Jelšah 2, and there is one in each of the two municipalities just south of Maribor, in Poljčane and in Šentjur. Šentilj, Pesnica, Slovenska Bistrica and Celje have none listed, so carry enough. Public repair stands are in Pesnica at kilometre 16, in Maribor at 26, in Rogaška Slatina at 87 and in Celje at 121. Maribor has several bike shops between kilometres 26 and 30, and Celje has three at kilometres 120 and 121. Riding an e-bike? The only charger near the route is in Maribor at kilometre 27."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Six stops, in the order you reach them. In Maribor, at kilometre 27, Maribor Castle and the old synagogue are 202 and 234 metres off the route, and the Old Vine on Lent is 495 metres away. The NOB memorial in Slovenska Bistrica is at kilometre 53. Štatenberg Castle in Makole is 211 metres from the route at kilometre 72. Celje Castle stands on its hill 1.1 km off the route at the end."
+  },
+  "from": "Šentilj",
+  "to": "Celje",
+  "places": {
+    "_note": "One or two sentences per place, keyed by the start of its id, written from the place's own website. A place without an entry shows its type and town.",
+    "ef6ef2fc": "A family inn in Orehova vas, run by the same family since 1908, with rooms and Slovenian home cooking.",
+    "ffb9f658": "A hotel in Celje's old town, near the castle, built around a medieval tower of the town walls. Its café is known for homemade cakes.",
+    "90495994": "A motorhome stop by the bridge over the Savinja, about 200 metres from the centre of Celje and close to the railway station.",
+    "dbdafc96": "The school restaurant of Maribor's college of hospitality and tourism, where students cook a seasonal tasting menu under their teachers' eye.",
+    "19045aec": "A pizzeria and spaghetteria in Maribor, open Monday to Saturday from 7:00 to 23:00.",
+    "f15b3b81": "A restaurant in Maribor, open Monday to Saturday from 9:00 to 20:00.",
+    "122c5184": "A café of Teta Frida, the Slovenian chocolate maker, with handmade pralines and chocolate.",
+    "416f5512": "An inn in Šmarje pri Jelšah with Slovenian home cooking and Austro-Hungarian dishes, made with Slovenian produce.",
+    "a397a30d": "A steakhouse and tavern in the old centre of Celje, with aged steaks, burgers, ribs and pizza.",
+    "419dde37": "The town castle of Maribor, from the 1400s, home to the regional museum.",
+    "feccd4d3": "Maribor's medieval synagogue, one of the oldest kept in Europe, now a cultural centre.",
+    "078fa7b7": "The Old Vine on Lent, more than 400 years old and known as the oldest vine in the world that still bears grapes.",
+    "6e51efab": "A memorial to the National Liberation War in Slovenska Bistrica.",
+    "cc609cb3": "A large baroque manor from the 18th century in the hills near Makole.",
+    "8df9b7f3": "The castle on the hill above Celje, once the seat of the Counts of Celje and the largest castle in Slovenia."
+  }
+}
