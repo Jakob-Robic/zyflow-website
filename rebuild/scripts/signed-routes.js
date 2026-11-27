@@ -33,7 +33,7 @@ const TEXT = {
     home: "Home",
     crumb: "Routes",
     crumbHref: "./tours.html",
-    seoTitle: (r) => `${r.code ? `${r.code} ` : ""}cycle route: ${r.from} to ${r.to}, ${r.km} km | Zyflow`,
+    seoTitle: (r) => `${r.code && !r.named ? `${r.code} cycle route` : r.short}: ${r.from} to ${r.to}, ${r.km} km | Zyflow`,
     seoDescription: (r) =>
       `${r.short} by bike, ${r.from} to ${r.to}: ${r.km} km, about ${metres(r.climb_m)} of climbing. Where to stay, eat, refill water and fix your bike on the way.`,
     title: (r) => `${r.code ? `${r.code} ` : ""}<br />${r.from} to ${r.to}`,
@@ -45,7 +45,7 @@ const TEXT = {
     getApp: "Get the app",
     seeTowns: "See the towns",
     facts: { length: "Length", climb: "Climb", high: "Highest point" },
-    asideTitle: (r) => `On ${r.code || "this route"}:`,
+    asideTitle: (r) => `On ${r.named ? r.short : r.code || "this route"}:`,
     asideItems: (r) => [
       `${r.counts.towns} towns`,
       `${r.counts.stays} places to stay`,
@@ -120,7 +120,7 @@ const TEXT = {
     home: "Domov",
     crumb: "Poti",
     crumbHref: "./sl/tours.html",
-    seoTitle: (r) => `${r.code ? `${r.code} ` : ""}kolesarska pot ${slSpan(r)}, ${r.km} km | Zyflow`,
+    seoTitle: (r) => `${r.code && !r.named ? `Kolesarska pot ${r.code}` : r.short} ${slSpan(r)}, ${r.km} km | Zyflow`,
     seoDescription: (r) =>
       `${r.short} s kolesom, ${slSpan(r)}: ${r.km} km, približno ${metres(r.climb_m, "sl")} vzpona. Kje prespati, jesti, napolniti bidon in popraviti kolo.`,
     title: (r) => `${r.code ? `${r.code} ` : ""}<br />${cap(slSpan(r))}`,
@@ -132,7 +132,7 @@ const TEXT = {
     getApp: "Prenesi aplikacijo",
     seeTowns: "Poglej kraje",
     facts: { length: "Dolžina", climb: "Vzpon", high: "Najvišja točka" },
-    asideTitle: (r) => `Ob poti ${r.code || ""}:`.replace(" :", ":"),
+    asideTitle: (r) => `Ob poti ${r.named ? r.short : r.code || ""}:`.replace(" :", ":"),
     asideItems: (r) => [
       slPl(r.counts.towns, ["kraj", "kraja", "kraji", "krajev"]),
       slPl(r.counts.stays, ["nastanitev", "nastanitvi", "nastanitve", "nastanitev"]),
@@ -216,6 +216,7 @@ function localRoute(route, lang) {
     to: written.to || route.to,
     from_gen: written.from_gen,
     short: written.name || route.code || route.official_name,
+    named: Boolean(written.name),
     to_gen: written.to_gen,
     level: label(route.level),
     country: lang === "sl" ? "Slovenija" : route.country,
@@ -245,7 +246,7 @@ function loadRoutes(dir = ROUTES_DIR) {
       // data.json holds the ends as found on the mapped line (village names); a
       // written "from" / "to" in the English text gives the names a rider knows.
       const names = route.text.en || {};
-      return { ...route, from: names.from || route.from, to: names.to || route.to, short: names.name || route.code || route.official_name };
+      return { ...route, from: names.from || route.from, to: names.to || route.to, short: names.name || route.code || route.official_name, named: Boolean(names.name) };
     })
     .sort((a, b) => a.slug.localeCompare(b.slug));
 }
@@ -358,7 +359,7 @@ function mapJson(route) {
 function crumbItems(route, lang) {
   const places = require("./routes-places");
   const entry = places.routeEntries({ townsPublic: true }).find((e) => e.source === "signed" && e.slug === route.slug);
-  return entry ? places.routeCrumbs(entry, lang, route.code || route.official_name) : [];
+  return entry ? places.routeCrumbs(entry, lang, route.named ? route.short : route.code || route.official_name) : [];
 }
 
 function crumbsHtml(route, lang) {
