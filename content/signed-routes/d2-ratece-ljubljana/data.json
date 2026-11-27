@@ -3383,64 +3383,64 @@
    "name": "Kranjska Gora",
    "area_code": "kranjska_gora",
    "region": "Gorenjska",
-   "km_inside": 27,
-   "at_km": 12
+   "km_inside": 25,
+   "at_km": 0
   },
   {
    "name": "Jesenice",
    "area_code": "jesenice",
    "region": "Gorenjska",
-   "km_inside": 18,
-   "at_km": 32
+   "km_inside": 12,
+   "at_km": 25
   },
   {
    "name": "Žirovnica",
    "area_code": "tirovnica",
    "region": "Gorenjska",
-   "km_inside": 6,
-   "at_km": 40
+   "km_inside": 7,
+   "at_km": 37
   },
   {
    "name": "Radovljica",
    "area_code": "radovljica",
    "region": "Gorenjska",
-   "km_inside": 20,
-   "at_km": 48
+   "km_inside": 13,
+   "at_km": 44
   },
   {
    "name": "Naklo",
    "area_code": "naklo",
    "region": "Gorenjska",
    "km_inside": 9,
-   "at_km": 61
+   "at_km": 56
   },
   {
    "name": "Kranj",
    "area_code": "kranj",
    "region": "Gorenjska",
-   "km_inside": 8,
-   "at_km": 68
+   "km_inside": 7,
+   "at_km": 65
   },
   {
    "name": "Šenčur",
    "area_code": "vencur",
    "region": "Gorenjska",
    "km_inside": 4,
-   "at_km": 74
+   "at_km": 72
   },
   {
    "name": "Medvode",
    "area_code": "medvode",
    "region": "Osrednjeslovenska",
-   "km_inside": 9,
-   "at_km": 80
+   "km_inside": 10,
+   "at_km": 76
   },
   {
    "name": "Ljubljana",
    "area_code": "ljubljana",
    "region": "Osrednjeslovenska",
-   "km_inside": 16,
-   "at_km": 91
+   "km_inside": 12,
+   "at_km": 85
   }
  ],
  "counts": {
@@ -3449,7 +3449,7 @@
   "food": 84,
   "water": 22,
   "repair": 32,
-  "chargers": 16
+  "chargers": 2
  },
  "stays": [
   {
@@ -3649,24 +3649,24 @@
  ],
  "sights": [
   {
-   "id": "1f53066b-2920-4424-b630-46f9ff9892ad",
-   "name": "Josip Vandot",
-   "local_name": "Josip Vandot",
-   "kind": "Historic site",
-   "pin": "historic",
-   "lon": 13.783754,
-   "lat": 46.4832189,
+   "id": "62f51227-5bdd-4eef-a116-6ee9c4ab63d3",
+   "name": "Liznjek Farm",
+   "local_name": "Liznjekova domačija",
+   "kind": "Museum",
+   "pin": "museum",
+   "lon": 13.7876956,
+   "lat": 46.4854295,
    "town": "Kranjska Gora",
    "km": 7,
-   "m": 120,
-   "about": "Slovenian writer (1884-1944)",
-   "wiki": "https://en.wikipedia.org/wiki/Josip_Vandot",
+   "m": 12,
+   "about": "ethnographic museum in Kranjska Gora, Slovenia",
+   "wiki": "https://en.wikipedia.org/wiki/Liznjek_Farm",
    "image": {
-    "src": "./assets/images/signed-routes/d2-ratece-ljubljana/sight-1f53066b.jpg",
-    "author": "Unknown authorUnknown author",
-    "licence": "Public domain",
-    "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Josip_Vandot.jpg"
+    "src": "./assets/images/signed-routes/d2-ratece-ljubljana/sight-62f51227.jpg",
+    "author": "JiriMatejicek",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_Borovska_cesta_63.jpg"
    }
   },
   {
@@ -3691,24 +3691,24 @@
    }
   },
   {
-   "id": "54b7753e-e725-4a98-8bed-f38658017e73",
-   "name": "Anton Janša",
-   "local_name": "Spominski čebelnjak Antona Janše",
-   "kind": "Museum",
-   "pin": "museum",
-   "lon": 14.1547136,
-   "lat": 46.3958428,
+   "id": "6447580e-6a9a-4c9c-9302-1d3f7332a829",
+   "name": "Ajdna",
+   "local_name": "Ajdna nad Potoki",
+   "kind": "Historic site",
+   "pin": "historic",
+   "lon": 14.130312,
+   "lat": 46.4211195,
    "town": "Žirovnica",
-   "km": 40,
-   "m": 93,
-   "about": "Slovene beekeeper and artist (1734-1773)",
-   "wiki": "https://en.wikipedia.org/wiki/Anton_Janša",
+   "km": 37,
+   "m": 876,
+   "about": "mountain in Slovenia",
+   "wiki": "https://en.wikipedia.org/wiki/Ajdna",
    "image": {
-    "src": "./assets/images/signed-routes/d2-ratece-ljubljana/sight-54b7753e.jpg",
-    "author": "Unknown authorUnknown author",
-    "licence": "Public domain",
-    "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Anton_Jan%C5%A1a.jpg"
+    "src": "./assets/images/signed-routes/d2-ratece-ljubljana/sight-6447580e.jpg",
+    "author": "Luka Škerjanec",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Poznoanti%C4%8Dna_naselbina_na_Ajdni_nad_Potoki.jpg"
    }
   },
   {
@@ -3817,56 +3817,6 @@
    "lat": 46.4841667
   },
   {
-   "id": "ab875986-ff75-40ae-a906-73e8ae99acc7",
-   "name": "Elektro Ljubljana Charging Station",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 7,
-   "m": 995,
-   "lon": 13.7813249,
-   "lat": 46.4755177
-  },
-  {
-   "id": "059c3163-e46f-45b0-ae7c-afd0951bf1f2",
-   "name": "Elektro Gorenjska Charging Station",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 7,
-   "m": 129,
-   "lon": 13.7851433,
-   "lat": 46.4857065
-  },
-  {
-   "id": "52541a41-6b4e-4656-b02b-d9b679eac89a",
-   "name": "Gremo na elektriko Charging Station",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 7,
-   "m": 181,
-   "lon": 13.7872073,
-   "lat": 46.4871559
-  },
-  {
-   "id": "94fe4f95-e0d0-49f5-90d5-0bd3e8369c2e",
-   "name": "Gremo na elektriko Charging Station",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 7,
-   "m": 204,
-   "lon": 13.7865137,
-   "lat": 46.4871881
-  },
-  {
-   "id": "c0aa7483-2f67-4efb-9c17-73ae6dfa7ffa",
-   "name": "justCharge Charging Station",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 7,
-   "m": 211,
-   "lon": 13.786493,
-   "lat": 46.4872538
-  },
-  {
    "id": "8880a581-ed8a-4e98-a0bb-970c6a0d6a60",
    "name": "Bike repair station",
    "type": "bicycle_repair",
@@ -3897,36 +3847,6 @@
    "lat": 46.4655668
   },
   {
-   "id": "c6219767-00a5-4381-9a5a-baf32b1376de",
-   "name": "Parking place Na Prodih",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 19,
-   "m": 16,
-   "lon": 13.935249,
-   "lat": 46.465491
-  },
-  {
-   "id": "9140d0fb-4fa6-4e0e-9b89-578d668d76e3",
-   "name": "Restavracija in Lounge Bar MANU",
-   "type": "charging_station",
-   "town": "Žirovnica",
-   "km": 38,
-   "m": 238,
-   "lon": 14.1312502806333,
-   "lat": 46.4040012443788
-  },
-  {
-   "id": "d2cffaf3-fed0-41b0-b500-1c0840ed785a",
-   "name": "Brezje - Marija Pomagaj",
-   "type": "charging_station",
-   "town": "Radovljica",
-   "km": 51,
-   "m": 149,
-   "lon": 14.232684,
-   "lat": 46.3291436
-  },
-  {
    "id": "e573ebae-b3d8-466a-9efb-52269e4d2287",
    "name": "Grašca",
    "type": "bicycle_shop",
@@ -3935,16 +3855,6 @@
    "m": 42,
    "lon": 14.3219363,
    "lat": 46.2665012
-  },
-  {
-   "id": "8c96ff69-3a91-4b6b-855f-41e09258ed54",
-   "name": "Kranj Scooter And Bike Parking",
-   "type": "charging_station",
-   "town": "Kranj",
-   "km": 67,
-   "m": 302,
-   "lon": 14.3509593817838,
-   "lat": 46.251317131735
   },
   {
    "id": "82b8e4e5-99f2-42a5-ab6d-935363916aec",
@@ -3995,36 +3905,6 @@
    "m": 27,
    "lon": 14.3963573,
    "lat": 46.2118218
-  },
-  {
-   "id": "8a734f98-107b-4f6e-a433-a542de1deff5",
-   "name": "Gremo Na Elektriko Charging Station",
-   "type": "charging_station",
-   "town": "Šenčur",
-   "km": 74,
-   "m": 8,
-   "lon": 14.4081771053153,
-   "lat": 46.199831411063
-  },
-  {
-   "id": "44e970a0-0b9c-441f-b0cb-5d1f2be8a3cc",
-   "name": "RC Gramoznica",
-   "type": "charging_station",
-   "town": "Ljubljana",
-   "km": 87,
-   "m": 158,
-   "lon": 14.43715,
-   "lat": 46.11012
-  },
-  {
-   "id": "c335fbdf-aaec-43d8-b8f0-8c70aa70f1e7",
-   "name": "Secure bike boxes Kaluu - Stanežiče Ljubljana",
-   "type": "charging_station",
-   "town": "Ljubljana",
-   "km": 89,
-   "m": 203,
-   "lon": 14.4487548391218,
-   "lat": 46.1059488033316
   },
   {
    "id": "2cb1e2ec-c7ec-403a-b093-c9637c70693e",
@@ -4195,26 +4075,6 @@
    "m": 681,
    "lon": 14.4931139,
    "lat": 46.0484047
-  },
-  {
-   "id": "f00a02f6-1e96-4251-9818-586ff978bbf0",
-   "name": "Kolesarnica Aškerčeva",
-   "type": "charging_station",
-   "town": "Ljubljana",
-   "km": 96,
-   "m": 703,
-   "lon": 14.4968938,
-   "lat": 46.0471837
-  },
-  {
-   "id": "c4f5768c-c9a9-475d-a947-b485dfe47d18",
-   "name": "Center Rog",
-   "type": "charging_station",
-   "town": "Ljubljana",
-   "km": 96,
-   "m": 918,
-   "lon": 14.5153415065485,
-   "lat": 46.0515658605617
   },
   {
    "id": "c578b847-d5f3-4702-b7f3-dcd26cd2e03e",

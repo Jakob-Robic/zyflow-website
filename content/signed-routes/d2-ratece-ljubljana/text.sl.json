@@ -1,0 +1,52 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 4c20b872 (Instagram shows only the name and 'poke bowls, brunch, matcha', no address).",
+  "title": "D2: od Rateč do Ljubljane",
+  "lede": "96 km ob Savi od Rateč do Ljubljane, večinoma navzdol, s približno 160 m vzpona.",
+  "intro": "D2 je državna kolesarska pot ob Savi, od Rateč ob italijanski meji do Ljubljane in naprej proti Brežicam. Ta stran opisuje zgornjo polovico, 96 km od Rateč do Ljubljane. Začneš na 850 m, najvišjo točko, 886 m, dosežeš na 1. kilometru, nato pa skoraj ves čas izgubljaš višino in končaš na 312 m. Vzponov je skupaj le okoli 160 m. Želiš naprej? Spodnja polovica, 114 km med Brežicami in Ljubljano, ima svojo stran.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Pelješ se skozi devet občin. Prva je Kranjska Gora, ki ima najdaljši del poti, skozi zgornjo savsko dolino. Okoli 32. kilometra sledijo Jesenice, okoli 40. in 48. kilometra Žirovnica in Radovljica. Naklo, Kranj in Šenčur pridejo med 61. in 74. kilometrom, Medvode in Ljubljana pa te pripeljeta do cilja."
+  },
+  "stays": {
+    "title": "Kje prespati ob D2",
+    "body": "Ob poti je 76 nastanitev. V Kranjski Gori je Ramada Resort 63 metrov od poti na 7. kilometru, hostel Lukn'a v Mojstrani pa 18 metrov od nje na 20. kilometru. Trivrh Outdoor Hotel v Žirovnici je na 38. kilometru. Bližje mestu sta Bolero v Naklem na 63. kilometru in Hotel Baron v Medvodah na 79. kilometru mirnejša postanka, City Hotel pa je na cilju v središču Ljubljane."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Ob poti je 84 krajev, kjer lahko ješ. Okrepčevalnica Lačni Kekec v Kranjski Gori na 7. kilometru je ob sredah zaprta. Restavracija MANU v Žirovnici je na 38. kilometru. Marinšek v Naklem je 35 metrov od poti na 63. kilometru in odprt vsak dan od 11.00 do 22.00. Gostilna Buf v Kranju na 68. kilometru je odprta vsak dan od 11.00 do 21.00. V Ljubljani se povzpni v Kavarno Nebotičnik po razgled z 12. nadstropja."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Mimo te pelje 22 javnih točk s pitno vodo. Osem jih je v Kranjski Gori na začetku, potem pa jih najdeš eno ali dve na kraj, do Ljubljane, ki jih ima štiri. Javna servisna stojala so na 7., 10. in 19. kilometru v Kranjski Gori, v Kranju na 67. in v Šenčurju na 73. kilometru. Kolesarske trgovine so v Kranjski Gori na 6. in 7. kilometru, v Naklem na 64. in v Kranju na 68. kilometru, Ljubljana pa jih ima od 90. kilometra naprej še veliko. Voziš e-kolo? Polnilnice so v Kranjski Gori na 7. in 19. kilometru, pri Restavraciji MANU na 38., na Brezjah na 51., v Kranju na 67. in v Šenčurju na 74. kilometru."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Kraj v spomin pisatelju Josipu Vandotu je v Kranjski Gori na 7. kilometru. Slovenski planinski muzej v Mojstrani je 539 metrov od poti na 20. kilometru. V Žirovnici je spominski čebelnjak Antona Janše 93 metrov stran na 40. kilometru. Na 48. kilometru pride grad Podvin, na 68. pa grad Khislstein v Kranju. Na koncu vožnje nate gleda Ljubljanski grad."
+  },
+  "from": "Rateče",
+  "to": "Ljubljana",
+  "from_gen": "Rateč",
+  "to_gen": "Ljubljane",
+  "places": {
+    "_note": "Ena ali dve povedi na kraj, slovenska različica vrstic iz text.en.json.",
+    "fbb77319": "Hotel s štirimi zvezdicami ob vznožju smučišča, približno 100 metrov od središča Kranjske Gore, z vodnim parkom in velnes centrom.",
+    "68b4fc47": "Majhen hostel v Mojstrani z zasebnimi sobami, skupnimi ležišči in skupno kuhinjo. Kolo lahko shraniš, gorska kolesa pa si lahko izposodiš.",
+    "9c2aa579": "Outdoor hotel v Žirovnici, manj kot 10 km od Bleda in Radovljice, s finsko savno, vodenimi turami in izposojo e-koles.",
+    "2f5bb189": "Sobe nad družinsko restavracijo ob glavni cesti skozi Naklo, zajtrk vsako jutro v pritličju.",
+    "f2e2e5a6": "Majhen hotel v Smledniku z 11 sobami in 2 apartmajema, vsak z balkonom ali teraso, z restavracijo in izposojo koles.",
+    "ed8b5cae": "Hotel v središču Ljubljane, nekaj korakov od glavnih znamenitosti, z varovano podzemno garažo in zeleno teraso.",
+    "13a81d73": "Okrepčevalnica v Kranjski Gori, odprta od 11.30 do 22.00, ob sredah zaprta.",
+    "91ae4ee4": "Restavracija s teraso na Mostah v Žirovnici, z jedmi po naročilu in dnevnimi kosili ter kuhinjo brez odpadkov.",
+    "01934a5b": "Picerija Hotela Marinšek v Naklem, odprta vsak dan od 11.00 do 22.00.",
+    "ef5c2796": "Gostilna in picerija v Kranju, znana po pici iz krušne peči, z domačo hrano, velikim vrtom in igriščem.",
+    "13180de1": "Kavarna v 12. nadstropju Nebotičnika v središču Ljubljane, s teraso in razgledom na vse strani mesta.",
+    "4c20b872": "Kavarna v Ljubljani za poke sklede, brunch in matcho.",
+    "1f53066b": "Kraj v Kranjski Gori v spomin Josipu Vandotu (1884 do 1944), pisatelju, ki se je rodil tu in napisal zgodbe o Kekcu.",
+    "a3ad135b": "Slovenski muzej planinstva, v Mojstrani pod Triglavom.",
+    "54b7753e": "Spominski čebelnjak Antona Janše (1734 do 1773), čebelarja z Breznice, čigar rojstni dan je danes svetovni dan čebel.",
+    "a77845cd": "Manjši grad pri Radovljici, 258 metrov od poti.",
+    "55bf323e": "Renesančni grad na robu starega mestnega jedra Kranja.",
+    "3789a578": "Grad na griču nad ljubljanskim starim mestom. Gor greš peš ali z vzpenjačo."
+  }
+}

@@ -2976,21 +2976,21 @@
    "area_code": "koper_capodistria",
    "region": "Obalno-kraška",
    "km_inside": 15,
-   "at_km": 11
+   "at_km": 4
   },
   {
    "name": "Izola / Isola",
    "area_code": "izola_isola",
    "region": "Obalno-kraška",
    "km_inside": 8,
-   "at_km": 21
+   "at_km": 18
   },
   {
    "name": "Piran / Pirano",
    "area_code": "piran_pirano",
    "region": "Obalno-kraška",
-   "km_inside": 13,
-   "at_km": 33
+   "km_inside": 12,
+   "at_km": 26
   }
  ],
  "counts": {
@@ -2999,7 +2999,7 @@
   "food": 33,
   "water": 24,
   "repair": 19,
-  "chargers": 24
+  "chargers": 6
  },
  "stays": [
   {
@@ -3199,27 +3199,6 @@
  ],
  "sights": [
   {
-   "id": "c2aa5fcf-6e33-47ae-bf0a-f4354083f673",
-   "name": "Pier Paolo Vergerio",
-   "local_name": "Pier Paolo Vergerio",
-   "kind": "Historic site",
-   "pin": "historic",
-   "lon": 13.7297189,
-   "lat": 45.5495537,
-   "town": "Koper / Capodistria",
-   "km": 16,
-   "m": 1114,
-   "about": "Italian diplomat and theologian",
-   "wiki": "https://en.wikipedia.org/wiki/Pier_Paolo_Vergerio",
-   "image": {
-    "src": "./assets/images/signed-routes/parenzana/sight-c2aa5fcf.jpg",
-    "author": "Unknown authorUnknown author",
-    "licence": "Public domain",
-    "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Peter_Pavel_Vergerij.jpg"
-   }
-  },
-  {
    "id": "7f00e46d-8eb8-49ad-846c-41ada0c9a2e2",
    "name": "Praetorian Palace",
    "local_name": "Pretorska palača",
@@ -3259,6 +3238,27 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Loggia_Koper.jpg"
+   }
+  },
+  {
+   "id": "f04d518b-fcca-496d-9796-416bb805a1ba",
+   "name": "Belgramoni-Tacco Palace",
+   "local_name": "Palača Belgramoni-Tacco",
+   "kind": "Historic site",
+   "pin": "historic",
+   "lon": 13.7280793,
+   "lat": 45.5482753,
+   "town": "Koper / Capodistria",
+   "km": 16,
+   "m": 924,
+   "about": null,
+   "wiki": "https://en.wikipedia.org/wiki/Belgramoni–Tacco_Mansion",
+   "image": {
+    "src": "./assets/images/signed-routes/parenzana/sight-f04d518b.jpg",
+    "author": "Fulvio Bacchia",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:6000_Koper,_Slovenia_-_panoramio_(10).jpg"
    }
   },
   {
@@ -3380,26 +3380,6 @@
    "lat": 45.5425183
   },
   {
-   "id": "08cfdef7-b0d7-48a9-964b-6c840be8edb5",
-   "name": "Charging Station",
-   "type": "charging_station",
-   "town": "Koper / Capodistria",
-   "km": 13,
-   "m": 547,
-   "lon": 13.735839,
-   "lat": 45.5426841
-  },
-  {
-   "id": "e21a402f-c273-4ff0-8ce3-64df75976b20",
-   "name": "Tesla Supercharger Charging Station",
-   "type": "charging_station",
-   "town": "Koper / Capodistria",
-   "km": 13,
-   "m": 353,
-   "lon": 13.7356551,
-   "lat": 45.5408186
-  },
-  {
    "id": "6d3d16ef-5f80-4583-9775-63273481de60",
    "name": "Charging Station",
    "type": "charging_station",
@@ -3408,46 +3388,6 @@
    "m": 216,
    "lon": 13.7383067,
    "lat": 45.5397312
-  },
-  {
-   "id": "9951a865-ec82-4247-9a70-819999a04d13",
-   "name": "PETROL Charging Station",
-   "type": "charging_station",
-   "town": "Koper / Capodistria",
-   "km": 14,
-   "m": 202,
-   "lon": 13.7358217,
-   "lat": 45.5326952
-  },
-  {
-   "id": "0af84d0d-1906-442a-ad20-e58280e7374e",
-   "name": "PETROL Charging Station",
-   "type": "charging_station",
-   "town": "Koper / Capodistria",
-   "km": 14,
-   "m": 195,
-   "lon": 13.7358177,
-   "lat": 45.5327515
-  },
-  {
-   "id": "3b1fbfa6-605b-4900-94ac-55bb64762ed8",
-   "name": "Charging Station",
-   "type": "charging_station",
-   "town": "Koper / Capodistria",
-   "km": 14,
-   "m": 477,
-   "lon": 13.7326754,
-   "lat": 45.53048
-  },
-  {
-   "id": "c608283e-5af1-43d7-8ed6-ee292a73f8c2",
-   "name": "Ionity Charging Station",
-   "type": "charging_station",
-   "town": "Koper / Capodistria",
-   "km": 15,
-   "m": 182,
-   "lon": 13.7268612,
-   "lat": 45.5401549
   },
   {
    "id": "fd31ff31-e181-43ba-8160-0c43a8f97a8b",
@@ -3470,26 +3410,6 @@
    "lat": 45.5470566
   },
   {
-   "id": "6f34d8d8-be7a-4e86-9bd9-06465a62554c",
-   "name": "Charging Station",
-   "type": "charging_station",
-   "town": "Koper / Capodistria",
-   "km": 15,
-   "m": 55,
-   "lon": 13.7229563,
-   "lat": 45.5400206
-  },
-  {
-   "id": "9e06fe6b-92e4-4b95-bb0f-d39ea8dc4373",
-   "name": "Charging Station",
-   "type": "charging_station",
-   "town": "Koper / Capodistria",
-   "km": 15,
-   "m": 78,
-   "lon": 13.7226082,
-   "lat": 45.5403417
-  },
-  {
    "id": "72e13e47-a180-4e3a-8cf5-9ceafce80876",
    "name": "Charging Station",
    "type": "charging_station",
@@ -3498,26 +3418,6 @@
    "m": 600,
    "lon": 13.7252175,
    "lat": 45.5461491
-  },
-  {
-   "id": "367bd9fd-a3af-4d07-9a13-ed5aed32d754",
-   "name": "Secure bike boxes Kaluu - Izola",
-   "type": "charging_station",
-   "town": "Izola / Isola",
-   "km": 21,
-   "m": 356,
-   "lon": 13.6597694792744,
-   "lat": 45.5367454666498
-  },
-  {
-   "id": "b6b3e06a-7874-4378-8aae-4a4bad0d39e1",
-   "name": "Charging Station",
-   "type": "charging_station",
-   "town": "Izola / Isola",
-   "km": 21,
-   "m": 611,
-   "lon": 13.6574942,
-   "lat": 45.5383868
   },
   {
    "id": "944195c1-7eb7-4629-aa2b-23871a2b3d2e",
@@ -3540,16 +3440,6 @@
    "lat": 45.5361915
   },
   {
-   "id": "868872e6-b589-4428-ad5e-623ec1211e83",
-   "name": "Belevedere Hoteli",
-   "type": "charging_station",
-   "town": "Izola / Isola",
-   "km": 25,
-   "m": 547,
-   "lon": 13.628051,
-   "lat": 45.532461
-  },
-  {
    "id": "459ef037-13a6-45e5-9682-172cfa7455e1",
    "name": "Bike Art",
    "type": "bicycle_shop",
@@ -3558,16 +3448,6 @@
    "m": 36,
    "lon": 13.6016678,
    "lat": 45.5063915
-  },
-  {
-   "id": "40a0dc02-fbf5-45ba-a50d-92fddcc35a3b",
-   "name": "Charging Station",
-   "type": "charging_station",
-   "town": "Piran / Pirano",
-   "km": 30,
-   "m": 119,
-   "lon": 13.603036,
-   "lat": 45.5020506
   },
   {
    "id": "7aecfe91-3608-4235-81b1-1e31fcac9588",
@@ -3580,16 +3460,6 @@
    "lat": 45.5031362
   },
   {
-   "id": "c3db82ca-5287-4a66-848c-80d9d43c0946",
-   "name": "Sečoveljske soline - Bicycle parking with e-bike charging station",
-   "type": "charging_station",
-   "town": "Piran / Pirano",
-   "km": 34,
-   "m": 22,
-   "lon": 13.6084526353268,
-   "lat": 45.4919842635125
-  },
-  {
    "id": "f13495bf-911f-40c4-9d73-b3950d3f959e",
    "name": "Bike repair station",
    "type": "bicycle_repair",
@@ -3598,36 +3468,6 @@
    "m": 37,
    "lon": 13.6082611,
    "lat": 45.4920242
-  },
-  {
-   "id": "3bf8a3b3-ba03-41e1-8680-7d486fe06629",
-   "name": "Charging Station",
-   "type": "charging_station",
-   "town": "Piran / Pirano",
-   "km": 34,
-   "m": 10,
-   "lon": 13.6089115,
-   "lat": 45.4918386
-  },
-  {
-   "id": "735a32f6-d25d-4090-8ae1-7d7d8c646ee3",
-   "name": "Secure bike boxes Kaluu - Aerodrom Portorož",
-   "type": "charging_station",
-   "town": "Piran / Pirano",
-   "km": 36,
-   "m": 155,
-   "lon": 13.6169826593035,
-   "lat": 45.4742261910373
-  },
-  {
-   "id": "6c3a3543-36f3-4f2e-9e6f-03f1f9797de8",
-   "name": "ELEN Charging Station",
-   "type": "charging_station",
-   "town": null,
-   "km": 38,
-   "m": 47,
-   "lon": 13.6208169,
-   "lat": 45.4625465
   },
   {
    "id": "b58b87aa-5190-48e6-b26e-8399dc258842",
@@ -3650,16 +3490,6 @@
    "lat": 45.384431
   },
   {
-   "id": "dc3918c6-fd0c-4110-8450-01527b3310bf",
-   "name": "ELEN Charging Station",
-   "type": "charging_station",
-   "town": null,
-   "km": 85,
-   "m": 118,
-   "lon": 13.8250091,
-   "lat": 45.3311676
-  },
-  {
    "id": "aa9fcd31-f4ab-431a-ad0a-84305730e77b",
    "name": "Bike & gift shop Parenzana",
    "type": "bicycle_shop",
@@ -3678,16 +3508,6 @@
    "m": 104,
    "lon": 13.7574797,
    "lat": 45.3301125
-  },
-  {
-   "id": "479553c4-47d8-4d7f-9fe9-928c7e423568",
-   "name": "ELEN Charging Station",
-   "type": "charging_station",
-   "town": null,
-   "km": 97,
-   "m": 61,
-   "lon": 13.7567976,
-   "lat": 45.3300445
   },
   {
    "id": "c07e29a7-1f45-4424-b271-7e1cf5f75e4d",

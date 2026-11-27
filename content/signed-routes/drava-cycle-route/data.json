@@ -3176,149 +3176,107 @@
    "area_code": "sredikce_ob_dravi",
    "region": "Podravska",
    "km_inside": 9,
-   "at_km": 5
+   "at_km": 0
   },
   {
    "name": "Ormož",
    "area_code": "ormo",
    "region": "Podravska",
    "km_inside": 17,
-   "at_km": 17
-  },
-  {
-   "name": "Zavrč",
-   "area_code": "zavrc",
-   "region": "Podravska",
-   "km_inside": 2,
-   "at_km": 26
+   "at_km": 9
   },
   {
    "name": "Gorišnica",
    "area_code": "goriunica",
    "region": "Podravska",
-   "km_inside": 10,
-   "at_km": 29
-  },
-  {
-   "name": "Cirkulane",
-   "area_code": "cirkulane",
-   "region": "Podravska",
-   "km_inside": 2,
-   "at_km": 31
+   "km_inside": 7,
+   "at_km": 26
   },
   {
    "name": "Markovci",
    "area_code": "markovci",
    "region": "Podravska",
-   "km_inside": 8,
-   "at_km": 36
+   "km_inside": 9,
+   "at_km": 32
   },
   {
    "name": "Ptuj",
    "area_code": "ptuj",
    "region": "Podravska",
-   "km_inside": 17,
-   "at_km": 47
-  },
-  {
-   "name": "Hajdina",
-   "area_code": "hajdina",
-   "region": "Podravska",
-   "km_inside": 5,
-   "at_km": 48
-  },
-  {
-   "name": "Starše",
-   "area_code": "star_e",
-   "region": "Podravska",
-   "km_inside": 10,
-   "at_km": 55
+   "km_inside": 15,
+   "at_km": 41
   },
   {
    "name": "Duplek",
    "area_code": "duplek",
    "region": "Podravska",
    "km_inside": 10,
-   "at_km": 59
-  },
-  {
-   "name": "Miklavž na Dravskem polju",
-   "area_code": "miklavl_na_dravskem_polju",
-   "region": "Podravska",
-   "km_inside": 1,
-   "at_km": 62
+   "at_km": 55
   },
   {
    "name": "Maribor",
    "area_code": "maribor",
    "region": "Podravska",
-   "km_inside": 29,
-   "at_km": 72
+   "km_inside": 17,
+   "at_km": 65
   },
   {
    "name": "Ruše",
    "area_code": "rube",
    "region": "Podravska",
    "km_inside": 8,
-   "at_km": 86
+   "at_km": 82
   },
   {
    "name": "Selnica ob Dravi",
    "area_code": "selnica_ob_dravi",
    "region": "Podravska",
    "km_inside": 5,
-   "at_km": 89
+   "at_km": 88
   },
   {
    "name": "Lovrenc na Pohorju",
    "area_code": "lovrenc_na_pohorju",
    "region": "Podravska",
    "km_inside": 11,
-   "at_km": 100
+   "at_km": 95
   },
   {
    "name": "Podvelka",
    "area_code": "podvelka",
    "region": "Koroška",
    "km_inside": 12,
-   "at_km": 110
+   "at_km": 106
   },
   {
    "name": "Radlje ob Dravi",
    "area_code": "radlje_ob_dravi",
    "region": "Koroška",
-   "km_inside": 8,
-   "at_km": 121
-  },
-  {
-   "name": "Muta",
-   "area_code": "muta",
-   "region": "Koroška",
-   "km_inside": 2,
-   "at_km": 126
+   "km_inside": 6,
+   "at_km": 117
   },
   {
    "name": "Vuzenica",
    "area_code": "vuzenica",
    "region": "Koroška",
-   "km_inside": 10,
-   "at_km": 128
+   "km_inside": 11,
+   "at_km": 123
   },
   {
    "name": "Dravograd",
    "area_code": "dravograd",
    "region": "Koroška",
    "km_inside": 14,
-   "at_km": 140
+   "at_km": 134
   }
  ],
  "counts": {
-  "towns": 20,
+  "towns": 14,
   "stays": 23,
-  "food": 57,
+  "food": 56,
   "water": 21,
   "repair": 12,
-  "chargers": 11
+  "chargers": 4
  },
  "stays": [
   {
@@ -3436,18 +3394,18 @@
    "hours": null
   },
   {
-   "id": "8ef773e5-cba5-46f2-8028-aa9a8e1b73e9",
-   "name": "Gostilna Ribič",
-   "kind": "Restaurant",
-   "pin": "restaurant",
-   "lon": 15.8681617,
-   "lat": 46.4183435,
+   "id": "70ead77c-93cc-493e-b074-b881c7d7d769",
+   "name": "Divino Momento Caffe",
+   "kind": "Café",
+   "pin": "cafe",
+   "lon": 15.8843688,
+   "lat": 46.4163245,
    "town": "Ptuj",
-   "km": 45,
-   "m": 12,
+   "km": 43,
+   "m": 285,
    "site": {
-    "url": "https://pan-restavracija.si/gostilna_ribic/",
-    "label": "pan-restavracija.si"
+    "url": "https://www.facebook.com/divinomomentocaffe",
+    "label": "facebook.com"
    },
    "hours": null
   },
@@ -3539,24 +3497,24 @@
    }
   },
   {
-   "id": "46f54446-e49c-49b2-8b94-1356abdcf436",
-   "name": "Victorinus of Pettau",
-   "local_name": "Viktorin Ptujski",
+   "id": "82a1678a-c777-4da5-a5dc-c71ecb33751d",
+   "name": "Ptuj Castle",
+   "local_name": "Ptujski grad",
    "kind": "Historic site",
    "pin": "historic",
-   "lon": 15.8708274,
-   "lat": 46.4200931,
+   "lon": 15.8677474,
+   "lat": 46.4209848,
    "town": "Ptuj",
    "km": 45,
-   "m": 271,
-   "about": "3rd century Christian ecclesiastical writer",
-   "wiki": "https://en.wikipedia.org/wiki/Victorinus_of_Pettau",
+   "m": 137,
+   "about": "Castle in Ptuj, Slovenia",
+   "wiki": "https://en.wikipedia.org/wiki/Ptuj_Castle",
    "image": {
-    "src": "./assets/images/signed-routes/drava-cycle-route/sight-46f54446.jpg",
-    "author": "Jakob Brollo",
-    "licence": "CC BY-SA 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Victorinus_(cropped).jpg"
+    "src": "./assets/images/signed-routes/drava-cycle-route/sight-82a1678a.jpg",
+    "author": "Mstegar",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:A_magical_morning_at_Ptuj_Castle.jpg"
    }
   },
   {
@@ -3646,16 +3604,6 @@
  ],
  "service": [
   {
-   "id": "58db1ff7-4dfb-42cd-8637-b1dccd7286b4",
-   "name": "Gostilna Prosnik",
-   "type": "charging_station",
-   "town": "Ormož",
-   "km": 15,
-   "m": 136,
-   "lon": 16.16019628,
-   "lat": 46.4094472
-  },
-  {
    "id": "6bd69a92-efd9-4c20-b590-718dc6267327",
    "name": "TRGOVINA EUROBIKE",
    "type": "bicycle_shop",
@@ -3724,46 +3672,6 @@
    "m": 527,
    "lon": 15.8676185,
    "lat": 46.4271783
-  },
-  {
-   "id": "7de5bea2-84a9-44f0-8ec9-0caedf888282",
-   "name": "DK bratje Reš",
-   "type": "charging_station",
-   "town": "Ptuj",
-   "km": 46,
-   "m": 520,
-   "lon": 15.8672924418885,
-   "lat": 46.4273277095038
-  },
-  {
-   "id": "605e3e7b-fa4a-4c29-aaf9-8dcd13c42ddd",
-   "name": "Dom krajanov Olge Meglič",
-   "type": "charging_station",
-   "town": "Ptuj",
-   "km": 46,
-   "m": 110,
-   "lon": 15.8602201067474,
-   "lat": 46.4242824416897
-  },
-  {
-   "id": "3cca32df-3e4e-42af-812a-6291c97be3f4",
-   "name": "Sveti Jurij ob Ščavnici",
-   "type": "charging_station",
-   "town": "Duplek",
-   "km": 56,
-   "m": 865,
-   "lon": 15.796804,
-   "lat": 46.489065
-  },
-  {
-   "id": "43bc4410-d8ae-4a4c-9cab-edcc9e68099e",
-   "name": "Razkrižje",
-   "type": "charging_station",
-   "town": "Duplek",
-   "km": 60,
-   "m": 121,
-   "lon": 15.749888,
-   "lat": 46.500246
   },
   {
    "id": "3d84976b-cfb1-4547-a58d-ab6c1a33fa67",
@@ -3854,47 +3762,21 @@
    "m": 237,
    "lon": 15.6192816,
    "lat": 46.5655034
-  },
-  {
-   "id": "75ddbf53-6b2f-43d9-a1c0-4d53d8b2c578",
-   "name": "Gostilna Vernik",
-   "type": "charging_station",
-   "town": "Ruše",
-   "km": 84,
-   "m": 402,
-   "lon": 15.5359296,
-   "lat": 46.5486556
-  },
-  {
-   "id": "22853428-d15e-47dc-b8e0-a71fb59a7925",
-   "name": "BIKE service station FREE CHARGER Čevljarski muzej",
-   "type": "charging_station",
-   "town": "Ruše",
-   "km": 86,
-   "m": 61,
-   "lon": 15.5093507284758,
-   "lat": 46.5438641455791
   }
  ],
  "water_by_town": {
   "Središče ob Dravi": 1,
   "Ormož": 0,
-  "Zavrč": 0,
   "Gorišnica": 0,
-  "Cirkulane": 0,
   "Markovci": 1,
   "Ptuj": 4,
-  "Hajdina": 0,
-  "Starše": 0,
   "Duplek": 2,
-  "Miklavž na Dravskem polju": 0,
   "Maribor": 3,
   "Ruše": 0,
   "Selnica ob Dravi": 2,
   "Lovrenc na Pohorju": 2,
   "Podvelka": 0,
   "Radlje ob Dravi": 3,
-  "Muta": 0,
   "Vuzenica": 0,
   "Dravograd": 3
  }

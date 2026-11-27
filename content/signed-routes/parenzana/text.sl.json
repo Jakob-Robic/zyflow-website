@@ -1,0 +1,52 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. Start named Milje (Muggia) because the data's start, Farnei, is taken to be part of Muggia: please check. Place lines written from data only: a716ec0a, 24764372, 7619a62b.",
+  "title": "Parenzana: od Milj do Poreča",
+  "lede": "118 km po stari železniški progi, od italijanske meje ob slovenski obali in čez Istro do Poreča.",
+  "intro": "Parenzana sledi ozkotirni železnici, ki je med letoma 1902 in 1935 vozila med Trstom in Porečem. Ta stran se začne na italijanski meji pri Miljah, pelje ob slovenski obali skozi Koper, Izolo in Portorož ter čez hrvaško Istro do Poreča, 118 km dlje. Proga je bila speljana položno, a skupaj se nabere približno 770 metrov vzpona: od morja na obali do 309 m pri Grožnjanu na 62. kilometru. Podatki o krajih zajemajo le slovenski del. V Italiji in na Hrvaškem še vedno vidiš nastanitve, vodo, servis in znamenitosti, le brez krajev.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Tri slovenske občine si delijo 36 km poti. Koper ima prvih 15 km, mesto je okoli 11. kilometra. Sledi Izola z 8 km okoli 21. kilometra, nato Piran s 13 km okoli 33. kilometra, mimo Strunjana, Portoroža in solin. Od tam naprej je pot vse do Poreča na Hrvaškem."
+  },
+  "stays": {
+    "title": "Kje prespati ob Parenzani",
+    "body": "Ob poti je 20 nastanitev. Turistična kmetija Mlin pri Kopru je 56 metrov od poti na 9. kilometru. V Strunjanu, na 27. kilometru, sta kamp v krajinskem parku in Hotel Oleander nad solinami. V Portorožu, na 28. in 29. kilometru, izbiraš med Hotelom Palace s petimi zvezdicami in apartmaji Ananina."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Ob poti je 33 krajev, kjer lahko ješ. Gostišče Trattoria Turk na 9. kilometru odpre opoldne, ob četrtkih je zaprto. V Kopru je Snack Bar 1964 na 17. kilometru 53 metrov od poti in vsak dan odprt do polnoči. V Izoli so okoli 21. kilometra trije predlogi, od pice iz krušne peči do rib. V Portorožu se na 28. kilometru ustaviš v kavarni Cacao na kavo, sladoled ali torto."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Do 150 metrov od poti je 24 javnih točk s pitno vodo: 8 v Kopru, 4 v Izoli, 6 v Piranu in še 6 zunaj Slovenije. Javna servisna stojala so tik ob poti na 5. in 6. kilometru v Kopru, na 30. v Piranu in na 34. pri Sečoveljskih solinah, naprej pa še na 60., 97., 116. in 118. kilometru. Kolesarske trgovine najlaže najdeš v Kopru in Izoli; Bike Art v Piranu je 36 metrov od poti na 29. kilometru, Bike & gift shop Parenzana pa stoji ob poti na 96. kilometru. Več polnilnic na seznamu je za avtomobile. Za e-kolo uporabi kolesarnico s polnjenjem pri Sečoveljskih solinah na 34. kilometru ali bokse Kaluu v Izoli na 21. kilometru in pri letališču Portorož na 36. kilometru."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Šest postankov, po vrsti, kot prideš do njih. V Kopru, približno kilometer od poti na 16. kilometru, si na starem glavnem trgu stojita nasproti Pretorska palača in Loža, doprsni kip pa spominja na Petra Pavla Vergerija, ki se je rodil v mestu. Ostanki rimskega pristanišča Haliaetum so pri Izoli na 23. kilometru. Muzej solinarstva v Sečoveljskih solinah je 750 metrov od poti na 40. kilometru. Globoko v Istri je jama Baredine 450 metrov od poti na 110. kilometru."
+  },
+  "from": "Milje",
+  "to": "Poreč",
+  "from_gen": "Milj",
+  "to_gen": "Poreča",
+  "places": {
+    "_note": "One line per place, Slovenian version of the lines in text.en.json.",
+    "ba665274": "Igralnica in hotel v Škofijah, blizu italijanske meje, z restavracijo, ki kuha tedenski meni.",
+    "f36a6277": "Turistična kmetija med vinogradi pri Kopru, odprta vsak dan razen torka.",
+    "c469694a": "Kamp v Strunjanskem zalivu, v krajinskem parku Strunjan, s prostorom za šotore na hribu in restavracijo.",
+    "0af21448": "Majhen hotel s tremi zvezdicami ob Strunjanskih solinah, s 26 sobami z balkoni in teraso nad zalivom.",
+    "0f558bd8": "Hotel s petimi zvezdicami v stavbi iz leta 1910 v Portorožu, z velnesom in bazeni z morsko vodo.",
+    "d63389c9": "Apartmaji za dva do osem gostov v Portorožu, s kuhinjo in klimatsko napravo.",
+    "a716ec0a": "Gostišče v koprskem zaledju, odprto od poldneva; ob četrtkih zaprto.",
+    "22706188": "Rock'n'roll lokal v Žusterni v Kopru, že več kot 50 let, s hrano od prigrizkov do polnih krožnikov in istrskimi vini.",
+    "c032bb92": "Restavracija in picerija v Izoli s pico iz krušne peči, testeninami, ribami in mesom. Ob koncih tedna rezerviraj.",
+    "24764372": "Kavarna v Izoli.",
+    "7619a62b": "Picerija v Izoli.",
+    "fcb516a6": "Kavarna za kavo, sladoled, torte in koktajle.",
+    "c2aa5fcf": "Peter Pavel Vergerij, cerkveni mož iz 16. stoletja, se je rodil v Kopru. Njegov doprsni kip stoji na Vergerijevem trgu.",
+    "7f00e46d": "Beneška gotska palača na koprskem glavnem trgu, dolgo sedež mestne oblasti.",
+    "da588a5d": "Beneška gotska loža iz 15. stoletja na koprskem glavnem trgu, nasproti Pretorske palače.",
+    "c11b70eb": "Rimsko pristanišče Haliaetum pri Izoli. Ob zelo nizki oseki se še vidijo deli pomola.",
+    "038142b5": "Muzej solinarstva v Sečoveljskih solinah, ob meji s Hrvaško.",
+    "517d4642": "Kraška turistična jama v hrvaški Istri, odprta za obiskovalce od leta 1995."
+  }
+}

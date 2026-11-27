@@ -3328,51 +3328,65 @@
    "area_code": "bretice",
    "region": "Posavska",
    "km_inside": 17,
-   "at_km": 8
+   "at_km": 0
   },
   {
    "name": "Krško",
    "area_code": "krcko",
    "region": "Posavska",
    "km_inside": 16,
-   "at_km": 25
+   "at_km": 17
   },
   {
    "name": "Sevnica",
    "area_code": "sevnica",
    "region": "Posavska",
    "km_inside": 23,
-   "at_km": 44
+   "at_km": 33
   },
   {
    "name": "Radeče",
    "area_code": "radece",
    "region": "Posavska",
    "km_inside": 11,
-   "at_km": 61
+   "at_km": 56
+  },
+  {
+   "name": "Zagorje ob Savi",
+   "area_code": "zagorje_ob_savi",
+   "region": "Zasavska",
+   "km_inside": 9,
+   "at_km": 66
+  },
+  {
+   "name": "Litija",
+   "area_code": "litija",
+   "region": "Zasavska",
+   "km_inside": 31,
+   "at_km": 69
   },
   {
    "name": "Šmartno pri Litiji",
    "area_code": "rmartno_pri_litiji",
    "region": "Osrednjeslovenska",
    "km_inside": 6,
-   "at_km": 89
+   "at_km": 87
   },
   {
    "name": "Dol pri Ljubljani",
    "area_code": "dol_pri_ljubljani",
    "region": "Osrednjeslovenska",
    "km_inside": 3,
-   "at_km": 113
+   "at_km": 111
   }
  ],
  "counts": {
-  "towns": 6,
+  "towns": 8,
   "stays": 6,
   "food": 8,
   "water": 19,
   "repair": 7,
-  "chargers": 4
+  "chargers": 2
  },
  "stays": [
   {
@@ -3612,26 +3626,6 @@
    "lat": 45.9404651
   },
   {
-   "id": "47565fb5-8958-4b93-9a97-ac6b9e049767",
-   "name": "Tri lučke charging station",
-   "type": "charging_station",
-   "town": "Krško",
-   "km": 26,
-   "m": 345,
-   "lon": 15.4909488363749,
-   "lat": 45.9702720640962
-  },
-  {
-   "id": "bb053d4e-3112-4947-b36a-c07aa9fd04b9",
-   "name": "HE Arto-Blanca",
-   "type": "charging_station",
-   "town": "Sevnica",
-   "km": 36,
-   "m": 297,
-   "lon": 15.3812825,
-   "lat": 45.9895006
-  },
-  {
    "id": "510e3582-d15f-4642-aea7-dcdc6ecb08e7",
    "name": "Charging Station",
    "type": "charging_station",
@@ -3687,6 +3681,8 @@
   "Krško": 2,
   "Sevnica": 7,
   "Radeče": 3,
+  "Zagorje ob Savi": 0,
+  "Litija": 4,
   "Šmartno pri Litiji": 0,
   "Dol pri Ljubljani": 0
  }

@@ -35,7 +35,7 @@ const TEXT = {
     crumbHref: "./tours.html",
     seoTitle: (r) => `${r.code ? `${r.code} ` : ""}cycle route: ${r.from} to ${r.to}, ${r.km} km | Zyflow`,
     seoDescription: (r) =>
-      `${r.code || r.official_name}, ${r.from} to ${r.to} by bike: ${r.km} km, about ${metres(r.climb_m)} of climbing, with places to stay and eat, water, repair and charging along the way.`,
+      `${r.short} by bike, ${r.from} to ${r.to}: ${r.km} km, about ${metres(r.climb_m)} of climbing. Where to stay, eat, refill water and fix your bike on the way.`,
     title: (r) => `${r.code ? `${r.code} ` : ""}<br />${r.from} to ${r.to}`,
     lede: (r) => `${r.km} km from ${r.from} to ${r.to}, with about ${metres(r.climb_m)} of climbing.`,
     intro: (r) =>
@@ -122,7 +122,7 @@ const TEXT = {
     crumbHref: "./sl/tours.html",
     seoTitle: (r) => `${r.code ? `${r.code} ` : ""}kolesarska pot ${slSpan(r)}, ${r.km} km | Zyflow`,
     seoDescription: (r) =>
-      `${r.code || r.official_name}, ${slSpan(r)} s kolesom: ${r.km} km, približno ${metres(r.climb_m, "sl")} vzpona, z nastanitvami, kje jesti, pitno vodo, servisom in polnilnicami ob poti.`,
+      `${r.short} s kolesom, ${slSpan(r)}: ${r.km} km, približno ${metres(r.climb_m, "sl")} vzpona. Kje prespati, jesti, napolniti bidon in popraviti kolo.`,
     title: (r) => `${r.code ? `${r.code} ` : ""}<br />${cap(slSpan(r))}`,
     lede: (r) => `${r.km} km ${slSpan(r)}, s približno ${metres(r.climb_m, "sl")} vzpona.`,
     intro: (r) =>
@@ -215,6 +215,7 @@ function localRoute(route, lang) {
     from: written.from || route.from,
     to: written.to || route.to,
     from_gen: written.from_gen,
+    short: written.name || route.code || route.official_name,
     to_gen: written.to_gen,
     level: label(route.level),
     country: lang === "sl" ? "Slovenija" : route.country,
@@ -244,7 +245,7 @@ function loadRoutes(dir = ROUTES_DIR) {
       // data.json holds the ends as found on the mapped line (village names); a
       // written "from" / "to" in the English text gives the names a rider knows.
       const names = route.text.en || {};
-      return { ...route, from: names.from || route.from, to: names.to || route.to };
+      return { ...route, from: names.from || route.from, to: names.to || route.to, short: names.name || route.code || route.official_name };
     })
     .sort((a, b) => a.slug.localeCompare(b.slug));
 }
@@ -287,7 +288,10 @@ function signedRoutePages() {
         dateUpdated: route.checked,
         langSwitch,
         alternates,
-        seo: { title: TEXT[lang].seoTitle(localRoute(route, lang)), description: TEXT[lang].seoDescription(localRoute(route, lang)) },
+        seo: {
+          title: (route.text[lang] || {}).seoTitle || TEXT[lang].seoTitle(localRoute(route, lang)),
+          description: (route.text[lang] || {}).seoDescription || TEXT[lang].seoDescription(localRoute(route, lang)),
+        },
       });
     }
   }

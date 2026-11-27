@@ -3172,34 +3172,34 @@
    "area_code": "kranjska_gora",
    "region": "Gorenjska",
    "km_inside": 26,
-   "at_km": 27
+   "at_km": 15
   },
   {
    "name": "Gorje",
    "area_code": "gorje",
    "region": "Gorenjska",
    "km_inside": 14,
-   "at_km": 48
+   "at_km": 41
   },
   {
    "name": "Bled",
    "area_code": "bled",
    "region": "Gorenjska",
-   "km_inside": 12,
-   "at_km": 61
+   "km_inside": 11,
+   "at_km": 55
   },
   {
    "name": "Radovljica",
    "area_code": "radovljica",
    "region": "Gorenjska",
    "km_inside": 23,
-   "at_km": 77
+   "at_km": 65
   },
   {
    "name": "Naklo",
    "area_code": "naklo",
    "region": "Gorenjska",
-   "km_inside": 6,
+   "km_inside": 1,
    "at_km": 82
   },
   {
@@ -3207,37 +3207,37 @@
    "area_code": "kranj",
    "region": "Gorenjska",
    "km_inside": 18,
-   "at_km": 96
+   "at_km": 89
   },
   {
    "name": "Škofja Loka",
    "area_code": "mkofja_loka",
    "region": "Gorenjska",
    "km_inside": 10,
-   "at_km": 113
+   "at_km": 107
   },
   {
    "name": "Medvode",
    "area_code": "medvode",
    "region": "Osrednjeslovenska",
-   "km_inside": 12,
-   "at_km": 121
+   "km_inside": 6,
+   "at_km": 117
   },
   {
    "name": "Ljubljana",
    "area_code": "ljubljana",
    "region": "Osrednjeslovenska",
    "km_inside": 14,
-   "at_km": 130
+   "at_km": 123
   }
  ],
  "counts": {
   "towns": 9,
-  "stays": 133,
-  "food": 145,
+  "stays": 132,
+  "food": 144,
   "water": 51,
   "repair": 32,
-  "chargers": 18
+  "chargers": 4
  },
  "stays": [
   {
@@ -3273,18 +3273,18 @@
    "hours": null
   },
   {
-   "id": "464d36e8-14f2-4dd7-9c53-40b7ceb873c6",
-   "name": "Turistična kmetija Mulej",
+   "id": "adfcbcec-c35b-4008-93fb-2217761c3f8a",
+   "name": "Penzion Kaps",
    "kind": "Guesthouse",
    "pin": "accommodation",
-   "lon": 14.1047787,
-   "lat": 46.3525276,
+   "lon": 14.1095814,
+   "lat": 46.3646238,
    "town": "Bled",
-   "km": 61,
-   "m": 88,
+   "km": 59,
+   "m": 189,
    "site": {
-    "url": "https://mulej-bled.com/",
-    "label": "mulej-bled.com"
+    "url": "http://www.penzion-kaps.si",
+    "label": "penzion-kaps.si"
    },
    "hours": null
   },
@@ -3355,22 +3355,6 @@
    "hours": "Th–Tu 11:30–22:00; We off"
   },
   {
-   "id": "98bd1b97-545a-40cf-974f-16db52787490",
-   "name": "Na Pastaj",
-   "kind": "Café",
-   "pin": "cafe",
-   "lon": 13.8289141,
-   "lat": 46.4817187,
-   "town": "Kranjska Gora",
-   "km": 25,
-   "m": 21,
-   "site": {
-    "url": "https://plu.serv.si/cenik/a336f3a6-1896-4a5d-b3f9-a6375cf6f8b9",
-    "label": "plu.serv.si"
-   },
-   "hours": null
-  },
-  {
    "id": "ed83bcee-e603-41a5-8599-435dd8a05922",
    "name": "Gostilna Pri planincu",
    "kind": "Restaurant",
@@ -3433,28 +3417,44 @@
     "label": "lepetit.si"
    },
    "hours": "07:30–24:00"
+  },
+  {
+   "id": "7fea44f7-a052-41d0-bb97-19e5c48e57bc",
+   "name": "El Patrón",
+   "kind": "Restaurant",
+   "pin": "restaurant",
+   "lon": 14.5082282,
+   "lat": 46.0463498,
+   "town": "Ljubljana",
+   "km": 137,
+   "m": 122,
+   "site": {
+    "url": "https://www.elpatron.si",
+    "label": "elpatron.si"
+   },
+   "hours": "Mo–We 11:00–20:00; Th–Sa 11:00–20:30; Su 11:00–15:00"
   }
  ],
  "sights": [
   {
-   "id": "1f53066b-2920-4424-b630-46f9ff9892ad",
-   "name": "Josip Vandot",
-   "local_name": "Josip Vandot",
+   "id": "ef29ee9b-b895-412c-9780-b77f70797aba",
+   "name": "Weissenfels Castle",
+   "local_name": "Schloß Weißenfels",
    "kind": "Historic site",
    "pin": "historic",
-   "lon": 13.783754,
-   "lat": 46.4832189,
-   "town": "Kranjska Gora",
-   "km": 21,
-   "m": 120,
-   "about": "Slovenian writer (1884-1944)",
-   "wiki": "https://en.wikipedia.org/wiki/Josip_Vandot",
+   "lon": 13.6450048,
+   "lat": 46.5019655,
+   "town": null,
+   "km": 10,
+   "m": 940,
+   "about": "castle in Friuli Venezia Giulia",
+   "wiki": "https://en.wikipedia.org/wiki/Weissenfels_Castle",
    "image": {
-    "src": "./assets/images/signed-routes/jakobova-pot-gorenjska/sight-1f53066b.jpg",
-    "author": "Unknown authorUnknown author",
+    "src": "./assets/images/signed-routes/jakobova-pot-gorenjska/sight-ef29ee9b.jpg",
+    "author": "Johann Weikhard von Valvasor",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Josip_Vandot.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Valvasor_-_Grad_Bela_pe%C4%8D.jpg"
    }
   },
   {
@@ -3645,56 +3645,6 @@
    "lat": 46.4841667
   },
   {
-   "id": "ab875986-ff75-40ae-a906-73e8ae99acc7",
-   "name": "Elektro Ljubljana Charging Station",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 21,
-   "m": 995,
-   "lon": 13.7813249,
-   "lat": 46.4755177
-  },
-  {
-   "id": "059c3163-e46f-45b0-ae7c-afd0951bf1f2",
-   "name": "Elektro Gorenjska Charging Station",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 22,
-   "m": 129,
-   "lon": 13.7851433,
-   "lat": 46.4857065
-  },
-  {
-   "id": "52541a41-6b4e-4656-b02b-d9b679eac89a",
-   "name": "Gremo na elektriko Charging Station",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 22,
-   "m": 181,
-   "lon": 13.7872073,
-   "lat": 46.4871559
-  },
-  {
-   "id": "94fe4f95-e0d0-49f5-90d5-0bd3e8369c2e",
-   "name": "Gremo na elektriko Charging Station",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 22,
-   "m": 204,
-   "lon": 13.7865137,
-   "lat": 46.4871881
-  },
-  {
-   "id": "c0aa7483-2f67-4efb-9c17-73ae6dfa7ffa",
-   "name": "justCharge Charging Station",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 22,
-   "m": 211,
-   "lon": 13.786493,
-   "lat": 46.4872538
-  },
-  {
    "id": "8880a581-ed8a-4e98-a0bb-970c6a0d6a60",
    "name": "Bike repair station",
    "type": "bicycle_repair",
@@ -3725,16 +3675,6 @@
    "lat": 46.4655668
   },
   {
-   "id": "c6219767-00a5-4381-9a5a-baf32b1376de",
-   "name": "Parking place Na Prodih",
-   "type": "charging_station",
-   "town": "Kranjska Gora",
-   "km": 34,
-   "m": 16,
-   "lon": 13.935249,
-   "lat": 46.465491
-  },
-  {
    "id": "d632d941-d049-428d-975d-c5c5e33d6949",
    "name": "Bike repair station",
    "type": "bicycle_repair",
@@ -3743,26 +3683,6 @@
    "m": 565,
    "lon": 14.1130713,
    "lat": 46.3727533
-  },
-  {
-   "id": "d2cffaf3-fed0-41b0-b500-1c0840ed785a",
-   "name": "Brezje - Marija Pomagaj",
-   "type": "charging_station",
-   "town": "Radovljica",
-   "km": 75,
-   "m": 46,
-   "lon": 14.232684,
-   "lat": 46.3291436
-  },
-  {
-   "id": "8c96ff69-3a91-4b6b-855f-41e09258ed54",
-   "name": "Kranj Scooter And Bike Parking",
-   "type": "charging_station",
-   "town": "Kranj",
-   "km": 99,
-   "m": 878,
-   "lon": 14.3509593817838,
-   "lat": 46.251317131735
   },
   {
    "id": "82b8e4e5-99f2-42a5-ab6d-935363916aec",
@@ -3803,46 +3723,6 @@
    "m": 5,
    "lon": 14.3045517,
    "lat": 46.168685
-  },
-  {
-   "id": "1a8f32e3-e838-4bb0-b3f1-dbd3ec3f1568",
-   "name": "Sport park Medvode",
-   "type": "charging_station",
-   "town": "Medvode",
-   "km": 120,
-   "m": 946,
-   "lon": 14.4064948747373,
-   "lat": 46.1465855002703
-  },
-  {
-   "id": "40d9ca93-7a86-4d58-bd35-a0482b87973a",
-   "name": "Medvode Railway Station",
-   "type": "charging_station",
-   "town": "Medvode",
-   "km": 121,
-   "m": 394,
-   "lon": 14.4124434523429,
-   "lat": 46.1382064289229
-  },
-  {
-   "id": "44e970a0-0b9c-441f-b0cb-5d1f2be8a3cc",
-   "name": "RC Gramoznica",
-   "type": "charging_station",
-   "town": "Ljubljana",
-   "km": 126,
-   "m": 158,
-   "lon": 14.43715,
-   "lat": 46.11012
-  },
-  {
-   "id": "c335fbdf-aaec-43d8-b8f0-8c70aa70f1e7",
-   "name": "Secure bike boxes Kaluu - Stanežiče Ljubljana",
-   "type": "charging_station",
-   "town": "Ljubljana",
-   "km": 127,
-   "m": 203,
-   "lon": 14.4487548391218,
-   "lat": 46.1059488033316
   },
   {
    "id": "2cb1e2ec-c7ec-403a-b093-c9637c70693e",
@@ -4005,16 +3885,6 @@
    "lat": 46.0474398
   },
   {
-   "id": "f00a02f6-1e96-4251-9818-586ff978bbf0",
-   "name": "Kolesarnica Aškerčeva",
-   "type": "charging_station",
-   "town": "Ljubljana",
-   "km": 135,
-   "m": 703,
-   "lon": 14.4968938,
-   "lat": 46.0471837
-  },
-  {
    "id": "71c416af-b1cb-4652-a1e4-1e3f736d31b8",
    "name": "TCC Lab",
    "type": "bicycle_shop",
@@ -4023,16 +3893,6 @@
    "m": 802,
    "lon": 14.5138533,
    "lat": 46.0562301
-  },
-  {
-   "id": "c4f5768c-c9a9-475d-a947-b485dfe47d18",
-   "name": "Center Rog",
-   "type": "charging_station",
-   "town": "Ljubljana",
-   "km": 136,
-   "m": 666,
-   "lon": 14.5153415065485,
-   "lat": 46.0515658605617
   },
   {
    "id": "780c511c-ef50-434e-b4fa-f742dc11fa33",

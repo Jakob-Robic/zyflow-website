@@ -1,0 +1,52 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. End named Dravograd (data end: Tribej). Place lines written from data only: 8ef773e5, f15b3b81.",
+  "title": "Dravska kolesarska pot: od Središča ob Dravi do Dravograda",
+  "lede": "147 km po dolini Drave navzgor, od hrvaške meje mimo Ptuja in Maribora do Dravograda.",
+  "intro": "Dravska kolesarska pot sledi reki čez Slovenijo, med Hrvaško in Avstrijo. Ta stran teče proti toku: od Središča ob Dravi skozi Ormož, Ptuj in Maribor do Dravograda. Prva polovica je odprta, ravna pokrajina ob reki. Za Mariborom se dolina zoži med Pohorjem in Kozjakom, pot pa doseže najvišjo točko, 564 m, v Lovrencu na Pohorju na 105. kilometru. Skupaj se povzpneš približno 910 metrov; če pelješ v drugo smer, s tokom, jih je približno 710.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Pelješ skozi 20 občin. Ormož je na 17. kilometru, Ptuj, najstarejše slovensko mesto, na 47. Sledi Maribor na 72. kilometru z 29 km poti, več kot katerikoli drug kraj. Od Ruš naprej pot sledi Dravi na Koroško, skozi Podvelko, Radlje ob Dravi in Vuzenico, in se konča s 14 km v Dravogradu."
+  },
+  "stays": {
+    "title": "Kje prespati ob Dravi",
+    "body": "Ob poti je 23 nastanitev. Večina predlogov je na Ptuju, okoli 45. kilometra: sobe v hiši iz leta 1618 s kavarno, sobe ob župnijski cerkvi in penzion nekaj korakov od reke. V Mariboru je na 74. kilometru S Hotel. Na koncu poti je v Dravogradu, na 147. kilometru, Ta Fabrika, picerija s sobami 26 metrov od poti."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Ob poti je 57 krajev, kjer lahko ješ. Krapek v Ormožu, na 15. kilometru, peče pice in pripravlja jedi z žara. Gostilna Ribič na Ptuju, na 45. kilometru, je 12 metrov od poti. V Mariboru okoli 73. kilometra izbiraš med La Pizzerio, Fudom v starem mestnem jedru in restavracijo Interspar. Drava center na 79. kilometru je prostor ob reki z barom in plažo."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Do 150 metrov od poti je 21 javnih točk s pitno vodo: 4 na Ptuju; po 3 v Mariboru, Radljah ob Dravi in Dravogradu; po 2 v Dupleku, Selnici ob Dravi in Lovrencu na Pohorju; ter po ena v Središču ob Dravi in Markovcih. Med Središčem ob Dravi in Markovci jih ni, zato bidon napolni na začetku. Za servis ima Ptuj okoli 45. kilometra tri kolesarske trgovine in dve javni stojali, Maribor okoli 73. kilometra šest trgovin in stojalo. Zadnja servisna točka na seznamu je kolesarska servisna postaja pri Čevljarskem muzeju v Rušah, na 86. kilometru. Voziš e-kolo? Polniš lahko pri Gostilni Prosnik v Ormožu (15. kilometer), na Ptuju in v Mariboru ter v Rušah pri Gostilni Vernik (84. kilometer) in pri Čevljarskem muzeju (86. kilometer). Za Rušami zadnjih 61 km ob poti ni polnilnice."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Grad Ormož je 114 metrov od poti na 16. kilometru. Na Ptuju, na 45. kilometru, mesto ohranja spomin na Viktorina, škofa rimske Petovione. Maribor ima tri, okoli 73. kilometra: grad, staro sinagogo in Staro trto na Lentu, 19 metrov od poti. Blizu konca so na 140. kilometru ruševine gradu Pukštajn."
+  },
+  "from": "Središče ob Dravi",
+  "to": "Dravograd",
+  "from_gen": "Središča ob Dravi",
+  "to_gen": "Dravograda",
+  "places": {
+    "_note": "One line per place, Slovenian version of the lines in text.en.json.",
+    "1e241e9d": "Kavarna in sobe v obnovljeni hiši iz leta 1618 na Vrazovem trgu na Ptuju, s kulturnimi dogodki skozi vse leto.",
+    "ffb19e2f": "Štiri sobe v nekdanji proštiji ob župnijski cerkvi v središču Ptuja.",
+    "b0e60f59": "Dvanajst sob in apartmajev v obnovljeni stari hiši v ptujskem starem mestnem jedru, nekaj korakov od Drave.",
+    "71bb6380": "Sobe z zajtrkom in pogledom na Ptujski grad, približno kilometer od središča mesta.",
+    "68e4f1d7": "Hotel v središču Maribora s samopostrežnim bifejem na dvorišču.",
+    "638dfa31": "Picerija in restavracija v Dravogradu, ki ima tudi sobe.",
+    "f36dcde7": "Picerija in žar v Ormožu, s pico iz lastnega testa, čevapčiči, burgerji in rebrci.",
+    "8ef773e5": "Restavracija na Ptuju.",
+    "f15b3b81": "Restavracija v Mariboru, odprta od ponedeljka do sobote od 9.00 do 20.00.",
+    "05d9e39f": "Picerija v središču Maribora, s pico za na mizo ali s seboj in tedenskim menijem.",
+    "90364bc6": "Restavracija in kavarna v mariborskem starem mestnem jedru, s kuhinjo sveta iz lokalnih sestavin.",
+    "39c28f84": "Družinski rekreacijski center ob Dravi tik pred Mariborom, z barom, plažo in izposojo čolnov.",
+    "231695f4": "Grad Ormož na terasi nad Dravo.",
+    "46f54446": "Viktorin je bil škof Petovione, rimskega Ptuja, in zgodnjekrščanski pisec. Umrl je mučeniške smrti okoli leta 304.",
+    "419dde37": "Mariborski mestni grad iz 15. stoletja, v katerem je pokrajinski muzej.",
+    "feccd4d3": "Srednjeveška mariborska sinagoga, ena najstarejših ohranjenih v Evropi, danes kulturni center.",
+    "078fa7b7": "Stara trta na Lentu, stara več kot 400 let, znana kot najstarejša trta na svetu, ki še rodi.",
+    "ca0b29bc": "Ruševine srednjeveškega gradu nad Dravo."
+  }
+}

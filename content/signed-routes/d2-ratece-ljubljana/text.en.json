@@ -1,0 +1,50 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 4c20b872 (Instagram shows only the name and 'poke bowls, brunch, matcha', no address).",
+  "title": "D2: Rateče to Ljubljana",
+  "lede": "96 km along the Sava from Rateče to Ljubljana, mostly downhill, with about 160 m of climbing.",
+  "intro": "D2 is the national cycle route along the Sava, from Rateče near the Italian border down to Ljubljana and on towards Brežice. This page covers the upper half, the 96 km mapped from Rateče to Ljubljana. You start at 850 m, reach the highest point of 886 m at kilometre 1 and then lose height nearly all the way, finishing at 312 m. The climbing adds up to only about 160 m. Want to keep going? The lower half, 114 km between Brežice and Ljubljana, has its own page.",
+  "towns": {
+    "title": "Towns along the route",
+    "body": "You ride through nine municipalities. Kranjska Gora comes first and has the longest stretch, through the upper Sava valley. Jesenice follows around kilometre 32, then Žirovnica and Radovljica around kilometres 40 and 48. Naklo, Kranj and Šenčur come between kilometres 61 and 74, and Medvode and Ljubljana take you to the end."
+  },
+  "stays": {
+    "title": "Where to stay along D2",
+    "body": "76 places to stay lie near the route. In Kranjska Gora, the Ramada Resort is 63 metres from it at kilometre 7, and Lukn'a hostel in Mojstrana is 18 metres from it at kilometre 20. Trivrh Outdoor Hotel in Žirovnica is at kilometre 38. Closer to the city, Bolero in Naklo at kilometre 63 and Hotel Baron in Medvode at kilometre 79 are quieter stops, and City Hotel is in central Ljubljana at the end."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "84 places to eat lie near the route. Okrepčevalnica Lačni Kekec in Kranjska Gora, at kilometre 7, is closed on Wednesdays. Restavracija MANU in Žirovnica is at kilometre 38. Marinšek in Naklo is 35 metres from the route at kilometre 63 and open every day from 11:00 to 22:00. Gostilna Buf in Kranj, at kilometre 68, is open every day from 11:00 to 21:00. In Ljubljana, ride up to Kavarna Nebotičnik for the view from the 12th floor."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You pass 22 public water points. Eight are in Kranjska Gora at the start; after that you find one or two per town until Ljubljana, which has four. Public repair stands are at kilometres 7, 10 and 19 in Kranjska Gora, in Kranj at kilometre 67 and in Šenčur at kilometre 73. Bike shops are in Kranjska Gora at kilometres 6 and 7, in Naklo at kilometre 64 and in Kranj at kilometre 68, and Ljubljana has many more from kilometre 90 on. Riding an e-bike? You find chargers in Kranjska Gora at kilometres 7 and 19, at Restavracija MANU at kilometre 38, at Brezje at kilometre 51, in Kranj at kilometre 67 and in Šenčur at kilometre 74."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Six stops, in the order you reach them. The site marking the writer Josip Vandot is in Kranjska Gora at kilometre 7. The Slovenian Alpine Museum in Mojstrana is 539 metres off the route at kilometre 20. In Žirovnica, the memorial apiary of Anton Janša is 93 metres away at kilometre 40. Podvin Castle comes at kilometre 48 and Kieselstein Castle in Kranj at kilometre 68. Ljubljana Castle looks down on the end of the ride."
+  },
+  "from": "Rateče",
+  "to": "Ljubljana",
+  "places": {
+    "_note": "One or two sentences per place, keyed by the start of its id, written from the place's own website. A place without an entry shows its type and town.",
+    "fbb77319": "A four-star resort hotel at the foot of the ski slope, about 100 metres from the centre of Kranjska Gora, with a water park and a wellness centre.",
+    "68b4fc47": "A small hostel in Mojstrana with private rooms, shared bunks and a shared kitchen. You can store your bike here, and mountain bikes are for rent.",
+    "9c2aa579": "An outdoor hotel in Žirovnica, less than 10 km from Bled and Radovljica, with a Finnish sauna, guided rides and e-bikes for rent.",
+    "2f5bb189": "Rooms above a family restaurant on the main road through Naklo, with breakfast served downstairs every morning.",
+    "f2e2e5a6": "A small hotel in Smlednik with 11 rooms and 2 apartments, each with a balcony or terrace, plus a restaurant and bike rental.",
+    "ed8b5cae": "A hotel in central Ljubljana, a few steps from the main sights, with a secure underground garage and a green terrace.",
+    "13a81d73": "A snack bar in Kranjska Gora, open from 11:30 to 22:00 and closed on Wednesdays.",
+    "91ae4ee4": "A restaurant with a terrace in Moste, Žirovnica, cooking à la carte and daily lunch menus with a zero waste approach.",
+    "01934a5b": "The pizzeria of Hotel Marinšek in Naklo, open every day from 11:00 to 22:00.",
+    "ef5c2796": "An inn and pizzeria in Kranj known for pizza from a bread oven, with home cooking, a large garden and a playground.",
+    "13180de1": "The café on the 12th floor of the Nebotičnik in central Ljubljana, with a terrace and a view all round the city.",
+    "4c20b872": "A café in Ljubljana for poke bowls, brunch and matcha.",
+    "1f53066b": "A site in Kranjska Gora marking Josip Vandot (1884 to 1944), the writer born here who created the Kekec stories.",
+    "a3ad135b": "Slovenia's museum of mountaineering, in Mojstrana below Triglav.",
+    "54b7753e": "The memorial apiary of Anton Janša (1734 to 1773), the beekeeper from Breznica whose birthday is now World Bee Day.",
+    "a77845cd": "A small castle near Radovljica, 258 metres from the route.",
+    "55bf323e": "A Renaissance castle at the edge of Kranj's old town.",
+    "3789a578": "The castle on the hill above Ljubljana's old town. You can walk up or take the funicular."
+  }
+}

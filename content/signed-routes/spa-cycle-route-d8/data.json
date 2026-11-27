@@ -3279,78 +3279,78 @@
    "name": "Dolenjske Toplice",
    "area_code": "dolenjske_toplice",
    "region": "Jugovzhodna Slovenija",
-   "km_inside": 2,
-   "at_km": 1
+   "km_inside": 3,
+   "at_km": 0
   },
   {
    "name": "Straža",
    "area_code": "straca",
    "region": "Jugovzhodna Slovenija",
    "km_inside": 7,
-   "at_km": 6
+   "at_km": 3
   },
   {
    "name": "Novo mesto",
    "area_code": "novo_mesto",
    "region": "Jugovzhodna Slovenija",
-   "km_inside": 17,
-   "at_km": 17
+   "km_inside": 16,
+   "at_km": 9
   },
   {
    "name": "Šmarješke Toplice",
    "area_code": "smarjepke_toplice",
    "region": "Jugovzhodna Slovenija",
    "km_inside": 4,
-   "at_km": 26
+   "at_km": 25
   },
   {
    "name": "Šentjernej",
    "area_code": "centjernej",
    "region": "Jugovzhodna Slovenija",
-   "km_inside": 13,
-   "at_km": 33
+   "km_inside": 12,
+   "at_km": 29
   },
   {
    "name": "Kostanjevica na Krki",
    "area_code": "kostanjevica_na_krki",
    "region": "Posavska",
    "km_inside": 9,
-   "at_km": 45
+   "at_km": 41
   },
   {
    "name": "Krško",
    "area_code": "krcko",
    "region": "Posavska",
    "km_inside": 5,
-   "at_km": 51
+   "at_km": 49
   },
   {
    "name": "Brežice",
    "area_code": "bretice",
    "region": "Posavska",
-   "km_inside": 41,
-   "at_km": 68
+   "km_inside": 39,
+   "at_km": 54
   },
   {
    "name": "Bistrica ob Sotli",
    "area_code": "bistrica_ob_sotli",
    "region": "Posavska",
    "km_inside": 9,
-   "at_km": 96
+   "at_km": 93
   },
   {
    "name": "Podčetrtek",
    "area_code": "podcetrtek",
    "region": "Savinjska",
    "km_inside": 16,
-   "at_km": 108
+   "at_km": 101
   },
   {
    "name": "Rogaška Slatina",
    "area_code": "rogatka_slatina",
    "region": "Savinjska",
    "km_inside": 10,
-   "at_km": 121
+   "at_km": 117
   }
  ],
  "counts": {
@@ -3601,27 +3601,6 @@
    }
   },
   {
-   "id": "741a92e1-7615-427b-843a-5490ba40a664",
-   "name": "Kostanjevica na Krki",
-   "local_name": "Kostanjeviška jama",
-   "kind": "Attraction",
-   "pin": "attraction",
-   "lon": 15.4343883,
-   "lat": 45.8382025,
-   "town": "Kostanjevica na Krki",
-   "km": 46,
-   "m": 1053,
-   "about": "city in Slovenia",
-   "wiki": "https://en.wikipedia.org/wiki/Kostanjevica_na_Krki",
-   "image": {
-    "src": "./assets/images/signed-routes/spa-cycle-route-d8/sight-741a92e1.jpg",
-    "author": "Žiga",
-    "licence": "Public domain",
-    "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:KostanjevicaNaKrki-1.JPG"
-   }
-  },
-  {
    "id": "ad6ed8a1-0bb0-4dee-bcdf-9dde93078c85",
    "name": "Brežice Castle",
    "local_name": "Grad Brežice",
@@ -3640,6 +3619,27 @@
     "licence": "CC BY-SA 2.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Brezice_(12)_(3981867866).jpg"
+   }
+  },
+  {
+   "id": "38fa45d0-d098-4730-ba32-dac745786da8",
+   "name": "Brežice Water Tower",
+   "local_name": "Vodovodni stolp Brežice",
+   "kind": "Attraction",
+   "pin": "attraction",
+   "lon": 15.5936628,
+   "lat": 45.9038853,
+   "town": "Brežice",
+   "km": 64,
+   "m": 229,
+   "about": "water tower in Brežice, Slovenia",
+   "wiki": "https://en.wikipedia.org/wiki/Brežice_Water_Tower",
+   "image": {
+    "src": "./assets/images/signed-routes/spa-cycle-route-d8/sight-38fa45d0.jpg",
+    "author": "Sl-Ziga",
+    "licence": "Public domain",
+    "licence_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Bre%C5%BEice_-_Vodovodni_stolp.jpg"
    }
   },
   {

@@ -1,0 +1,50 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Start named Muggia because the data's start, Farnei, is taken to be part of Muggia: please check. Place lines written from data only (site did not load or said too little): a716ec0a (Gostišče Trattoria Turk), 24764372 (Caffe bar Oljka), 7619a62b (Casa della Pizza). Sight c2aa5fcf is a person (Pier Paolo Vergerio), not a place.",
+  "title": "Parenzana: Muggia to Poreč",
+  "lede": "118 km on an old railway line, from the Italian border along the Slovenian coast and across Istria to Poreč.",
+  "intro": "The Parenzana follows the narrow-gauge railway that ran between Trieste and Poreč from 1902 to 1935. This page starts at the Italian border by Muggia, runs along the Slovenian coast through Koper, Izola and Portorož, and crosses Croatian Istria to Poreč, 118 km later. Old railway grades are gentle, but it adds up to about 770 metres of climbing: from sea level on the coast up to 309 m near Grožnjan at kilometre 62. Our town information covers only the Slovenian part. In Italy and Croatia you still see places to stay, water, repair and sights, just without the towns.",
+  "towns": {
+    "title": "Towns along the route",
+    "body": "Three Slovenian municipalities share 36 km of the route. Koper has the first 15 km, with the city around kilometre 11. Izola follows with 8 km around kilometre 21, and Piran has 13 km around kilometre 33, past Strunjan, Portorož and the salt pans. After that the route is in Croatia all the way to Poreč."
+  },
+  "stays": {
+    "title": "Where to stay on the Parenzana",
+    "body": "20 places to stay lie near the route. Turistična kmetija Mlin, a tourist farm near Koper, is 56 metres off at kilometre 9. Strunjan, at kilometre 27, has a campsite in the landscape park and Hotel Oleander above the salt pans. In Portorož, at kilometres 28 and 29, you can choose between the five-star Hotel Palace and the Ananina apartments."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "33 places to eat lie near the route. Gostišče Trattoria Turk at kilometre 9 opens at noon and is closed on Thursdays. In Koper, Snack Bar 1964 at kilometre 17 is 53 metres off and open until midnight every day. Izola has three picks around kilometre 21, from wood-fired pizza to fish. In Portorož, Cacao at kilometre 28 is the stop for coffee, ice cream and cake."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You pass 24 public water points within 150 metres of the route: 8 in Koper, 4 in Izola, 6 in Piran and 6 more outside Slovenia. Public repair stands are right by the route at kilometres 5 and 6 in Koper, 30 in Piran and 34 at the Sečovlje salt pans, and further on at kilometres 60, 97, 116 and 118. Bike shops are easiest to find in Koper and Izola; Bike Art in Piran is 36 metres off at kilometre 29, and the Bike & gift shop Parenzana sits on the route at kilometre 96. Several of the chargers on the list are for cars. For an e-bike, use the bike parking with charging at the Sečovlje salt pans, kilometre 34, or the Kaluu bike boxes in Izola at kilometre 21 and at Portorož airport at kilometre 36."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Six stops, in the order you reach them. In Koper, about a kilometre off the route at kilometre 16, the Praetorian Palace and the Loggia face each other on the old main square, and a bust remembers Pier Paolo Vergerio, who was born in the town. The remains of the Roman port of Haliaetum are by Izola at kilometre 23. The salt makers' museum in the Sečovlje salt pans is 750 metres off at kilometre 40. Deep in Istria, Baredine Cave is 450 metres off at kilometre 110."
+  },
+  "from": "Muggia",
+  "to": "Poreč",
+  "places": {
+    "_note": "One or two sentences per place, keyed by place id, written from the place's own website. A place without an entry shows its type and town.",
+    "ba665274": "A casino and hotel in Škofije, near the Italian border, with a restaurant that cooks a weekly menu.",
+    "f36a6277": "A tourist farm in the vineyards near Koper, open every day except Tuesday.",
+    "c469694a": "A campsite in Strunjan Bay, inside the Strunjan landscape park, with a tent area on the hill and a restaurant.",
+    "0af21448": "A small three-star hotel by the Strunjan salt pans, with 26 rooms with balconies and a terrace over the bay.",
+    "0f558bd8": "A five-star hotel in a building from 1910 in Portorož, with a spa and seawater pools.",
+    "d63389c9": "Apartments for two to eight guests in Portorož, with kitchens and air conditioning.",
+    "a716ec0a": "A restaurant in Koper's hinterland, open from noon; closed on Thursdays.",
+    "22706188": "A rock and roll bar in Žusterna, Koper, for more than 50 years, with food from snacks to full plates and Istrian wine.",
+    "c032bb92": "A restaurant and pizzeria in Izola with wood-fired pizza, pasta, fish and meat. Book ahead at weekends.",
+    "24764372": "A café bar in Izola.",
+    "7619a62b": "A pizzeria in Izola.",
+    "fcb516a6": "A café for coffee, ice cream, cakes and cocktails.",
+    "c2aa5fcf": "Pier Paolo Vergerio, a churchman of the 1500s, was born in Koper. A bust of him stands on Vergerio Square.",
+    "7f00e46d": "The Venetian Gothic palace on Koper's main square, long the seat of the town's rulers.",
+    "da588a5d": "A Venetian Gothic loggia from the 1400s on Koper's main square, across from the Praetorian Palace.",
+    "c11b70eb": "The Roman port of Haliaetum by Izola. At very low tide you can still see parts of its jetty.",
+    "038142b5": "The museum of salt making in the Sečovlje salt pans, on the border with Croatia.",
+    "517d4642": "A limestone show cave in Croatian Istria, open to visitors since 1995."
+  }
+}

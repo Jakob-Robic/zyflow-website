@@ -190,7 +190,7 @@ def export(entry):
     rows = query(f"""select p.id, p.name, p.type, p.longitude lon, p.latitude lat, mu.name town,
         c.high_confidence high, c.website, c.website_usable usable, c.overture_confidence conf,
         p.metadata->>'accommodation_type' stay_type, p.metadata->>'opening_hours' hours,
-        p.metadata->'osm_tags'->>'wikidata' wikidata
+        p.metadata->'osm_tags'->>'wikidata' wikidata, p.metadata->'osm_tags'->>'bicycle' bicycle
       from pois p
       left join poi_public_confidence c on c.poi_id = p.id
       left join poi_municipalities pm on pm.poi_id = p.id
@@ -208,7 +208,11 @@ def export(entry):
     stays = pick_spread([r for r in stays_all if r["usable"] and (r["conf"] or 0) >= 0.7], line.km)
     food = pick_spread([r for r in food_all if r["usable"]], line.km)
     water = within("water", {"water_point"})
-    service = sorted(within("service", {"bicycle_repair", "bicycle_shop", "charging_station"}), key=lambda r: r["km"])
+    # A charger counts only when OpenStreetMap says bikes may use it: most untagged ones are car chargers (Tesla, Ionity, fuel stations).
+    service = sorted(
+        (r for r in within("service", {"bicycle_repair", "bicycle_shop", "charging_station"}) if r["type"] != "charging_station" or r.get("bicycle") in ("yes", "designated")),
+        key=lambda r: r["km"],
+    )
 
     def place(row, kinds, kind_key, fallback, pin):
         return {
@@ -228,6 +232,14 @@ def export(entry):
     for i in range(0, len(unique), 40):
         chunk = [r["wikidata"] for r in unique[i : i + 40]]
         entities.update(get("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode({"action": "wbgetentities", "ids": "|".join(chunk), "props": "labels|descriptions|claims|sitelinks", "languages": "en|sl", "format": "json"}))["entities"])
+    # Not a sight: an entry about a person (a bust's subject) or a whole town (a village's tag on a cave).
+    NOT_SIGHTS = {"Q5", "Q486972", "Q532", "Q3957", "Q515", "Q2992826", "Q1549591", "Q15284"}
+    def instance_of(ent):
+        return {c["mainsnak"].get("datavalue", {}).get("value", {}).get("id") for c in ent.get("claims", {}).get("P31", [])}
+    def place_word(ent):
+        text = ent.get("descriptions", {}).get("en", {}).get("value", "").lower()
+        return bool(re.match(r"(settlement|village|town|city|municipality|human settlement)\b", text))
+    unique = [r for r in unique if not (instance_of(entities.get(r["wikidata"], {})) & NOT_SIGHTS or place_word(entities.get(r["wikidata"], {})))]
     for row in unique:
         ent = entities.get(row["wikidata"], {})
         row["conf"] = len(ent.get("sitelinks", {})) + (5 if ent.get("claims", {}).get("P18") else 0)  # better known first
@@ -249,31 +261,51 @@ def export(entry):
                 item["image"] = photo
         sights.append(item)
 
-    towns = query(f"""select m.name, m.area_code, m.region, round(sum(sm.km_inside)::numeric, 1) km,
-        st_x(st_pointonsurface(st_intersection(m.geom, {geom}))) lon, st_y(st_pointonsurface(st_intersection(m.geom, {geom}))) lat
-      from signed_route_municipalities sm
-      join municipalities m on m.area_code = sm.area_code and m.country_code = sm.country_code
-      where sm.route_id in ({ids}) group by m.name, m.area_code, m.region, m.geom""")
+    # Towns: the municipality under each point of the ridden line, every half kilometre.
+    # (Not the route's whole record: its side variants would add towns and kilometres the line never rides.)
+    step_km = 0.5
+    n = max(2, int(line.km / step_km))
+    points = [(i * line.km / n, line.at_km(i * line.km / n)) for i in range(n + 1)]
+    values = ",".join(f"({i},{c[0]:.6f},{c[1]:.6f})" for i, (_, c) in enumerate(points))
+    hits = query(f"""with pts(i, lon, lat) as (values {values})
+      select pts.i, m.name, m.area_code, m.region from pts
+      join municipalities m on m.country_code = 'SI' and st_contains(m.geom, st_setsrid(st_point(pts.lon, pts.lat), 4326))""")
+    by_town = {}
+    for hit in sorted(hits, key=lambda h: int(h["i"])):
+        town = by_town.setdefault(hit["area_code"], {"name": hit["name"], "area_code": hit["area_code"], "region": hit["region"], "samples": 0, "at_km": points[int(hit["i"])][0]})
+        town["samples"] += 1
+    towns = sorted(by_town.values(), key=lambda t: t["at_km"])
     for town in towns:
-        town["at_km"], off = line.locate(town["lon"], town["lat"])
-        town["on_line"] = off < 1500
-    towns = sorted((t for t in towns if t["on_line"]), key=lambda t: t["at_km"])
+        town["km"] = town["samples"] * line.km / n
+    towns = [t for t in towns if t["km"] >= 0.5]
 
     # Climb: elevation every ~250 m along the line, lightly smoothed, counting rises of 5 m or more.
     steps = max(2, int(line.km / 0.25))
     samples = [line.at_km(line.km * i / steps) for i in range(steps + 1)]
-    elevation = elevations(samples)
-    smooth = [sum(elevation[max(0, i - 2) : i + 3]) / len(elevation[max(0, i - 2) : i + 3]) for i in range(len(elevation))]
-    up = down = 0.0
-    ref = smooth[0]
-    for value in smooth[1:]:
-        if value - ref > 5:
-            up, ref = up + value - ref, value
-        elif ref - value > 5:
-            down, ref = down + ref - value, value
-    top = max(range(len(elevation)), key=lambda i: elevation[i])
-
-    ends = {"start": reverse(*path[0]), "end": reverse(*path[-1]), "high": reverse(*line.at_km(line.km * top / steps))}
+    # A re-run over the same line keeps the climb already worked out (open-meteo has an hourly limit).
+    previous_file = os.path.join(folder, "data.json")
+    previous = json.load(open(previous_file)) if os.path.exists(previous_file) else {}
+    same_line = previous.get("line") and abs(previous.get("km_exact", -1) - round(line.km, 1)) < 0.15 and previous["line"][0] == line.thinned()[0]
+    if same_line:
+        climb = {k: previous[k] for k in ("climb_m", "descent_m", "climb_source", "high_m", "high_at_km", "high_place", "low_m", "start_m", "end_m")}
+        ends = {"start": previous["ends"]["start"], "end": previous["ends"]["end"], "high": previous["ends"]["high"]}
+    else:
+        elevation = elevations(samples)
+        smooth = [sum(elevation[max(0, i - 2) : i + 3]) / len(elevation[max(0, i - 2) : i + 3]) for i in range(len(elevation))]
+        up = down = 0.0
+        ref = smooth[0]
+        for value in smooth[1:]:
+            if value - ref > 5:
+                up, ref = up + value - ref, value
+            elif ref - value > 5:
+                down, ref = down + ref - value, value
+        top = max(range(len(elevation)), key=lambda i: elevation[i])
+        ends = {"start": reverse(*path[0]), "end": reverse(*path[-1]), "high": reverse(*line.at_km(line.km * top / steps))}
+        climb = {
+            "climb_m": int(round(up, -1)), "descent_m": int(round(down, -1)), "climb_source": "open-meteo elevation, sampled every 250 m",
+            "high_m": round(max(elevation)), "high_at_km": round(line.km * top / steps), "high_place": ends["high"], "low_m": round(min(elevation)),
+            "start_m": round(elevation[0]), "end_m": round(elevation[-1]),
+        }
     codes = sorted({r["code"] for r in records if r["code"]})
     data = {
         "slug": slug, "tier": entry.get("tier"), "records": entry["records"],
@@ -282,9 +314,7 @@ def export(entry):
         "checked": date.today().isoformat(),
         "km": round(line.km), "km_exact": round(line.km, 1), "mapped_km": round(sum(float(r["length_km"]) for r in records), 1), "line_share": round(share, 2),
         "from": ends["start"], "to": ends["end"], "ends": ends,
-        "climb_m": int(round(up, -1)), "descent_m": int(round(down, -1)), "climb_source": "open-meteo elevation, sampled every 250 m",
-        "high_m": round(max(elevation)), "high_at_km": round(line.km * top / steps), "high_place": ends["high"], "low_m": round(min(elevation)),
-        "start_m": round(elevation[0]), "end_m": round(elevation[-1]),
+        **climb,
         "bounds": [box["w"], box["s"], box["e"], box["n"]], "line": line.thinned(),
         "towns": [{"name": t["name"], "area_code": t["area_code"], "region": t["region"], "km_inside": round(float(t["km"])), "at_km": round(t["at_km"])} for t in towns],
         "counts": {
