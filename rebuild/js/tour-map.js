@@ -85,6 +85,29 @@
     ],
   };
 
+  /**
+   * A place card on the page asks the map to show one place ("zy:place-focus", detail
+   * {lon, lat}). The map moves there and lifts that pin above the others.
+   */
+  const REDUCED_MOTION = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function onPlaceFocus(pins, move) {
+    document.addEventListener("zy:place-focus", (ev) => {
+      const { lon, lat } = ev.detail || {};
+      if (typeof lon !== "number" || typeof lat !== "number") return;
+      let best = null;
+      let bestD = Infinity;
+      for (const [node, [plon, plat]] of pins) {
+        const d = (plon - lon) ** 2 + (plat - lat) ** 2;
+        if (d < bestD) {
+          bestD = d;
+          best = node;
+        }
+      }
+      for (const [node] of pins) node.classList.toggle("is-focused", node === best && bestD < 1e-8);
+      move(lon, lat);
+    });
+  }
+
   function loadCss(href) {
     // Match only stylesheets: build.js also emits <link rel="preload"> for
     // these files, and a preload alone never applies the CSS.
@@ -615,13 +638,19 @@
         if (painted) return;
         painted = true;
         fit();
+        const pins = [];
         for (const pin of town.pins) {
           const node = zyMap.poiMarker(zyMap.poiPinType(pin.type), {
             basePath: MAP_PINS_PATH,
             title: pin.name,
           });
           zyMap.addMarker(maplibregl, map, pin.coordinates, node);
+          pins.push([node, pin.coordinates]);
         }
+        onPlaceFocus(pins, (lon, lat) => {
+          riderMoved = true;
+          map.flyTo({ center: [lon, lat], zoom: Math.max(map.getZoom(), 15), duration: REDUCED_MOTION ? 0 : 1200, essential: false });
+        });
       } catch (err) {
         console.warn("[tour-map] town paint", err);
       }
@@ -740,13 +769,18 @@
       const latlngs = (route.lines || []).map((line) => line.map(toLatLng));
       if (latlngs.length) addRasterRoute(L, zyMap, map, latlngs, route.color);
     });
+    const pins = [];
     for (const pin of town.pins || []) {
       const node = zyMap.poiMarker(zyMap.poiPinType(pin.type), {
         basePath: MAP_PINS_PATH,
         title: pin.name,
       });
       addRasterMarker(L, zyMap, map, pin.coordinates, node, 0);
+      pins.push([node, pin.coordinates]);
     }
+    onPlaceFocus(pins, (lon, lat) => {
+      map.setView([lat, lon], Math.max(map.getZoom(), 15), { animate: !REDUCED_MOTION });
+    });
     const [w, s, e, n] = town.bounds;
     keepFitted(map, el, () =>
       map.fitBounds(

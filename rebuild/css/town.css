@@ -205,6 +205,25 @@
   margin-top: var(--space-gap-2);
 }
 
+/* One detail line under the name (where, how far), then the hours: small, quiet, no markers. */
+.town-place__detail,
+.town-place__hours {
+  margin: var(--space-gap-2) 0 0;
+  font-family: var(--font-badge);
+  font-size: var(--type-small);
+  line-height: 1.4;
+}
+
+.town-place__hours {
+  margin-top: var(--space-gap-1);
+  opacity: 0.7;
+}
+
+/* A card whose foot is only the button keeps it on the left. */
+.tour-card__foot--cta {
+  justify-content: flex-start;
+}
+
 /* Same size as the description on a route card (.tour-card__desc) */
 .town-place__desc {
   flex: 1;
@@ -884,4 +903,25 @@
   .town-hero__credit {
     padding-inline: var(--page-pad-sm);
   }
+}
+
+/* A place card that shows its place on the map when tapped. */
+.town-place[data-lon] {
+  cursor: pointer;
+}
+
+.town-place[data-lon]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* The pin a card asked for sits above the others and grows a little. */
+.is-focused {
+  z-index: 3 !important;
+}
+
+.is-focused > * {
+  transform: scale(1.3);
+  transform-origin: 50% 100%;
+  transition: transform 300ms ease-out;
 }

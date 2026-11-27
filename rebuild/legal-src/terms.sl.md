@@ -156,6 +156,8 @@ Aplikacija, programska oprema, oblikovanje, ime in logotip Zyflow, naša besedil
 
 Naša baza krajev je rezultat znatne naložbe v pridobivanje, preverjanje in predstavitev vsebine in je zaščitena kot baza podatkov po pravu EU (pravica izdelovalca baze podatkov) in z avtorsko pravico. Brez našega pisnega soglasja ne smete izvleči ali ponovno uporabiti celote ali bistvenega dela baze niti ponavljajoče in sistematično izvlekati manjših delov. Naši podatki lahko vsebujejo oznake, po katerih prepoznamo njihove kopije.
 
+Nekatere fotografije na naši spletni strani so delo drugih avtorjev in so uporabljene pod njihovimi licencami (na primer Creative Commons). Avtorji in licence so navedeni na strani z avtorji fotografij: [https://www.zyflow.eu/sl/legal-pages/photo-credits](https://www.zyflow.eu/sl/legal-pages/photo-credits).
+
 Za zemljevidne podatke OpenStreetMap velja licenca Open Database License; te omejitve ne omejujejo vaših pravic do podatkov OpenStreetMap po tej licenci. Če nam pošljete povratne informacije ali zamisli, jih lahko prosto in brezplačno uporabimo; to ne pomeni prenosa pravic v zvezi z osebnimi podatki.
 
 ## 15. Poslovni uporabniki: partnerski portal in Zyflow for Businesses

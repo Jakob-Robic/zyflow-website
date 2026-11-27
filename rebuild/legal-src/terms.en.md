@@ -156,6 +156,8 @@ The app, software, design, the Zyflow name and logo, our own texts, curated cont
 
 Our places database is the result of substantial investment in obtaining, checking and presenting its contents and is protected as a database under EU law (the database maker's right) and copyright. You may not extract or re-use all or a substantial part of it, or repeatedly and systematically extract smaller parts, without our written consent. Our data may contain markers that let us recognise copies of it.
 
+Some photos on our website are by other photographers and are used under their licences (for example Creative Commons). Their authors and licences are listed on our photo credits page: [https://www.zyflow.eu/legal-pages/photo-credits](https://www.zyflow.eu/legal-pages/photo-credits).
+
 Map data from OpenStreetMap is subject to the Open Database License; these restrictions do not limit your rights to OpenStreetMap data under that licence. If you send us feedback or ideas, we may use them freely without payment; this does not transfer any personal data rights.
 
 ## 15. Business users: partner portal and Zyflow for Businesses

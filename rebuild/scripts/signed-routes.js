@@ -12,7 +12,7 @@ const fs = require("fs");
 const path = require("path");
 const towns = require("./towns");
 
-const { esc, cap, listAnd, listAndSl, slPl, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, TOWN_LANGS } = towns.parts;
+const { esc, cap, listAnd, listAndSl, slPl, shortHours, usefulDesc, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, TOWN_LANGS } = towns.parts;
 
 const REPO_ROOT = path.join(__dirname, "..", "..");
 const ROUTES_DIR = process.env.SIGNED_ROUTES_CONTENT || path.join(REPO_ROOT, "content/signed-routes");
@@ -61,6 +61,9 @@ const TEXT = {
     viewTown: "View town",
     ofRoute: (r) => ` · of ${r.code || "the route"}`,
     atKm: (town, k) => (town ? `${town}, kilometre ${k}` : `Kilometre ${k}`),
+    placeDetail: (town, k, d) => [town, `km ${k}`, `${d} off the route`].filter(Boolean).join(" · "),
+    sightLabel: (town, k) => [town, `km ${k}`].filter(Boolean).join(" · "),
+    sightMeta: (kind, d) => `${kind} · ${d} off the route`,
     placeFallback: (kind, town) => `${kind} in ${town}.`,
     mapLabel: (r) => `Map of ${r.code || r.official_name} from ${r.from} to ${r.to}, with stops`,
     staysTitle: "Where to stay",
@@ -114,6 +117,7 @@ const TEXT = {
     ],
     credits: (r) => `Last checked ${longDate(r.checked, "en")}. Map data © OpenStreetMap contributors.`,
     photo: "Photo",
+    hoursSite: "Hours on their website",
   },
   sl: {
     lang: "sl",
@@ -148,6 +152,9 @@ const TEXT = {
     viewTown: "Poglej kraj",
     ofRoute: (r) => ` · poti ${r.code || ""}`.trimEnd(),
     atKm: (town, k) => (town ? `${town}, ${k}. km` : `${k}. km`),
+    placeDetail: (town, k, d) => [town, `${k}. km`, `${d} od poti`].filter(Boolean).join(" · "),
+    sightLabel: (town, k) => [town, `${k}. km`].filter(Boolean).join(" · "),
+    sightMeta: (kind, d) => `${kind} · ${d} od poti`,
     placeFallback: (kind, town) => `${kind}, ${town}.`,
     mapLabel: (r) => `Zemljevid poti ${r.code || r.official_name} ${slSpan(r)}, s postanki`,
     staysTitle: "Kje prespati",
@@ -200,6 +207,7 @@ const TEXT = {
     },
     credits: (r) => `Nazadnje preverjeno ${longDate(r.checked, "sl")}. Podatki zemljevida © avtorji OpenStreetMap.`,
     photo: "Fotografija",
+    hoursSite: "Ure na njihovi spletni strani",
   },
 };
 
@@ -327,10 +335,11 @@ function placeCard(place, t, written) {
   return infoCard({
     pin: place.pin,
     name: place.name.split(" - ")[0],
-    facts: t.placeFacts(place),
-    desc: aboutPlace(place, written, t.placeFallback(place.kind, place.town)),
-    value: dist(place.m, t.lang),
-    unit: t.fromRoute,
+    detail: t.placeDetail(place.town, place.km, dist(place.m, t.lang)),
+    hours: shortHours(place.hours, t),
+    desc: usefulDesc(aboutPlace(place, written, "")),
+    lon: place.lon,
+    lat: place.lat,
     link: place.site
       ? {
           href: place.site.url,
@@ -423,17 +432,23 @@ function renderBody(route, t, lang, written) {
   const sights = route.sights.map((sight) =>
     sight.image
       ? sightCard(
-          { ...sight, about: aboutPlace(sight, written, sight.about ? cap(sight.about) : ""), near: null, kind: t.atKm(sight.town, sight.km) },
+          {
+            ...sight,
+            about: aboutPlace(sight, written, sight.about ? cap(sight.about) : ""),
+            near: null,
+            label: t.sightLabel(sight.town, sight.km),
+            meta: t.sightMeta(sight.kind, dist(sight.m, t.lang)),
+          },
           { name: sight.town },
           t
         )
       : infoCard({
           pin: sight.pin,
           name: sight.name,
-          facts: [t.atKm(sight.town, sight.km)],
-          desc: aboutPlace(sight, written, sight.about ? `${cap(sight.about)}.` : t.placeFallback(sight.kind, sight.town)),
-          value: dist(sight.m, t.lang),
-          unit: t.fromRoute,
+          detail: t.placeDetail(sight.town, sight.km, dist(sight.m, t.lang)),
+          desc: aboutPlace(sight, written, sight.about ? `${cap(sight.about)}.` : ""),
+          lon: sight.lon,
+          lat: sight.lat,
         })
   );
   const blocks = [
