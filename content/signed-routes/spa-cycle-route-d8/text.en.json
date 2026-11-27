@@ -1,12 +1,12 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Ends named Dolenjske Toplice and Rogaška Slatina (data ends: Gorenje Gradišče, Topole). Place lines written from data only: 2d53c38f (MC hostel Brežice: site shows only its name), 506a961d (Graben Castle: no website or Wikipedia entry). Sight 741a92e1 is Kostanjevica cave, but the data's English name and Wikipedia link are for the town Kostanjevica na Krki.",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Ends named Dolenjske Toplice and Rogaška Slatina (data ends: Gorenje Gradišče, Topole). Place lines written from data only: 2d53c38f (MC hostel Brežice: site shows only its name), 506a961d (Graben Castle: no website or Wikipedia entry).",
   "title": "D8: Dolenjske Toplice to Rogaška Slatina",
   "lede": "126 km along the Krka and the Sotla, from one spa town to another.",
   "intro": "D8 is Slovenia's spa cycle route, the Zdraviliška kolesarska pot. This page covers its main stretch: 126 km from Dolenjske Toplice down the Krka valley past Novo mesto, Kostanjevica na Krki and Brežice, then north along the Sotla to Podčetrtek and Rogaška Slatina. It is easy going for its length, with about 520 metres of climbing in all and a highest point of 370 m by Kunšperk at kilometre 93. The Ptuj to Poljčane part of D8 has its own page.",
   "towns": {
     "title": "Towns along the route",
-    "body": "You ride through 11 municipalities and past four spa towns: Dolenjske Toplice at the start, Šmarješke Toplice at kilometre 26, Podčetrtek at kilometre 108 and Rogaška Slatina at the end. Novo mesto has 17 km of the route, with the town around kilometre 17. Brežice has by far the longest stretch, 41 km. The last 10 km belong to Rogaška Slatina."
+    "body": "You ride through 11 municipalities and past four spa towns: Dolenjske Toplice at the start, Šmarješke Toplice at kilometre 25, Podčetrtek at kilometre 101 and Rogaška Slatina at the end. Novo mesto has 16 km of the route, from kilometre 9. Brežice has by far the longest stretch, 39 km. The last 10 km belong to Rogaška Slatina."
   },
   "stays": {
     "title": "Where to stay along D8",
@@ -22,7 +22,7 @@
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Six stops, in the order you reach them. Graben Castle is in Novo mesto at kilometre 17. Otočec Castle, at kilometre 23, stands on an island in the Krka, 108 metres off. Kostanjevica cave is about a kilometre off the route at kilometre 46. Brežice Castle is 38 metres from the route at kilometre 64. Bizeljsko Castle comes at kilometre 92 and Podčetrtek Castle at kilometre 112."
+    "body": "Six stops, in the order you reach them. Graben Castle is in Novo mesto at kilometre 17. Otočec Castle, at kilometre 23, stands on an island in the Krka, 108 metres off. Brežice Castle is 38 metres from the route at kilometre 64, and the town's water tower is 229 metres off. Bizeljsko Castle comes at kilometre 92 and Podčetrtek Castle at kilometre 112."
   },
   "from": "Dolenjske Toplice",
   "to": "Rogaška Slatina",
@@ -42,9 +42,9 @@
     "ce3834de": "A restaurant in the centre of Rogaška Slatina, serving guests since 1935, with daily lunch menus.",
     "506a961d": "A castle in Novo mesto.",
     "9386c8ce": "A castle on a small island in the Krka, now a hotel.",
-    "741a92e1": "A show cave near Kostanjevica na Krki.",
     "ad6ed8a1": "A Renaissance castle in Brežice, home to the Posavje Museum.",
     "30e8deb5": "A medieval castle above Bizeljsko.",
-    "149286f2": "The castle on the hill above Podčetrtek."
+    "149286f2": "The castle on the hill above Podčetrtek.",
+    "38fa45d0": "The water tower in the centre of Brežice, built in 1914 and a landmark of the town."
   }
 }

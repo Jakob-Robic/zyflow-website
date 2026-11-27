@@ -1,12 +1,12 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Start named Muggia because the data's start, Farnei, is taken to be part of Muggia: please check. Place lines written from data only (site did not load or said too little): a716ec0a (Gostišče Trattoria Turk), 24764372 (Caffe bar Oljka), 7619a62b (Casa della Pizza). Sight c2aa5fcf is a person (Pier Paolo Vergerio), not a place.",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Start named Muggia because the data's start, Farnei, is taken to be part of Muggia: please check. Place lines written from data only (site did not load or said too little): a716ec0a (Gostišče Trattoria Turk), 24764372 (Caffe bar Oljka), 7619a62b (Casa della Pizza).",
   "title": "Parenzana: Muggia to Poreč",
   "lede": "118 km on an old railway line, from the Italian border along the Slovenian coast and across Istria to Poreč.",
   "intro": "The Parenzana follows the narrow-gauge railway that ran between Trieste and Poreč from 1902 to 1935. This page starts at the Italian border by Muggia, runs along the Slovenian coast through Koper, Izola and Portorož, and crosses Croatian Istria to Poreč, 118 km later. Old railway grades are gentle, but it adds up to about 770 metres of climbing: from sea level on the coast up to 309 m near Grožnjan at kilometre 62. Our town information covers only the Slovenian part. In Italy and Croatia you still see places to stay, water, repair and sights, just without the towns.",
   "towns": {
     "title": "Towns along the route",
-    "body": "Three Slovenian municipalities share 36 km of the route. Koper has the first 15 km, with the city around kilometre 11. Izola follows with 8 km around kilometre 21, and Piran has 13 km around kilometre 33, past Strunjan, Portorož and the salt pans. After that the route is in Croatia all the way to Poreč."
+    "body": "Three Slovenian municipalities share 35 km of the route. Koper comes first, with 15 km from kilometre 4. Izola follows with 8 km from kilometre 18, and Piran has 12 km from kilometre 26, past Strunjan, Portorož and the salt pans. After that the route is in Croatia all the way to Poreč."
   },
   "stays": {
     "title": "Where to stay on the Parenzana",
@@ -18,11 +18,11 @@
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You pass 24 public water points within 150 metres of the route: 8 in Koper, 4 in Izola, 6 in Piran and 6 more outside Slovenia. Public repair stands are right by the route at kilometres 5 and 6 in Koper, 30 in Piran and 34 at the Sečovlje salt pans, and further on at kilometres 60, 97, 116 and 118. Bike shops are easiest to find in Koper and Izola; Bike Art in Piran is 36 metres off at kilometre 29, and the Bike & gift shop Parenzana sits on the route at kilometre 96. Several of the chargers on the list are for cars. For an e-bike, use the bike parking with charging at the Sečovlje salt pans, kilometre 34, or the Kaluu bike boxes in Izola at kilometre 21 and at Portorož airport at kilometre 36."
+    "body": "You pass 24 public water points within 150 metres of the route: 8 in Koper, 4 in Izola, 6 in Piran and 6 more outside Slovenia. Public repair stands are right by the route at kilometres 5 and 6 in Koper, 30 in Piran and 34 at the Sečovlje salt pans, and further on at kilometres 60, 97, 116 and 118. Bike shops are easiest to find in Koper and Izola; Bike Art in Piran is 36 metres off at kilometre 29, and the Bike & gift shop Parenzana sits on the route at kilometre 96. Riding an e-bike? Six chargers are marked for bikes: two near the start at kilometre 1, three in Koper at kilometres 5, 13 and 16, and one in Croatia at kilometre 56."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Six stops, in the order you reach them. In Koper, about a kilometre off the route at kilometre 16, the Praetorian Palace and the Loggia face each other on the old main square, and a bust remembers Pier Paolo Vergerio, who was born in the town. The remains of the Roman port of Haliaetum are by Izola at kilometre 23. The salt makers' museum in the Sečovlje salt pans is 750 metres off at kilometre 40. Deep in Istria, Baredine Cave is 450 metres off at kilometre 110."
+    "body": "Six stops, in the order you reach them. In Koper, about a kilometre off the route at kilometre 16, the Praetorian Palace and the Loggia face each other on the old main square, and the Belgramoni Tacco Palace nearby houses the town's regional museum. The remains of the Roman port of Haliaetum are by Izola at kilometre 23. The salt makers' museum in the Sečovlje salt pans is 752 metres off at kilometre 40. Deep in Istria, Baredine Cave is 451 metres off at kilometre 110."
   },
   "from": "Muggia",
   "to": "Poreč",
@@ -40,11 +40,11 @@
     "24764372": "A café bar in Izola.",
     "7619a62b": "A pizzeria in Izola.",
     "fcb516a6": "A café for coffee, ice cream, cakes and cocktails.",
-    "c2aa5fcf": "Pier Paolo Vergerio, a churchman of the 1500s, was born in Koper. A bust of him stands on Vergerio Square.",
     "7f00e46d": "The Venetian Gothic palace on Koper's main square, long the seat of the town's rulers.",
     "da588a5d": "A Venetian Gothic loggia from the 1400s on Koper's main square, across from the Praetorian Palace.",
     "c11b70eb": "The Roman port of Haliaetum by Izola. At very low tide you can still see parts of its jetty.",
     "038142b5": "The museum of salt making in the Sečovlje salt pans, on the border with Croatia.",
-    "517d4642": "A limestone show cave in Croatian Istria, open to visitors since 1995."
+    "517d4642": "A limestone show cave in Croatian Istria, open to visitors since 1995.",
+    "f04d518b": "A mansion from around 1600 in Koper's old town, now home to the Koper Regional Museum."
   }
 }

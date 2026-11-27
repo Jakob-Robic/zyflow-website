@@ -1,29 +1,29 @@
 {
   "name": "Jakobova pot, Gorenjska arm",
   "status": "draft",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 98bd1b97 (link is a price list portal with no content), 464d36e8 (mulej-bled.com now serves an unrelated Japanese site). da7c45d3: site gives no location; town is from data. ed83bcee: line reused from the Bled town page.",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 7fea44f7 (elpatron.si serves only a large PDF that could not be read). da7c45d3: site gives no location; town is from data. ed83bcee: line reused from the Bled town page.",
   "title": "Jakobova pot: Žabnice to Ljubljana",
   "lede": "137 km on the Camino through Gorenjska, from the Italian border past Bled to Ljubljana.",
   "intro": "The Jakobova pot is Slovenia's part of the Camino, the pilgrim ways to Santiago de Compostela, and this is its cycle route through Gorenjska. You start at 802 m in Žabnice, on the Italian side of the border, and ride to Kranjska Gora. From there the route turns up the Radovna valley to its high point of 865 m at Zgornja Radovna, around kilometre 38, then drops past Bled, Radovljica, Kranj and Škofja Loka to Ljubljana at 285 m. In 137 km you climb about 740 m. In Ljubljana it meets the other two arms: the main line from Sežana through Ljubljana and Novo mesto to Brežice, and the arm from Prekmurje through Štajerska.",
   "towns": {
     "title": "Towns along the route",
-    "body": "After the border you ride through nine municipalities. Kranjska Gora has 26 km, the longest stretch. Gorje follows around kilometre 48 and Bled around kilometre 61. Radovljica has 23 km, then come Naklo and Kranj, Škofja Loka around kilometre 113, and Medvode and Ljubljana to finish."
+    "body": "After the border you ride through nine municipalities. Kranjska Gora has 26 km, the longest stretch. Gorje follows around kilometre 41 and Bled around kilometre 55. Radovljica has 23 km, then come Naklo and Kranj, Škofja Loka around kilometre 107, and Medvode and Ljubljana to finish."
   },
   "stays": {
     "title": "Where to stay on the way",
-    "body": "133 places to stay lie near the route. In the mountains, the Ramada Resort in Kranjska Gora is 63 metres from it at kilometre 21, and Kamp Špik in Gozd Martuljek is at kilometre 26. Turistična kmetija Mulej in Bled is 88 metres off the route at kilometre 61. Before the city, Turistična kmetija Pri Marku near Škofja Loka is at kilometre 108. In Ljubljana, Grand Hotel Union and City Hotel are both at kilometre 136."
+    "body": "132 places to stay lie near the route. In the mountains, the Ramada Resort in Kranjska Gora is 63 metres from it at kilometre 21, and Kamp Špik in Gozd Martuljek is at kilometre 26. Penzion Kaps in Bled is 189 metres off the route at kilometre 59. Before the city, Turistična kmetija Pri Marku near Škofja Loka is at kilometre 108. In Ljubljana, Grand Hotel Union and City Hotel are both at kilometre 136."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "145 places to eat lie near the route. Okrepčevalnica Lačni Kekec in Kranjska Gora, at kilometre 21, is closed on Wednesdays, and Na Pastaj is 21 metres from the route at kilometre 25. In Bled, Gostilna Pri planincu at kilometre 58 cooks every day from noon. Gostilna Kašča in Škofja Loka, at kilometre 112, is open on weekdays from 11:00 to 22:00. In Ljubljana, Tokyo Piknik is 40 metres from the route and open every day until midnight."
+    "body": "144 places to eat lie near the route. Okrepčevalnica Lačni Kekec in Kranjska Gora, at kilometre 21, is closed on Wednesdays. In Bled, Gostilna Pri planincu at kilometre 58 cooks every day from noon. Gostilna Kašča in Škofja Loka, at kilometre 112, is open on weekdays from 11:00 to 22:00. In Ljubljana, Tokyo Piknik is 40 metres from the route and open every day until midnight, and El Patrón at kilometre 137 closes at 15:00 on Sundays."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You pass 51 public water points: 16 in Ljubljana, 8 in Kranjska Gora and 7 each in Bled and Radovljica. Naklo and Kranj have none, so fill up in Radovljica. Public repair stands line the first part, at kilometres 5, 15, 21, 25 and 34, and there are more in Kranj, at kilometre 111 in Škofja Loka and in Ljubljana. Bike shops are at kilometre 3, at kilometre 21 in Kranjska Gora, at kilometre 100 in Kranj and in Ljubljana from kilometre 129. Riding an e-bike? Charge in Kranjska Gora, at kilometre 21 or 34: the next charger is at Brezje at kilometre 75."
+    "body": "You pass 51 public water points: 16 in Ljubljana, 8 in Kranjska Gora and 7 each in Bled and Radovljica. Naklo and Kranj have none, so fill up in Radovljica. Public repair stands line the first part, at kilometres 5, 15, 21, 25 and 34, and there are more in Kranj, at kilometre 111 in Škofja Loka and in Ljubljana. Bike shops are at kilometre 3, at kilometre 21 in Kranjska Gora, at kilometre 100 in Kranj and in Ljubljana from kilometre 129. Riding an e-bike? Charge near the start at kilometre 4 or in Kranjska Gora at kilometre 34: the next charger is in Ljubljana at kilometre 130."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Six stops, in the order you reach them. The site marking the writer Josip Vandot is in Kranjska Gora at kilometre 21. The Slovenian Alpine Museum in Mojstrana is 311 metres off the route at kilometre 36. Bled Castle is 81 metres away at kilometre 58. Podvin Castle comes at kilometre 72 and Kieselstein Castle in Kranj at kilometre 100. Ljubljana Castle is 174 metres from the end."
+    "body": "Six stops, in the order you reach them. The ruins of Weissenfels Castle, on the Italian side of the border, are 940 metres off the route at kilometre 10. The Slovenian Alpine Museum in Mojstrana is 311 metres off the route at kilometre 36. Bled Castle is 81 metres away at kilometre 58. Podvin Castle comes at kilometre 72 and Kieselstein Castle in Kranj at kilometre 100. Ljubljana Castle is 174 metres from the end."
   },
   "from": "Žabnice",
   "to": "Ljubljana",
@@ -31,21 +31,21 @@
     "_note": "One or two sentences per place, keyed by the start of its id, written from the place's own website. A place without an entry shows its type and town.",
     "fbb77319": "A four-star resort hotel at the foot of the ski slope, about 100 metres from the centre of Kranjska Gora, with a water park and a wellness centre.",
     "270c0779": "A campsite in Gozd Martuljek on the edge of Triglav National Park, with 200 pitches, most of them in shade, and a shop.",
-    "464d36e8": "A tourist farm in Bled, 88 metres from the route.",
     "da7c45d3": "A tourist farm near Škofja Loka with rooms, horses and a play offer for children.",
     "8ca836cf": "An Art Nouveau hotel from 1905 in the centre of Ljubljana, near Prešeren Square, with a pool that looks out on the castle.",
     "ed8b5cae": "A hotel in central Ljubljana, a few steps from the main sights, with a secure underground garage and a green terrace.",
     "13a81d73": "A snack bar in Kranjska Gora, open from 11:30 to 22:00 and closed on Wednesdays.",
-    "98bd1b97": "A café in Kranjska Gora, 21 metres from the route.",
     "ed83bcee": "A family inn since 1929 serving traditional Slovenian dishes, open every day from noon.",
     "7a612fc6": "An inn in the cellar of the old granary on Škofja Loka's lower square, cooking local Loka dishes.",
     "bbdeb1d1": "A Japanese kitchen on the Ljubljanica embankment that makes its own ramen noodles, with gyoza and other Asian dishes.",
     "1a90d755": "A French café and restaurant on French Revolution Square, with a garden and breakfasts like croque monsieur.",
-    "1f53066b": "A site in Kranjska Gora marking Josip Vandot (1884 to 1944), the writer born here who created the Kekec stories.",
     "a3ad135b": "Slovenia's museum of mountaineering, in Mojstrana below Triglav.",
     "ef3d606f": "A medieval castle on the cliff above Lake Bled.",
     "a77845cd": "A small castle near Radovljica, 98 metres from the route.",
     "55bf323e": "A Renaissance castle at the edge of Kranj's old town.",
-    "3789a578": "The castle on the hill above Ljubljana's old town. You can walk up or take the funicular."
+    "3789a578": "The castle on the hill above Ljubljana's old town. You can walk up or take the funicular.",
+    "adfcbcec": "A guesthouse with 10 rooms in a quiet part of Bled, about 150 metres from the lake and the Straža ski slope.",
+    "7fea44f7": "A restaurant in Ljubljana, open Monday to Wednesday from 11:00 to 20:00, Thursday to Saturday until 20:30 and on Sunday from 11:00 to 15:00.",
+    "ef29ee9b": "The ruins of a 15th century castle on a hill above Fusine in Valromana, just over the border in Italy. It guarded the road and the iron works of the upper Sava valley."
   }
 }

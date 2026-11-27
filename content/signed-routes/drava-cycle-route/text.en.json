@@ -1,12 +1,12 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. End named Dravograd (data end: Tribej). Place lines written from data only: 8ef773e5 (Gostilna Ribič: its website is for a restaurant in Kidričevo, not Ptuj), f15b3b81 (Restavracija Interspar: site refused the request). Sight 46f54446 is a person (Victorinus of Pettau), not a place.",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. End named Dravograd (data end: Tribej). Place lines written from data only: 70ead77c (Divino Momento Caffe: Facebook page shows only the name), f15b3b81 (Restavracija Interspar: site refused the request).",
   "title": "Drava cycle route: Središče ob Dravi to Dravograd",
   "lede": "147 km up the Drava valley, from the Croatian border past Ptuj and Maribor to Dravograd.",
   "intro": "The Drava cycle route follows the river across Slovenia, between Croatia and Austria. This page runs upstream: from Središče ob Dravi through Ormož, Ptuj and Maribor to Dravograd. The first half is open, flat river country. After Maribor the valley narrows between Pohorje and Kozjak, and the route reaches its highest point, 564 m, in Lovrenc na Pohorju at kilometre 105. In all you climb about 910 metres; ride it the other way, downstream, and it is about 710.",
   "towns": {
     "title": "Towns along the route",
-    "body": "You ride through 20 municipalities. Ormož comes at kilometre 17 and Ptuj, Slovenia's oldest town, at kilometre 47. Maribor follows at kilometre 72 with 29 km of the route, more than any other town. From Ruše on, the route follows the Drava into Koroška, through Podvelka, Radlje ob Dravi and Vuzenica, and ends with 14 km in Dravograd."
+    "body": "You ride through 14 municipalities. Ormož comes at kilometre 9 and Ptuj, Slovenia's oldest town, at kilometre 41. Maribor follows at kilometre 65; it and Ormož each have 17 km of the route, more than any other town. From Ruše on, the route follows the Drava into Koroška, through Podvelka, Radlje ob Dravi and Vuzenica, and ends with 14 km in Dravograd."
   },
   "stays": {
     "title": "Where to stay along the Drava",
@@ -14,15 +14,15 @@
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "57 places to eat lie near the route. Krapek in Ormož, at kilometre 15, does pizza and grill. Gostilna Ribič in Ptuj, at kilometre 45, is 12 metres from the route. In Maribor, around kilometre 73, choose between La Pizzeria, Fudo in the old town and the Interspar restaurant. Drava center, at kilometre 79, is a place on the river with a bar and a beach."
+    "body": "56 places to eat lie near the route. Krapek in Ormož, at kilometre 15, does pizza and grill. Divino Momento Caffe in Ptuj, at kilometre 43, is 285 metres from the route. In Maribor, around kilometre 73, choose between La Pizzeria, Fudo in the old town and the Interspar restaurant. Drava center, at kilometre 79, is a place on the river with a bar and a beach."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "21 public water points lie within 150 metres of the route: 4 in Ptuj; 3 each in Maribor, Radlje ob Dravi and Dravograd; 2 each in Duplek, Selnica ob Dravi and Lovrenc na Pohorju; and 1 each in Središče ob Dravi and Markovci. There are none between Središče ob Dravi and Markovci, so fill up at the start. For repairs, Ptuj has three bike shops and two public stands around kilometre 45, and Maribor six bike shops and a stand around kilometre 73. The last repair point listed is the bike service station at the shoemaking museum in Ruše, kilometre 86. Riding an e-bike? You can charge at Gostilna Prosnik in Ormož (kilometre 15), in Ptuj and Maribor, and in Ruše at Gostilna Vernik (kilometre 84) and the shoemaking museum (kilometre 86). After Ruše there is no charger near the route for the last 61 km."
+    "body": "21 public water points lie within 150 metres of the route: 4 in Ptuj; 3 each in Maribor, Radlje ob Dravi and Dravograd; 2 each in Duplek, Selnica ob Dravi and Lovrenc na Pohorju; and 1 each in Središče ob Dravi and Markovci. There are none between Središče ob Dravi and Markovci, so fill up at the start. For repairs, Ptuj has three bike shops and two public stands around kilometre 45, and Maribor six bike shops and a stand around kilometre 73. The last repair point listed is Bike Center in Maribor, at kilometre 75. Riding an e-bike? The four chargers are in Ptuj at kilometres 45 and 46 and in Maribor at kilometres 73 and 76. After kilometre 76 there is none near the route."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Six stops, in the order you reach them. Ormož Castle is 114 metres off the route at kilometre 16. In Ptuj, at kilometre 45, the town remembers Victorinus, bishop of Roman Poetovio. Maribor has three, around kilometre 73: the castle, the old synagogue, and the Old Vine on the Lent riverfront, 19 metres from the route. Near the end, the ruins of Puchenstein Castle are at kilometre 140."
+    "body": "Six stops, in the order you reach them. Ormož Castle is 114 metres off the route at kilometre 16. In Ptuj, at kilometre 45, the castle on the hill is 137 metres from the route. Maribor has three, around kilometre 73: the castle, the old synagogue, and the Old Vine on the Lent riverfront, 19 metres from the route. Near the end, the ruins of Puchenstein Castle are at kilometre 140."
   },
   "from": "Središče ob Dravi",
   "to": "Dravograd",
@@ -35,16 +35,16 @@
     "68e4f1d7": "A hotel in the centre of Maribor with a self-service buffet in its courtyard.",
     "638dfa31": "A pizzeria and restaurant in Dravograd that also has rooms.",
     "f36dcde7": "A pizza and grill restaurant in Ormož, with pizza made from its own dough, čevapčiči, burgers and ribs.",
-    "8ef773e5": "A restaurant in Ptuj.",
     "f15b3b81": "A restaurant in Maribor, open Monday to Saturday from 9:00 to 20:00.",
     "05d9e39f": "A pizzeria in the centre of Maribor, with pizza to eat in or take away and a weekly menu.",
     "90364bc6": "A restaurant and café in Maribor's old town, with world cuisine made from local ingredients.",
     "39c28f84": "A family recreation spot on the Drava just outside Maribor, with a bar, a beach and boats to rent.",
     "231695f4": "The castle of Ormož, on the terrace above the Drava.",
-    "46f54446": "Victorinus was bishop of Poetovio, Roman Ptuj, and an early Christian writer. He died a martyr around 304.",
     "419dde37": "The town castle of Maribor, from the 1400s, home to the regional museum.",
     "feccd4d3": "Maribor's medieval synagogue, one of the oldest kept in Europe, now a cultural centre.",
     "078fa7b7": "The Old Vine on Lent, more than 400 years old and known as the oldest vine in the world that still bears grapes.",
-    "ca0b29bc": "The ruins of a medieval castle above the Drava."
+    "ca0b29bc": "The ruins of a medieval castle above the Drava.",
+    "70ead77c": "A café in Ptuj, 285 metres from the route.",
+    "82a1678a": "The castle on the hill above Ptuj and the Drava, now home to the regional museum."
   }
 }

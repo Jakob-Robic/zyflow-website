@@ -6,7 +6,7 @@
   "intro": "D2 is the national cycle route along the Sava, from Rateče near the Italian border down to Ljubljana and on towards Brežice. This page covers the upper half, the 96 km mapped from Rateče to Ljubljana. You start at 850 m, reach the highest point of 886 m at kilometre 1 and then lose height nearly all the way, finishing at 312 m. The climbing adds up to only about 160 m. Want to keep going? The lower half, 114 km between Brežice and Ljubljana, has its own page.",
   "towns": {
     "title": "Towns along the route",
-    "body": "You ride through nine municipalities. Kranjska Gora comes first and has the longest stretch, through the upper Sava valley. Jesenice follows around kilometre 32, then Žirovnica and Radovljica around kilometres 40 and 48. Naklo, Kranj and Šenčur come between kilometres 61 and 74, and Medvode and Ljubljana take you to the end."
+    "body": "You ride through nine municipalities. Kranjska Gora comes first and has the longest stretch, through the upper Sava valley. Jesenice follows around kilometre 25, then Žirovnica and Radovljica around kilometres 37 and 44. Naklo, Kranj and Šenčur come between kilometres 56 and 72, and Medvode and Ljubljana take you to the end."
   },
   "stays": {
     "title": "Where to stay along D2",
@@ -18,11 +18,11 @@
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You pass 22 public water points. Eight are in Kranjska Gora at the start; after that you find one or two per town until Ljubljana, which has four. Public repair stands are at kilometres 7, 10 and 19 in Kranjska Gora, in Kranj at kilometre 67 and in Šenčur at kilometre 73. Bike shops are in Kranjska Gora at kilometres 6 and 7, in Naklo at kilometre 64 and in Kranj at kilometre 68, and Ljubljana has many more from kilometre 90 on. Riding an e-bike? You find chargers in Kranjska Gora at kilometres 7 and 19, at Restavracija MANU at kilometre 38, at Brezje at kilometre 51, in Kranj at kilometre 67 and in Šenčur at kilometre 74."
+    "body": "You pass 22 public water points. Eight are in Kranjska Gora at the start; after that you find one or two per town until Ljubljana, which has four. Public repair stands are at kilometres 7, 10 and 19 in Kranjska Gora, in Kranj at kilometre 67 and in Šenčur at kilometre 73. Bike shops are in Kranjska Gora at kilometres 6 and 7, in Naklo at kilometre 64 and in Kranj at kilometre 68, and Ljubljana has many more from kilometre 90 on. Riding an e-bike? Only two chargers along the way are marked for bikes: in Kranjska Gora at kilometre 19 and in Ljubljana at kilometre 92."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Six stops, in the order you reach them. The site marking the writer Josip Vandot is in Kranjska Gora at kilometre 7. The Slovenian Alpine Museum in Mojstrana is 539 metres off the route at kilometre 20. In Žirovnica, the memorial apiary of Anton Janša is 93 metres away at kilometre 40. Podvin Castle comes at kilometre 48 and Kieselstein Castle in Kranj at kilometre 68. Ljubljana Castle looks down on the end of the ride."
+    "body": "Six stops, in the order you reach them. Liznjek Farm, an old farmhouse museum in Kranjska Gora, is 12 metres from the route at kilometre 7. The Slovenian Alpine Museum in Mojstrana is 539 metres off the route at kilometre 20. In Žirovnica, the archaeological site of Ajdna is 876 metres away at kilometre 37. Podvin Castle comes at kilometre 48 and Kieselstein Castle in Kranj at kilometre 68. Ljubljana Castle looks down on the end of the ride."
   },
   "from": "Rateče",
   "to": "Ljubljana",
@@ -40,11 +40,11 @@
     "ef5c2796": "An inn and pizzeria in Kranj known for pizza from a bread oven, with home cooking, a large garden and a playground.",
     "13180de1": "The café on the 12th floor of the Nebotičnik in central Ljubljana, with a terrace and a view all round the city.",
     "4c20b872": "A café in Ljubljana for poke bowls, brunch and matcha.",
-    "1f53066b": "A site in Kranjska Gora marking Josip Vandot (1884 to 1944), the writer born here who created the Kekec stories.",
     "a3ad135b": "Slovenia's museum of mountaineering, in Mojstrana below Triglav.",
-    "54b7753e": "The memorial apiary of Anton Janša (1734 to 1773), the beekeeper from Breznica whose birthday is now World Bee Day.",
     "a77845cd": "A small castle near Radovljica, 258 metres from the route.",
     "55bf323e": "A Renaissance castle at the edge of Kranj's old town.",
-    "3789a578": "The castle on the hill above Ljubljana's old town. You can walk up or take the funicular."
+    "3789a578": "The castle on the hill above Ljubljana's old town. You can walk up or take the funicular.",
+    "62f51227": "An 18th century farmhouse in the centre of Kranjska Gora, now a museum of how a well off farming family lived, with a room on the writer Josip Vandot.",
+    "6447580e": "The remains of a late antique settlement just below the summit of Ajdna above Žirovnica, with an early Christian church. The site is a monument of national importance."
   }
 }

@@ -6,7 +6,7 @@
   "intro": "D8 je Zdraviliška kolesarska pot. Ta stran zajema njen glavni del: 126 km od Dolenjskih Toplic po dolini Krke navzdol mimo Novega mesta, Kostanjevice na Krki in Brežic, nato proti severu ob Sotli do Podčetrtka in Rogaške Slatine. Za to dolžino je lahka, s približno 520 metri vzpona in najvišjo točko 370 m pri Kunšperku na 93. kilometru. Del D8 med Ptujem in Poljčanami ima svojo stran.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Pelješ skozi 11 občin in mimo štirih zdraviliških krajev: Dolenjskih Toplic na začetku, Šmarjeških Toplic na 26. kilometru, Podčetrtka na 108. kilometru in Rogaške Slatine na koncu. Novo mesto ima 17 km poti, mesto je okoli 17. kilometra. Brežice imajo daleč najdaljši del, 41 km. Zadnjih 10 km je v občini Rogaška Slatina."
+    "body": "Pelješ skozi 11 občin in mimo štirih zdraviliških krajev: Dolenjskih Toplic na začetku, Šmarjeških Toplic na 25. kilometru, Podčetrtka na 101. kilometru in Rogaške Slatine na koncu. Novo mesto ima 16 km poti, od 9. kilometra naprej. Brežice imajo daleč najdaljši del, 39 km. Zadnjih 10 km je v občini Rogaška Slatina."
   },
   "stays": {
     "title": "Kje prespati ob D8",
@@ -22,7 +22,7 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Šest postankov, po vrsti, kot prideš do njih. Grad Graben je v Novem mestu na 17. kilometru. Grad Otočec na 23. kilometru stoji na otoku sredi Krke, 108 metrov od poti. Kostanjeviška jama je približno kilometer od poti na 46. kilometru. Grad Brežice je 38 metrov od poti na 64. kilometru. Grad Bizeljsko je na 92. kilometru, Grad Podčetrtek pa na 112. kilometru."
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Grad Graben je v Novem mestu na 17. kilometru. Grad Otočec na 23. kilometru stoji na otoku sredi Krke, 108 metrov od poti. Grad Brežice je 38 metrov od poti na 64. kilometru, mestni vodovodni stolp pa 229 metrov. Grad Bizeljsko je na 92. kilometru, Grad Podčetrtek pa na 112. kilometru."
   },
   "from": "Dolenjske Toplice",
   "to": "Rogaška Slatina",
@@ -44,9 +44,9 @@
     "ce3834de": "Restavracija v središču Rogaške Slatine, odprta za goste od leta 1935, z dnevnimi kosili.",
     "506a961d": "Grad v Novem mestu.",
     "9386c8ce": "Grad na majhnem otoku sredi Krke, danes hotel.",
-    "741a92e1": "Turistična jama pri Kostanjevici na Krki.",
     "ad6ed8a1": "Renesančni grad v Brežicah, v katerem je Posavski muzej.",
     "30e8deb5": "Srednjeveški grad nad Bizeljskim.",
-    "149286f2": "Grad na hribu nad Podčetrtkom."
+    "149286f2": "Grad na hribu nad Podčetrtkom.",
+    "38fa45d0": "Vodovodni stolp v središču Brežic, zgrajen leta 1914, ena od podob mesta."
   }
 }

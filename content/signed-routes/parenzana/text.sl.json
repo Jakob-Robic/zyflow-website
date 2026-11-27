@@ -6,7 +6,7 @@
   "intro": "Parenzana sledi ozkotirni železnici, ki je med letoma 1902 in 1935 vozila med Trstom in Porečem. Ta stran se začne na italijanski meji pri Miljah, pelje ob slovenski obali skozi Koper, Izolo in Portorož ter čez hrvaško Istro do Poreča, 118 km dlje. Proga je bila speljana položno, a skupaj se nabere približno 770 metrov vzpona: od morja na obali do 309 m pri Grožnjanu na 62. kilometru. Podatki o krajih zajemajo le slovenski del. V Italiji in na Hrvaškem še vedno vidiš nastanitve, vodo, servis in znamenitosti, le brez krajev.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Tri slovenske občine si delijo 36 km poti. Koper ima prvih 15 km, mesto je okoli 11. kilometra. Sledi Izola z 8 km okoli 21. kilometra, nato Piran s 13 km okoli 33. kilometra, mimo Strunjana, Portoroža in solin. Od tam naprej je pot vse do Poreča na Hrvaškem."
+    "body": "Tri slovenske občine si delijo 35 km poti. Prvi je Koper, s 15 km od 4. kilometra. Sledi Izola z 8 km od 18. kilometra, nato Piran z 12 km od 26. kilometra, mimo Strunjana, Portoroža in solin. Od tam naprej je pot vse do Poreča na Hrvaškem."
   },
   "stays": {
     "title": "Kje prespati ob Parenzani",
@@ -18,11 +18,11 @@
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Do 150 metrov od poti je 24 javnih točk s pitno vodo: 8 v Kopru, 4 v Izoli, 6 v Piranu in še 6 zunaj Slovenije. Javna servisna stojala so tik ob poti na 5. in 6. kilometru v Kopru, na 30. v Piranu in na 34. pri Sečoveljskih solinah, naprej pa še na 60., 97., 116. in 118. kilometru. Kolesarske trgovine najlaže najdeš v Kopru in Izoli; Bike Art v Piranu je 36 metrov od poti na 29. kilometru, Bike & gift shop Parenzana pa stoji ob poti na 96. kilometru. Več polnilnic na seznamu je za avtomobile. Za e-kolo uporabi kolesarnico s polnjenjem pri Sečoveljskih solinah na 34. kilometru ali bokse Kaluu v Izoli na 21. kilometru in pri letališču Portorož na 36. kilometru."
+    "body": "Do 150 metrov od poti je 24 javnih točk s pitno vodo: 8 v Kopru, 4 v Izoli, 6 v Piranu in še 6 zunaj Slovenije. Javna servisna stojala so tik ob poti na 5. in 6. kilometru v Kopru, na 30. v Piranu in na 34. pri Sečoveljskih solinah, naprej pa še na 60., 97., 116. in 118. kilometru. Kolesarske trgovine najlaže najdeš v Kopru in Izoli; Bike Art v Piranu je 36 metrov od poti na 29. kilometru, Bike & gift shop Parenzana pa stoji ob poti na 96. kilometru. Voziš e-kolo? Šest polnilnic je označenih za kolesa: dve blizu začetka na 1. kilometru, tri v Kopru na 5., 13. in 16. kilometru ter ena na Hrvaškem na 56. kilometru."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Šest postankov, po vrsti, kot prideš do njih. V Kopru, približno kilometer od poti na 16. kilometru, si na starem glavnem trgu stojita nasproti Pretorska palača in Loža, doprsni kip pa spominja na Petra Pavla Vergerija, ki se je rodil v mestu. Ostanki rimskega pristanišča Haliaetum so pri Izoli na 23. kilometru. Muzej solinarstva v Sečoveljskih solinah je 750 metrov od poti na 40. kilometru. Globoko v Istri je jama Baredine 450 metrov od poti na 110. kilometru."
+    "body": "Šest postankov, po vrsti, kot prideš do njih. V Kopru, približno kilometer od poti na 16. kilometru, si na starem glavnem trgu stojita nasproti Pretorska palača in Loža, v bližnji palači Belgramoni Tacco pa je pokrajinski muzej. Ostanki rimskega pristanišča Haliaetum so pri Izoli na 23. kilometru. Muzej solinarstva v Sečoveljskih solinah je 752 metrov od poti na 40. kilometru. Globoko v Istri je jama Baredine 451 metrov od poti na 110. kilometru."
   },
   "from": "Milje",
   "to": "Poreč",
@@ -42,11 +42,11 @@
     "24764372": "Kavarna v Izoli.",
     "7619a62b": "Picerija v Izoli.",
     "fcb516a6": "Kavarna za kavo, sladoled, torte in koktajle.",
-    "c2aa5fcf": "Peter Pavel Vergerij, cerkveni mož iz 16. stoletja, se je rodil v Kopru. Njegov doprsni kip stoji na Vergerijevem trgu.",
     "7f00e46d": "Beneška gotska palača na koprskem glavnem trgu, dolgo sedež mestne oblasti.",
     "da588a5d": "Beneška gotska loža iz 15. stoletja na koprskem glavnem trgu, nasproti Pretorske palače.",
     "c11b70eb": "Rimsko pristanišče Haliaetum pri Izoli. Ob zelo nizki oseki se še vidijo deli pomola.",
     "038142b5": "Muzej solinarstva v Sečoveljskih solinah, ob meji s Hrvaško.",
-    "517d4642": "Kraška turistična jama v hrvaški Istri, odprta za obiskovalce od leta 1995."
+    "517d4642": "Kraška turistična jama v hrvaški Istri, odprta za obiskovalce od leta 1995.",
+    "f04d518b": "Palača iz časa okoli leta 1600 v starem mestnem jedru Kopra, danes dom Pokrajinskega muzeja Koper."
   }
 }
