@@ -595,9 +595,16 @@ function signedRouteStructuredNodes(page, origin) {
 }
 
 /** Published page path for a signed route by its code, for links from town pages. */
-function signedRouteHref(code, lang, name) {
+function signedRouteHref(code, lang, name, areaCode) {
   // Two different routes can share a code (D2), so the official name must match too.
-  const route = ROUTES.find((r) => r.code && r.code === code && (!name || r.official_name === name) && routeLangs(r).includes(lang));
+  const route = ROUTES.find(
+    (r) =>
+      r.code &&
+      r.code === code &&
+      (!name || r.official_name === name) &&
+      routeLangs(r).includes(lang) &&
+      (!areaCode || (r.towns || []).some((town) => town.area_code === areaCode))
+  );
   return route ? `.${routePath(route, lang)}.html` : "";
 }
 

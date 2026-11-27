@@ -11,7 +11,7 @@ Hand-written material lives next to it and is never overwritten:
   curation.json      optional {"exclude": [place ids]} for picks a person rejected
 
 Reads the production database (SELECT only, see db.py). Outside services get
-coordinates and place names only: open-meteo (elevation), Nominatim (end points),
+coordinates and place names only: AWS terrain tiles (elevation), Nominatim (end points),
 Wikidata and Wikimedia Commons (sight names and photos).
 """
 import html
@@ -30,6 +30,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from db import query  # noqa: E402
 from geo import Line, main_line  # noqa: E402
 from names import name_routes  # noqa: E402
+import terrain  # noqa: E402
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 ROUTES_DIR = os.path.join(REPO, "content", "signed-routes")
@@ -46,7 +47,7 @@ SIGHT_KIND = {"historic": "Historic site", "attraction": "Attraction", "viewpoin
 
 
 def get(url, tries=10):
-    """GET a JSON url; on 429 (rate limit) wait and try again. open-meteo's limit is hourly, so waits grow to 10 minutes."""
+    """GET a JSON url; on 429 (rate limit) wait and try again. Waits grow to 10 minutes."""
     for attempt in range(tries):
         try:
             return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=45))
@@ -58,21 +59,9 @@ def get(url, tries=10):
             time.sleep(wait)
 
 
-# Elevations do not change: keep every looked-up point so a re-run asks open-meteo only for new ones.
-ELEVATION_CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".elevation-cache.json")
-
-
 def elevations(points):
-    cache = json.load(open(ELEVATION_CACHE)) if os.path.exists(ELEVATION_CACHE) else {}
-    key = lambda c: f"{c[1]:.5f},{c[0]:.5f}"
-    missing = [c for c in dict.fromkeys(map(tuple, points)) if key(c) not in cache]
-    for i in range(0, len(missing), 100):
-        chunk = missing[i : i + 100]
-        values = get("https://api.open-meteo.com/v1/elevation?" + urllib.parse.urlencode({"latitude": ",".join(f"{c[1]:.5f}" for c in chunk), "longitude": ",".join(f"{c[0]:.5f}" for c in chunk)}))["elevation"]
-        cache.update({key(c): v for c, v in zip(chunk, values)})
-        json.dump(cache, open(ELEVATION_CACHE, "w"))
-        time.sleep(2)
-    return [cache[key(c)] for c in points]
+    """Heights for points along the line, from the public AWS terrain tiles (see terrain.py)."""
+    return terrain.heights(points)
 
 
 def strip_tags(text):
@@ -282,7 +271,7 @@ def export(entry):
     # Climb: elevation every ~250 m along the line, lightly smoothed, counting rises of 5 m or more.
     steps = max(2, int(line.km / 0.25))
     samples = [line.at_km(line.km * i / steps) for i in range(steps + 1)]
-    # A re-run over the same line keeps the climb already worked out (open-meteo has an hourly limit).
+    # A re-run over the same line keeps the climb already worked out.
     previous_file = os.path.join(folder, "data.json")
     previous = json.load(open(previous_file)) if os.path.exists(previous_file) else {}
     same_line = previous.get("line") and abs(previous.get("km_exact", -1) - round(line.km, 1)) < 0.15 and previous["line"][0] == line.thinned()[0]
@@ -302,7 +291,7 @@ def export(entry):
         top = max(range(len(elevation)), key=lambda i: elevation[i])
         ends = {"start": reverse(*path[0]), "end": reverse(*path[-1]), "high": reverse(*line.at_km(line.km * top / steps))}
         climb = {
-            "climb_m": int(round(up, -1)), "descent_m": int(round(down, -1)), "climb_source": "open-meteo elevation, sampled every 250 m",
+            "climb_m": int(round(up, -1)), "descent_m": int(round(down, -1)), "climb_source": "AWS terrain tiles (zoom 13), sampled every 250 m",
             "high_m": round(max(elevation)), "high_at_km": round(line.km * top / steps), "high_place": ends["high"], "low_m": round(min(elevation)),
             "start_m": round(elevation[0]), "end_m": round(elevation[-1]),
         }

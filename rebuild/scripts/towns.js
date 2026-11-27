@@ -1206,9 +1206,11 @@ function routesAnchor(town, lang) {
   return town.routes.length ? "#routes" : "";
 }
 
-function signedRouteLink(route, t, lang) {
+function signedRouteLink(route, t, lang, town) {
   if (!route.code) return null;
-  const href = require("./signed-routes").signedRouteHref(route.code, lang, route.name);
+  // Only when the route page's ridden line passes this town: then it is a card in "Routes from here".
+  // A route whose record touches the town but whose line skips it stays in the signed-routes list.
+  const href = require("./signed-routes").signedRouteHref(route.code, lang, route.name, town && (town.area_code || town.slug));
   return href ? { href, label: t.viewRoute, name: `${t.viewRoute}: ${route.code}` } : null;
 }
 
@@ -1228,7 +1230,7 @@ function renderBody(town, t, lang) {
   // linking /tours/<route> (routes-places.js). They used to be cards in the signed-routes rail.
   const routesHere = places().renderRoutesFromHere(town, lang, cardSection, lang === "sl" ? loc(town) : "");
   // A signed route with its own published page is a card in "Routes from here" already.
-  const railRoutes = town.routes.filter((route) => !signedRouteLink(route, t, lang));
+  const railRoutes = town.routes.filter((route) => !signedRouteLink(route, t, lang, town));
   const signed = railRoutes.slice(0, MAX_ROUTES_SHOWN).map((route) => {
     const stops = route.name.split(STOPS).map((part) => part.trim());
     const coded = route.code && stops.length > 1;
