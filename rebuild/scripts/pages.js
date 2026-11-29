@@ -173,6 +173,17 @@ const PAGES = [
     legalKey: "cookies",
   },
   {
+    id: "legal-pages-photo-credits",
+    file: "legal-doc.html",
+    out: "legal-pages/photo-credits.html",
+    path: "/legal-pages/photo-credits",
+    indexable: true,
+    // Built from the town and route data (photo-credits.js), not from legal-src; linked from the Terms.
+    legalDoc: "photo-credits",
+    legalKey: "terms",
+    generatedLegal: true,
+  },
+  {
     id: "legal-pages-impressum",
     file: "legal-doc.html",
     out: "legal-pages/impressum.html",

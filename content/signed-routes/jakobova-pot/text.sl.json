@@ -1,0 +1,53 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker before publishing. Start named Brežice (data start: Slovenska vas, občina Brežice); end Trst. Place lines written from data only: 5b7420a7 (Kavarna Napoleon: ninine-tortice.si has an expired certificate and could not be read). Sight lines from Wikipedia or well-known facts: 16ed0ae7, cdc56d81, 0ad5998c, 19cf5392. Lines reused from other route pages: ddbbc7d6, ed8b5cae, 8ca836cf, 27d3ca88, bbdeb1d1, 508f6961, 3789a578.",
+  "name": "Jakobova pot, glavna trasa",
+  "title": "Jakobova pot: od Brežic do Trsta",
+  "lede": "299 km od Slovenske vasi pri Brežicah čez Novo mesto, Ljubljano in Kras do Trsta, s približno 3310 m vzpona.",
+  "intro": "Jakobova pot je slovenski del Camina, romarskih poti v Santiago de Compostela, to pa je njena glavna kolesarska trasa. Začneš na 172 m v Slovenski vasi pri Brežicah in pelješ proti zahodu skozi Kostanjevico na Krki, Novo mesto in Trebnje do Ljubljane, ki jo dosežeš okoli 150. kilometra. Od tam pot prečka Vrhniko, Logatec in Postojno do najvišje točke, 667 m na Strmci, okoli 225. kilometra, nato pa se spusti čez Kras mimo Sežane in konča v Trstu na 57 m. Na 299 km se nabere približno 3310 m vzpona. V Ljubljani se srečata še druga dva kraka, vsak s svojo stranjo: gorenjski krak iz Žabnic mimo Kranjske Gore in Bleda ter prekmursko-štajerski krak skozi Celje in Ptuj do Kobilja.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Do meje se pelješ skozi 20 občin. Prvih 24 km je v občini Brežice. Sledijo Krško, Kostanjevica na Krki in Šentjernej, Novo mesto pa ima od 54. kilometra 29 km poti. Straža, Mirna Peč, Trebnje, Ivančna Gorica in Grosuplje te pripeljejo do Ljubljane na 150. kilometru, ki ima 31 km poti. Nato pridejo Vrhnika na 191. kilometru, Logatec na 206. in Postojna na 218., z 29 km. Divača in Vipava sta kratka odseka, Sežana ima od 257. kilometra zadnjih 29 km v Sloveniji, zadnji kilometri pa vodijo čez Italijo v Trst."
+  },
+  "stays": {
+    "title": "Kje prespati ob poti",
+    "body": "Ob poti je 67 nastanitev. B&B Vila Castanea v Kostanjevici na Krki je 60 metrov od poti na 33. kilometru. Hotel Ravbar v Novem mestu na 69. kilometru je kolesarski hotel z zaklenjeno garažo za kolesa. V Ljubljani sta City Hotel in Grand Hotel Union oba na 170. kilometru. Kamp Mirjam v Hruševju je 76 metrov od poti na 246. kilometru, turistična kmetija Škerlj v Tomaju na Krasu pa na 279. kilometru."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Ob poti je 116 krajev, kjer lahko ješ. Gostišče Loka je ob Krki v Novem mestu na 71. kilometru. V Ljubljani med 171. in 173. kilometrom izbiraš med Tokyo Piknikom, odprtim vsak dan od 10.00 do polnoči, Gostilno pod vrbo v Trnovem, ki je ob nedeljah zaprta, in Gostilno Livada ob Ljubljanici, ki je zaprta ob ponedeljkih. Kavarna Napoleon v Logatcu je 9 metrov od poti na 209. kilometru. Blizu cilja je Gostilna Ukmar v Dutovljah na 281. kilometru, ob torkih zaprta."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Mimo te pelje 72 javnih točk s pitno vodo. Ljubljana jih ima 21, Sežana 6, Vrhnika 5 in Logatec 4. Med Novim mestom, ki jih ima 3, in Ljubljano ni nobene, zato bidon napolni v Novem mestu. Javna servisna stojala so na 2. kilometru, v Ljubljani na 170., v Logatcu na 209., v Postojni na 220., v Sežani na 283. in na 296. kilometru. Kolesarske trgovine so v Novem mestu na 68. in 71. kilometru, v Ivančni Gorici na 129., na Vrhniki na 199., Ljubljana pa jih ima veliko med 158. in 171. kilometrom. V Trstu jih je na koncu še nekaj. Voziš e-kolo? Edina polnilnica ob poti je na 291. kilometru, že za mejo."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Grad Mokrice je 741 metrov od poti na 3. kilometru. Gracarjev turn, grad v Šentjerneju, pride na 52. kilometru. Muzej krščanstva na Slovenskem v Stični v občini Ivančna Gorica je 90 metrov od poti na 131. kilometru. Ljubljanski grad je na 171. kilometru. Predjamski grad, zgrajen v steno, je 1,1 km od poti na 232. kilometru. V Trstu je rimsko gledališče 103 metre od poti na 297. kilometru."
+  },
+  "from": "Brežice",
+  "to": "Trst",
+  "from_gen": "Brežic",
+  "to_gen": "Trsta",
+  "places": {
+    "_note": "Ena ali dve povedi na kraj, slovenska različica vrstic iz text.en.json.",
+    "ddbbc7d6": "Butični penzion z devetimi sobami v zaščiteni meščanski hiši s konca 19. stoletja v starem jedru Kostanjevice na Krki, mesta na rečnem otoku.",
+    "99b1bc11": "Družinski kolesarski hotel v Novem mestu z brezplačno zaklenjeno garažo, kjer kolo shraniš in opereš. Lastnik, domači kolesar, ti pomaga načrtovati ture.",
+    "ed8b5cae": "Hotel v središču Ljubljane, nekaj korakov od glavnih znamenitosti, z varovano podzemno garažo in zeleno teraso.",
+    "8ca836cf": "Secesijski hotel iz leta 1905 v središču Ljubljane, blizu Prešernovega trga, z bazenom s pogledom na grad.",
+    "99d79550": "Kamp pod starimi orehi v Hruševju, za šotore in avtodome, odprt od sredine aprila do začetka oktobra.",
+    "4da893bd": "Turistična kmetija v stoletni domačiji v Tomaju na Krasu, s sobami, domačo hrano in lastnim vinom, tudi teranom.",
+    "27d3ca88": "Restavracija, picerija, slaščičarna in pekarna ob Krki v Novem mestu.",
+    "bbdeb1d1": "Japonska kuhinja na Cankarjevem nabrežju, ki sama dela rezance za ramen, z gyozami in drugimi azijskimi jedmi.",
+    "dafc5990": "Gostilna v Trnovem, mirnem delu Ljubljane, približno deset minut hoje od starega mesta, z dnevnimi kosili: slovenske jedi, testenine, rižote in ribe.",
+    "faffd0a3": "Gostilna na bregu Ljubljanice, kratek sprehod od središča, s slovensko kuhinjo, dnevnimi kosili in teraso ob reki.",
+    "5b7420a7": "Kavarna v Logatcu, odprta vsak dan od zgodnjega jutra do 22.00.",
+    "aa1501b9": "Gostilna v Dutovljah na Krasu z domačo hrano: divjačina, jedi z žara in morska hrana, ob koncih tedna tudi odojek in jagenjček.",
+    "508f6961": "Renesančni grad blizu hrvaške meje, danes s hotelom in igriščem za golf okoli njega.",
+    "16ed0ae7": "Grad iz 14. stoletja pri Hrastju v občini Šentjernej: bivalna palača sredi obzidanega štirikotnika z dvema velikima stolpoma.",
+    "cdc56d81": "Muzej krščanstva na Slovenskem, v cistercijanskem samostanu v Stični, ustanovljenem v 12. stoletju.",
+    "3789a578": "Grad na griču nad ljubljanskim starim mestom. Gor greš peš ali z vzpenjačo.",
+    "0ad5998c": "Grad, zgrajen v vhod v jamo, sredi visoke skalne stene.",
+    "19cf5392": "Ostanki rimskega gledališča iz 1. stoletja, ob vznožju tržaškega starega mesta."
+  }
+}

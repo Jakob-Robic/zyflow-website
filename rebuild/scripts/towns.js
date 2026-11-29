@@ -181,6 +181,7 @@ const TEXT = {
     sightsTitle: "Worth a stop",
     moreSightsTitle: "more to see",
     photo: "Photo",
+    hoursSite: "Hours on their website",
     asideTitle: (t) => `In ${t.name}:`,
     asideItems: (t) => [
       // No claim about routes where the map has none: that is a gap in the data, not a fact about the town.
@@ -344,6 +345,7 @@ const TEXT = {
           : `${cap(loc(t))} ni javne polnilnice za e-kolesa.`,
     sightsTitle: "Vredno postanka",
     photo: "Foto",
+    hoursSite: "Ure na njihovi spletni strani",
     asideTitle: (t) => `${cap(loc(t))}:`,
     asideItems: (t) => [
       t.counts.routes ? slPl(t.counts.routes, ["označena kolesarska pot", "označeni kolesarski poti", "označene kolesarske poti", "označenih kolesarskih poti"]) : slPl(t.counts.sights, ["znamenitost", "znamenitosti", "znamenitosti", "znamenitosti"]),
@@ -896,7 +898,7 @@ function placeRow(place, t) {
  * The route card without its photo: a lead mark (map pin or route colour),
  * name, a line of facts, a short description, and a foot with one figure and a link.
  */
-function infoCard({ pin, color, name, facts = [], desc, value = "", unit = "", link }) {
+function infoCard({ pin, color, name, facts = [], detail = "", hours = "", desc, value = "", unit = "", link, lon, lat }) {
   const meta = facts
     .filter(Boolean)
     .map(
@@ -912,17 +914,20 @@ function infoCard({ pin, color, name, facts = [], desc, value = "", unit = "", l
   const cta = link
     ? `<a class="tour-card__cta" href="${esc(link.href)}"${link.name ? ` aria-label="${esc(link.name)}"` : ""}${link.external ? ' target="_blank" rel="noopener nofollow"' : ""}><span>${esc(link.label)}</span> <img src="./assets/images/icons/arrow-right-sm.svg" alt="" aria-hidden="true" width="18" height="18" /></a>`
     : "";
-  return `      <article class="tour-card town-place">
+  const at = lon != null && lat != null ? ` data-lon="${esc(lon)}" data-lat="${esc(lat)}" data-name="${esc(name)}"` : "";
+  return `      <article class="tour-card town-place"${at}>
         <div class="tour-card__body">
           <div class="town-place__head">
             ${lead}
             <div>
               <h3 class="tour-card__name">${esc(name)}</h3>
               ${meta ? `<div class="tour-card__meta town-place__meta">${meta}</div>` : ""}
+              ${detail ? `<p class="town-place__detail">${esc(detail)}</p>` : ""}
+              ${hours ? `<p class="town-place__hours">${esc(hours)}</p>` : ""}
             </div>
           </div>
           ${desc ? `<p class="tour-card__desc town-place__desc">${esc(desc)}</p>` : ""}
-          ${value || cta ? `<div class="tour-card__foot"><p class="tour-card__price">${esc(value)}<span>${esc(unit)}</span></p>${cta}</div>` : ""}
+          ${value || cta ? `<div class="tour-card__foot${value ? "" : " tour-card__foot--cta"}">${value ? `<p class="tour-card__price">${esc(value)}<span>${esc(unit)}</span></p>` : ""}${cta}</div>` : ""}
         </div>
       </article>`;
 }
@@ -987,16 +992,58 @@ function readableHours(hours, lang = "en") {
     .replace(/^./, (c) => c.toUpperCase());
 }
 
+/**
+ * Opening hours for a card: one short line in one format ("Every day, 12:00 to 22:00"), or a
+ * pointer to the website when the map data has more than two rules, rules that overlap
+ * (Friday twice) or anything we cannot read cleanly.
+ */
+function shortHours(hours, t) {
+  if (!hours) return "";
+  const rules = String(hours)
+    .replace(/\bPH\s*,\s*|\s*,\s*PH\b|;\s*PH\s+off/g, "")
+    .split(/\s*;\s*|,\s*(?=(?:Mo|Tu|We|Th|Fr|Sa|Su)\b)/)
+    .filter(Boolean);
+  const order = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"];
+  const seen = new Set();
+  const lines = [];
+  for (const rule of rules) {
+    const m = rule.trim().match(/^(Mo|Tu|We|Th|Fr|Sa|Su)(?:\s*[–-]\s*(Mo|Tu|We|Th|Fr|Sa|Su))?\s+(\d{1,2})(?::(\d{2}))?\s*[–-]\s*(\d{1,2})(?::(\d{2}))?$/);
+    if (!m) return t.hoursSite;
+    const from = order.indexOf(m[1]);
+    const to = order.indexOf(m[2] || m[1]);
+    if (to < from) return t.hoursSite;
+    for (let d = from; d <= to; d++) {
+      if (seen.has(d)) return t.hoursSite;
+      seen.add(d);
+    }
+    const hhmm = (h, mm) => `${String(h).padStart(2, "0")}:${mm || "00"}`;
+    const days = from === 0 && to === 6 ? "Mo–Su" : m[2] ? `${m[1]}–${m[2]}` : m[1];
+    lines.push(`${days} ${hhmm(m[3], m[4])}–${hhmm(m[5], m[6])}`);
+  }
+  if (!lines.length || lines.length > 2) return t.hoursSite;
+  const text = readableHours(lines.join("; "), t.lang);
+  return text.length > 60 ? t.hoursSite : text;
+}
+
+/** A description that only repeats the card (type and town, hours, distance) is left out. */
+function usefulDesc(desc) {
+  if (!desc) return "";
+  const filler =
+    /^(A|An|The) [^.,]{0,40}? (in|na|v) [^.,]+?(, (open|odprt)[^.]*| ?, ?\d+ (metres|metrov) (from|od) [^.]*)?\.$|^The (restaurant|café|cafe) of [^.]+\.$/i;
+  return filler.test(desc.trim()) ? "" : desc;
+}
+
 function placeCard(place, t) {
-  const [value, unit] = place.near ? t.fromRouteShort(place.near) : ["", ""];
+  // One detail line (how far from which route), then the hours on a line of their own.
+  const detail = place.near ? t.fromRouteShort(place.near).join("").replace(" · ", " ") : place.kind;
   return infoCard({
     pin: pinFor(place.pin),
     name: place.name,
-    // One fact line only: opening hours where we have them, otherwise the type.
-    facts: [readableHours(place.hours, t.lang) || place.kind],
-    desc: place.about || (place.aboutShort ? `${cap(place.aboutShort)}.` : t.placeFallback(place.kind, null)),
-    value,
-    unit,
+    detail,
+    hours: shortHours(place.hours, t),
+    desc: usefulDesc(place.about || (place.aboutShort ? `${cap(place.aboutShort)}.` : "")),
+    lon: place.lon,
+    lat: place.lat,
     link: place.site
       ? {
           href: place.site.url,
@@ -1068,16 +1115,15 @@ function sightCard(sight, town, t) {
           <img src="${esc(sight.image.src)}" alt="${esc(`${sight.name}, ${town.name}`)}" loading="lazy" decoding="async" />
           <div class="tour-card__loc">
             <div class="tour-card__pin"><img src="./assets/images/icons/location.svg" alt="" aria-hidden="true" /></div>
-            <div class="tour-card__loc-text"><span>${esc(town.name)}</span><span>${esc(sight.kind)}</span></div>
+            <div class="tour-card__loc-text"><span>${esc(sight.label || town.name)}</span></div>
           </div>
         </div>
         <div class="tour-card__body">
           <div>
             <h3 class="tour-card__name">${esc(sight.name)}</h3>
-            <div class="tour-card__meta"><span>${esc(sight.near ? t.fromRoute(sight.near) : sight.kind)}</span></div>
+            <div class="tour-card__meta"><span>${esc(sight.meta || (sight.near ? `${sight.kind} · ${t.fromRoute(sight.near)}` : sight.kind))}</span></div>
           </div>
           <p class="tour-card__desc">${esc(sight.about ? cap(sight.about) : "")}</p>
-          <p class="town-sight__credit">${photoCredit(sight.image, t)}</p>
         </div>
       </article>`;
 }
@@ -1139,7 +1185,7 @@ function renderPhotoHero(town, t, lang) {
       </div>
     </aside>
   </div>
-  <p class="town-hero__credit">${esc(photo.caption)} ${photoCredit(photo, t)}</p>
+  ${photo.caption ? `<p class="town-hero__credit">${esc(photo.caption)}</p>` : ""}
 </section>`;
 }
 
@@ -1206,9 +1252,11 @@ function routesAnchor(town, lang) {
   return town.routes.length ? "#routes" : "";
 }
 
-function signedRouteLink(route, t, lang) {
+function signedRouteLink(route, t, lang, town) {
   if (!route.code) return null;
-  const href = require("./signed-routes").signedRouteHref(route.code, lang, route.name);
+  // Only when the route page's ridden line passes this town: then it is a card in "Routes from here".
+  // A route whose record touches the town but whose line skips it stays in the signed-routes list.
+  const href = require("./signed-routes").signedRouteHref(route.code, lang, route.name, town && (town.area_code || town.slug));
   return href ? { href, label: t.viewRoute, name: `${t.viewRoute}: ${route.code}` } : null;
 }
 
@@ -1218,7 +1266,7 @@ function photoFigure(town, index, t) {
   if (!photo) return "";
   return `      <figure class="tour-article__figure town-figure">
         <img src="${esc(photo.src)}" alt="${esc(photo.caption)}" loading="lazy" decoding="async" />
-        <figcaption class="town-figure__caption">${esc(photo.caption)} ${photoCredit(photo, t)}</figcaption>
+        ${photo.caption ? `<figcaption class="town-figure__caption">${esc(photo.caption)}</figcaption>` : ""}
       </figure>`;
 }
 
@@ -1228,7 +1276,7 @@ function renderBody(town, t, lang) {
   // linking /tours/<route> (routes-places.js). They used to be cards in the signed-routes rail.
   const routesHere = places().renderRoutesFromHere(town, lang, cardSection, lang === "sl" ? loc(town) : "");
   // A signed route with its own published page is a card in "Routes from here" already.
-  const railRoutes = town.routes.filter((route) => !signedRouteLink(route, t, lang));
+  const railRoutes = town.routes.filter((route) => !signedRouteLink(route, t, lang, town));
   const signed = railRoutes.slice(0, MAX_ROUTES_SHOWN).map((route) => {
     const stops = route.name.split(STOPS).map((part) => part.trim());
     const coded = route.code && stops.length > 1;
@@ -1511,7 +1559,7 @@ function injectTown(html, page) {
 module.exports = {
   townOgSources,
   // Shared with signed-routes.js, which builds route pages from the same parts.
-  parts: { esc, readableHours, spokenName, cap, listAnd, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, photoCredit, iconFor, TEXT, TOWN_LANGS },
+  parts: { esc, readableHours, shortHours, usefulDesc, spokenName, cap, listAnd, listAndSl, slPl, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, photoCredit, iconFor, TEXT, TOWN_LANGS },
   showDrafts: () => SHOW_DRAFTS,
   townPath,
   townLangs,

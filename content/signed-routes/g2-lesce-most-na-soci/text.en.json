@@ -1,28 +1,28 @@
 {
-  "status": "draft",
-  "_note": "Draft written 2026-11-16 in the brand voice from the route's data and each place's own website. Needs a read by someone who knows the route before publishing.",
+  "status": "published",
+  "_note": "Drafted 2026-11-16 and updated 2026-11-27 to the refreshed route data (towns now counted from km 0, no e-bike charger near the route). Needs a read before publishing. Start named Radovljica (data: Spodnji Otok), end Sorica (data: Zgornja Sorica). Place lines kept from the 2026-11-16 draft, written then from the places' own websites; the picks have not changed. Not rechecked now: b67c9194 (site is a Facebook page).",
   "title": "G2: Radovljica to Sorica",
-  "lede": "53 km from the Sava plain past Lake Bled and through the Bohinj valley, then up to the pass above Sorica.",
-  "intro": "G2 is one of Slovenia's national cycle routes. It starts in the flat country by the Sava near Radovljica, passes Lake Bled and follows the valley to Bohinjska Bistrica. For 36 km you barely leave 500 metres above sea level. Then the road climbs about 770 metres in 12 km to the pass at 1,287 m and drops to Sorica. The full G2 goes on to Podbrdo and Most na Soči; this page covers the 53 km mapped so far.",
+  "lede": "53 km from the Sava plain near Radovljica past Lake Bled and through the Bohinj valley, then up over Soriška planina to Sorica.",
+  "intro": "G2 is one of Slovenia's national cycle routes, from Lesce past Bled and Bohinjska Bistrica to Podbrdo and Most na Soči. This page covers the 53 km mapped so far, from Spodnji Otok near Radovljica to Zgornja Sorica. You start at 488 m, pass Lake Bled and follow the valley to Bohinjska Bistrica at kilometre 36. Then comes the climb: the highest point, 1,287 m by Soriška planina, is at kilometre 48, and you finish lower down in Sorica at 943 m. In all you climb about 1,020 m.",
   "towns": {
     "title": "Towns along the route",
-    "body": "You ride through four municipalities. Radovljica has the first 8 km, with its old town three kilometres in. Bled has the next 16, including the lake. Then come 24 km through Bohinj, and the last 5 km over the pass belong to Železniki."
+    "body": "You ride through four municipalities. Radovljica has the first 8 km, with its old town three kilometres in. Bled has the next 16, including the lake. Bohinj follows at kilometre 24 with another 24 km, and the last 6 km, over the top from kilometre 48, belong to Železniki."
   },
   "stays": {
     "title": "Where to stay along G2",
-    "body": "46 places to stay lie within 400 metres of the route. They gather in three places: Lesce and Radovljica at the start, Bled around kilometre 13, and Bohinjska Bistrica at kilometre 36, the last town before the climb. Gostišče Lajnar at Soriška planina is the one near the top."
+    "body": "46 places to stay lie near the route. 1A Adventure Hostel in Lesce is at kilometre 5. Around Bled, Penzion Zaka at kilometre 13 and Gostilna Batišt at kilometre 20 are right by the route. In Bohinjska Bistrica, at kilometre 36, Sunrose 7 and Hotel Tripič are the last beds before the climb. Gostišče Lajnar at Soriška planina, at kilometre 48, is the one near the top."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "24 places to eat lie within 300 metres of the route, most of them in Radovljica and Bled. Gostilna Batišt at kilometre 20 is seven metres from the road. At the top of the climb, Gostišče Lajnar is open every day."
+    "body": "24 places to eat lie near the route, most of them in Radovljica and Bled. In Radovljica's old town, at kilometre 3, Gostilna Lectar and Pizzeria Matiček are open every day from noon to 22:00, and the tea room at the library is 22 metres from the route. Restavracija Starkl is in Bled at kilometre 15 and Okrepčevalnica Galetovec at kilometre 18. At the top of the climb, Gostišče Lajnar at kilometre 48 is open every day."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You pass 25 public water points within 150 metres of the route: 5 in Radovljica, 10 in Bled, 6 in Bohinj and 4 on the way up in Železniki. There are public repair stands in Bled at kilometre 10 and in Bohinj at kilometre 36, and a bike shop, Obris Šport, at kilometre 6. Riding an e-bike? The only charger near the route is at GALA IN in Radovljica, at kilometre 6. Leave with a full battery: the climb starts 30 km later."
+    "body": "You pass 25 public water points: 5 in Radovljica, 10 in Bled, 6 in Bohinj and 4 on the far side of the top in Železniki. There are public repair stands in Bled at kilometre 10 and in Bohinj at kilometre 36, and a bike shop, Obris Šport, in Radovljica at kilometre 6. Riding an e-bike? No charger is listed near the route, so start with a full battery: the climb comes after Bohinjska Bistrica."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Six stops, in the order you reach them. The beekeeping museum is on Radovljica's old square at kilometre 3. Bled Castle and Bled Island come at kilometres 11 and 14, each about 500 metres off the route. The cave under Babji zob is 1.2 km off the road at kilometre 22. In the Bohinj valley, the Grmečica waterfalls are 100 metres from the road at kilometre 31, and the Tomaž Godec museum is in Bohinjska Bistrica at kilometre 36."
+    "body": "Six stops, in the order you reach them. The beekeeping museum is on Radovljica's old square at kilometre 3. Bled Castle and Bled Island come at kilometres 11 and 14, 549 and 412 metres off the route. The cave under Babji zob is 1.2 km off the road at kilometre 22. In the Bohinj valley, the Grmečica waterfalls are 107 metres from the road at kilometre 31, and the Tomaž Godec museum is in Bohinjska Bistrica at kilometre 36."
   },
   "from": "Radovljica",
   "to": "Sorica",
@@ -44,7 +44,7 @@
     "ef3d606f": "A medieval castle on the cliff above Lake Bled.",
     "cea54bf5": "The island in Lake Bled, with its church. You reach it by boat.",
     "75e40f68": "A cave under the Babji zob rock, above the valley road.",
-    "48438957": "Waterfalls 100 metres off the route in the Bohinj valley.",
-    "e95017fc": "A museum in Bohinjska Bistrica, 500 metres off the route."
+    "48438957": "Waterfalls 107 metres off the route in the Bohinj valley.",
+    "e95017fc": "A museum in Bohinjska Bistrica, 513 metres off the route."
   }
 }

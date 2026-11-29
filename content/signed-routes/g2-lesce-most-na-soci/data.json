@@ -9,7 +9,7 @@
  "level": "National route",
  "kind": "road",
  "country": "Slovenia",
- "checked": "2026-11-16",
+ "checked": "2026-11-27",
  "km": 53,
  "km_exact": 52.8,
  "mapped_km": 53.1,
@@ -3524,28 +3524,28 @@
    "area_code": "radovljica",
    "region": "Gorenjska",
    "km_inside": 8,
-   "at_km": 4
+   "at_km": 0
   },
   {
    "name": "Bled",
    "area_code": "bled",
    "region": "Gorenjska",
    "km_inside": 16,
-   "at_km": 17
+   "at_km": 8
   },
   {
    "name": "Bohinj",
    "area_code": "bohinj",
    "region": "Gorenjska",
    "km_inside": 24,
-   "at_km": 42
+   "at_km": 24
   },
   {
    "name": "Železniki",
    "area_code": "gelezniki",
    "region": "Gorenjska",
-   "km_inside": 5,
-   "at_km": 50
+   "km_inside": 6,
+   "at_km": 48
   }
  ],
  "counts": {
@@ -3554,7 +3554,7 @@
   "food": 24,
   "water": 25,
   "repair": 3,
-  "chargers": 1
+  "chargers": 0
  },
  "stays": [
   {
@@ -3883,16 +3883,6 @@
    "m": 19,
    "lon": 14.1590028,
    "lat": 46.3609861
-  },
-  {
-   "id": "6e67e7ec-4160-4fd3-a579-c3f0284697c7",
-   "name": "Restaurant, Pizzeria, Brewery – GALA IN",
-   "type": "charging_station",
-   "town": "Radovljica",
-   "km": 6,
-   "m": 565,
-   "lon": 14.1530928534481,
-   "lat": 46.3687586551695
   },
   {
    "id": "d632d941-d049-428d-975d-c5c5e33d6949",

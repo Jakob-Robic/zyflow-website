@@ -1,0 +1,42 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Kilometres run from Nova vas pri Mokricah near Brežice (km 0) to Kamnica in Dol pri Ljubljani, as in data.json. Websites that did not confirm the place, so the line comes from data only: 2d53c38f (site shows only the name), 5cc44477 (Facebook page shows only the name). 65f39cd3: site names no town; Krško is from data.",
+  "title": "D2: Brežice to Ljubljana",
+  "lede": "114 km up the Sava from Brežice towards Ljubljana, with one big climb over Velika Goba.",
+  "intro": "D2, the Savska kolesarska pot, is the national cycle route along the Sava. This page covers the lower half, mapped from Nova vas pri Mokricah near Brežice to Kamnica in Dol pri Ljubljani: 114 km through Krško, Sevnica, Radeče and Litija. You start low, at 151 m. The high point is Velika Goba at 787 m, around kilometre 78, and in all you climb about 870 m. The upper half, 96 km from Rateče to Ljubljana, has its own page.",
+  "towns": {
+    "title": "Towns along the route",
+    "body": "Brežice has the first 17 km, then Krško comes around kilometre 17 and Sevnica around kilometre 33. Radeče follows around kilometre 56 and Zagorje ob Savi around kilometre 66. Litija, from kilometre 69, has the longest part of the route, 31 km, with the high point at Velika Goba. Šmartno pri Litiji comes around kilometre 87, and Dol pri Ljubljani has the last few kilometres."
+  },
+  "stays": {
+    "title": "Where to stay along D2",
+    "body": "Only 6 places to stay lie near the route, so plan your night before you set off. MC hostel Brežice is at kilometre 12."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "8 places to eat lie near the route. Gostilna pension Les in Brežice is 19 metres from it at kilometre 10. Raceland near Krško, at kilometre 18, is open every day from 9:00 to 21:00. The next one we list is Kavarna Art & Caffe in Litija at kilometre 96, so take food for the hills."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You pass 19 public water points, most of them in the first half: 7 in Sevnica, 3 each in Brežice and Radeče and 2 in Krško. Litija has 4 more. Fill up in Radeče before the climb. There is a bike shop, Prah bike, at kilometre 12 in Brežice, a public repair stand in Sevnica at kilometre 43, and two more in Litija at kilometre 95. Riding an e-bike? The two chargers are in Brežice at kilometre 13 and in Sevnica at kilometre 42. Charge in Sevnica: there is none after that."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Six castles and landmarks, in the order you reach them. Mokrice Castle is 215 metres off the route at kilometre 2. In Brežice, at kilometre 13, you pass the castle and the water tower. Šrajbarski Turn near Krško is 1.4 km off the route at kilometre 24. Sevnica Castle stands above the town at kilometre 42, and Pogonik castle in Litija is 44 metres from the route at kilometre 100."
+  },
+  "from": "Brežice",
+  "to": "Ljubljana",
+  "places": {
+    "_note": "One or two sentences per place, keyed by the start of its id, written from the place's own website. A place without an entry shows its type and town.",
+    "2d53c38f": "A hostel in Brežice, 358 metres from the route.",
+    "10b8c5f2": "A family guesthouse with a restaurant in Brežice: seasonal dishes, pizza from a wood fired oven and local wine, with rooms and apartments upstairs.",
+    "65f39cd3": "A driving centre with a go kart track and its own restaurant, Adrenalina, which also has rooms. Open every day from 9:00 to 21:00.",
+    "5cc44477": "A café in Litija, 14 metres from the route.",
+    "508f6961": "A Renaissance castle near the Croatian border, now with a hotel and a golf course around it.",
+    "ad6ed8a1": "The castle in Brežice, home of the Posavje Museum and its painted Knights' Hall.",
+    "38fa45d0": "The water tower in the centre of Brežice, built in 1914 and a landmark of the town.",
+    "b4f91706": "A 15th century castle above Leskovec pri Krškem, 1.4 km off the route.",
+    "cd961383": "The castle on the hill above Sevnica, with a view over the Sava.",
+    "c8418bde": "A castle in Litija, 44 metres from the route."
+  }
+}

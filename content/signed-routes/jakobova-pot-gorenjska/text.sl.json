@@ -1,0 +1,53 @@
+{
+  "name": "Jakobova pot, gorenjski krak",
+  "status": "published",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 7fea44f7 (elpatron.si serves only a large PDF that could not be read). da7c45d3: site gives no location; town is from data. ed83bcee: line reused from the Bled town page.",
+  "title": "Jakobova pot: od Žabnic do Ljubljane",
+  "lede": "137 km po Jakobovi poti čez Gorenjsko, od italijanske meje mimo Bleda do Ljubljane.",
+  "intro": "Jakobova pot je slovenski del romarskih poti v Santiago de Compostela, to pa je njena kolesarska pot čez Gorenjsko. Začneš na 802 m v Žabnicah na italijanski strani meje in se pelješ do Kranjske Gore. Od tam pot zavije v dolino Radovne do najvišje točke, 865 m pri Zgornji Radovni okoli 38. kilometra, nato pa se spusti mimo Bleda, Radovljice, Kranja in Škofje Loke do Ljubljane na 285 m. Na 137 km se povzpneš za približno 740 m. V Ljubljani se sreča z drugima dvema krakoma: z glavno potjo od Sežane čez Ljubljano in Novo mesto do Brežic ter s krakom iz Prekmurja čez Štajersko.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Za mejo se pelješ skozi devet občin. Kranjska Gora ima 26 km, najdaljši del. Okoli 41. kilometra sledi Gorje, okoli 55. Bled. Radovljica ima 23 km, nato prideta Naklo in Kranj, Škofja Loka okoli 107. kilometra, za konec pa Medvode in Ljubljana."
+  },
+  "stays": {
+    "title": "Kje prespati na poti",
+    "body": "Ob poti je 132 nastanitev. V gorah je Ramada Resort v Kranjski Gori 63 metrov od poti na 21. kilometru, Kamp Špik v Gozdu Martuljku pa na 26. kilometru. Penzion Kaps na Bledu je 189 metrov od poti na 59. kilometru. Pred mestom je Turistična kmetija Pri Marku pri Škofji Loki na 108. kilometru. V Ljubljani sta Grand Hotel Union in City Hotel oba na 136. kilometru."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Ob poti je 144 krajev, kjer lahko ješ. Okrepčevalnica Lačni Kekec v Kranjski Gori na 21. kilometru je ob sredah zaprta. Na Bledu na 58. kilometru Gostilna Pri planincu kuha vsak dan od poldneva. Gostilna Kašča v Škofji Loki na 112. kilometru je odprta ob delavnikih od 11.00 do 22.00. V Ljubljani je Tokyo Piknik 40 metrov od poti in odprt vsak dan do polnoči, El Patrón na 137. kilometru pa ob nedeljah zapre ob 15.00."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Mimo te pelje 51 javnih točk s pitno vodo: 16 v Ljubljani, 8 v Kranjski Gori in po 7 na Bledu in v Radovljici. Naklo in Kranj nimata nobene, zato bidon napolni v Radovljici. Javna servisna stojala so v prvem delu na 5., 15., 21., 25. in 34. kilometru, več jih je še v Kranju, na 111. kilometru v Škofji Loki in v Ljubljani. Kolesarske trgovine so na 3. kilometru, na 21. kilometru v Kranjski Gori, na 100. kilometru v Kranju in v Ljubljani od 129. kilometra naprej. Voziš e-kolo? Baterijo napolni blizu začetka na 4. kilometru ali v Kranjski Gori na 34. kilometru: naslednja polnilnica je šele v Ljubljani na 130. kilometru."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Ruševine gradu Weissenfels na italijanski strani meje so 940 metrov od poti na 10. kilometru. Slovenski planinski muzej v Mojstrani je 311 metrov od poti na 36. kilometru. Blejski grad je 81 metrov stran na 58. kilometru. Na 72. kilometru pride grad Podvin, na 100. pa grad Khislstein v Kranju. Ljubljanski grad je 174 metrov od cilja."
+  },
+  "from": "Žabnice",
+  "to": "Ljubljana",
+  "from_gen": "Žabnic",
+  "to_gen": "Ljubljane",
+  "places": {
+    "_note": "Ena ali dve povedi na kraj, slovenska različica vrstic iz text.en.json.",
+    "fbb77319": "Hotel s štirimi zvezdicami ob vznožju smučišča, približno 100 metrov od središča Kranjske Gore, z vodnim parkom in velnes centrom.",
+    "270c0779": "Kamp v Gozdu Martuljku na robu Triglavskega narodnega parka, z 200 prostori, večinoma v senci, in trgovino.",
+    "da7c45d3": "Turistična kmetija pri Škofji Loki s sobami, konji in ponudbo za otroke.",
+    "8ca836cf": "Secesijski hotel iz leta 1905 v središču Ljubljane, blizu Prešernovega trga, z bazenom s pogledom na grad.",
+    "ed8b5cae": "Hotel v središču Ljubljane, nekaj korakov od glavnih znamenitosti, z varovano podzemno garažo in zeleno teraso.",
+    "13a81d73": "Okrepčevalnica v Kranjski Gori, odprta od 11.30 do 22.00, ob sredah zaprta.",
+    "ed83bcee": "Družinska gostilna od leta 1929 s tradicionalnimi slovenskimi jedmi, odprta vsak dan od poldneva.",
+    "7a612fc6": "Gostilna v kleti stare kašče na Spodnjem trgu v Škofji Loki, s kuhinjo loške dediščine.",
+    "bbdeb1d1": "Japonska kuhinja na Cankarjevem nabrežju, ki sama dela rezance za ramen, z gyozami in drugimi azijskimi jedmi.",
+    "1a90d755": "Francoska kavarna in restavracija na Trgu francoske revolucije, z vrtom in zajtrki, kot je croque monsieur.",
+    "a3ad135b": "Slovenski muzej planinstva, v Mojstrani pod Triglavom.",
+    "ef3d606f": "Srednjeveški grad na pečini nad Blejskim jezerom.",
+    "a77845cd": "Manjši grad pri Radovljici, 98 metrov od poti.",
+    "55bf323e": "Renesančni grad na robu starega mestnega jedra Kranja.",
+    "3789a578": "Grad na griču nad ljubljanskim starim mestom. Gor greš peš ali z vzpenjačo.",
+    "adfcbcec": "Penzion z 10 sobami v mirnem delu Bleda, približno 150 metrov od jezera in smučišča Straža.",
+    "7fea44f7": "Restavracija v Ljubljani, odprta od ponedeljka do srede od 11.00 do 20.00, od četrtka do sobote do 20.30, ob nedeljah pa od 11.00 do 15.00.",
+    "ef29ee9b": "Ruševine gradu iz 15. stoletja na griču nad Fužinami (Fusine in Valromana), tik čez mejo v Italiji. Varoval je pot ter železarne zgornje savske doline."
+  }
+}

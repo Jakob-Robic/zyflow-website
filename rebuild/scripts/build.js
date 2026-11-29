@@ -1436,7 +1436,9 @@ function pageContentPaths(page) {
   if (page.blogKind === "post" && page.translationKey) {
     return [`content/blog/${page.translationKey}`, ...locales];
   }
-  if (page.legalDoc) {
+  if (page.generatedLegal) {
+    rels.push("content/towns", "content/signed-routes", "rebuild/scripts/photo-credits.js");
+  } else if (page.legalDoc) {
     rels.push(
       `rebuild/legal-src/${page.legalDoc}.en.md`,
       `rebuild/legal-src/${page.legalDoc}.sl.md`
@@ -1735,10 +1737,11 @@ function copyCookieConsentAssets() {
 function injectLegalDocument(html, page, locale) {
   if (!page.legalDoc) return html;
   const sourcePath = path.join(ROOT, "legal-src", `${page.legalDoc}.${locale}.md`);
-  if (!fs.existsSync(sourcePath)) {
+  if (!page.generatedLegal && !fs.existsSync(sourcePath)) {
     throw new Error(`Missing legal source: legal-src/${page.legalDoc}.${locale}.md`);
   }
-  const rendered = renderLegalMarkdown(read(sourcePath), {
+  const source = page.generatedLegal ? require("./photo-credits").photoCreditsMarkdown(locale) : read(sourcePath);
+  const rendered = renderLegalMarkdown(source, {
     locale,
     dropUnpublishedDeletion: Boolean(page.dropUnpublishedDeletion),
   });

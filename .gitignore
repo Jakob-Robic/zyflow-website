@@ -27,3 +27,6 @@ content/featured-routes/**/*.zip
 content/featured-routes/**/*.rar
 content/featured-routes/**/*.7z
 content/featured-routes/**/*.pdf
+
+scripts/content-engine/.elevation-cache.json
+scripts/content-engine/.terrain-tiles/

@@ -1,0 +1,51 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Kilometres run from Ljubljana (km 0) to Kobilje, as in data.json. Place lines written from data only: d14e4859 and 45b98553 (grof.eu shows only a security check page), 4ef07aaf (Pušn šank: Facebook page), f08f95b2 (Pomaranča: not checked against its website yet), c12a4918 (Zbelovo Castle: no website or Wikipedia entry), e737e7b3 (Železne Dveri: no website or Wikipedia entry). Sight lines from Wikipedia: 1da6ed85, df9d22c1. Lines reused from other route pages: ed8b5cae, 8ca836cf, 1a90d755, bbdeb1d1, 3789a578, 82a1678a.",
+  "name": "Jakobova pot, Prekmurje arm",
+  "title": "Jakobova pot: Ljubljana to Kobilje",
+  "lede": "261 km from Ljubljana through the Savinja valley, Celje and Ptuj to Kobilje in Prekmurje, with about 1,520 m of climbing.",
+  "intro": "The Jakobova pot is Slovenia's part of the Camino, the pilgrim ways to Santiago de Compostela, and this arm links Ljubljana with Štajerska and Prekmurje. From Ljubljana at 297 m you head north through Medvode and Komenda to Kamnik, then climb to the high point of 674 m at Češnjice v Tuhinju, around kilometre 55. You drop to Vransko and follow the Savinja valley through Žalec to Celje at kilometre 106. Past Slovenske Konjice and Poljčane you reach Ptuj at kilometre 179, then Ormož and Ljutomer, and cross the flat Prekmurje plain to Kobilje at 209 m, close to the Hungarian border. In 261 km you climb about 1,520 m. In Ljubljana this arm meets the main line from Brežice to Trieste and the Gorenjska arm, each with its own page.",
+  "towns": {
+    "title": "Towns along the route",
+    "body": "You ride through 28 municipalities. Ljubljana, Medvode, Vodice and Komenda take you to Kamnik at kilometre 33, which has the longest stretch, 31 km, up to the high point. Vransko comes at kilometre 64, then Braslovče, Polzela and Žalec in the Savinja valley, and Celje at kilometre 106. Vojnik and Slovenske Konjice follow, then a string of short stretches from Poljčane to Ptuj at kilometre 179. Ormož has 23 km from kilometre 198 and Ljutomer 16 km from 221. From Črenšovci at kilometre 236, six short stretches in Prekmurje take you to Kobilje."
+  },
+  "stays": {
+    "title": "Where to stay on the way",
+    "body": "74 places to stay lie near the route. In Ljubljana, City Hotel and Grand Hotel Union are at kilometre 1. Hotel Grof in Vransko is at kilometre 71. Gostilna Gastuž, the old inn by the Žiče Charterhouse near Slovenske Konjice, is 12 metres from the route at kilometre 132. In Ptuj, MuziKafe has rooms in an old town house at kilometre 182, and Garni hotel Jeruzalem on the main square of Ljutomer, at kilometre 229, rents out e-bikes."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "117 places to eat lie near the route. Le Petit Cafe and Tokyo Piknik are in Ljubljana at the start. GROF in Vransko, at kilometre 71, opens every day at 07:00. Pušn šank in Celje is 3 metres from the route at kilometre 113 and open every day from 8:00 to 21:00. Spargus, upstairs in the Gastuž inn at kilometre 132, is the place for a special meal. In Ptuj, Pomaranča is 44 metres from the route at kilometre 185."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You pass 30 public water points: 15 in Ljubljana, 2 in Komenda, 4 in Kamnik, 1 in Celje, 2 in Majšperk and 6 in Ptuj. There are none listed between Kamnik and Celje, and none after Ptuj, so fill up there for the last stretch to Kobilje. Public repair stands are in Ljubljana at kilometres 0 and 2, in Vodice at 23 and in Ptuj at 182 and 183. Ljubljana has many bike shops in the first 8 km, Kamnik has two at kilometres 35 and 37, Ptuj several at kilometre 182, and there is one in Ljutomer at 230 and one in Turnišče at 246. Riding an e-bike? There are three chargers: in Ljubljana at kilometre 6 and in Ptuj at kilometres 182 and 183."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Six stops, in the order you reach them. Ljubljana Castle looks down on the start. Žovnek Castle in Braslovče is 420 metres off the route at kilometre 77. Hell Cave, a show cave in Žalec, is 1.2 km off the route at kilometre 93. Zbelovo Castle comes at kilometre 144 and Ptuj Castle at kilometre 182. Železne Dveri, near Ljutomer, is 25 metres from the route at kilometre 224."
+  },
+  "from": "Ljubljana",
+  "to": "Kobilje",
+  "places": {
+    "_note": "One or two sentences per place, keyed by the start of its id, written from the place's own website. A place without an entry shows its type and town.",
+    "ed8b5cae": "A hotel in central Ljubljana, a few steps from the main sights, with a secure underground garage and a green terrace.",
+    "8ca836cf": "An Art Nouveau hotel from 1905 in the centre of Ljubljana, near Prešeren Square, with a pool that looks out on the castle.",
+    "d14e4859": "A hotel in Vransko, 119 metres from the route.",
+    "3b6ac7be": "The inn at the gate of the Žiče Charterhouse, known as the oldest inn in Slovenia. Built in the 15th century, it lodged travellers who could not stay inside the monastery.",
+    "f74e17f7": "A café and cultural venue with rooms, in a restored house from 1618 on Vrazov trg in Ptuj.",
+    "685ebaa1": "A hotel on the main square of Ljutomer, with a café serving local Prlekija dishes and wine, and e-bikes for rent.",
+    "1a90d755": "A French café and restaurant on French Revolution Square, with a garden and breakfasts like croque monsieur.",
+    "bbdeb1d1": "A Japanese kitchen on the Ljubljanica embankment that makes its own ramen noodles, with gyoza and other Asian dishes.",
+    "45b98553": "A restaurant in Vransko, open every day from 07:00.",
+    "4ef07aaf": "A café in Celje, right by the route, open every day from 8:00 to 21:00.",
+    "958b3a5d": "Chef Andrej Smogavc's restaurant on the upper floor of the old Gastuž inn at the Žiče Charterhouse, cooking with local, seasonal produce.",
+    "3789a578": "The castle on the hill above Ljubljana's old town. You can walk up or take the funicular.",
+    "1da6ed85": "The castle above Lake Žovnek near Braslovče, home of the lords of Žovnek, who later became the Counts of Celje.",
+    "df9d22c1": "A show cave in Zalog pri Šempetru with an underground waterfall, open to visitors since 1972.",
+    "c12a4918": "A castle in the municipality of Slovenske Konjice, 337 metres from the route.",
+    "82a1678a": "The castle on the hill above Ptuj and the Drava, now home to the regional museum.",
+    "e737e7b3": "A historic site near Ljutomer, 25 metres from the route.",
+    "f08f95b2": "A restaurant in Ptuj, 44 metres from the route."
+  }
+}

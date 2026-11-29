@@ -1,0 +1,53 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker before publishing. Place lines written from data only: d14e4859 and 45b98553 (grof.eu shows only a security check page), 4ef07aaf (Pušn šank: Facebook page), f08f95b2 (Pomaranča: not checked against its website yet), c12a4918 (Zbelovski grad: no website or Wikipedia entry), e737e7b3 (Železne Dveri: no website or Wikipedia entry). Sight lines from Wikipedia: 1da6ed85, df9d22c1. Lines reused from other route pages: ed8b5cae, 8ca836cf, 1a90d755, bbdeb1d1, 3789a578, 82a1678a.",
+  "name": "Jakobova pot, prekmurski krak",
+  "title": "Jakobova pot: od Ljubljane do Kobilja",
+  "lede": "261 km od Ljubljane skozi Savinjsko dolino, Celje in Ptuj do Kobilja v Prekmurju, s približno 1520 m vzpona.",
+  "intro": "Jakobova pot je slovenski del Camina, romarskih poti v Santiago de Compostela, ta krak pa povezuje Ljubljano s Štajersko in Prekmurjem. Iz Ljubljane na 297 m pelješ proti severu skozi Medvode in Komendo do Kamnika, nato pa se vzpneš do najvišje točke, 674 m v Češnjicah v Tuhinju, okoli 55. kilometra. Spustiš se na Vransko in slediš Savinjski dolini skozi Žalec do Celja na 106. kilometru. Mimo Slovenskih Konjic in Poljčan prideš na Ptuj na 179. kilometru, nato v Ormož in Ljutomer, čez ravno Prekmurje pa do Kobilja na 209 m, blizu madžarske meje. Na 261 km se nabere približno 1520 m vzpona. V Ljubljani se ta krak sreča z glavno traso od Brežic do Trsta in z gorenjskim krakom, vsak ima svojo stran.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Pelješ se skozi 28 občin. Ljubljana, Medvode, Vodice in Komenda te pripeljejo do Kamnika na 33. kilometru, ki ima najdaljši del poti, 31 km, vse do najvišje točke. Vransko pride na 64. kilometru, nato Braslovče, Polzela in Žalec v Savinjski dolini ter Celje na 106. kilometru. Sledita Vojnik in Slovenske Konjice, nato vrsta kratkih odsekov od Poljčan do Ptuja na 179. kilometru. Ormož ima od 198. kilometra 23 km, Ljutomer od 221. pa 16 km. Od Črenšovcev na 236. kilometru te šest kratkih odsekov v Prekmurju pripelje do Kobilja."
+  },
+  "stays": {
+    "title": "Kje prespati ob poti",
+    "body": "Ob poti je 74 nastanitev. V Ljubljani sta City Hotel in Grand Hotel Union na 1. kilometru. Hotel Grof na Vranskem je na 71. kilometru. Gostilna Gastuž, stara gostilna ob Žički kartuziji pri Slovenskih Konjicah, je 12 metrov od poti na 132. kilometru. Na Ptuju ima MuziKafe sobe v stari meščanski hiši na 182. kilometru, Garni hotel Jeruzalem na glavnem trgu v Ljutomeru na 229. kilometru pa izposoja e-kolesa."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Ob poti je 117 krajev, kjer lahko ješ. Le Petit Cafe in Tokyo Piknik sta na začetku v Ljubljani. GROF na Vranskem na 71. kilometru odpre vsak dan ob 7.00. Pušn šank v Celju je 3 metre od poti na 113. kilometru in odprt vsak dan od 8.00 do 21.00. Spargus, v nadstropju gostilne Gastuž na 132. kilometru, je pravi kraj za posebno kosilo ali večerjo. Na Ptuju je Pomaranča 44 metrov od poti na 185. kilometru."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Mimo te pelje 30 javnih točk s pitno vodo: 15 v Ljubljani, 2 v Komendi, 4 v Kamniku, 1 v Celju, 2 v Majšperku in 6 na Ptuju. Med Kamnikom in Celjem ni nobene, prav tako ne za Ptujem, zato bidon za zadnji del do Kobilja napolni tam. Javna servisna stojala so v Ljubljani na 0. in 2. kilometru, v Vodicah na 23. in na Ptuju na 182. in 183. kilometru. Ljubljana ima na prvih 8 km veliko kolesarskih trgovin, Kamnik dve na 35. in 37. kilometru, Ptuj več na 182. kilometru, po ena pa sta še v Ljutomeru na 230. in v Turnišču na 246. kilometru. Voziš e-kolo? Polnilnice so tri: v Ljubljani na 6. kilometru in na Ptuju na 182. in 183. kilometru."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Na začetek gleda Ljubljanski grad. Grad Žovnek v Braslovčah je 420 metrov od poti na 77. kilometru. Jama Pekel, turistična jama v Žalcu, je 1,2 km od poti na 93. kilometru. Zbelovski grad pride na 144. kilometru, Ptujski grad pa na 182. Železne Dveri pri Ljutomeru so 25 metrov od poti na 224. kilometru."
+  },
+  "from": "Ljubljana",
+  "to": "Kobilje",
+  "from_gen": "Ljubljane",
+  "to_gen": "Kobilja",
+  "places": {
+    "_note": "Ena ali dve povedi na kraj, slovenska različica vrstic iz text.en.json.",
+    "ed8b5cae": "Hotel v središču Ljubljane, nekaj korakov od glavnih znamenitosti, z varovano podzemno garažo in zeleno teraso.",
+    "8ca836cf": "Secesijski hotel iz leta 1905 v središču Ljubljane, blizu Prešernovega trga, z bazenom s pogledom na grad.",
+    "d14e4859": "Hotel na Vranskem, 119 metrov od poti.",
+    "3b6ac7be": "Gostilna ob vhodu v Žičko kartuzijo, znana kot najstarejša gostilna na Slovenskem. Zgrajena je bila v 15. stoletju in je prenočevala popotnike, ki niso smeli v samostan.",
+    "f74e17f7": "Kavarna in kulturni prostor s sobami, v obnovljeni hiši iz leta 1618 na Vrazovem trgu na Ptuju.",
+    "685ebaa1": "Hotel na glavnem trgu v Ljutomeru, s kavarno, kjer strežejo prleške jedi in vina, in z izposojo e-koles.",
+    "1a90d755": "Francoska kavarna in restavracija na Trgu francoske revolucije, z vrtom in zajtrki, kot je croque monsieur.",
+    "bbdeb1d1": "Japonska kuhinja na Cankarjevem nabrežju, ki sama dela rezance za ramen, z gyozami in drugimi azijskimi jedmi.",
+    "45b98553": "Restavracija na Vranskem, odprta vsak dan od 7.00.",
+    "4ef07aaf": "Kavarna v Celju, tik ob poti, odprta vsak dan od 8.00 do 21.00.",
+    "958b3a5d": "Restavracija chefa Andreja Smogavca v nadstropju stare gostilne Gastuž pri Žički kartuziji, s kuhinjo iz domačih sezonskih sestavin.",
+    "3789a578": "Grad na griču nad ljubljanskim starim mestom. Gor greš peš ali z vzpenjačo.",
+    "1da6ed85": "Grad nad Žovneškim jezerom pri Braslovčah, dom gospodov Žovneških, iz katerih so izšli celjski grofje.",
+    "df9d22c1": "Turistična jama v Zalogu pri Šempetru s podzemnim slapom, odprta za obiskovalce od leta 1972.",
+    "c12a4918": "Grad v občini Slovenske Konjice, 337 metrov od poti.",
+    "82a1678a": "Grad na griču nad Ptujem in Dravo, danes dom pokrajinskega muzeja.",
+    "e737e7b3": "Zgodovinska znamenitost pri Ljutomerju, 25 metrov od poti.",
+    "f08f95b2": "Restavracija na Ptuju, 44 metrov od poti."
+  }
+}

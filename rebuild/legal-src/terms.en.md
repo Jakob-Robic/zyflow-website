@@ -1,6 +1,6 @@
 # Zyflow Terms of Service
 
-**Version:** 2.2.0 · **Effective date:** 30 November 2026 · Replaces version 2.1.0 of 26 October 2026
+**Version:** 2.2.1 · **Effective date:** 30 November 2026 · Replaces version 2.2.0 (adds the photo credits paragraph in section 14)
 
 ## 1. Who we are and what these Terms cover
 
@@ -155,6 +155,8 @@ You must not:
 The app, software, design, the Zyflow name and logo, our own texts, curated content and our places database are protected and belong to us or our licensors. Apart from the licence in section 4, these Terms give you no rights to them.
 
 Our places database is the result of substantial investment in obtaining, checking and presenting its contents and is protected as a database under EU law (the database maker's right) and copyright. You may not extract or re-use all or a substantial part of it, or repeatedly and systematically extract smaller parts, without our written consent. Our data may contain markers that let us recognise copies of it.
+
+Some photos on our website are by other photographers and are used under their licences (for example Creative Commons). Their authors and licences are listed on our photo credits page: [https://www.zyflow.eu/legal-pages/photo-credits](https://www.zyflow.eu/legal-pages/photo-credits).
 
 Map data from OpenStreetMap is subject to the Open Database License; these restrictions do not limit your rights to OpenStreetMap data under that licence. If you send us feedback or ideas, we may use them freely without payment; this does not transfer any personal data rights.
 

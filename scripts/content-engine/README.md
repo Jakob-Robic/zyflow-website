@@ -36,7 +36,7 @@ with `TOWNS_DRAFTS=true`).
 - The ends come from that line, not from the route's name.
 - Picks: confirmed places with a working website, spread along the line (the best
   of each sixth first), one per website.
-- Climb: open elevation data sampled every 250 m. An estimate; replace with the
+- Climb: AWS terrain tiles (zoom 13) sampled every 250 m. An estimate; replace with the
   routing engine's figure before publishing.
 
 **After a refresh**, re-read the page texts: they name places and kilometres, and
@@ -132,6 +132,6 @@ python3 scripts/content-engine/route_candidates.py --batch 1
 TOWNS_PUBLIC=true TOWNS_DRAFTS=true node rebuild/scripts/build.js
 ```
 
-Outside services used: open-meteo (elevation), Nominatim (end point names), Wikidata
+Outside services used: AWS terrain tiles (elevation, cached in `.terrain-tiles/`), Nominatim (end point names), Wikidata
 and Wikimedia Commons (sight names and photos). They receive coordinates, place names
 and Wikidata ids only. The review sheet's website check opens the picks' own websites.

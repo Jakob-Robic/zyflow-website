@@ -1,0 +1,93 @@
+/**
+ * Signed route pages (/tours/<route>, /sl/tours/<route>): content checks on every
+ * written text file, and the draft gate. Content checks read the files directly;
+ * the gate test builds into a temp dist like test-towns.js.
+ */
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("fs");
+const os = require("os");
+const path = require("path");
+const { execFileSync } = require("child_process");
+
+const BUILD = path.join(__dirname, "build.js");
+const ROUTES_DIR = path.join(__dirname, "..", "..", "content", "signed-routes");
+const DASHES = /[‒–—―]| - /;
+
+const routes = fs
+  .readdirSync(ROUTES_DIR, { withFileTypes: true })
+  .filter((entry) => entry.isDirectory() && fs.existsSync(path.join(ROUTES_DIR, entry.name, "data.json")))
+  .map((entry) => {
+    const dir = path.join(ROUTES_DIR, entry.name);
+    const text = {};
+    for (const lang of ["en", "sl"]) {
+      const file = path.join(dir, `text.${lang}.json`);
+      if (fs.existsSync(file)) text[lang] = JSON.parse(fs.readFileSync(file, "utf8"));
+    }
+    return { slug: entry.name, data: JSON.parse(fs.readFileSync(path.join(dir, "data.json"), "utf8")), text };
+  });
+const written = routes.filter((r) => Object.keys(r.text).length);
+
+/** All page strings of a text file (bodies, titles, place lines), without keys starting with "_". */
+function pageStrings(text) {
+  const out = [];
+  const walk = (value, key) => {
+    if (key && key.startsWith("_")) return;
+    if (typeof value === "string") out.push(value);
+    else if (value && typeof value === "object") for (const [k, v] of Object.entries(value)) walk(v, k);
+  };
+  walk(text);
+  return out;
+}
+
+test("there are written route pages to check", () => {
+  assert.ok(written.length > 0);
+});
+
+for (const route of written) {
+  test(`${route.slug}: both languages, valid status, no dashes`, () => {
+    assert.ok(route.text.en, "English text exists");
+    assert.ok(route.text.sl, "Slovenian text exists");
+    for (const [lang, text] of Object.entries(route.text)) {
+      assert.ok(["draft", "published"].includes(text.status), `${lang}: status is draft or published`);
+      for (const line of pageStrings(text)) assert.doesNotMatch(line, DASHES, `${lang}: no dash in "${line.slice(0, 80)}"`);
+    }
+    if (route.text.sl.status === "published") assert.ok(route.text.sl.from_gen && route.text.sl.to_gen, "Slovenian ends have genitive forms");
+  });
+
+  test(`${route.slug}: place lines belong to picked places`, () => {
+    const ids = ["stays", "food", "sights"].flatMap((group) => route.data[group].map((p) => String(p.id)));
+    for (const [lang, text] of Object.entries(route.text)) {
+      for (const key of Object.keys(text.places || {}).filter((k) => !k.startsWith("_"))) {
+        assert.ok(ids.some((id) => id.startsWith(key)), `${lang}: place line ${key} has a pick in data.json`);
+      }
+    }
+  });
+}
+
+test("meta descriptions of route pages stay within 160 characters", () => {
+  const prev = process.env.TOWNS_DRAFTS;
+  process.env.TOWNS_DRAFTS = "true";
+  // Fresh module state: signed-routes.js reads TOWNS_DRAFTS through towns.js when loaded.
+  for (const key of Object.keys(require.cache)) if (/rebuild\/scripts\/(towns|signed-routes)\.js$/.test(key)) delete require.cache[key];
+  const { signedRoutePages } = require("./signed-routes");
+  for (const page of signedRoutePages()) {
+    assert.ok(page.seo.description.length <= 160, `${page.path}: ${page.seo.description.length} characters`);
+  }
+  if (prev === undefined) delete process.env.TOWNS_DRAFTS;
+  else process.env.TOWNS_DRAFTS = prev;
+});
+
+test("draft route pages are not built for the live site", () => {
+  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-routes-dist-"));
+  execFileSync(process.execPath, [BUILD], {
+    env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_DRAFTS: "", SITE_INDEX: "" },
+    stdio: "pipe",
+  });
+  for (const route of written) {
+    for (const [lang, text] of Object.entries(route.text)) {
+      const file = path.join(dist, lang === "en" ? "tours" : "sl/tours", `${route.slug}.html`);
+      assert.equal(fs.existsSync(file), text.status === "published", `${lang} ${route.slug}: built only when published`);
+    }
+  }
+});

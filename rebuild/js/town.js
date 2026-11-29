@@ -56,3 +56,40 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
   else boot();
 })();
+
+/**
+ * A place card with a position (data-lon / data-lat) shows that place on the page's map:
+ * a tap scrolls the map into view and asks it to move there (tour-map.js listens).
+ * Links inside the card (Website) keep working as links.
+ */
+(function () {
+  function focus(card) {
+    const lon = parseFloat(card.dataset.lon);
+    const lat = parseFloat(card.dataset.lat);
+    if (Number.isNaN(lon) || Number.isNaN(lat)) return;
+    const map = document.querySelector("[data-tour-map]");
+    const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (map) map.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
+    // The map moves once it is in view, so the rider sees it travel to the place.
+    window.setTimeout(() => document.dispatchEvent(new CustomEvent("zy:place-focus", { detail: { lon, lat } })), reduced ? 0 : 450);
+  }
+  function boot() {
+    document.querySelectorAll(".town-place[data-lon]").forEach((card) => {
+      card.tabIndex = 0;
+      card.setAttribute("role", "button");
+      const label = (document.documentElement.lang || "").startsWith("sl") ? "pokaži na zemljevidu" : "show on map";
+      card.setAttribute("aria-label", `${card.dataset.name || ""}: ${label}`);
+      card.addEventListener("click", (ev) => {
+        if (ev.target.closest("a")) return;
+        focus(card);
+      });
+      card.addEventListener("keydown", (ev) => {
+        if (ev.target !== card || (ev.key !== "Enter" && ev.key !== " ")) return;
+        ev.preventDefault();
+        focus(card);
+      });
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();

@@ -1,0 +1,449 @@
+{
+ "slug": "cerknisko-jezero-rakov-skocjan",
+ "tier": 3,
+ "records": [
+  "dc252e84-0213-4ede-93f9-cb7338aa1b60"
+ ],
+ "code": "8",
+ "official_name": "Cerkniško jezero–Rakov Škocjan",
+ "level": "Signed route",
+ "kind": "mtb",
+ "country": "Slovenia",
+ "checked": "2026-11-27",
+ "km": 1,
+ "km_exact": 1.0,
+ "mapped_km": 46.8,
+ "line_share": 0.02,
+ "from": "Postojna",
+ "to": "Postojna",
+ "ends": {
+  "start": "Postojna",
+  "end": "Postojna",
+  "high": "Postojna"
+ },
+ "climb_m": 0,
+ "descent_m": 10,
+ "climb_source": "AWS terrain tiles (zoom 13), sampled every 250 m",
+ "high_m": 597,
+ "high_at_km": 0,
+ "high_place": "Postojna",
+ "low_m": 575,
+ "start_m": 597,
+ "end_m": 575,
+ "bounds": [
+  14.2158979,
+  45.7208899,
+  14.3852118,
+  45.8085701
+ ],
+ "line": [
+  [
+   14.22143,
+   45.78621
+  ],
+  [
+   14.22128,
+   45.78606
+  ],
+  [
+   14.2212,
+   45.78596
+  ],
+  [
+   14.22115,
+   45.78586
+  ],
+  [
+   14.2211,
+   45.78572
+  ],
+  [
+   14.22107,
+   45.78554
+  ],
+  [
+   14.221,
+   45.78522
+  ],
+  [
+   14.22097,
+   45.78513
+  ],
+  [
+   14.22095,
+   45.78496
+  ],
+  [
+   14.2209,
+   45.78483
+  ],
+  [
+   14.22084,
+   45.78474
+  ],
+  [
+   14.22074,
+   45.78459
+  ],
+  [
+   14.22061,
+   45.78446
+  ],
+  [
+   14.22044,
+   45.78433
+  ],
+  [
+   14.22021,
+   45.78418
+  ],
+  [
+   14.22007,
+   45.7841
+  ],
+  [
+   14.2199,
+   45.78402
+  ],
+  [
+   14.21964,
+   45.78384
+  ],
+  [
+   14.21959,
+   45.78378
+  ],
+  [
+   14.21946,
+   45.78365
+  ],
+  [
+   14.2193,
+   45.78349
+  ],
+  [
+   14.21935,
+   45.78346
+  ],
+  [
+   14.21925,
+   45.78336
+  ],
+  [
+   14.21919,
+   45.78329
+  ],
+  [
+   14.21916,
+   45.78327
+  ],
+  [
+   14.21898,
+   45.78308
+  ],
+  [
+   14.21854,
+   45.78255
+  ],
+  [
+   14.21838,
+   45.78237
+  ],
+  [
+   14.21825,
+   45.78224
+  ],
+  [
+   14.21815,
+   45.78218
+  ],
+  [
+   14.21802,
+   45.7821
+  ],
+  [
+   14.21791,
+   45.78206
+  ],
+  [
+   14.21778,
+   45.78201
+  ],
+  [
+   14.21755,
+   45.78195
+  ],
+  [
+   14.21726,
+   45.78187
+  ],
+  [
+   14.2172,
+   45.78186
+  ],
+  [
+   14.21694,
+   45.78177
+  ],
+  [
+   14.21682,
+   45.78171
+  ],
+  [
+   14.21672,
+   45.78163
+  ],
+  [
+   14.21666,
+   45.78156
+  ],
+  [
+   14.21661,
+   45.78149
+  ],
+  [
+   14.21657,
+   45.78141
+  ],
+  [
+   14.21656,
+   45.78138
+  ],
+  [
+   14.21651,
+   45.78122
+  ],
+  [
+   14.2165,
+   45.78115
+  ],
+  [
+   14.2165,
+   45.7811
+  ],
+  [
+   14.21649,
+   45.781
+  ],
+  [
+   14.21652,
+   45.78082
+  ],
+  [
+   14.21654,
+   45.78072
+  ],
+  [
+   14.21661,
+   45.78037
+  ],
+  [
+   14.21663,
+   45.78029
+  ],
+  [
+   14.2167,
+   45.78
+  ],
+  [
+   14.2167,
+   45.77994
+  ],
+  [
+   14.21667,
+   45.77976
+  ],
+  [
+   14.21664,
+   45.77961
+  ],
+  [
+   14.21654,
+   45.77945
+  ],
+  [
+   14.21642,
+   45.77928
+  ],
+  [
+   14.21637,
+   45.77919
+  ],
+  [
+   14.2163,
+   45.77906
+  ],
+  [
+   14.21627,
+   45.779
+  ],
+  [
+   14.21625,
+   45.77892
+  ],
+  [
+   14.21623,
+   45.77886
+  ],
+  [
+   14.21622,
+   45.77876
+  ],
+  [
+   14.21621,
+   45.77866
+  ],
+  [
+   14.21621,
+   45.77832
+  ]
+ ],
+ "towns": [
+  {
+   "name": "Postojna",
+   "area_code": "postojna",
+   "region": "Primorsko-notranjska",
+   "km_inside": 2,
+   "at_km": 0
+  }
+ ],
+ "counts": {
+  "towns": 1,
+  "stays": 3,
+  "food": 1,
+  "water": 0,
+  "repair": 2,
+  "chargers": 1
+ },
+ "stays": [
+  {
+   "id": "94bbc64f-c63c-45cd-af4f-09342409a7e3",
+   "name": "Center",
+   "kind": "Hotel",
+   "pin": "accommodation",
+   "lon": 14.2162409,
+   "lat": 45.7776401,
+   "town": "Postojna",
+   "km": 1,
+   "m": 75,
+   "site": {
+    "url": "http://www.sport-hotel.si/",
+    "label": "sport-hotel.si"
+   },
+   "hours": null
+  },
+  {
+   "id": "7cae04da-dbe3-456c-8cdd-854957d2b9ea",
+   "name": "Hotel Center Postojna",
+   "kind": "Hotel",
+   "pin": "accommodation",
+   "lon": 14.216435,
+   "lat": 45.777613,
+   "town": "Postojna",
+   "km": 1,
+   "m": 80,
+   "site": {
+    "url": "http://www.hotel-center.eu/",
+    "label": "hotel-center.eu"
+   },
+   "hours": null
+  }
+ ],
+ "food": [
+  {
+   "id": "0616bf5c-d8e6-4066-9678-1885ac246931",
+   "name": "Minutka",
+   "kind": "Restaurant",
+   "pin": "restaurant",
+   "lon": 14.2153392,
+   "lat": 45.7762734,
+   "town": "Postojna",
+   "km": 1,
+   "m": 237,
+   "site": {
+    "url": "https://www.facebook.com/pages/Pizzeria-Minutka/202470873235463",
+    "label": "facebook.com"
+   },
+   "hours": "Mo–Fr 12:00–15:00,18:00–21:00; Sa 17:00–21:00"
+  }
+ ],
+ "sights": [
+  {
+   "id": "71e1c5ae-0123-44ca-8df5-e2db166605e9",
+   "name": "Postojna Cave",
+   "local_name": "Postojnska jama",
+   "kind": "Attraction",
+   "pin": "attraction",
+   "lon": 14.2038553,
+   "lat": 45.7827107,
+   "town": "Postojna",
+   "km": 1,
+   "m": 995,
+   "about": "karst cave system in Slovenia",
+   "wiki": "https://en.wikipedia.org/wiki/Postojna_Cave",
+   "image": {
+    "src": "./assets/images/signed-routes/cerknisko-jezero-rakov-skocjan/sight-71e1c5ae.jpg",
+    "author": "Original uploader was Boštjan Burger (Lander) at sl.wikipedi",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Burger_PostojnskaJama.jpg"
+   }
+  },
+  {
+   "id": "2aca3133-4eba-4abd-87a9-8f567b3876b3",
+   "name": "Inner Carniola Museum",
+   "local_name": "Notranjski muzej Postojna",
+   "kind": "Museum",
+   "pin": "museum",
+   "lon": 14.2174478,
+   "lat": 45.7772334,
+   "town": "Postojna",
+   "km": 1,
+   "m": 154,
+   "about": null,
+   "wiki": null,
+   "image": {
+    "src": "./assets/images/signed-routes/cerknisko-jezero-rakov-skocjan/sight-2aca3133.jpg",
+    "author": "Tiia Monto",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Postojna_museum.jpg"
+   }
+  }
+ ],
+ "service": [
+  {
+   "id": "74f4e045-bbd5-4796-878f-7fa0ba9f35ae",
+   "name": "Center trajnostne mobilnosti Postojna",
+   "type": "charging_station",
+   "town": "Postojna",
+   "km": 1,
+   "m": 435,
+   "lon": 14.2135614,
+   "lat": 45.7748647
+  },
+  {
+   "id": "a7392f2f-19d0-4699-8f1b-b46df9cb8361",
+   "name": "Ceho Bike",
+   "type": "bicycle_shop",
+   "town": "Postojna",
+   "km": 1,
+   "m": 722,
+   "lon": 14.2094194,
+   "lat": 45.7738755
+  },
+  {
+   "id": "78983a94-6ed3-487e-bc69-9080fbd166b5",
+   "name": "Bike repair station",
+   "type": "bicycle_repair",
+   "town": "Postojna",
+   "km": 1,
+   "m": 697,
+   "lon": 14.2210619,
+   "lat": 45.7730396
+  }
+ ],
+ "water_by_town": {
+  "Postojna": 0
+ }
+}
