@@ -857,6 +857,16 @@
 .town-hero .hero__card-date {
   opacity: 0.84;
 }
+/* The home hero pads its card through .hero__slide; the town card has no slide,
+   so it gets the same inner padding and thumb-beside-text layout here (phones
+   have their own rule in phone.css). */
+@media (min-width: 600px) {
+  .town-hero .hero__card {
+    display: flex;
+    gap: var(--space-gap-5);
+    padding: var(--space-gap-4) var(--space-gap-6) var(--space-gap-4) var(--space-gap-4);
+  }
+}
 .town-hero__crumb {
   max-width: var(--grid-col-12);
   margin: 0 auto var(--space-gap-4);
