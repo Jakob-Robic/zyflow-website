@@ -81,7 +81,7 @@ const {
 } = require("./routes-places");
 const { routeBySlug, ROUTES } = require("./routes");
 const { versionAssets } = require("./version-assets");
-const { appStoreUrlForLocale, assertAppStoreLinks } = require("./store-links");
+const { appStoreUrlForLocale, assertAppStoreLinks, PLAY_STORE_URL } = require("./store-links");
 // Separate require from store-links (PR #28). Keep both lines if that branch lands first.
 const {
   absoluteOgImage,
@@ -1130,8 +1130,125 @@ function organizationLd() {
   };
 }
 
-function structuredData(page, locale, messages) {
+function decodeEntities(text) {
+  return text
+    .replace(/&nbsp;/g, " ")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&amp;/g, "&");
+}
+
+function plainText(fragment) {
+  return decodeEntities(fragment.replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim();
+}
+
+/**
+ * Questions and answers exactly as rendered in a page's FAQ section
+ * (data-section="home.faq" etc.), so the JSON-LD never says more than the page.
+ */
+function faqFromSection(html, sectionId) {
+  const start = html.search(new RegExp(`<section\\b[^>]*data-section="${sectionId.replace(/\./g, "\\.")}"`));
+  if (start < 0) return [];
+  const end = html.indexOf("</section>", start);
+  const section = html.slice(start, end < 0 ? undefined : end);
+  const items = [];
+  const re = /<button[^>]*class="faq__q"[^>]*>([\s\S]*?)<\/button>[\s\S]*?<p[^>]*class="faq__a"[^>]*>([\s\S]*?)<\/p>/g;
+  let m;
+  while ((m = re.exec(section))) {
+    const q = plainText(m[1]);
+    const a = plainText(m[2]);
+    if (q && a) items.push({ q, a });
+  }
+  return items;
+}
+
+function faqPageLd(url, items) {
+  if (!items.length) return null;
+  return {
+    "@type": "FAQPage",
+    "@id": `${url}#faq`,
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  };
+}
+
+function webPageLd(page, locale, messages, type = "WebPage", extra = {}) {
+  const url = absoluteUrl(page.path, locale);
+  const meta = getByPath(messages, `meta.pages.${page.id}`) || {};
+  const node = {
+    "@type": type,
+    "@id": `${url}#webpage`,
+    url,
+    name: String(meta.title || "Zyflow").replace(/ \| Zyflow$/, ""),
+    inLanguage: locale,
+    isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+    publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+    ...extra,
+  };
+  if (meta.description) node.description = meta.description;
+  const modified = pageLastmod(page, locale);
+  if (modified) node.dateModified = modified;
+  return node;
+}
+
+/** The site itself and the app, on the home page: what AI answers about "Zyflow" start from. */
+function homeLd(page, locale, messages) {
+  const description = getByPath(messages, "meta.pages.home.description") || "";
+  return [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_ORIGIN}/#website`,
+      url: `${SITE_ORIGIN}/`,
+      name: "Zyflow",
+      inLanguage: LOCALES,
+      publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": `${SITE_ORIGIN}/#app`,
+      name: "Zyflow",
+      ...(description ? { description } : {}),
+      url: absoluteUrl(page.path, locale),
+      operatingSystem: "iOS, Android",
+      applicationCategory: "TravelApplication",
+      offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
+      installUrl: [appStoreUrlForLocale(locale), PLAY_STORE_URL],
+      publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+    },
+  ];
+}
+
+function structuredData(page, locale, messages, html = "") {
   const graph = [organizationLd()];
+  if (page.id === "home") {
+    const url = absoluteUrl(page.path, locale);
+    graph.push(...homeLd(page, locale, messages));
+    graph.push(webPageLd(page, locale, messages, "WebPage", { about: { "@id": `${SITE_ORIGIN}/#app` } }));
+    const faq = faqPageLd(url, faqFromSection(html, "home.faq"));
+    if (faq) graph.push(faq);
+    return { "@context": "https://schema.org", "@graph": graph };
+  }
+  if (page.id === "about") {
+    graph.push(webPageLd(page, locale, messages, "AboutPage", { about: { "@id": `${SITE_ORIGIN}/#organization` } }));
+    return { "@context": "https://schema.org", "@graph": graph };
+  }
+  if (page.id === "business") {
+    graph.push(webPageLd(page, locale, messages));
+    const faq = faqPageLd(absoluteUrl(page.path, locale), faqFromSection(html, "business.faq"));
+    if (faq) graph.push(faq);
+    return { "@context": "https://schema.org", "@graph": graph };
+  }
+  if (page.id === "contact") {
+    graph.push(webPageLd(page, locale, messages, "ContactPage"));
+    return { "@context": "https://schema.org", "@graph": graph };
+  }
   const guideNodes = guideStructuredNodes(
     page,
     messages,
@@ -1166,8 +1283,13 @@ function structuredData(page, locale, messages) {
   // Same levels as the visible breadcrumb; levels without a public page (country, region) are left out.
   const crumbEntry = entryBySlug(page.routeSlug);
   if (crumbEntry) graph.push(crumbsLd(routeCrumbs(crumbEntry, locale, name), SITE_ORIGIN));
+  const routePage = webPageLd(page, locale, messages, "WebPage", { about: { "@id": `${canonical}#route` } });
+  routePage.name = name;
+  if (description) routePage.description = description;
+  graph.push(routePage);
   const trip = {
     "@type": "TouristTrip",
+    "@id": `${canonical}#route`,
     name,
     description,
     url: canonical,
@@ -1317,7 +1439,7 @@ function buildHead(page, locale, messages) {
 
 function injectDocumentHead(html, page, locale, messages) {
   const headInner = `${buildHead(page, locale, messages)}
-<script type="application/ld+json">${jsonForScript(structuredData(page, locale, messages))}</script>`;
+<script type="application/ld+json">${jsonForScript(structuredData(page, locale, messages, html))}</script>`;
   html = html.replace(/<html([^>]*)lang="[^"]*"([^>]*)>/i, `<html$1lang="${locale}"$2>`);
   html = html.replace(/<html(?![^>]*lang=)/i, `<html lang="${locale}"`);
 
@@ -1381,33 +1503,120 @@ function repositoryIsShallow(cwd = REPO_ROOT) {
  * date either. A full clone uses the latest source commit, or the build
  * date when git has no matching history.
  */
-function resolveSitemapLastmod({ shallow, gitDate, buildDate }) {
-  if (shallow) return "";
-  return gitDate || buildDate || "";
+function resolveSitemapLastmod({
+  shallow,
+  gitDate,
+  buildDate,
+  recordedDate = "",
+  gitDateIsBoundary = shallow,
+}) {
+  if (shallow) {
+    // Vercel builds from a shallow clone. rebuild/content-dates.json holds each
+    // page's date from full history (npm run dates:update); a commit inside the
+    // shallow window is a real date too, so the newer of the two wins. The
+    // boundary commit's date is never used: it is the clone's cut-off, not an edit.
+    const real = gitDateIsBoundary ? "" : gitDate || "";
+    return real > recordedDate ? real : recordedDate;
+  }
+  return gitDate || recordedDate || buildDate || "";
 }
 
-/** Last commit date of the page's source files. Empty when git has no matching history. */
-function gitContentDate(relPaths) {
-  const key = relPaths.join("\0");
+/** Commits a shallow clone was cut at. Their dates are the cut-off, not an edit to the file. */
+let shallowBoundaryCache = null;
+function shallowBoundaryCommits(cwd = REPO_ROOT) {
+  if (shallowBoundaryCache && cwd === REPO_ROOT) return shallowBoundaryCache;
+  let commits = new Set();
+  try {
+    const rel = execFileSync("git", ["rev-parse", "--git-path", "shallow"], {
+      cwd,
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+      timeout: 8000,
+    }).trim();
+    const file = path.resolve(cwd, rel);
+    if (fs.existsSync(file)) {
+      commits = new Set(fs.readFileSync(file, "utf8").split(/\s+/).filter(Boolean));
+    }
+  } catch {
+    commits = new Set();
+  }
+  if (cwd === REPO_ROOT) shallowBoundaryCache = commits;
+  return commits;
+}
+
+/**
+ * Last commit of the page's source files: its date, and whether that commit is
+ * a shallow-clone boundary (so the date is not trustworthy). Empty date when
+ * git has no matching history.
+ */
+function gitContentInfo(relPaths, cwd = REPO_ROOT) {
+  const key = `${cwd}\0${relPaths.join("\0")}`;
   if (gitDateCache.has(key)) return gitDateCache.get(key);
-  let date = "";
+  let info = { date: "", boundary: false };
   try {
     const out = execFileSync(
       "git",
-      ["log", "-1", "--format=%cs", "--", ...relPaths],
+      ["log", "-1", "--format=%H %cs", "--", ...relPaths],
       {
-        cwd: REPO_ROOT,
+        cwd,
         encoding: "utf8",
         stdio: ["ignore", "pipe", "ignore"],
         timeout: 8000,
       }
     ).trim();
-    if (/^\d{4}-\d{2}-\d{2}$/.test(out)) date = out;
+    const [hash, date] = out.split(" ");
+    if (/^\d{4}-\d{2}-\d{2}$/.test(date || "")) {
+      info = { date, boundary: shallowBoundaryCommits(cwd).has(hash) };
+    }
   } catch {
-    date = "";
+    info = { date: "", boundary: false };
   }
-  gitDateCache.set(key, date);
-  return date;
+  gitDateCache.set(key, info);
+  return info;
+}
+
+const CONTENT_DATES_FILE = path.join(ROOT, "content-dates.json");
+let contentDatesCache = null;
+/** Page id → last content date from full git history (written by npm run dates:update). */
+function recordedContentDates() {
+  if (contentDatesCache) return contentDatesCache;
+  try {
+    contentDatesCache = JSON.parse(fs.readFileSync(CONTENT_DATES_FILE, "utf8"));
+  } catch {
+    contentDatesCache = {};
+  }
+  return contentDatesCache;
+}
+
+/**
+ * A date the page's own data carries (town/route "last checked", guide or post
+ * dates). null when the page has none and its date comes from git.
+ */
+function nativeLastmod(page, locale) {
+  const town = townSitemapDate(page);
+  if (town !== null) return town;
+  const signed = signedRouteSitemapDate(page);
+  if (signed !== null) return signed;
+  const guide = guideSitemapDate(page);
+  if (guide !== null) return guide;
+  return sitemapDate(page, locale);
+}
+
+let buildShallow = null;
+const buildToday = new Date().toISOString().slice(0, 10);
+/** The page's last content date: sitemap lastmod and JSON-LD dateModified. Empty when unknown. */
+function pageLastmod(page, locale) {
+  const native = nativeLastmod(page, locale);
+  if (native !== null) return native;
+  if (buildShallow === null) buildShallow = repositoryIsShallow();
+  const git = gitContentInfo(pageContentPaths(page));
+  return resolveSitemapLastmod({
+    shallow: buildShallow,
+    gitDate: git.date,
+    gitDateIsBoundary: buildShallow && (git.boundary || !git.date),
+    buildDate: buildToday,
+    recordedDate: recordedContentDates()[page.id] || "",
+  });
 }
 
 function pageContentPaths(page) {
@@ -1467,23 +1676,11 @@ function writeSeoFiles() {
   // know their country (townPlace in routes-places.js) and routes carry entry.country.
   // Keep every <loc> URL as it is; only the file they are listed in changes.
   const indexable = PAGES.filter((p) => p.indexable);
-  const today = new Date().toISOString().slice(0, 10);
-  const shallow = repositoryIsShallow();
 
   const urls = [];
   for (const page of indexable) {
     for (const locale of pageLocales(page)) {
-      const townLastmod = townSitemapDate(page) !== null ? townSitemapDate(page) : signedRouteSitemapDate(page);
-      const guideLastmod = townLastmod !== null ? townLastmod : guideSitemapDate(page);
-      const blogLastmod = guideLastmod !== null ? guideLastmod : sitemapDate(page, locale);
-      const lastmod =
-        blogLastmod !== null
-          ? blogLastmod
-          : resolveSitemapLastmod({
-              shallow,
-              gitDate: shallow ? "" : gitContentDate(pageContentPaths(page)),
-              buildDate: today,
-            });
+      const lastmod = pageLastmod(page, locale);
       const lastmodTag = lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : "";
       const loc = absoluteUrl(page.path, locale);
       let alternates = "";
@@ -2088,4 +2285,9 @@ module.exports = {
   repositoryIsShallow,
   resolveSitemapLastmod,
   pageContentPaths,
+  gitContentInfo,
+  nativeLastmod,
+  structuredData,
+  faqFromSection,
+  CONTENT_DATES_FILE,
 };
