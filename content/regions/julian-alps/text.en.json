@@ -1,0 +1,135 @@
+{
+ "status": "draft",
+ "_note": "Climb heights: Vršič 1,611 m, Mangart road 2,055 m, Predel 1,156 m (published figures); AWS terrain tiles give 1,616 m, about 2,000 to 2,100 m and 1,182 m at the passes (2026-11-29). Pokljuka plateau about 1,300 m (Rudno polje 1,359 m on terrain).",
+ "seoTitle": "Cycling in the Julian Alps: climbs, lakes and bases | Zyflow",
+ "seoDescription": "Cycling in the Julian Alps, Slovenia: Vršič, the Mangart road and Pokljuka, easy days by Bled, Bohinj and the Soča, where to stay and when to go.",
+ "hero": "kranjska-gora",
+ "thumb": "bovec",
+ "sub": "Passes, lakes and the Soča: the Julian Alps are the mountain heart of Slovenia, on both sides of Vršič. Know which climbs to ride, where the easy days are and where to stay.",
+ "card": "Mountain passes, Lake Bled and Lake Bohinj, and the Soča valley over the top of Vršič.",
+ "cta": "See the climbs",
+ "intro": [
+  "The Julian Alps sit across two regions. North of Vršič is Gorenjska, with Kranjska Gora, Bled and Bohinj. South of it is Goriška and the Soča valley, with Bovec, Kobarid and Tolmin. Most riders come for the passes, and stay for the lakes and the river in between.",
+  "Plan a few days here and you can do both: a big climb in the morning, a flat valley ride in the afternoon, and a different base each night."
+ ],
+ "mosaic": [
+  {
+   "sight": "Boka",
+   "caption": "Boka waterfall, Bovec"
+  },
+  {
+   "sight": "Peričnik Falls",
+   "caption": "Peričnik Falls, Kranjska Gora"
+  },
+  {
+   "sight": "Kluže",
+   "caption": "Kluže fortress, Bovec"
+  },
+  {
+   "sight": "Tolmin Gorges",
+   "caption": "Tolmin Gorges"
+  },
+  {
+   "sight": "Savica Falls",
+   "caption": "Savica Falls, Bohinj"
+  }
+ ],
+ "climbs": {
+  "title": "The big climbs",
+  "body": "Four passes and mountain roads make the Julian Alps. Vršič is the one everyone comes for; the Mangart road is the highest road in the country. All of them close in winter, so check before you go.",
+  "cards": [
+   {
+    "icon": "mountain",
+    "name": "Vršič",
+    "detail": "1,611 m · from Kranjska Gora or Trenta",
+    "desc": "The highest road pass in Slovenia, with 50 numbered hairpins and the Soča valley on the far side. About 800 m of climbing from Kranjska Gora. Closed in winter."
+   },
+   {
+    "icon": "mountain",
+    "name": "Mangart road",
+    "detail": "2,055 m · from the Predel road",
+    "desc": "The highest road in Slovenia, a dead end under the Mangart face. Usually open from early summer to autumn."
+   },
+   {
+    "icon": "mountain",
+    "name": "Pokljuka",
+    "detail": "about 1,300 m · from Bled or Bohinj",
+    "desc": "A forest plateau above Bled with quiet roads and alpine pastures, the classic climb for a morning from the lake."
+   },
+   {
+    "icon": "mountain",
+    "name": "Predel",
+    "detail": "1,156 m · from Bovec",
+    "desc": "The pass to Italy above Bovec, past the Kluže fortress, and the way onto the Mangart road."
+   }
+  ]
+ },
+ "valleys": {
+  "title": "Easy days by lakes and rivers",
+  "body": "Between the climbs you have flat and gentle rides along signed routes: lake to lake on the G2, down the Sava valley on the D2, and along the Soča.",
+  "cards": [
+   {
+    "icon": "drop",
+    "name": "Lake Bled to Lake Bohinj",
+    "detail": "G2",
+    "desc": "Along the Sava Bohinjka through the valley to the lake, on the signed G2."
+   },
+   {
+    "icon": "drop",
+    "name": "Upper Sava valley",
+    "detail": "D2 · Rateče to Jesenice",
+    "desc": "Gently downhill on the old railway line past Kranjska Gora and Mojstrana."
+   },
+   {
+    "icon": "drop",
+    "name": "Soča valley",
+    "detail": "Bovec · Kobarid · Tolmin",
+    "desc": "Along the emerald river from Bovec to Tolmin, with the Kobarid museum and the Tolmin gorges on the way."
+   }
+  ]
+ },
+ "bases": {
+  "body": "Six towns with their own page. Stay north of Vršič for the lakes, south of it for the Soča. Many riders do one night on each side.",
+  "order": [
+   "kranjska-gora",
+   "bled",
+   "bohinj",
+   "bovec",
+   "kobarid",
+   "tolmin"
+  ],
+  "why": {
+   "kranjska-gora": "At the foot of Vršič. Ride the pass in the morning, the flat D2 in the afternoon.",
+   "bled": "The most stays, two national routes and the climb to Pokljuka from the door.",
+   "bohinj": "The quiet lake, with Pokljuka above and the Sorica climb at the end of G2.",
+   "bovec": "The Soča side of Vršič, with Predel and the Mangart road a short ride away.",
+   "kobarid": "Halfway down the Soča, with food worth the ride and the Italian border close.",
+   "tolmin": "Where the Soča valley opens, with gorges, river beaches and the Bohinj railway."
+  }
+ },
+ "season": {
+  "body": "June to September for the passes; Vršič and the Mangart road close with the snow. May and October work for the valleys. The Soča side is warmer but wetter."
+ },
+ "regions": {
+  "body": "The Julian Alps cover the north of Gorenjska and the north of Goriška. The region pages list every town and route in each."
+ },
+ "faq": [
+  {
+   "q": "Can you cycle over Vršič?",
+   "a": "Yes. Vršič is open to bikes from late spring to autumn. From Kranjska Gora you climb about 800 m to the top at 1,611 m; the south side down to Trenta is longer. It closes in winter."
+  },
+  {
+   "q": "What is the highest road you can cycle in Slovenia?",
+   "a": "The Mangart road, which ends at the Mangart saddle at 2,055 m. It branches off the Predel road above Bovec and is usually open from early summer to autumn."
+  },
+  {
+   "q": "Where should I stay for cycling in the Julian Alps?",
+   "a": "Kranjska Gora for Vršič, Bled or Bohinj for the lakes and Pokljuka, and Bovec, Kobarid or Tolmin for the Soča valley."
+  },
+  {
+   "q": "Are there easy rides in the Julian Alps?",
+   "a": "Yes: the G2 between Bled and Bohinj, the D2 down the Sava valley and the road along the Soča are flat or gently downhill."
+  }
+ ],
+ "nameIn": "the Julian Alps"
+}

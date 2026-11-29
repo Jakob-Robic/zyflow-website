@@ -1,0 +1,133 @@
+{
+ "status": "draft",
+ "seoTitle": "Kolesarjenje v Julijskih Alpah: vzponi, jezera, izhodišča | Zyflow",
+ "seoDescription": "Kolesarjenje v Julijskih Alpah: Vršič, mangartska cesta in Pokljuka, lahki dnevi ob Bledu, Bohinju in Soči, kje se nastaniti in kdaj iti.",
+ "hero": "kranjska-gora",
+ "thumb": "bovec",
+ "sub": "Prelazi, jezera in Soča: Julijske Alpe so gorsko srce Slovenije, na obeh straneh Vršiča. Kateri vzponi, kje so lahki dnevi in kje se nastaniti.",
+ "card": "Gorski prelazi, Blejsko in Bohinjsko jezero ter dolina Soče onkraj Vršiča.",
+ "cta": "Poglej vzpone",
+ "intro": [
+  "Julijske Alpe ležijo v dveh regijah. Severno od Vršiča je Gorenjska s Kranjsko Goro, Bledom in Bohinjem. Južno od njega sta Goriška in dolina Soče z Bovcem, Kobaridom in Tolminom. Večina kolesarjev pride zaradi prelazov in ostane zaradi jezer in reke vmes.",
+  "Če si vzameš nekaj dni, lahko narediš oboje: zjutraj velik vzpon, popoldne ravna vožnja po dolini in vsak večer drugo izhodišče."
+ ],
+ "mosaic": [
+  {
+   "sight": "Boka",
+   "caption": "Slap Boka, Bovec"
+  },
+  {
+   "sight": "Peričnik Falls",
+   "caption": "Slap Peričnik, Kranjska Gora"
+  },
+  {
+   "sight": "Kluže",
+   "caption": "Trdnjava Kluže, Bovec"
+  },
+  {
+   "sight": "Tolmin Gorges",
+   "caption": "Tolminska korita"
+  },
+  {
+   "sight": "Savica Falls",
+   "caption": "Slap Savica, Bohinj"
+  }
+ ],
+ "climbs": {
+  "title": "Veliki vzponi",
+  "body": "Štirje prelazi in gorske ceste. Vršič je tisti, zaradi katerega pridejo vsi; mangartska cesta je najvišja cesta v državi. Pozimi so vsi zaprti, zato preveri, preden greš.",
+  "cards": [
+   {
+    "icon": "mountain",
+    "name": "Vršič",
+    "detail": "1611 m · iz Kranjske Gore ali Trente",
+    "desc": "Najvišji cestni prelaz v Sloveniji s 50 oštevilčenimi serpentinami in dolino Soče na drugi strani. Iz Kranjske Gore približno 800 m vzpona. Pozimi zaprt."
+   },
+   {
+    "icon": "mountain",
+    "name": "Mangartska cesta",
+    "detail": "2055 m · s ceste na Predel",
+    "desc": "Najvišja cesta v Sloveniji, slepa cesta pod mangartsko steno. Običajno odprta od začetka poletja do jeseni."
+   },
+   {
+    "icon": "mountain",
+    "name": "Pokljuka",
+    "detail": "okoli 1300 m · z Bleda ali iz Bohinja",
+    "desc": "Gozdna planota nad Bledom z mirnimi cestami in planinami, klasičen jutranji vzpon od jezera."
+   },
+   {
+    "icon": "mountain",
+    "name": "Predel",
+    "detail": "1156 m · iz Bovca",
+    "desc": "Prelaz v Italijo nad Bovcem, mimo trdnjave Kluže, in pot na mangartsko cesto."
+   }
+  ]
+ },
+ "valleys": {
+  "title": "Lahki dnevi ob jezerih in rekah",
+  "body": "Med vzponi so ravne in blage vožnje po označenih poteh: od jezera do jezera po G2, po dolini Save po D2 in ob Soči.",
+  "cards": [
+   {
+    "icon": "drop",
+    "name": "Od Bleda do Bohinja",
+    "detail": "G2",
+    "desc": "Ob Savi Bohinjki po dolini do jezera, po označeni poti G2."
+   },
+   {
+    "icon": "drop",
+    "name": "Zgornjesavska dolina",
+    "detail": "D2 · od Rateč do Jesenic",
+    "desc": "Rahlo navzdol po stari železniški progi mimo Kranjske Gore in Mojstrane."
+   },
+   {
+    "icon": "drop",
+    "name": "Dolina Soče",
+    "detail": "Bovec · Kobarid · Tolmin",
+    "desc": "Ob smaragdni reki od Bovca do Tolmina, mimo kobariškega muzeja in Tolminskih korit."
+   }
+  ]
+ },
+ "bases": {
+  "body": "Šest krajev s svojo stranjo. Za jezera se nastani severno od Vršiča, za Sočo južno od njega. Veliko kolesarjev prespi po eno noč na vsaki strani.",
+  "order": [
+   "kranjska-gora",
+   "bled",
+   "bohinj",
+   "bovec",
+   "kobarid",
+   "tolmin"
+  ],
+  "why": {
+   "kranjska-gora": "Pod Vršičem. Zjutraj prelaz, popoldne ravna D2.",
+   "bled": "Največ prenočišč, dve državni poti in vzpon na Pokljuko iz kraja.",
+   "bohinj": "Mirno jezero, nad njim Pokljuka, na koncu G2 pa vzpon na Sorico.",
+   "bovec": "Soška stran Vršiča, s Predelom in mangartsko cesto čisto blizu.",
+   "kobarid": "Na polovici doline Soče, z dobro hrano in italijansko mejo blizu.",
+   "tolmin": "Kjer se dolina Soče odpre, s koriti, rečnimi plažami in bohinjsko progo."
+  }
+ },
+ "season": {
+  "body": "Za prelaze od junija do septembra; Vršič in mangartska cesta se zapreta s snegom. Maj in oktober sta dobra za doline. Soška stran je toplejša, a bolj deževna."
+ },
+ "regions": {
+  "body": "Julijske Alpe pokrivajo sever Gorenjske in sever Goriške. Strani regij naštejejo vse kraje in poti v vsaki."
+ },
+ "faq": [
+  {
+   "q": "Ali lahko s kolesom prevoziš Vršič?",
+   "a": "Da. Vršič je za kolesa odprt od pozne pomladi do jeseni. Iz Kranjske Gore premagaš približno 800 m do vrha na 1611 m; južna stran do Trente je daljša. Pozimi je zaprt."
+  },
+  {
+   "q": "Katera je najvišja cesta, ki jo lahko prevoziš s kolesom v Sloveniji?",
+   "a": "Mangartska cesta, ki se konča na Mangartskem sedlu na 2055 m. Odcepi se s ceste na Predel nad Bovcem in je običajno odprta od začetka poletja do jeseni."
+  },
+  {
+   "q": "Kje se nastaniti za kolesarjenje v Julijskih Alpah?",
+   "a": "V Kranjski Gori za Vršič, na Bledu ali v Bohinju za jezera in Pokljuko ter v Bovcu, Kobaridu ali Tolminu za dolino Soče."
+  },
+  {
+   "q": "Ali so v Julijskih Alpah tudi lahke poti?",
+   "a": "Da: G2 med Bledom in Bohinjem, D2 po dolini Save in cesta ob Soči so ravne ali rahlo navzdol."
+  }
+ ]
+}
