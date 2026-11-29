@@ -498,18 +498,25 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   }
 
   const homeLd = jsonLd(home);
-  assert.equal(homeLd["@graph"].length, 1);
-  assert.equal(homeLd["@graph"][0]["@type"], "Organization");
+  assert.deepEqual(
+    homeLd["@graph"].map((node) => node["@type"]),
+    ["Organization", "WebSite", "MobileApplication", "WebPage", "FAQPage"]
+  );
   assert.equal(homeLd["@graph"][0].legalName, "HERKO d.o.o.");
+  // The FAQ in JSON-LD is the one the page shows.
+  const homeFaq = homeLd["@graph"][4].mainEntity;
+  assert.ok(homeFaq.length > 0);
+  for (const item of homeFaq) assert.ok(home.includes(item.name.replace(/&/g, "&amp;").replace(/'/g, "&#39;")) || home.includes(item.name), item.name);
 
   const tripLd = jsonLd(jezerski);
   const types = tripLd["@graph"].map((node) => node["@type"]);
-  assert.deepEqual(types, ["Organization", "BreadcrumbList", "TouristTrip"]);
+  assert.deepEqual(types, ["Organization", "BreadcrumbList", "WebPage", "TouristTrip"]);
+  assert.equal(tripLd["@graph"][2].about["@id"], tripLd["@graph"][3]["@id"]);
   const crumbs = tripLd["@graph"][1].itemListElement;
   assert.equal(crumbs.length, 3);
   assert.equal(crumbs[2].name, "Jezerski vrh");
   assert.equal(crumbs[2].item, `${SITE_ORIGIN}/tours/jezerski-vrh`);
-  const trip = tripLd["@graph"][2];
+  const trip = tripLd["@graph"][3];
   assert.equal(trip.name, "Jezerski vrh");
   assert.match(trip.description, /Ankova planina/);
   assert.equal(trip.distance, undefined);
@@ -527,7 +534,7 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
     fs.existsSync(path.join(dist, "assets/images/tours/jezerski-vrh/cover.jpg")),
     false
   );
-  const slTrip = jsonLd(slJezerski)["@graph"][2];
+  const slTrip = jsonLd(slJezerski)["@graph"][3];
   assert.equal(slTrip.touristType, "Alpska");
   assert.equal(slTrip.distance, undefined);
   assert.equal(slTrip.additionalProperty, undefined);
