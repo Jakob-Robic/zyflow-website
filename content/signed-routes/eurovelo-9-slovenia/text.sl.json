@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker before publishing. The page covers only the part mapped so far, Šentilj to Celje. Place lines written from data only: f15b3b81 (reused from the Drava page, where it was also from data only), 6e51efab (Spomenik NOB: no website or Wikipedia entry). Sight lines from Wikipedia or well-known facts: cc609cb3, 8df9b7f3. Lines reused from the Drava page: 419dde37, feccd4d3, 078fa7b7. Hotel Betnava in Hotel Celeia sta izločena (curation.json): njuni spletni strani nista več njuni.",
   "title": "EV9: od Šentilja do Celja",
   "lede": "121 km poti EuroVelo 9 od avstrijske meje v Šentilju skozi Maribor do Celja, z le približno 390 m vzpona.",

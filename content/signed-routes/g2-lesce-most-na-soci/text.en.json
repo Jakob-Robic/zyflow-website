@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "_note": "Drafted 2026-11-16 and updated 2026-11-27 to the refreshed route data (towns now counted from km 0, no e-bike charger near the route). Needs a read before publishing. Start named Radovljica (data: Spodnji Otok), end Sorica (data: Zgornja Sorica). Place lines kept from the 2026-11-16 draft, written then from the places' own websites; the picks have not changed. Not rechecked now: b67c9194 (site is a Facebook page).",
   "title": "G2: Radovljica to Sorica",
   "lede": "53 km from the Sava plain near Radovljica past Lake Bled and through the Bohinj valley, then up over Soriška planina to Sorica.",

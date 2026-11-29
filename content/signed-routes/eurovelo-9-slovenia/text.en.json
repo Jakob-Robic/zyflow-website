@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Start named Šentilj (data: Šentilj v Slovenskih Goricah). The page covers only the part mapped so far, Šentilj to Celje. Place lines written from data only: f15b3b81 (reused from the Drava page, where it was also from data only), 6e51efab (Spomenik NOB: no website or Wikipedia entry). Sight lines from Wikipedia or well-known facts: cc609cb3, 8df9b7f3. Lines reused from the Drava page: 419dde37, feccd4d3, 078fa7b7. Hotel Betnava and Hotel Celeia were dropped as picks (curation.json): their websites no longer belong to them.",
   "title": "EV9: Šentilj to Celje",
   "lede": "121 km of EuroVelo 9 from the Austrian border at Šentilj through Maribor to Celje, with only about 390 m of climbing.",
