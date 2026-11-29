@@ -556,9 +556,14 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.doesNotMatch(sitemap, /<lastmod><\/lastmod>/);
   if (repositoryIsShallow()) {
     const boundary = execFileSync("git", ["log", "-1", "--format=%cs"], { encoding: "utf8" }).trim();
-    // Town pages date themselves from their data's "checked" day, not from git, so a shallow
-    // clone still gives them a lastmod; every other page must have none here.
-    const fromGit = sitemap.replace(/<url>\s*<loc>[^<]*\/(?:cycling|sl\/kolesarjenje)(?:\/[^<]*)?<\/loc>[\s\S]*?<\/url>/g, "");
+    // Town and signed route pages date themselves from their data's "checked" day, not from
+    // git, so a shallow clone still gives them a lastmod; every other page must have none here.
+    const signedPaths = new Set(PAGES.filter((page) => page.signedRouteSlug).map((page) => page.path));
+    const fromGit = sitemap
+      .replace(/<url>\s*<loc>[^<]*\/(?:cycling|sl\/kolesarjenje)(?:\/[^<]*)?<\/loc>[\s\S]*?<\/url>/g, "")
+      .replace(/<url>\s*<loc>https:\/\/www\.zyflow\.eu([^<]*)<\/loc>[\s\S]*?<\/url>/g, (block, path) =>
+        signedPaths.has(path) ? "" : block
+      );
     assert.doesNotMatch(fromGit, /<lastmod>/);
     assert.doesNotMatch(fromGit, new RegExp(`<lastmod>${boundary}</lastmod>`));
   } else {
