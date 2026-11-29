@@ -216,8 +216,6 @@ const TEXT = {
       { q: `Where can I charge an e-bike in ${t.name}?`, a: TEXT.en.charge(t) },
     ],
     creditsTitle: "sources",
-    credits: (t) =>
-      `Last checked ${longDate(t.checked, "en")}. Map data © OpenStreetMap contributors.`,
     report: "Something wrong on this page?",
     reportLink: "Tell us",
   },
@@ -381,7 +379,6 @@ const TEXT = {
       { q: `Ali je ${loc(t)} kolesarski servis?`, a: TEXT.sl.repair(t) },
       { q: `Kje lahko ${loc(t)} napolnim e-kolo?`, a: TEXT.sl.charge(t) },
     ],
-    credits: (t) => `Nazadnje preverjeno ${longDate(t.checked, "sl")}. Podatki zemljevida © sodelavci OpenStreetMap.`,
     // Data labels (data.json is written in English).
     labels: {
       Hotel: "Hotel", Campsite: "Kamp", Restaurant: "Restavracija", "Café": "Kavarna", Guesthouse: "Penzion", Apartment: "Apartma", Hostel: "Hostel", Stay: "Nastanitev", Food: "Hrana",
@@ -1454,7 +1451,6 @@ ${items
       <span data-i18n="home.faq.footnote">If you have any further questions, reach out to our team.</span>
       <a class="link link--arrow" href="./contact.html#message" data-i18n="home.faq.contactLink">Contact us</a>
     </p>
-    <p class="town-credits">${esc(t.credits(town))}</p>
   </div>
 </section>`;
 }

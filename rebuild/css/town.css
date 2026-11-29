@@ -803,12 +803,6 @@
   margin-inline: 0;
 }
 
-.town-credits {
-  margin: var(--space-gap-8) 0 0;
-  font-size: var(--type-small);
-  color: var(--color-text-body-muted);
-}
-
 /* Questions are headings for the outline; the button keeps the look. */
 .faq__heading {
   margin: 0;

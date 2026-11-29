@@ -115,7 +115,6 @@ const TEXT = {
       { q: `Where can I refill water on ${r.code || "the route"}?`, a: TEXT.en.water(r) },
       { q: `Is there bike repair or e-bike charging on ${r.code || "the route"}?`, a: `Repair: ${TEXT.en.repair(r)} Charging: ${TEXT.en.charge(r)}` },
     ],
-    credits: (r) => `Last checked ${longDate(r.checked, "en")}. Map data © OpenStreetMap contributors.`,
     photo: "Photo",
     hoursSite: "Hours on their website",
   },
@@ -205,7 +204,6 @@ const TEXT = {
         { q: `Je ob poti kolesarski servis ali polnilnica za e-kolesa?`, a: `Servis: ${TEXT.sl.repair(r)} Polnjenje: ${TEXT.sl.charge(r)}` },
       ];
     },
-    credits: (r) => `Nazadnje preverjeno ${longDate(r.checked, "sl")}. Podatki zemljevida © avtorji OpenStreetMap.`,
     photo: "Fotografija",
     hoursSite: "Ure na njihovi spletni strani",
   },
@@ -519,7 +517,6 @@ ${t
       <span data-i18n="home.faq.footnote">If you have any further questions, reach out to our team.</span>
       <a class="link link--arrow" href="./contact.html#message" data-i18n="home.faq.contactLink">Contact us</a>
     </p>
-    <p class="town-credits">${esc(t.credits(route))}</p>
   </div>
 </section>`;
 }
