@@ -813,6 +813,23 @@ function routePageForRecords(ids, lang) {
   return linked ? pages.find((r) => r.slug === linked.slug) || null : null;
 }
 
+/**
+ * One length per route: a route record that has a page (its own records, or a link in
+ * _eu_registry.json) is as long as the page says, whether or not the page is published yet.
+ */
+function publishedPageForRecords(ids) {
+  // Only pages that are published (in English): an unwritten page's line can still be a fragment
+  // (tier 3), and a draft must not change what a live card says.
+  const pages = ROUTES.filter((r) => r.text && r.text.en && r.text.en.status === "published");
+  const own = pages.find((r) => (r.records || []).some((id) => ids.includes(id)));
+  return own || ids.map((id) => EU_LINKS[String(id).replace(/^osm-/, "")]).filter(Boolean).map((l) => pages.find((r) => r.slug === l.slug)).find(Boolean) || null;
+}
+
+function pageLengthForRecords(ids) {
+  const page = publishedPageForRecords(ids);
+  return page && Number(page.km) ? Number(page.km) : null;
+}
+
 function signedRouteLlmsLines(origin) {
   return signedRoutePages()
     .filter((page) => page.townLang === "en")
@@ -836,4 +853,6 @@ module.exports = {
   routeLangs,
   routePath,
   routePageForRecords,
+  pageLengthForRecords,
+  publishedPageForRecords,
 };

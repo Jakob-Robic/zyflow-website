@@ -1061,7 +1061,21 @@
    "ref": "R2B",
    "from": "Seeboden am Millstätter See",
    "to": "Seeboden am Millstätter See",
-   "climb_m": 70
+   "climb_m": 70,
+   "ends": {
+    "en": {
+     "from": "Seeboden am Millstätter See",
+     "to": "Spittal an der Drau"
+    },
+    "de": {
+     "from": "Seeboden am Millstätter See",
+     "to": "Spittal an der Drau"
+    },
+    "sl": {
+     "from": "Seeboden",
+     "to": "Špital ob Dravi"
+    }
+   }
   },
   {
    "id": "osm-12495265",
@@ -2266,7 +2280,21 @@
    "ref": "49",
    "from": "Millstatt am See",
    "to": "Millstatt am See",
-   "climb_m": 1510
+   "climb_m": 1510,
+   "ends": {
+    "en": {
+     "from": "Millstatt am See",
+     "to": "Radenthein"
+    },
+    "de": {
+     "from": "Millstatt am See",
+     "to": "Radenthein"
+    },
+    "sl": {
+     "from": "Millstatt",
+     "to": "Radenthein"
+    }
+   }
   },
   {
    "id": "osm-12495042",
@@ -2519,7 +2547,21 @@
    "ref": "T48",
    "from": "Millstatt am See",
    "to": "Millstatt am See",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Millstatt am See",
+     "to": "Millstatt am See"
+    },
+    "de": {
+     "from": "Millstatt am See",
+     "to": "Millstatt am See"
+    },
+    "sl": {
+     "from": "Millstatt",
+     "to": "Millstatt"
+    }
+   }
   },
   {
    "id": "osm-5398068",
@@ -2756,7 +2798,21 @@
    "ref": "nockT48",
    "from": "Millstatt am See",
    "to": "Millstatt am See",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Millstatt am See",
+     "to": "Millstatt am See"
+    },
+    "de": {
+     "from": "Millstatt am See",
+     "to": "Millstatt am See"
+    },
+    "sl": {
+     "from": "Millstatt",
+     "to": "Millstatt"
+    }
+   }
   }
  ],
  "featured": [],

@@ -1389,7 +1389,21 @@
    "ref": "08",
    "from": "Bad Kleinkirchheim",
    "to": "Bad Kleinkirchheim",
-   "climb_m": 890
+   "climb_m": 890,
+   "ends": {
+    "en": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    },
+    "de": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    },
+    "sl": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    }
+   }
   },
   {
    "id": "osm-16336786",
@@ -1978,7 +1992,21 @@
    "ref": "FCT",
    "from": "Bad Kleinkirchheim",
    "to": "Bad Kleinkirchheim",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Bad Kleinkirchheim"
+    },
+    "de": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Bad Kleinkirchheim"
+    },
+    "sl": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Bad Kleinkirchheim"
+    }
+   }
   },
   {
    "id": "osm-4651481",
@@ -2631,7 +2659,21 @@
    "ref": "14",
    "from": "Bad Kleinkirchheim",
    "to": "Bad Kleinkirchheim",
-   "climb_m": 470
+   "climb_m": 470,
+   "ends": {
+    "en": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    },
+    "de": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    },
+    "sl": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    }
+   }
   }
  ],
  "featured": [],

@@ -1582,7 +1582,23 @@
    "from": "Buje",
    "to": "Pula",
    "climb_m": 1040,
-   "page": "eurovelo-9-istria"
+   "page": "eurovelo-9-istria",
+   "ends": {
+    "en": {
+     "from": "Buje",
+     "to": "Pula"
+    },
+    "de": {
+     "from": "Buje",
+     "to": "Pula"
+    },
+    "sl": {
+     "from": "Buje",
+     "to": "Pulj",
+     "from_gen": "Buj",
+     "to_gen": "Pulja"
+    }
+   }
   },
   {
    "id": "osm-18635009",
@@ -2213,14 +2229,28 @@
    "ref": "503",
    "from": "Buzet",
    "to": "Buzet",
-   "climb_m": 980
+   "climb_m": 980,
+   "ends": {
+    "en": {
+     "from": "Buzet",
+     "to": "Buzet"
+    },
+    "de": {
+     "from": "Buzet",
+     "to": "Buzet"
+    },
+    "sl": {
+     "from": "Buzet",
+     "to": "Buzet"
+    }
+   }
   },
   {
    "id": "osm-8975277",
    "osm_id": 8975277,
    "color": "#7C3AED",
    "code": "281",
-   "name": "98 KM FOR 98 VIEWS",
+   "name": "98 km for 98 views",
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 96,
@@ -2510,7 +2540,21 @@
    "ref": "281",
    "from": "Karojba",
    "to": "Motovun",
-   "climb_m": 1100
+   "climb_m": 1100,
+   "ends": {
+    "en": {
+     "from": "Karojba",
+     "to": "Buzet"
+    },
+    "de": {
+     "from": "Karojba",
+     "to": "Buzet"
+    },
+    "sl": {
+     "from": "Karojba",
+     "to": "Buzet"
+    }
+   }
   }
  ],
  "featured": [],

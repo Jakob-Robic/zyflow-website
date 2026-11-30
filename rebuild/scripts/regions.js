@@ -71,6 +71,7 @@ const TEXT = {
     longRoutes: "Long-distance routes",
     localRoutes: "Local routes",
     inArea: (r) => ` · in ${r.nameIn}`,
+    kmIn: (km, r) => `${km} km in ${r.nameIn}`,
     viewRoute: "View route",
     through: (names) => `Through ${listAnd(names)}.`,
     ridesTitle: "Rides we wrote up",
@@ -165,6 +166,7 @@ const TEXT = {
     longRoutes: "Daljinske poti",
     localRoutes: "Lokalne poti",
     inArea: () => " · na območju",
+    kmIn: (km, r) => `${km} km ${r.written && r.written.nameIn ? r.written.nameIn : "na območju"}`,
     viewRoute: "Poglej pot",
     through: (names) => `Skozi ${listAndSl(names)}.`,
     ridesTitle: "Ture, ki smo jih opisali",
@@ -259,6 +261,7 @@ const TEXT = {
     longRoutes: "Fernrouten",
     localRoutes: "Lokale Routen",
     inArea: (r) => ` · in ${r.nameIn}`,
+    kmIn: (km, r) => `${km} km in ${r.nameIn}`,
     viewRoute: "Route ansehen",
     through: (names) => `Durch ${listAndDe(names)}.`,
     ridesTitle: "Touren, die wir beschrieben haben",
@@ -541,6 +544,7 @@ function photosFirst(items, hasPhoto) {
 const hasCover = (route) => Boolean(route.page && signed.routeCover(route.page));
 
 function routeCard(route, r, t, lang) {
+  const length = (route.page && Number(route.page.km)) || signed.pageLengthForRecords(route.ids || [route.id]) || route.length_km;
   const towns3 = route.page ? route.page.towns.map((x) => x.name).slice(0, 3) : [];
   const level = lang === "sl" ? slLevel(route.level) : lang === "de" ? deLevel(route.level) : route.level;
   // A route with its own page shows its cover (photo or map of the line) in the card's media slot.
@@ -549,10 +553,12 @@ function routeCard(route, r, t, lang) {
     image: cover ? { src: cover.src, alt: "", label: level } : null,
     color: cover ? null : route.color,
     name: route.label,
-    facts: [`${level}${route.length_km ? `, ${route.length_km} km` : ""}`],
+    // The route's own length is the big figure (the route page's where it has one); the stretch
+    // in the region is a small note, as on town pages.
+    facts: [level, t.kmIn(Math.min(route.km_inside, length), r)],
     desc: towns3.length ? t.through(towns3) : "",
-    value: `${route.km_inside} km`,
-    unit: t.inArea(r),
+    value: `${Number(length).toLocaleString(lang === "en" ? "en-GB" : "de-DE")} km`,
+    unit: "",
     link: route.page
       ? { href: `.${signed.routePath(route.page, lang)}.html`, label: t.viewRoute, name: `${t.viewRoute}: ${route.label}` }
       : null,

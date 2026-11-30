@@ -1320,7 +1320,21 @@
    "ref": "FVG 3/d",
    "from": "Tarcento",
    "to": "Cormons",
-   "climb_m": 130
+   "climb_m": 130,
+   "ends": {
+    "en": {
+     "from": "Tarcento",
+     "to": "Cormons"
+    },
+    "de": {
+     "from": "Tarcento",
+     "to": "Cormons"
+    },
+    "sl": {
+     "from": "Tarcento",
+     "to": "Cormons"
+    }
+   }
   },
   {
    "id": "osm-2371598",
@@ -1579,7 +1593,23 @@
    "from": "Gorizia",
    "to": "Sacile",
    "climb_m": 560,
-   "page": "fvg3-ciclovia-pedemontana"
+   "page": "fvg3-ciclovia-pedemontana",
+   "ends": {
+    "en": {
+     "from": "Gorizia",
+     "to": "Sacile"
+    },
+    "de": {
+     "from": "Görz",
+     "to": "Sacile"
+    },
+    "sl": {
+     "from": "Gorica",
+     "to": "Sacile",
+     "from_gen": "Gorice",
+     "to_gen": "kraja Sacile"
+    }
+   }
   },
   {
    "id": "osm-12705186",
@@ -2016,7 +2046,21 @@
    "ref": "3. Cormons/Collio - Abbazia di Rosazzo",
    "from": "Manzano",
    "to": "Cormons",
-   "climb_m": 140
+   "climb_m": 140,
+   "ends": {
+    "en": {
+     "from": "Manzano",
+     "to": "Cormons"
+    },
+    "de": {
+     "from": "Manzano",
+     "to": "Cormons"
+    },
+    "sl": {
+     "from": "Manzano",
+     "to": "Cormons"
+    }
+   }
   },
   {
    "id": "osm-3360141",
@@ -2229,7 +2273,21 @@
    "ref": "P006",
    "from": "Cividale del Friuli",
    "to": null,
-   "climb_m": 130
+   "climb_m": 130,
+   "ends": {
+    "en": {
+     "from": "Cividale del Friuli",
+     "to": null
+    },
+    "de": {
+     "from": "Cividale del Friuli",
+     "to": null
+    },
+    "sl": {
+     "from": "Čedad",
+     "to": null
+    }
+   }
   },
   {
    "id": "osm-18793018",
@@ -2346,7 +2404,21 @@
    "ref": "A13",
    "from": "Povoletto",
    "to": "Cividale del Friuli",
-   "climb_m": 20
+   "climb_m": 20,
+   "ends": {
+    "en": {
+     "from": "Povoletto",
+     "to": "Cividale del Friuli"
+    },
+    "de": {
+     "from": "Povoletto",
+     "to": "Cividale del Friuli"
+    },
+    "sl": {
+     "from": "Povoletto",
+     "to": "Čedad"
+    }
+   }
   }
  ],
  "featured": [],

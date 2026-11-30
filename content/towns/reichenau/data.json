@@ -1273,7 +1273,21 @@
    "ref": "R2C",
    "from": "Feldkirchen in Kärnten",
    "to": "Reichenau",
-   "climb_m": 540
+   "climb_m": 540,
+   "ends": {
+    "en": {
+     "from": "Feldkirchen in Kärnten",
+     "to": "Reichenau"
+    },
+    "de": {
+     "from": "Feldkirchen in Kärnten",
+     "to": "Reichenau"
+    },
+    "sl": {
+     "from": "Feldkirchen in Kärnten",
+     "to": "Reichenau"
+    }
+   }
   }
  ],
  "featured": [],

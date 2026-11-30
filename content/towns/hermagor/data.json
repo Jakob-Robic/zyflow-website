@@ -1687,7 +1687,23 @@
    "from": "Kötschach-Mauthen",
    "to": "Villach",
    "climb_m": 50,
-   "page": "gailtal-radweg-r3"
+   "page": "gailtal-radweg-r3",
+   "ends": {
+    "en": {
+     "from": "Kötschach-Mauthen",
+     "to": "Villach"
+    },
+    "de": {
+     "from": "Kötschach-Mauthen",
+     "to": "Villach"
+    },
+    "sl": {
+     "from": "Kötschach-Mauthen",
+     "to": "Beljak",
+     "from_gen": "kraja Kötschach-Mauthen",
+     "to_gen": "Beljaka"
+    }
+   }
   },
   {
    "id": "osm-1162703",
@@ -2008,7 +2024,21 @@
    "ref": "R3A",
    "from": "Hermagor-Pressegger See",
    "to": "Hermagor-Pressegger See",
-   "climb_m": 30
+   "climb_m": 30,
+   "ends": {
+    "en": {
+     "from": "Hermagor",
+     "to": "Hermagor"
+    },
+    "de": {
+     "from": "Hermagor",
+     "to": "Hermagor"
+    },
+    "sl": {
+     "from": "Šmohor",
+     "to": "Šmohor"
+    }
+   }
   },
   {
    "id": "osm-3649709",
@@ -2225,7 +2255,21 @@
    "ref": "R3B",
    "from": "Gitschtal",
    "to": "Hermagor-Pressegger See",
-   "climb_m": 10
+   "climb_m": 10,
+   "ends": {
+    "en": {
+     "from": "Gitschtal",
+     "to": "Hermagor"
+    },
+    "de": {
+     "from": "Gitschtal",
+     "to": "Hermagor"
+    },
+    "sl": {
+     "from": "Gitschtal",
+     "to": "Šmohor"
+    }
+   }
   },
   {
    "id": "osm-3030788",
@@ -2758,7 +2802,21 @@
    "ref": "HP2",
    "from": "Hermagor-Pressegger See",
    "to": "Hermagor-Pressegger See",
-   "climb_m": 1090
+   "climb_m": 1090,
+   "ends": {
+    "en": {
+     "from": "Hermagor",
+     "to": "Hermagor-Pressegger See"
+    },
+    "de": {
+     "from": "Hermagor",
+     "to": "Hermagor-Pressegger See"
+    },
+    "sl": {
+     "from": "Šmohor",
+     "to": "Hermagor-Pressegger See"
+    }
+   }
   },
   {
    "id": "osm-9969563",
@@ -3211,7 +3269,21 @@
    "ref": "HP4",
    "from": "Hermagor-Pressegger See",
    "to": "Hermagor-Pressegger See",
-   "climb_m": 1020
+   "climb_m": 1020,
+   "ends": {
+    "en": {
+     "from": "Hermagor",
+     "to": "Hermagor"
+    },
+    "de": {
+     "from": "Hermagor",
+     "to": "Hermagor"
+    },
+    "sl": {
+     "from": "Šmohor",
+     "to": "Šmohor"
+    }
+   }
   },
   {
    "id": "osm-3028830",
@@ -3896,7 +3968,21 @@
    "ref": "HP3",
    "from": "Hermagor-Pressegger See",
    "to": "Pontebba",
-   "climb_m": 1090
+   "climb_m": 1090,
+   "ends": {
+    "en": {
+     "from": "Hermagor",
+     "to": "Pontebba"
+    },
+    "de": {
+     "from": "Hermagor",
+     "to": "Pontebba"
+    },
+    "sl": {
+     "from": "Šmohor",
+     "to": "Pontebba"
+    }
+   }
   },
   {
    "id": "osm-1720932",
@@ -4265,7 +4351,21 @@
    "ref": "HP7",
    "from": "Hermagor-Pressegger See",
    "to": "Hermagor-Pressegger See",
-   "climb_m": 20
+   "climb_m": 20,
+   "ends": {
+    "en": {
+     "from": "Hermagor",
+     "to": "Hermagor"
+    },
+    "de": {
+     "from": "Hermagor",
+     "to": "Hermagor"
+    },
+    "sl": {
+     "from": "Šmohor",
+     "to": "Šmohor"
+    }
+   }
   }
  ],
  "featured": [],

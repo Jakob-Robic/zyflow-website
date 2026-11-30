@@ -1185,7 +1185,21 @@
    "ref": "R1C",
    "from": "Villach",
    "to": "St. Jakob im Rosental",
-   "climb_m": 100
+   "climb_m": 100,
+   "ends": {
+    "en": {
+     "from": "Villach",
+     "to": "St. Jakob im Rosental"
+    },
+    "de": {
+     "from": "Villach",
+     "to": "St. Jakob im Rosental"
+    },
+    "sl": {
+     "from": "Beljak",
+     "to": "St. Jakob im Rosental"
+    }
+   }
   },
   {
    "id": "osm-8738803",
@@ -1434,7 +1448,21 @@
    "ref": "R3E",
    "from": "Arnoldstein",
    "to": "Finkenstein am Faaker See",
-   "climb_m": 70
+   "climb_m": 70,
+   "ends": {
+    "en": {
+     "from": "Arnoldstein",
+     "to": "Finkenstein am Faaker See"
+    },
+    "de": {
+     "from": "Arnoldstein",
+     "to": "Finkenstein am Faaker See"
+    },
+    "sl": {
+     "from": "Arnoldstein",
+     "to": "Bekštanj"
+    }
+   }
   },
   {
    "id": "osm-3125960",
@@ -1863,7 +1891,21 @@
    "ref": "24",
    "from": "Finkenstein am Faaker See",
    "to": "Finkenstein am Faaker See",
-   "climb_m": 220
+   "climb_m": 220,
+   "ends": {
+    "en": {
+     "from": "Finkenstein am Faaker See",
+     "to": "Finkenstein am Faaker See"
+    },
+    "de": {
+     "from": "Finkenstein am Faaker See",
+     "to": "Finkenstein am Faaker See"
+    },
+    "sl": {
+     "from": "Bekštanj",
+     "to": "Bekštanj"
+    }
+   }
   },
   {
    "id": "osm-3125959",
@@ -2204,7 +2246,21 @@
    "ref": null,
    "from": "Finkenstein am Faaker See",
    "to": null,
-   "climb_m": 670
+   "climb_m": 670,
+   "ends": {
+    "en": {
+     "from": "Finkenstein am Faaker See",
+     "to": "Finkenstein am Faaker See"
+    },
+    "de": {
+     "from": "Finkenstein am Faaker See",
+     "to": "Finkenstein am Faaker See"
+    },
+    "sl": {
+     "from": "Bekštanj",
+     "to": "Bekštanj"
+    }
+   }
   },
   {
    "id": "osm-6348858",
@@ -2485,7 +2541,21 @@
    "ref": "21",
    "from": "Finkenstein am Faaker See",
    "to": "Finkenstein am Faaker See",
-   "climb_m": 130
+   "climb_m": 130,
+   "ends": {
+    "en": {
+     "from": "Finkenstein am Faaker See",
+     "to": "Villach"
+    },
+    "de": {
+     "from": "Finkenstein am Faaker See",
+     "to": "Villach"
+    },
+    "sl": {
+     "from": "Bekštanj",
+     "to": "Beljak"
+    }
+   }
   },
   {
    "id": "osm-13045758",
@@ -2750,7 +2820,21 @@
    "ref": null,
    "from": "Finkenstein am Faaker See",
    "to": "Finkenstein am Faaker See",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Finkenstein am Faaker See",
+     "to": "Finkenstein am Faaker See"
+    },
+    "de": {
+     "from": "Finkenstein am Faaker See",
+     "to": "Finkenstein am Faaker See"
+    },
+    "sl": {
+     "from": "Bekštanj",
+     "to": "Bekštanj"
+    }
+   }
   }
  ],
  "featured": [],

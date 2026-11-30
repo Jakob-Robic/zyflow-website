@@ -1550,7 +1550,23 @@
    "from": "Salzburg",
    "to": "Grado",
    "climb_m": 1470,
-   "page": "alpe-adria-radweg"
+   "page": "alpe-adria-radweg",
+   "ends": {
+    "en": {
+     "from": "Salzburg",
+     "to": "Grado"
+    },
+    "de": {
+     "from": "Salzburg",
+     "to": "Grado"
+    },
+    "sl": {
+     "from": "Salzburg",
+     "to": "Gradež",
+     "from_gen": "Salzburga",
+     "to_gen": "Gradeža"
+    }
+   }
   },
   {
    "id": "osm-9727518",
@@ -2016,7 +2032,23 @@
    "from": "Oberdrauburg",
    "to": "Lavamünd",
    "climb_m": 310,
-   "page": "drauradweg-r1"
+   "page": "drauradweg-r1",
+   "ends": {
+    "en": {
+     "from": "Oberdrauburg",
+     "to": "Lavamünd"
+    },
+    "de": {
+     "from": "Oberdrauburg",
+     "to": "Lavamünd"
+    },
+    "sl": {
+     "from": "Oberdrauburg",
+     "to": "Labot",
+     "from_gen": "kraja Oberdrauburg",
+     "to_gen": "Labota"
+    }
+   }
   },
   {
    "id": "osm-47952",
@@ -2355,7 +2387,23 @@
    "from": "Kötschach-Mauthen",
    "to": "Villach",
    "climb_m": 50,
-   "page": "gailtal-radweg-r3"
+   "page": "gailtal-radweg-r3",
+   "ends": {
+    "en": {
+     "from": "Kötschach-Mauthen",
+     "to": "Villach"
+    },
+    "de": {
+     "from": "Kötschach-Mauthen",
+     "to": "Villach"
+    },
+    "sl": {
+     "from": "Kötschach-Mauthen",
+     "to": "Beljak",
+     "from_gen": "kraja Kötschach-Mauthen",
+     "to_gen": "Beljaka"
+    }
+   }
   },
   {
    "id": "osm-3074861",
@@ -2500,7 +2548,21 @@
    "ref": "R3D",
    "from": "Villach",
    "to": "Villach",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Villach",
+     "to": "Villach"
+    },
+    "de": {
+     "from": "Villach",
+     "to": "Villach"
+    },
+    "sl": {
+     "from": "Beljak",
+     "to": "Beljak"
+    }
+   }
   },
   {
    "id": "osm-1658287",
@@ -2665,7 +2727,21 @@
    "ref": "R2A",
    "from": "Villach",
    "to": "Ossiach",
-   "climb_m": 20
+   "climb_m": 20,
+   "ends": {
+    "en": {
+     "from": "Villach",
+     "to": "Ossiach"
+    },
+    "de": {
+     "from": "Villach",
+     "to": "Ossiach"
+    },
+    "sl": {
+     "from": "Beljak",
+     "to": "Ossiach"
+    }
+   }
   },
   {
    "id": "osm-1165340",
@@ -2970,7 +3046,21 @@
    "ref": "R2",
    "from": "Villach",
    "to": "Klagenfurt am Wörthersee",
-   "climb_m": 120
+   "climb_m": 120,
+   "ends": {
+    "en": {
+     "from": "Villach",
+     "to": "Klagenfurt"
+    },
+    "de": {
+     "from": "Villach",
+     "to": "Klagenfurt"
+    },
+    "sl": {
+     "from": "Beljak",
+     "to": "Celovec"
+    }
+   }
   },
   {
    "id": "osm-14295490",
@@ -3374,7 +3464,21 @@
    "ref": "13",
    "from": "Villach",
    "to": "Villach",
-   "climb_m": 290
+   "climb_m": 290,
+   "ends": {
+    "en": {
+     "from": "Villach",
+     "to": "Villach"
+    },
+    "de": {
+     "from": "Villach",
+     "to": "Villach"
+    },
+    "sl": {
+     "from": "Beljak",
+     "to": "Villach"
+    }
+   }
   },
   {
    "id": "osm-12809404",
@@ -3690,7 +3794,21 @@
    "ref": null,
    "from": "Villach",
    "to": "Villach",
-   "climb_m": 160
+   "climb_m": 160,
+   "ends": {
+    "en": {
+     "from": "Villach",
+     "to": "Treffen am Ossiacher See"
+    },
+    "de": {
+     "from": "Villach",
+     "to": "Treffen am Ossiacher See"
+    },
+    "sl": {
+     "from": "Beljak",
+     "to": "Treffen"
+    }
+   }
   },
   {
    "id": "osm-2242814",
@@ -3835,7 +3953,21 @@
    "ref": "R1B",
    "from": "Villach",
    "to": "Villach",
-   "climb_m": 10
+   "climb_m": 10,
+   "ends": {
+    "en": {
+     "from": "Villach",
+     "to": "Villach"
+    },
+    "de": {
+     "from": "Villach",
+     "to": "Villach"
+    },
+    "sl": {
+     "from": "Beljak",
+     "to": "Beljak"
+    }
+   }
   },
   {
    "id": "osm-3074822",
@@ -3992,7 +4124,21 @@
    "ref": "R1K",
    "from": "Villach",
    "to": "Rosegg",
-   "climb_m": 30
+   "climb_m": 30,
+   "ends": {
+    "en": {
+     "from": "Villach",
+     "to": "Rosegg"
+    },
+    "de": {
+     "from": "Villach",
+     "to": "Rosegg"
+    },
+    "sl": {
+     "from": "Beljak",
+     "to": "Rosegg"
+    }
+   }
   },
   {
    "id": "osm-6348858",
@@ -4273,7 +4419,21 @@
    "ref": "21",
    "from": "Finkenstein am Faaker See",
    "to": "Finkenstein am Faaker See",
-   "climb_m": 130
+   "climb_m": 130,
+   "ends": {
+    "en": {
+     "from": "Finkenstein am Faaker See",
+     "to": "Villach"
+    },
+    "de": {
+     "from": "Finkenstein am Faaker See",
+     "to": "Villach"
+    },
+    "sl": {
+     "from": "Bekštanj",
+     "to": "Beljak"
+    }
+   }
   }
  ],
  "featured": [],

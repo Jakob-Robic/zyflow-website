@@ -110,6 +110,7 @@ const TEXT = {
     inTotal: " · in total",
     total: "in total",
     inTown: (t) => ` · in ${t.name}`,
+    kmIn: (km, t) => `${km} km in ${t.name}`,
     mapped: (t) => ` · in ${t.name}`,
     routeVia: (stops) => `By way of ${listAnd(stops)}.`,
     routeDirect: (stops) => `Between ${stops[0]} and ${stops[1]}.`,
@@ -294,11 +295,13 @@ const TEXT = {
     inTotal: " · skupaj",
     total: "skupaj",
     inTown: (t) => ` · ${loc(t)}`,
+    kmIn: (km, t) => `${km} km ${loc(t)}`,
     mapped: (t) => ` · ${loc(t)}`,
     routeVia: (stops) => `Mimo krajev ${listAndSl(stops)}.`,
     routeDirect: (stops) => `Med krajema ${stops[0]} in ${stops[1]}.`,
     routeNamed: "Daljinska pot z lastnimi oznakami.",
     factsFromTo: (a, b, climb) => `Od kraja ${a} do kraja ${b}${climb ? `, približno ${climb.toLocaleString("sl-SI")} m vzpona` : ""}.`,
+    factsSpan: (a, b, climb) => `Od ${a} do ${b}${climb ? `, približno ${climb.toLocaleString("sl-SI")} m vzpona` : ""}.`,
     factsLoop: (a, climb) => `Krožna pot z izhodiščem v kraju ${a}${climb ? `, približno ${climb.toLocaleString("sl-SI")} m vzpona` : ""}.`,
     routeLocal: "Lokalna pot z lastnimi oznakami.",
     routeLoop: (r) =>
@@ -468,6 +471,7 @@ const TEXT = {
     inTotal: " · insgesamt",
     total: "insgesamt",
     inTown: (t) => ` · in ${t.name}`,
+    kmIn: (km, t) => `${km} km in ${t.name}`,
     mapped: (t) => ` · in ${t.name}`,
     routeVia: (stops) => `Über ${listAndDe(stops)}.`,
     routeDirect: (stops) => `Zwischen ${stops[0]} und ${stops[1]}.`,
@@ -682,6 +686,34 @@ function listOr(items) {
  * on the map keeps a colour of its own. The rest are counted and left to the app.
  */
 const MAX_ROUTES_SHOWN = 8;
+/** The route's length: the route page's figure where it has a page, else the data's. */
+function routeLength(route) {
+  return require("./signed-routes").pageLengthForRecords([String(route.id)]) || route.length_km;
+}
+
+/** "1,124 km" in English, "1.124 km" in German and Slovenian. */
+function lengthLabel(km, lang) {
+  return `${Number(km).toLocaleString({ de: "de-DE", sl: "de-DE" }[lang] || "en-GB")} km`;
+}
+
+/**
+ * The card line for a Slovenian route with no stops in its name: where its published page says it
+ * runs and roughly how much it climbs ("From Rateče to Ljubljana, about 160 m of climbing.").
+ * Nothing when it has no page (Jakob, 2026-11-30: no "A long-distance route with its own signs").
+ */
+function pageFacts(route, t, lang) {
+  const page = require("./signed-routes").publishedPageForRecords([String(route.id)]);
+  if (!page) return "";
+  const written = (page.text && page.text[lang]) || {};
+  const en = (page.text && page.text.en) || {};
+  const from = written.from || en.from || page.from;
+  const to = written.to || en.to || page.to;
+  if (!from || !to) return "";
+  const climb = page.climb_m >= 20 ? Number(page.climb_m) : 0;
+  if (lang === "sl" && written.from_gen && written.to_gen && from !== to) return t.factsSpan(written.from_gen, written.to_gen, climb);
+  return from === to ? t.factsLoop(from, climb) : t.factsFromTo(from, to, climb);
+}
+
 /** A route shows as a card from this length (shorter ones are counted, and in the app)... */
 const RAIL_MIN_KM = 15;
 /** ...unless it is a national or international route: those always show. */
@@ -695,6 +727,14 @@ const inRail = (route) => route.length_km >= RAIL_MIN_KM || RAIL_ALWAYS.has(rout
  */
 function routeFacts(route, t, lang) {
   if (!route.from || !route.to) return "";
+  // Ends in this language as data.json gives them (the route page's names, or a wave 1 town's).
+  const ends = route.ends && route.ends[lang];
+  if (ends && ends.from && ends.to) {
+    const climbAt = route.climb_m >= 20 ? Number(route.climb_m) : 0;
+    // Slovenian with the route page's genitive ends: "Od Milj do Poreča".
+    if (lang === "sl" && ends.from_gen && ends.to_gen && ends.from !== ends.to) return t.factsSpan(ends.from_gen, ends.to_gen, climbAt);
+    return ends.from === ends.to ? t.factsLoop(ends.from, climbAt) : t.factsFromTo(ends.from, ends.to, climbAt);
+  }
   const local = (name) => {
     const page = TOWNS.find((x) => x.names && (x.names.en === name || x.official_name === name || x.name === name));
     return page ? page.names[lang] || name : name;
@@ -1125,7 +1165,7 @@ function townStructuredNodes(page, origin) {
       ...town.routes.map((route) => ({
         "@type": "TouristTrip",
         name: route.code && route.name !== route.code ? `${route.code} ${route.name}` : route.name,
-        description: `${route.level}, ${route.length_km} km, ${route.km_inside} km in ${town.name}`,
+        description: `${route.level}, ${routeLength(route)} km, ${Math.min(route.km_inside, routeLength(route))} km in ${town.name}`,
         ...(route.website ? { url: route.website.url } : {}),
       })),
     ]),
@@ -1655,7 +1695,9 @@ function renderBody(town, t, lang) {
         : route.code && route.name !== route.code && !route.name.startsWith(route.code)
           ? `${route.code} · ${spokenName(route.name)}`
           : route.name,
-      facts: [`${route.level}, ${route.length_km} km`],
+      // The route's own length is the big figure; the stretch in this town is a small note (Jakob,
+      // 2026-11-30: riders read "12 km · in Poreč" as a 12 km route).
+      facts: [route.level, t.kmIn(Math.min(route.km_inside, routeLength(route)), town)],
       desc: isAbroad(town)
         ? routeFacts(route, t, lang)
         : coded && stops.length > 2
@@ -1664,11 +1706,9 @@ function renderBody(town, t, lang) {
             ? t.routeDirect(stops)
             : route.loop && route.start
               ? t.routeLoop(route)
-              : (route.levelKey || route.level) === "Local route" || (isAbroad(town) && route.length_km < 30)
-                ? t.routeLocal
-                : t.routeNamed,
-      value: `${route.km_inside} km`,
-      unit: t.inTown(town),
+              : pageFacts(route, t, lang),
+      value: lengthLabel(routeLength(route), lang),
+      unit: "",
       link: signedRouteLink(route, t, lang)
         || (route.website
           ? { href: route.website.url, label: t.website, name: `${route.name}: ${route.website.label}`, external: true }

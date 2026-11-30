@@ -886,7 +886,23 @@
    "from": "Oberdrauburg",
    "to": "Lavamünd",
    "climb_m": 310,
-   "page": "drauradweg-r1"
+   "page": "drauradweg-r1",
+   "ends": {
+    "en": {
+     "from": "Oberdrauburg",
+     "to": "Lavamünd"
+    },
+    "de": {
+     "from": "Oberdrauburg",
+     "to": "Lavamünd"
+    },
+    "sl": {
+     "from": "Oberdrauburg",
+     "to": "Labot",
+     "from_gen": "kraja Oberdrauburg",
+     "to_gen": "Labota"
+    }
+   }
   },
   {
    "id": "osm-19738530",
@@ -1220,7 +1236,23 @@
    "from": "Salzburg",
    "to": "Grado",
    "climb_m": 1470,
-   "page": "alpe-adria-radweg"
+   "page": "alpe-adria-radweg",
+   "ends": {
+    "en": {
+     "from": "Salzburg",
+     "to": "Grado"
+    },
+    "de": {
+     "from": "Salzburg",
+     "to": "Grado"
+    },
+    "sl": {
+     "from": "Salzburg",
+     "to": "Gradež",
+     "from_gen": "Salzburga",
+     "to_gen": "Gradeža"
+    }
+   }
   },
   {
    "id": "osm-28605",
@@ -1689,7 +1721,21 @@
    "ref": "R2B",
    "from": "Seeboden am Millstätter See",
    "to": "Seeboden am Millstätter See",
-   "climb_m": 70
+   "climb_m": 70,
+   "ends": {
+    "en": {
+     "from": "Seeboden am Millstätter See",
+     "to": "Spittal an der Drau"
+    },
+    "de": {
+     "from": "Seeboden am Millstätter See",
+     "to": "Spittal an der Drau"
+    },
+    "sl": {
+     "from": "Seeboden",
+     "to": "Špital ob Dravi"
+    }
+   }
   },
   {
    "id": "osm-3074640",
@@ -1914,7 +1960,21 @@
    "ref": "R9",
    "from": "Gmünd in Kärnten",
    "to": "Spittal an der Drau",
-   "climb_m": 50
+   "climb_m": 50,
+   "ends": {
+    "en": {
+     "from": "Gmünd in Kärnten",
+     "to": "Spittal an der Drau"
+    },
+    "de": {
+     "from": "Gmünd in Kärnten",
+     "to": "Spittal an der Drau"
+    },
+    "sl": {
+     "from": "Gmünd in Kärnten",
+     "to": "Špital ob Dravi"
+    }
+   }
   }
  ],
  "featured": [],
