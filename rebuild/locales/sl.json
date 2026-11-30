@@ -21,8 +21,8 @@
         "description": "Spoznaj ekipo za Zyflowom, aplikacijo za iskanje kolesarjem prijaznih nastanitev, kavarn, restavracij in polnilnic. Narejeno v Sloveniji, HERKO d.o.o."
       },
       "tours": {
-        "title": "Zyflow: Kolesarske poti po Gorenjski",
-        "description": "20 kolesarskih poti po Kranju, Tržiču in Jezerskem. Odpri katerokoli pot v Zyflow."
+        "title": "Zyflow: kolesarske poti v Sloveniji, Avstriji, Italiji in na Hrvaškem",
+        "description": "Kolesarske poti v Sloveniji, Avstriji, Italiji in na Hrvaškem, s prenočišči, hrano in vodo ob poti. Odpri katerokoli pot v Zyflow."
       },
       "tour": {
         "title": "Zyflow: Kolesarske poti",
@@ -513,10 +513,10 @@
   },
   "tours": {
     "hero": {
-      "title": "kolesarske poti po gorenjski",
-      "lede": "Dvajset tur iz Kranja, Tržiča in Jezerskega, jezerske zanke, alpski prelazi in miren makadam. Izberi pot in jo odpri v Zyflow.",
+      "title": "kolesarske poti v štirih državah",
+      "lede": "Izbrane ture okoli Kranja, Tržiča in Jezerskega ter označene kolesarske poti po Sloveniji, Avstriji, Italiji in Hrvaški. Izberi pot in jo odpri v Zyflow.",
       "quals": [
-        "20 poti po Gorenjski",
+        "Poti v 4 državah",
         "GPX in opisi pripravljeni",
         "Odpri v Zyflow",
         "iOS in Android",
