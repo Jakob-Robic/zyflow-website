@@ -12,7 +12,7 @@ const fs = require("fs");
 const path = require("path");
 const towns = require("./towns");
 
-const { esc, cap, listAnd, listAndSl, slPl, shortHours, usefulDesc, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, figureHtml, TOWN_LANGS } = towns.parts;
+const { esc, cap, listAnd, listAndSl, slPl, shortHours, usefulDesc, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, TOWN_LANGS } = towns.parts;
 
 const REPO_ROOT = path.join(__dirname, "..", "..");
 const ROUTES_DIR = process.env.SIGNED_ROUTES_CONTENT || path.join(REPO_ROOT, "content/signed-routes");
@@ -679,7 +679,7 @@ function renderBody(route, t, lang, written) {
   <div class="container tour-body__layout">
     <div class="town-main">
       <p class="town-intro__text">${esc(written.intro || t.intro(route))}</p>
-${figureHtml(intro)}
+${towns.figureHtml(intro)}
     </div>
 
     <aside class="tour-aside">

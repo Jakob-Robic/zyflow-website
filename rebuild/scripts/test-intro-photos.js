@@ -3,6 +3,7 @@
  * here as well on all routes and pages"): every published town page, signed route page and
  * described route page shows a figure under its intro text, beside the "In <town>" / "This route
  * includes" card, and no page shows one photo twice. Builds the live site into a temp dist.
+ * Run from test-signed-routes.js (required there), so package.json stays as it is.
  */
 const test = require("node:test");
 const assert = require("node:assert/strict");

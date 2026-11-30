@@ -869,7 +869,7 @@ function tourIntroFigure(route, locale) {
   }
   const photo = tourTownPhotos.get(route.slug);
   if (!photo) return "";
-  return require("./towns").parts.figureHtml({ ...photo, caption: locale === "en" ? photo.caption : photo[`caption_${locale}`] || "" });
+  return require("./towns").figureHtml({ ...photo, caption: locale === "en" ? photo.caption : photo[`caption_${locale}`] || "" });
 }
 
 function renderTourMore(slug) {

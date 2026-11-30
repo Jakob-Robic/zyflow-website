@@ -176,3 +176,6 @@ test("card photos on published town and route pages are big enough to stay crisp
   }
   assert.deepEqual(weak, [], "replace, upscale from Commons (upgrade_photos.py) or drop these");
 });
+
+// The photo under the intro on town and route pages (tests kept in their own file).
+require("./test-intro-photos");

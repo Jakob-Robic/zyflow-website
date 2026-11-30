@@ -2078,7 +2078,7 @@ module.exports = {
   townOgSources,
   // Shared with signed-routes.js, which builds route pages from the same parts.
   inRail,
-  parts: { esc, readableHours, shortHours, usefulDesc, spokenName, cap, listAnd, listAndSl, slPl, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, photoCredit, iconFor, figureHtml, TEXT, TOWN_LANGS },
+  parts: { esc, readableHours, shortHours, usefulDesc, spokenName, cap, listAnd, listAndSl, slPl, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, photoCredit, iconFor, TEXT, TOWN_LANGS },
   showDrafts: () => SHOW_DRAFTS,
   townPath,
   spokenName,
@@ -2095,4 +2095,6 @@ module.exports = {
   townSitemapDate,
   townStructuredNodes,
   townLlmsLines,
+  // The photo figure under the intro and between sections (route pages use it too).
+  figureHtml,
 };
