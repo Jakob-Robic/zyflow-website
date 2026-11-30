@@ -299,8 +299,8 @@ html[data-theme="dark"] .biz-cover { --biz-map-live: var(--color-surface-contras
   .biz-cover { height: auto; flex-direction: column; align-items: stretch; padding-top: var(--space-gap-8); }
   .biz-cover .container { order: 1; }
   .biz-cover__copy br { display: none; }
-  .biz-cover__map { order: 2; position: relative; inset: auto; height: 520px; margin-top: var(--space-gap-6); overflow: hidden; }
-  .biz-cover .biz-map__svg { position: absolute; top: -3%; left: 50%; height: 104%; width: auto; max-width: none; aspect-ratio: 2.6 / 1; transform: translateX(-58.4%); }
+  .biz-cover__map { order: 2; position: relative; inset: auto; height: 600px; margin-top: var(--space-gap-6); overflow: hidden; }
+  .biz-cover .biz-map__svg { position: absolute; top: -4%; left: 50%; height: 100%; width: auto; max-width: none; aspect-ratio: 2.6 / 1; transform: translateX(-58.4%); }
   .biz-map__codes text { font-size: 27px; }
   .biz-map__codes .biz-map__si { letter-spacing: 0; }
   .biz-band__left { flex-direction: column; align-items: flex-start; }
