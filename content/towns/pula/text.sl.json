@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
   "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Pulju.",
   "intro": "Pulj leži na 30 m nadmorske višine. V Pulju so 4 označene kolesarske poti, med njimi EuroVelo 8 na Hrvaškem in EuroVelo 9 v Istri. Izbiraš lahko med 25 preverjenimi nastanitvami in 97 lokali, bidon pa napolniš na 11 javnih točkah s pitno vodo.",

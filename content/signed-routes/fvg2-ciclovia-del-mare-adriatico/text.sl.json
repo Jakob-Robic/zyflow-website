@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "_note": "Osnutek 2026-11-30 iz data.json poti. Pred objavo naj ga prebere nekdo, ki pot pozna, in naravni govorec. Vzpon je ocena iz podatkov o terenu. Sources: Route data (OpenStreetMap relation 2446939). Muggia at the Slovenian border: the Parenzana page and the borders file.",
   "name": "FVG 2 Ciclovia del Mare Adriatico",
   "from": "Milje",
@@ -32,5 +32,6 @@
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
   },
   "seoDescription": "FVG 2 s kolesom, od Milj do kraja Lignano Sabbiadoro: 155 km ob Jadranu, skoraj ravno. Kje prespati, jesti, napolniti bidon in popraviti kolo.",
-  "card": "Ob jadranski strani Furlanije od Milj do Lignana, skoraj ravno."
+  "card": "Ob jadranski strani Furlanije od Milj do Lignana, skoraj ravno.",
+  "to_gen": "kraja Lignano Sabbiadoro"
 }

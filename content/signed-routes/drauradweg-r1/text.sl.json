@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "_note": "Osnutek 2026-11-30 iz data.json poti. Pred objavo naj ga prebere nekdo, ki pot pozna, in naravni govorec. Vzpon je ocena iz podatkov o terenu. Sources: Route data (OpenStreetMap relations 10102927, 9733289, 10103325, the three Carinthian parts of the R1). The Tyrol border at the start: the Kärntner Tor entry on Wikidata.",
   "name": "Dravska kolesarska pot R1",
   "from": "Oberdrauburg",
@@ -31,5 +31,6 @@
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
   },
-  "card": "Ob Dravi skozi avstrijsko Koroško, od tirolske meje do Labota, večinoma navzdol."
+  "card": "Ob Dravi skozi avstrijsko Koroško, od tirolske meje do Labota, večinoma navzdol.",
+  "from_gen": "kraja Oberdrauburg"
 }

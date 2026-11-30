@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "published",
   "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
   "lede": "Know where to ride, stay, eat and refill in Trieste.",
   "intro": "Trieste lies at 2 m above sea level. Six signed cycle routes pass through Trieste, among them EuroVelo 8 stage 8 in Italy and Aida. You can choose from 69 places to stay and 347 places to eat that we could confirm, and refill at 249 public water points.",

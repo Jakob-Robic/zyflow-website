@@ -21,6 +21,14 @@ const LANGS = ["en", "de", "sl"];
 const BASE = { en: "cycling", de: "de/radfahren", sl: "sl/kolesarjenje" };
 const ROUTE_BASE = { en: "tours", de: "de/tours", sl: "sl/tours" };
 const DASHES = /[–—]|\s-\s|\s-$|^-\s/;
+// Batch 1, published by Jakob on 2026-11-30 ("publish batch 1"): English and Slovenian only.
+// German stays a draft until a native read; everything else in wave 1 stays a draft.
+const BATCH1 = {
+  towns: ["villach", "klagenfurt", "velden", "poertschach", "millstatt", "finkenstein", "hermagor", "trieste", "grado", "tarvisio", "gorizia", "rovinj", "porec", "pula", "buje"],
+  routes: ["drauradweg-r1", "fvg3-ciclovia-pedemontana", "eurovelo-9-istria", "fvg2-ciclovia-del-mare-adriatico", "gailtal-radweg-r3", "alpe-adria-radweg"],
+  regions: ["carinthia", "friuli-venezia-giulia"],
+};
+const expected = (slug, lang) => ([...BATCH1.towns, ...BATCH1.routes, ...BATCH1.regions].includes(slug) && lang !== "de" ? "published" : "draft");
 
 const readJson = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
 
@@ -52,7 +60,7 @@ test("wave 1 has its 35 towns, 3 regions and route pages, each with data", () =>
   for (const region of REGIONS) assert.ok(fs.existsSync(path.join(CONTENT, "regions", region.slug, "data.json")), `${region.slug}: data.json`);
 });
 
-test("every wave 1 text exists in three languages, is a draft and has no dash", () => {
+test("every wave 1 text exists in three languages, has its batch status and no dash", () => {
   const folders = [
     ...REGISTRY.towns.map((t) => path.join(CONTENT, "towns", t.slugs.en)),
     ...ROUTES.map((r) => path.join(CONTENT, "signed-routes", r.slug)),
@@ -63,7 +71,7 @@ test("every wave 1 text exists in three languages, is a draft and has no dash", 
       const file = path.join(folder, `text.${lang}.json`);
       assert.ok(fs.existsSync(file), `${path.basename(folder)}: text.${lang}.json`);
       const text = readJson(file);
-      assert.equal(text.status, "draft", `${path.basename(folder)} ${lang}: still a draft`);
+      assert.equal(text.status, expected(path.basename(folder), lang), `${path.basename(folder)} ${lang}: status`);
       for (const line of pageStrings(text)) assert.doesNotMatch(line, DASHES, `${path.basename(folder)} ${lang}: dash in "${line.slice(0, 80)}"`);
     }
   }
@@ -118,15 +126,42 @@ test("one length per route: km inside never exceeds it, page routes use the page
   }
 });
 
-test("draft wave 1 pages are not built for the live site", () => {
+test("live build: batch 1 in English and Slovenian, no German, no other wave 1 page", () => {
   const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-eu-live-"));
   execFileSync(process.execPath, [BUILD], {
-    env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "true", TOWNS_DRAFTS: "", SITE_INDEX: "" },
+    env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "true", TOWNS_DRAFTS: "", SITE_INDEX: "true" },
     stdio: "pipe",
   });
-  assert.equal(fs.existsSync(path.join(dist, "cycling/austria")), false, "no Austrian town pages while they are drafts");
-  assert.equal(fs.existsSync(path.join(dist, "de/radfahren")), false, "no German town pages while they are drafts");
-  assert.doesNotMatch(fs.readFileSync(path.join(dist, "sitemap.xml"), "utf8"), /\/cycling\/(austria|italy|croatia)|\/de\/radfahren|\/tours\/alpe-adria-radweg/);
+  const sitemap = fs.readFileSync(path.join(dist, "sitemap.xml"), "utf8");
+  assert.equal(fs.existsSync(path.join(dist, "de/radfahren")), false, "no German town pages");
+  assert.equal(fs.existsSync(path.join(dist, "de/tours")), false, "no German route pages");
+  assert.doesNotMatch(sitemap, /\/de\/(radfahren|tours)/);
+  for (const town of REGISTRY.towns) {
+    const data = readJson(path.join(CONTENT, "towns", town.slugs.en, "data.json"));
+    for (const lang of ["en", "sl"]) {
+      const live = expected(town.slugs.en, lang) === "published";
+      const file = townFile(data, lang);
+      assert.equal(fs.existsSync(path.join(dist, file)), live, `${lang} ${town.slugs.en}: built only when published`);
+      if (live) {
+        assert.match(fs.readFileSync(path.join(dist, file), "utf8"), /<meta name="robots" content="index, follow"/, `${file} indexable`);
+        assert.ok(sitemap.includes(`/${file.replace(/\.html$/, "")}<`), `${file} in the sitemap`);
+      }
+    }
+  }
+  for (const route of ROUTES) {
+    for (const lang of ["en", "sl"]) {
+      const live = expected(route.slug, lang) === "published";
+      assert.equal(fs.existsSync(path.join(dist, ROUTE_BASE[lang], `${route.slug}.html`)), live, `${lang} ${route.slug}: built only when published`);
+    }
+  }
+  for (const region of REGIONS) {
+    const data = readJson(path.join(CONTENT, "regions", region.slug, "data.json"));
+    for (const lang of ["en", "sl"]) {
+      const slug = (region.slugs && region.slugs[lang]) || region.slug;
+      const live = expected(region.slug, lang) === "published";
+      assert.equal(fs.existsSync(path.join(dist, BASE[lang], data.country_slugs[lang], `${slug}.html`)), live, `${lang} ${region.slug}: built only when published`);
+    }
+  }
   assert.ok(fs.existsSync(path.join(dist, "cycling/bled.html")), "published Slovenian town still built at its address");
 });
 

@@ -90,7 +90,9 @@ test("draft region pages are not built for the live site", () => {
     for (const lang of ["en", "sl"]) {
       const text = region.text[lang];
       const slug = (region.entry.slugs && region.entry.slugs[lang]) || region.entry.slug;
-      const file = path.join(dist, lang === "en" ? "cycling" : "sl/kolesarjenje", `${slug}.html`);
+      // Regions outside Slovenia sit under their country (cycling/austria/carinthia).
+      const country = region.data && region.data.country_slugs ? region.data.country_slugs[lang] : "";
+      const file = path.join(dist, lang === "en" ? "cycling" : "sl/kolesarjenje", country, `${slug}.html`);
       assert.equal(fs.existsSync(file), Boolean(text && text.status === "published"), `${lang} ${region.entry.slug}: built only when published`);
     }
   }
