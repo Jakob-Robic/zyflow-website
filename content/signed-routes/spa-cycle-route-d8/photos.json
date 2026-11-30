@@ -1,0 +1,14 @@
+{
+  "_note": "Photos for this route page, chosen by route_photos.py or by a person. The export job never writes or deletes this file. cover: the route's cover on route cards and its share image (kind photo or map). sights: a photo for a sight whose encyclopedia entry has none, keyed by the start of the sight's id. rejected: sights (by id start) whose found photo a person turned down, with the reason; the job does not look for them again. To swap a cover, run route_photos.py --cover <slug> <choice>, or edit this entry and its image by hand.",
+  "cover": {
+    "kind": "photo",
+    "src": "./assets/images/signed-routes/spa-cycle-route-d8/cover.jpg",
+    "author": "Vid Pogacnik",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grad_Oto%C4%8Dec_z_juga.jpg",
+    "caption": "Otočec Castle on the Krka",
+    "caption_sl": "Grad Otočec",
+    "chosen": "by hand: sight 9386c8ce"
+  }
+}

@@ -241,6 +241,13 @@ function loadRoutes(dir = ROUTES_DIR) {
     .filter((file) => fs.existsSync(file))
     .map((file) => {
       const route = JSON.parse(fs.readFileSync(file, "utf8"));
+      // photos.json (route_photos.py or a person; never written by the export): the cover,
+      // and photos for sights whose encyclopedia entry has none, keyed by the start of the id.
+      const photosFile = path.join(path.dirname(file), "photos.json");
+      const photos = fs.existsSync(photosFile) ? JSON.parse(fs.readFileSync(photosFile, "utf8")) : {};
+      route.cover = photos.cover || null;
+      const chosen = photos.sights || {};
+      route.sights = (route.sights || []).map((sight) => (sight.image || !chosen[sight.id.slice(0, 8)] ? sight : { ...sight, image: chosen[sight.id.slice(0, 8)] }));
       route.text = {};
       for (const lang of Object.keys(TEXT)) {
         const textFile = path.join(path.dirname(file), `text.${lang}.json`);
@@ -298,6 +305,8 @@ function signedRoutePages() {
         seo: {
           title: (route.text[lang] || {}).seoTitle || TEXT[lang].seoTitle(localRoute(route, lang)),
           description: (route.text[lang] || {}).seoDescription || TEXT[lang].seoDescription(localRoute(route, lang)),
+          // The hero is a live map, so a shared link shows the route's cover.
+          ...(route.cover ? { ogImage: `/assets/images/og/signed-routes/${route.slug}.jpg` } : {}),
         },
       });
     }
@@ -311,7 +320,9 @@ function townCard(town, route, t, lang) {
   const page = towns.TOWNS.find((entry) => (entry.area_code || entry.slug) === town.area_code && towns.townLangs(entry).includes(lang));
   const written = page && page.text[lang];
   const intro = written && written.intro ? (written.intro.match(/[^.!?]+[.!?]+/g) || [written.intro])[0].trim() : "";
+  const photo = page && page.heroPhoto;
   return infoCard({
+    image: photo ? { src: photo.src, alt: photo[`caption_${lang}`] || photo.caption || town.name, label: town.region } : null,
     pin: "marker-pin",
     name: town.name,
     facts: t.townFacts(town),
@@ -607,6 +618,19 @@ function signedRouteStructuredNodes(page, origin) {
   ];
 }
 
+/**
+ * The route's cover for route cards (photo or map, from photos.json), or null.
+ * Cards elsewhere (routes-places.js, regions.js) call this rather than reading photos.json.
+ */
+function routeCover(route) {
+  return route && route.cover && route.cover.src ? route.cover : null;
+}
+
+/** Share-image crops for every published route with a cover: [{ slug, file }], file relative to rebuild/. */
+function signedRouteOgSources() {
+  return ROUTES.filter((route) => routeLangs(route).length && routeCover(route)).map((route) => ({ slug: route.slug, file: route.cover.src.replace(/^\.\//, "") }));
+}
+
 /** Published page path for a signed route by its code, for links from town pages. */
 function signedRouteHref(code, lang, name, areaCode) {
   // Two different routes can share a code (D2), so the official name must match too.
@@ -638,6 +662,8 @@ module.exports = {
   signedRouteStructuredNodes,
   signedRouteHref,
   signedRouteLlmsLines,
+  routeCover,
+  signedRouteOgSources,
   // Shared with routes-places.js (the /tours list and the route ↔ town links).
   routeLangs,
   routePath,

@@ -183,6 +183,12 @@
   height: 100%;
 }
 
+/* A place card with a photo (a town on a route page): the photo takes the card's media slot, the body fills the rest. */
+.town-place--photo .tour-card__body {
+  height: auto;
+  flex: 1;
+}
+
 .town-place__head {
   display: flex;
   align-items: flex-start;
