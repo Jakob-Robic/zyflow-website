@@ -935,3 +935,280 @@
   transform-origin: 50% 100%;
   transition: transform 300ms ease-out;
 }
+
+/* —— Region and area pages (board approved 2026-11-29) —— */
+.region-sub {
+  margin: var(--space-gap-7) 0 var(--space-gap-3);
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: var(--type-h5, 1.15rem);
+  color: var(--color-text-heading);
+}
+
+/* Photo mosaic: one large photo and four small ones, a caption chip on each. */
+.region-mosaic {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(2, 220px);
+  gap: 12px;
+}
+.region-mosaic__cell {
+  position: relative;
+  margin: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--color-surface-3);
+}
+.region-mosaic__cell--big {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+.region-mosaic__cell picture,
+.region-mosaic__cell img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.region-mosaic__cap {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  max-width: calc(100% - 24px);
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--color-motif-glass-dark);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: #fff;
+  font-size: var(--type-small);
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 720px) {
+  .region-mosaic {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: 240px 150px 150px;
+  }
+  .region-mosaic__cell--big {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+}
+
+/* Weather: three tiles, then day highs as bars (green in the best months) over a wet-days row. */
+.region-wx__tiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.region-wx__tile {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 20px 24px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-2);
+}
+.region-wx__label {
+  font-family: var(--font-badge);
+  font-size: var(--type-small);
+  color: var(--color-text-body-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.region-wx__value {
+  font-family: var(--font-heading);
+  font-size: var(--type-h3);
+  line-height: 1.05;
+  color: var(--color-text-heading);
+}
+.region-wx__sub {
+  font-size: var(--type-small);
+  color: var(--color-text-body-muted);
+}
+.region-wx__chart {
+  padding: 24px 24px 16px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-2);
+}
+.region-wx__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-bottom: 28px;
+  font-size: var(--type-small);
+  color: var(--color-text-body-muted);
+}
+.region-wx__legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.region-wx__key {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--color-text-heading) 22%, transparent);
+}
+.region-wx__key--good {
+  background: var(--color-brand-primary);
+}
+.region-wx__key--rain {
+  background: var(--zy-color-blue-500);
+}
+.region-wx__cols {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.region-wx__col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+  outline: none;
+}
+.region-wx__col:hover,
+.region-wx__col:focus-visible {
+  background: color-mix(in srgb, var(--color-text-heading) 5%, transparent);
+}
+.region-wx__col:focus-visible {
+  box-shadow: 0 0 0 2px var(--color-brand-primary);
+}
+.region-wx__bar-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  width: 100%;
+  height: 150px;
+}
+.region-wx__bar {
+  display: block;
+  width: min(28px, 60%);
+  border-radius: 4px 4px 0 0;
+  background: color-mix(in srgb, var(--color-text-heading) 22%, transparent);
+}
+.region-wx__col.is-good .region-wx__bar {
+  background: var(--color-brand-primary);
+}
+.region-wx__val {
+  position: absolute;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: var(--type-small);
+  font-weight: 600;
+  color: var(--color-text-heading);
+  opacity: 0;
+}
+.region-wx__val.is-shown,
+.region-wx__col:hover .region-wx__val,
+.region-wx__col:focus-visible .region-wx__val {
+  opacity: 1;
+}
+.region-wx__rain-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  height: 56px;
+  margin-top: 2px;
+  border-top: 1px solid var(--color-border-default);
+}
+.region-wx__rain {
+  display: block;
+  width: min(28px, 60%);
+  border-radius: 0 0 4px 4px;
+  background: var(--zy-color-blue-500);
+  opacity: 0.7;
+}
+.region-wx__col:hover .region-wx__rain,
+.region-wx__col:focus-visible .region-wx__rain {
+  opacity: 1;
+}
+.region-wx__month {
+  margin-top: 8px;
+  font-size: var(--type-small);
+  color: var(--color-text-body-muted);
+}
+.region-wx__col.is-good .region-wx__month {
+  color: var(--color-text-heading);
+  font-weight: 600;
+}
+.region-wx__month-short {
+  display: none;
+}
+.region-wx__tip {
+  position: absolute;
+  bottom: calc(100% - 20px);
+  left: 50%;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 130px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--color-surface-contrast);
+  color: var(--color-text-on-contrast);
+  font-size: var(--type-small);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -8px);
+  transition: opacity 0.15s;
+}
+.region-wx__col:hover .region-wx__tip,
+.region-wx__col:focus-visible .region-wx__tip {
+  opacity: 1;
+}
+.region-wx__col:first-child .region-wx__tip {
+  left: 0;
+  transform: translate(0, -8px);
+}
+.region-wx__col:last-child .region-wx__tip {
+  left: auto;
+  right: 0;
+  transform: translate(0, -8px);
+}
+.region-wx__note {
+  margin: 12px 0 0;
+  font-size: var(--type-small);
+  color: var(--color-text-body-muted);
+}
+@media (max-width: 720px) {
+  .region-wx__tiles {
+    grid-template-columns: 1fr 1fr;
+  }
+  .region-wx__tile:first-child {
+    grid-column: 1 / -1;
+  }
+  .region-wx__tile {
+    padding: 16px;
+  }
+  .region-wx__chart {
+    padding: 20px 12px 12px;
+  }
+  .region-wx__bar-wrap {
+    height: 120px;
+  }
+  .region-wx__month-long {
+    display: none;
+  }
+  .region-wx__month-short {
+    display: inline;
+  }
+  .region-wx__val.is-shown {
+    opacity: 0;
+  }
+}

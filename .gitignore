@@ -30,3 +30,4 @@ content/featured-routes/**/*.pdf
 
 scripts/content-engine/.elevation-cache.json
 scripts/content-engine/.terrain-tiles/
+scripts/content-engine/.climate-cache/

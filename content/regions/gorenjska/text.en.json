@@ -1,0 +1,117 @@
+{
+ "status": "published",
+ "_note": "Written from the board approved on 2026-11-29. Counts on the page come from data.json.",
+ "seoTitle": "Cycling in Gorenjska: routes, towns and when to go | Zyflow",
+ "seoDescription": "Cycling in Gorenjska, the alpine north of Slovenia: signed routes on one map, where to base yourself, stays on a route and the best months to ride.",
+ "hero": "bohinj",
+ "thumb": "bled",
+ "sub": "Gorenjska is the alpine north of Slovenia: the Julian Alps and the Karavanke, Lake Bled and Lake Bohinj, and the Sava valley running down to Kranj. Know where to base yourself, which routes to ride and when to come.",
+ "card": "The alpine north: lakes, the Sava valley, Kranj and the Karavanke.",
+ "intro": [
+  "Gorenjska is where Slovenia meets the Alps. The national route D2 follows the Sava from Rateče at the Italian border down to Ljubljana, the G2 climbs from Lesce past Bled and Bohinj towards the Soča, and the Gorenjska arm of the Jakobova pot crosses the whole region.",
+  "Riding here goes two ways. Stay in the valley and you have flat, signed routes between lakes, old towns and farmland. Go up and you have some of the hardest climbs in the country: Vršič, Ljubelj, Jezerski vrh and the roads onto Pokljuka."
+ ],
+ "mosaic": [
+  {
+   "sight": "Bled Island",
+   "caption": "Bled Island"
+  },
+  {
+   "sight": "Vintgar Gorge",
+   "caption": "Vintgar Gorge, Bled"
+  },
+  {
+   "sight": "Savica Falls",
+   "caption": "Savica Falls, Bohinj"
+  },
+  {
+   "sight": "Martuljek Falls",
+   "caption": "Martuljek Falls, Kranjska Gora"
+  },
+  {
+   "sight": "Kamen Castle",
+   "caption": "Kamen Castle, Radovljica"
+  }
+ ],
+ "bases": {
+  "body": "Each town below has its own page with routes, places to stay and eat, water and repair. Want lakes and easy days? Stay in Bled or Bohinj. Want the big climbs? Stay in Kranjska Gora.",
+  "order": [
+   "bled",
+   "kranjska-gora",
+   "bohinj",
+   "radovljica",
+   "cerklje-na-gorenjskem"
+  ],
+  "why": {
+   "bled": "The lake, the island and two national routes meeting in town. The easiest base for a first visit.",
+   "kranjska-gora": "At the foot of Vršič, with the D2 starting a few kilometres away in Rateče and Italy and Austria a short ride off.",
+   "bohinj": "A quieter lake inside Triglav National Park, at the end of the G2 and the climb to Sorica.",
+   "radovljica": "A medieval old town on a terrace above the Sava, where several signed routes cross. Good for day loops.",
+   "cerklje-na-gorenjskem": "Flat farmland under the Kamnik Alps, next to the airport. Easy riding on G7 and the Jakobova pot."
+  }
+ },
+ "rides": {
+  "body": "Day rides from Kranj, Tržič and Škofja Loka, ridden and described by us with the climbs, the stops and where to eat."
+ },
+ "season": {
+  "body": "May to September is the main season. June and September are the sweet spot: warm days, fewer crowds and the high passes open. In July and August, start early: afternoon storms are common in the mountains."
+ },
+ "gettingThere": {
+  "title": "Getting to Gorenjska",
+  "body": "Ljubljana airport is inside the region, and the railway from Ljubljana runs up the valley to Jesenice and on into Austria.",
+  "cards": [
+   {
+    "icon": "navigation",
+    "name": "Ljubljana airport",
+    "detail": "Brnik, next to Kranj",
+    "desc": "The country's main airport sits in Gorenjska, next to the G7 route. Bike boxes go on the airport shuttle or a taxi."
+   },
+   {
+    "icon": "route",
+    "name": "By train",
+    "detail": "Kranj · Lesce-Bled · Jesenice",
+    "desc": "Trains from Ljubljana stop in Kranj, Lesce-Bled and Jesenice. Most regional trains take bikes with a bike ticket."
+   },
+   {
+    "icon": "flag",
+    "name": "Over the border",
+    "detail": "Rateče · Korensko sedlo · Ljubelj · Jezerski vrh",
+    "desc": "From Italy, the D2 starts at the border in Rateče. From Austria, three road passes cross the Karavanke; the motorway tunnel is closed to bikes."
+   }
+  ]
+ },
+ "stays": {
+  "body": "Places to stay within 100 metres of a signed route, so you roll out of the door and onto the signs. Every place to stay in Gorenjska is in the app."
+ },
+ "partners": {
+  "body": "Routes and stops checked with the people who look after them.",
+  "cards": [
+   {
+    "icon": "users",
+    "name": "BSC Kranj",
+    "detail": "Regional development agency of Gorenjska",
+    "desc": "Publishes the Gorenjska cycling network on Zyflow: the K routes, the day rides and their stops.",
+    "href": "/tours/blejcanka",
+    "link": "See their routes"
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "What are the best bases for cycling in Gorenjska?",
+   "a": "Bled and Bohinj for lakes and easy days, Kranjska Gora for the passes, Radovljica for day loops in every direction and Cerklje na Gorenjskem for flat riding near the airport."
+  },
+  {
+   "q": "Which long-distance cycle routes cross Gorenjska?",
+   "a": "The D2 from Rateče to Ljubljana, the G2 from Lesce towards Most na Soči, the Gorenjska arm of the Jakobova pot, and the Trans Karavanke mountain bike route along the border."
+  },
+  {
+   "q": "Can I take my bike on the train in Gorenjska?",
+   "a": "Yes. Most regional trains between Ljubljana, Kranj, Lesce-Bled and Jesenice carry bikes. Buy a bike ticket and look for the bike symbol in the timetable."
+  },
+  {
+   "q": "When is the best time to cycle in Gorenjska?",
+   "a": "May to September. June and September have warm days and fewer people; the high passes usually close with the first snow."
+  }
+ ]
+}
