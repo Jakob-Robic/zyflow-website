@@ -69,6 +69,9 @@ function routeSection(lang) {
       const photo = town && town.heroPhoto;
       if (photo && photo.author) lines.push(line(photo[`caption_${lang}`] || photo.caption || town.name, photo));
     }
+    // The town photo under the intro.
+    const intro = signed.introPhotoIn(route, lang);
+    if (intro && intro.author) lines.push(line(intro.caption || written.name || route.official_name, intro));
     for (const sight of route.sights || []) {
       if (sight.image && sight.image.author) lines.push(line((lang !== "en" && sight.local_name) || sight.name, sight.image));
     }

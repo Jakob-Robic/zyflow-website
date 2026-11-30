@@ -840,6 +840,38 @@ function galleryFigure(src) {
       </figure>`;
 }
 
+/**
+ * The photo under a described route's intro: its first gallery photo; a route without a gallery
+ * shows a photo of a town it starts in or rides through (that town page's body photos, which
+ * this page does not show otherwise), captioned in both languages. Routes take turns, so two
+ * routes from one town do not show the same photo. Credited on the photo credits page under
+ * the town. No town photo: the slot stays empty.
+ */
+let tourTownPhotos = null;
+function tourIntroFigure(route, locale) {
+  if (route.gallery[0]) return galleryFigure(route.gallery[0]);
+  if (!tourTownPhotos) {
+    tourTownPhotos = new Map();
+    const taken = new Set();
+    const { townsForRoute } = require("./routes-places");
+    for (const entry of ROUTES) {
+      if (entry.gallery[0]) continue;
+      const placeEntry = entryBySlug(entry.slug);
+      const candidates = (placeEntry ? townsForRoute(placeEntry, "en") : [])
+        .flatMap(({ town }) => town.bodyPhotos || [])
+        .filter((photo) => photo.caption && photo.caption_sl);
+      const pick = candidates.find((photo) => !taken.has(photo.src)) || candidates[0];
+      if (pick) {
+        taken.add(pick.src);
+        tourTownPhotos.set(entry.slug, pick);
+      }
+    }
+  }
+  const photo = tourTownPhotos.get(route.slug);
+  if (!photo) return "";
+  return require("./towns").parts.figureHtml({ ...photo, caption: locale === "en" ? photo.caption : photo[`caption_${locale}`] || "" });
+}
+
 function renderTourMore(slug) {
   const route = routeBySlug(slug);
   const cards = route.related.map((relSlug) => renderTourCard(relSlug));
@@ -985,7 +1017,7 @@ function injectTourContent(html, routeSlug, locale = DEFAULT_LOCALE, messages = 
       .replaceAll("__COVER__", route.cover.replace(/^\.\//, "/"))
       .replaceAll("__GPX__", gpxHref)
       .replaceAll("__ROUTE_JSON__", routeJson)
-      .replaceAll("__GALLERY_0__", galleryFigure(route.gallery[0]))
+      .replaceAll("__GALLERY_0__", tourIntroFigure(route, locale))
       .replaceAll("__GALLERY_1__", galleryFigure(route.gallery[1]))
       .replaceAll("__GALLERY_2__", galleryFigure(route.gallery[2]));
 
