@@ -1,5 +1,6 @@
 {
   "status": "published",
+  "card": "Mimo Blejskega jezera in skozi Bohinj, nato čez Soriško planino do Sorice.",
   "_note": "Drafted 2026-11-27 next to text.en.json (updated the same day to the refreshed route data). Needs a read by a native speaker before publishing. Start named Radovljica (data: Spodnji Otok), end Sorica (data: Zgornja Sorica). Place lines are the Slovenian version of the 2026-11-16 lines, written then from the places' own websites. Not rechecked now: b67c9194 (site is a Facebook page).",
   "title": "G2: od Radovljice do Sorice",
   "lede": "53 km od savske ravnine pri Radovljici mimo Blejskega jezera in skozi Bohinj, nato čez Soriško planino do Sorice.",

@@ -257,6 +257,11 @@ test("/tours: every route in the HTML, paging after the page size, canonical sta
     const used = new Set([...html.matchAll(/<article class="tour-card[^"]*"[^>]*data-country="([a-z-]+)"/g)].map((m) => m[1]));
     assert.deepEqual([...chips].sort(), [...used].sort(), "a chip for every country with routes, and no empty country");
     assert.equal((html.match(/loading="lazy"/g) || []).length >= entries.length - 3, true, "only the first row loads at once");
+    // Brand rule: no dashes in card text. Official names like "Lesce–Bled–Bohinjska Bistrica" are read
+    // without them, and every published signed route has its own one-line card text.
+    for (const m of html.matchAll(/<h3 class="tour-card__name"[^>]*>([^<]*)<\/h3>|<p class="tour-card__desc"[^>]*>([^<]*)<\/p>/g)) {
+      assert.doesNotMatch(m[1] || m[2] || "", /[–—]|\s-\s/, `no dash in route card text: ${m[1] || m[2]}`);
+    }
   }
   const tour = fs.readFileSync(path.join(dist, "tours/blejcanka.html"), "utf8");
   assert.match(tour, /<nav class="crumbs crumbs--hero"/);

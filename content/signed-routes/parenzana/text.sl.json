@@ -1,6 +1,7 @@
 {
   "name": "Parenzana",
   "status": "published",
+  "card": "Po stari železniški progi od Milj ob slovenski obali in čez Istro do Poreča.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. Start named Milje (Muggia) because the data's start, Farnei, is taken to be part of Muggia: please check. Place lines written from data only: a716ec0a, 24764372, 7619a62b.",
   "title": "Parenzana: od Milj do Poreča",
   "lede": "118 km po stari železniški progi, od italijanske meje ob slovenski obali in čez Istro do Poreča.",

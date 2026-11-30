@@ -1,5 +1,6 @@
 {
   "status": "published",
+  "card": "Od Brežic skozi Novo mesto, Ljubljano in Kras do Trsta.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker before publishing. Start named Brežice (data start: Slovenska vas, občina Brežice); end Trst. Place lines written from data only: 5b7420a7 (Kavarna Napoleon: ninine-tortice.si has an expired certificate and could not be read). Sight lines from Wikipedia or well-known facts: 16ed0ae7, cdc56d81, 0ad5998c, 19cf5392. Lines reused from other route pages: ddbbc7d6, ed8b5cae, 8ca836cf, 27d3ca88, bbdeb1d1, 508f6961, 3789a578.",
   "name": "Jakobova pot, glavna trasa",
   "title": "Jakobova pot: od Brežic do Trsta",

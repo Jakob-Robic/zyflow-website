@@ -1,6 +1,7 @@
 {
   "name": "Jakobova pot, gorenjski krak",
   "status": "published",
+  "card": "Jakobova pot skozi Gorenjsko, od italijanske meje mimo Bleda do Ljubljane.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 7fea44f7 (elpatron.si serves only a large PDF that could not be read). da7c45d3: site gives no location; town is from data. ed83bcee: line reused from the Bled town page.",
   "title": "Jakobova pot: od Žabnic do Ljubljane",
   "lede": "137 km po Jakobovi poti čez Gorenjsko, od italijanske meje mimo Bleda do Ljubljane.",

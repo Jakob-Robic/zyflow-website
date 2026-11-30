@@ -1,5 +1,6 @@
 {
   "status": "published",
+  "card": "Up the Sava from Brežice towards Ljubljana, with one big climb over Velika Goba.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Kilometres run from Nova vas pri Mokricah near Brežice (km 0) to Kamnica in Dol pri Ljubljani, as in data.json. Websites that did not confirm the place, so the line comes from data only: 2d53c38f (site shows only the name), 5cc44477 (Facebook page shows only the name). 65f39cd3: site names no town; Krško is from data.",
   "title": "D2: Brežice to Ljubljana",
   "lede": "114 km up the Sava from Brežice towards Ljubljana, with one big climb over Velika Goba.",

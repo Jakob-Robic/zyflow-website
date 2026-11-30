@@ -85,7 +85,7 @@
         "description": "One of Gorenjska’s most scenic MTB tours: shady forests and alpine pastures under the Košuta ridge (Pungrat, Šija, Kofce)."
       },
       "tour-k16-trzic-jezersko": {
-        "title": "Zyflow: Tržič – Jezersko",
+        "title": "Zyflow: Tržič to Jezersko",
         "description": "A demanding forest link from Tržič toward Jezersko, quiet, steep in places, rewarded with solitude and mountain views."
       },
       "tour-k21-dom-pod-storzicem": {
@@ -117,7 +117,7 @@
         "description": "Ride into Udin boršt to the Kriva jelka nature reserve, a calm mid-length forest loop from Tržič."
       },
       "tour-k55-gozd-udin-borst": {
-        "title": "Zyflow: Gozd – Udin boršt",
+        "title": "Zyflow: Gozd to Udin boršt",
         "description": "A varied foothill loop linking Gozd under Kriška gora with Udin boršt, mountain views without committing to high alpine terrain."
       },
       "tour-kamnicanka": {
@@ -610,7 +610,7 @@
       {
         "place": "Tržič → Jezersko",
         "region": "Gorenjska, Slovenia",
-        "title": "Tržič – Jezersko",
+        "title": "Tržič to Jezersko",
         "meta0": "28.1 km",
         "meta1": "1299 m",
         "meta2": "Alpine",
@@ -698,7 +698,7 @@
       {
         "place": "Tržič · Gozd",
         "region": "Gorenjska, Slovenia",
-        "title": "Gozd – Udin boršt",
+        "title": "Gozd to Udin boršt",
         "meta0": "26.9 km",
         "meta1": "763 m",
         "meta2": "Gravel",
@@ -1447,7 +1447,7 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K16 Tržič – Jezersko | Zyflow",
+      "metaTitle": "K16 Tržič to Jezersko | Zyflow",
       "metaDescription": "A demanding forest link from Tržič toward Jezersko, quiet, steep in places, rewarded with solitude and mountain views.",
       "climb": "1299 m",
       "climbLabel": "Elevation",
@@ -1791,7 +1791,7 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K55 Gozd – Udin boršt | Zyflow",
+      "metaTitle": "K55 Gozd to Udin boršt | Zyflow",
       "metaDescription": "A varied foothill loop linking Gozd under Kriška gora with Udin boršt, mountain views without committing to high alpine terrain.",
       "climb": "763 m",
       "climbLabel": "Elevation",
