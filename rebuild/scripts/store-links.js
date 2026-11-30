@@ -50,6 +50,19 @@ const BINARY_EXT = new Set([
 const APPLE_URL_RE = /(?:https?:\/\/)?(?:apps|itunes)\.apple\.com\/[^\s"'<>\\`)]+/gi;
 const TEMPLATE_TOKEN_RE = /\{\{[^}]*\}\}/g;
 
+/** Google Play in the page's language: Slovenian pages add hl=sl, as App Store links add l=sl. */
+function playStoreUrlForLocale(locale) {
+  if (locale === "sl") return `${PLAY_STORE_URL}&hl=sl`;
+  return PLAY_STORE_URL;
+}
+
+/** Every Play listing link on a page in the page's language (links that already carry hl= stay). */
+function localizePlayLinks(html, locale) {
+  if (locale !== "sl") return html;
+  const escaped = PLAY_STORE_URL.replace(/[.?*+^$()[\]{}|\\]/g, "\\$&");
+  return html.replace(new RegExp(`${escaped}(?![&\\w])`, "g"), playStoreUrlForLocale(locale));
+}
+
 function appStoreUrlForLocale(locale) {
   if (locale === "sl") return `${APP_STORE_URL}?l=sl`;
   return APP_STORE_URL;
@@ -120,5 +133,7 @@ module.exports = {
   APP_STORE_URL,
   PLAY_STORE_URL,
   appStoreUrlForLocale,
+  playStoreUrlForLocale,
+  localizePlayLinks,
   assertAppStoreLinks,
 };

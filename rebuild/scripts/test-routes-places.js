@@ -200,7 +200,7 @@ test("matching on the real data agrees with the town data job", () => {
 
 /* ---------- breadcrumbs ---------- */
 
-test("breadcrumbs: country and region are plain text until their pages exist; JSON-LD keeps linked levels only", () => {
+test("breadcrumbs: a level without a page is plain text, a region with its page links it; JSON-LD keeps linked levels only", () => {
   const entry = places.entryBySlug("blejcanka", { townsPublic: true });
   const items = places.routeCrumbs(entry, "sl", "Blejčanka");
   const html = places.renderCrumbs(items, "sl", "crumbs--hero");
@@ -208,7 +208,7 @@ test("breadcrumbs: country and region are plain text until their pages exist; JS
   assert.match(html, /<a href="\.\/index\.html">Domov<\/a>/);
   assert.match(html, /<a href="\.\/tours\.html">Poti<\/a>/, "the build turns ./tours.html into /sl/tours");
   assert.match(html, /<span>Slovenija<\/span>/);
-  assert.match(html, /<span>Gorenjska<\/span>/);
+  assert.match(html, /<a href="\.\/sl\/kolesarjenje\/gorenjska\.html">Gorenjska<\/a>/, "the region page (SEO audit 2026-11-30)");
   assert.match(html, /<span aria-current="page">Blejčanka<\/span><\/li><\/ol><\/nav>$/);
   const ld = places.crumbsLd(items, "https://www.zyflow.eu");
   assert.deepEqual(
@@ -216,7 +216,8 @@ test("breadcrumbs: country and region are plain text until their pages exist; JS
     [
       [1, "Domov", "https://www.zyflow.eu/sl"],
       [2, "Poti", "https://www.zyflow.eu/sl/tours"],
-      [3, "Blejčanka", "https://www.zyflow.eu/sl/tours/blejcanka"],
+      [3, "Gorenjska", "https://www.zyflow.eu/sl/kolesarjenje/gorenjska"],
+      [4, "Blejčanka", "https://www.zyflow.eu/sl/tours/blejcanka"],
     ]
   );
 });

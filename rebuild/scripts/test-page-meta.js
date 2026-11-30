@@ -20,6 +20,7 @@ const {
   repositoryIsShallow,
   resolveSitemapLastmod,
   pageContentPaths,
+  pageLocaleKeys,
 } = require("./build");
 
 const LOCALES = path.join(__dirname, "..", "locales");
@@ -313,8 +314,8 @@ test("every tour with its own photo has a unique 1200×630 JPEG", () => {
   const hashes = new Set();
   assert.equal(ROUTES.length, 20);
   const own = ROUTES.filter((route) => tourHasOwnOg(route.slug));
-  assert.equal(own.length, 19);
-  assert.equal(fs.existsSync(path.join(OG_DIR, "k53-kriva-jelka.jpg")), false);
+  // Every tour has its own: K53's is the route line, as its only photo is a group portrait.
+  assert.equal(own.length, 20);
   for (const route of own) {
     const file = path.join(OG_DIR, `${route.slug}.jpg`);
     const buf = fs.readFileSync(file);
@@ -325,17 +326,21 @@ test("every tour with its own photo has a unique 1200×630 JPEG", () => {
   assert.equal(hashes.size, own.length);
 });
 
-test("sitemap sources include locales, routes.js, and legal-src", () => {
-  const tour = pageContentPaths(PAGES.find((page) => page.routeSlug === "k43-dobrca"));
+test("sitemap sources: own files, routes.js and legal-src; locale copy by the page's own keys", () => {
+  const tourPage = PAGES.find((page) => page.routeSlug === "k43-dobrca");
+  const tour = pageContentPaths(tourPage);
   assert.ok(tour.includes("content/featured-routes/featured/k43-dobrca"));
   assert.ok(tour.includes("rebuild/scripts/routes.js"));
-  assert.ok(tour.includes("rebuild/locales/en.json"));
-  assert.ok(tour.includes("rebuild/locales/sl.json"));
+  // A locale edit for one page no longer dates every page: the locale files count per page.
+  assert.ok(!tour.includes("rebuild/locales/en.json"));
+  assert.ok(pageLocaleKeys(tourPage).includes("routes.k43-dobrca"));
 
-  const legal = pageContentPaths(PAGES.find((page) => page.legalDoc === "privacy-policy"));
+  const legalPage = PAGES.find((page) => page.legalDoc === "privacy-policy");
+  const legal = pageContentPaths(legalPage);
   assert.ok(legal.includes("rebuild/legal-src/privacy-policy.en.md"));
   assert.ok(legal.includes("rebuild/legal-src/privacy-policy.sl.md"));
-  assert.ok(legal.includes("rebuild/locales/en.json"));
+  assert.ok(!legal.includes("rebuild/locales/en.json"));
+  assert.ok(pageLocaleKeys(legalPage).includes("meta.pages.legal-pages-privacy-policy"));
 
   const hub = pageContentPaths(PAGES.find((page) => page.id === "legal"));
   assert.ok(hub.includes("rebuild/legal-src"));
@@ -422,13 +427,13 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.equal(prop(jezerski, "og:image:type"), "image/jpeg");
   assert.equal(
     prop(jezerski, "og:image:alt"),
-    "Cover photo: Jezerski vrh – Ankova planina"
+    "Cover photo: Jezerski vrh to Ankova planina by bike"
   );
   assert.equal(named(jezerski, "twitter:image:alt"), prop(jezerski, "og:image:alt"));
   assert.match(title(jezerski), /Jezerski vrh/);
 
   const virnik = read("tours/spodnji-virnik.html");
-  assert.equal(title(virnik), "Spodnji Virnik – tufa quarry | Zyflow");
+  assert.equal(title(virnik), "Spodnji Virnik tufa quarry | Zyflow");
   assert.match(desc(virnik), /tufa quarry/);
   assert.doesNotMatch(desc(virnik), /Kehnjak/);
   assert.equal(prop(virnik, "og:image:width"), "1200");
@@ -442,11 +447,11 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.equal(named(home, "twitter:image:alt"), prop(home, "og:image:alt"));
 
   const k53 = read("tours/k53-kriva-jelka.html");
-  assert.equal(image(k53), `${SITE_ORIGIN}/assets/images/og/zyflow-en.jpg`);
+  assert.equal(image(k53), `${SITE_ORIGIN}/assets/images/og/tours/k53-kriva-jelka.jpg`);
   assert.equal(prop(k53, "og:image:width"), "1200");
   assert.equal(prop(k53, "og:image:height"), "630");
   assert.equal(prop(k53, "og:image:type"), "image/jpeg");
-  assert.equal(prop(k53, "og:image:alt"), prop(home, "og:image:alt"));
+  assert.match(prop(k53, "og:image:alt"), /Kriva jelka/);
   assert.equal(named(k53, "twitter:image:alt"), prop(k53, "og:image:alt"));
 
   const legal = read("sl/legal.html");
@@ -457,9 +462,9 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.equal(image(legal), `${SITE_ORIGIN}/assets/images/og/zyflow-sl.jpg`);
 
   const slPrivacy = read("sl/legal-privacy.html");
-  assert.equal(title(slPrivacy), "Zyflow, Politika zasebnosti");
+  assert.equal(title(slPrivacy), "Politika zasebnosti | Zyflow");
   const slCookies = read("sl/legal-cookies.html");
-  assert.equal(title(slCookies), "Zyflow, Politika piškotkov");
+  assert.equal(title(slCookies), "Politika piškotkov | Zyflow");
 
   const slJezerski = read("sl/tours/jezerski-vrh.html");
   assert.match(desc(slJezerski), /Odpri pot v aplikaciji Zyflow/);
@@ -467,13 +472,13 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.equal(image(slJezerski), image(jezerski));
   assert.equal(
     prop(slJezerski, "og:image:alt"),
-    "Naslovna fotografija: Jezerski vrh – Ankova planina"
+    "Naslovna fotografija: Od Jezerskega vrha do Ankove planine"
   );
   assert.equal(named(slJezerski, "twitter:image:alt"), prop(slJezerski, "og:image:alt"));
 
   const slK53 = read("sl/tours/k53-kriva-jelka.html");
-  assert.equal(image(slK53), `${SITE_ORIGIN}/assets/images/og/zyflow-sl.jpg`);
-  assert.match(prop(slK53, "og:image:alt"), /kolesarjem prijazni/);
+  assert.equal(image(slK53), `${SITE_ORIGIN}/assets/images/og/tours/k53-kriva-jelka.jpg`);
+  assert.match(prop(slK53, "og:image:alt"), /^Naslovna fotografija: /);
   assert.equal(named(slK53, "twitter:image:alt"), prop(slK53, "og:image:alt"));
 
   const slMali = read("sl/tours/mali-vrh.html");
@@ -482,12 +487,12 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
     /^Z Zgornjega Jezerskega do razgledišča pod Malim vrhom: 17,3 km in 596 m vzpona\./
   );
   const slVirnik = read("sl/tours/spodnji-virnik.html");
-  assert.equal(title(slVirnik), "Spodnji Virnik – kamnolom lehnjaka | Zyflow");
+  assert.equal(title(slVirnik), "Spodnji Virnik in kamnolom lehnjaka | Zyflow");
   assert.match(desc(slVirnik), /ekološke kmetije Spodnji Virnik: 9,4 km in 304 m vzpona/);
   assert.doesNotMatch(desc(slVirnik), /Kehnjak/);
 
   const slBlog = read("sl/blog.html");
-  assert.equal(title(slBlog), "Zyflow: Dnevnik");
+  assert.equal(title(slBlog), "Dnevnik | Zyflow");
   assert.match(desc(slBlog), /kolesarjem prijaznih krajih/);
   assert.match(slBlog, /name="robots" content="noindex, nofollow"/);
 
@@ -513,9 +518,11 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.deepEqual(types, ["Organization", "BreadcrumbList", "WebPage", "TouristTrip"]);
   assert.equal(tripLd["@graph"][2].about["@id"], tripLd["@graph"][3]["@id"]);
   const crumbs = tripLd["@graph"][1].itemListElement;
-  assert.equal(crumbs.length, 3);
-  assert.equal(crumbs[2].name, "Jezerski vrh");
-  assert.equal(crumbs[2].item, `${SITE_ORIGIN}/tours/jezerski-vrh`);
+  assert.equal(crumbs.length, 4);
+  assert.equal(crumbs[2].name, "Gorenjska");
+  assert.equal(crumbs[2].item, `${SITE_ORIGIN}/cycling/gorenjska`);
+  assert.equal(crumbs[3].name, "Jezerski vrh");
+  assert.equal(crumbs[3].item, `${SITE_ORIGIN}/tours/jezerski-vrh`);
   const trip = tripLd["@graph"][3];
   assert.equal(trip.name, "Jezerski vrh");
   assert.match(trip.description, /Ankova planina/);
@@ -581,23 +588,22 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
       if (match[1] === boundary) assert.equal(match[1], recorded[id], `${id} took the boundary date`);
     }
   } else {
+    // A full clone: the page's own files from git, or its locale copy's recorded date
+    // (content-dates.json) when that copy changed later, whichever is newer.
+    const recorded = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "content-dates.json"), "utf8"));
+    const gitOrCopy = (page) =>
+      [execFileSync("git", ["log", "-1", "--format=%cs", "--", ...pageContentPaths(page)], { encoding: "utf8" }).trim(), recorded[page.id] || ""]
+        .sort()
+        .pop();
     const jezerskiPage = PAGES.find((page) => page.routeSlug === "jezerski-vrh");
-    const expectedMod = execFileSync(
-      "git",
-      ["log", "-1", "--format=%cs", "--", ...pageContentPaths(jezerskiPage)],
-      { encoding: "utf8" }
-    ).trim();
+    const expectedMod = gitOrCopy(jezerskiPage);
     const jezerskiMod = sitemap.match(
       /<loc>https:\/\/www\.zyflow\.eu\/tours\/jezerski-vrh<\/loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/
     );
     assert.ok(jezerskiMod, "tour lastmod missing");
     assert.equal(jezerskiMod[1], expectedMod);
     const legalPage = PAGES.find((page) => page.legalDoc === "privacy-policy");
-    const legalExpected = execFileSync(
-      "git",
-      ["log", "-1", "--format=%cs", "--", ...pageContentPaths(legalPage)],
-      { encoding: "utf8" }
-    ).trim();
+    const legalExpected = gitOrCopy(legalPage);
     const legalMod = sitemap.match(
       /<loc>https:\/\/www\.zyflow\.eu\/legal-pages\/privacy-policy<\/loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/
     );
