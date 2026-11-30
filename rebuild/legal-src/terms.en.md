@@ -1,4 +1,4 @@
-# Zyflow Terms of Service
+# Zyflow terms of service
 
 **Version:** 2.2.1 · **Effective date:** 30 November 2026 · Replaces version 2.2.0 (adds the photo credits paragraph in section 14)
 
@@ -6,7 +6,7 @@
 
 Zyflow is operated by **HERKO d.o.o.**, Pševska cesta 10, 4000 Kranj, Slovenia, registration number 8830045000, VAT ID SI56613555 ("**we**", "**us**"). Contact: [legal@zyflow.eu](mailto:legal@zyflow.eu).
 
-These Terms of Service ("**Terms**") are the agreement between you and us for the use of the Zyflow mobile app for iOS and Android, the websites [zyflow.eu](http://zyflow.eu), [app.zyflow.eu](http://app.zyflow.eu) and [navigate.zyflow.eu](http://navigate.zyflow.eu), and related services (together the "**Service**"). Section 15 contains additional terms for business users: the partner portal and the paid Zyflow for Businesses plans (bike maps for your website).
+These Terms of Service ("**Terms**") are the agreement between you and us for the use of the Zyflow mobile app for iOS and Android, the websites [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) and [navigate.zyflow.eu](https://navigate.zyflow.eu), and related services (together the "**Service**"). Section 15 contains additional terms for business users: the partner portal and the paid Zyflow for Businesses plans (bike maps for your website).
 
 By creating an account or using the Service you accept these Terms. If you do not agree, please do not use the Service.
 

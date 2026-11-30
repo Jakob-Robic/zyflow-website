@@ -22,10 +22,10 @@
 
 **Odgovorna oseba za vsebino:** Jakob Robič, naslov kot zgoraj
 
-**Spletna mesta:** [zyflow.eu](http://zyflow.eu), [app.zyflow.eu](http://app.zyflow.eu), [navigate.zyflow.eu](http://navigate.zyflow.eu)
+**Spletna mesta:** [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu), [navigate.zyflow.eu](https://navigate.zyflow.eu)
 
 **Kontaktna točka za organe in uporabnike (Akt o digitalnih storitvah, 11. in 12. člen):** [legal@zyflow.eu](mailto:legal@zyflow.eu); jezika: slovenščina, angleščina
 
 **Potrošniški spori:** vsako pritožbo si prizadevamo rešiti neposredno; pišite nam na [legal@zyflow.eu](mailto:legal@zyflow.eu). Nobenega izvajalca izvensodnega reševanja potrošniških sporov ne priznavamo kot pristojnega. Vsak spor z nami je mogoče predložiti pristojnemu sodišču v Kranju, pri čemer ostaja nedotaknjena obvezna pravica potrošnikov, da postopek sprožijo pri sodišču v kraju svojega prebivališča.
 
-**Varstvo osebnih podatkov:** glejte našo Politiko zasebnosti: [https://www.zyflow.eu/legal-pages/privacy-policy](https://www.zyflow.eu/legal-pages/privacy-policy)
+**Varstvo osebnih podatkov:** glejte našo Politiko zasebnosti: [https://www.zyflow.eu/sl/legal-pages/privacy-policy](https://www.zyflow.eu/sl/legal-pages/privacy-policy)

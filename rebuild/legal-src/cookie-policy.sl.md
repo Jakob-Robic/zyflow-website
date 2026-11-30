@@ -2,7 +2,7 @@
 
 **Različica:** 1.1 · **Datum začetka veljavnosti:** 19. 10. 2026 · **URL:** [https://www.zyflow.eu/legal-pages/cookie-policy](https://www.zyflow.eu/legal-pages/cookie-policy)
 
-Ta politika piškotkov pojasnjuje, kako družba HERKO d.o.o., Pševska cesta 10, 4000 Kranj, Slovenija (v nadaljevanju: »mi«), uporablja piškotke in podobne tehnologije na spletnih mestih [zyflow.eu](http://zyflow.eu), [app.zyflow.eu](http://app.zyflow.eu) in [navigate.zyflow.eu](http://navigate.zyflow.eu). Več o obdelavi osebnih podatkov je v naši [Politiki zasebnosti](https://www.zyflow.eu/legal-pages/privacy-policy). Kontakt: [legal@zyflow.eu](mailto:legal@zyflow.eu).
+Ta politika piškotkov pojasnjuje, kako družba HERKO d.o.o., Pševska cesta 10, 4000 Kranj, Slovenija (v nadaljevanju: »mi«), uporablja piškotke in podobne tehnologije na spletnih mestih [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) in [navigate.zyflow.eu](https://navigate.zyflow.eu). Več o obdelavi osebnih podatkov je v naši [Politiki zasebnosti](https://www.zyflow.eu/sl/legal-pages/privacy-policy). Kontakt: [legal@zyflow.eu](mailto:legal@zyflow.eu).
 
 ## 1. Kaj so piškotki?
 
@@ -10,7 +10,7 @@ Piškotki so majhne besedilne datoteke, ki jih spletno mesto shrani v vaš brska
 
 ## 2. Trenutna uporaba piškotkov
 
-**Naša spletna mesta trenutno ne uporabljajo analitičnih, oglaševalskih ali drugih nenujnih piškotkov.** Uporablja se lahko le tehnično nujna hramba, na primer za ohranjanje prijave, kjer je ta na voljo. Spletna mesta gostuje Vercel, ki obdeluje tehnične podatke o zahtevah (glej našo [Politiko zasebnosti](https://www.zyflow.eu/legal-pages/privacy-policy)).
+**Naša spletna mesta trenutno ne uporabljajo analitičnih, oglaševalskih ali drugih nenujnih piškotkov.** Uporablja se lahko le tehnično nujna hramba, na primer za ohranjanje prijave, kjer je ta na voljo. Spletna mesta gostuje Vercel, ki obdeluje tehnične podatke o zahtevah (glej našo [Politiko zasebnosti](https://www.zyflow.eu/sl/legal-pages/privacy-policy)).
 
 Brez piškotkov in brez izvajanja kakršne koli kode na vaši napravi naš strežnik anonimno šteje oglede strani: za vsako zahtevo strani našemu ponudniku analitike PostHog (oblak v EU, ki deluje kot naš obdelovalec) pošlje le naslov strani, jezik in domeno spletnega mesta, s katerega ste prišli, brez naslova IP, podatkov o napravi ali identifikatorja, za merjenje dosega spletnega mesta (zakoniti interes, točka (f) prvega odstavka 6. člena Splošne uredbe o varstvu podatkov).
 

@@ -6,11 +6,11 @@
 
 Storitev Zyflow upravlja družba **HERKO d.o.o.**, Pševska cesta 10, 4000 Kranj, Slovenija, matična številka 8830045000, identifikacijska številka za DDV SI56613555 (v nadaljevanju: »**mi**«). Kontakt: [legal@zyflow.eu](mailto:legal@zyflow.eu).
 
-Ti splošni pogoji uporabe (v nadaljevanju: »**pogoji**«) so pogodba med vami in nami o uporabi mobilne aplikacije Zyflow za iOS in Android, spletnih mest [zyflow.eu](http://zyflow.eu), [app.zyflow.eu](http://app.zyflow.eu) in [navigate.zyflow.eu](http://navigate.zyflow.eu) ter povezanih storitev (skupaj: »**storitev**«). Točka 15 vsebuje dodatne pogoje za poslovne uporabnike: partnerski portal in plačljive pakete Zyflow for Businesses (kolesarski zemljevidi za vaše spletno mesto).
+Ti splošni pogoji uporabe (v nadaljevanju: »**pogoji**«) so pogodba med vami in nami o uporabi mobilne aplikacije Zyflow za iOS in Android, spletnih mest [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) in [navigate.zyflow.eu](https://navigate.zyflow.eu) ter povezanih storitev (skupaj: »**storitev**«). Točka 15 vsebuje dodatne pogoje za poslovne uporabnike: partnerski portal in plačljive pakete Zyflow for Businesses (kolesarski zemljevidi za vaše spletno mesto).
 
 Z ustvarjanjem uporabniškega računa ali uporabo storitve sprejemate te pogoje. Če se z njimi ne strinjate, storitve ne uporabljajte.
 
-Kako obdelujemo osebne podatke, pojasnjuje naša **Politika zasebnosti**: [https://www.zyflow.eu/legal-pages/privacy-policy](https://www.zyflow.eu/legal-pages/privacy-policy). Politika zasebnosti je informativno obvestilo in ni del te pogodbe.
+Kako obdelujemo osebne podatke, pojasnjuje naša **Politika zasebnosti**: [https://www.zyflow.eu/sl/legal-pages/privacy-policy](https://www.zyflow.eu/sl/legal-pages/privacy-policy). Politika zasebnosti je informativno obvestilo in ni del te pogodbe.
 
 ## 2. Storitev
 

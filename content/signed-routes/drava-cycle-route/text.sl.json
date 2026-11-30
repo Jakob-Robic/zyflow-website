@@ -3,7 +3,8 @@
   "status": "published",
   "card": "Po dolini Drave od hrvaške meje mimo Ptuja in Maribora do Dravograda.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. End named Dravograd (data end: Tribej). Place lines written from data only: 70ead77c, f15b3b81.",
-  "title": "Dravska kolesarska pot: od Središča ob Dravi do Dravograda",
+  "title": "Od Središča ob Dravi do Dravograda",
+  "seoTitle": "Dravska kolesarska pot od Središča do Dravograda | Zyflow",
   "lede": "147 km po dolini Drave navzgor, od hrvaške meje mimo Ptuja in Maribora do Dravograda.",
   "intro": "Dravska kolesarska pot sledi reki čez Slovenijo, med Hrvaško in Avstrijo. Ta stran teče proti toku: od Središča ob Dravi skozi Ormož, Ptuj in Maribor do Dravograda. Prva polovica je odprta, ravna pokrajina ob reki. Za Mariborom se dolina zoži med Pohorjem in Kozjakom, pot pa doseže najvišjo točko, 564 m, v Lovrencu na Pohorju na 105. kilometru. Skupaj se povzpneš približno 910 metrov; če pelješ v drugo smer, s tokom, jih je približno 710.",
   "towns": {

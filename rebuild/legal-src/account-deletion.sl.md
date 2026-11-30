@@ -53,4 +53,4 @@ Z izbrisom računa samodejno izbrišemo tudi vaše fotografije in slike zemljevi
 
 ## Koliko časa traja
 
-Vaš račun, podatki o profilu, datoteke, kontakt pri ponudniku Brevo in analitični zapisi se izbrišejo takoj, ko račun izbrišete v aplikaciji. Zahteve, poslane po e-pošti, in predčasni izbris poročil o napakah izvedemo **v 30 dneh** od vaše zahteve. Več o obdelavi podatkov: [Politika zasebnosti](https://www.zyflow.eu/legal-pages/privacy-policy). Vprašanja: [legal@zyflow.eu](mailto:legal@zyflow.eu).
+Vaš račun, podatki o profilu, datoteke, kontakt pri ponudniku Brevo in analitični zapisi se izbrišejo takoj, ko račun izbrišete v aplikaciji. Zahteve, poslane po e-pošti, in predčasni izbris poročil o napakah izvedemo **v 30 dneh** od vaše zahteve. Več o obdelavi podatkov: [Politika zasebnosti](https://www.zyflow.eu/sl/legal-pages/privacy-policy). Vprašanja: [legal@zyflow.eu](mailto:legal@zyflow.eu).

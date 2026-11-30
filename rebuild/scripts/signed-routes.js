@@ -12,7 +12,7 @@ const fs = require("fs");
 const path = require("path");
 const towns = require("./towns");
 
-const { esc, cap, listAnd, listAndSl, slPl, shortHours, usefulDesc, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, TOWN_LANGS } = towns.parts;
+const { fitTitle, placeNames, esc, cap, listAnd, listAndSl, slPl, shortHours, usefulDesc, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, TOWN_LANGS } = towns.parts;
 
 const REPO_ROOT = path.join(__dirname, "..", "..");
 const ROUTES_DIR = process.env.SIGNED_ROUTES_CONTENT || path.join(REPO_ROOT, "content/signed-routes");
@@ -49,7 +49,13 @@ const TEXT = {
     home: "Home",
     crumb: "Routes",
     crumbHref: "./tours.html",
-    seoTitle: (r) => `${r.code && !r.named ? `${r.code} cycle route` : r.short}: ${r.from} to ${r.to}, ${r.km} km | Zyflow`,
+    seoTitle: (r) =>
+      fitTitle([
+        `${r.code && !r.named ? `${r.code} cycle route` : r.short}: ${r.from} to ${r.to}, ${r.km} km`,
+        `${r.code && !r.named ? `${r.code} cycle route` : r.short}: ${r.from} to ${r.to}`,
+        `${r.code || r.short}: ${r.from} to ${r.to}, ${r.km} km`,
+        `${r.code || r.short}: ${r.from} to ${r.to}`,
+      ]),
     seoDescription: (r) =>
       `${r.short} by bike, ${r.from} to ${r.to}: ${r.km} km, about ${metres(r.climb_m)} of climbing. Where to stay, eat, refill water and fix your bike on the way.`,
     title: (r) => `${r.code ? `${r.code} ` : ""}<br />${r.from} to ${r.to}`,
@@ -148,7 +154,13 @@ const TEXT = {
     home: "Domov",
     crumb: "Poti",
     crumbHref: "./sl/tours.html",
-    seoTitle: (r) => `${r.code && !r.named ? `Kolesarska pot ${r.code}` : r.short} ${slSpan(r)}, ${r.km} km | Zyflow`,
+    seoTitle: (r) =>
+      fitTitle([
+        `${r.code && !r.named ? `Kolesarska pot ${r.code}` : r.short} ${slSpan(r)}, ${r.km} km`,
+        `${r.code && !r.named ? `Kolesarska pot ${r.code}` : r.short} ${slSpan(r)}`,
+        `${r.code || r.short}: ${slSpan(r)}, ${r.km} km`,
+        `${r.code || r.short}: ${slSpan(r)}`,
+      ]),
     seoDescription: (r) =>
       `${r.short} s kolesom, ${slSpan(r)}: ${r.km} km, približno ${metres(r.climb_m, "sl")} vzpona. Kje prespati, jesti, napolniti bidon in popraviti kolo.`,
     title: (r) => `${r.code ? `${r.code} ` : ""}<br />${cap(slSpan(r))}`,
@@ -164,7 +176,7 @@ const TEXT = {
     asideItems: (r) => [
       slPl(r.counts.towns, ["kraj", "kraja", "kraji", "krajev"]),
       slPl(r.counts.stays, ["nastanitev", "nastanitvi", "nastanitve", "nastanitev"]),
-      `${r.counts.food} lokalov`,
+      slPl(r.counts.food, ["lokal", "lokala", "lokali", "lokalov"]),
       slPl(r.counts.water, ["točka s pitno vodo", "točki s pitno vodo", "točke s pitno vodo", "točk s pitno vodo"]),
       slPl(r.counts.repair, ["servisna točka", "servisni točki", "servisne točke", "servisnih točk"]),
       r.counts.chargers ? slPl(r.counts.chargers, ["polnilnica za e-kolesa", "polnilnici za e-kolesa", "polnilnice za e-kolesa", "polnilnic za e-kolesa"]) : "Brez polnilnice za e-kolesa",
@@ -195,7 +207,7 @@ const TEXT = {
     chargeTitle: "Polnjenje e-koles",
     onRoute: " · ob poti",
     water: (r) =>
-      `${cap(slPl(r.counts.water, ["točka", "točki", "točke", "točk"]))} s pitno vodo je do 150 m od poti: ${listAndSl(
+      `${cap(slPl(r.counts.water, ["točka", "točki", "točke", "točk"]))} s pitno vodo ${towns.parts.slJe(r.counts.water)} do 150 m od poti: ${listAndSl(
         Object.entries(r.water_by_town)
           .filter(([, n]) => n)
           .map(([town, n]) => `${town} ${n}`)
@@ -251,7 +263,12 @@ const TEXT = {
     home: "Start",
     crumb: "Routen",
     crumbHref: "./tours.html",
-    seoTitle: (r) => `${r.code && !r.named ? `Radroute ${r.code}` : r.short}: ${r.from} nach ${r.to}, ${r.km} km | Zyflow`,
+    seoTitle: (r) =>
+      fitTitle([
+        `${r.code && !r.named ? `Radroute ${r.code}` : r.short}: ${r.from} nach ${r.to}, ${r.km} km`,
+        `${r.code && !r.named ? `Radroute ${r.code}` : r.short}: ${r.from} nach ${r.to}`,
+        `${r.code || r.short}: ${r.from} nach ${r.to}`,
+      ]),
     seoDescription: (r) =>
       `${r.short} mit dem Rad, von ${r.from} nach ${r.to}: ${r.km} km, etwa ${metres(r.climb_m, "de")} Anstieg. Wo du unterwegs schläfst, isst, Wasser auffüllst und dein Rad reparierst.`,
     title: (r) => `${r.code ? `${r.code} ` : ""}<br />${r.from} nach ${r.to}`,
@@ -339,24 +356,41 @@ function localRoute(route, lang) {
   const label = (v) => labels[v] || v;
   const place = (p) => ({ ...p, kind: label(p.kind) });
   const written = route.text[lang] || {};
+  // Place names in this language through the one name map (Pula → Pulj, Villach → Beljak): stop
+  // lists, kilometres per town, place rows and the water count all show the same name as the title.
+  const name = (n) => (n ? placeNames.placeName(n, lang) : n);
+  const from = written.from || name(route.from);
+  const to = written.to || name(route.to);
+  const gen = (n) => (lang === "sl" ? placeNames.slGenitive(n) || undefined : undefined);
   return {
     ...route,
-    from: written.from || route.from,
-    to: written.to || route.to,
-    from_gen: written.from_gen,
+    from,
+    to,
+    from_gen: written.from_gen || gen(from),
     short: written.name || route.code || route.official_name,
     named: Boolean(written.name),
-    to_gen: written.to_gen,
+    to_gen: written.to_gen || gen(to),
+    high_place: name(route.high_place),
+    service: (route.service || []).map((x) => ({ ...x, town: name(x.town) })),
+    water_by_town: Object.fromEntries(
+      Object.entries(route.water_by_town || {}).reduce((acc, [town, n]) => {
+        const key = name(town);
+        const hit = acc.find(([k]) => k === key);
+        if (hit) hit[1] += n;
+        else acc.push([key, n]);
+        return acc;
+      }, [])
+    ),
     level: label(route.level),
     country: (route.country_names && route.country_names[lang]) || (lang === "sl" ? "Slovenija" : route.country),
     // Towns outside Slovenia take their page name in this language (Trst, Triest).
     towns: (route.towns || []).map((town) => {
       const page = towns.TOWNS.find((entry) => (entry.area_code || entry.slug) === town.area_code);
-      return page && page.names ? { ...town, name: page.names[lang] || town.name } : town;
+      return page && page.names ? { ...town, name: page.names[lang] || town.name } : { ...town, name: name(town.name) };
     }),
-    stays: route.stays.map(place),
-    food: route.food.map(place),
-    sights: route.sights.map((x) => ({ ...place(x), name: (x.names && x.names[lang]) || x.local_name || x.name, about: null })),
+    stays: route.stays.map((x) => ({ ...place(x), town: name(x.town) })),
+    food: route.food.map((x) => ({ ...place(x), town: name(x.town) })),
+    sights: route.sights.map((x) => ({ ...place(x), town: name(x.town), name: (x.names && x.names[lang]) || x.local_name || x.name, about: null })),
   };
 }
 
@@ -369,6 +403,14 @@ function loadRoutes(dir = ROUTES_DIR) {
     .filter((file) => fs.existsSync(file))
     .map((file) => {
       const route = JSON.parse(fs.readFileSync(file, "utf8"));
+      // Place names written all in capitals read in normal case ("PIZZERIA&GRILL KRAPEK" → "Pizzeria&Grill Krapek").
+      // Town names without a spaced dash ("Hoče - Slivnica" → "Hoče-Slivnica").
+      const town = placeNames.tidyTownName;
+      for (const key of ["stays", "food", "sights", "service"]) {
+        if (Array.isArray(route[key])) route[key] = route[key].map((p) => (p && p.name ? { ...p, name: placeNames.tidyPlaceName(p.name), ...(p.local_name ? { local_name: placeNames.tidyPlaceName(p.local_name) } : {}), ...(p.names ? { names: Object.fromEntries(Object.entries(p.names).map(([l, v]) => [l, placeNames.tidyPlaceName(v)])) } : {}), town: town(p.town) } : p));
+      }
+      route.towns = (route.towns || []).map((t) => ({ ...t, name: town(t.name) }));
+      route.water_by_town = Object.fromEntries(Object.entries(route.water_by_town || {}).map(([k, n]) => [town(k), n]));
       // photos.json (route_photos.py or a person; never written by the export): the cover,
       // and photos for sights whose encyclopedia entry has none, keyed by the start of the id.
       const photosFile = path.join(path.dirname(file), "photos.json");
@@ -849,6 +891,7 @@ module.exports = {
   signedRouteLlmsLines,
   routeCover,
   signedRouteOgSources,
+  localRoute,
   // Shared with routes-places.js (the /tours list and the route ↔ town links).
   routeLangs,
   routePath,
