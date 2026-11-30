@@ -473,7 +473,10 @@ const fileHref = (p) => `.${p}.html`;
 
 function placeCrumb(kind, id, lang) {
   if (!id) return null;
-  // A country outside Slovenia links its town hub once that is built (towns.countryHubPath).
+  // A country outside Slovenia links its town hub once that is built (towns.countryHubPath);
+  // a region links its built region page (/cycling/gorenjska, /cycling/austria/carinthia) by the same slug.
+  const region = kind === "region" ? require("./regions").regionPageBySlug(id, lang) : null;
+  if (region) return region;
   const pagePath = (PLACE_PAGES[id] && PLACE_PAGES[id][lang]) || (kind === "country" ? towns.countryHubPath(id, lang) : "");
   return { name: placeLabel(kind, id, lang), path: pagePath || "" };
 }
@@ -500,6 +503,8 @@ function townCrumbs(town, lang) {
     placeCrumb("country", where.country, lang),
     // The statistical region's own page once it is built (Gorenjska), else the tourist region label.
     require("./regions").regionPageFor(town.region, lang) || placeCrumb("region", where.region, lang),
+    // A riding area with its own page that lists the town (Julian Alps for Bovec), between region and town.
+    require("./regions").areaPageForTown(town, lang),
     { name: town.name, path: towns.townPath(town, lang), current: true },
   ].filter(Boolean);
 }
