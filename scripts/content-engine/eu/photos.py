@@ -34,8 +34,13 @@ def commons_image(file_name, dest_dir, dest_name, use="card"):
     if not value("LicenseShortName"):
         return None
     w, h = info.get("width") or 0, info.get("height") or 0
-    min_w, min_h = MIN[use]
-    if w < min_w or h < min_h or (use == "hero" and w / max(h, 1) < 1.2):
+    if use == "card":
+        # What a card (about 411 x 279 CSS px) keeps after its cover crop, at 2x; no panoramas.
+        # Same rule as test-signed-routes.js ("card photos ... big enough to stay crisp at 2x").
+        ratio = 411 / 279
+        if min(w, h * ratio) < 800 or min(h, w / ratio) < 540 or w / max(h, 1) > 2:
+            return None
+    elif w < MIN["hero"][0] or h < MIN["hero"][1] or w / max(h, 1) < 1.2:
         return None
     # A thumbnail only when the original is bigger than the target; else the original itself.
     url = info["thumburl"] if w > TARGET[use] and info.get("thumburl") else info["url"]
