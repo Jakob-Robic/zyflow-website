@@ -1180,7 +1180,7 @@
       "items": [
         {
           "cap": "Scans the QR code at reception",
-          "alt": "Bike-friendly places on the Zyflow map"
+          "alt": "Printed card with a QR code and the words Ride from here"
         },
         {
           "cap": "Rides out from your door",
@@ -1246,6 +1246,26 @@
         "price": "Opening soon",
         "cta": "Ask about it"
       }
+    },
+    "widgets": {
+      "items": [
+        {
+          "name": "Map + list",
+          "alt": "Map with a ride and a list of rides beside it"
+        },
+        {
+          "name": "Place carousel",
+          "alt": "Map with a row of place cards under it"
+        },
+        {
+          "name": "Route card",
+          "alt": "A ride’s map, distance, climbing and elevation profile"
+        },
+        {
+          "name": "Full page",
+          "alt": "A page of its own with a large photo and the rides"
+        }
+      ]
     },
     "setup": {
       "title": "Set up in an afternoon",

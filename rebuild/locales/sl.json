@@ -1180,7 +1180,7 @@
       "items": [
         {
           "cap": "Na recepciji skenira QR kodo",
-          "alt": "Kolesarjem prijazni kraji na zemljevidu Zyflow"
+          "alt": "Natisnjena kartica s QR kodo in napisom Ride from here"
         },
         {
           "cap": "Odpelje se izpred tvojih vrat",
@@ -1246,6 +1246,26 @@
         "price": "Kmalu",
         "cta": "Vprašaj nas"
       }
+    },
+    "widgets": {
+      "items": [
+        {
+          "name": "Zemljevid s seznamom",
+          "alt": "Zemljevid s turo in seznamom tur ob njem"
+        },
+        {
+          "name": "Vrtiljak krajev",
+          "alt": "Zemljevid in pod njim vrsta kartic s kraji"
+        },
+        {
+          "name": "Kartica ture",
+          "alt": "Zemljevid ture, razdalja, vzpon in višinski profil"
+        },
+        {
+          "name": "Cela stran",
+          "alt": "Lastna stran z veliko fotografijo in turami"
+        }
+      ]
     },
     "setup": {
       "title": "Pripravljeno v enem popoldnevu",

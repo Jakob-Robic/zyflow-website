@@ -12,6 +12,7 @@
 .biz-ml__data,
 .biz-ml__meta,
 .biz-meta,
+.biz-widgets__name,
 .biz-faq-group {
   font-family: var(--font-badge);
   font-weight: 400;
@@ -169,7 +170,6 @@ html[data-theme="dark"] .biz-cover { --biz-map-live: var(--color-surface-contras
 .biz-day__pic { aspect-ratio: 4 / 5; border-radius: var(--radius-md); overflow: hidden; background: var(--color-surface-2); }
 .biz-day__pic picture { display: contents; }
 .biz-day__pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.biz-day__pic--screen img { object-position: 50% 28%; }
 .biz-day__cap { margin: var(--space-gap-4) 0 0; }
 
 /* —— Stays · rides from your door: the Map + list widget, from real data ——
@@ -255,6 +255,13 @@ html[data-theme="dark"] .biz-cover { --biz-map-live: var(--color-surface-contras
 /* The questions never wait for the scroll reveal (a group could stay empty in a capture) */
 .page-business .faq__item.reveal { opacity: 1; transform: none; }
 
+/* —— Stays · the four widget types: real screenshots in a row, the type name under each —— */
+.biz-widgets { padding-top: var(--space-gap-10); }
+.biz-widgets__row { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--grid-gutter); }
+.biz-widgets__item { margin: 0; }
+.biz-widgets__item img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-md); border: 1px solid var(--color-border-default); }
+.biz-widgets__name { margin-top: var(--space-gap-4); }
+
 @media (max-width: 1100px) {
   .biz-hero__scene { right: var(--space-gap-8); }
   .biz-hero__phone.phone--banner { width: 230px; }
@@ -266,6 +273,7 @@ html[data-theme="dark"] .biz-cover { --biz-map-live: var(--color-surface-contras
 }
 
 @media (max-width: 900px) {
+  .biz-widgets__row { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-gap-7); }
   .biz-band__inner { grid-template-columns: 1fr; gap: var(--space-gap-9); }
   .biz-band__left { flex-direction: row; align-items: flex-end; }
   .biz-hero .hero__frame { height: auto; }
