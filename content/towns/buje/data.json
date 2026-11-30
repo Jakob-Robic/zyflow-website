@@ -1667,10 +1667,22 @@
     "en": "Parenzana",
     "sl": "Parenzana"
    },
-   "from": "Farnei",
-   "to": "Grad Poreč",
+   "from": "Muggia",
+   "to": "Poreč",
    "climb_m": 770,
-   "page": "parenzana"
+   "page": "parenzana",
+   "ends": {
+    "en": {
+     "from": "Muggia",
+     "to": "Poreč"
+    },
+    "sl": {
+     "from": "Milje",
+     "to": "Poreč",
+     "from_gen": "Milj",
+     "to_gen": "Poreča"
+    }
+   }
   },
   {
    "id": "osm-21444664",
@@ -2028,7 +2040,23 @@
    "from": "Buje",
    "to": "Pula",
    "climb_m": 1040,
-   "page": "eurovelo-9-istria"
+   "page": "eurovelo-9-istria",
+   "ends": {
+    "en": {
+     "from": "Buje",
+     "to": "Pula"
+    },
+    "de": {
+     "from": "Buje",
+     "to": "Pula"
+    },
+    "sl": {
+     "from": "Buje",
+     "to": "Pulj",
+     "from_gen": "Buj",
+     "to_gen": "Pulja"
+    }
+   }
   },
   {
    "id": "osm-9734368",
@@ -2909,7 +2937,21 @@
    "ref": null,
    "from": "Buje",
    "to": "Buje",
-   "climb_m": 390
+   "climb_m": 390,
+   "ends": {
+    "en": {
+     "from": "Buje",
+     "to": "Buje"
+    },
+    "de": {
+     "from": "Buje",
+     "to": "Buje"
+    },
+    "sl": {
+     "from": "Buje",
+     "to": "Buje"
+    }
+   }
   },
   {
    "id": "osm-2705001",
@@ -3629,7 +3671,21 @@
    "ref": "09",
    "from": "Buje",
    "to": "Buje",
-   "climb_m": 380
+   "climb_m": 380,
+   "ends": {
+    "en": {
+     "from": "Buje",
+     "to": "Buje"
+    },
+    "de": {
+     "from": "Buje",
+     "to": "Buje"
+    },
+    "sl": {
+     "from": "Buje",
+     "to": "Buje"
+    }
+   }
   },
   {
    "id": "osm-1688207",
@@ -4274,7 +4330,21 @@
    "ref": "14",
    "from": "Umag",
    "to": "Umag",
-   "climb_m": 270
+   "climb_m": 270,
+   "ends": {
+    "en": {
+     "from": "Umag",
+     "to": "Buje"
+    },
+    "de": {
+     "from": "Umag",
+     "to": "Buje"
+    },
+    "sl": {
+     "from": "Umag",
+     "to": "Buje"
+    }
+   }
   },
   {
    "id": "osm-2710475",
@@ -4482,7 +4552,21 @@
    "ref": null,
    "from": "Buje",
    "to": "Poreč",
-   "climb_m": 230
+   "climb_m": 230,
+   "ends": {
+    "en": {
+     "from": "Buje",
+     "to": "Poreč"
+    },
+    "de": {
+     "from": "Buje",
+     "to": "Poreč"
+    },
+    "sl": {
+     "from": "Buje",
+     "to": "Poreč"
+    }
+   }
   },
   {
    "id": "osm-2375656",
@@ -4743,7 +4827,21 @@
    "ref": "06",
    "from": "Novigrad",
    "to": "Novigrad",
-   "climb_m": 140
+   "climb_m": 140,
+   "ends": {
+    "en": {
+     "from": "Novigrad",
+     "to": "Umag"
+    },
+    "de": {
+     "from": "Novigrad",
+     "to": "Umag"
+    },
+    "sl": {
+     "from": "Novigrad",
+     "to": "Umag"
+    }
+   }
   }
  ],
  "featured": [],

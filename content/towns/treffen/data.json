@@ -965,7 +965,21 @@
    "ref": "R2",
    "from": "Villach",
    "to": "Klagenfurt am Wörthersee",
-   "climb_m": 120
+   "climb_m": 120,
+   "ends": {
+    "en": {
+     "from": "Villach",
+     "to": "Klagenfurt"
+    },
+    "de": {
+     "from": "Villach",
+     "to": "Klagenfurt"
+    },
+    "sl": {
+     "from": "Beljak",
+     "to": "Celovec"
+    }
+   }
   },
   {
    "id": "osm-16260290",
@@ -1186,7 +1200,21 @@
    "ref": null,
    "from": "Treffen am Ossiacher See",
    "to": "Treffen am Ossiacher See",
-   "climb_m": 870
+   "climb_m": 870,
+   "ends": {
+    "en": {
+     "from": "Treffen am Ossiacher See",
+     "to": "Treffen am Ossiacher See"
+    },
+    "de": {
+     "from": "Treffen am Ossiacher See",
+     "to": "Treffen am Ossiacher See"
+    },
+    "sl": {
+     "from": "Treffen",
+     "to": "Treffen"
+    }
+   }
   },
   {
    "id": "osm-16260407",
@@ -1555,7 +1583,21 @@
    "ref": null,
    "from": "Steindorf am Ossiacher See",
    "to": "Steindorf am Ossiacher See",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Steindorf am Ossiacher See",
+     "to": "Treffen am Ossiacher See"
+    },
+    "de": {
+     "from": "Steindorf am Ossiacher See",
+     "to": "Treffen am Ossiacher See"
+    },
+    "sl": {
+     "from": "Steindorf am Ossiacher See",
+     "to": "Treffen"
+    }
+   }
   },
   {
    "id": "osm-12809404",
@@ -1871,7 +1913,21 @@
    "ref": null,
    "from": "Villach",
    "to": "Villach",
-   "climb_m": 160
+   "climb_m": 160,
+   "ends": {
+    "en": {
+     "from": "Villach",
+     "to": "Treffen am Ossiacher See"
+    },
+    "de": {
+     "from": "Villach",
+     "to": "Treffen am Ossiacher See"
+    },
+    "sl": {
+     "from": "Beljak",
+     "to": "Treffen"
+    }
+   }
   }
  ],
  "featured": [],

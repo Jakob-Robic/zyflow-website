@@ -2545,7 +2545,21 @@
    "ref": "R10",
    "from": "Reichenfels",
    "to": "Lavamünd",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Reichenfels",
+     "to": "Lavamünd"
+    },
+    "de": {
+     "from": "Reichenfels",
+     "to": "Lavamünd"
+    },
+    "sl": {
+     "from": "Reichenfels",
+     "to": "Lavamünd"
+    }
+   }
   },
   {
    "id": "osm-2517969",
@@ -2946,7 +2960,21 @@
    "ref": "MTB 16",
    "from": "Wolfsberg",
    "to": "Wolfsberg",
-   "climb_m": 10
+   "climb_m": 10,
+   "ends": {
+    "en": {
+     "from": "Wolfsberg",
+     "to": "Wolfsberg"
+    },
+    "de": {
+     "from": "Wolfsberg",
+     "to": "Wolfsberg"
+    },
+    "sl": {
+     "from": "Volšperk",
+     "to": "Wolfsberg"
+    }
+   }
   },
   {
    "id": "osm-2517968",
@@ -3503,7 +3531,21 @@
    "ref": "MTB 12",
    "from": "Bad Sankt Leonhard im Lavanttal",
    "to": "Bad Sankt Leonhard im Lavanttal",
-   "climb_m": 710
+   "climb_m": 710,
+   "ends": {
+    "en": {
+     "from": "Bad Sankt Leonhard im Lavanttal",
+     "to": "Wolfsberg"
+    },
+    "de": {
+     "from": "Bad Sankt Leonhard im Lavanttal",
+     "to": "Wolfsberg"
+    },
+    "sl": {
+     "from": "Bad Sankt Leonhard im Lavanttal",
+     "to": "Volšperk"
+    }
+   }
   }
  ],
  "featured": [],

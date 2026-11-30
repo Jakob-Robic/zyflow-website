@@ -147,6 +147,22 @@ test("every town page builds whole (preview with drafts)", async (t) => {
       const shortLocal = data.routes.filter((r) => r.length_km < 15 && !["International route", "National route"].includes(r.level));
       assert.ok(more >= shortLocal.length, `the ${shortLocal.length} short local routes are counted in the more link (says ${more})`);
 
+      // Route cards: the big figure is the route's own length, the stretch in town a small note
+      // (Jakob, 2026-11-30); never "12 km · in Poreč" as the figure.
+      for (const card of rail.match(/<article class="tour-card town-place"[\s\S]*?<\/article>/g) || []) {
+        const value = Number(((card.match(/tour-card__price">([\d,]+) km/) || [])[1] || "").replace(/,/g, ""));
+        const inside = Number((card.match(/(\d+) km in /) || [])[1]);
+        assert.ok(value && inside && value >= inside, `card figure is the route length (${value}), not the ${inside} km in town`);
+        assert.doesNotMatch(card, /tour-card__price">[^<]*<span> · in /, "no km-in-town as the card figure");
+        const name = ((card.match(/tour-card__name">([^<]+)</) || [])[1] || "").replace(/^[A-Z0-9 /.-]+ · /, "");
+        const words = name.match(/[A-Za-zÀ-ž]{2,}/g) || [];
+        assert.ok(words.length <= 3 || words.some((w) => w !== w.toUpperCase()), `all-caps route name: ${name}`);
+        assert.doesNotMatch(card, /\b(?:From|to) (?:Grad|Općina|Opcina|Comune di|Občina|Gemeinde|Marktgemeinde|Stadt) /, "administrative prefix in a route end");
+      }
+      for (const card of (rail.match(/<article class="tour-card town-place"[\s\S]*?<\/article>/g) || []).filter((c) => /Parenzana/.test(c) && /From /.test(c))) {
+        assert.match(card, /From Muggia to Poreč/, "Parenzana reads Muggia to Poreč, as on its page");
+      }
+
       // The map is on the page exactly once.
       assert.equal((html.match(/data-tour-map/g) || []).length, 1, "one map");
 

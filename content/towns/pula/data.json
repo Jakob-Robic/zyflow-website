@@ -2941,7 +2941,23 @@
    "from": "Buje",
    "to": "Pula",
    "climb_m": 1040,
-   "page": "eurovelo-9-istria"
+   "page": "eurovelo-9-istria",
+   "ends": {
+    "en": {
+     "from": "Buje",
+     "to": "Pula"
+    },
+    "de": {
+     "from": "Buje",
+     "to": "Pula"
+    },
+    "sl": {
+     "from": "Buje",
+     "to": "Pulj",
+     "from_gen": "Buj",
+     "to_gen": "Pulja"
+    }
+   }
   },
   {
    "id": "osm-7715875",
@@ -3330,14 +3346,28 @@
    "ref": "314",
    "from": "Pula",
    "to": "Pula",
-   "climb_m": 10
+   "climb_m": 10,
+   "ends": {
+    "en": {
+     "from": "Pula",
+     "to": "Pula"
+    },
+    "de": {
+     "from": "Pula",
+     "to": "Pula"
+    },
+    "sl": {
+     "from": "Pulj",
+     "to": "Pulj"
+    }
+   }
   },
   {
    "id": "osm-8881766",
    "osm_id": 8881766,
    "color": "#0F9D58",
    "code": "242",
-   "name": "A THREE THOUSAND YEAR HISTORY",
+   "name": "A three thousand year history",
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 38,
@@ -3434,7 +3464,21 @@
    "ref": "242",
    "from": "Bale",
    "to": "Vodnjan",
-   "climb_m": 170
+   "climb_m": 170,
+   "ends": {
+    "en": {
+     "from": "Bale",
+     "to": "Vodnjan"
+    },
+    "de": {
+     "from": "Bale",
+     "to": "Vodnjan"
+    },
+    "sl": {
+     "from": "Bale",
+     "to": "Vodnjan"
+    }
+   }
   }
  ],
  "featured": [],

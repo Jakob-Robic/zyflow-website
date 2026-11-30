@@ -875,7 +875,21 @@
    },
    "from": "San Michele al Tagliamento",
    "to": "Muggia",
-   "climb_m": 190
+   "climb_m": 190,
+   "ends": {
+    "en": {
+     "from": "San Michele al Tagliamento",
+     "to": "Muggia"
+    },
+    "de": {
+     "from": "San Michele al Tagliamento",
+     "to": "Muggia"
+    },
+    "sl": {
+     "from": "San Michele al Tagliamento",
+     "to": "Muggia"
+    }
+   }
   },
   {
    "id": "osm-11733679",
@@ -1446,7 +1460,23 @@
    "from": "Muggia",
    "to": "Lignano Sabbiadoro",
    "climb_m": 170,
-   "page": "fvg2-ciclovia-del-mare-adriatico"
+   "page": "fvg2-ciclovia-del-mare-adriatico",
+   "ends": {
+    "en": {
+     "from": "Muggia",
+     "to": "Lignano Sabbiadoro"
+    },
+    "de": {
+     "from": "Muggia",
+     "to": "Lignano Sabbiadoro"
+    },
+    "sl": {
+     "from": "Milje",
+     "to": "Lignano Sabbiadoro",
+     "from_gen": "Milj",
+     "to_gen": "kraja Lignano Sabbiadoro"
+    }
+   }
   }
  ],
  "featured": [],

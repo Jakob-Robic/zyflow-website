@@ -2624,7 +2624,21 @@
    "ref": "319",
    "from": "Medulin",
    "to": "Medulin",
-   "climb_m": 50
+   "climb_m": 50,
+   "ends": {
+    "en": {
+     "from": "Medulin",
+     "to": "Medulin"
+    },
+    "de": {
+     "from": "Medulin",
+     "to": "Medulin"
+    },
+    "sl": {
+     "from": "Medulin",
+     "to": "Medulin"
+    }
+   }
   }
  ],
  "featured": [],

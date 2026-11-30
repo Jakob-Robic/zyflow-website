@@ -813,6 +813,16 @@ function routePageForRecords(ids, lang) {
   return linked ? pages.find((r) => r.slug === linked.slug) || null : null;
 }
 
+/**
+ * One length per route: a route record that has a page (its own records, or a link in
+ * _eu_registry.json) is as long as the page says, whether or not the page is published yet.
+ */
+function pageLengthForRecords(ids) {
+  const own = ROUTES.find((r) => (r.records || []).some((id) => ids.includes(id)));
+  const linked = own || ids.map((id) => EU_LINKS[String(id).replace(/^osm-/, "")]).filter(Boolean).map((l) => ROUTES.find((r) => r.slug === l.slug)).find(Boolean);
+  return linked && Number(linked.km) ? Number(linked.km) : null;
+}
+
 function signedRouteLlmsLines(origin) {
   return signedRoutePages()
     .filter((page) => page.townLang === "en")
@@ -836,4 +846,5 @@ module.exports = {
   routeLangs,
   routePath,
   routePageForRecords,
+  pageLengthForRecords,
 };

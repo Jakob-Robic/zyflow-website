@@ -96,13 +96,50 @@ def strip_code(name, code):
     return name
 
 
+ADMIN_PREFIX = re.compile(r"^(?:Grad|Općina|Opcina|Comune di|Občina|Obcina|Gemeinde|Marktgemeinde|Stadtgemeinde|Stadt)\s+")
+MOJIBAKE = {"\x9e": "ž", "\x8e": "Ž", "\x9a": "š", "\x8a": "Š"}
+PROPER = {"rovinj", "istria", "istrian", "lim", "brijun", "mirna", "učka", "parenzana", "poreč", "pula", "umag", "fontana"}
+
+
+def place_label(name):
+    """A municipality label for running text: no administrative prefix ("Grad Poreč"), no
+    broken characters from the source file ("Nabre\x9eina")."""
+    if not name:
+        return name
+    for bad, good in MOJIBAKE.items():
+        name = name.replace(bad, good)
+    return ADMIN_PREFIX.sub("", name).strip()
+
+
+def recase(name):
+    """An all-caps route name in sentence case ("98 KM FOR 98 VIEWS" -> "98 km for 98 views",
+    "212 A POSTCARD FROM ROVINJ" -> "212 A postcard from Rovinj"). Codes with digits stay."""
+    words = re.findall(r"[^\W\d_]{2,}", name)
+    if len(words) < 2 or sum(w.isupper() for w in words) < len(words):
+        return name
+    out, first = [], True
+    for token in name.split(" "):
+        low = token.lower()
+        if any(ch.isdigit() for ch in token):
+            out.append(token)
+            first = False
+            continue
+        if low == "km":
+            out.append(low)
+            continue
+        word = low.capitalize() if first or low in PROPER else low
+        out.append(word)
+        first = False
+    return " ".join(out)
+
+
 def tidy(name):
     """A name left after the code is cut off, without wrapping brackets or quotes: '(Ciclovia Alpe Adria)'."""
     # "Tour um den Kolmnock | nock/bike Tour 08": the part before a mapper's " | " is the name.
     name = name.split(" | ")[0].strip()
     if len(name) > 2 and name[0] + name[-1] in ('()', '""', "''", "“”"):
         name = name[1:-1].strip()
-    return name
+    return recase(name)
 WHOLE_EUROVELO = re.compile(r"^EuroVelo \d+ - [^-]+$")
 # A code a rider sees on the signs: R3, FVG 2, FVG 3/d, EV9, HP2, 211. Other refs in the map data
 # are mappers' labels (CAAR5, Drau, PRZ, AIDA, nock23): the route is shown by its name only.
@@ -159,10 +196,24 @@ def route_facts(route, mid, borders, pages):
         route["names"] = {lang: t.get("name") or data["official_name"] for lang, t in texts.items()}
         route["name"] = route["names"].get("en") or route["name"]
         route["code"] = data.get("code") or route.get("code")
-        route["from"], route["to"], route["climb_m"] = data.get("from"), data.get("to"), data.get("climb_m")
+        # The ends as the route page names them (Parenzana: Muggia to Poreč, not the data's Farnei).
+        en = texts.get("en", {})
+        route["from"], route["to"], route["climb_m"] = en.get("from") or data.get("from"), en.get("to") or data.get("to"), data.get("climb_m")
+        route["ends"] = {
+            lang: {"from": t.get("from") or route["from"], "to": t.get("to") or route["to"], **({"from_gen": t["from_gen"], "to_gen": t["to_gen"]} if t.get("from_gen") and t.get("to_gen") else {})}
+            for lang, t in texts.items()
+        }
         route["page"] = data["slug"]
     elif length <= 250:
-        route["from"], route["to"], route["climb_m"] = rec.get("start_town"), rec.get("end_town"), rec.get("climb_m")
+        route["from"], route["to"], route["climb_m"] = place_label(rec.get("start_town")), place_label(rec.get("end_town")), rec.get("climb_m")
+        # Ends that are wave 1 towns take the page's name in each language (Beljak, Trst).
+        towns = rec.get("towns") or []
+        names = {t["id"]: t["names"] for t in json.load(open(REGISTRY, encoding="utf-8"))["towns"]}
+        first, last = (towns[0]["id"], towns[-1]["id"]) if towns else (None, None)
+        route["ends"] = {
+            lang: {"from": names[first][lang] if first in names else route["from"], "to": names[last][lang] if last in names else route["to"]}
+            for lang in ("en", "de", "sl")
+        }
     else:
         # A long route cut by our extracts (Aida, EuroVelo 8 in Croatia) has ends that are only
         # where the data stops: no from, to or climb rather than wrong ones.
@@ -377,6 +428,12 @@ def export(town, reg, munis, borders, today):
         r["code"] = code
         # "281 98 KM FOR 98 VIEWS": the code is the name's first word; keep it once.
         r["display"] = tidy(strip_code(r["display"], code))
+        # "212 A POSTCARD FROM ROVINJ" with no code: the number is the code on the signs.
+        lead = re.match(r"^(\d{1,3}) (.{3,})$", r["display"])
+        if not code and lead:
+            rest = tidy(lead.group(2))
+            code, r["display"] = lead.group(1), rest[:1].upper() + rest[1:]
+            r["code"] = code
         r["label"] = code or r["display"]
         labels.append(r)
     by_code = sorted(labels, key=lambda r: r["code"] is None)

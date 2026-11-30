@@ -2562,7 +2562,21 @@
    "ref": "402",
    "from": "Labin",
    "to": "Labin",
-   "climb_m": 650
+   "climb_m": 650,
+   "ends": {
+    "en": {
+     "from": "Labin",
+     "to": "Labin"
+    },
+    "de": {
+     "from": "Labin",
+     "to": "Labin"
+    },
+    "sl": {
+     "from": "Labin",
+     "to": "Labin"
+    }
+   }
   },
   {
    "id": "osm-2209958",
@@ -3301,7 +3315,21 @@
    "ref": "401",
    "from": "Labin",
    "to": "Labin",
-   "climb_m": 610
+   "climb_m": 610,
+   "ends": {
+    "en": {
+     "from": "Labin",
+     "to": "Labin"
+    },
+    "de": {
+     "from": "Labin",
+     "to": "Labin"
+    },
+    "sl": {
+     "from": "Labin",
+     "to": "Labin"
+    }
+   }
   },
   {
    "id": "osm-16400324",
@@ -3573,7 +3601,21 @@
    "ref": "402",
    "from": "Labin",
    "to": "Labin",
-   "climb_m": 40
+   "climb_m": 40,
+   "ends": {
+    "en": {
+     "from": "Labin",
+     "to": "Labin"
+    },
+    "de": {
+     "from": "Labin",
+     "to": "Labin"
+    },
+    "sl": {
+     "from": "Labin",
+     "to": "Labin"
+    }
+   }
   }
  ],
  "featured": [],

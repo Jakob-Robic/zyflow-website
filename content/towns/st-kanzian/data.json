@@ -950,7 +950,23 @@
    "from": "Oberdrauburg",
    "to": "Lavamünd",
    "climb_m": 310,
-   "page": "drauradweg-r1"
+   "page": "drauradweg-r1",
+   "ends": {
+    "en": {
+     "from": "Oberdrauburg",
+     "to": "Lavamünd"
+    },
+    "de": {
+     "from": "Oberdrauburg",
+     "to": "Lavamünd"
+    },
+    "sl": {
+     "from": "Oberdrauburg",
+     "to": "Labot",
+     "from_gen": "kraja Oberdrauburg",
+     "to_gen": "Labota"
+    }
+   }
   },
   {
    "id": "osm-3081221",
@@ -1311,7 +1327,21 @@
    "ref": "3Seen",
    "from": "Sankt Kanzian am Klopeiner See",
    "to": "Sankt Kanzian am Klopeiner See",
-   "climb_m": 120
+   "climb_m": 120,
+   "ends": {
+    "en": {
+     "from": "St. Kanzian am Klopeiner See",
+     "to": "St. Kanzian am Klopeiner See"
+    },
+    "de": {
+     "from": "St. Kanzian am Klopeiner See",
+     "to": "St. Kanzian am Klopeiner See"
+    },
+    "sl": {
+     "from": "Škocjan v Podjuni",
+     "to": "Škocjan v Podjuni"
+    }
+   }
   },
   {
    "id": "osm-3436335",
@@ -1828,7 +1858,21 @@
    "ref": "Ki1",
    "from": "Völkermarkt",
    "to": "Völkermarkt",
-   "climb_m": 330
+   "climb_m": 330,
+   "ends": {
+    "en": {
+     "from": "Völkermarkt",
+     "to": "Völkermarkt"
+    },
+    "de": {
+     "from": "Völkermarkt",
+     "to": "Völkermarkt"
+    },
+    "sl": {
+     "from": "Völkermarkt",
+     "to": "Völkermarkt"
+    }
+   }
   },
   {
    "id": "osm-2973104",
@@ -2089,7 +2133,21 @@
    "ref": "R1F",
    "from": "Sankt Kanzian am Klopeiner See",
    "to": "Globasnitz",
-   "climb_m": 140
+   "climb_m": 140,
+   "ends": {
+    "en": {
+     "from": "St. Kanzian am Klopeiner See",
+     "to": "Globasnitz"
+    },
+    "de": {
+     "from": "St. Kanzian am Klopeiner See",
+     "to": "Globasnitz"
+    },
+    "sl": {
+     "from": "Škocjan v Podjuni",
+     "to": "Globasnitz"
+    }
+   }
   },
   {
    "id": "osm-2973378",
@@ -2318,7 +2376,21 @@
    "ref": "R1H",
    "from": "Sankt Kanzian am Klopeiner See",
    "to": "Eberndorf",
-   "climb_m": 10
+   "climb_m": 10,
+   "ends": {
+    "en": {
+     "from": "St. Kanzian am Klopeiner See",
+     "to": "Eberndorf"
+    },
+    "de": {
+     "from": "St. Kanzian am Klopeiner See",
+     "to": "Eberndorf"
+    },
+    "sl": {
+     "from": "Škocjan v Podjuni",
+     "to": "Eberndorf"
+    }
+   }
   },
   {
    "id": "osm-3187571",
@@ -3013,7 +3085,21 @@
    "ref": "Gesch",
    "from": "Gallizien",
    "to": "Gallizien",
-   "climb_m": 540
+   "climb_m": 540,
+   "ends": {
+    "en": {
+     "from": "Gallizien",
+     "to": "St. Kanzian am Klopeiner See"
+    },
+    "de": {
+     "from": "Gallizien",
+     "to": "St. Kanzian am Klopeiner See"
+    },
+    "sl": {
+     "from": "Gallizien",
+     "to": "Škocjan v Podjuni"
+    }
+   }
   }
  ],
  "featured": [],

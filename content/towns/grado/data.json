@@ -1433,7 +1433,21 @@
    },
    "from": "San Michele al Tagliamento",
    "to": "Muggia",
-   "climb_m": 190
+   "climb_m": 190,
+   "ends": {
+    "en": {
+     "from": "San Michele al Tagliamento",
+     "to": "Muggia"
+    },
+    "de": {
+     "from": "San Michele al Tagliamento",
+     "to": "Muggia"
+    },
+    "sl": {
+     "from": "San Michele al Tagliamento",
+     "to": "Muggia"
+    }
+   }
   },
   {
    "id": "osm-19738530",
@@ -1555,7 +1569,23 @@
    "from": "Salzburg",
    "to": "Grado",
    "climb_m": 1470,
-   "page": "alpe-adria-radweg"
+   "page": "alpe-adria-radweg",
+   "ends": {
+    "en": {
+     "from": "Salzburg",
+     "to": "Grado"
+    },
+    "de": {
+     "from": "Salzburg",
+     "to": "Grado"
+    },
+    "sl": {
+     "from": "Salzburg",
+     "to": "Gradež",
+     "from_gen": "Salzburga",
+     "to_gen": "Gradeža"
+    }
+   }
   },
   {
    "id": "osm-2446939",
@@ -2088,7 +2118,23 @@
    "from": "Muggia",
    "to": "Lignano Sabbiadoro",
    "climb_m": 170,
-   "page": "fvg2-ciclovia-del-mare-adriatico"
+   "page": "fvg2-ciclovia-del-mare-adriatico",
+   "ends": {
+    "en": {
+     "from": "Muggia",
+     "to": "Lignano Sabbiadoro"
+    },
+    "de": {
+     "from": "Muggia",
+     "to": "Lignano Sabbiadoro"
+    },
+    "sl": {
+     "from": "Milje",
+     "to": "Lignano Sabbiadoro",
+     "from_gen": "Milj",
+     "to_gen": "kraja Lignano Sabbiadoro"
+    }
+   }
   },
   {
    "id": "osm-13631752",
@@ -2229,7 +2275,21 @@
    "ref": "9. Grado - Aquileia",
    "from": "Aquileia",
    "to": "Grado",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Aquileia",
+     "to": "Grado"
+    },
+    "de": {
+     "from": "Aquileia",
+     "to": "Grado"
+    },
+    "sl": {
+     "from": "Aquileia",
+     "to": "Gradež"
+    }
+   }
   },
   {
    "id": "osm-195670",
@@ -2306,7 +2366,21 @@
    "ref": "FVG 1",
    "from": "Tarvisio",
    "to": "Grado",
-   "climb_m": 230
+   "climb_m": 230,
+   "ends": {
+    "en": {
+     "from": "Tarvisio",
+     "to": "Grado"
+    },
+    "de": {
+     "from": "Tarvis",
+     "to": "Grado"
+    },
+    "sl": {
+     "from": "Trbiž",
+     "to": "Gradež"
+    }
+   }
   }
  ],
  "featured": [],
