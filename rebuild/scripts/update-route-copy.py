@@ -52,12 +52,14 @@ def R(
     duration_en='1 <span>day</span>',
     duration_sl='1 <span>dan</span>',
     title_html=None,
+    title_html_sl=None,
     meta_title_en=None,
     meta_title_sl=None,
     meta_desc_en=None,
     meta_desc_sl=None,
 ):
     th = title_html or title.lower()
+    th_sl = title_html_sl or th
     unit = f" · {elev} m" if elev else ""
     price = f"{km} km" if km else ""
     # Card meta line is always distance · climb · type; a missing figure is left empty
@@ -103,7 +105,7 @@ def R(
             }
         return {
             "crumbType": cat_sl,
-            "titleHtml": th,
+            "titleHtml": th_sl,
             "lede": lede_sl,
             "place": place_label_sl,
             "coords": coords_sl,
@@ -259,8 +261,8 @@ CONTENT = {
         title_html="jezerski vrh",
         duration_en='2.5 <span>h</span>',
         duration_sl='2,5 <span>h</span>',
-        meta_title_en="Jezerski vrh – Ankova planina | Zyflow",
-        meta_title_sl="Jezerski vrh – Ankova planina | Zyflow",
+        meta_title_en="Jezerski vrh to Ankova planina by bike | Zyflow",
+        meta_title_sl="Od Jezerskega vrha do Ankove planine | Zyflow",
         meta_desc_en="Jezerski vrh cycling route: 18.2 km, 457 m to Ankova planina. Open in Zyflow.",
         meta_desc_sl="Jezerski vrh: 18,2 km, 457 m do Ankove planine. Odpri pot v Zyflow.",
     ),
@@ -326,7 +328,8 @@ CONTENT = {
         coords_sl="46,36° S, 14,31° V",
         place_label_en="tržič",
         place_label_sl="tržič",
-        title_html="tržič – jezersko",
+        title_html="tržič to jezersko",
+        title_html_sl="od tržiča do jezerskega",
         meta_title_en="K16 Tržič to Jezersko | Zyflow",
         meta_title_sl="K16 od Tržiča do Jezerskega | Zyflow",
         meta_desc_en="Alpine link from Tržič to Jezersko. Open in Zyflow.",
@@ -600,7 +603,8 @@ CONTENT = {
         coords_sl="46,36° S, 14,31° V",
         place_label_en="tržič",
         place_label_sl="tržič",
-        title_html="gozd – udin boršt",
+        title_html="gozd to udin boršt",
+        title_html_sl="od gozda do udinega boršta",
         meta_title_en="K55 Gozd to Udin boršt | Zyflow",
         meta_title_sl="K55 od Gozda do Udinega boršta | Zyflow",
         meta_desc_en="Foothill gravel linking Gozd and Udin boršt. Open in Zyflow.",
@@ -773,8 +777,8 @@ CONTENT = {
         title_html="ravenska kočna",
         duration_en='2.25 <span>h</span>',
         duration_sl='2,25 <span>h</span>',
-        meta_title_en="Ravenska Kočna – Štularjeva planina | Zyflow",
-        meta_title_sl="Ravenska Kočna – Štularjeva planina | Zyflow",
+        meta_title_en="Ravenska Kočna to Štularjeva planina | Zyflow",
+        meta_title_sl="Od Ravenske Kočne do Štularjeve planine | Zyflow",
         meta_desc_en="Ravenska Kočna ride: 16.6 km, 408 m via Planšarsko jezero. Open in Zyflow.",
         meta_desc_sl="Ravenska Kočna: 16,6 km, 408 m mimo Planšarskega jezera. Odpri pot v Zyflow.",
     ),
@@ -809,8 +813,8 @@ CONTENT = {
         title_html="spodnji virnik",
         duration_en='1.5 <span>h</span>',
         duration_sl='1,5 <span>h</span>',
-        meta_title_en="Spodnji Virnik – Kehnjak tufa | Zyflow",
-        meta_title_sl="Spodnji Virnik – lehnjak Kehnjak | Zyflow",
+        meta_title_en="Spodnji Virnik tufa quarry | Zyflow",
+        meta_title_sl="Spodnji Virnik in kamnolom lehnjaka | Zyflow",
         meta_desc_en="Short Jezersko loop to Kehnjak tufa and Spodnji Virnik: 9.4 km. Open in Zyflow.",
         meta_desc_sl="Kratka jezerska zanka do lehnjaka Kehnjak in Spodnjega Virnika: 9,4 km. Odpri pot v Zyflow.",
     ),

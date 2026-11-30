@@ -89,7 +89,7 @@ const {
 } = require("./routes-places");
 const { routeBySlug, ROUTES } = require("./routes");
 const { versionAssets } = require("./version-assets");
-const { appStoreUrlForLocale, assertAppStoreLinks, PLAY_STORE_URL } = require("./store-links");
+const { appStoreUrlForLocale, assertAppStoreLinks, PLAY_STORE_URL, localizePlayLinks } = require("./store-links");
 // Separate require from store-links (PR #28). Keep both lines if that branch lands first.
 const {
   absoluteOgImage,
@@ -1658,25 +1658,80 @@ function pageLastmod(page, locale) {
   if (native !== null) return native;
   if (buildShallow === null) buildShallow = repositoryIsShallow();
   const git = gitContentInfo(pageContentPaths(page));
-  return resolveSitemapLastmod({
+  const recordedDate = recordedContentDates()[page.id] || "";
+  const resolved = resolveSitemapLastmod({
     shallow: buildShallow,
     gitDate: git.date,
     gitDateIsBoundary: buildShallow && (git.boundary || !git.date),
     buildDate: buildToday,
-    recordedDate: recordedContentDates()[page.id] || "",
+    recordedDate,
   });
+  return latest(resolved, localeSliceDate(page, recordedDate));
 }
 
-function pageContentPaths(page) {
-  const locales = ["rebuild/locales/en.json", "rebuild/locales/sl.json"];
-  if (page.routeSlug) {
-    return [
-      `content/featured-routes/featured/${page.routeSlug}`,
-      "rebuild/scripts/routes.js",
-      ...locales,
-    ];
+const latest = (...dates) => dates.filter(Boolean).sort().pop() || "";
+
+/**
+ * The page's own copy in the locale files: its meta entry and its section, not the whole file,
+ * so a locale edit for one page does not date every page (Jakob, 2026-11-30 SEO audit).
+ */
+const LOCALE_FILES = ["rebuild/locales/en.json", "rebuild/locales/sl.json"];
+const SECTION_KEYS = { home: ["home", "alts"], about: ["about"], tours: ["tours"], contact: ["contact"], business: ["business"], press: ["press"], legal: ["legal"] };
+function pageLocaleKeys(page) {
+  const keys = [`meta.pages.${page.id}`];
+  if (page.routeSlug) keys.push(`routes.${page.routeSlug}`, "tour");
+  keys.push(...(SECTION_KEYS[page.id] || []));
+  if (String(page.id).startsWith("legal-pages")) keys.push("legal");
+  return keys;
+}
+
+/** A short hash of the page's locale keys in English and Slovenian; messages are { en, sl } parsed locale files. */
+function localeSliceHash(page, messages) {
+  const slice = ["en", "sl"].map((lang) => pageLocaleKeys(page).map((key) => getByPath(messages[lang] || {}, key) ?? null));
+  return require("crypto").createHash("sha1").update(JSON.stringify(slice)).digest("hex").slice(0, 16);
+}
+
+let currentLocaleMessages = null;
+function localeMessagesNow() {
+  if (!currentLocaleMessages) {
+    currentLocaleMessages = Object.fromEntries(
+      ["en", "sl"].map((lang) => [lang, JSON.parse(fs.readFileSync(path.join(LOCALES_DIR, `${lang}.json`), "utf8"))])
+    );
   }
-  const rels = [`rebuild/pages/${page.file}`, ...locales];
+  return currentLocaleMessages;
+}
+
+const CONTENT_SLICES_FILE = path.join(ROOT, "content-slices.json");
+let contentSlicesCache = null;
+/** Page id → hash of its locale keys when content-dates.json was written (npm run dates:update). */
+function recordedContentSlices() {
+  if (contentSlicesCache) return contentSlicesCache;
+  try {
+    contentSlicesCache = JSON.parse(fs.readFileSync(CONTENT_SLICES_FILE, "utf8"));
+  } catch {
+    contentSlicesCache = {};
+  }
+  return contentSlicesCache;
+}
+
+/**
+ * The date the page's locale copy last changed. When the copy is the one recorded with
+ * content-dates.json, its date is already in the recorded date; when it changed since, the
+ * locale files' last real commit (not a shallow clone's boundary), else the build day.
+ */
+function localeSliceDate(page, recordedDate) {
+  if (localeSliceHash(page, localeMessagesNow()) === recordedContentSlices()[page.id]) return recordedDate;
+  const git = gitContentInfo(LOCALE_FILES);
+  const shallow = buildShallow === null ? repositoryIsShallow() : buildShallow;
+  return git.date && !(shallow && git.boundary) ? git.date : buildToday;
+}
+
+/** Files a page's own content lives in (the locale files are dated per page, by localeSliceDate). */
+function pageContentPaths(page) {
+  if (page.routeSlug) {
+    return [`content/featured-routes/featured/${page.routeSlug}`, "rebuild/scripts/routes.js"];
+  }
+  const rels = [`rebuild/pages/${page.file}`];
   if (page.townSlug) {
     return [`content/towns/${page.townSlug}`, "rebuild/scripts/towns.js", `rebuild/pages/${page.file}`];
   }
@@ -1691,10 +1746,10 @@ function pageContentPaths(page) {
   }
   if (page.guideKind) {
     const own = page.guideLang === "de" ? ["rebuild/locales/de.json"] : [];
-    return [`rebuild/pages/${page.file}`, "content/guides", ...locales, ...own];
+    return [`rebuild/pages/${page.file}`, "content/guides", ...LOCALE_FILES, ...own];
   }
   if (page.blogKind === "post" && page.translationKey) {
-    return [`content/blog/${page.translationKey}`, ...locales];
+    return [`content/blog/${page.translationKey}`, ...LOCALE_FILES];
   }
   if (page.generatedLegal) {
     rels.push("content/towns", "content/signed-routes", "rebuild/scripts/photo-credits.js");
@@ -2020,7 +2075,7 @@ function injectLegalDocument(html, page, locale) {
 }
 
 function injectAppStoreUrl(html, locale) {
-  return html.replaceAll("{{appStoreUrl}}", appStoreUrlForLocale(locale));
+  return localizePlayLinks(html.replaceAll("{{appStoreUrl}}", appStoreUrlForLocale(locale)), locale);
 }
 
 function injectRedirectTarget(html, page, locale) {
@@ -2241,6 +2296,14 @@ async function writeTownOgImages() {
     ensureDir(path.dirname(dest));
     await sharp(file).resize(TOUR_OG_WIDTH, TOUR_OG_HEIGHT, { fit: "cover", position: "centre" }).jpeg({ quality: 82 }).toFile(dest);
   }
+  // Region pages share their hero photo.
+  for (const source of require("./regions").regionOgSources()) {
+    const file = path.join(ROOT, source.file);
+    if (!fs.existsSync(file)) throw new Error(`Missing image for region OG crop ${source.slug}: ${source.file}`);
+    const dest = path.join(DIST, "assets/images/og/regions", `${source.slug}.jpg`);
+    ensureDir(path.dirname(dest));
+    await sharp(file).resize(TOUR_OG_WIDTH, TOUR_OG_HEIGHT, { fit: "cover", position: "centre" }).jpeg({ quality: 82 }).toFile(dest);
+  }
   // Signed route pages share their cover (photo or map of the line).
   for (const source of signedRouteOgSources()) {
     const file = path.join(ROOT, source.file);
@@ -2349,9 +2412,12 @@ module.exports = {
   repositoryIsShallow,
   resolveSitemapLastmod,
   pageContentPaths,
+  pageLocaleKeys,
+  localeSliceHash,
   gitContentInfo,
   nativeLastmod,
   structuredData,
   faqFromSection,
   CONTENT_DATES_FILE,
+  CONTENT_SLICES_FILE,
 };

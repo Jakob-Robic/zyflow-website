@@ -123,6 +123,17 @@
     }
   },
   "alts": {
+    "handlebars": "Fahrradlenker auf einem Holzsteg im Wald",
+    "catAustria": "Radfahren in Österreich",
+    "catItaly": "Radfahren in Italien",
+    "appStoreBadge": "Laden im App Store",
+    "googlePlayBadge": "Jetzt bei Google Play",
+    "appQr": "QR-Code zum Laden von Zyflow im App Store",
+    "homeHero": "Drei Rennradfahrer auf einem Radweg im Sonnenuntergang",
+    "introBikepack": "Radfahrer mit Gepäck auf einem Wüstenweg",
+    "introJakob": "Jakob auf einer Radtour",
+    "contactGravel": "Radfahrer auf einem Schotterweg in den Bergen",
+    "bikeWorkshop": "Rennrad im Service in einer Werkstatt",
     "appMap": "Zyflow App Karte mit radfreundlichen Orten, Ladestationen und Wasserstellen",
     "polaroid1": "Zwei Radfahrer auf einem steinigen Bergweg"
   }

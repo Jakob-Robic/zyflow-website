@@ -2,7 +2,7 @@
 
 **Različica:** 2.9 · **Datum začetka veljavnosti:** 26. 11. 2026 · Nadomešča različico 2.8 z dne 26. 11. 2026
 
-Ta politika zasebnosti pojasnjuje, kako družba HERKO d.o.o. obdeluje osebne podatke, ko uporabljate mobilno aplikacijo Zyflow (iOS in Android) ter spletna mesta [zyflow.eu](http://zyflow.eu), [app.zyflow.eu](http://app.zyflow.eu) in [navigate.zyflow.eu](http://navigate.zyflow.eu). Pripravljena je v skladu s Splošno uredbo o varstvu podatkov (GDPR, v nadaljevanju: Splošna uredba), Zakonom o varstvu osebnih podatkov (ZVOP-2) in Zakonom o elektronskih komunikacijah (ZEKom-2).
+Ta politika zasebnosti pojasnjuje, kako družba HERKO d.o.o. obdeluje osebne podatke, ko uporabljate mobilno aplikacijo Zyflow (iOS in Android) ter spletna mesta [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) in [navigate.zyflow.eu](https://navigate.zyflow.eu). Pripravljena je v skladu s Splošno uredbo o varstvu podatkov (GDPR, v nadaljevanju: Splošna uredba), Zakonom o varstvu osebnih podatkov (ZVOP-2) in Zakonom o elektronskih komunikacijah (ZEKom-2).
 
 ## 1. Upravljavec osebnih podatkov
 
@@ -370,7 +370,7 @@ Zyflow je namenjen osebam, starim **16 let ali več**, in je na voljo samo v EU.
 
 ## 12. Spletno mesto in piškotki
 
-> **Spletno mesto in piškotki** ([zyflow.eu](http://zyflow.eu), [app.zyflow.eu](http://app.zyflow.eu), [navigate.zyflow.eu](http://navigate.zyflow.eu))
+> **Spletno mesto in piškotki** ([zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu), [navigate.zyflow.eu](https://navigate.zyflow.eu))
 >
 > Naša spletna mesta gostuje Vercel. Ob obisku Vercel obdeluje vaš naslov IP in tehnične podatke o zahtevi, da prikaže spletno mesto in zagotovi njegovo varnost (zakoniti interes, točka (f) prvega odstavka 6. člena Splošne uredbe).
 >

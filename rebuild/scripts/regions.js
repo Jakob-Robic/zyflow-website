@@ -135,10 +135,10 @@ const TEXT = {
     title: (r) => `${r.name} <br />s kolesom`,
     seoTitle: (r) => `Kolesarjenje: ${r.name}, poti, kraji in kdaj iti | Zyflow`,
     seoDescription: (r) =>
-      `Kolesarjenje: ${r.name}. ${slPl(r.counts.routes, ["označena pot", "označeni poti", "označene poti", "označenih poti"])}, ${r.counts.stays} prenočišč, kje se nastaniti in najboljši meseci za kolo.`,
+      `Kolesarjenje: ${r.name}. ${slPl(r.counts.routes, ["označena pot", "označeni poti", "označene poti", "označenih poti"])}, ${slPl(r.counts.stays, ["prenočišče", "prenočišči", "prenočišča", "prenočišč"])}, kje se nastaniti in najboljši meseci za kolo.`,
     sub: (r) => `Kje se nastaniti, katere poti prevoziti in kdaj priti.`,
     intro: (r) => [
-      `Na območju je ${slPl(r.counts.routes, ["označena kolesarska pot", "označeni kolesarski poti", "označene kolesarske poti", "označenih kolesarskih poti"])} v ${slPl(r.counts.municipalities, ["občini", "občinah", "občinah", "občinah"])}, ${r.counts.stays} prenočišč in ${r.counts.water} javnih pitnikov.`,
+      `Na območju ${towns.parts.slJe(r.counts.routes)} ${slPl(r.counts.routes, ["označena kolesarska pot", "označeni kolesarski poti", "označene kolesarske poti", "označenih kolesarskih poti"])} v ${slPl(r.counts.municipalities, ["občini", "občinah", "občinah", "občinah"])}, ${slPl(r.counts.stays, ["prenočišče", "prenočišči", "prenočišča", "prenočišč"])} in ${slPl(r.counts.water, ["javni pitnik", "javna pitnika", "javni pitniki", "javnih pitnikov"])}.`,
     ],
     cta: "Izberi izhodišče",
     ctaArea: "Poglej poti",
@@ -219,7 +219,7 @@ const TEXT = {
         ? [{ q: "Kje se nastaniti za kolesarjenje?", a: `Kraji s svojo stranjo na Zyflow so ${listAndSl(r.baseTowns.map((t) => t.name))}. Vsak našteje prenočišča blizu označene poti.` }]
         : []),
       { q: "Kdaj je najboljši čas za kolesarjenje?", a: `Meseci ${r.bestSpan} imajo običajno dnevne najvišje temperature med 17° in 27°.` },
-      { q: "Kje lahko natočim vodo?", a: `Na območju je ${slPl(r.counts.water, ["javni pitnik", "javna pitnika", "javni pitniki", "javnih pitnikov"])}. Aplikacija jih pokaže na zemljevidu.` },
+      { q: "Kje lahko natočim vodo?", a: `Na območju ${towns.parts.slJe(r.counts.water)} ${slPl(r.counts.water, ["javni pitnik", "javna pitnika", "javni pitniki", "javnih pitnikov"])}. Aplikacija jih pokaže na zemljevidu.` },
     ],
     report: "Je na strani kaj narobe?",
     reportLink: "Sporočite nam",
@@ -373,6 +373,21 @@ function regionPageFor(dbRegion, lang) {
   const region = REGIONS.find((r) => r.kind === "region" && r.regions.length === 1 && r.regions[0] === dbRegion);
   if (!region || !regionLangs(region).includes(lang)) return null;
   return { name: region.names[lang] || region.names.en, path: regionPath(region, lang) };
+}
+
+/** The built region page with this slug (the route taxonomy uses the same ids: gorenjska, carinthia), for route breadcrumbs. */
+function regionPageBySlug(slug, lang) {
+  const region = REGIONS.find((r) => r.kind === "region" && r.slug === slug);
+  if (!region || !regionLangs(region).includes(lang)) return null;
+  return { name: region.names[lang] || region.names.en, path: regionPath(region, lang) };
+}
+
+/** The built riding-area page whose municipalities include this town (Julian Alps for Bovec), for town breadcrumbs. */
+function areaPageForTown(town, lang) {
+  const key = (v) => String(v || "").replace(/_/g, "-").toLowerCase();
+  const ids = new Set([key(town.area_code), key(town.slug)].filter(Boolean));
+  const area = REGIONS.find((r) => r.kind === "area" && regionLangs(r).includes(lang) && (r.municipalities || []).some((m) => ids.has(key(m.area_code))));
+  return area ? { name: area.names[lang] || area.names.en, path: regionPath(area, lang) } : null;
 }
 
 /** Built region and area pages in a language, for the /cycling hub. */
@@ -545,7 +560,7 @@ const hasCover = (route) => Boolean(route.page && signed.routeCover(route.page))
 
 function routeCard(route, r, t, lang) {
   const length = (route.page && Number(route.page.km)) || signed.pageLengthForRecords(route.ids || [route.id]) || route.length_km;
-  const towns3 = route.page ? route.page.towns.map((x) => x.name).slice(0, 3) : [];
+  const towns3 = route.page ? route.page.towns.map((x) => towns.parts.placeNames.placeName(x.name, lang)).slice(0, 3) : [];
   const level = lang === "sl" ? slLevel(route.level) : lang === "de" ? deLevel(route.level) : route.level;
   // A route with its own page shows its cover (photo or map of the line) in the card's media slot.
   const cover = route.page ? signed.routeCover(route.page) : null;
@@ -666,7 +681,7 @@ function weather(r, t, lang) {
     })
     .join("");
   const rows = months.map((m) => `<tr><th scope="row">${esc(cap(M[m.m - 1]))}</th><td>${m.high}°</td><td>${m.wet}</td></tr>`).join("");
-  const place = r.climate.place;
+  const place = towns.parts.placeNames.placeName(r.climate.place, lang);
   return `<div class="region-wx">
           <div class="region-wx__tiles">${tile(t.bestMonths, span, t.bestSub)}${tile(t.warmest, `${warm}°`, warmMonths.join(t.and))}${tile(t.wettest, t.days(wet.wet), cap(M[wet.m - 1]))}</div>
           <div class="region-wx__chart">
@@ -762,11 +777,28 @@ function crumbs(r, lang) {
   ];
 }
 
+/** The region's hero photo (the written hero town's, else the first base town with a hero photo). */
+function heroPhoto(r, lang) {
+  const byName = (slug) => r.baseTowns.find((x) => x.slug === slug);
+  const heroTown = byName(r.written.hero) || r.baseTowns.find((x) => x.heroPhoto) || r.baseTowns[0];
+  return heroTown ? townPhoto(heroTown, lang) : null;
+}
+
+/** Share-image crops for region pages, from the hero photo: [{ slug, file }] with file relative to rebuild/. */
+function regionOgSources() {
+  return REGIONS.map((source) => {
+    const langs = regionLangs(source);
+    if (!langs.length) return null;
+    const photo = heroPhoto(prepare(source, langs[0]), langs[0]);
+    return photo && photo.src ? { slug: source.slug, file: photo.src.replace(/^\.\//, "") } : null;
+  }).filter(Boolean);
+}
+
 function renderHero(r, t, lang) {
   const w = r.written;
   const byName = (slug) => r.baseTowns.find((x) => x.slug === slug);
   const heroTown = byName(w.hero) || r.baseTowns.find((x) => x.heroPhoto) || r.baseTowns[0];
-  const photo = heroTown ? townPhoto(heroTown, lang) : null;
+  const photo = heroPhoto(r, lang);
   const thumbTown = byName(w.thumb) || r.baseTowns.find((x) => x !== heroTown && x.heroPhoto);
   const thumb = thumbTown ? townPhoto(thumbTown, lang) : null;
   const cta = r.kind === "region" && r.baseTowns.length ? { href: "#bases", label: w.cta || t.cta } : { href: "#routes", label: w.cta || t.ctaArea };
@@ -814,7 +846,7 @@ function renderIntro(r, t, lang) {
 ${(r.written.aside || t.aside(r)).map((fact) => `          <li>${MOTIF}<span>${esc(fact)}</span></li>`).join("\n")}
         </ul>
         <div class="tour-aside__actions">
-          <a class="btn btn--primary tour-aside__cta" href="https://apps.apple.com/si/app/zyflow/id6763228086" data-app-modal-open>${esc(t.getApp)}</a>
+          <a class="btn btn--primary tour-aside__cta" href="{{appStoreUrl}}" data-app-modal-open>${esc(t.getApp)}</a>
         </div>
         <p class="tour-aside__note">${esc(t.asideNote)}</p>
       </div>
@@ -912,7 +944,12 @@ function regionPages() {
         dateUpdated: source.checked,
         langSwitch,
         alternates,
-        seo: { title: r.written.seoTitle || t.seoTitle(r), description: r.written.seoDescription || t.seoDescription(r) },
+        seo: {
+          title: r.written.seoTitle || t.seoTitle(r),
+          description: r.written.seoDescription || t.seoDescription(r),
+          // The hero photo as the share image, as town pages do.
+          ...(heroPhoto(r, lang) ? { ogImage: `/assets/images/og/regions/${source.slug}.jpg` } : {}),
+        },
       });
     }
   }
@@ -998,7 +1035,10 @@ module.exports = {
   regionLangs,
   regionPath,
   regionPages,
+  regionOgSources,
   regionPageFor,
+  regionPageBySlug,
+  areaPageForTown,
   builtRegions,
   prepare,
   injectRegion,

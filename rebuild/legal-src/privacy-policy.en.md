@@ -1,8 +1,8 @@
-# Zyflow Privacy Policy
+# Zyflow privacy policy
 
 **Version:** 2.9 · **Effective date:** 26 November 2026 · Replaces version 2.8 of 26 November 2026
 
-This Privacy Policy explains how HERKO d.o.o. processes personal data when you use the Zyflow mobile app (iOS and Android) and the Zyflow websites [zyflow.eu](http://zyflow.eu), [app.zyflow.eu](http://app.zyflow.eu) and [navigate.zyflow.eu](http://navigate.zyflow.eu). It is written to meet the requirements of the EU General Data Protection Regulation (GDPR), the Slovenian Personal Data Protection Act (ZVOP-2) and the Slovenian Electronic Communications Act (ZEKom-2).
+This Privacy Policy explains how HERKO d.o.o. processes personal data when you use the Zyflow mobile app (iOS and Android) and the Zyflow websites [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) and [navigate.zyflow.eu](https://navigate.zyflow.eu). It is written to meet the requirements of the EU General Data Protection Regulation (GDPR), the Slovenian Personal Data Protection Act (ZVOP-2) and the Slovenian Electronic Communications Act (ZEKom-2).
 
 ## 1. Who is responsible (controller)
 
@@ -370,7 +370,7 @@ Zyflow is intended for people aged **16 and over** and is offered in the EU only
 
 ## 12. Website and cookies
 
-> **Website and cookies** ([zyflow.eu](http://zyflow.eu), [app.zyflow.eu](http://app.zyflow.eu), [navigate.zyflow.eu](http://navigate.zyflow.eu))
+> **Website and cookies** ([zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu), [navigate.zyflow.eu](https://navigate.zyflow.eu))
 >
 > Our websites are hosted by Vercel. When you visit them, Vercel processes your IP address and technical request data to deliver the site and keep it secure (legitimate interest, Art. 6(1)(f) GDPR).
 >

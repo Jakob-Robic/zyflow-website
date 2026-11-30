@@ -543,8 +543,11 @@ function absoluteOgImage(origin, cover, fallbackPath = DEFAULT_OG_PATH) {
   return `${origin}${path}`;
 }
 
-/** Kriva jelka's only photo is a group portrait, so the page uses the site hero. */
-const TOURS_USING_DEFAULT_OG = new Set(["k53-kriva-jelka"]);
+/**
+ * Tours that share the site hero instead of their own picture. Empty: Kriva jelka's only photo
+ * is a group portrait, so its share picture is the route line (assets/images/tours/k53-kriva-jelka/og-cover.png).
+ */
+const TOURS_USING_DEFAULT_OG = new Set([]);
 
 function tourHasOwnOg(slug) {
   return !TOURS_USING_DEFAULT_OG.has(slug);
