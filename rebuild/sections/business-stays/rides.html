@@ -1,0 +1,34 @@
+<!-- Rides from your door: the Map + list widget, drawn by js/business-map.js with the site's map kit.
+     Real data, labelled as an example: the route is the featured Blejčanka (numbers as on its tour page),
+     the places come from content/towns/bled and content/towns/radovljica (see map-data.json beside this file, inlined below).
+     Distances are straight lines from the example hotel point. -->
+<section class="tour-more section biz-rides" data-section="businessStays.rides">
+  <div class="container">
+    <div class="tour-more__head">
+      <h2 class="tour-more__title" data-i18n="businessStays.rides.title">Rides from your door</h2>
+      <p class="biz-meta"><span data-i18n="businessStays.rides.meta0">Up to 11 languages</span><span class="motif" aria-hidden="true"></span><span data-i18n="businessStays.rides.meta1">Room QR codes</span><span class="motif" aria-hidden="true"></span><span data-i18n="businessStays.rides.meta2">GPX import</span></p>
+    </div>
+    <div class="biz-ml">
+      <div class="biz-ml__list">
+        <p class="biz-ml__eyebrow" data-i18n="businessStays.rides.example">Example: a hotel in Bled</p>
+        <div class="biz-ml__ride">
+          <h3 class="biz-ml__title">Blejčanka</h3>
+          <p class="biz-ml__data"><span>79 km</span><span>+944 m</span><span data-i18n="businessStays.rides.day">1 day</span></p>
+        </div>
+        <p class="biz-ml__eyebrow" data-i18n="businessStays.rides.around">Around you</p>
+        <ul class="biz-ml__places">
+          <li><img src="./assets/design-system/map-pins/poi-cafe@2x.png" alt="" width="28" height="28" /><span class="biz-ml__name">Slaščičarna Zima</span><span class="biz-ml__meta"><span data-i18n="businessStays.rides.kinds.cafe">Café</span> · 500 m</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-bicycle_repair@2x.png" alt="" width="28" height="28" /><span class="biz-ml__name" data-i18n="businessStays.rides.places.repairStation">Bike repair station</span><span class="biz-ml__meta"><span data-i18n="businessStays.rides.kinds.repair">Repair</span> · 650 m</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-historic@2x.png" alt="" width="28" height="28" /><span class="biz-ml__name" data-i18n="businessStays.rides.places.castle">Bled Castle</span><span class="biz-ml__meta"><span data-i18n="businessStays.rides.kinds.sight">Sight</span> · 700 m</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-attraction@2x.png" alt="" width="28" height="28" /><span class="biz-ml__name" data-i18n="businessStays.rides.places.island">Bled Island</span><span class="biz-ml__meta"><span data-i18n="businessStays.rides.kinds.sight">Sight</span> · 1.6 km</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-charging_station@2x.png" alt="" width="28" height="28" /><span class="biz-ml__name">Gala In</span><span class="biz-ml__meta"><span data-i18n="businessStays.rides.kinds.charging">Charging</span> · 3.4 km</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-bicycle_shop@2x.png" alt="" width="28" height="28" /><span class="biz-ml__name">Obris Šport</span><span class="biz-ml__meta"><span data-i18n="businessStays.rides.kinds.shop">Bike shop</span> · 3.9 km</span></li>
+        </ul>
+      </div>
+      <div class="biz-ridemap">
+        <div class="biz-ridemap__map" data-business-map data-hotel-label="Your hotel" data-i18n-attr="data-hotel-label:businessStays.rides.hotel" role="img" aria-label="Map of Bled with the Blejčanka ride and bike-friendly places around the hotel" data-i18n-aria-label="businessStays.rides.mapLabel"></div>
+        <script type="application/json" data-business-map-json><!-- include:sections/business-stays/map-data.json --></script>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1252,6 +1252,12 @@ function structuredData(page, locale, messages, html = "") {
     if (faq) graph.push(faq);
     return { "@context": "https://schema.org", "@graph": graph };
   }
+  if (page.id === "business-stays") {
+    graph.push(webPageLd(page, locale, messages));
+    const faq = faqPageLd(absoluteUrl(page.path, locale), faqFromSection(html, "businessStays.faq"));
+    if (faq) graph.push(faq);
+    return { "@context": "https://schema.org", "@graph": graph };
+  }
   if (page.id === "contact") {
     graph.push(webPageLd(page, locale, messages, "ContactPage"));
     return { "@context": "https://schema.org", "@graph": graph };
@@ -1674,6 +1680,7 @@ function pageContentPaths(page) {
     tours: "tours",
     tour: "tour",
     business: "business",
+    "business-stays": "business-stays",
     contact: "contact",
     press: "press",
     blog: "journal",
@@ -1789,7 +1796,7 @@ ${urls.join("\n")}
     llms.push("", "## Signed cycle routes", "National, regional and local signed routes, each with its length, climb, the towns it passes and the stops along it.", ...signedLines);
   }
   llms.push("", "## About");
-  for (const [pagePath, label] of [["/about", "About Zyflow"], ["/business", "For businesses"], ["/press", "Press"], ["/contact", "Contact"]]) {
+  for (const [pagePath, label] of [["/about", "About Zyflow"], ["/business", "For businesses"], ["/business/stays", "For hotels, hostels and campsites"], ["/press", "Press"], ["/contact", "Contact"]]) {
     if (has(pagePath)) llms.push(`- [${label}](${urlFor(pagePath)})`);
   }
   llms.push("", "## Optional", `- [Slovenian site](${SITE_ORIGIN}/sl)`, "");
@@ -1875,26 +1882,31 @@ function injectSentryConfig() {
   console.log(`injected Sentry config (${environment}) into analytics-config.js`);
 }
 
+/** The map scripts that carry a MAPTILER_KEY placeholder: tour maps, and the example map on /business/stays. */
+const MAPTILER_SCRIPTS = ["tour-map.js", "business-map.js"];
+
 function injectMapTilerKey() {
-  const file = path.join(DIST, "js", "tour-map.js");
-  if (!fs.existsSync(file)) return;
   if (!MAPTILER_KEY) {
     console.warn(
       "MAPTILER_KEY not set — tour maps use the OpenFreeMap fallback base map"
     );
     return;
   }
-  const src = read(file);
-  const next = src.replace(
-    /const MAPTILER_KEY = "";/,
-    `const MAPTILER_KEY = ${JSON.stringify(MAPTILER_KEY)};`
-  );
-  if (next === src) {
-    console.warn("MAPTILER_KEY set but tour-map.js was not updated");
-    return;
+  for (const name of MAPTILER_SCRIPTS) {
+    const file = path.join(DIST, "js", name);
+    if (!fs.existsSync(file)) continue;
+    const src = read(file);
+    const next = src.replace(
+      /const MAPTILER_KEY = "";/,
+      `const MAPTILER_KEY = ${JSON.stringify(MAPTILER_KEY)};`
+    );
+    if (next === src) {
+      console.warn(`MAPTILER_KEY set but ${name} was not updated`);
+      continue;
+    }
+    fs.writeFileSync(file, next, "utf8");
+    console.log(`injected MAPTILER_KEY into js/${name}`);
   }
-  fs.writeFileSync(file, next, "utf8");
-  console.log("injected MAPTILER_KEY into js/tour-map.js");
 }
 
 /**
