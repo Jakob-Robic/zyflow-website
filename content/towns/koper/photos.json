@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/koper/hero.jpg",
@@ -8,6 +8,51 @@
       "licence_url": "",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_Koper_from_Zusterna.JPG",
       "caption": "Koper on the bay seen from Žusterna."
+    },
+    {
+      "author": "RdA Suisse from Suisse",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kosper_-_Izola,_liaison_mobilit%C3%A9_douce_14_(53480568884).jpg",
+      "width": 1920,
+      "original": [
+        7501,
+        5001
+      ],
+      "src": "./assets/images/towns/koper/photo-1.jpg",
+      "file": "Kosper - Izola, liaison mobilité douce 14 (53480568884).jpg",
+      "caption": "Koper seen from the seaside cycle path towards Izola.",
+      "caption_sl": "Koper s kolesarske poti ob morju proti Izoli."
+    },
+    {
+      "author": "Adam Jones from Kelowna, BC, Canada",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_over_Old_Town_from_Bell_Tower_-_Koper_-_Adriatic_Coast_-_Slovenia_-_01_(54567181063).jpg",
+      "width": 1920,
+      "original": [
+        5184,
+        3888
+      ],
+      "src": "./assets/images/towns/koper/photo-2.jpg",
+      "file": "View over Old Town from Bell Tower - Koper - Adriatic Coast - Slovenia - 01 (54567181063).jpg",
+      "caption": "The old town of Koper from the bell tower.",
+      "caption_sl": "Staro mestno jedro Kopra z zvonika."
+    },
+    {
+      "author": "RdA Suisse from Suisse",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kosper_-_Izola,_liaison_mobilit%C3%A9_douce_40_(53480664090).jpg",
+      "width": 1920,
+      "original": [
+        8000,
+        4806
+      ],
+      "src": "./assets/images/towns/koper/photo-3.jpg",
+      "file": "Kosper - Izola, liaison mobilité douce 40 (53480664090).jpg",
+      "caption": "The coast along the cycle path between Koper and Izola.",
+      "caption_sl": "Obala ob kolesarski poti med Koprom in Izolo."
     }
   ],
   "hero": "./assets/images/towns/koper/hero.jpg",

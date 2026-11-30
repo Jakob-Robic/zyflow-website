@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/brezice/hero.jpg",
@@ -8,6 +8,51 @@
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Bre%C5%BEice_(Stari_most,_Vodni_stolp).jpg",
       "caption": "The old bridge over the Sava with the water tower and Brežice Castle."
+    },
+    {
+      "author": "Janezdrilc",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%A0entvi%C5%A1ka_gora_07.jpg",
+      "width": 1920,
+      "original": [
+        5472,
+        3648
+      ],
+      "src": "./assets/images/towns/brezice/photo-1.jpg",
+      "file": "Šentviška gora 07.jpg",
+      "caption": "Brežice and its castle from Šentviška gora, with the Sava below.",
+      "caption_sl": "Brežice z gradom s Šentviške gore, spodaj Sava."
+    },
+    {
+      "author": "Janezdrilc",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%A0entvi%C5%A1ka_gora_01.jpg",
+      "width": 1920,
+      "original": [
+        5472,
+        3648
+      ],
+      "src": "./assets/images/towns/brezice/photo-2.jpg",
+      "file": "Šentviška gora 01.jpg",
+      "caption": "The Sava valley and the Brežice reservoir from Šentviška gora.",
+      "caption_sl": "Savska dolina in brežiško akumulacijsko jezero s Šentviške gore."
+    },
+    {
+      "author": "Sl-Ziga",
+      "licence": "Public domain",
+      "licence_url": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Brezice2.JPG",
+      "width": 1920,
+      "original": [
+        2048,
+        1536
+      ],
+      "src": "./assets/images/towns/brezice/photo-3.jpg",
+      "file": "Brezice2.JPG",
+      "caption": "The old town of Brežice above the river.",
+      "caption_sl": "Staro mestno jedro Brežic nad reko."
     }
   ],
   "hero": "./assets/images/towns/brezice/hero.jpg",

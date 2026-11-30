@@ -1,5 +1,5 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q668044, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q668044, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "src": "./assets/images/towns/millstatt/photo-1.jpg",
@@ -16,6 +16,54 @@
     3264,
     2448
    ]
+  },
+  {
+   "author": "joadl",
+   "licence": "CC BY-SA 3.0 at",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Millst%C3%A4tter_See_Ost_01_2006.JPG",
+   "width": 1920,
+   "original": [
+    3264,
+    2448
+   ],
+   "src": "./assets/images/towns/millstatt/photo-2.jpg",
+   "file": "Millstätter See Ost 01 2006.JPG",
+   "caption": "The Millstätter See from the hills to the east, in summer.",
+   "caption_de": "Der Millstätter See von den Hügeln im Osten, im Sommer.",
+   "caption_sl": "Jezero Millstätter See z gričev na vzhodu, poleti."
+  },
+  {
+   "author": "JJ55",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Millstatt_-_Seeansicht.JPG",
+   "width": 1920,
+   "original": [
+    4272,
+    2848
+   ],
+   "src": "./assets/images/towns/millstatt/photo-3.jpg",
+   "file": "Millstatt - Seeansicht.JPG",
+   "caption": "Millstatt and its abbey seen from the lake.",
+   "caption_de": "Millstatt und sein Stift vom See aus gesehen.",
+   "caption_sl": "Millstatt in samostan, pogled z jezera."
+  },
+  {
+   "author": "JOADL",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Matzelsdorf_20_2006.JPG",
+   "width": 1920,
+   "original": [
+    3264,
+    2448
+   ],
+   "src": "./assets/images/towns/millstatt/photo-4.jpg",
+   "file": "Matzelsdorf 20 2006.JPG",
+   "caption": "Meadows at Matzelsdorf, above the lake.",
+   "caption_de": "Wiesen bei Matzelsdorf, oberhalb des Sees.",
+   "caption_sl": "Travniki pri Matzelsdorfu nad jezerom."
   }
  ]
 }

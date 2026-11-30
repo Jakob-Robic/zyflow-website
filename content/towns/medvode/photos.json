@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/medvode/hero.jpg",
@@ -8,6 +8,51 @@
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Dng_kamniske_DT.jpg",
       "caption": "Valburga with the Lazarini manor and the Kamnik-Savinja Alps behind, Municipality of Medvode."
+    },
+    {
+      "author": "Savinjc",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sora-medvode.JPG",
+      "width": 1920,
+      "original": [
+        4000,
+        3000
+      ],
+      "src": "./assets/images/towns/medvode/photo-1.jpg",
+      "file": "Sora-medvode.JPG",
+      "caption": "The Sora in Medvode, flowing towards the Sava.",
+      "caption_sl": "Sora v Medvodah, pred sotočjem s Savo."
+    },
+    {
+      "author": "Lars Plougmann from United States",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Church_and_Smarna_Gora_(54891653148).jpg",
+      "width": 1920,
+      "original": [
+        4039,
+        2935
+      ],
+      "src": "./assets/images/towns/medvode/photo-2.jpg",
+      "file": "Church and Smarna Gora (54891653148).jpg",
+      "caption": "A church in the fields, with Šmarna gora behind.",
+      "caption_sl": "Cerkev sredi polj, v ozadju Šmarna gora."
+    },
+    {
+      "author": "Kasius Klej",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pa%C5%A1nik_-_panoramio.jpg",
+      "width": 1920,
+      "original": [
+        4608,
+        3456
+      ],
+      "src": "./assets/images/towns/medvode/photo-3.jpg",
+      "file": "Pašnik - panoramio.jpg",
+      "caption": "Sheep on a pasture at Zavrh pod Šmarno goro.",
+      "caption_sl": "Ovce na pašniku v Zavrhu pod Šmarno goro."
     }
   ],
   "hero": "./assets/images/towns/medvode/hero.jpg",

@@ -1,5 +1,5 @@
 {
- "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "author": "Johann Jaritz",
@@ -16,6 +16,54 @@
    "caption": "Looking east from Latschach, in Hermagor, to the Dobratsch.",
    "caption_de": "Blick von Latschach bei Hermagor nach Osten zum Dobratsch.",
    "caption_sl": "Pogled iz Latschacha pri Šmohorju proti Dobraču."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hermagor_Moederndorf_Filialkirche_hl_Martin_WSW-Ansicht_08062017_9263.jpg",
+   "width": 1920,
+   "original": [
+    7138,
+    4832
+   ],
+   "src": "./assets/images/towns/hermagor/photo-2.jpg",
+   "file": "Hermagor Moederndorf Filialkirche hl Martin WSW-Ansicht 08062017 9263.jpg",
+   "caption": "St Martin's church in the meadows at Möderndorf.",
+   "caption_de": "Die Filialkirche hl. Martin in den Wiesen von Möderndorf.",
+   "caption_sl": "Cerkev sv. Martina med travniki v Möderndorfu."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hermagor_Kraschach_3_Bauernhof_SO-Ansicht_18062018_3625.jpg",
+   "width": 1920,
+   "original": [
+    6388,
+    4587
+   ],
+   "src": "./assets/images/towns/hermagor/photo-3.jpg",
+   "file": "Hermagor Kraschach 3 Bauernhof SO-Ansicht 18062018 3625.jpg",
+   "caption": "A farm at Kraschach near Hermagor in early summer.",
+   "caption_de": "Ein Bauernhof in Kraschach bei Hermagor im Frühsommer.",
+   "caption_sl": "Kmetija v Kraschachu pri Šmohorju v začetku poletja."
+  },
+  {
+   "author": "Muck",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Garnitzenklamm-01.jpg",
+   "width": 1920,
+   "original": [
+    4320,
+    3240
+   ],
+   "src": "./assets/images/towns/hermagor/photo-4.jpg",
+   "file": "Garnitzenklamm-01.jpg",
+   "caption": "A wooden bridge in the Garnitzenklamm gorge.",
+   "caption_de": "Eine Holzbrücke in der Garnitzenklamm.",
+   "caption_sl": "Lesen most v soteski Garnitzenklamm."
   }
  ]
 }

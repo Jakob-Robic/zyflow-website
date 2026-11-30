@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/novo-mesto/hero.jpg",
@@ -8,6 +8,51 @@
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Novo_mesto_2.jpg",
       "caption": "Novo mesto old town on the bend of the Krka river."
+    },
+    {
+      "author": "gov.si",
+      "licence": "Public domain",
+      "licence_url": null,
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Aerial_view_of_Novo_Mesto_in_Slovenia.jpg",
+      "width": 1920,
+      "original": [
+        4032,
+        3024
+      ],
+      "src": "./assets/images/towns/novo-mesto/photo-1.jpg",
+      "file": "2025 Aerial view of Novo Mesto in Slovenia.jpg",
+      "caption": "Novo mesto in the bend of the Krka, from the air.",
+      "caption_sl": "Novo mesto v okljuku Krke, iz zraka."
+    },
+    {
+      "author": "Europemaster",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Novo_mesto_marof.jpg",
+      "width": 1920,
+      "original": [
+        3648,
+        2736
+      ],
+      "src": "./assets/images/towns/novo-mesto/photo-2.jpg",
+      "file": "Novo mesto marof.jpg",
+      "caption": "Novo mesto from Marof hill on a June evening.",
+      "caption_sl": "Novo mesto z Marofa na junijski večer."
+    },
+    {
+      "author": "Petar Milošević",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Samuel_Fernandez_Garcia_at_finish_of_Stage_5,_2026_Tour_of_Slovenia.jpg",
+      "width": 1920,
+      "original": [
+        7275,
+        4741
+      ],
+      "src": "./assets/images/towns/novo-mesto/photo-3.jpg",
+      "file": "Samuel Fernandez Garcia at finish of Stage 5, 2026 Tour of Slovenia.jpg",
+      "caption": "A stage finish of the 2026 Tour of Slovenia in Novo mesto.",
+      "caption_sl": "Cilj etape Dirke po Sloveniji 2026 v Novem mestu."
     }
   ],
   "hero": "./assets/images/towns/novo-mesto/hero.jpg",

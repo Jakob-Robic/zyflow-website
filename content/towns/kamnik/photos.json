@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/kamnik/hero.jpg",
@@ -8,6 +8,51 @@
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:St_James_church_in_Kamnik_(1).jpg",
       "caption": "Kamnik old town with St James's Church and the Kamnik Alps behind."
+    },
+    {
+      "author": "Krzysztof Golik",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sutna_in_Kamnik_(4).jpg",
+      "width": 1920,
+      "original": [
+        4830,
+        3093
+      ],
+      "src": "./assets/images/towns/kamnik/photo-1.jpg",
+      "file": "Sutna in Kamnik (4).jpg",
+      "caption": "Šutna, the old main street of Kamnik, in the evening.",
+      "caption_sl": "Šutna, stara glavna ulica Kamnika, zvečer."
+    },
+    {
+      "author": "Gapi27",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gozd_iz_zraka.jpg",
+      "width": 1920,
+      "original": [
+        4000,
+        2250
+      ],
+      "src": "./assets/images/towns/kamnik/photo-2.jpg",
+      "file": "Gozd iz zraka.jpg",
+      "caption": "Meadows and farms of Gozd above Kamnik, from the air.",
+      "caption_sl": "Travniki in kmetije vasi Gozd nad Kamnikom, iz zraka."
+    },
+    {
+      "author": "Doremo",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Poreber_Slovenia_3.jpg",
+      "width": 1920,
+      "original": [
+        5126,
+        3701
+      ],
+      "src": "./assets/images/towns/kamnik/photo-3.jpg",
+      "file": "Poreber Slovenia 3.jpg",
+      "caption": "A quiet lane through the hamlet of Poreber.",
+      "caption_sl": "Mirna cesta skozi zaselek Poreber."
     }
   ],
   "hero": "./assets/images/towns/kamnik/hero.jpg",

@@ -1,5 +1,5 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q41753, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q41753, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "src": "./assets/images/towns/klagenfurt/photo-1.jpg",
@@ -16,6 +16,54 @@
     3008,
     2000
    ]
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 3.0 at",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Klagenfurt_W%C3%B6rthersee_Strandbad_Seeufer_11102008_73.jpg",
+   "width": 1920,
+   "original": [
+    4288,
+    2848
+   ],
+   "src": "./assets/images/towns/klagenfurt/photo-2.jpg",
+   "file": "Klagenfurt Wörthersee Strandbad Seeufer 11102008 73.jpg",
+   "caption": "The lido on the Wörthersee in Klagenfurt on an autumn afternoon.",
+   "caption_de": "Das Strandbad am Wörthersee in Klagenfurt an einem Herbstnachmittag.",
+   "caption_sl": "Kopališče ob Vrbskem jezeru v Celovcu na jesensko popoldne."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maria_W%C3%B6rth_Krumpendorf_Klagenfurt_W%C3%B6rther_See_Ansicht_vom_Pyramidenkogel_01052020_8898.jpg",
+   "width": 1920,
+   "original": [
+    7360,
+    4912
+   ],
+   "src": "./assets/images/towns/klagenfurt/photo-3.jpg",
+   "file": "Maria Wörth Krumpendorf Klagenfurt Wörther See Ansicht vom Pyramidenkogel 01052020 8898.jpg",
+   "caption": "The Wörthersee towards Klagenfurt, from the Pyramidenkogel.",
+   "caption_de": "Der Wörthersee in Richtung Klagenfurt, vom Pyramidenkogel aus.",
+   "caption_sl": "Vrbsko jezero proti Celovcu, s Piramidnega vrha."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Klagenfurt_Innere_Stadt_Theaterplatz_4_Stadttheater_SW-Ansicht_18052020_9029.jpg",
+   "width": 1920,
+   "original": [
+    7300,
+    4872
+   ],
+   "src": "./assets/images/towns/klagenfurt/photo-4.jpg",
+   "file": "Klagenfurt Innere Stadt Theaterplatz 4 Stadttheater SW-Ansicht 18052020 9029.jpg",
+   "caption": "The city theatre on Theaterplatz in spring.",
+   "caption_de": "Das Stadttheater am Theaterplatz im Frühling.",
+   "caption_sl": "Mestno gledališče na Theaterplatzu spomladi."
   }
  ]
 }

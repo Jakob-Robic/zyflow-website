@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/ilirska-bistrica/hero.jpg",
@@ -8,6 +8,36 @@
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Trnovo_Ilirska_Bistrica_Slovenia_1.jpg",
       "caption": "Ilirska Bistrica (Trnovo quarter) with the hills behind."
+    },
+    {
+      "author": "Bojan Marušič",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Kindlerjev_botani%C4%8Dni_park_5.jpg",
+      "width": 1920,
+      "original": [
+        4080,
+        3056
+      ],
+      "src": "./assets/images/towns/ilirska-bistrica/photo-1.jpg",
+      "file": "Kindlerjev botanični park 5.jpg",
+      "caption": "Ponds and footbridges in the Kindler botanical park in Ilirska Bistrica.",
+      "caption_sl": "Ribniki in brvi v Kindlerjevem botaničnem parku v Ilirski Bistrici."
+    },
+    {
+      "author": "Bojan Marušič",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Kindlerjev_botani%C4%8Dni_park_3.jpg",
+      "width": 1920,
+      "original": [
+        4080,
+        3056
+      ],
+      "src": "./assets/images/towns/ilirska-bistrica/photo-2.jpg",
+      "file": "Kindlerjev botanični park 3.jpg",
+      "caption": "A boardwalk over the water-lily pond in the botanical park.",
+      "caption_sl": "Lesena pot čez ribnik z lokvanji v botaničnem parku."
     }
   ],
   "hero": "./assets/images/towns/ilirska-bistrica/hero.jpg",

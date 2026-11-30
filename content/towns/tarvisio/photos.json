@@ -1,5 +1,5 @@
 {
- "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "author": "Johann Jaritz",
@@ -16,6 +16,54 @@
    "caption": "Coccau, part of Tarvisio, with the Mangart behind.",
    "caption_de": "Coccau bei Tarvis mit dem Mangart.",
    "caption_sl": "Kokova pri Trbižu z Mangartom."
+  },
+  {
+   "author": "Ajznponar",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Ziljica_Gorge_from_bridge_01.jpg",
+   "width": 1920,
+   "original": [
+    4640,
+    3472
+   ],
+   "src": "./assets/images/towns/tarvisio/photo-2.jpg",
+   "file": "View of the Ziljica Gorge from bridge 01.jpg",
+   "caption": "The Slizza gorge, seen from the old railway bridge that now carries the cycle path.",
+   "caption_de": "Die Schlitzaschlucht, von der alten Eisenbahnbrücke aus, über die heute der Radweg führt.",
+   "caption_sl": "Soteska Ziljice z nekdanjega železniškega mostu, po katerem zdaj pelje kolesarska pot."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 3.0 at",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Tarvisio_Piazza_Unit%C3%A1_Chiesa_dei_SS_Pietro_e_Paolo_Apostoli_26062015_5497.jpg",
+   "width": 1920,
+   "original": [
+    6952,
+    4667
+   ],
+   "src": "./assets/images/towns/tarvisio/photo-3.jpg",
+   "file": "Tarvisio Piazza Unitá Chiesa dei SS Pietro e Paolo Apostoli 26062015 5497.jpg",
+   "caption": "Piazza Unità with the church of Saints Peter and Paul in summer.",
+   "caption_de": "Die Piazza Unità mit der Kirche St. Peter und Paul im Sommer.",
+   "caption_sl": "Trg Piazza Unità s cerkvijo sv. Petra in Pavla poleti."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tarvisio_Rio_del_Lago_W-O-Blickrichtung_mit_Mangart_und_Jalovec_10032015_0532.jpg",
+   "width": 1920,
+   "original": [
+    7360,
+    4912
+   ],
+   "src": "./assets/images/towns/tarvisio/photo-4.jpg",
+   "file": "Tarvisio Rio del Lago W-O-Blickrichtung mit Mangart und Jalovec 10032015 0532.jpg",
+   "caption": "The Rio del Lago valley towards Mangart and Jalovec.",
+   "caption_de": "Das Tal Rio del Lago mit Mangart und Jalovec.",
+   "caption_sl": "Dolina Rio del Lago proti Mangartu in Jalovcu."
   }
  ]
 }

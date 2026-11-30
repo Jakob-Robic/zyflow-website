@@ -1,5 +1,5 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q660687, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. Author set by hand from the Commons file page (uploader, or the name without contact details).",
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q660687, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. Author set by hand from the Commons file page (uploader, or the name without contact details). 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "src": "./assets/images/towns/velden/photo-1.jpg",
@@ -16,6 +16,54 @@
     2816,
     2112
    ]
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Velden_am_W%C3%B6rther_See_N-Ansicht_09082022_2808.jpg",
+   "width": 1920,
+   "original": [
+    7360,
+    4912
+   ],
+   "src": "./assets/images/towns/velden/photo-2.jpg",
+   "file": "Velden am Wörther See N-Ansicht 09082022 2808.jpg",
+   "caption": "The west end of the Wörthersee from above Velden, in summer.",
+   "caption_de": "Das Westende des Wörthersees oberhalb von Velden, im Sommer.",
+   "caption_sl": "Zahodni konec Vrbskega jezera nad Vrbo, poleti."
+  },
+  {
+   "author": "Michielverbeek",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tussen_Frojach_en_Sankt_Martin,_de_Drau_IMG_1857_2019-08-11_12.15.jpg",
+   "width": 1920,
+   "original": [
+    4913,
+    2963
+   ],
+   "src": "./assets/images/towns/velden/photo-3.jpg",
+   "file": "Tussen Frojach en Sankt Martin, de Drau IMG 1857 2019-08-11 12.15.jpg",
+   "caption": "The Drava between Frojach and Sankt Martin.",
+   "caption_de": "Die Drau zwischen Frojach und Sankt Martin.",
+   "caption_sl": "Drava med Frojachom in Sankt Martinom."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Velden_am_W%C3%B6rther_See_Am_Corso_17_Casino_SSO-Ansicht_06052019_6710.jpg",
+   "width": 1920,
+   "original": [
+    4928,
+    3280
+   ],
+   "src": "./assets/images/towns/velden/photo-4.jpg",
+   "file": "Velden am Wörther See Am Corso 17 Casino SSO-Ansicht 06052019 6710.jpg",
+   "caption": "The casino and the shore promenade Am Corso in Velden.",
+   "caption_de": "Das Casino und die Uferpromenade Am Corso in Velden.",
+   "caption_sl": "Igralnica in obalno sprehajališče Am Corso v Vrbi."
   }
  ]
 }

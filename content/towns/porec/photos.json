@@ -1,5 +1,5 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q5323, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q5323, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "src": "./assets/images/towns/porec/photo-1.jpg",
@@ -16,6 +16,54 @@
     3648,
     2736
    ]
+  },
+  {
+   "author": "Tiefkuehlfan",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stari_grad_Pore%C4%8D_2.jpg",
+   "width": 1920,
+   "original": [
+    4000,
+    3000
+   ],
+   "src": "./assets/images/towns/porec/photo-2.jpg",
+   "file": "Stari grad Poreč 2.jpg",
+   "caption": "The old town of Poreč on its peninsula, seen from the sea.",
+   "caption_de": "Die Altstadt von Poreč auf ihrer Halbinsel, vom Meer aus gesehen.",
+   "caption_sl": "Staro mestno jedro Poreča na polotoku, pogled z morja."
+  },
+  {
+   "author": "H.Helmlechner",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blick_auf_Pore%C4%8D_01.jpg",
+   "width": 1920,
+   "original": [
+    3894,
+    2196
+   ],
+   "src": "./assets/images/towns/porec/photo-3.jpg",
+   "file": "Blick auf Poreč 01.jpg",
+   "caption": "Red rooftops of Poreč above the bay.",
+   "caption_de": "Rote Dächer von Poreč über der Bucht.",
+   "caption_sl": "Rdeče strehe Poreča nad zalivom."
+  },
+  {
+   "author": "Frane Lovošević",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Luka_-_panoramio_(8).jpg",
+   "width": 1920,
+   "original": [
+    4160,
+    3120
+   ],
+   "src": "./assets/images/towns/porec/photo-4.jpg",
+   "file": "Luka - panoramio (8).jpg",
+   "caption": "A seawall and pines on the shore, looking back at Poreč.",
+   "caption_de": "Eine Ufermauer und Pinien an der Küste, mit Blick zurück auf Poreč.",
+   "caption_sl": "Obalni zid in bori na obali, s pogledom nazaj na Poreč."
   }
  ]
 }

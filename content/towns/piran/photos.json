@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/piran/hero.jpg",
@@ -8,6 +8,51 @@
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Piran_old_town.jpg",
       "caption": "Piran on its peninsula seen from the hill above the town."
+    },
+    {
+      "author": "Isiwal",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Piran_Kirche_St_Georg_walkway_to_Fiesa.jpg",
+      "width": 1920,
+      "original": [
+        5618,
+        3745
+      ],
+      "src": "./assets/images/towns/piran/photo-1.jpg",
+      "file": "Piran Kirche St Georg walkway to Fiesa.jpg",
+      "caption": "The walkway below St George's church, above the sea towards Fiesa.",
+      "caption_sl": "Pot pod cerkvijo sv. Jurija nad morjem proti Fiesi."
+    },
+    {
+      "author": "Isiwal",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Portoro%C5%BE_Tunnel_Valetta-8031.jpg",
+      "width": 1920,
+      "original": [
+        5568,
+        3712
+      ],
+      "src": "./assets/images/towns/piran/photo-2.jpg",
+      "file": "Portorož Tunnel Valetta-8031.jpg",
+      "caption": "The lit Valeta tunnel of the old Parenzana railway, now a cycle path, in Portorož.",
+      "caption_sl": "Osvetljen predor Valeta nekdanje železnice Parenzana, danes kolesarska pot, v Portorožu."
+    },
+    {
+      "author": "Isiwal",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Piran_Tartini_square_from_cathedral.jpg",
+      "width": 1920,
+      "original": [
+        5707,
+        3805
+      ],
+      "src": "./assets/images/towns/piran/photo-3.jpg",
+      "file": "Piran Tartini square from cathedral.jpg",
+      "caption": "Tartini Square from the cathedral tower.",
+      "caption_sl": "Tartinijev trg z zvonika stolnice."
     }
   ],
   "hero": "./assets/images/towns/piran/hero.jpg",

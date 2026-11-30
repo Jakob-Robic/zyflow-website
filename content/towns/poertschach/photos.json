@@ -1,5 +1,5 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q875805, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q875805, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "src": "./assets/images/towns/poertschach/photo-1.jpg",
@@ -16,6 +16,54 @@
     4256,
     2832
    ]
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Halbinsel_Landspitz_Schiffslandesteg_08122018_5596.jpg",
+   "width": 1920,
+   "original": [
+    7360,
+    4912
+   ],
+   "src": "./assets/images/towns/poertschach/photo-2.jpg",
+   "file": "Pörtschach Halbinsel Landspitz Schiffslandesteg 08122018 5596.jpg",
+   "caption": "The landing stage at Landspitz on the Wörthersee.",
+   "caption_de": "Die Schiffsanlegestelle am Landspitz am Wörthersee.",
+   "caption_sl": "Pristan na Landspitzu ob Vrbskem jezeru."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Winklern_Hauptstra%C3%9Fe_Edelwei%C3%9Fbad_Badesteg_18112015_9078.jpg",
+   "width": 1920,
+   "original": [
+    7360,
+    4912
+   ],
+   "src": "./assets/images/towns/poertschach/photo-3.jpg",
+   "file": "Pörtschach Winklern Hauptstraße Edelweißbad Badesteg 18112015 9078.jpg",
+   "caption": "A bathing pier at Winklern on a calm autumn day.",
+   "caption_de": "Ein Badesteg in Winklern an einem ruhigen Herbsttag.",
+   "caption_sl": "Kopalni pomol v Winklernu na miren jesenski dan."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Gloriette-Blick_auf_W%C3%B6rther_See_und_Blumeninsel_19112015_9211.jpg",
+   "width": 1920,
+   "original": [
+    7360,
+    4912
+   ],
+   "src": "./assets/images/towns/poertschach/photo-4.jpg",
+   "file": "Pörtschach Gloriette-Blick auf Wörther See und Blumeninsel 19112015 9211.jpg",
+   "caption": "The west bay of the Wörthersee and Maria Wörth from the Hohe Gloriette.",
+   "caption_de": "Die Westbucht des Wörthersees und Maria Wörth von der Hohen Gloriette.",
+   "caption_sl": "Zahodni zaliv Vrbskega jezera in Maria Wörth s Hohe Gloriette."
   }
  ]
 }
