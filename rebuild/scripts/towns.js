@@ -696,6 +696,24 @@ function lengthLabel(km, lang) {
   return `${Number(km).toLocaleString({ de: "de-DE", sl: "de-DE" }[lang] || "en-GB")} km`;
 }
 
+/**
+ * The card line for a Slovenian route with no stops in its name: where its published page says it
+ * runs and roughly how much it climbs ("From Rateče to Ljubljana, about 160 m of climbing.").
+ * Nothing when it has no page (Jakob, 2026-11-30: no "A long-distance route with its own signs").
+ */
+function pageFacts(route, t, lang) {
+  const page = require("./signed-routes").publishedPageForRecords([String(route.id)]);
+  if (!page) return "";
+  const written = (page.text && page.text[lang]) || {};
+  const en = (page.text && page.text.en) || {};
+  const from = written.from || en.from || page.from;
+  const to = written.to || en.to || page.to;
+  if (!from || !to) return "";
+  const climb = page.climb_m >= 20 ? Number(page.climb_m) : 0;
+  if (lang === "sl" && written.from_gen && written.to_gen && from !== to) return t.factsSpan(written.from_gen, written.to_gen, climb);
+  return from === to ? t.factsLoop(from, climb) : t.factsFromTo(from, to, climb);
+}
+
 /** A route shows as a card from this length (shorter ones are counted, and in the app)... */
 const RAIL_MIN_KM = 15;
 /** ...unless it is a national or international route: those always show. */
@@ -1147,7 +1165,7 @@ function townStructuredNodes(page, origin) {
       ...town.routes.map((route) => ({
         "@type": "TouristTrip",
         name: route.code && route.name !== route.code ? `${route.code} ${route.name}` : route.name,
-        description: `${route.level}, ${route.length_km} km, ${route.km_inside} km in ${town.name}`,
+        description: `${route.level}, ${routeLength(route)} km, ${Math.min(route.km_inside, routeLength(route))} km in ${town.name}`,
         ...(route.website ? { url: route.website.url } : {}),
       })),
     ]),
@@ -1688,9 +1706,7 @@ function renderBody(town, t, lang) {
             ? t.routeDirect(stops)
             : route.loop && route.start
               ? t.routeLoop(route)
-              : (route.levelKey || route.level) === "Local route" || (isAbroad(town) && route.length_km < 30)
-                ? t.routeLocal
-                : t.routeNamed,
+              : pageFacts(route, t, lang),
       value: lengthLabel(routeLength(route), lang),
       unit: "",
       link: signedRouteLink(route, t, lang)
