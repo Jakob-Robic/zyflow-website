@@ -87,6 +87,12 @@ const LAYOUT = {
   "tour-4wd.jpg": { maxCss: 480, sizes: "(max-width: 720px) 100vw, 400px" },
   "tour-hike.jpg": { maxCss: 480, sizes: "(max-width: 720px) 100vw, 400px" },
   "tour-kayak.jpg": { maxCss: 480, sizes: "(max-width: 720px) 100vw, 400px" },
+  // Stays page hero (Unsplash, free licence; Jakob 2026-11-30): a full-width photo like hero.jpg.
+  "stay-chalet.jpg": {
+    maxCss: 1280,
+    sizes: "(min-width: 1320px) 1280px, 100vw",
+    priority: "high",
+  },
   // E+ project page photo spans the full 1280px page width (not the 640px legal column).
   "krvavec-kolesarjenje-jost-gantar.jpg": {
     maxCss: 1280,
