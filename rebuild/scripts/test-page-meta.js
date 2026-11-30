@@ -554,25 +554,32 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.doesNotMatch(k43, /35\.1/);
   assert.match(slK43, /26,9/);
   assert.doesNotMatch(slK43, /35,1/);
-  const slK43Trip = jsonLd(slK43)["@graph"][2];
+  const slK43Trip = jsonLd(slK43)["@graph"][3];
   assert.equal(slK43Trip.distance, undefined);
   assert.match(jezerski, /href="\/tours\/ravenska-kocna"/);
   assert.match(jezerski, /href="\/tours\/spodnji-virnik"/);
 
   const sitemap = read("sitemap.xml");
   assert.doesNotMatch(sitemap, /<lastmod><\/lastmod>/);
+  // Every URL is dated, shallow clone (CI, Vercel) or not.
+  const blocks = sitemap.match(/<url>[\s\S]*?<\/url>/g) || [];
+  assert.ok(blocks.length > 0);
+  for (const block of blocks) assert.match(block, /<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/, block.slice(0, 120));
   if (repositoryIsShallow()) {
     const boundary = execFileSync("git", ["log", "-1", "--format=%cs"], { encoding: "utf8" }).trim();
-    // Town and signed route pages date themselves from their data's "checked" day, not from
-    // git, so a shallow clone still gives them a lastmod; every other page must have none here.
-    const signedPaths = new Set(PAGES.filter((page) => page.signedRouteSlug || page.regionSlug).map((page) => page.path));
-    const fromGit = sitemap
-      .replace(/<url>\s*<loc>[^<]*\/(?:cycling|sl\/kolesarjenje)(?:\/[^<]*)?<\/loc>[\s\S]*?<\/url>/g, "")
-      .replace(/<url>\s*<loc>https:\/\/www\.zyflow\.eu([^<]*)<\/loc>[\s\S]*?<\/url>/g, (block, path) =>
-        signedPaths.has(path) ? "" : block
+    // Pages dated from git get rebuild/content-dates.json on a shallow clone, or a newer
+    // real commit inside the clone window; the boundary commit's own date is never used.
+    const recorded = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "content-dates.json"), "utf8"));
+    for (const id of Object.keys(recorded)) {
+      const page = PAGES.find((p) => p.id === id);
+      const loc = `https://www.zyflow.eu${page.path === "/" ? "/" : page.path}`;
+      const match = sitemap.match(
+        new RegExp(`<loc>${loc.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc>\\s*<lastmod>(\\d{4}-\\d{2}-\\d{2})</lastmod>`)
       );
-    assert.doesNotMatch(fromGit, /<lastmod>/);
-    assert.doesNotMatch(fromGit, new RegExp(`<lastmod>${boundary}</lastmod>`));
+      assert.ok(match, `${id} lastmod missing`);
+      assert.ok(match[1] >= recorded[id], `${id}: ${match[1]} older than recorded ${recorded[id]}`);
+      if (match[1] === boundary) assert.equal(match[1], recorded[id], `${id} took the boundary date`);
+    }
   } else {
     const jezerskiPage = PAGES.find((page) => page.routeSlug === "jezerski-vrh");
     const expectedMod = execFileSync(
