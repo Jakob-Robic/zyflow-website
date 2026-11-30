@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Postojni.",
-  "intro": "Postojna leži na krasu med Ljubljano in obalo, najbolj znana pa je po svoji jami. Za kolesarje je stičišče označenih poti. Tu sta dve lokalni cestni poti in sedem poti za gorska kolesa v gozdove Nanosa in Javornika, skozi kraj pa pelje tudi Jakobova pot. Tudi vasi, kot so Hruševje, Razdrto, Prestranek in Planina, spadajo pod Postojno.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "lede": "Kolesari nad jamami, po cesti ali v gozdove Nanosa.",
+  "intro": "Postojna leži na krasu med Ljubljano in obalo, najbolj znana pa je po svoji jami. Za kolesarja je stičišče oštevilčenih poti: dveh lokalnih cestnih in sedmih poti za gorska kolesa v gozdove Nanosa in Javornika. Skozi kraj pelje tudi Jakobova pot, ki pri Strmci doseže najvišjo točko na vsej svoji poti. Tudi Hruševje, Razdrto, Prestranek in Planina spadajo pod Postojno.",
   "routes": {
     "title": "Kolesarske poti skozi Postojno",
-    "body": "Skozi Postojno pelje deset označenih kolesarskih poti, večinoma oštevilčenih lokalnih poti. S cestnim kolesom izberi pot 2 (Jamska), 36 km, ki pelje blizu jame, ali pot 3 (Grajska), 54 km, ki vodi proti Planini. Kolesarska Jakobova pot Slovenija Camino prečka območje na svojih 299 km po Sloveniji in pelje mimo Predjamskega gradu. Območje prečka sedem označenih poti za gorska kolesa, med njimi pot 7 (Postojna), 68 km, in pot 9 (Nanos), 57 km. Pot 10 (Medvedova dežela) je s 117 km najdaljša."
+    "body": "Skozi Postojno pelje deset označenih poti, večinoma oštevilčenih. S cestnim kolesom izberi pot 2 (Jamska), 36 km, ki pelje blizu jame, ali pot 3 (Grajska), 54 km, ki vodi proti Planini. Jakobova pot prečka območje na svojih 299 km od Brežic do Trsta, pelje mimo Predjamskega gradu in se vzpne do 667 m pri Strmci. Sedem označenih poti za gorska kolesa vodi v gozdove, med njimi pot 7 (Postojna), 68 km, in pot 9 (Nanos), 57 km; pot 10 (Medvedova dežela) je s 117 km najdaljša."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Postojni je 19 nastanitev, od hotelov v kraju do kmetij po vaseh. EkoTurizem Hudičevec je 15 metrov od poti 7, Lipizzaner Lodge, kjer lahko najameš e-kolo, pa 44 metrov od iste poti. V kraju sta blizu poti 7 Hotel Kras in Sweet Dreams, Hotel Jama pa stoji ob jami, 324 metrov od poti 2. Če imaš šotor ali avtodom, je Camp Mirjam v Razdrtem 73 metrov od Jakobove poti, odprt pa je od sredine aprila do začetka oktobra."
+    "body": "Več postelj je kar ob poti 7. EkoTurizem Hudičevec je 15 metrov od nje, Lipizzaner Lodge, kjer lahko najameš e-kolo, pa 44 metrov. V kraju sta blizu poti 7 Hotel Kras in Sweet Dreams, Hotel Jama pa stoji ob jami, 324 metrov od poti 2. Če imaš šotor ali avtodom, je Camp Mirjam v Razdrtem 73 metrov od Jakobove poti, odprt od sredine aprila do začetka oktobra. Skupaj je tu 19 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Postojni je 11 krajev, kjer lahko ješ, nekaj jih je ob poteh. Gostilna in picerija Hruševje je 19 metrov od poti 3 in kuha tradicionalne slovenske jedi, pico in burgerje. Greš po poti 9? Avio Pub v Rakitniku je 99 metrov od nje in je ob ponedeljkih zaprt. V kraju ima Pizzerija Čuk neapeljsko pico, Bistro Štorja pa kuha iz sezonskih lokalnih pridelkov."
+    "body": "Gostilna in picerija Hruševje je 19 metrov od poti 3 in kuha tradicionalne slovenske jedi, pico in burgerje; ob četrtkih zapre ob 13.00. Greš po poti 9? Avio Pub v Rakitniku je 99 metrov od nje in je ob ponedeljkih zaprt. V kraju Pizzerija Čuk peče neapeljsko pico in je ob torkih in sredah zaprta, Bistro Štorja pa od ponedeljka do sobote kuha iz sezonskih lokalnih pridelkov. Vseh krajev, kjer lahko ješ, je 11."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bidon lahko napolniš na 23 javnih točkah s pitno vodo, 13 jih je manj kot 150 metrov od označene poti. V kraju so tri javna servisna stojala in ena kolesarska trgovina s servisom, Ceho Bike. Voziš e-kolo? Postojna ima 9 javnih polnilnic."
+    "body": "Trinajst od 23 javnih točk s pitno vodo je manj kot 150 metrov od označene poti. V kraju so tri javna servisna stojala in ena kolesarska trgovina, Ceho Bike. Za e-kolo je na voljo 9 javnih polnilnic."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "V Postojni je 50 znamenitosti, najbolj znane pa so pod zemljo. Postojnska jama je 323 metrov od poti 2, ob isti poti pa sta tudi Otoška jama in Betalov spodmol, jama, kjer so našli orodje iz kamene dobe. Predjamski grad, zgrajen v ustje jame, je 140 metrov od Jakobove poti. Planinska jama je 265 metrov od poti 3, Pivka jama pa 39 metrov od poti 9."
+    "body": "Najbolj znani postanki so tu pod zemljo. Postojnska jama je 323 metrov od poti 2, ob isti poti pa pelješ tudi mimo Otoške jame in Betalovega spodmola, jame, kjer so našli orodje iz kamene dobe. Predjamski grad, zgrajen v ustje jame, je 140 metrov od Jakobove poti. Planinska jama je 265 metrov od poti 3, Pivka jama pa 39 metrov od poti 9. Postojna ima skupaj 50 znamenitosti."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

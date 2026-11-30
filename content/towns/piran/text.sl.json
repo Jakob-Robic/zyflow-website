@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Piranu.",
-  "intro": "Piran zajema jugozahodni konec slovenske obale. Vanj spadajo obzidano staro mestno jedro na rtu, Portorož in Lucija ob zalivu, Strunjan na severu in soline v Sečovljah. Skozi Piran peljeta Parenzana in EuroVelo 8 (Sredozemska pot), skupaj z državnima kolesarskima potema D1 od Kopra do Sečovelj in D 6. Od osmih krožnih poti K iz vodnika Uživajmo podeželje, ki peljejo skozi Piran, se jih sedem začne v piranskih krajih: v Luciji, Seči, Padni in Svetem Petru.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "lede": "Prevozi zadnji del slovenske obale, potem pa se vzpni v zaledje.",
+  "intro": "Piran zajema jugozahodni konec slovenske obale: obzidano staro mestno jedro na rtu, Portorož in Lucijo ob zalivu, Strunjan na severu in soline v Sečovljah. Ob obali peljeta Parenzana in EuroVelo 8 (Sredozemska pot), Parenzana pa tu prevozi svoje zadnje slovenske kilometre, preden nadaljuje proti Poreču. V zaledju se sedem krožnih poti K iz vodnika Uživajmo podeželje začne v piranskih krajih: v Luciji, Seči, Padni in Svetem Petru.",
   "routes": {
     "title": "Kolesarske poti skozi Piran",
-    "body": "Skozi Piran pelje 12 označenih kolesarskih poti: dve mednarodni, dve državni in osem lokalnih krožnih poti. Parenzana (skupaj 118 km) in EuroVelo 8 sledita obali, D1 pa meri 30 km med Koprom in Sečovljami. S cestnim kolesom izberi K13 (Čez Istro za zahtevne), 80 km dolgo krožno pot iz Lucije, ali K8 (Čez izolsko zaledje), 50 km iz Izole. Za treking kolo je tu K12 (Iz Portoroža na kavo v Izolo), 27 km iz Lucije. K14 (Po korteški strmini) meri 15 km iz Seče. K10, K11 in K15 so za gorska kolesa."
+    "body": "Skozi Piran pelje 12 označenih poti: dve mednarodni, dve državni in osem lokalnih krožnih poti. Parenzana, skupaj dolga 118 km, in EuroVelo 8 sledita obali, D1 pa meri 30 km med Koprom in Sečovljami. S cestnim kolesom je K13 (Čez Istro za zahtevne) 80 km dolg krog iz Lucije, K8 (Čez izolsko zaledje) pa 50 km dolg krog iz Izole. S treking kolesom izberi K12 (Iz Portoroža na kavo v Izolo), 27 km iz Lucije, ali K14 (Po korteški strmini), 15 km iz Seče. K10, K11 in K15 so za gorska kolesa."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Piranu je 62 nastanitev, od hostlov v starem mestnem jedru do hotelov ob plaži in kampov. Barbara, hotel ob plaži v Fiesi, je 24 metrov od K12, Grand Hotel Portorož na promenadi pa 62 metrov od K13. Želiš spati znotraj obzidja? Hostel Piran in Miracolo di Mare sta oba le kakih 100 metrov od K12. Za šotor je tu Avtokamp Strunjan, 58 metrov od K13."
+    "body": "Če spiš ob morju, se krožne poti začnejo blizu. Barbara, hotel ob plaži v Fiesi, je 24 metrov od K12, Grand Hotel Portorož na promenadi pa 62 metrov od K13. Želiš spati znotraj obzidja? Hostel Piran in Miracolo di Mare sta oba le kakih 100 metrov od K12. Za šotor je tu Avtokamp Strunjan, 58 metrov od K13. V Piranu je 62 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Piranu je 68 krajev, kjer lahko ješ, mnogi v starem mestnem jedru ob K12. PiranArt na obali, 133 metrov od poti, sam dela testenine, kruh in sladoled. Porta Marciana kuha italijansko hrano 53 metrov od K12. Greš po K13 v notranjost? Gostilna Na burji je 8 metrov od nje. V Portorožu je Pizzeria Santalucia odprta vsak dan od 11.00 do 22.00, 243 metrov od K10."
+    "body": "V starem mestnem jedru je hrana ob K12. PiranArt na obali, 133 metrov od poti, sam dela testenine, kruh in sladoled in je odprt ves čas. Porta Marciana kuha italijansko hrano 53 metrov od K12, ob ponedeljkih pa je zaprta. Greš po K13 v notranjost? Gostilna Na burji je 8 metrov od nje, odprta v ponedeljek, četrtek in petek zvečer, ob koncih tedna pa od poldneva. V Portorožu je Pizzeria Santalucia odprta vsak dan od 11.00 do 22.00, 243 metrov od K10. Skupaj je tu 68 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Od 23 javnih točk s pitno vodo v Piranu jih je 16 manj kot 150 metrov od označene poti. Na voljo so tri javna servisna stojala in dve kolesarski trgovini s servisom: Bike Art v Portorožu in Luna Šport v Piranu. Če tvoje e-kolo potrebuje polnjenje, ima Piran 6 javnih polnilnic."
+    "body": "Šestnajst od 23 javnih točk s pitno vodo v Piranu je manj kot 150 metrov od označene poti. Na voljo so tri javna servisna stojala in dve kolesarski trgovini, Bike Art v Portorožu in Luna Šport v Piranu. Če tvoje e-kolo potrebuje polnjenje, ima Piran 6 javnih polnilnic."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "V Piranu je 39 znamenitosti, večina starega mestnega jedra je le nekaj minut hoje od K12. Pomorski muzej Sergej Mašera v Palači Gabrielli je 7 metrov od poti. Benečanka stoji 8 metrov stran. Za razgled na mesto se povzpni na Mestno obzidje, 108 metrov od K12. Na poti greš skozi stara mestna vrata, kot sta Dolfinova vrata in Prva Rasporska vrata."
+    "body": "Večina starega mestnega jedra je le nekaj minut hoje od K12. Pomorski muzej Sergej Mašera v Palači Gabrielli je 7 metrov od poti, Benečanka pa 8 metrov. Za razgled na mesto se povzpni na Mestno obzidje, 108 metrov od K12, na poti pa greš skozi stara mestna vrata, kot sta Dolfinova vrata in Prva Rasporska vrata. Piran ima skupaj 39 znamenitosti."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

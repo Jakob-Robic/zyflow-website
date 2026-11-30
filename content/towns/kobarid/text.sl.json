@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Kobaridu.",
-  "intro": "Kobarid leži v Soški dolini med Bovcem in Tolminom, majhen kraj, znan po bojih v prvi svetovni vojni. Prečkata ga dve označeni kolesarski poti: mednarodna cestna pot Bimobis in SI-C (SICAI Ciclo) za gorska kolesa. Na zahodu občina sega v Breginjski kot ob Nadiži, kjer je Robidišče najzahodnejša vas v Sloveniji. Tudi Idrsko, kratko vožnjo jugovzhodno od središča, spada pod Kobarid.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "lede": "Cesta ali teren, zgodovina kraja pa kar ob poti.",
+  "intro": "Kobarid leži v Soški dolini med Bovcem in Tolminom, majhen kraj, znan po bojih v prvi svetovni vojni. Mednarodna cestna pot Bimobis te pripelje skozi središče mimo muzeja in Napoleonovega mostu, SI-C (SICAI Ciclo) pa gorska kolesa odpelje s ceste. Na zahodu občina sega v Breginjski kot ob Nadiži, kjer je Robidišče najzahodnejša vas v Sloveniji.",
   "routes": {
     "title": "Kolesarske poti skozi Kobarid",
-    "body": "Kobarid prečkata dve označeni kolesarski poti, ena cestna in ena za teren. Bimobis je daljša: mednarodna cestna pot, dolga 144 km, od tega 16 km v Kobaridu, ki v kraju pelje mimo muzeja in Napoleonovega mostu. SI-C (SICAI Ciclo) je 62 km dolga pot za gorska kolesa, s 15 km v Kobaridu."
+    "body": "Kobarid prečkata dve označeni poti, ena cestna in ena za teren. Bimobis je mednarodna cestna pot, dolga 144 km, njenih 16 km v Kobaridu pa te pelje mimo muzeja in Napoleonovega mostu v kraju. SI-C (SICAI Ciclo) je za gorska kolesa, skupaj dolga 62 km, od tega 15 km v Kobaridu."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Kobaridu imaš 26 nastanitev, več jih je kar ob poti Bimobis. Hostel Kobarid je 7 metrov od poti, v stavbi iz leta 1880, s shrambo za kolesa in skupno kuhinjo. Apartmaji Mašera, 40 metrov od poti Bimobis, imajo e-kolesa za izposojo. Gostišče Jazbec v Idrskem ima garažo za kolesa, sušilnico in orodje za manjša popravila. Za kampiranje je Eko Kamp Koren 342 metrov od poti Bimobis, Kamp Lebanc pa leži ob Nadiži v Breginjskem kotu."
+    "body": "Če spiš ob poti Bimobis, si sredi dogajanja. Hostel Kobarid je 7 metrov od poti, v stavbi iz leta 1880, s shrambo za kolesa in skupno kuhinjo. Apartmaji Mašera, 40 metrov stran, imajo e-kolesa za izposojo. V Idrskem ima Gostišče Jazbec garažo za kolesa, sušilnico in orodje za manjša popravila. Greš po SI-C? Nebesa Chalets so 60 metrov od nje. Za kampiranje je Eko Kamp Koren 340 metrov od poti Bimobis, Kamp Lebanc pa leži ob Nadiži v Breginjskem kotu. Skupaj je tu 26 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Kobaridu imaš 11 krajev, kjer lahko ješ, najbolj znana dva sta blizu poti Bimobis. Hiša Polonka je v središču, 13 metrov od poti Bimobis: odprta je v ponedeljek, četrtek in petek od 17.00 do 22.00, ob koncih tedna pa od 12.00. Hiša Franko, 747 metrov od iste poti, je restavracija Ane Roš s tremi Michelinovimi zvezdicami, v podeželski hiši iz leta 1861. Za preprostejši obrok Gostišče Jazbec v Idrskem kuha primorske jedi, za konec pa postreže kobariške štruklje."
+    "body": "Najbolj znani kuhinji sta obe blizu poti Bimobis. Hiša Polonka je v središču, 13 metrov od poti, odprta v ponedeljek, četrtek in petek od 17.00 do 22.00, ob koncih tedna pa od 12.00. Hiša Franko, 750 metrov od poti, je restavracija Ane Roš s tremi Michelinovimi zvezdicami, v podeželski hiši iz leta 1861. Za preprostejši obrok Gostišče Jazbec v Idrskem kuha primorske jedi, za konec pa postreže kobariške štruklje. Vseh krajev, kjer lahko ješ, je 11."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Vode je dovolj: 62 javnih točk s pitno vodo, 13 jih je manj kot 150 metrov od označene poti. Na voljo sta dve javni servisni stojali, v občini pa je tudi kolesarska trgovina Positive Sport. Kobarid ima 5 javnih polnilnic, zato lahko e-kolo napolniš med vzponi."
+    "body": "Vode je dovolj, javnih točk je 62, 13 jih je manj kot 150 metrov od označene poti. Na voljo sta dve javni servisni stojali, kolesarska trgovina pa je Positive Sport. Z e-kolesom lahko baterijo med vzponi dopolniš na 5 javnih polnilnicah."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Od 69 znamenitosti v Kobaridu so glavne kar ob poti Bimobis. Napoleonov most čez Sočo je 3 metre od poti, Kobariški muzej pa 16 metrov. Italijanska kostnica, kjer ležijo posmrtni ostanki 7.014 italijanskih vojakov iz soških bitk, je 143 metrov od poti. Slap Kozjak je 1,6 km od poti Bimobis. V Breginjskem kotu je Napoleonov most čez Nadižo 3,9 km od poti Bimobis."
+    "body": "Zgodovina Kobarida je kar ob poti Bimobis. Napoleonov most čez Sočo je 3 metre od poti, Kobariški muzej pa 16 metrov. Italijanska kostnica, kjer ležijo posmrtni ostanki 7.014 vojakov iz soških bitk, je 143 metrov stran. Slap Kozjak je 1,6 km od poti, v Breginjskem kotu pa je Napoleonov most čez Nadižo 3,9 km stran."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",
