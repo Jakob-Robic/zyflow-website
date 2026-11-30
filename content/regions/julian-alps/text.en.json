@@ -1,6 +1,6 @@
 {
  "status": "published",
- "_note": "Climb heights: Vršič 1,611 m, Mangart road 2,055 m, Predel 1,156 m (published figures); AWS terrain tiles give 1,616 m, about 2,000 to 2,100 m and 1,182 m at the passes (2026-11-29). Pokljuka plateau about 1,300 m (Rudno polje 1,359 m on terrain).",
+ "_note": "Climb heights: Vršič 1,611 m, Mangart road 2,055 m, Predel 1,156 m (published figures); AWS terrain tiles give 1,616 m, about 2,000 to 2,100 m and 1,182 m at the passes (2026-11-29). Pokljuka plateau about 1,300 m (Rudno polje 1,359 m on terrain). 2026-11-30: rewritten in the story style (wording only, same facts).",
  "seoTitle": "Cycling in the Julian Alps: climbs, lakes and bases | Zyflow",
  "seoDescription": "Cycling in the Julian Alps, Slovenia: Vršič, the Mangart road and Pokljuka, easy days by Bled, Bohinj and the Soča, where to stay and when to go.",
  "hero": "kranjska-gora",
@@ -9,8 +9,8 @@
  "card": "Mountain passes, Lake Bled and Lake Bohinj, and the Soča valley over the top of Vršič.",
  "cta": "See the climbs",
  "intro": [
-  "The Julian Alps sit across two regions. North of Vršič is Gorenjska, with Kranjska Gora, Bled and Bohinj. South of it is Goriška and the Soča valley, with Bovec, Kobarid and Tolmin. Most riders come for the passes, and stay for the lakes and the river in between.",
-  "Plan a few days here and you can do both: a big climb in the morning, a flat valley ride in the afternoon, and a different base each night."
+  "The Julian Alps sit across two regions. North of Vršič is Gorenjska, with Kranjska Gora, Bled and Bohinj. South of it is Goriška and the Soča valley, with Bovec, Kobarid and Tolmin. Come for the passes, and leave time for the lakes and the river in between.",
+  "Give it a few days and you can have both: a big climb in the morning, a flat ride along the valley in the afternoon, and a different base each night."
  ],
  "mosaic": [
   {
@@ -36,7 +36,7 @@
  ],
  "climbs": {
   "title": "The big climbs",
-  "body": "Four passes and mountain roads make the Julian Alps. Vršič is the one everyone comes for; the Mangart road is the highest road in the country. All of them close in winter, so check before you go.",
+  "body": "Four climbs shape a trip here. Vršič is the famous one, and the Mangart road is the highest road in the country. All four close in winter, so check before you go.",
   "cards": [
    {
     "icon": "mountain",
@@ -89,7 +89,7 @@
   ]
  },
  "bases": {
-  "body": "Six towns with their own page. Stay north of Vršič for the lakes, south of it for the Soča. Many riders do one night on each side.",
+  "body": "Sleep north of Vršič for the lakes and south of it for the Soča, or spend a night on each side and ride the pass in between. Each of the six towns below has its own page.",
   "order": [
    "kranjska-gora",
    "bled",

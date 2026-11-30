@@ -8,8 +8,8 @@
  "card": "Gorski prelazi, Blejsko in Bohinjsko jezero ter dolina Soče onkraj Vršiča.",
  "cta": "Poglej vzpone",
  "intro": [
-  "Julijske Alpe ležijo v dveh regijah. Severno od Vršiča je Gorenjska s Kranjsko Goro, Bledom in Bohinjem. Južno od njega sta Goriška in dolina Soče z Bovcem, Kobaridom in Tolminom. Večina kolesarjev pride zaradi prelazov in ostane zaradi jezer in reke vmes.",
-  "Če si vzameš nekaj dni, lahko narediš oboje: zjutraj velik vzpon, popoldne ravna vožnja po dolini in vsak večer drugo izhodišče."
+  "Julijske Alpe ležijo v dveh regijah. Severno od Vršiča je Gorenjska s Kranjsko Goro, Bledom in Bohinjem. Južno od njega sta Goriška in dolina Soče z Bovcem, Kobaridom in Tolminom. Pridi zaradi prelazov in si pusti čas za jezera in reko vmes.",
+  "Če si vzameš nekaj dni, imaš lahko oboje: zjutraj velik vzpon, popoldne ravno vožnjo po dolini in vsak večer drugo izhodišče."
  ],
  "mosaic": [
   {
@@ -35,7 +35,7 @@
  ],
  "climbs": {
   "title": "Veliki vzponi",
-  "body": "Štirje prelazi in gorske ceste. Vršič je tisti, zaradi katerega pridejo vsi; mangartska cesta je najvišja cesta v državi. Pozimi so vsi zaprti, zato preveri, preden greš.",
+  "body": "Štirje vzponi zaznamujejo vsak obisk. Vršič je najbolj znan, mangartska cesta pa je najvišja cesta v državi. Pozimi so vsi štirje zaprti, zato preveri, preden greš.",
   "cards": [
    {
     "icon": "mountain",
@@ -88,7 +88,7 @@
   ]
  },
  "bases": {
-  "body": "Šest krajev s svojo stranjo. Za jezera se nastani severno od Vršiča, za Sočo južno od njega. Veliko kolesarjev prespi po eno noč na vsaki strani.",
+  "body": "Za jezera prespi severno od Vršiča, za Sočo južno od njega, ali pa na vsaki strani po eno noč in vmes prevozi prelaz. Vsak od šestih krajev spodaj ima svojo stran.",
   "order": [
    "kranjska-gora",
    "bled",

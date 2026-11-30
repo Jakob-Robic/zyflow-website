@@ -1263,14 +1263,14 @@
     "blejcanka": {
       "crumbType": "Touring",
       "titleHtml": "blejčanka",
-      "lede": "Kranj’s western petal to Lake Bled: nearly 80 km, close to 1,000 m of climbing, and the classic Gorenjska postcard, Kropa, the lake, and Radovljica’s square.",
+      "lede": "Over Jamnik to Kropa and Lake Bled, then home through Radovljica’s old town.",
       "place": "kranj",
       "coords": "46.24° N, 14.35° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "79 <span>km</span>",
       "elevationHtml": "944 <span>m</span>",
       "difficulty": "Intermediate",
-      "intro": "Blejčanka is the beauty day of the Kranjska roža. You leave the Sava plain, climb toward Jamnik until the Karawanks open, drop into Kropa’s ironworking streets, then arrive at Bled’s castle rock and shoreline before swinging through Radovljica on the way home. It is long enough to matter and scenic enough to justify every metre.",
+      "intro": "Blejčanka starts with a climb. From the centre of Kranj you ride up towards Jamnik, and after a few kilometres the view opens to the Karavanke and the Kamnik Alps. Then you drop into Kropa, roll on to the lake at Bled and come home through Radovljica. Of the Kranj rides in the Kranjska roža, it is the longest.",
       "asideNote": "Touring · Kranjska roža · Visit Kranj",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1287,33 +1287,33 @@
       "unit": " · 944 m",
       "sections": [
         {
-          "title": "Climb toward the Karawanks",
-          "body": "From central Kranj the road tilts up toward Jamnik. After a few kilometres of honest climbing the ridge views appear, a clear signal you have left the flat petal routes behind.",
-          "body2": "Kropa follows: narrow lanes, forge heritage, and one of the most atmospheric villages on any of the flower rides. Pause here before the landscape opens fully toward the lake."
+          "title": "Over Jamnik to Kropa",
+          "body": "Leave Kranj and the road soon tilts up towards Jamnik. The climbing comes early, and so does the reward: from the top you look across to the Karavanke and the Kamnik Alps.",
+          "body2": "The descent takes you into Kropa, known for its decorative ironwork since the 14th century. It is a good place for a first break before the lake."
         },
         {
           "title": "Bled, then Radovljica",
-          "body": "Bled is the emotional peak of the day, island church, castle, and the shoreline loop that every visitor recognises. Ride it with traffic awareness; the reward is the postcard you came for.",
-          "body2": "Radovljica’s baroque square is the cultural cool-down before the return toward Kranj. By then the climbing is largely behind you, but the legs will feel the full 944 m."
+          "body": "At Bled the route meets the lake, with the castle on its cliff above. This is the natural place for a long stop.",
+          "body2": "From Bled you ride on to Radovljica and its old town, the last stop before the run back to Kranj. By now the climb to Jamnik is far behind you."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "This is an e-bike sweet spot: almost 80 km and nearly a vertical kilometre. Pin chargers near Bled and a lunch stop in Kropa or Radovljica before you roll out.",
-          "body2": "Check wind on the exposed sections and save an early café in Kranj for the finish. Open the route in Zyflow when you want navigation plus bike-friendly places on the same map."
+          "title": "Before you set off",
+          "body": "It is a full day, so plan your food: Kropa, Bled and Radovljica are the three obvious stops. On an e-bike, 79 km with 944 m of climbing needs a full battery or a charging stop on the way.",
+          "body2": "Open the route in Zyflow before you leave to see places to eat, water and chargers along the line."
         }
       ]
     },
     "jezerjanka": {
       "crumbType": "Touring",
       "titleHtml": "jezerjanka",
-      "lede": "North from Kranj along the Kokra into Slovenia’s first Mountain Village, glacier valleys, alpine farms and a quieter rhythm than the lake circuits.",
+      "lede": "Up the Kokra valley to Jezersko and its mountain lake, then back down to Kranj.",
       "place": "kranj",
       "coords": "46.24° N, 14.35° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "76 <span>km</span>",
       "elevationHtml": "603 <span>m</span>",
       "difficulty": "Intermediate",
-      "intro": "Jezerjanka is the alpine petal of the Kranjska roža. Instead of postcard lakes you get working high farms, sudden rock walls and the wide green bowl of Jezersko under the Kamnik–Savinja Alps. At 76 km with around 600 m of climbing it is committing without becoming a race.",
+      "intro": "Jezerjanka leaves the towns behind. You start on Maistrov trg in Kranj, pass Brdo park and drop to the start of the Kokra canyon, then follow the river to Preddvor. From there the valley narrows and the road winds up to Jezersko. You turn for home with the mountains at your back.",
       "asideNote": "Touring · Kranjska roža · Visit Kranj",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1330,33 +1330,33 @@
       "unit": " · 603 m",
       "sections": [
         {
-          "title": "Up the Kokra",
-          "body": "Leave Kranj and settle into the valley road through Preddvor. The Kokra narrows gradually; traffic thins; the peaks start to stack ahead of you.",
-          "body2": "This is where the day changes character, from town touring into mountain valley riding. Keep snacks handy; services grow thinner the higher you go."
+          "title": "Along the Kokra to Preddvor",
+          "body": "The first part is gentle. A learning trail runs along the Kokra at the start of the canyon, and Preddvor is a good place for a break.",
+          "body2": "Past Lake Črnava the road turns into the narrow valley towards Jezersko, and this is where the climbing starts."
         },
         {
-          "title": "Into Jezersko",
-          "body": "Jezersko opens as a glacial amphitheatre: meadows, farmhouses and ridges that earned the village its Mountain Village status. Ride the valley floor, then decide whether to add a short local loop if legs allow.",
-          "body2": "The return follows the same corridor south. Descend with room for hikers and farm traffic, and save a café stop in Preddvor if you skipped lunch higher up."
+          "title": "Jezersko and Planšarsko jezero",
+          "body": "At the top Jezersko opens out: meadows, farms and the walls of the Kamnik and Savinja Alps around them. It was Slovenia’s first mountaineering village, and Planšarsko jezero, the small lake in the valley, is the place to stop.",
+          "body2": "From here you ride back down the Kokra valley. It is mostly downhill to Preddvor, so take your long break at the top."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Map water and food before you leave Kranj, the middle stretch is lean. A charger near the valley mouth is insurance on an e-bike day.",
-          "body2": "Pair Jezerjanka with a quieter Jezersko half-day (Mali vrh or Ravenska Kočna) if you overnight. Open the main line in Zyflow for navigation and place filters."
+          "title": "Plan your stops",
+          "body": "Carry food and water for the climb up the valley, and plan lunch in Jezersko or Preddvor.",
+          "body2": "Staying the night? Jezersko has short rides of its own, such as Mali vrh and Ravenska Kočna. Open them in Zyflow with places to eat on the same map."
         }
       ]
     },
     "jezerski-vrh": {
       "crumbType": "Alpine",
       "titleHtml": "jezerski vrh",
-      "lede": "Climb to the former border crossing, then on to Ankova planina for a full panorama of Ravenska Kočna and the Kamnik Alps.",
+      "lede": "From the mineral spring to the old border crossing, then on to Ankova planina for the view.",
       "place": "jezersko",
       "coords": "46.40° N, 14.50° E",
       "durationHtml": "2.5 <span>h</span>",
       "distanceHtml": "18.2 <span>km</span>",
       "elevationHtml": "457 <span>m</span>",
       "difficulty": "Intermediate",
-      "intro": "Jezerski vrh is the classic Jezersko panorama ride: mineral spring at the start, border saddle in the middle, meadow lookout at the end. About 18.2 km and 457 m fit in roughly two and a half hours.",
+      "intro": "This ride climbs out of Jezersko to the saddle at Jezerski vrh, where the border crossing used to be, and on to the pasture at Ankova planina. From there you see Ravenska Kočna and the Kamnik and Savinja Alps. The way home passes St Andrew’s church, Šenkova domačija and Planšarsko jezero. Allow about two and a half hours.",
       "asideNote": "Alpine · Jezersko cycling path",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1373,33 +1373,33 @@
       "unit": " · 457 m",
       "sections": [
         {
-          "title": "From slatina to the saddle",
-          "body": "Share the early road with road cyclists aiming for the border. Fill a little Jezerska slatina at the organised point, a sip is enough; save more for the return bag.",
-          "body2": "Climb to the former border crossing. Between the Slovenian and Austrian buildings, turn left for the steeper finish."
+          "title": "Up to Jezerski vrh",
+          "body": "You start in Zgornje Jezersko and pass Jezerska slatina, the mineral spring, early on. The road up to the border is one you share with road cyclists.",
+          "body2": "At the former border crossing, turn left between the Slovenian and Austrian buildings for a short, steeper climb."
         },
         {
-          "title": "Ankova planina",
-          "body": "Views open fast: Ravenska Kočna, the Kamnik–Savinja wall, then the whole Jezersko valley with Veliki vrh, Kozji vrh and Storžič. Continue on easier road to Ankova planina and the old military post.",
-          "body2": "Return the same way. Detour to St Andrew’s church and Šenkova domačija on the way down if time allows."
+          "title": "Ankova planina and home",
+          "body": "As the climb eases the views open: Ravenska Kočna, the wall of the Kamnik and Savinja Alps, and the whole Jezersko valley with Veliki vrh, Kozji vrh and Storžič. An easier road takes you on to Ankova planina and the old military post.",
+          "body2": "On the way back down you pass St Andrew’s church, Šenkova domačija and Planšarsko jezero before the loop ends in Zgornje Jezersko."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Weather turns fast on the saddle, check shelter options before the last climb. Pin the slatina and a valley lunch.",
-          "body2": "Open Jezerski vrh in Zyflow as the bigger-view sibling to Mali vrh on a Jezersko weekend."
+          "title": "Good to know",
+          "body": "The saddle is open to the weather, so pack a layer for the top and the descent.",
+          "body2": "On a weekend in Jezersko, pair it with Mali vrh or Ravenska Kočna. You can open all three in Zyflow."
         }
       ]
     },
     "k11-planine-pod-kosuto": {
       "crumbType": "Alpine",
       "titleHtml": "planine pod košuto",
-      "lede": "Tržič’s alpine flagship: forest roads and pasture shelves under Košuta’s long white wall, big climbing, bigger views.",
+      "lede": "Through Dovžanova soteska to three alpine pastures under Košuta, with food on the way.",
       "place": "tržič",
       "coords": "46.36° N, 14.31° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "39.7 <span>km</span>",
       "elevationHtml": "1740 <span>m</span>",
       "difficulty": "Hard",
-      "intro": "K11 is the high signature of the Tržič network. You leave town for steep forest approaches that open onto a chain of planine under Košuta, with views that stretch toward Austria. This is a full mountain day, not a café loop.",
+      "intro": "K11 is the big day in Tržič. You ride out through the Dovžanova soteska gorge to Jelendol and Medvodje, climb into the forest and then link three pastures under the Košuta ridge: Pungrat, Šija and Kofce. The way down drops to Ravne and back through the gorge to town. With 1,740 m of climbing, give it the whole day.",
       "asideNote": "Alpine · Visit Tržič · K11",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1416,33 +1416,33 @@
       "unit": " · 1740 m",
       "sections": [
         {
-          "title": "Into the Karawanks foothills",
-          "body": "Climb out of Tržič as the asphalt thins and the forest takes over. Gradients come in waves; shade helps, but the elevation keeps coming.",
-          "body2": "Early turnaround options exist if weather shifts. The higher pastures reward those who keep a reserve for the last shelves."
+          "title": "Through the gorge to Medvodje",
+          "body": "Leave Tržič north-east towards Lom and ride straight on at Slap into Dovžanova soteska, where the climbing starts. From Dolina to Jelendol it eases off and runs in the shade along the Tržiška Bistrica.",
+          "body2": "Below the Born manor in Jelendol, gravel takes you up the valley to Medvodje. Turn left there for Košutnik. The climb is steep in places, then a pleasant stretch runs through the forest."
         },
         {
-          "title": "Pastures under Košuta",
-          "body": "The limestone ridge of Košuta stays in view once you clear the trees. Alpine huts and meadow tracks define the middle of the day, shared with hikers, cattle and silence.",
-          "body2": "Descend with discipline. Forest roads cut speed slowly; loose sections punish late braking."
+          "title": "Pungrat, Šija and Kofce",
+          "body": "At the turn for Pungrat and Šija go right, and after a kilometre and a half you reach planina Pungrat, where you can eat in summer. Soon after, on the way to Šija, you reach the highest point of the tour. The scout lodge at Šija is the place for a longer break.",
+          "body2": "A rough logging track leads over planina Ilovica to Kofce, where there is food and drink too. The descent starts below the mountain hut at Kofce and drops towards Ravne, then forest roads bring you back to Jelendol and through the gorge to Tržič."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Confirm hut openings and water before you commit. Pin an emergency descent and a town café for the finish.",
-          "body2": "Open K11 in Zyflow when you want the line on the map with weather and place context, this is not a route to improvise hungry."
+          "title": "Before you go",
+          "body": "Cattle graze on the pastures in summer: close every gate behind you and ride slowly past the animals.",
+          "body2": "Pungrat, Šija and Kofce are your food stops, so check they are open before a long day. Open K11 in Zyflow to keep the line in view in the forest."
         }
       ]
     },
     "k16-trzic-jezersko": {
       "crumbType": "Alpine",
       "titleHtml": "tržič to jezersko",
-      "lede": "A linking alpine day from Tržič’s Karawanks flank across to the glacier bowl of Jezersko, valley to valley, sustained climbing.",
+      "lede": "From Tržič over a saddle by the border to Jezersko, one way, on quiet forest roads.",
       "place": "tržič",
       "coords": "46.36° N, 14.31° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "28.1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Hard",
-      "intro": "K16 is the bridge in the Tržič shortlist: fewer postcard stops, more committed mountain kilometres, and a true change of valley when you finally drop toward Jezersko.",
+      "intro": "K16 takes you from one valley to the next. From Tržič you ride through Dovžanova soteska to Medvodje, circle Bukov hrib, climb to a saddle right by the Austrian border and come down past the old Pečovnik guard post to Spodnje Jezersko. The route ends there, so plan your way home before you start.",
       "asideNote": "Alpine · Visit Tržič · K16",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1459,33 +1459,33 @@
       "unit": " · 1299 m",
       "sections": [
         {
-          "title": "Leaving Tržič",
-          "body": "Climb away from town into forest that keeps gaining. The early kilometres set the tone, this is a transfer with teeth, not a scenic meander.",
-          "body2": "Carry more food than you think. Services in the middle are thin compared with the lake petals out of Kranj."
+          "title": "From Tržič to Medvodje",
+          "body": "The start is the same as K11: through Dovžanova soteska, then gently along the Tržiška Bistrica to Jelendol and up the gravel valley to Medvodje.",
+          "body2": "Ride straight on in Medvodje and turn right after 1.1 km towards Bukov hrib. A scenic road takes you around it, then comes just under 5 km more of climbing before you leave the road and follow the mountain signs up to the saddle."
         },
         {
-          "title": "Into Jezersko",
-          "body": "The high traverse eventually tips you toward Jezersko’s open meadows and glacial walls. The contrast with Tržič’s industrial gateway is the point of the ride.",
-          "body2": "Decide in advance whether Jezersko is the finish (overnight) or a turnaround. Both work; only one should be improvised."
+          "title": "Over the saddle to Jezersko",
+          "body": "From the saddle, close to the border, follow the forest path that crosses the slope towards Pečovnik. Do not take the marked path down to the right towards Jezersko.",
+          "body2": "You come down to the remains of the Pečovnik guard post, where a forest road starts. It takes you past an old tufa quarry down to Spodnje Jezersko, where the route ends."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Plan charging and meals at both ends. Mark a bail-out if weather closes the high section.",
-          "body2": "Open K16 in Zyflow to keep the full corridor visible and to browse Jezersko’s shorter loops for the next morning."
+          "title": "Check before you ride",
+          "body": "Visit Tržič has warned that fallen trees make the route hard to get through, and advises against riding it for now. Check their page before you go.",
+          "body2": "K16 is one way. Arrange a lift back from Spodnje Jezersko, or ride home by road through Preddvor, Golnik and Križe, about 35 km more."
         }
       ]
     },
     "k21-dom-pod-storzicem": {
       "crumbType": "Alpine",
       "titleHtml": "dom pod storžičem",
-      "lede": "A focused hut day from Tržič toward Dom pod Storžičem, forest gradients, mountain air and a clear turnaround under Storžič’s pyramid.",
+      "lede": "Up the Lom valley to the hut under Storžič, then back down the same way.",
       "place": "tržič",
       "coords": "46.36° N, 14.31° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "18.1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Hard",
-      "intro": "K21 is built around one goal: reach the hut under Storžič, eat, then descend with fresh attention for Tržič’s streets. It is shorter than Košuta or Ljubelj in spirit, still honestly alpine.",
+      "intro": "K21 has one goal: Planinski dom pod Storžičem. From Tržič you climb to the village of Lom pod Storžičem, ride through the wide upper valley with Storžič ahead and finish on a forest road along the stream. After a break at the hut you roll back down the way you came.",
       "asideNote": "Alpine · Visit Tržič · K21",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1502,33 +1502,33 @@
       "unit": " · 280 m",
       "sections": [
         {
-          "title": "Forest approach",
-          "body": "Climb from town into trees that frame glimpses of the summit. The gradient is steady rather than theatrical, good rhythm riding.",
-          "body2": "Shared tracks mean courtesy. Announce passes and expect hikers near the hut."
+          "title": "To Lom pod Storžičem",
+          "body": "Leave Tržič towards Lom and turn right at Slap. The first steeper stretch takes you up to the village of Lom pod Storžičem.",
+          "body2": "Ride on past St Catherine’s church towards Grahovše. The upper valley is wider and flatter, with Bela peč, Javornik and Storžič in view."
         },
         {
-          "title": "Hut and descent",
-          "body": "Dom pod Storžičem is the pause that defines the day. Check opening times; a closed hut turns a celebration into a cold sandwich stop.",
-          "body2": "Descend the way you came. Brake early on loose corners and save a café in Tržič for the emotional finish."
+          "title": "The last 2.6 km to the hut",
+          "body": "Before Slaparska vas, a gravel pit shows moraine left behind by a glacier. In the village the route turns onto a forest road. Left at the junction is Turistična kmetija Rekar; for the hut, keep to the stream.",
+          "body2": "From there it is 2.6 km of climbing to the hut. After your break, ride back down the same way to Tržič."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Pin hut hours and a downhill coffee before you leave. Weather under Storžič can shift while you climb.",
-          "body2": "Open K21 in Zyflow for the approach line and to keep the hut location obvious when the forest closes in."
+          "title": "Make it shorter",
+          "body": "Start in Grahovše instead of Tržič and the ride is a lot easier: 5 km and 300 m of climbing less.",
+          "body2": "Check the hut’s opening times before you go, since that is where you will eat. Open K21 in Zyflow to keep the line and the hut on one map."
         }
       ]
     },
     "k35-prelaz-ljubelj": {
       "crumbType": "Alpine",
       "titleHtml": "prelaz ljubelj",
-      "lede": "Tržič’s signature pass: thirteen hairpins on Europe’s oldest road pass, mostly car-free, with a hut at 1,370 m and about 900 m of climbing.",
+      "lede": "Thirteen hairpins up the old Ljubelj road, closed to cars, to the hut on the pass.",
       "place": "tržič",
       "coords": "46.36° N, 14.31° E",
       "durationHtml": "3 <span>h</span>",
       "distanceHtml": "26 <span>km</span>",
       "elevationHtml": "900 <span>m</span>",
       "difficulty": "Intermediate",
-      "intro": "K35 is the ride people mean when they say “Ljubelj by bike.” From the bus station in Tržič you climb through Podljubelj, share a careful stretch of main road, then take the historic pass that is closed to cars most of the year. The last 300 vertical metres are steep; the hut and the view into Austria are the payoff.",
+      "intro": "K35 climbs to the Ljubelj pass on the old road, Europe’s oldest road pass. You start in the centre of Tržič, ride up through Podljubelj and along a short, busy stretch of main road, then turn onto the old road before the tunnel. The last 300 metres of height are very steep in places. At the top you rest at the hut, then ride back down the same way.",
       "asideNote": "Alpine · Visit Tržič · K35 · 3 h",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1545,33 +1545,33 @@
       "unit": " · 900 m",
       "sections": [
         {
-          "title": "Tržič to Podljubelj",
-          "body": "Start opposite the bus station and ride north through the old town toward Podljubelj. Village streets give way to the valley approach; parking and services are still close if you need a last stop.",
-          "body2": "Beyond the village, a gravel link runs beside the main road toward Ljubelj before you briefly join the tunnel approach. Traffic here is real, ride assertively and predictably."
+          "title": "Tržič to the tunnel",
+          "body": "Start opposite the bus station in Tržič and ride north through the old town towards Podljubelj. Past the village, carry on to Lajb and onto a gravel road that runs beside the main road towards Ljubelj.",
+          "body2": "Where it joins the main road, ride on to the car park before the tunnel. The main road is very busy, so take great care here."
         },
         {
-          "title": "The old pass",
-          "body": "Before the tunnel, peel right onto the historic road. Thirteen hairpins and raw gradient remain. This is the section shared with hikers and, one September Sunday, vintage race cars, the rest of the year it belongs to legs and lungs.",
-          "body2": "The pass hut is the turnaround. Eat, look into Austria, then descend the same way with cool brakes and eyes up for oncoming riders."
+          "title": "The old pass road",
+          "body": "Before the tunnel a gravel road turns right towards the pass. This is the old road with its thirteen hairpins, closed to cars, and you share it with hikers.",
+          "body2": "Rest and eat at the hut on the pass. Coming down, you ride partly on the main road and partly on side roads to Lajb, then on the local road back to Tržič."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Budget about three hours and 26 km out-and-back. Pin the hut opening and a recovery café in Tržič before you start the steep finale.",
-          "body2": "Open K35 in Zyflow for navigation on the mixed surfaces, and keep a weather eye on the saddle, it turns quickly at 1,370 m."
+          "title": "Before you go",
+          "body": "Check that the hut is open before you set off: it is your food stop at the top. Bring a layer for the descent.",
+          "body2": "Open K35 in Zyflow to follow the turns off the main road."
         }
       ]
     },
     "k42-roznovenska": {
       "crumbType": "Touring",
       "titleHtml": "rožnovenska pot",
-      "lede": "Tržič’s culture-forward loop through Brezje pri Tržiču, pilgrimage landmarks, valley towns and touring pace without a high pass.",
+      "lede": "Forest paths and quiet villages just south of Tržič, on part of the Rožnovenska pot.",
       "place": "tržič",
       "coords": "46.36° N, 14.31° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "20.1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Easy–intermediate",
-      "intro": "K42 is for mixed groups and heritage days: quieter roads, churches and villages, and enough distance to feel complete without Košuta’s commitment.",
+      "intro": "K42 is a loop of villages and forest just south of Tržič. You climb through the forest to Hušica, ride through Brezje pri Tržiču, Leše and Peračica, then follow the signs of the Rožnovenska pot, a pilgrim path, across the Strašnik stream. Kovor and Loka bring you back to town. On a few short stretches you will push the bike.",
       "asideNote": "Touring · Visit Tržič · K42",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1588,33 +1588,33 @@
       "unit": " · 369 m",
       "sections": [
         {
-          "title": "Valley heritage",
-          "body": "Link Tržič with Brezje pri Tržiču. Café density is kinder than on the alpine set; photo stops come naturally.",
-          "body2": "Gradients stay friendly. This is the day you bring someone who loves places more than watts."
+          "title": "Through the forest to Hušica",
+          "body": "Leave Tržič south-west towards Bistrica pri Tržiču and turn left towards Kovor. Before the bus stop in Loka, turn right off the main road onto a forest path and cross the stream.",
+          "body2": "The climb to Hušica is only 500 metres long, but in places the surface is rough enough that you walk beside the bike. Want to skip it? Stay on the road through Kovor and Hudo instead."
         },
         {
-          "title": "Pace and pauses",
-          "body": "Do not rush the squares and churches, they are the point. Ride assertively on busier connectors, then slow again in village cores.",
-          "body2": "A bakery stop on the return seals the tone of the route."
+          "title": "On the pilgrim path",
+          "body": "From Hušica the road takes you through Brezje pri Tržiču to Leše, where the asphalt turns into a good gravel road through Peračica. 900 metres past the village, turn sharp left onto the Rožnovenska pot. Straight on would take you to Brezje, where the pilgrim path starts and ends.",
+          "body2": "Cross the Strašnik on the Zupanova brv footbridge and follow the signs towards Hudo, then go over a meadow down to the road between Kovor and Brdo. Through Zvirče and Kovor you come back to Loka and into Tržič."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Save lunch pins along the corridor and treat K42 as a warm-up before harder Tržič days.",
-          "body2": "Open the route in Zyflow to keep cultural stops and navigation on one map."
+          "title": "Good to know",
+          "body": "Forest paths, gravel and asphalt take turns on this loop.",
+          "body2": "There are a lot of turns, especially in the forest, so open K42 in Zyflow before you start."
         }
       ]
     },
     "k43-dobrca": {
       "crumbType": "Alpine",
       "titleHtml": "dobrča",
-      "lede": "A serious alpine day from Tržič toward Dobrča, long climbs, ridge air and the feeling of riding the Karawanks rather than around them.",
+      "lede": "Along the Gorenjska balcony and up to the hut on Dobrča, with views in almost every direction.",
       "place": "tržič",
       "coords": "46.36° N, 14.31° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "26.9 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Hard",
-      "intro": "K43 sits with the harder Tržič alpine set: sustained climbing, thinner traffic higher up, and panoramas that justify an early start.",
+      "intro": "K43 takes you to one of the widest views around Tržič. You ride out through Bistrica pri Tržiču and climb to Brezje pri Tržiču, follow the road along the Gorenjska balcony, then turn onto the forest road up Dobrča. From the hut you come down past Lešanska planina and Bistriška planina, back to Brezje pri Tržiču and into town.",
       "asideNote": "Alpine · Visit Tržič · K43",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1631,33 +1631,33 @@
       "unit": " · 1070 m",
       "sections": [
         {
-          "title": "Toward the ridge",
-          "body": "Climb out of town into forest roads that refuse to flatten. Patience matters more than peak power.",
-          "body2": "Pack layers. Exposure increases as trees thin and the ridge wind finds you."
+          "title": "Along the Gorenjska balcony",
+          "body": "Head south out of Tržič onto a side road that runs below the main road to Ljubelj. Through a short tunnel and Bistrica pri Tržiču, turn right at the chapel, uphill towards Begunje, and climb to Brezje pri Tržiču.",
+          "body2": "Where the climb ends, the road runs along the Gorenjska balcony, named for its views, through Hudi graben. About 200 metres past a sharp right bend with a chapel, the forest road to Dobrča turns off back to the right."
         },
         {
-          "title": "Dobrča rewards",
-          "body": "Wide Karawanks views are the payment for the morning’s work. Turn around with time for a careful descent.",
-          "body2": "This is not a café-hopping loop, carry food and respect weather windows."
+          "title": "Up to the hut on Dobrča",
+          "body": "Now comes the real climb: about 800 metres of height over a good 8 km. The upper part is rougher, but you can ride all of it.",
+          "body2": "At the hut, look around before you sit down. To the east are Kriška gora, Storžič and the Kamnik and Savinja Alps, to the south-east the Ljubljana basin as far as Snežnik, and further round Jelovica, Pokljuka and the Julian Alps with Triglav. The hut is known for its kitchen."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Mark emergency descents and a recovery stop in Tržič. Check conditions before the final push.",
-          "body2": "Open K43 in Zyflow so the line and bail-outs stay visible when fog or fatigue set in."
+          "title": "The way down",
+          "body": "The descent starts towards Lešanska planina and soon becomes a rough logging track. At Bistriška planina you can take the harder K43a descent to Ravne, or stay on the forest road down to Brezje pri Tržiču and turn left for town.",
+          "body2": "The 26.9 km shown here is the main loop, without K43a. Open K43 in Zyflow to keep the line in view on the forest roads."
         }
       ]
     },
     "k51-udin-borst": {
       "crumbType": "Gravel",
       "titleHtml": "udin boršt",
-      "lede": "Foothill gravel around Udin boršt, forest tracks, gentle rollers and adventure without a high pass.",
+      "lede": "Around the foot of Udin boršt and across it, with Kriška gora and Storžič behind the trees.",
       "place": "tržič",
       "coords": "46.36° N, 14.31° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "25.3 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Intermediate",
-      "intro": "K51 is the confident gravel day of the Tržič shortlist: more dirt than asphalt, still close enough to town that a café finish is easy.",
+      "intro": "K51 circles the Udin boršt forest first and crosses it later. From Tržič you ride through the villages along its edge, Retnje, Duplje and Strahinj, with the forest on your left and the mountains behind it. Then gravel takes you across to Tenetiše, on past Letenice and Novake, and back over the forest to Sebenje and Križe.",
       "asideNote": "Gravel · Visit Tržič · K51",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1674,33 +1674,33 @@
       "unit": " · 286 m",
       "sections": [
         {
-          "title": "Forest edge riding",
-          "body": "Mix valley approaches with tracks through the boršt. Expect roots, soft patches after rain and the pleasure of canopy shade.",
-          "body2": "Keep tyre pressure honest. Slick clay turns playful into careful."
+          "title": "Along the edge of the forest",
+          "body": "Leave Tržič south and climb gently to Pristava, then take the side road between the houses. At the end of the village it turns to gravel across the fields towards the school and the sports park.",
+          "body2": "Through Retnje, Breg ob Bistrici and Zadraga, Udin boršt stays on your left, with Kriška gora, Tolsti vrh and Storžič rising behind it. In Zgornje Duplje, turn carefully off the main road towards Spodnje Duplje and Strahinj."
         },
         {
-          "title": "Turn back when you like",
-          "body": "The beauty of this loop family is flexibility, extend into the reserve or shorten toward asphalt whenever energy dips.",
-          "body2": "Shared paths mean modest speeds near walkers."
+          "title": "Across Udin boršt",
+          "body": "In Strahinj turn left. The asphalt ends at the edge of the village, and after a short climb and descent you cross the forest towards Tenetiše.",
+          "body2": "From Tenetiše the road leads through Letenice towards Novake, where one of the bells of the Pot treh zvonov stands. Turn right there towards the paragliding landing site, then left onto the forest road that takes you over Udin boršt to Sebenje. There is a fitness trail just before the village."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Pin a café return in Tržič and an exit to asphalt if the forest turns muddy.",
-          "body2": "Open K51 in Zyflow to see the gravel corridor beside the easier K52 bells loop."
+          "title": "Make it shorter",
+          "body": "For a shorter ride, start and finish in Križe, at the cemetery car park or by the school.",
+          "body2": "Watch for the priority road at the junctions in Pristava. Open K51 in Zyflow so you don’t miss the turns through the villages."
         }
       ]
     },
     "k52-pot-treh-zvonov": {
       "crumbType": "Touring",
       "titleHtml": "pot treh zvonov",
-      "lede": "The easy family loop of the Tržič set, gentle terrain, village bells and a rhythm that works for mixed abilities.",
+      "lede": "An easy loop from Križe on the path of three bells.",
       "place": "tržič",
       "coords": "46.36° N, 14.31° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "10 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Easy",
-      "intro": "K52 is the gateway ride: approachable distance and gradient, still unmistakably Gorenjska countryside around Tržič. Bring kids, recovery legs or anyone new to the local roads.",
+      "intro": "K52 is the shortest and easiest of the Tržič rides. From Križe you ride to Sebenje, climb briefly into the Udin boršt forest and follow the signs of the Pot treh zvonov, the path of three bells. On the way you pass all three bells, cross meadows with a view of Kriška gora and Storžič, and finish under the old linden tree in Žiganja vas.",
       "asideNote": "Touring · Visit Tržič · K52",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1717,33 +1717,33 @@
       "unit": " · 144 m",
       "sections": [
         {
-          "title": "Bells and villages",
-          "body": "Quiet roads and short connectors pass churches and hamlets. The “three bells” idea is the cultural thread, stop, listen, keep rolling.",
-          "body2": "Surfaces stay friendly. This is gravel-lite at most, not a mud-fest."
+          "title": "Into Udin boršt",
+          "body": "From Križe take the side road to Sebenje. In the village centre turn left past the Pr’ Obstarju farm towards the Sebenje ski jumping centre, then onto a forest road up to the fitness trail.",
+          "body2": "A short climb takes you up into Udin boršt. At the top, stay on the main forest road and follow the Pot treh zvonov signs."
         },
         {
-          "title": "A first local day",
-          "body": "Use K52 to learn the basin before you attempt Ljubelj. Landmarks stick; confidence builds.",
-          "body2": "Ice cream and water stops are part of the design, do not optimise them away."
+          "title": "Three bells and a linden tree",
+          "body": "Out of the forest you cross a small bridge over the Parovnica stream into the meadows below Senično. This is the best view of the day, up to Kriška gora, Tolsti vrh and Storžič.",
+          "body2": "Past the paragliding landing site you reach the second bell, on the road to Novake, and you can ring it. After a long but not steep climb comes the third, then Novine and the centre of Žiganja vas, with its century old linden and the little church of St Ulrich. From there it is a short ride through Sebenje back to Križe."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Save family-friendly pins before you roll out. Keep the map zoomed for short decisions.",
-          "body2": "Open K52 in Zyflow as the soft entry to the Tržič catalogue."
+          "title": "Good for families",
+          "body": "At 10 km with 144 m of climbing, this is the route for children, a slow day or a first ride around Tržič.",
+          "body2": "Open K52 in Zyflow to keep the bell route in view where the forest roads cross."
         }
       ]
     },
     "k53-kriva-jelka": {
       "crumbType": "Gravel",
       "titleHtml": "kriva jelka",
-      "lede": "Into the Udin boršt nature reserve toward the crooked fir, shaded tracks and a landmark finish in the forest.",
+      "lede": "Through the villages under Udin boršt to the famous Kriva jelka tree.",
       "place": "tržič",
       "coords": "46.36° N, 14.31° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "24 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Easy–intermediate",
-      "intro": "K53 targets one of the area’s best-known forest landmarks. Expect soft ground after rain and a calmer alternative to the high alpine days above Tržič.",
+      "intro": "K53 is a ride to one tree. From Tržič you follow the villages along the edge of Udin boršt to Strahinj, then turn into the forest and ride 3.4 km to Kriva jelka, the crooked fir. After the tree you go on to Žiganja vas and home through Sebenje, Križe and Pristava.",
       "asideNote": "Gravel · Visit Tržič · K53",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1760,33 +1760,33 @@
       "unit": " · 386 m",
       "sections": [
         {
-          "title": "Reserve tracks",
-          "body": "Enter Udin boršt and follow forest roads toward Kriva jelka. The canopy keeps the day cool; the landmark gives the ride a story.",
-          "body2": "Share space with walkers. Announce yourself and keep speeds modest near the tree."
+          "title": "From Tržič to Strahinj",
+          "body": "The start is the same as K51: south out of Tržič to Pristava, on gravel across the fields and through Retnje and Breg ob Bistrici, with Udin boršt on your left.",
+          "body2": "Through Zgornje and Spodnje Duplje you reach Strahinj, where the asphalt ends at the edge of the village. After a short climb and descent, turn left at the junction and ride 50 metres to a pond, a quiet place for a rest."
         },
         {
-          "title": "Nature-first riding",
-          "body": "This is not about elevation bragging rights. It is about quiet kilometres and a destination that locals name with a smile.",
-          "body2": "If trails are saturated, divert to firmer connectors, the reserve prefers restraint."
+          "title": "To Kriva jelka",
+          "body": "Back on the road, ride on 300 metres towards Tenetiše and turn left into the forest. The road climbs gently for a while and brings you to Kriva jelka after 3.4 km.",
+          "body2": "After the tree, ride on towards Duplje and turn right after 800 metres for Žiganja vas. Drop into the village and follow the village roads back through Sebenje, Križe and Pristava to Tržič."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Pin an asphalt exit and a town café. Pair with K51 or K52 for a gravel weekend without alpine weather risk.",
-          "body2": "Open K53 in Zyflow to keep the reserve line obvious among similar forest tracks."
+          "title": "Make it shorter",
+          "body": "For a shorter ride, start and finish in Križe, at the cemetery car park or by the school.",
+          "body2": "Want more forest? K51 and K55 cross the same woods. Open them side by side in Zyflow."
         }
       ]
     },
     "k55-gozd-udin-borst": {
       "crumbType": "Gravel",
       "titleHtml": "gozd to udin boršt",
-      "lede": "A varied foothill loop linking Gozd with Udin boršt, more climbing than the family routes, still short of alpine grades.",
+      "lede": "Up to Gozd under Kriška gora, then down through Udin boršt to Kriva jelka.",
       "place": "tržič",
       "coords": "46.36° N, 14.31° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "26.9 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Intermediate",
-      "intro": "K55 sits between easy bells and hard passes: useful when you want sweat without committing to Ljubelj or Košuta.",
+      "intro": "K55 joins two kinds of riding. First you climb from Križe on gravel to Poljana and on to the hamlet of Gozd under Kriška gora. Then the route drops through meadow and forest towards Golnik, runs through Zalog and Goriče to Tenetiše and crosses Udin boršt past Kriva jelka, before Žiganja vas and the village roads bring you home.",
       "asideNote": "Gravel · Visit Tržič · K55",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1803,33 +1803,33 @@
       "unit": " · 763 m",
       "sections": [
         {
-          "title": "Gozd to the boršt",
-          "body": "Link the Gozd side with Udin boršt tracks. Expect mixed surfaces and short punches rather than one long climb.",
-          "body2": "Navigation matters, similar junctions repeat. A saved line prevents accidental extras."
+          "title": "Climbing to Gozd",
+          "body": "Leave Tržič south through Pristava to Križe. In the village turn left, following the markings, onto a road that turns to gravel at the end of the village and climbs towards Poljana and Zgornje Vetrno.",
+          "body2": "There you join an asphalt road and follow it for a good 2 km to Gozd. The mountain shelter in Gozd is the place to eat before the descent."
         },
         {
-          "title": "Training without drama",
-          "body": "Use this as a midweek spin or a bridge day between culture and alpine plans. Elevation adds up without exposure.",
-          "body2": "After rain, choose the firmer options; clay sections get ugly fast."
+          "title": "Down to Udin boršt",
+          "body": "Ride on through the hamlet and turn right after 100 metres onto a field path across a meadow, then find the logging track that drops into the forest. Above Golnik turn sharp left to Svarje, then descend through Zalog to Goriče.",
+          "body2": "Follow the main road between Golnik and Kranj for 2.5 km, and past Tenetiše turn right towards Udin boršt. After 1.4 km of gravel turn right again for 3.4 km to Kriva jelka. From the tree you ride on to Žiganja vas and back through Sebenje, Križe and Pristava."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Pin a bakery return to Tržič and keep K55 beside K51/K52 on your map for mix-and-match weekends.",
-          "body2": "Open the route in Zyflow so the foothill corridor stays clear."
+          "title": "Good to know",
+          "body": "The descent from Gozd follows a logging track that a hiking path joins lower down, so ride slowly and give way to walkers.",
+          "body2": "For a shorter ride, start and finish in Križe. Open K55 in Zyflow so you don’t miss the turns on the way down from Gozd."
         }
       ]
     },
     "kamnicanka": {
       "crumbType": "Touring",
       "titleHtml": "kamničanka",
-      "lede": "The gentlest petal of the Kranjska roža: seventy kilometres of valley touring past castles, churches and Arboretum Volčji Potok, with barely 250 m of climbing.",
+      "lede": "Castles, churches and the arboretum at Volčji Potok, on an almost flat loop to Kamnik.",
       "place": "kranj",
       "coords": "46.24° N, 14.35° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "70 <span>km</span>",
       "elevationHtml": "254 <span>m</span>",
       "difficulty": "Easy",
-      "intro": "Kamničanka is the route you give someone on their first day in Gorenjska. It leaves Kranj on quiet roads, crosses Slovenia’s only motorway bike bridge near Vokle, and threads heritage stops all the way to Kamnik before a soft return through forest gravel and the Sava plain. Distance without drama, and still a full day that feels like a real tour.",
+      "intro": "Kamničanka is the easy day of the Kranjska roža. You cross Slovenia’s only cycle bridge over a motorway, near Voglje, ride through the fields to Kamnik’s old town, stop at Arboretum Volčji Potok and come home on forest gravel and quiet roads. It is 70 km, but with only 254 m of climbing.",
       "asideNote": "Touring · Kranjska roža · Visit Kranj",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1846,33 +1846,33 @@
       "unit": " · 254 m",
       "sections": [
         {
-          "title": "From Kranj across the plain",
-          "body": "Roll out through Šenčur toward Adergas, where the Church of the Annunciation sits in open fields. The Češnjevek ponds and Strmol Castle follow soon after, then Grad near Cerklje, a string of stops that never forces a hard climb.",
-          "body2": "Komenda’s oak woodland brings you to the edge of Kamnik. The old town is the natural lunch stop: short alleys, cafés, and enough shade to reset before the arboretum leg."
+          "title": "Across the plain to Kamnik",
+          "body": "Ride through Šenčur to Adergas and its Church of the Annunciation, then past the Češnjevek ponds, Strmol Castle and the village of Grad near Cerklje. None of these stops asks for a hard climb.",
+          "body2": "Komenda brings you to the edge of Kamnik. The old town is the natural place for lunch before the second half."
         },
         {
           "title": "Arboretum, gravel and home",
-          "body": "From Šmarca the path reaches Arboretum Volčji Potok. Give it time, the park is one of the best mid-ride pauses in the flower network. Then Radomlje and Mengeš lead toward Vodice.",
-          "body2": "The stretch from Vodice toward Voglje turns to good gravel under forest canopy. Back into Kranj the road flattens again: tidy asphalt, easy spinning, and a finish that still has battery to spare on an e-bike."
+          "body": "Through Šmarca you reach Arboretum Volčji Potok, which is worth a proper stop. Radomlje and Mengeš then lead you on to Vodice.",
+          "body2": "From Vodice to Voglje the surface is good gravel through quiet forest. The last part back into Kranj is flat, on well kept road."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Mark a charger and a long lunch in Kamnik before you leave. If you want coffee with a view of bikes parked properly, filter for bike-friendly places along the loop.",
-          "body2": "At 70 km and only 254 m of climbing this is the safest warm-up before Blejčanka or the Tržič alpine days. Save the GPX, then open the same line in Zyflow when you are ready to navigate."
+          "title": "Before you go",
+          "body": "With so little climbing, this is a good first day in Gorenjska and a good warm up before Blejčanka.",
+          "body2": "Open the route in Zyflow to find a café in Kamnik or a charger on the way."
         }
       ]
     },
     "ljubljancanka": {
       "crumbType": "Touring",
       "titleHtml": "ljubljančanka",
-      "lede": "South from Kranj to the capital: countryside connectors, Smlednik Castle, then Tivoli and Ljubljana Castle as the urban climax of the day.",
+      "lede": "Along the Sava and over Topol nad Katarino to Ljubljana, home past Smlednik Castle.",
       "place": "kranj",
       "coords": "46.24° N, 14.35° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "70 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Easy–intermediate",
-      "intro": "Ljubljančanka is the city petal of the flower network, enough rural kilometres to feel like a tour, then a clear arrival in Ljubljana. At about 70 km it suits riders who want heritage and café density without alpine grades.",
+      "intro": "Ljubljančanka takes you from Kranj to the capital. You cross Delavski most, follow the right bank of the Sava to Zbilje and climb to Topol nad Katarino for a view before you descend towards Ljubljana. After time in the city, with Ljubljana Castle and Tivoli Park, you ride back to Kranj past Smlednik Castle.",
       "asideNote": "Touring · Kranjska roža · Visit Kranj",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1889,33 +1889,33 @@
       "unit": " · 460 m",
       "sections": [
         {
-          "title": "Countryside approach",
-          "body": "Leave Kranj on valley roads that gradually trade Gorenjska fields for the Ljubljana basin. Smlednik Castle is the landmark on the approach, a good photo and stretch stop.",
-          "body2": "Keep an eye on busier connectors as you near the city. The ride is not technical; the challenge is attention in mixed traffic."
+          "title": "Along the Sava to Topol",
+          "body": "From the centre of Kranj cross Delavski most and ride along the right bank of the Sava all the way to Zbilje. Turn there towards Goričane and on past the village of Sora.",
+          "body2": "The climb to Topol nad Katarino is not long, winds through cool shade and ends with a fine view. The descent into the Gradaščica valley is demanding, so take it carefully."
         },
         {
-          "title": "Into Ljubljana",
-          "body": "Tivoli offers a green entry, then the climb or walk up to Ljubljana Castle for the classic finish frame. Old-town streets below are dense with bike-friendly cafés if you filter for them.",
-          "body2": "Return north the way you came, or rail-assist one direction if you prefer a one-way day. Either way, save battery for the urban segment."
+          "title": "Ljubljana and back",
+          "body": "In Ljubljana, Tivoli Park and Ljubljana Castle are the two stops not to miss. This is Plečnik’s Ljubljana, so leave time to walk around.",
+          "body2": "The way home runs north past Smlednik Castle to Kranj."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Pin a lunch spot near the castle hill and a charger before the return. City traffic rewards a calm pace and clear routing.",
-          "body2": "Open Ljubljančanka in Zyflow to keep navigation and place layers together, especially useful when streets get busy around the centre."
+          "title": "Plan your stops",
+          "body": "City streets are busier than the rest of the route, so take the centre slowly.",
+          "body2": "Open Ljubljančanka in Zyflow to find a place to eat in Ljubljana and a charger for the ride home."
         }
       ]
     },
     "locanka": {
       "crumbType": "Touring",
       "titleHtml": "ločanka",
-      "lede": "Kranj to Škofja Loka: stone bridges, castle hill and Crngrob on one of the flower’s prettiest heritage days.",
+      "lede": "Over Sedlo and Stari vrh to medieval Škofja Loka, and back to Kranj.",
       "place": "kranj",
       "coords": "46.24° N, 14.35° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "64 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Easy–intermediate",
-      "intro": "Ločanka is the heritage favourite of the Kranjska roža, slightly shorter than Blejčanka, denser in old-town atmosphere. You ride into a medieval basin that still feels painted, with Capuchin bridges and a castle above the confluence.",
+      "intro": "Ločanka is shorter than Blejčanka, but it climbs more for every kilometre. You leave Kranj over the Kokra canyon and Delavski most, climb to Sedlo under Jošt, drop into the Selca valley and take on the long climb to Stari vrh. Then comes Škofja Loka, with its old town and Loka Castle above it. Crngrob and Visoko Manor are on the route too.",
       "asideNote": "Touring · Kranjska roža · Visit Kranj",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1932,33 +1932,33 @@
       "unit": " · 930 m",
       "sections": [
         {
-          "title": "Toward the Loka basin",
-          "body": "Leave Kranj on rolling connectors that tip you into the Škofja Loka landscape. The castle hill appears before the streets do, a useful landmark for pacing the day.",
-          "body2": "Traffic is manageable if you keep to the signed cycling links. Save energy for wandering once you reach the centre."
+          "title": "Over Sedlo to the Selca valley",
+          "body": "Cross the bridge over the Kokra canyon, turn right over Delavski most into Stražišče and climb to Sedlo, under Jošt above Kranj.",
+          "body2": "A descent takes you into the Selca valley. Turn there towards Bukovica for the climb to Stari vrh, a popular ski area. It is a long climb, and the views make it worth it."
         },
         {
-          "title": "Old town and Crngrob",
-          "body": "Škofja Loka’s twin bridges and lanes are the main event. Walk sections if crowds are thick; the point is the place, not average speed.",
-          "body2": "A short detour to Crngrob adds the frescoed church many riders miss. Then turn for Kranj with a café stop still in the bag."
+          "title": "Škofja Loka and Crngrob",
+          "body": "Škofja Loka is one of the best preserved medieval towns in Slovenia, with Loka Castle above the old centre. It is the place for a long lunch.",
+          "body2": "Crngrob and Visoko Manor are the other two stops on the route before quieter roads take you back to Kranj."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Pin a long lunch in the old town and a quieter return road. At around 64 km this fits neatly between a recovery spin and a full mountain day.",
-          "body2": "Open Ločanka in Zyflow to navigate the approach and keep bike-friendly cafés visible when you arrive."
+          "title": "Before you go",
+          "body": "With 930 m of climbing in 64 km, give it the whole day.",
+          "body2": "Open Ločanka in Zyflow to find a café in Škofja Loka’s old town and the quieter roads home."
         }
       ]
     },
     "mali-vrh": {
       "crumbType": "Touring",
       "titleHtml": "mali vrh",
-      "lede": "A calm Jezersko half-day on forest road to the Mali vrh lookout, Virnikov Grintovec, Košuta and Storžič in one panoramic out-and-back.",
+      "lede": "An easy forest road to the lookout under Mali vrh, with Storžič and Košuta in view.",
       "place": "jezersko",
       "coords": "46.40° N, 14.50° E",
       "durationHtml": "3 <span>h</span>",
       "distanceHtml": "17.3 <span>km</span>",
       "elevationHtml": "596 <span>m</span>",
       "difficulty": "Easy–intermediate",
-      "intro": "Mali vrh is the gentle panorama of the Jezersko set. From the TIC in Zgornje Jezersko you cross a wooden bridge toward Makekova Kočna, climb kindly on forest road, pause at the built lookout, then continue to a bench at the end of the road above the Kokra.",
+      "intro": "This is the gentle ride of the Jezersko set. From the TIC in Zgornje Jezersko you head towards Makekova Kočna, climb an easy forest road to the lookout under Mali vrh and carry on to a bench at the end of the road above the Kokra. Then you ride back the way you came. Allow a little over three hours.",
       "asideNote": "Alpine · Jezersko cycling path · ~3 h",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -1975,33 +1975,33 @@
       "unit": " · 596 m",
       "sections": [
         {
-          "title": "Toward Makekova Kočna",
-          "body": "Orient at the panoramic board near the TIC, then take the asphalt toward Makekova Kočna until the fork for the farm. Stay straight onto the forest road that rises without drama.",
-          "body2": "After roughly four kilometres the arranged lookout under Mali vrh appears on a sharp left bend, the first big view toward Virnikov Grintovec, Komatevra, Stegovnik, Storžič and the Košuta ridge."
+          "title": "To the lookout under Mali vrh",
+          "body": "Get your bearings at the panorama board by the TIC, then take the asphalt towards Makekova Kočna until the fork for the farm. Keep straight on onto the forest road, which climbs gently.",
+          "body2": "After about four kilometres, on a sharp left bend, you reach the lookout under Mali vrh. The view takes in Virnikov Grintovec, Komatevra, Stegovnik, Storžič and the Košuta ridge."
         },
         {
-          "title": "End bench and return",
-          "body": "Continue on the same easy forest grade to the end of the road. The bench overlooks the Kokra and Jezerska Kočna, a quiet turnaround.",
-          "body2": "Retrace the same line. Share space with hikers and keep speeds down on the shaded descent."
+          "title": "End of the road and back",
+          "body": "The same easy grade takes you to the end of the road, where a bench looks out over the Kokra and Jezerska Kočna.",
+          "body2": "Ride back the same way. You share the road with hikers, so keep your speed down on the shaded descent."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "About 17.3 km and 596 m with roughly three hours on the clock. Pin the TIC and a valley café for afterwards.",
-          "body2": "Open Mali vrh in Zyflow when you want this short alpine spin beside Ravenska Kočna or Jezerski vrh for a multi-day Jezersko stay."
+          "title": "Good to know",
+          "body": "It fits into half a day, with time for a café in the valley afterwards.",
+          "body2": "Staying longer in Jezersko? Ravenska Kočna and Jezerski vrh start from the same valley. Open them in Zyflow."
         }
       ]
     },
     "ravenska-kocna": {
       "crumbType": "Alpine",
       "titleHtml": "ravenska kočna",
-      "lede": "Past Planšarsko jezero into Ravenska Kočna and up to Štularjeva planina, cirque walls, a cargo cableway and one of Jezersko’s most photogenic half-days.",
+      "lede": "Past Planšarsko jezero into Ravenska Kočna and up to the pasture at Štularjeva planina.",
       "place": "jezersko",
       "coords": "46.40° N, 14.50° E",
       "durationHtml": "2.25 <span>h</span>",
       "distanceHtml": "16.6 <span>km</span>",
       "elevationHtml": "408 <span>m</span>",
       "difficulty": "Intermediate",
-      "intro": "Ravenska Kočna is the postcard alpine loop of the valley: lake at the mouth, glacial walls ahead, and a final climb to Štularjeva planina facing Skuta. About 16.6 km and 408 m keep it ambitious but approachable.",
+      "intro": "This ride goes deep into the valley. From the TIC you pass Planšarsko jezero, ride into Ravenska Kočna with the mountain walls ahead, and finish with a climb to Štularjeva planina, facing Skuta. You come back the same way, in about two and a quarter hours.",
       "asideNote": "Alpine · Jezersko cycling path · ~2.25 h",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -2018,33 +2018,33 @@
       "unit": " · 408 m",
       "sections": [
         {
-          "title": "Lake into the valley",
-          "body": "From the TIC ride to Planšarsko jezero and skirt it on the right. At the Pod Turni hunting lodge the barrier allows cyclists through into Ravenska Kočna.",
-          "body2": "Asphalt becomes gravel past Ancel farm. Follow past the thematic path rest area and the car park to the lower station of the cargo cableway for Češka koča."
+          "title": "Into Ravenska Kočna",
+          "body": "From the TIC ride to Planšarsko jezero and keep it on your right. At the Pod Turni hunting lodge, the barrier lets cyclists through into Ravenska Kočna.",
+          "body2": "Past the Ancel farm the asphalt turns to gravel. Ride on past the rest area of the theme trail and the car park to the lower station of the cableway that supplies Češka koča."
         },
         {
-          "title": "Štularjeva planina",
-          "body": "Turn right for the last two kilometres of climbing. On the pasture, take time for the cirque toward Skuta and the surrounding peaks to Goli vrh.",
-          "body2": "Descend the same way with hikers in mind. Pause again at the lake, it earns a slow finish in every season."
+          "title": "Up to Štularjeva planina",
+          "body": "Turn right here for the last two kilometres of climbing. On the pasture, take your time with the view of Skuta and the peaks around it as far as Goli vrh.",
+          "body2": "Ride back down the same way. Hikers use this valley too, so slow down when you meet them, and stop at the lake again on your way home."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Roughly 2 hours 15 minutes if you ride steadily. Pin the lake café options and respect shared trail etiquette.",
-          "body2": "Open Ravenska Kočna in Zyflow beside Mali vrh for a two-loop Jezersko day with a swim or coffee between."
+          "title": "Good to know",
+          "body": "At a steady pace it leaves time for a second short ride on the same day.",
+          "body2": "Mali vrh starts from the same TIC. Open both in Zyflow to plan a day in Jezersko."
         }
       ]
     },
     "spodnji-virnik": {
       "crumbType": "Touring",
       "titleHtml": "spodnji virnik",
-      "lede": "The shortest Jezersko ride: the tufa quarry, an active rock-forming spring and Spodnji Virnik farm with dairy worth packing out.",
+      "lede": "A short loop to a spring that is still making rock, and an organic farm.",
       "place": "jezersko",
       "coords": "46.40° N, 14.50° E",
       "durationHtml": "1.5 <span>h</span>",
       "distanceHtml": "9.4 <span>km</span>",
       "elevationHtml": "304 <span>m</span>",
       "difficulty": "Easy",
-      "intro": "Spodnji Virnik is the curiosity loop, geology you can watch happening, one steep pitch you may walk, and an organic farm finish with Grintovci views. About 9.4 km and 304 m in roughly ninety minutes.",
+      "intro": "The shortest Jezersko ride is also the most curious. From Zgornje Jezersko you drop to Spodnji Kraj, follow the upper Kokra to the old tufa quarry, where a spring is still laying down new rock, and climb to the Spodnji Virnik organic farm. One steep pitch can be walked. The whole loop takes about an hour and a half.",
       "asideNote": "Touring · Jezersko cycling path · ~1.5 h",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -2061,33 +2061,33 @@
       "unit": " · 304 m",
       "sections": [
         {
-          "title": "Into the Kokra side valley",
-          "body": "Drop from Zgornje Jezersko to Spodnji Kraj and turn toward the upper Kokra. Virnikov Grintovec appears on the right as you roll the valley floor.",
-          "body2": "Past the first rise you reach tufa stacks and the active spring where calcium carbonate is still depositing rock. It is the educational heart of the ride."
+          "title": "To the tufa quarry",
+          "body": "From Zgornje Jezersko ride down to Spodnji Kraj and turn towards the upper Kokra. Virnikov Grintovec comes into view on your right as you ride along the valley floor.",
+          "body2": "Past the first rise you reach the tufa and the spring, where calcium carbonate is still turning into rock. This is what you came for."
         },
         {
-          "title": "Farm and spring walk",
-          "body": "After the stream crossing a short steep climb leads toward Spodnji Virnik. Leave the bike and walk minutes to the spring; then taste cheeses, yogurt and skuta at the farm if they are offering.",
-          "body2": "Descend the gravel to the main road and spin home. One punchy pitch is walkable, still an easy win among short rides."
+          "title": "Spodnji Virnik farm",
+          "body": "After the stream crossing, a short steep climb leads up to Spodnji Virnik. Leave the bike for a few minutes’ walk to the spring, then see if the farm has cheese, yoghurt or skuta on offer.",
+          "body2": "From the farm a gravel road takes you down to the main road and an easy ride back to the start."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Bring a backpack for dairy. Pin the farm and the TIC so the short loop never feels lost.",
-          "body2": "Open Spodnji Virnik in Zyflow as the rest-day or evening spin beside the bigger Jezersko panoramas."
+          "title": "Good to know",
+          "body": "Bring a small backpack if you want to take something home from the farm.",
+          "body2": "On a longer stay, this is the short ride for an evening or a rest day. Open the bigger Jezersko rides beside it in Zyflow."
         }
       ]
     },
     "trzicanka": {
       "crumbType": "Touring",
       "titleHtml": "tržičanka",
-      "lede": "Kranj’s northern petal into Tržič, old-town streets, Kamen Castle ruins and the gateway to Ljubelj, Košuta and Udin boršt.",
+      "lede": "From Kranj to the old craft town of Tržič, and home along the Gorenjska balcony.",
       "place": "kranj",
       "coords": "46.24° N, 14.35° E",
       "durationHtml": "1 <span>day</span>",
       "distanceHtml": "68 <span>km</span>",
       "elevationHtml": "850 <span>m</span>",
       "difficulty": "Intermediate",
-      "intro": "Tržičanka connects the Kranj flower to the Tržič alpine catalogue. Ride it as a destination day into a historic basin under the Karawanks, or as the approach before a harder pass the next morning.",
+      "intro": "Tržičanka heads north from Kranj to the foot of the Karavanke. You leave Glavni trg past Prešeren’s grove, drop into the Kokra canyon and ride past Brdo park and under Storžič to Tržič. From there the route runs along the Gorenjska balcony, past Kamen Castle, Begunje and Brezje, before it loops back to Kranj.",
       "asideNote": "Touring · Kranjska roža · Visit Kranj",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
@@ -2104,19 +2104,19 @@
       "unit": " · 850 m",
       "sections": [
         {
-          "title": "North into the basin",
-          "body": "Valley riding from Kranj builds toward Tržič’s gateway feel. The landscape tightens; the town’s historic core and factory heritage sit under steep forest walls.",
-          "body2": "Kamen Castle’s ruins are the classic spur stop, a short climb for a wide view back over the valley."
+          "title": "From Kranj to Tržič",
+          "body": "From Glavni trg ride over Maistrov trg past Prešeren’s grove and down into the Kokra canyon, which winds through old Kranj.",
+          "body2": "Past Brdo park the route follows the foot of Storžič to Tržič, a town that has lived from its crafts since Roman times. It is the natural place for a break."
         },
         {
-          "title": "Tržič as a hub",
-          "body": "Once in town you stand at the start of K35 Ljubelj, the Košuta pastures and the softer Udin boršt gravel days. Use Tržičanka to arrive fresh enough to explore the centre.",
-          "body2": "Cafés and supplies are denser here than on the high routes. Stock up before you commit to anything steeper."
+          "title": "Along the Gorenjska balcony",
+          "body": "After Tržič you ride along the Gorenjska balcony, a stretch named for its views.",
+          "body2": "Kamen Castle, Begunje na Gorenjskem and Brezje are the stops on the way before the loop brings you back to Kranj."
         },
         {
-          "title": "How to ride it with Zyflow",
-          "body": "Save Tržičanka as a transfer day, then chain K35 or K52 from the same map. Pin a charger in town if you are on an e-bike.",
-          "body2": "Open the route in Zyflow for the approach navigation, then browse nearby alpine lines without leaving the app."
+          "title": "Before you go",
+          "body": "Tržič has its own signed K routes, from the easy Pot treh zvonov to the climb up Ljubelj. If you stay the night, one of them makes a good second day.",
+          "body2": "Open the route in Zyflow to find a café in Tržič, and a charger if you ride an e-bike."
         }
       ]
     }

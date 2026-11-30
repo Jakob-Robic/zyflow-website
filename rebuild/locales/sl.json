@@ -1263,14 +1263,14 @@
     "blejcanka": {
       "crumbType": "Turistična",
       "titleHtml": "blejčanka",
-      "lede": "Zahodni cvet Kranjske rože do Blejskega jezera: skoraj 80 km, blizu 1.000 m vzpona in klasika Gorenjske, Kropa, jezero in trg Radovljice.",
+      "lede": "Čez Jamnik v Kropo in do Blejskega jezera, domov pa skozi staro Radovljico.",
       "place": "kranj",
       "coords": "46,24° S, 14,35° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "79 <span>km</span>",
       "elevationHtml": "944 <span>m</span>",
       "difficulty": "Srednje",
-      "intro": "Blejčanka je lepota dneva Kranjske rože. Zapustite savsko ravnino, se vzpnete proti Jamniku, dokler se ne odprejo Karavanke, nato v kovaške ulice Krope in do blejskega gradu ter obale, pred povratkom še skozi Radovljico. Dovolj dolgo, da šteje, in dovolj razgledno, da se izplača vsak meter.",
+      "intro": "Blejčanka se začne z vzponom. Iz središča Kranja kreneš proti Jamniku in po nekaj kilometrih se ti odpre pogled na Karavanke in Kamniške Alpe. Nato se spustiš v Kropo, nadaljuješ do jezera na Bledu in se vrneš skozi Radovljico. Med kranjskimi turami Kranjske rože je najdaljša.",
       "asideNote": "Turistična · Kranjska roža · Visit Kranj",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1287,33 +1287,33 @@
       "unit": " · 944 m",
       "sections": [
         {
-          "title": "Vzpon proti Karavankam",
-          "body": "Iz središča Kranja se cesta nagne proti Jamniku. Po nekaj kilometrih poštenega vzpona se odprejo grebenski razgledi, znak, da ste zapustili ravninske cvetove.",
-          "body2": "Sledi Kropa: ozke ulice, kovaška dediščina in ena najbolj atmosferičnih vasi v vsej roži. Ustavitve si zasluži, preden se krajina povsem odpre proti jezeru."
+          "title": "Čez Jamnik v Kropo",
+          "body": "Iz Kranja gre cesta kmalu navkreber proti Jamniku. Vzpon pride zgodaj, z njim pa tudi nagrada: z vrha gledaš proti Karavankam in Kamniškim Alpam.",
+          "body2": "Spust te pripelje v Kropo, ki je že od 14. stoletja središče umetelnega kovaštva. Tu je dober kraj za prvi postanek pred jezerom."
         },
         {
           "title": "Bled, nato Radovljica",
-          "body": "Bled je čustveni vrhunec dneva, otok, grad in obala, ki jo prepozna vsak. Vozite previdno zaradi prometa; nagrada je razglednica, zaradi katere ste prišli.",
-          "body2": "Baročni trg Radovljice je kulturni iztek pred povratkom proti Kranju. Vzponi so večinoma za vami, noge pa začutijo vseh 944 m."
+          "body": "Na Bledu pot pride do jezera, nad katerim na pečini stoji grad. To je pravi kraj za daljši postanek.",
+          "body2": "Z Bleda nadaljuješ do Radovljice in njenega starega mestnega jedra, zadnjega postanka pred vožnjo nazaj v Kranj. Vzpon na Jamnik je takrat že daleč za tabo."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "To je sladka točka za e-kolo: skoraj 80 km in skoraj tisoč višincev. Pred odhodom označite polnilnice pri Bledu in kosilo v Kropi ali Radovljici.",
-          "body2": "Preverite veter na izpostavljenih odsekih in si za zaključek shranite zgodnjo kavarno v Kranju. Pot odprite v Zyflow, ko želite navigacijo in kolesarju prijazna mesta na istem zemljevidu."
+          "title": "Preden se odpraviš",
+          "body": "To je celodnevna tura, zato načrtuj hrano: Kropa, Bled in Radovljica so trije naravni postanki. Z e-kolesom za 79 km in 944 m vzpona potrebuješ polno baterijo ali postanek za polnjenje.",
+          "body2": "Pot pred odhodom odpri v Zyflow in poglej, kje so ob njej lokali, pitna voda in polnilnice."
         }
       ]
     },
     "jezerjanka": {
       "crumbType": "Turistična",
       "titleHtml": "jezerjanka",
-      "lede": "Iz Kranja ob Kokri v prvo slovensko gorniško vas, ledeniške doline, planine in mirnejši ritem kot ob jezerih.",
+      "lede": "Ob Kokri do Jezerskega in Planšarskega jezera, nato po dolini nazaj v Kranj.",
       "place": "kranj",
       "coords": "46,24° S, 14,35° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "76 <span>km</span>",
       "elevationHtml": "603 <span>m</span>",
       "difficulty": "Srednje",
-      "intro": "Jezerjanka je alpski cvet Kranjske rože. Namesto razglednic dobite delujoče planine, ostre stene in zeleno skledo Jezerskega pod Kamniško-Savinjskimi Alpami. Pri 76 km in okoli 600 m vzpona je zavezujoča, a ne dirkaška.",
+      "intro": "Jezerjanka pusti mesta za sabo. Začneš na Maistrovem trgu v Kranju, mimo parka Brdo se spustiš na začetek kanjona Kokre in ob reki pripelješ do Preddvora. Od tam se dolina zoži in cesta se vije navzgor do Jezerskega. Domov se vrneš z gorami za hrbtom.",
       "asideNote": "Turistična · Kranjska roža · Visit Kranj",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1330,33 +1330,33 @@
       "unit": " · 603 m",
       "sections": [
         {
-          "title": "Ob Kokri navzgor",
-          "body": "Iz Kranja se ustalite na dolinski cesti skozi Preddvor. Kokra se postopoma zoži, prometa je manj, vrhovi se zložijo pred vami.",
-          "body2": "Tu dan spremeni značaj, iz mestne ture v gorsko dolinsko vožnjo. Imate pri roki prigrizke; storitev je višje vse manj."
+          "title": "Ob Kokri do Preddvora",
+          "body": "Prvi del je blag. Ob Kokri na začetku kanjona teče učna pot, Preddvor pa je dober kraj za postanek.",
+          "body2": "Za jezerom Črnava cesta zavije v ozko dolino proti Jezerskemu in tu se začne vzpon."
         },
         {
-          "title": "V Jezersko",
-          "body": "Jezersko se odpre kot ledeniški amfiteater: trate, kmetije in grebeni, zaradi katerih je vas dobila status gorniške. Peljite dno doline, nato po želji dodajte kratko lokalno zanko.",
-          "body2": "Povratek gre po istem koridorju proti jugu. Spuščajte se s prostorom za pohodnike in kmečki promet ter si shranite kavarno v Preddvoru, če ste višje izpustili kosilo."
+          "title": "Jezersko in Planšarsko jezero",
+          "body": "Na vrhu se Jezersko odpre: travniki, kmetije in okrog njih stene Kamniško-Savinjskih Alp. Bilo je prva slovenska gorniška vas, Planšarsko jezero v dolini pa je pravi kraj za postanek.",
+          "body2": "Od tu se po dolini Kokre vrneš navzdol. Do Preddvora gre večinoma navzdol, zato si daljši počitek privošči na vrhu."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Vodo in hrano označite pred odhodom iz Kranja, srednji del je reven. Polnilnica pri ustju doline je zavarovanje na e-kolesu.",
-          "body2": "Jezerjanko lahko povežete s krajšim jezerskim poldnevom (Mali vrh ali Ravenska Kočna), če ostanete čez noč. Glavno linijo odprite v Zyflow za navigacijo in filtre mest."
+          "title": "Načrtuj postanke",
+          "body": "Za vzpon po dolini vzemi s sabo hrano in vodo, kosilo pa načrtuj na Jezerskem ali v Preddvoru.",
+          "body2": "Ostaneš čez noč? Jezersko ima svoje kratke ture, na primer do Malega vrha in v Ravensko Kočno. V Zyflow jih odpreš skupaj z lokali na isti karti."
         }
       ]
     },
     "jezerski-vrh": {
       "crumbType": "Alpska",
       "titleHtml": "jezerski vrh",
-      "lede": "Vzpon na nekdanji mejni prehod in naprej do Ankove planine, panorama Ravenske Kočne in Kamniških Alp.",
+      "lede": "Od Jezerske slatine do nekdanjega mejnega prehoda in naprej na Ankovo planino.",
       "place": "jezersko",
       "coords": "46,40° S, 14,50° V",
       "durationHtml": "2,5 <span>h</span>",
       "distanceHtml": "18.2 <span>km</span>",
       "elevationHtml": "457 <span>m</span>",
       "difficulty": "Srednje",
-      "intro": "Jezerski vrh je klasična jezerska razgledna tura: slatina na začetku, sedlo na meji na sredini, planina na koncu. Okoli 18,2 km in 457 m v približno dveh urah in pol.",
+      "intro": "Ta tura se z Jezerskega povzpne na sedlo Jezerski vrh, kjer je bil nekoč mejni prehod, in naprej do Ankove planine. Od tam vidiš Ravensko Kočno in Kamniško-Savinjske Alpe. Na poti domov so cerkev sv. Andreja, Šenkova domačija in Planšarsko jezero. Računaj na približno dve uri in pol.",
       "asideNote": "Alpska · Jezerska kolesarska pot",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1373,33 +1373,33 @@
       "unit": " · 457 m",
       "sections": [
         {
-          "title": "Od slatine do sedla",
-          "body": "Zgodnjo cesto delite s cestnimi kolesarji proti meji. Natočite malo Jezerske slatine na urejeni točki, požirek zadošča; več shranite za povratek.",
-          "body2": "Vzpon do nekdanjega mejnega prehoda. Med slovenskim in avstrijskim objektom levo za strmejši zaključek."
+          "title": "Na Jezerski vrh",
+          "body": "Začneš na Zgornjem Jezerskem in kmalu pelješ mimo Jezerske slatine. Cesto do meje si deliš s cestnimi kolesarji.",
+          "body2": "Na nekdanjem mejnem prehodu zavij levo med slovensko in avstrijsko stavbo, kjer te čaka kratek, bolj strm vzpon."
         },
         {
-          "title": "Ankova planina",
-          "body": "Razgledi se odprejo hitro: Ravenska Kočna, stena Kamniško-Savinjskih Alp, nato vsa jezerska dolina z Velikim vrhom, Kozjim vrhom in Storžičem. Nadaljujte po položnejši cesti do Ankove planine in nekdanje vojaške karavle.",
-          "body2": "Nazaj po isti poti. Ob spustu po želji še cerkev sv. Andreja in Šenkova domačija."
+          "title": "Ankova planina in pot domov",
+          "body": "Ko se vzpon unese, se odprejo razgledi: Ravenska Kočna, stena Kamniško-Savinjskih Alp in vsa jezerska dolina z Velikim vrhom, Kozjim vrhom in Storžičem. Po lažji cesti nadaljuješ do Ankove planine in stare vojaške postojanke.",
+          "body2": "Navzdol pelješ mimo cerkve sv. Andreja, Šenkove domačije in Planšarskega jezera, nato pa krog skleneš na Zgornjem Jezerskem."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Na sedlu se vreme hitro obrne, pred zadnjim vzponom preverite zavetje. Označite slatino in kosilo v dolini.",
-          "body2": "Jezerski vrh odprite v Zyflow kot večji razgledni brat Malega vrha za vikend na Jezerskem."
+          "title": "Dobro je vedeti",
+          "body": "Sedlo je izpostavljeno vremenu, zato za vrh in spust vzemi dodatno plast.",
+          "body2": "Za vikend na Jezerskem jo združi z Malim vrhom ali Ravensko Kočno. Vse tri odpreš v Zyflow."
         }
       ]
     },
     "k11-planine-pod-kosuto": {
       "crumbType": "Alpska",
       "titleHtml": "planine pod košuto",
-      "lede": "Alpska zastavonoša Tržiča: gozdne ceste in police planin pod belo steno Košute, veliko vzpona, še več razgleda.",
+      "lede": "Skozi Dovžanovo sotesko do treh planin pod Košuto, s hrano na poti.",
       "place": "tržič",
       "coords": "46,36° S, 14,31° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "39,7 <span>km</span>",
       "elevationHtml": "1740 <span>m</span>",
       "difficulty": "Zahtevno",
-      "intro": "K11 je visoki podpis tržiške mreže. Iz mesta v strme gozdne pristope, ki se odprejo v verigo planin pod Košuto, z razgledi proti Avstriji. To je poln gorski dan, ne kavarniška zanka.",
+      "intro": "K11 je velik dan v Tržiču. Skozi Dovžanovo sotesko se odpelješ v Jelendol in Medvodje, se povzpneš v gozd in nato povežeš tri planine pod grebenom Košute: Pungrat, Šijo in Kofce. Spust te pripelje proti Ravnam in skozi sotesko nazaj v mesto. S 1740 m vzpona si zanj vzemi ves dan.",
       "asideNote": "Alpska · Visit Tržič · K11",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1416,33 +1416,33 @@
       "unit": " · 1740 m",
       "sections": [
         {
-          "title": "V podnožje Karavank",
-          "body": "Iz Tržiča, ko asfalt redči in prevzame gozd. Nakloni prihajajo v valovih; senca pomaga, višinci pa ne ponehajo.",
-          "body2": "Zgodnji obrati obstajajo, če se vreme spremeni. Višje planine nagradijo tiste, ki si prihranijo rezervo za zadnje police."
+          "title": "Skozi sotesko v Medvodje",
+          "body": "Iz Tržiča se odpelji proti severovzhodu, v smeri Loma, in na Slapu nadaljuj naravnost v Dovžanovo sotesko, kjer se začne vzpon. Od Doline do Jelendola se pot prijetno izravna in teče v senci ob Tržiški Bistrici.",
+          "body2": "Pod Bornovo graščino v Jelendolu te makadam pelje po dolini do Medvodja. Tam zavij levo proti Košutniku. Vzpon je ponekod strm, nato pa sledi prijeten del po gozdu."
         },
         {
-          "title": "Planine pod Košuto",
-          "body": "Apnenčasti greben Košute ostane v vidnem polju, ko zapustite drevje. Alpske koče in travnate sledi določajo sredino dneva, skupaj s pohodniki, živino in tišino.",
-          "body2": "Spust z disciplino. Gozdne ceste hitrost znižujejo počasi; sipki odseki kaznujejo pozno zaviranje."
+          "title": "Pungrat, Šija in Kofce",
+          "body": "Na odcepu za Pungrat in Šijo zavij desno in po kilometru in pol si na planini Pungrat, kjer se poleti lahko okrepčaš. Kmalu zatem na poti proti Šiji dosežeš najvišjo točko ture. V Taborniškem domu Šija si privošči daljši postanek.",
+          "body2": "Vlaka te prek planine Ilovica pripelje na Kofce, kjer prav tako poskrbijo za lačne in žejne. Spust se začne pod planinskim domom na Kofcah in pelje proti Ravnam, nato pa te gozdne ceste vrnejo v Jelendol in skozi sotesko v Tržič."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Pred zavezo preverite odprtost koč in vodo. Označite zasilni spust in mestno kavarno za zaključek.",
-          "body2": "K11 odprite v Zyflow, ko hočete linijo na zemljevidu z vremennom in kontekstom mest, to ni pot za improvizacijo na prazno."
+          "title": "Preden se odpraviš",
+          "body": "Poleti se na planinah pase živina: za sabo zapri vsako leso in mimo živali pelji počasi.",
+          "body2": "Pungrat, Šija in Kofce so tvoji postanki za hrano, zato pred dolgim dnem preveri, ali so odprti. V Zyflowu imaš pot ves čas pred sabo, tudi v gozdu."
         }
       ]
     },
     "k16-trzic-jezersko": {
       "crumbType": "Alpska",
       "titleHtml": "od tržiča do jezerskega",
-      "lede": "Povezovalni alpski dan s tržiške strani Karavank v ledeniško skledo Jezerskega, iz doline v dolino, vztrajen vzpon.",
+      "lede": "Iz Tržiča čez sedlo ob meji na Jezersko, v eno smer, po mirnih gozdnih poteh.",
       "place": "tržič",
       "coords": "46,36° S, 14,31° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "28,1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Zahtevno",
-      "intro": "K16 je most v tržiškem naboru: manj razglednic, več zavezujočih gorskih kilometrov in prava menjava doline, ko se končno spustite proti Jezerskemu.",
+      "intro": "K16 te pelje iz ene doline v drugo. Iz Tržiča skozi Dovžanovo sotesko prideš do Medvodja, obkrožiš Bukov hrib, se povzpneš na sedlo tik ob avstrijski meji in se mimo ostankov karavle Pečovnik spustiš na Spodnje Jezersko. Tam se tura konča, zato pot domov načrtuj, preden se odpraviš.",
       "asideNote": "Alpska · Visit Tržič · K16",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1459,33 +1459,33 @@
       "unit": " · 1299 m",
       "sections": [
         {
-          "title": "Iz Tržiča",
-          "body": "Iz mesta v gozd, ki vseeno nenehno pridobiva. Zgodnji kilometri dajo ton, to je prenos z zobmi, ne sprehod.",
-          "body2": "Vzemite več hrane, kot mislite. V sredini je storitev manj kot na jezerskih cvetovih iz Kranja."
+          "title": "Iz Tržiča do Medvodja",
+          "body": "Začetek je enak kot pri K11: skozi Dovžanovo sotesko, nato blago ob Tržiški Bistrici do Jelendola in po makadamu po dolini do Medvodja.",
+          "body2": "V Medvodju pelji naravnost in po 1,1 km zavij desno proti Bukovemu hribu. Razgledna cesta ga obkroži, nato sledi še slabih 5 km vzpona, preden zapustiš cesto in po planinskih smerokazih kreneš na sedlo."
         },
         {
-          "title": "V Jezersko",
-          "body": "Visoki prehod vas naposled nagne proti odprtim tratam in ledeniškim stenam Jezerskega. Kontrast s tržiškim industrijskim vhodom je smisel ture.",
-          "body2": "Vnaprej se odločite, ali je Jezersko cilj (prenočitev) ali obrat. Oboje deluje; improvizirati sme samo eno."
+          "title": "Čez sedlo na Jezersko",
+          "body": "S sedla, čisto blizu meje, sledi gozdni poti, ki preči pobočje proti Pečovniku. Ne zavij po markirani poti desno navzdol proti Jezerskemu.",
+          "body2": "Spustiš se do ostankov karavle Pečovnik, kjer se začne gozdna cesta. Ta te mimo opuščenega kamnoloma lehnjaka pripelje na Spodnje Jezersko, kjer se tura konča."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Polnjenje in obroke načrtujte na obeh koncih. Označite zasilni izhod, če se visoki del zapre zaradi vremena.",
-          "body2": "K16 odprite v Zyflow, da vidite ves koridor, in brskajte po krajših jezerskih zankah za naslednje jutro."
+          "title": "Pred vožnjo preveri",
+          "body": "Visit Tržič opozarja, da je pot zaradi podrtega drevja težko prehodna, in vožnjo zaenkrat odsvetuje. Pred odhodom preveri njihovo stran.",
+          "body2": "K16 vodi v eno smer. Dogovori se za prevoz s Spodnjega Jezerskega ali se domov vrni po cesti čez Preddvor, Golnik in Križe, kar je še okrog 35 km."
         }
       ]
     },
     "k21-dom-pod-storzicem": {
       "crumbType": "Alpska",
       "titleHtml": "dom pod storžičem",
-      "lede": "Zbran dan h koči iz Tržiča proti Domu pod Storžičem, gozdni nakloni, gorski zrak in jasen obrat pod piramido Storžiča.",
+      "lede": "Po Lomski dolini do doma pod Storžičem in po isti poti nazaj.",
       "place": "tržič",
       "coords": "46,36° S, 14,31° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "18,1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Zahtevno",
-      "intro": "K21 ima en cilj: koča pod Storžičem, hrana, nato spust s svežo pozornostjo v tržiške ulice. V duhu krajša od Košute ali Ljubelja, še vedno pošteno alpska.",
+      "intro": "K21 ima en cilj: Planinski dom pod Storžičem. Iz Tržiča se povzpneš do vasi Lom pod Storžičem, pelješ po široki zgornji dolini s Storžičem pred sabo in zadnji del opraviš po gozdni cesti ob potoku. Po postanku v domu se po isti poti spustiš nazaj.",
       "asideNote": "Alpska · Visit Tržič · K21",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1502,33 +1502,33 @@
       "unit": " · 280 m",
       "sections": [
         {
-          "title": "Gozdni pristop",
-          "body": "Iz mesta v drevje z utrinki vrha. Naklon je enakomeren, ne teatralen, dobra ritmična vožnja.",
-          "body2": "Skupne poti pomenijo vljudnost. Napovejte prehitevanja in pričakujte pohodnike pri koči."
+          "title": "Do Loma pod Storžičem",
+          "body": "Iz Tržiča se odpelji proti Lomu in na Slapu zavij desno. Prvi strmejši odsek te pripelje do vasi Lom pod Storžičem.",
+          "body2": "Mimo cerkve sv. Katarine nadaljuj proti Grahovšam. Zgornja lomska dolina je širša in bolj uravnana, z razgledom na Belo peč, Javornik in Storžič."
         },
         {
-          "title": "Koča in spust",
-          "body": "Dom pod Storžičem je postanek, ki opredeli dan. Preverite odpiralni čas; zaprta koča proslavo spremeni v mrzel sendvič.",
-          "body2": "Spust po isti poti. Zgodaj zavirajte v sipkih ovinkih in si za čustveni zaključek shranite kavarno v Tržiču."
+          "title": "Zadnjih 2,6 km do doma",
+          "body": "Peskokop pred Slaparsko vasjo razkriva morensko gradivo, ki ga je tu odložil ledenik. V vasi zaviješ na gozdno cesto. Levo bi prišel do Turistične kmetije Rekar, za dom pa se drži potoka.",
+          "body2": "Od tam te do doma loči še 2,6 km vzpona. Po okrepčilu se po isti poti vrneš v Tržič."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Pred odhodom označite ure koče in kavo ob spustu. Vreme pod Storžičem se lahko obrne med vzponom.",
-          "body2": "K21 odprite v Zyflow za linijo pristopa in jasno lokacijo koče, ko se gozd zgosti."
+          "title": "Krajša različica",
+          "body": "Če začneš v Grahovšah namesto v Tržiču, je tura precej lažja: 5 km in 300 višinskih metrov manj.",
+          "body2": "Pred odhodom preveri, kdaj je dom odprt, saj boš tam jedel. V Zyflowu imaš pot in dom na isti karti."
         }
       ]
     },
     "k35-prelaz-ljubelj": {
       "crumbType": "Alpska",
       "titleHtml": "prelaz ljubelj",
-      "lede": "Podpisni prelaz Tržiča: trinajst serpentin na najstarejšem cestnem prelazu v Evropi, večinoma brez avtov, koča na 1.370 m in okoli 900 m vzpona.",
+      "lede": "Trinajst serpentin po stari cesti na Ljubelj, zaprti za avtomobile, do koče na prelazu.",
       "place": "tržič",
       "coords": "46,36° S, 14,31° V",
       "durationHtml": "3 <span>h</span>",
       "distanceHtml": "26 <span>km</span>",
       "elevationHtml": "900 <span>m</span>",
       "difficulty": "Srednje",
-      "intro": "K35 je tura, ki jo ljudje mislijo, ko rečejo »Ljubelj s kolesom«. Od avtobusne postaje v Tržiču skozi Podljubelj, previdno po odseku glavne ceste, nato na zgodovinski prelaz, ki je večino leta zaprt za avte. Zadnjih 300 višincev je strmih; koča in razgled v Avstrijo sta nagrada.",
+      "intro": "K35 se po stari cesti povzpne na prelaz Ljubelj, najstarejši cestni prelaz v Evropi. Začneš v središču Tržiča, pelješ skozi Podljubelj in po kratkem, prometnem odseku glavne ceste, pred predorom pa zaviješ na staro cesto. Zadnjih 300 višinskih metrov je ponekod zelo strmih. Na vrhu počiješ v koči in se po isti cesti spustiš nazaj.",
       "asideNote": "Alpska · Visit Tržič · K35 · 3 h",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1545,33 +1545,33 @@
       "unit": " · 900 m",
       "sections": [
         {
-          "title": "Tržič–Podljubelj",
-          "body": "Začnite nasproti avtobusne postaje in proti severu skozi staro jedro proti Podljubelju. Vaške ulice preidejo v dolinski pristop; storitve so še blizu za zadnji postanek.",
-          "body2": "Za vasjo makadamska povezava teče ob glavni cesti proti Ljubelju, nato na kratko na pristop k predoru. Promet je resničen, vozite predvidljivo in odločno."
+          "title": "Iz Tržiča do predora",
+          "body": "Začneš nasproti avtobusne postaje v Tržiču in se skozi mestno jedro odpelješ proti severu, proti Podljubelju. Za vasjo nadaljuj do Lajba in na makadamsko cesto, ki teče ob glavni cesti proti Ljubelju.",
+          "body2": "Ko se priključi glavni cesti, pelji do parkirišča pred predorom. Glavna cesta je zelo prometna, zato bodi tu skrajno previden."
         },
         {
-          "title": "Stari prelaz",
-          "body": "Pred predorom desno na zgodovinsko cesto. Ostane trinajst serpentin in surov naklon. Odsek delite s pohodniki in, eno septembrsko nedeljo, s starodobniki; sicer pripada nogam in pljučem.",
-          "body2": "Koča na prelazu je obrat. Jejte, poglejte v Avstrijo, nato isti spust s hladnimi zavorami in očmi za nasprotne kolesarje."
+          "title": "Stara cesta na prelaz",
+          "body": "Pred predorom se desno odcepi makadamska cesta proti prelazu. To je stara cesta s trinajstimi serpentinami, zaprta za avtomobile, deliš pa si jo s pohodniki.",
+          "body2": "V koči na prelazu se okrepčaj in odpočij. Navzdol pelješ deloma po glavni cesti in deloma po stranskih poteh do Lajba, od tam pa po lokalni cesti nazaj v Tržič."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Računajte na približno tri ure in 26 km tja in nazaj. Pred strmim zaključkom označite odprtost koče in regeneracijsko kavarno v Tržiču.",
-          "body2": "K35 odprite v Zyflow za vodenje po mešanih podlagah in spremljajte vreme na sedlu, na 1.370 m se hitro obrne."
+          "title": "Preden se odpraviš",
+          "body": "Preveri, ali je koča odprta: na vrhu je tvoj postanek za hrano. Za spust vzemi dodatno plast.",
+          "body2": "Odpri K35 v Zyflow in sledi zavojem z glavne ceste."
         }
       ]
     },
     "k42-roznovenska": {
       "crumbType": "Turistična",
       "titleHtml": "rožnovenska pot",
-      "lede": "Kulturna tura iz Tržiča skozi Brezje pri Tržiču, romarske točke, doline in turistični ritem brez visokega prelaza.",
+      "lede": "Gozdne poti in mirne vasi tik južno od Tržiča, po delu Rožnovenske poti.",
       "place": "tržič",
       "coords": "46,36° S, 14,31° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "20,1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Lahko–srednje",
-      "intro": "K42 je za mešane skupine in dediščinske dni: mirnejše ceste, cerkve in vasi ter dovolj razdalje, da se počuti celovito, brez zaveze Košute.",
+      "intro": "K42 je krog po vaseh in gozdu tik južno od Tržiča. Skozi gozd se povzpneš na Hušico, pelješ skozi Brezje pri Tržiču, Leše in Peračico, nato pa slediš oznakam Rožnovenske poti čez potok Strašnik. Skozi Kovor in Loko se vrneš v mesto. Na nekaj kratkih odsekih boš kolo porinil.",
       "asideNote": "Turistična · Visit Tržič · K42",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1588,33 +1588,33 @@
       "unit": " · 369 m",
       "sections": [
         {
-          "title": "Dediščina doline",
-          "body": "Povežite Tržič z brezjansko stranjo doline. Kavarn je več kot na alpskem naboru; foto postanki pridejo sami.",
-          "body2": "Nakloni ostanejo prijazni. To je dan za nekoga, ki ljubi kraje bolj kot vate."
+          "title": "Skozi gozd na Hušico",
+          "body": "Iz Tržiča se odpelji proti jugozahodu do Bistrice pri Tržiču in zavij levo proti Kovorju. Pred avtobusno postajo na Loki z glavne ceste zavij desno na gozdno pot in prečkaj potok.",
+          "body2": "Vzpon na Hušico je dolg le 500 metrov, a je podlaga ponekod tako slaba, da boš šel peš ob kolesu. Ga želiš izpustiti? Nadaljuj po cesti skozi Kovor in Hudo."
         },
         {
-          "title": "Ritem in postanki",
-          "body": "Ne hitite skozi trge in cerkve, to je smisel. Na prometnejših povezavah odločno, v vaških jedrih spet počasi.",
-          "body2": "Pekarna na povratku zapečati ton poti."
+          "title": "Po Rožnovenski poti",
+          "body": "S Hušice te cesta pelje skozi Brezje pri Tržiču do Leš, kjer asfalt preide v lep makadam skozi Peračico. 900 metrov za vasjo zavij ostro levo na Rožnovensko pot. Naravnost bi prišel na Brezje, kjer se romarska pot začne in konča.",
+          "body2": "Čez Zupanovo brv prečkaj Strašnik in sledi oznakam proti Hudemu, nato se čez travnik spusti do ceste med Kovorjem in Brdom. Skozi Zvirče in Kovor se vrneš na Loko in v Tržič."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Shranite kosila vzdolž koridorja in K42 uporabite kot ogrevanje pred težjimi tržiškimi dnevi.",
-          "body2": "Pot odprite v Zyflow, da imate kulturne postanke in navigacijo na istem zemljevidu."
+          "title": "Dobro je vedeti",
+          "body": "Na tem krogu se menjajo gozdne poti, makadam in asfalt.",
+          "body2": "Zavojev je veliko, posebej v gozdu, zato K42 pred začetkom odpri v Zyflow."
         }
       ]
     },
     "k43-dobrca": {
       "crumbType": "Alpska",
       "titleHtml": "dobrča",
-      "lede": "Zaresen alpski dan iz Tržiča proti Dobrči, dolgi vzponi, grebenski zrak in občutek, da kolesariš Karavanke, ne mimo njih.",
+      "lede": "Po gorenjskem balkonu in na kočo na Dobrči, z razgledom skoraj na vse strani.",
       "place": "tržič",
       "coords": "46,36° S, 14,31° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "26,9 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Zahtevno",
-      "intro": "K43 sodi med težje tržiške alpske ture: dolgotrajen vzpon, višje manj prometa in panorame, zaradi katerih vstanete zgodaj.",
+      "intro": "K43 te pripelje do enega najširših razgledov okoli Tržiča. Skozi Bistrico pri Tržiču se povzpneš na Brezje pri Tržiču, pelješ po gorenjskem balkonu in nato zaviješ na gozdno cesto proti Dobrči. Od koče se spustiš mimo Lešanske in Bistriške planine nazaj na Brezje pri Tržiču in v mesto.",
       "asideNote": "Alpska · Visit Tržič · K43",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1631,33 +1631,33 @@
       "unit": " · 1070 m",
       "sections": [
         {
-          "title": "Proti grebenu",
-          "body": "Iz mesta v gozdne ceste, ki nočejo splohniti. Pomembnejša je potrpežljivost kot vrhunska moč.",
-          "body2": "Vzemite plastenje. Izpostavljenost raste, ko redči drevje in vas najde grebenski veter."
+          "title": "Po gorenjskem balkonu",
+          "body": "Iz Tržiča se usmeri proti jugu na stransko cesto, ki teče pod glavno cesto proti Ljubelju. Skozi manjši predor in Bistrico pri Tržiču pripelješ do kapelice, kjer zaviješ desno v breg, proti Begunjam, in se povzpneš na Brezje pri Tržiču.",
+          "body2": "Ko se vzpon konča, pelješ po gorenjskem balkonu, ki je ime dobil po razgledih, skozi Hudi graben. Kakih 200 metrov za ostrim desnim ovinkom s kapelico se desno nazaj odcepi gozdna cesta za Dobrčo."
         },
         {
-          "title": "Nagrada Dobrče",
-          "body": "Široki razgledi na Karavanke so plačilo za jutranje delo. Obrnite z dovolj časa za previden spust.",
-          "body2": "To ni kavarniška zanka, nosite hrano in spoštujte vremenska okna."
+          "title": "Na kočo na Dobrči",
+          "body": "Zdaj pride pravi vzpon: kakih 800 višinskih metrov na dobrih 8 km. Zgornji del ceste je malo slabši, a v celoti vozen.",
+          "body2": "Pri koči se najprej ozri naokoli. Na vzhodu so Kriška gora, Storžič in Kamniško-Savinjske Alpe, na jugovzhodu Ljubljanska kotlina vse do Snežnika, naprej pa Jelovica, Pokljuka in Julijske Alpe s Triglavom. Koča slovi po dobri kuhinji."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Označite zasilne spuste in regeneracijo v Tržiču. Pred zadnjim pritiskom preverite razmere.",
-          "body2": "K43 odprite v Zyflow, da ostaneta linija in izhodi vidna, ko prideta megla ali utrujenost."
+          "title": "Spust",
+          "body": "Spust se začne proti Lešanski planini in kmalu preide v vlako. Na Bistriški planini lahko izbereš zahtevnejši spust na Ravne (K43a) ali pa se po gozdni cesti spustiš do Brezij pri Tržiču in na glavni cesti zaviješ levo v Tržič.",
+          "body2": "Dolžina 26,9 km velja za osnovni krog brez K43a. V Zyflowu imaš pot pred sabo tudi na gozdnih cestah."
         }
       ]
     },
     "k51-udin-borst": {
       "crumbType": "Makadamska",
       "titleHtml": "udin boršt",
-      "lede": "Predalpski makadam okoli Udin boršta, gozdne sledi, blagi valovi in pustolovščina brez visokega prelaza.",
+      "lede": "Okoli vznožja Udin boršta in čezenj, s Kriško goro in Storžičem nad drevesi.",
       "place": "tržič",
       "coords": "46,36° S, 14,31° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "25,3 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Srednje",
-      "intro": "K51 je samozavestni makadamski dan tržiškega nabora: več makadama kot asfalta, še vedno dovolj blizu mesta, da je kavarniški zaključek lahek.",
+      "intro": "K51 gozd Udin boršt najprej obkroži, nato ga prečka. Iz Tržiča pelješ skozi vasi ob njegovem robu, Retnje, Duplje in Strahinj, z gozdom na levi in gorami za njim. Nato te makadam pelje čez gozd do Tenetiš, naprej mimo Letenic in Novak ter spet čez Udin boršt do Sebenj in Križ.",
       "asideNote": "Makadamska · Visit Tržič · K51",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1674,33 +1674,33 @@
       "unit": " · 286 m",
       "sections": [
         {
-          "title": "Ob gozdnem robu",
-          "body": "Zmešajte dolinske pristope s potmi skozi boršt. Pričakujte korenine, mehke zaplate po dežju in užitek sence pod krošnjami.",
-          "body2": "Pritisk v pnevmatikah naj bo pošten. Spolzka glina iz igrivega naredi previdno."
+          "title": "Ob robu gozda",
+          "body": "Iz Tržiča se odpelji proti jugu in rahlo navkreber do Pristave, nato zavij na stransko cesto med hišami. Na koncu naselja preide v makadam, ki te čez polje pripelje do šole in športnega parka.",
+          "body2": "Skozi Retnje, Breg ob Bistrici in Zadrago imaš Udin boršt ves čas na levi, za njim pa se dvigajo Kriška gora, Tolsti vrh in Storžič. V Zgornjih Dupljah previdno zavij z glavne ceste proti Spodnjim Dupljam in Strahinju."
         },
         {
-          "title": "Obrat po želji",
-          "body": "Lepota te družine zank je prilagodljivost, podaljšajte v rezervat ali skrajšajte na asfalt, ko energija pade.",
-          "body2": "Skupne poti pomenijo umirjene hitrosti pri sprehajalcih."
+          "title": "Čez Udin boršt",
+          "body": "V Strahinju zavij levo. Na koncu vasi se asfalt konča in po kratkem vzponu in spustu prečkaš gozd proti Tenetišam.",
+          "body2": "Iz Tenetiš te cesta pelje skozi Letenice proti Novakam, kjer stoji eden od zvonov Poti treh zvonov. Tam zavij desno proti pristajališču jadralnih padalcev in nato levo na gozdno cesto, ki te čez Udin boršt pripelje do Sebenj. Tik pred vasjo je trim poligon."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Označite kavarniški povratek v Tržič in izhod na asfalt, če se gozd zablati.",
-          "body2": "K51 odprite v Zyflow, da vidite makadamski koridor poleg lažje zanke K52."
+          "title": "Krajša različica",
+          "body": "Za krajšo vožnjo začni in končaj v Križah, na parkirišču pri pokopališču ali pri osnovni šoli.",
+          "body2": "V Pristavi pazi na prednostno cesto. Pot odpri v Zyflow, da ti zavoji skozi vasi ne uidejo."
         }
       ]
     },
     "k52-pot-treh-zvonov": {
       "crumbType": "Turistična",
       "titleHtml": "pot treh zvonov",
-      "lede": "Lahka družinska zanka tržiškega nabora, blag teren, vaški zvonovi in ritem za različne zmožnosti.",
+      "lede": "Lahek krog iz Križ po Poti treh zvonov.",
       "place": "tržič",
       "coords": "46,36° S, 14,31° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "10 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Lahko",
-      "intro": "K52 je vhodna tura: prijazna razdalja in naklon, a še vedno prava gorenjska pokrajina okoli Tržiča. Vzemite otroke, regeneracijske noge ali nekoga novega na lokalnih cestah.",
+      "intro": "K52 je najkrajša in najlažja med tržiškimi turami. Iz Križ se odpelješ v Sebenje, se na kratko povzpneš v gozd Udin boršt in slediš oznakam Poti treh zvonov. Na poti srečaš vse tri zvonove, prečkaš travnike z razgledom na Kriško goro in Storžič, krog pa skleneš pod staro lipo v Žiganji vasi.",
       "asideNote": "Turistična · Visit Tržič · K52",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1717,33 +1717,33 @@
       "unit": " · 144 m",
       "sections": [
         {
-          "title": "Zvonovi in vasi",
-          "body": "Mirne ceste in kratke povezave mimo cerkva in zaselkov. »Trije zvonovi« so kulturna nit, ustavite se, poslušajte, peljite naprej.",
-          "body2": "Podlage ostanejo prijazne. To je kvečjemu lahek makadam, ne blatna pustolovščina."
+          "title": "V Udin boršt",
+          "body": "Iz Križ pelji po stranski cesti do Sebenj. V središču vasi zavij levo mimo kmetije Pr’ Obstarju proti Skakalnemu centru Sebenje in nato po gozdni cesti do trim poligona.",
+          "body2": "Kratek vzpon te pripelje na Udin boršt. Na vrhu ostani na glavni gozdni cesti in sledi oznakam Poti treh zvonov."
         },
         {
-          "title": "Prvi lokalni dan",
-          "body": "Z K52 spoznate kotlino, preden poskusite Ljubelj. Znamenitosti se usedejo; samozavest raste.",
-          "body2": "Sladoled in voda sta del zasnove, ne optimizirajte ju stran."
+          "title": "Trije zvonovi in lipa",
+          "body": "Ko prideš iz gozda, prečkaš mostič čez potok Parovnica in zapelješ med travnike pod Seničnim. Tu je najlepši razgled dneva, na Kriško goro, Tolsti vrh in Storžič.",
+          "body2": "Mimo pristajališča jadralnih padalcev prideš do drugega zvona ob cesti proti Novakam, na katerega lahko pozvoniš. Po daljšem, a ne strmem klancu sledi tretji, nato Novine in središče Žiganje vasi s stoletno lipo in cerkvico sv. Urha. Od tam te kratka vožnja skozi Sebenje pripelje nazaj v Križe."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Pred odhodom shranite družinam prijazne pinne. Zemljevid držite približan za hitre odločitve.",
-          "body2": "K52 odprite v Zyflow kot mehki vstop v tržiški katalog."
+          "title": "Za družine",
+          "body": "Z 10 km in 144 m vzpona je to tura za otroke, počasen dan ali prvo vožnjo okoli Tržiča.",
+          "body2": "Pot odpri v Zyflow, da ti oznake ne uidejo tam, kjer se gozdne ceste križajo."
         }
       ]
     },
     "k53-kriva-jelka": {
       "crumbType": "Makadamska",
       "titleHtml": "kriva jelka",
-      "lede": "V naravni rezervat Udin boršt do Krive jelke, senčne sledi in znamenit zaključek v gozdu.",
+      "lede": "Skozi vasi pod Udin borštom do znamenite Krive jelke.",
       "place": "tržič",
       "coords": "46,36° S, 14,31° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "24 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Lahko–srednje",
-      "intro": "K53 cilja na eno najbolj znanih gozdnih znamenitosti. Po dežju mehka tla in mirnejša alternativa visokim alpskim dnem nad Tržičem.",
+      "intro": "K53 je vožnja do enega drevesa. Iz Tržiča slediš vasem ob robu Udin boršta do Strahinja, nato zaviješ v gozd in po 3,4 km prideš do Krive jelke. Od drevesa nadaljuješ do Žiganje vasi in se skozi Sebenje, Križe in Pristavo vrneš domov.",
       "asideNote": "Makadamska · Visit Tržič · K53",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1760,33 +1760,33 @@
       "unit": " · 386 m",
       "sections": [
         {
-          "title": "Sledi rezervata",
-          "body": "Vstopite v Udin boršt in sledite gozdnim cestam do Krive jelke. Krošnje držijo dan hladen; znamenitost da turi zgodbo.",
-          "body2": "Prostor delite s sprehajalci. Napovejte se in pri drevesu umirite tempo."
+          "title": "Iz Tržiča do Strahinja",
+          "body": "Začetek je enak kot pri K51: iz Tržiča proti jugu do Pristave, po makadamu čez polje ter skozi Retnje in Breg ob Bistrici, z Udin borštom na levi.",
+          "body2": "Skozi Zgornje in Spodnje Duplje prideš v Strahinj, kjer se na koncu vasi konča asfalt. Po kratkem vzponu in spustu v križišču zavij levo in po 50 metrih si pri ribniku, prijetnem kraju za počitek."
         },
         {
-          "title": "Najprej narava",
-          "body": "Tu ne gre za hvalisanje z višinci. Gre za tihe kilometre in cilj, ki ga domačini imenujejo z nasmehom.",
-          "body2": "Če so poti razmočene, izberite trdnejše povezave, rezervat ima raje zadržanost."
+          "title": "Do Krive jelke",
+          "body": "Nazaj na cesti pelji še 300 metrov proti Tenetišam in zavij levo v gozd. Cesta se nekaj časa rahlo vzpenja in te po 3,4 km pripelje do Krive jelke.",
+          "body2": "Po ogledu drevesa nadaljuj proti Dupljam in po 800 metrih zavij desno proti Žiganji vasi. Spusti se v vas in se po vaških cestah skozi Sebenje, Križe in Pristavo vrni v Tržič."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Označite izhod na asfalt in mestno kavarno. Povežite s K51 ali K52 za makadamski vikend brez alpskega vremenskega tveganja.",
-          "body2": "K53 odprite v Zyflow, da ostane linija rezervata jasna med podobnimi gozdnimi sledmi."
+          "title": "Krajša različica",
+          "body": "Za krajšo vožnjo začni in končaj v Križah, na parkirišču pri pokopališču ali pri osnovni šoli.",
+          "body2": "Si želiš več gozda? Tudi K51 in K55 vodita čez isti gozd. V Zyflow ju odpreš ob tej turi."
         }
       ]
     },
     "k55-gozd-udin-borst": {
       "crumbType": "Makadamska",
       "titleHtml": "od gozda do udinega boršta",
-      "lede": "Raznolika predalpska zanka med Gozdom in Udin borštom, več vzpona kot družinske, še vedno pod alpskimi nakloni.",
+      "lede": "Na Gozd pod Kriško goro, nato navzdol čez Udin boršt do Krive jelke.",
       "place": "tržič",
       "coords": "46,36° S, 14,31° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "26,9 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Srednje",
-      "intro": "K55 je med lahkimi zvonovi in težkimi prelazi, ko hočete znoj, a ne Ljubelja ali Košute.",
+      "intro": "K55 združi dve vrsti vožnje. Najprej se iz Križ po makadamu povzpneš na Poljano in naprej do zaselka Gozd pod Kriško goro. Nato se čez travnik in gozd spustiš proti Golniku, pelješ skozi Zalog in Goriče do Tenetiš ter čez Udin boršt mimo Krive jelke, preden te Žiganja vas in vaške ceste pripeljejo domov.",
       "asideNote": "Makadamska · Visit Tržič · K55",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1803,33 +1803,33 @@
       "unit": " · 763 m",
       "sections": [
         {
-          "title": "Iz Gozda v boršt",
-          "body": "Povežite stran Gozda s sledmi Udin boršta. Mešane podlage in kratki sunki namesto enega dolgega vzpona.",
-          "body2": "Navigacija šteje, podobna križišča se ponavljajo. Shranjena linija prepreči nenamerne ekstra kilometre."
+          "title": "Vzpon na Gozd",
+          "body": "Iz Tržiča se skozi Pristavo odpelji do Križ. V vasi zavij levo, po markacijah, na cesto, ki na koncu vasi preide v makadam in se vzpenja proti Poljani in Zgornjemu Vetrnemu.",
+          "body2": "Tam se priključiš asfaltni cesti in ji slediš še dobra 2 km do Gozda. V Planinskem zavetišču v Gozdu se okrepčaj pred spustom."
         },
         {
-          "title": "Trening brez drame",
-          "body": "Uporabite kot sredin tedna ali most med kulturo in alpskimi načrti. Višinci se naberejo brez izpostavljenosti.",
-          "body2": "Po dežju izberite trdnejše možnosti; glinasti odseki hitro postanejo grdi."
+          "title": "Navzdol do Udin boršta",
+          "body": "Skozi zaselek pelji naprej, po 100 metrih zavij desno na poljsko pot čez travnik in poišči vlako, ki se spušča v gozd. Nad Golnikom zavij ostro levo na pot, ki te pripelje v Svarje, nato pa se skozi Zalog spusti do Gorič.",
+          "body2": "Po glavni cesti med Golnikom in Kranjem pelješ 2,5 km, za vasjo Tenetiše pa zaviješ desno proti Udin borštu. Po 1,4 km makadama znova zavij desno in po 3,4 km si pri Krivi jelki. Od drevesa nadaljuješ do Žiganje vasi in se skozi Sebenje, Križe in Pristavo vrneš v Tržič."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Označite pekarno nazaj v Tržič in K55 držite ob K51/K52 na zemljevidu za vikende po meri.",
-          "body2": "Pot odprite v Zyflow, da ostane predalpski koridor jasen."
+          "title": "Dobro je vedeti",
+          "body": "Spust z Gozda poteka po vlaki, ki se ji niže priključi planinska pot, zato pelji počasi in pohodnikom pusti prednost.",
+          "body2": "Za krajšo vožnjo začni in končaj v Križah. Z Zyflowom ti zavoji na spustu z Gozda ne uidejo."
         }
       ]
     },
     "kamnicanka": {
       "crumbType": "Turistična",
       "titleHtml": "kamničanka",
-      "lede": "Najblažji cvet Kranjske rože: 70 km dolinske ture mimo gradov, cerkva in Arboretuma Volčji Potok, z komaj 250 m vzpona.",
+      "lede": "Gradovi, cerkve in Arboretum Volčji Potok, na skoraj ravnem krogu do Kamnika.",
       "place": "kranj",
       "coords": "46,24° S, 14,35° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "70 <span>km</span>",
       "elevationHtml": "254 <span>m</span>",
       "difficulty": "Lahko",
-      "intro": "Kamničanka je pot, ki jo daste nekomu na prvi dan na Gorenjskem. Iz Kranja pelje po mirnih cestah, čez edini kolesarski most nad avtocesto pri Voklah, in poveže dediščinske postanke do Kamnika, nato pa mehko nazaj skozi gozdni makadam in savsko ravnino. Razdalja brez drame, in še vedno cel dan prave ture.",
+      "intro": "Kamničanka je lahek dan Kranjske rože. Pri vasi Voglje prečkaš edini kolesarski most nad avtocesto v Sloveniji, se čez polja odpelješ do starega Kamnika, se ustaviš v Arboretumu Volčji Potok in se vrneš po gozdnem makadamu in mirnih cestah. Kilometrov je 70, vzpona pa le 254 m.",
       "asideNote": "Turistična · Kranjska roža · Visit Kranj",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1846,33 +1846,33 @@
       "unit": " · 254 m",
       "sections": [
         {
-          "title": "Iz Kranja čez ravnino",
-          "body": "Skozi Šenčur proti Adergasu, kjer stoji cerkev Marijinega oznanjenja sredi polj. Kmalu sledijo jezerca Češnjevek in grad Strmol, nato Grad pri Cerkljah, niz postankov brez težkega vzpona.",
-          "body2": "Komendska dobrava vas pripelje do roba Kamnika. Staro mestno jedro je naravni kosilni postanek: ozke ulice, kavarne in dovolj sence pred arboretumskim delom."
+          "title": "Čez ravnino do Kamnika",
+          "body": "Skozi Šenčur pelješ do Adergasa in cerkve Marijinega oznanjenja, nato mimo jezerc Češnjevek, gradu Strmol in vasi Grad pri Cerkljah. Za noben od teh postankov ni treba v hud klanec.",
+          "body2": "Komenda te pripelje na rob Kamnika. Staro mestno jedro je naraven kraj za kosilo pred drugo polovico."
         },
         {
           "title": "Arboretum, makadam in domov",
-          "body": "Od Šmarce pot doseže Arboretum Volčji Potok. Vzemite si čas, to je eden najboljših vmesnih postankov v mreži Kranjske rože. Nato Radomlje in Mengeš proti Vodicam.",
-          "body2": "Od Vodic proti Voglam se podlaga spremeni v dober makadam pod krošnjami. Nazaj v Kranj cesta spet splohni: urejen asfalt, lahka vožnja in zaključek, kjer na e-kolesu še ostane baterije."
+          "body": "Prek Šmarce prideš do Arboretuma Volčji Potok, ki je vreden pravega postanka. Nato te Radomlje in Mengeš pripeljejo do Vodic.",
+          "body2": "Od Vodic do vasi Voglje pelješ po dobrem makadamu skozi miren gozd. Zadnji del do Kranja je raven, po urejeni cesti."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Pred odhodom označite polnilnico in daljše kosilo v Kamniku. Če želite kavo pri kraju, ki ima urejeno parkiranje za kolesa, filtrirajte kolesarju prijazna mesta vzdolž zanke.",
-          "body2": "Pri 70 km in le 254 m vzpona je to najvarnejši ogrevalni dan pred Blejčanko ali alpskimi turami iz Tržiča. Shranite GPX in isto linijo odprite v Zyflow, ko ste pripravljeni na navigacijo."
+          "title": "Preden se odpraviš",
+          "body": "Ker je vzpona tako malo, je to dober prvi dan na Gorenjskem in dobra priprava na Blejčanko.",
+          "body2": "Pot odpri v Zyflow, da najdeš kavarno v Kamniku ali polnilnico ob poti."
         }
       ]
     },
     "ljubljancanka": {
       "crumbType": "Turistična",
       "titleHtml": "ljubljančanka",
-      "lede": "Iz Kranja proti prestolnici: podeželske povezave, grad Smlednik, nato Tivoli in Ljubljanski grad kot mestni vrhunec dneva.",
+      "lede": "Ob Savi in čez Topol nad Katarino v Ljubljano, domov pa mimo gradu Smlednik.",
       "place": "kranj",
       "coords": "46,24° S, 14,35° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "70 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Lahko–srednje",
-      "intro": "Ljubljančanka je mestni cvet mreže, dovolj podeželskih kilometrov za občutek ture, nato jasen prihod v Ljubljano. Okoli 70 km ustreza tistim, ki hočejo dediščino in gostoto kavarn brez alpskih naklonov.",
+      "intro": "Ljubljančanka te iz Kranja pripelje v prestolnico. Čez Delavski most se odpelješ ob desnem bregu Save do Zbilj in se povzpneš na Topol nad Katarino, kjer se ti odpre razgled, preden se spustiš proti Ljubljani. Po ogledu mesta, z Ljubljanskim gradom in parkom Tivoli, se mimo gradu Smlednik vrneš v Kranj.",
       "asideNote": "Turistična · Kranjska roža · Visit Kranj",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1889,33 +1889,33 @@
       "unit": " · 460 m",
       "sections": [
         {
-          "title": "Podeželski pristop",
-          "body": "Iz Kranja po dolinskih cestah, ki postopoma zamenjajo gorenjska polja z ljubljansko kotlino. Grad Smlednik je znamenitost v pristopu, dober foto in raztezni postanek.",
-          "body2": "Blizu mesta bodite pozorni na prometnejše povezave. Vožnja ni tehnična; izziv je pozornost v mešanem prometu."
+          "title": "Ob Savi na Topol",
+          "body": "Iz središča Kranja prečkaj Delavski most in ob desnem bregu Save pelji vse do Zbilj. Tam zavij proti Goričanam in naprej mimo vasi Sora.",
+          "body2": "Vzpon na Topol nad Katarino ni dolg, vije se v prijetnem hladu in se konča s čudovitim razgledom. Spust v dolino Gradaščice je zahteven, zato ga vzemi previdno."
         },
         {
-          "title": "V Ljubljano",
-          "body": "Tivoli ponudi zelen vstop, nato vzpon ali sprehod do Ljubljanskega gradu za klasični zaključek. Spodaj je staro mestno jedro polno kavarn, filtrirajte kolesarju prijazne.",
-          "body2": "Nazaj proti severu po isti poti ali z vlakom v eno smer, če želite enosmerni dan. V vsakem primeru prihranite baterijo za mestni del."
+          "title": "Ljubljana in nazaj",
+          "body": "V Ljubljani sta park Tivoli in Ljubljanski grad postanka, ki ju ne izpusti. To je Plečnikova Ljubljana, zato si vzemi čas za sprehod.",
+          "body2": "Pot domov te proti severu pelje mimo gradu Smlednik do Kranja."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Označite kosilo pri grajskem hribu in polnilnico pred povratkom. Mestni promet nagradi miren tempo in jasno vodenje.",
-          "body2": "Ljubljančanko odprite v Zyflow, da imate navigacijo in plasti mest skupaj, posebej koristno, ko se okoli središča zgosti promet."
+          "title": "Načrtuj postanke",
+          "body": "Mestne ulice so bolj prometne kot preostanek poti, zato skozi središče pelji počasi.",
+          "body2": "Ljubljančanko odpri v Zyflow in poišči kraj za kosilo v Ljubljani ter polnilnico za pot domov."
         }
       ]
     },
     "locanka": {
       "crumbType": "Turistična",
       "titleHtml": "ločanka",
-      "lede": "Kranj–Škofja Loka: kamniti mostovi, grajski hrib in Crngrob na enem najlepših dediščinskih dni Kranjske rože.",
+      "lede": "Čez Sedlo in Stari vrh v srednjeveško Škofjo Loko in nazaj v Kranj.",
       "place": "kranj",
       "coords": "46,24° S, 14,35° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "64 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Lahko–srednje",
-      "intro": "Ločanka je ljubljenka dediščine v Kranjski roži, nekoliko krajša od Blejčanke, gostejša v atmosferi starega mestnega jedra. Peljete v srednjeveško kotlino, ki je še vedno kot slika, s kapucinskima mostovoma in gradom nad sotočjem.",
+      "intro": "Ločanka je krajša od Blejčanke, a ima več vzpona na vsak kilometer. Iz Kranja se čez kanjon Kokre in Delavski most povzpneš na Sedlo pod Joštom, se spustiš v Selško dolino in se lotiš dolgega vzpona na Stari vrh. Nato pride Škofja Loka s starim mestnim jedrom in Loškim gradom nad njim. Ob poti sta tudi Crngrob in dvorec Visoko.",
       "asideNote": "Turistična · Kranjska roža · Visit Kranj",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1932,33 +1932,33 @@
       "unit": " · 930 m",
       "sections": [
         {
-          "title": "Proti loški kotlini",
-          "body": "Iz Kranja po valovitih povezavah, ki vas nagnejo v loško krajino. Grajski hrib se pokaže, še preden ulice, uporaben orientir za ritem dneva.",
-          "body2": "Promet je obvladljiv, če ostanete na označenih kolesarskih povezavah. Energijo prihranite za sprehod po jedru."
+          "title": "Čez Sedlo v Selško dolino",
+          "body": "Prečkaj most čez kanjon Kokre, zavij desno čez Delavski most v Stražišče in se povzpni na Sedlo pod Joštom nad Kranjem.",
+          "body2": "Spust te pripelje v Selško dolino. Tam se obrni proti Bukovici in na Stari vrh, priljubljeno smučišče. Vzpon je dolg, razgledi pa so vredni truda."
         },
         {
-          "title": "Staro jedro in Crngrob",
-          "body": "Mostova in ulice Škofje Loke so glavni dogodek. Če je gneča, dele peš, gre za kraj, ne za povprečno hitrost.",
-          "body2": "Kratek ovinek v Crngrob doda freskirano cerkev, ki jo mnogi izpustijo. Nato proti Kranju z še enim kavarniškim postankom v rezervi."
+          "title": "Škofja Loka in Crngrob",
+          "body": "Škofja Loka je eno najbolje ohranjenih srednjeveških mest v Sloveniji, nad starim jedrom pa stoji Loški grad. Tu je pravi kraj za daljše kosilo.",
+          "body2": "Crngrob in dvorec Visoko sta druga dva postanka na poti, preden te mirnejše ceste pripeljejo nazaj v Kranj."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Označite daljše kosilo v starem jedru in mirnejšo pot nazaj. Okoli 64 km se lepo usede med regeneracijo in poln gorski dan.",
-          "body2": "Ločanko odprite v Zyflow za vodenje pristopa in vidnost kolesarju prijaznih kavarn ob prihodu."
+          "title": "Preden se odpraviš",
+          "body": "Z 930 m vzpona na 64 km si zanjo vzemi ves dan.",
+          "body2": "Ločanko odpri v Zyflow, da najdeš kavarno v starem jedru Škofje Loke in mirnejše ceste domov."
         }
       ]
     },
     "mali-vrh": {
       "crumbType": "Turistična",
       "titleHtml": "mali vrh",
-      "lede": "Miren jezerski poldan po gozdni cesti do razgledišča Mali vrh, Virnikov Grintovec, Košuta in Storžič v eni panoramski vožnji tja in nazaj.",
+      "lede": "Lahka gozdna cesta do razgledišča pod Malim vrhom, s Storžičem in Košuto pred sabo.",
       "place": "jezersko",
       "coords": "46,40° S, 14,50° V",
       "durationHtml": "3 <span>h</span>",
       "distanceHtml": "17.3 <span>km</span>",
       "elevationHtml": "596 <span>m</span>",
       "difficulty": "Lahko–srednje",
-      "intro": "Mali vrh je blaga panorama jezerskega nabora. Od TIC-a v Zgornjem Jezerskem čez lesen most proti Makekovi Kočni, blago po gozdni cesti, postanek na urejenem razgledišču, nato do klopi na koncu ceste nad Kokro.",
+      "intro": "To je najmirnejša med jezerskimi turami. Od TIC na Zgornjem Jezerskem kreneš proti Makekovi Kočni, se po blagi gozdni cesti povzpneš do razgledišča pod Malim vrhom in nadaljuješ do klopce na koncu ceste nad Kokro. Nazaj se vrneš po isti poti. Računaj na dobre tri ure.",
       "asideNote": "Alpska · Jezerska kolesarska pot · ~3 h",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -1975,33 +1975,33 @@
       "unit": " · 596 m",
       "sections": [
         {
-          "title": "Proti Makekovi Kočni",
-          "body": "Orientirajte se pri panoramski tabli pri TIC-u, nato asfalt proti Makekovi Kočni do odcepa za domačijo. Naravnost naprej po gozdni cesti, ki se vzpenja brez drame.",
-          "body2": "Po približno štirih kilometrih se na ostrem levem ovinku pojavi urejeno razgledišče pod Malim vrhom, prvi veliki pogled proti Virnikovemu Grintovcu, Komatevri, Stegovniku, Storžiču in grebenu Košute."
+          "title": "Do razgledišča pod Malim vrhom",
+          "body": "Pri panoramski tabli ob TIC se orientiraj, nato pelji po asfaltu proti Makekovi Kočni do odcepa za kmetijo. Nadaljuj naravnost na gozdno cesto, ki se blago vzpenja.",
+          "body2": "Po približno štirih kilometrih, na ostrem levem ovinku, prideš do razgledišča pod Malim vrhom. Pred sabo imaš Virnikov Grintovec, Komatevro, Stegovnik, Storžič in greben Košute."
         },
         {
-          "title": "Končna klop in povratek",
-          "body": "Nadaljujte po isti lahki gozdni cesti do konca. Klop gleda na Kokro in Jezersko Kočno, tih obrat.",
-          "body2": "Nazaj po isti liniji. Prostor delite s pohodniki in na senčnem spustu umirite tempo."
+          "title": "Konec ceste in nazaj",
+          "body": "Po enako blagem klancu pelješ do konca ceste, kjer s klopce gledaš na Kokro in Jezersko Kočno.",
+          "body2": "Nazaj se vrni po isti poti. Cesto si deliš s pohodniki, zato na senčnem spustu pelji počasi."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Okoli 17,3 km in 596 m ter približno tri ure. Označite TIC in kavarnico v dolini za potem.",
-          "body2": "Mali vrh odprite v Zyflow, ko hočete to kratko alpsko vožnjo poleg Ravenske Kočne ali Jezerskega vrha za večdnevno bivanje na Jezerskem."
+          "title": "Dobro je vedeti",
+          "body": "Tura je za pol dneva, s časom za kavo v dolini.",
+          "body2": "Ostajaš dlje? Ravenska Kočna in Jezerski vrh se začneta v isti dolini. Odpri ju v Zyflow."
         }
       ]
     },
     "ravenska-kocna": {
       "crumbType": "Alpska",
       "titleHtml": "ravenska kočna",
-      "lede": "Mimo Planšarskega jezera v Ravensko Kočno in na Štularjevo planino, zatrep, tovorna žičnica in eden najbolj fotogeničnih jezerskih poldnevov.",
+      "lede": "Mimo Planšarskega jezera v Ravensko Kočno in na Štularjevo planino.",
       "place": "jezersko",
       "coords": "46,40° S, 14,50° V",
       "durationHtml": "2,25 <span>h</span>",
       "distanceHtml": "16.6 <span>km</span>",
       "elevationHtml": "408 <span>m</span>",
       "difficulty": "Srednje",
-      "intro": "Ravenska Kočna je razgledniška alpska zanka doline: jezero na ustju, ledeniške stene naprej in zaključni vzpon na Štularjevo planino proti Skuti. Okoli 16,6 km in 408 m jo držita ambiciozno, a še dosegljivo.",
+      "intro": "Ta tura gre globoko v dolino. Od TIC pelješ mimo Planšarskega jezera, zapelješ v Ravensko Kočno s stenami pred sabo in se na koncu povzpneš na Štularjevo planino, nasproti Skute. Nazaj se vrneš po isti poti, vse skupaj v dobrih dveh urah.",
       "asideNote": "Alpska · Jezerska kolesarska pot · ~2,25 h",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -2018,33 +2018,33 @@
       "unit": " · 408 m",
       "sections": [
         {
-          "title": "Z jezera v dolino",
-          "body": "Od TIC-a do Planšarskega jezera in obidite po desni. Pri lovskem domu Pod Turni imajo kolesarji prost prehod v Ravensko Kočno.",
-          "body2": "Pri kmetiji Ancel asfalt preide v makadam. Mimo počivališča tematske poti in parkirišča do spodnje postaje tovorne žičnice za Češko kočo."
+          "title": "V Ravensko Kočno",
+          "body": "Od TIC se odpelji do Planšarskega jezera in ga obvozi po desni. Pri lovski koči Pod Turni zapornica kolesarje spusti naprej v Ravensko Kočno.",
+          "body2": "Za kmetijo Ancel asfalt preide v makadam. Pelji mimo počivališča tematske poti in parkirišča do spodnje postaje tovorne žičnice za Češko kočo."
         },
         {
-          "title": "Štularjeva planina",
-          "body": "Desno še dobra dva kilometra vzpona. Na planini si vzemite čas za zatrep proti Skuti in vrhovom do Golega vrha.",
-          "body2": "Spust po isti poti s pohodniki v mislih. Spet se ustavite ob jezeru, zasluži si počasen zaključek v vsakem letnem času."
+          "title": "Na Štularjevo planino",
+          "body": "Tu zavij desno za zadnja dva kilometra vzpona. Na planini si vzemi čas za pogled na Skuto in vrhove okoli nje vse do Golega vrha.",
+          "body2": "Nazaj se spusti po isti poti. Po dolini hodijo tudi pohodniki, zato ob srečanju upočasni, na poti domov pa se še enkrat ustavi ob jezeru."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Približno 2 uri 15 minut ob enakomerni vožnji. Označite možnosti ob jezeru in spoštujte skupne poti.",
-          "body2": "Ravensko Kočno odprite v Zyflow poleg Malega vrha za dan z dvema zankama in kavo ali kopanjem vmes."
+          "title": "Dobro je vedeti",
+          "body": "V enakomernem tempu ti ostane čas še za eno kratko vožnjo isti dan.",
+          "body2": "Mali vrh se začne pri istem TIC. Odpri obe turi v Zyflow in si načrtuj dan na Jezerskem."
         }
       ]
     },
     "spodnji-virnik": {
       "crumbType": "Turistična",
       "titleHtml": "spodnji virnik",
-      "lede": "Najkrajša jezerska tura: kamnolom lehnjaka, aktivni izvir in ekološka kmetija Spodnji Virnik z mlečnimi izdelki, ki jih velja odnesti.",
+      "lede": "Kratek krog do izvira, ki še vedno ustvarja kamen, in do ekološke kmetije.",
       "place": "jezersko",
       "coords": "46,40° S, 14,50° V",
       "durationHtml": "1,5 <span>h</span>",
       "distanceHtml": "9.4 <span>km</span>",
       "elevationHtml": "304 <span>m</span>",
       "difficulty": "Lahko",
-      "intro": "Spodnji Virnik je zanka radovednosti, geologija, ki se dogaja pred vami, en strm odsek, ki ga lahko prehodite, in ekološka kmetija z razgledom na Grintovce. Okoli 9,4 km in 304 m v približno 90 minutah.",
+      "intro": "Najkrajša jezerska tura je tudi najbolj nenavadna. Z Zgornjega Jezerskega se spustiš v Spodnji Kraj, ob zgornji Kokri pripelješ do starega kamnoloma lehnjaka, kjer izvir še vedno odlaga nov kamen, in se povzpneš do ekološke kmetije Spodnji Virnik. En strm klanec lahko prehodiš. Ves krog traja približno uro in pol.",
       "asideNote": "Turistična · Jezerska kolesarska pot · ~1,5 h",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -2061,33 +2061,33 @@
       "unit": " · 304 m",
       "sections": [
         {
-          "title": "V stransko dolino Kokre",
-          "body": "Iz Zgornjega Jezerskega v Spodnji Kraj in proti zgornji dolini Kokre. Desno se odpre Virnikov Grintovec, medtem ko peljete dno doline.",
-          "body2": "Po prvem vzponu pridete do skladov lehnjaka in aktivnega izvira, kjer se kalcijev karbonat še vedno odlaga. To je poučno srce ture."
+          "title": "Do kamnoloma lehnjaka",
+          "body": "Z Zgornjega Jezerskega se spusti v Spodnji Kraj in zavij proti zgornji Kokri. Ko pelješ po dnu doline, se na desni pokaže Virnikov Grintovec.",
+          "body2": "Za prvim vzponom prideš do lehnjaka in izvira, kjer se kalcijev karbonat še vedno spreminja v kamen. Zaradi tega si tu."
         },
         {
-          "title": "Kmetija in sprehod do izvira",
-          "body": "Po prečkanju potoka kratek strm vzpon proti Spodnjemu Virniku. Kolo pustite in peš do izvira; nato na kmetiji po želji siri, jogurt in skuta.",
-          "body2": "Po makadamu na glavno cesto in domov. En sunkovit odsek je prehodljiv, še vedno lahka zmaga med kratkimi turami."
+          "title": "Kmetija Spodnji Virnik",
+          "body": "Za prečkanjem potoka te kratek strm vzpon pripelje do Spodnjega Virnika. Kolo pusti za nekaj minut hoje do izvira, nato pa na kmetiji poglej, ali imajo sir, jogurt ali skuto.",
+          "body2": "S kmetije te makadam pripelje do glavne ceste in lahke vožnje nazaj na začetek."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Vzemite nahrbtnik za mlečne izdelke. Označite kmetijo in TIC, da kratka zanka ne deluje izgubljeno.",
-          "body2": "Spodnji Virnik odprite v Zyflow kot počitniški ali večerni spin poleg večjih jezerskih panoram."
+          "title": "Dobro je vedeti",
+          "body": "Če želiš kaj odnesti s kmetije, vzemi s sabo majhen nahrbtnik.",
+          "body2": "Ob daljšem bivanju je to kratka tura za večer ali dan počitka. Daljše jezerske ture odpreš ob njej v Zyflow."
         }
       ]
     },
     "trzicanka": {
       "crumbType": "Turistična",
       "titleHtml": "tržičanka",
-      "lede": "Severni cvet Kranjske rože v Tržič, staro jedro, razvaline gradu Kamen in predprostor Ljubelja, Košute ter Udin boršta.",
+      "lede": "Iz Kranja v obrtniški Tržič in nazaj po gorenjskem balkonu.",
       "place": "kranj",
       "coords": "46,24° S, 14,35° V",
       "durationHtml": "1 <span>dan</span>",
       "distanceHtml": "68 <span>km</span>",
       "elevationHtml": "850 <span>m</span>",
       "difficulty": "Srednje",
-      "intro": "Tržičanka poveže kranjsko rožo s tržiškim alpskim katalogom. Kot ciljni dan v zgodovinsko kotlino pod Karavankami ali kot pristop pred težjim prelazom naslednje jutro.",
+      "intro": "Tržičanka iz Kranja zavije proti severu, do vznožja Karavank. Z Glavnega trga se mimo Prešernovega gaja spustiš v kanjon Kokre ter mimo parka Brdo in pod Storžičem pripelješ v Tržič. Od tam pot teče po gorenjskem balkonu mimo gradu Kamen, Begunj in Brezij, preden te krog pripelje nazaj v Kranj.",
       "asideNote": "Turistična · Kranjska roža · Visit Kranj",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
@@ -2104,19 +2104,19 @@
       "unit": " · 850 m",
       "sections": [
         {
-          "title": "Proti severu v kotlino",
-          "body": "Dolinska vožnja iz Kranja gradi občutek vhoda v Tržič. Krajina se zoži; zgodovinsko jedro in industrijska dediščina ležita pod strmimi gozdnimi stenami.",
-          "body2": "Razvaline gradu Kamen so klasični stranski postanek, kratek vzpon za širok razgled nazaj po dolini."
+          "title": "Iz Kranja v Tržič",
+          "body": "Z Glavnega trga pelješ čez Maistrov trg mimo Prešernovega gaja in se spustiš v kanjon Kokre, ki se vije skozi stari Kranj.",
+          "body2": "Za parkom Brdo pot teče pod obronki Storžiča do Tržiča, mesta, kjer so obrti ljudem dajale kruh že od rimskih časov. Tu je naraven kraj za postanek."
         },
         {
-          "title": "Tržič kot vozlišče",
-          "body": "V mestu stojite na začetku K35 Ljubelj, planin pod Košuto in mehkejših makadamskih dni po Udin borštu. S Tržičanko pridete dovolj sveži, da raziščete središče.",
-          "body2": "Kavarn in oskrbe je tu več kot na visokih poteh. Zaloge napolnite, preden se zavežete čemur koli strmejšemu."
+          "title": "Po gorenjskem balkonu",
+          "body": "Za Tržičem pelješ po gorenjskem balkonu, ki je ime dobil po razgledih.",
+          "body2": "Grad Kamen, Begunje na Gorenjskem in Brezje so postanki na poti, preden se krog sklene v Kranju."
         },
         {
-          "title": "Kako z Zyflow",
-          "body": "Tržičanko shranite kot prenosni dan, nato z istega zemljevida povežite K35 ali K52. V mestu si označite polnilnico, če ste na e-kolesu.",
-          "body2": "Pot odprite v Zyflow za vodenje pristopa, nato brskajte po bližnjih alpskih linijah, ne da bi zapustili aplikacijo."
+          "title": "Preden se odpraviš",
+          "body": "Tržič ima svoje označene ture K, od lahke Poti treh zvonov do vzpona na Ljubelj. Če ostaneš čez noč, je ena od njih dober drugi dan.",
+          "body2": "Pot odpri v Zyflow, da najdeš kavarno v Tržiču in polnilnico, če pelješ z e-kolesom."
         }
       ]
     }
