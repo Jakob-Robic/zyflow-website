@@ -137,6 +137,16 @@ test("every town page builds whole (preview with drafts)", async (t) => {
       assert.match(html, /class="crumbs[^"]*"[\s\S]{0,400}href="\/cycling"/, "breadcrumb back to the hub");
       if (data.routes.length) assert.match(html, /id="routes"/, "a routes section when the town has routes");
 
+      // The route list keeps rides: 15 km or longer, or a national or international route of any
+      // length (Jakob, 2026-11-30). Shorter local routes are counted in "more in the app" only.
+      const rail = (html.match(/<div class="town-block" id="routes"[\s\S]*?(?=<div class="town-block" id="(?:stays|food)"|<figure)/) || [""])[0];
+      for (const m of rail.matchAll(/(Local|Regional|Marked|Signed) route, (\d+) km</g)) {
+        assert.ok(Number(m[2]) >= 15, `a ${m[2]} km ${m[1].toLowerCase()} route in the route list`);
+      }
+      const more = Number((rail.match(/(\d+) more signed routes? in the app/) || [0, 0])[1]);
+      const shortLocal = data.routes.filter((r) => r.length_km < 15 && !["International route", "National route"].includes(r.level));
+      assert.ok(more >= shortLocal.length, `the ${shortLocal.length} short local routes are counted in the more link (says ${more})`);
+
       // The map is on the page exactly once.
       assert.equal((html.match(/data-tour-map/g) || []).length, 1, "one map");
 

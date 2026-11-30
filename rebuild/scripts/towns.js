@@ -682,8 +682,11 @@ function listOr(items) {
  * on the map keeps a colour of its own. The rest are counted and left to the app.
  */
 const MAX_ROUTES_SHOWN = 8;
-/** Towns outside Slovenia: a route shows as a card only from this length (shorter ones are counted, and in the app). */
-const RAIL_MIN_KM_ABROAD = 15;
+/** A route shows as a card from this length (shorter ones are counted, and in the app)... */
+const RAIL_MIN_KM = 15;
+/** ...unless it is a national or international route: those always show. */
+const RAIL_ALWAYS = new Set(["International route", "National route"]);
+const inRail = (route) => route.length_km >= RAIL_MIN_KM || RAIL_ALWAYS.has(route.levelKey || route.level);
 
 /**
  * The card line for a route abroad, from the route's data: where it runs and roughly how much it
@@ -1635,9 +1638,10 @@ function renderBody(town, t, lang) {
     const link = signedRouteLink(route, t, lang, town);
     return !(link && hereHrefs.has(link.href));
   });
-  // Towns outside Slovenia: the rail keeps routes a rider would follow for a ride, 15 km or longer
-  // (Jakob, 2026-11-30: "routes of 7 km are not useful"); the short ones stay in the count and the app.
-  const railRoutes = isAbroad(town) ? notAbove.filter((route) => route.length_km >= RAIL_MIN_KM_ABROAD) : notAbove;
+  // The rail keeps routes a rider would follow for a ride: 15 km or longer, and every national or
+  // international route whatever the length of its mapped piece (G13). Jakob, 2026-11-30: "routes of
+  // 7 km are not useful". The short ones stay in the count and in the app.
+  const railRoutes = notAbove.filter(inRail);
   const signed = railRoutes.slice(0, MAX_ROUTES_SHOWN).map((route) => {
     const stops = route.name.split(STOPS).map((part) => part.trim());
     const coded = route.code && stops.length > 1;
@@ -1675,9 +1679,9 @@ function renderBody(town, t, lang) {
   const moreRoutes = hiddenRoutes
     ? `\n        <p class="town-more--cards"><a class="link link--arrow" href="{{appStoreUrl}}" data-app-modal-open>${esc(t.moreRoutes ? t.moreRoutes(hiddenRoutes) : t.more(hiddenRoutes, "signed routes"))}</a></p>`
     : "";
-  // A town abroad whose routes are all above or short keeps the section's words and map, without cards.
+  // A town whose routes are all above or short keeps the section's words and map, without cards.
   const routesNoRail =
-    !signed.length && isAbroad(town) && town.routes.length
+    !signed.length && town.routes.length
       ? `      <div class="town-block" id="routes" data-section="town.routes">
         <h2 class="town-block__title" id="routes-title">${esc((written.routes && written.routes.title) || t.routesTitle)}</h2>
         <p class="town-lead${written.routes ? " town-answer" : ""}">${esc((written.routes && written.routes.body) || t.routesLead(town))}</p>
@@ -2014,6 +2018,7 @@ function injectTown(html, page) {
 module.exports = {
   townOgSources,
   // Shared with signed-routes.js, which builds route pages from the same parts.
+  inRail,
   parts: { esc, readableHours, shortHours, usefulDesc, spokenName, cap, listAnd, listAndSl, slPl, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, photoCredit, iconFor, TEXT, TOWN_LANGS },
   showDrafts: () => SHOW_DRAFTS,
   townPath,
