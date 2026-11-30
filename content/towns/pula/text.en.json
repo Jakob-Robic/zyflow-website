@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Pula.",
-  "intro": "Pula lies at 30 m above sea level. Four signed cycle routes pass through Pula, among them EuroVelo 8 in Croatia and EuroVelo 9 in Istria. You can choose from 25 places to stay and 97 places to eat that we could confirm, and refill at 11 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "The end of EuroVelo 9, with a Roman arena by the route.",
+  "intro": "Pula lies at 30 m above sea level, at the southern end of EuroVelo 9 in Istria. If you rode it from Buje, you have 125 km and about 1,040 m of climbing behind you, over a high point of 436 m near Pazin. EuroVelo 8 also passes through, and the Arena is only about 150 metres from it.",
   "routes": {
     "title": "Cycle routes through Pula",
-    "body": "Four signed routes pass through Pula, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 in Croatia runs for 11 of its 1,124 km through the municipality. EuroVelo 9 in Istria runs for 4 of its 125 km through the municipality. Two more are local routes around Pula."
+    "body": "In town you ride EuroVelo 8, which runs for 11 km through Pula. EuroVelo 9 covers its last 4 km here. For an easy ride, Great Brijun is a 13 km local route that is almost flat. A three thousand year history runs 38 km from Bale to Vodnjan, and 3 km of it lie in Pula. Four signed routes cross Pula."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 25 confirmed places to stay in Pula. Crazy House Hostel is 20 metres from EuroVelo 8 in Croatia."
+    "body": "Crazy House Hostel is 25 metres from EuroVelo 8, and Monte Zaro, another hostel, about 480 metres. The hotels we list are further out: Park Plaza Verudela is about 1.4 km from the route and Hotel Park Plaza Arena Pula about 1.6 km. To camp, Fratarski is about 1.9 km off. We could confirm 25 places to stay in Pula."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Pula has 97 confirmed places to eat. Bonaca Restaurant & Lounge Bar is open every day from 10:00 to 23:00. Furia Restaurant is open every day from 09:00 to 18:00. Bistro Plaža is 10 metres from Great Brijun (314)."
+    "body": "Along EuroVelo 8, Bistro & Pizzeria Papillon is about 100 metres off and closed on Mondays. Pizzeria Jupiter, about 150 metres off, has pizza and Croatian dishes with tables outside. Restaurant Oaza opens at 9:00 from Monday to Saturday, and Furia Restaurant cooks fish every day from 9:00 to 18:00. Bistro Plaža sits right on the Great Brijun route, open daily from 10:00 to 18:30. In all, we could confirm 97 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 11 public water points, and 3 of them are within 150 metres of a signed route. There are 3 repair points and bike shops in town. Riding an e-bike? Pula has one public charger marked for bikes."
+    "body": "Pula has 11 public water points, but only three are within 150 metres of a signed route, so fill up when you can. There is no public repair station, but there are three bike shops: Bike Planet, Enduro bikes&stuff and TurboSport. On an e-bike, one public charger is marked for bikes."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Three sights are worth getting off the bike for. Pula Arena is 150 metres from EuroVelo 8 in Croatia. Porta Gemina is 230 metres from EuroVelo 8 in Croatia. Archaeological Museum of Istria is 270 metres from EuroVelo 8 in Croatia."
+    "body": "Pula's Roman past sits right by EuroVelo 8. The Arena, a Roman amphitheatre, is about 150 metres off, and Porta Gemina, a city gate from the 2nd century, about 230 metres. Two museums are close too: the Historical and Maritime Museum of Istria about 230 metres off, and the Archaeological Museum of Istria about 270 metres."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

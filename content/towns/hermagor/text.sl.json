@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Šmohorju.",
-  "intro": "Občina nosi ime po mestu in Preseškem jezeru, Šmohor pa leži na 602 m nadmorske višine. V Šmohorju je 7 označenih kolesarskih poti, med njimi Ziljska kolesarska pot R3 in Presseggersee Radweg (R3A). Izbiraš lahko med 47 preverjenimi nastanitvami in 32 lokali, bidon pa napolniš na 33 javnih točkah s pitno vodo.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Ravno po dolini ali več kot 1.000 m navzgor do planin.",
+  "intro": "Šmohor leži na 602 m nadmorske višine, občina pa nosi ime po mestu in Preseškem jezeru. Ziljska kolesarska pot R3 pride sem 21 km po začetku v kraju Kötschach-Mauthen in se nato položno spušča naprej po dolini proti Beljaku. Jezero ima svoj krog, iz mesta pa se poti za gorska kolesa vzpenjajo do planin in celo čez mejo v Italijo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Šmohorju vodi 7 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 85 km poti Ziljska kolesarska pot R3 jih skozi občino vodi 23. Od 14 km poti Presseggersee Radweg (R3A) jih skozi občino vodi 13. Od 13 km poti Weissensee-Radweg (R3B) jih skozi občino vodi 5. Poleg teh so še 4 lokalne poti. 3 od njih so označene za gorsko kolo."
+    "body": "Hrbtenica je Ziljska kolesarska pot R3: 85 km od kraja Kötschach-Mauthen do Beljaka, s samo približno 50 m vzpona, ko sledi dolini navzdol. Presseggersee Radweg je 14 km dolg krog s približno 30 m vzpona. Weissensee-Radweg je 13 km dolga, skoraj ravna pot iz kraja Gitschtal. Vzponi so na poteh za gorska kolesa: tura Poludniger Alm in HP3 imata vsaka približno 1.090 m vzpona, HP3 pa te na 29 km pripelje do Tablje v Italiji. Skozi Šmohor vodi 7 označenih poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Šmohorju imaš 47 preverjenih nastanitev. Gasthof Durnthaler je 10 metrov od poti Ziljska kolesarska pot R3. Booknassfeld je 70 metrov od poti Ziljska kolesarska pot R3."
+    "body": "Gasthof Durnthaler je kar ob Ziljski kolesarski poti, le nekaj metrov od nje, apartmaji Booknassfeld pa približno 70 metrov. Ob jezeru je Lake & Mountain Resort Pressegger See približno 110 metrov od poti Presseggersee Radweg. Familienhotel Ramsi je približno 350 metrov od poti po dolini. V Šmohorju smo preverili 47 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Šmohorju je 32 preverjenih lokalov, kjer lahko ješ. Bärenwirt je 10 metrov od poti Weissensee-Radweg (R3B)."
+    "body": "Ob poti Weissensee-Radweg je Bärenwirt le nekaj metrov stran in kuha regionalne jedi, Pizzeria Vinissimo pa je približno 30 metrov stran in ima odprto ob delavnikih od 10.00 do 22.00, ob nedeljah do 21.00. Blizu poti po dolini ima Zum Alois mize zunaj, približno 330 metrov od poti. Ob turi Madritsche koča Schlanitzeralm Hütte streže regionalne jedi približno 1,3 km od poti. Skupaj smo preverili 32 lokalov, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bidon lahko napolniš na 33 javnih točkah s pitno vodo, od tega 9 točk leži manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 3. Voziš e-kolo? V Šmohorju je 1 javna polnilnica za kolesa."
+    "body": "V Šmohorju je 33 javnih točk s pitno vodo, devet od njih je manj kot 150 metrov od označene poti. Tu sta dve javni servisni postaji, kolesarska trgovina pa je Bikeparadies Härle. Z e-kolesom lahko polniš na eni javni polnilnici, označeni za kolesa."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Ruine Khünburg je 1,2 km od poti Presseggersee Radweg (R3A). Golz je 900 metrov od poti Radniger Alm (HP4). Schloss Möderndorf je 280 metrov od poti Ziljska kolesarska pot R3."
+    "body": "Najlažji postanek je Schloss Möderndorf, približno 280 metrov od Ziljske kolesarske poti. Ob poti Weissensee-Radweg so razvaline gradu Priessenegg približno 520 metrov stran, od poti Presseggersee Radweg pa so razvaline gradu Khünburg približno 1,2 km. Na turi Radniger Alm je razgledni vrh Golz približno 900 metrov od poti."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

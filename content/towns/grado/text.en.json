@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Grado.",
-  "intro": "Grado lies at 2 m above sea level. Five signed cycle routes pass through Grado, among them EuroVelo 8 stage 8 in Italy and Alpe Adria Radweg. You can choose from 78 places to stay and 108 places to eat that we could confirm, and refill at 75 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Where the Alpe Adria Radweg reaches the sea.",
+  "intro": "Grado lies at 2 m above sea level, and two long routes finish here. The Alpe Adria Radweg ends after 381 km from Salzburg, and so does the Ciclovia Alpe Adria from Tarvisio. Along the coast, the Ciclovia del Mare Adriatico and EuroVelo 8 pass through, and a short flat route links Grado with Aquileia.",
   "routes": {
     "title": "Cycle routes through Grado",
-    "body": "Five signed routes pass through Grado, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 stage 8 in Italy runs for 29 of its 156 km through the municipality. Alpe Adria Radweg runs for 6 of its 381 km through the municipality. FVG 2 Ciclovia del Mare Adriatico runs for 29 of its 155 km through the municipality."
+    "body": "The riding around Grado is flat. Amare in bici n. 9 is a 12 km route from Aquileia to Grado with no climbing at all. The Ciclovia Alpe Adria brings you 170 km from Tarvisio with only about 230 m of climbing. Along the coast, the Ciclovia del Mare Adriatico reaches Grado at kilometre 60 on its way from Muggia, and both it and EuroVelo 8 run for 29 km through the municipality. Five signed routes cross Grado."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 78 confirmed places to stay in Grado. Hotel Ville Bianchi is 30 metres from Amare in bici n. 9. Villa Venezia is 100 metres from Amare in bici n. 9."
+    "body": "Hotel Ville Bianchi is about 30 metres from the Aquileia route and Villa Venezia about 100 metres. Laura e Christian Rooms is about 190 metres off the same route. Finishing the Alpe Adria Radweg? Casa di Mirea is about 200 metres from it. We could confirm 78 places to stay in Grado."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Grado has 108 confirmed places to eat. Al Pontil de' Tripoli is open every day from 19:00 to 22:00. Da Ovidio is 10 metres from Amare in bici n. 9."
+    "body": "Several of the places we list cook fish. Da Ovidio is 5 metres from the Aquileia route, with Italian and fish dishes every day at lunch and dinner. On the Alpe Adria Radweg, Duca d'Aosta, Trattoria L'Osteria and A Le Cube are all within 20 metres, each with tables outside. Da Renata, about 50 metres from EuroVelo 8, cooks fish and is closed on Tuesdays. In the evening, Al Pontil de' Tripoli is open from 19:00 to 22:00. Grado has 108 places to eat that we could confirm."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 75 public water points, and 30 of them are within 150 metres of a signed route. There are 7 repair points and bike shops in town. Riding an e-bike? Grado has four public chargers marked for bikes."
+    "body": "Grado has 75 public water points, and 30 of them are within 150 metres of a signed route. There are five public repair stations, and Mauro Bike and Speedy Bike for anything more. On an e-bike, four public chargers are marked for bikes."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Two sights are worth getting off the bike for. Grado war memorial is 10 metres from Alpe Adria Radweg. Lapidario del Duomo di Sant'Eufemia is 40 metres from Amare in bici n. 9."
+    "body": "Right by the Alpe Adria Radweg, 14 metres off, stands a memorial to the people of Grado who fell in Austro-Hungarian uniform in the First World War. The Lapidario del Duomo di Sant'Eufemia, a museum by the cathedral, is 40 metres from the Aquileia route."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

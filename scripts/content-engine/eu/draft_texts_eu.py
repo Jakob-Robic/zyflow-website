@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Draft text.en.json, text.de.json and text.sl.json for the wave 1 towns outside Slovenia.
 
+NOTE (2026-11-30): the published texts (text.en.json, text.sl.json of the published towns) are
+hand-edited in the story style Jakob approved on 2026-11-30. They must not be regenerated over;
+this script only writes drafts for towns without text files, and --force never touches a
+published file. Keep it that way.
+
     python3 scripts/content-engine/eu/draft_texts_eu.py            (writes only towns without text files)
     python3 scripts/content-engine/eu/draft_texts_eu.py --force    (rewrites every draft; never a published one)
 

@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Gradežu.",
-  "intro": "Gradež leži na 2 m nadmorske višine. V Gradežu je 5 označenih kolesarskih poti, med njimi 8. etapa EuroVela 8 v Italiji in Alpe Adria Radweg. Izbiraš lahko med 78 preverjenimi nastanitvami in 108 lokali, bidon pa napolniš na 75 javnih točkah s pitno vodo.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Kjer Alpe Adria Radweg pride do morja.",
+  "intro": "Gradež leži na 2 m nadmorske višine in tu se končata dve dolgi poti. Alpe Adria Radweg se tu konča po 381 km iz Salzburga, prav tako Ciclovia Alpe Adria iz Trbiža. Ob obali skozi mesto peljeta Ciclovia del Mare Adriatico in EuroVelo 8, kratka ravna pot pa povezuje Gradež z Oglejem.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Gradežu vodi 5 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 156 km poti 8. etapa EuroVela 8 v Italiji jih skozi občino vodi 29. Od 381 km poti Alpe Adria Radweg jih skozi občino vodi 6. Od 155 km poti FVG 2 Ciclovia del Mare Adriatico jih skozi občino vodi 29."
+    "body": "Okoli Gradeža je vožnja ravna. Amare in bici n. 9 je 12 km dolga pot od Ogleja do Gradeža brez vsakega vzpona. Ciclovia Alpe Adria te pripelje 170 km daleč iz Trbiža s samo približno 230 m vzpona. Ob obali pride Ciclovia del Mare Adriatico v Gradež na 60. kilometru od Milj, ona in EuroVelo 8 pa skozi občino peljeta po 29 km. Skozi Gradež vodi 5 označenih poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Gradežu imaš 78 preverjenih nastanitev. Hotel Ville Bianchi je 30 metrov od poti Amare in bici n. 9. Villa Venezia je 100 metrov od poti Amare in bici n. 9."
+    "body": "Hotel Ville Bianchi je približno 30 metrov od poti iz Ogleja, Villa Venezia pa približno 100 metrov. Laura e Christian Rooms je približno 190 metrov od iste poti. Končuješ pot Alpe Adria Radweg? Casa di Mirea je približno 200 metrov od nje. V Gradežu smo preverili 78 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Gradežu je 108 preverjenih lokalov, kjer lahko ješ. Al Pontil de' Tripoli ima odprto vsak dan od 19.00 do 22.00. Da Ovidio je 10 metrov od poti Amare in bici n. 9."
+    "body": "Več lokalov, ki jih navajamo, kuha ribe. Da Ovidio je 5 metrov od poti iz Ogleja, z italijanskimi in ribjimi jedmi vsak dan za kosilo in večerjo. Ob poti Alpe Adria Radweg so Duca d'Aosta, Trattoria L'Osteria in A Le Cube vsi trije manj kot 20 metrov stran in z mizami zunaj. Da Renata, približno 50 metrov od poti EuroVelo 8, kuha ribe in je ob torkih zaprta. Zvečer ima Al Pontil de' Tripoli odprto od 19.00 do 22.00. Skupaj smo preverili 108 lokalov, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bidon lahko napolniš na 75 javnih točkah s pitno vodo, od tega 30 točk leži manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 7. Voziš e-kolo? V Gradežu so 4 javne polnilnice za kolesa."
+    "body": "V Gradežu je 75 javnih točk s pitno vodo, 30 od njih je manj kot 150 metrov od označene poti. Tu je pet javnih servisnih postaj, za več pa Mauro Bike in Speedy Bike. Z e-kolesom lahko polniš na štirih javnih polnilnicah, označenih za kolesa."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Dve znamenitosti sta vredni, da stopiš s kolesa. In ricordo dei concittadini Gradesi caduti con l'uniforme Austro-Ungarica nella Grande Guerra je 10 metrov od poti Alpe Adria Radweg. Lapidario del Duomo di Sant'Eufemia je 40 metrov od poti Amare in bici n. 9."
+    "body": "Kar ob poti Alpe Adria Radweg, 14 metrov stran, stoji spomenik meščanom Gradeža, ki so v prvi svetovni vojni padli v avstro-ogrski uniformi. Muzej Lapidario del Duomo di Sant'Eufemia ob stolnici je 40 metrov od poti iz Ogleja."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

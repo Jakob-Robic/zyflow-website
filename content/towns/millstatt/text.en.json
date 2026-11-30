@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Millstatt am See.",
-  "intro": "Millstatt lies on the Millstätter See, at 611 m above sea level. Four signed cycle routes pass through Millstatt am See, among them Millstätter See Radweg (R2B). You can choose from 36 places to stay and 15 places to eat that we could confirm, and refill at 14 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Roll along the lake, or take on the long climb above it.",
+  "intro": "Millstatt lies on the Millstätter See, at 611 m above sea level. The lake route runs right through town, and most of the beds, cafés and sights we list are less than 150 metres from it. For mountain bikes, three marked routes start in Millstatt, from two short trails to a 49 km day out.",
   "routes": {
     "title": "Cycle routes through Millstatt am See",
-    "body": "Four signed routes pass through Millstatt am See, so you can follow the signs out of town instead of planning your own line. Millstätter See Radweg (R2B) runs for 8 of its 28 km through the municipality. Three more are local routes around Millstatt am See. Three of them are marked for mountain bikes."
+    "body": "The Millstätter See Radweg is the easy ride: 28 km with about 70 m of climbing. The Millstätter Alm Tour is the hard one, 49 km on a mountain bike with about 1,510 m of climbing. In between, the Nockbike Millstätter Hometrail and the Schluchtentrail are short trails of 6 and 5 km. Four signed routes cross Millstatt."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 36 confirmed places to stay in Millstatt am See. Villa Margarethe is 30 metres from Millstätter See Radweg (R2B). Villa Verdin is 50 metres from Millstätter See Radweg (R2B)."
+    "body": "Most of the places we list are on the lake route. Villa Margarethe is 30 metres from it, Villa Verdin and Pension Sedlak about 50 metres, and Seeglück Hotel Die Forelle about 100 metres. To camp, Camping Neubauer is about 150 metres off. We could confirm 36 places to stay in Millstatt."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Millstatt am See has 15 confirmed places to eat. Lindenhof Wirtshaus is open every day from 11:00 to 23:00. Due Cuori e un Prosciutto is 20 metres from Millstätter See Radweg (R2B)."
+    "body": "You don't have to go far for lunch: four places are within 40 metres of the lake route. Lindenhof Wirtshaus cooks regional food every day from 11:00 to 23:00. Due Cuori e un Prosciutto has pizza and ice cream from 11:30 and is closed on Tuesdays. Kinocafe Millstatt has tables outside and is closed on Mondays, and Pizzeria Peppino is open Wednesday to Sunday from 12:00. In all, we could confirm 15 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 14 public water points, and 8 of them are within 150 metres of a signed route. There are 4 repair points and bike shops in town. Riding an e-bike? Millstatt am See has no public charger marked for bikes. The nearest is Charging Station in Radenthein, 6.2 km away."
+    "body": "Millstatt has 14 public water points, and eight are within 150 metres of a signed route. For repairs there are two public repair stations and two bike shops. On an e-bike, plan your charging: Millstatt has no public charger marked for bikes, and the nearest is in Radenthein, 6.2 km away."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Two sights are worth getting off the bike for. Schloss Heroldeck is 70 metres from Millstätter See Radweg (R2B). Stift Millstatt Kreuzgang is 80 metres from Millstätter See Radweg (R2B)."
+    "body": "Two old buildings stand right by the lake route. Schloss Heroldeck is about 70 metres from it, and the cloister of Millstatt Abbey, now a museum, about 80 metres."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

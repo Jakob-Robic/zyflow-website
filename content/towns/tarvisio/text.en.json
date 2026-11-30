@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Tarvisio.",
-  "intro": "Tarvisio lies at 754 m above sea level. Four signed cycle routes pass through Tarvisio, among them Alpe Adria Radweg and Kolesarska Jakobova pot: Gorenjska veja. You can choose from 20 places to stay and 41 places to eat that we could confirm, and refill at 42 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "The border town where the ride down to the Adriatic begins.",
+  "intro": "Tarvisio lies at 754 m above sea level, the first Italian town on the Alpe Adria Radweg. You reach it at kilometre 225, coming over from Villach. Here the Ciclovia Alpe Adria starts its 170 km to Grado, and since Grado is at sea level, you lose most of that height on the way. The Kolesarska Jakobova pot also sets off from here, on its 137 km Gorenjska branch.",
   "routes": {
     "title": "Cycle routes through Tarvisio",
-    "body": "Four signed routes pass through Tarvisio, so you can follow the signs out of town instead of planning your own line. Alpe Adria Radweg runs for 15 of its 381 km through the municipality. Kolesarska Jakobova pot: Gorenjska veja runs for 15 of its 137 km through the municipality. Ciclovia Alpe Adria (FVG 1) runs for 15 of its 170 km through the municipality."
+    "body": "The big one is the Alpe Adria Radweg, 381 km from Salzburg to Grado, with 15 km in Tarvisio. The Ciclovia Alpe Adria also runs to Grado, with only about 230 m of climbing over its 170 km. Heading for Gorenjska? The Jakobova pot is 137 km with about 690 m of climbing, and a 9 km branch of the Ciclovia Alpe Adria leads to the Fusine border crossing. Four signed routes cross Tarvisio."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 20 confirmed places to stay in Tarvisio. Hotel Raibl is 140 metres from Alpe Adria Radweg."
+    "body": "Hotel Raibl is about 140 metres from the Alpe Adria Radweg. B&B Al Sentiero di Charly and B&B Al Buondì are about 300 and 340 metres off, and Hotel Il Cervo about 440 metres. We could confirm 20 places to stay in Tarvisio."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Tarvisio has 41 confirmed places to eat. Ex Posta is 10 metres from Alpe Adria Radweg."
+    "body": "The restaurants line the route through town. Ex Posta and Ristorante Italia are both about 10 metres off, with Italian and regional food. Adriatico Ristorante, about 40 metres off, cooks Italian food and seafood every day, from 12:00 to 14:30 and from 18:00 to 21:30. Il Ristorantino is 50 metres away. In all, we could confirm 41 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 42 public water points, and 9 of them are within 150 metres of a signed route. There are 2 repair points and bike shops in town. Riding an e-bike? Tarvisio has two public chargers marked for bikes."
+    "body": "Tarvisio has 42 public water points, and nine are within 150 metres of a signed route. There is one public repair station, and Baldan Sport is the bike shop. On an e-bike, two public chargers are marked for bikes."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Three sights are worth getting off the bike for. Weissenfels Castle is 940 metres from Ciclovia Alpe Adria Diramazione Valico di Fusine (FVG1a). Forte del Lago Predil is 9.5 km from Alpe Adria Radweg. Museo Minerario is 7.1 km from Alpe Adria Radweg."
+    "body": "Weissenfels Castle is about 940 metres off the branch to the Fusine crossing. Two bigger detours lead away from the main route: the Forte del Lago Predil, an Austro-Hungarian fort, is about 9.5 km off, and the Museo Minerario, a mining museum, about 7.1 km."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

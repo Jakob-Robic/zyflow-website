@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v kraju Pörtschach.",
-  "intro": "Pörtschach leži ob Vrbskem jezeru, na 461 m nadmorske višine. V kraju Pörtschach so 3 označene kolesarske poti, med njimi Wörthersee Radweg (R4) in Moosburger Radweg (R2F). Izbiraš lahko med 35 preverjenimi nastanitvami in 11 lokali, bidon pa napolniš na 3 javnih točkah s pitno vodo.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Kratek del ob jezeru, kjer se je vredno ustaviti.",
+  "intro": "Pörtschach leži ob Vrbskem jezeru, na 461 m nadmorske višine. Pot Wörthersee Radweg tu pelje 5 km, zato je to kraj, ki ga prevoziš na poti med krajem Wernberg in Celovcem, ali pa v njem prespiš. Moosburger Radweg pride iz kraja Moosburg in se konča tu, kratek krog za gorska kolesa pa se nad krajem povzpne približno 200 m.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V kraju Pörtschach vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 32 km poti Wörthersee Radweg (R4) jih skozi občino vodi 5. Od 6 km poti Moosburger Radweg (R2F) jih skozi občino vodi 2. Poleg teh je še 1 lokalna pot. Ena od njih je označena za gorsko kolo."
+    "body": "Glavna pot je Wörthersee Radweg, ravna in lahka, s približno 30 m vzpona na 32 km. Moosburger Radweg je 6 km dolga povezava iz kraja Moosburg, ki se konča tu. Z gorskim kolesom izberi Bannwaldtour, 8 km dolg krog s približno 200 m vzpona. Skozi Pörtschach vodijo 3 označene poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V kraju Pörtschach imaš 35 preverjenih nastanitev. Hotel Kärntnerhof je 20 metrov od poti Wörthersee Radweg (R4). Ferienhaus Simon je 20 metrov od poti Moosburger Radweg (R2F)."
+    "body": "Več hotelov je kar ob poti ob jezeru. Hotel Kärntnerhof je 20 metrov od nje, Astoria približno 80 metrov, Schlossvilla Miralago pa približno 110 metrov. Ob poti Moosburger Radweg je Ferienhaus Simon 20 metrov stran. V kraju Pörtschach smo preverili 35 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V kraju Pörtschach je 11 preverjenih lokalov, kjer lahko ješ. Restaurant Magnolia ima odprto vsak dan od 11.30 do 22.00. Pörtschacher Stüberl je 40 metrov od poti Wörthersee Radweg (R4)."
+    "body": "Dva postanka sta ob poti Wörthersee Radweg. Restaurant Magnolia, približno 90 metrov od poti, ima odprto vsak dan od 11.30 do 22.00. Tudi Astoria je približno 90 metrov stran, kuha regionalne jedi in ima mize zunaj. Skupaj smo preverili 11 lokalov, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bidon lahko napolniš na 3 javnih točkah s pitno vodo, od tega 1 točka leži manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 2. Voziš e-kolo? V kraju Pörtschach sta 2 javni polnilnici za kolesa."
+    "body": "Za vodo poskrbi vnaprej: v kraju Pörtschach so tri javne točke s pitno vodo in le ena je manj kot 150 metrov od označene poti. Tu je ena javna servisna postaja, kolesarska trgovina pa je Sione Bikes & Framesets. Voziš e-kolo? Dve javni polnilnici sta označeni za kolesa."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Burgruine Leonstein je 240 metrov od poti Wörthersee Radweg (R4). Schloss Leonstain je 20 metrov od poti Wörthersee Radweg (R4). Werzer's Badehaus (anno 1895) je 170 metrov od poti Wörthersee Radweg (R4)."
+    "body": "Ob poti ob jezeru se kar vrstijo postanki. Schloss Leonstain je 20 metrov od nje. Razgledna točka Hohe Gloriette je približno 120 metrov stran, Werzerjevo kopališče iz leta 1895 pa približno 170 metrov. Razvaline gradu Leonstein so približno 240 metrov od poti."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

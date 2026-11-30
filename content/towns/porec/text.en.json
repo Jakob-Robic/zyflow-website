@@ -1,23 +1,23 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Poreč.",
-  "intro": "Poreč lies at 29 m above sea level. Five signed cycle routes pass through Poreč, among them EuroVelo 8 in Croatia and Parenzana (PRZ). You can choose from 46 places to stay and 90 places to eat that we could confirm, and refill at 9 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Where the Parenzana ends, back by the sea.",
+  "intro": "Poreč lies at 29 m above sea level, and it is where the Parenzana ends, 118 km after Muggia. EuroVelo 8 runs through town along the coast. Inland, the Staza sv. Maura makes a loop from town, and the route of a Giro d'Italia stage comes in from Buje.",
   "routes": {
     "title": "Cycle routes through Poreč",
-    "body": "Five signed routes pass through Poreč, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 in Croatia runs for 12 of its 1,124 km through the municipality. Parenzana (PRZ) runs for 9 of its 118 km through the municipality. Staza sv. Maura (142) runs for 17 of its 38 km through the municipality. One more is a local route around Poreč."
+    "body": "If you are finishing the Parenzana, you have about 770 m of climbing behind you, and its high point near Grožnjan. The Staza sv. Maura is a 38 km loop with about 220 m of climbing. The Giro stage route is 51 km from Buje with about 230 m. For a big day, 98 km for 98 views climbs about 1,100 m on its way from Karojba to Motovun. EuroVelo 8 covers 12 km here. Five signed routes cross Poreč."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 46 confirmed places to stay in Poreč. Valamar Parentino Hotel is 120 metres from EuroVelo 8 in Croatia. Boutique Camping Materada Beach is 140 metres from EuroVelo 8 in Croatia."
+    "body": "Valamar Parentino Hotel is about 120 metres from EuroVelo 8, Boutique Camping Materada Beach about 140 metres and Apartments Bellevue Plava Laguna about 160 metres. At the end of the Parenzana, Villa Birikina is about 260 metres from the route. We could confirm 46 places to stay in Poreč."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Poreč has 90 confirmed places to eat. Ćakula Konoba is open Tuesday to Sunday, 12:30 to 21:30. Spinnaker is open Tuesday to Sunday, 18:00 to 00:00. Imbiss-Baderna is 30 metres from 98 KM FOR 98 VIEWS (281)."
+    "body": "Finishing the Parenzana? Birikin is about 260 metres from it, with pizza every day from 12:00 to 23:00. Along EuroVelo 8, Umi Asian Streetfood is about 70 metres off and opens every day at 11:00, at 12:00 on Sundays. Ćakula Konoba opens Tuesday to Sunday at 12:30, and Bacchhus is open every day from 10:00 to 1:00. Imbiss-Baderna, 30 metres from the Karojba route, opens at 7:00 except on Sundays. Poreč has 90 places to eat that we could confirm."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 9 public water points, and 6 of them are within 150 metres of a signed route. There are 7 repair points and bike shops in town. Riding an e-bike? Poreč has one public charger marked for bikes."
+    "body": "Poreč has nine public water points, and six are within 150 metres of a signed route. There are four public repair stations and three bike shops. On an e-bike, one public charger is marked for bikes."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

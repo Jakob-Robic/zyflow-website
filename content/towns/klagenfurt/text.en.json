@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Klagenfurt.",
-  "intro": "Klagenfurt lies on the Wörthersee, at 446 m above sea level. Twelve signed cycle routes pass through Klagenfurt, among them Görtschitztalweg (R7A) and Friesacherweg (R7). You can choose from 36 places to stay and 142 places to eat that we could confirm, and refill at 49 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Twelve routes start or end here: where to ride, stay and stop.",
+  "intro": "Klagenfurt lies on the Wörthersee, at 446 m above sea level, and the lake routes all finish here. You can come from Velden along the south shore, or on the Wörthersee Radweg, which starts in Wernberg. The Ossiacher See Radweg brings you 47 km from Villach, past a second lake. Then the routes fan out again, north to Friesach, east to Völkermarkt and south to Ferlach, so the town works as a finish line and as a base.",
   "routes": {
     "title": "Cycle routes through Klagenfurt",
-    "body": "Twelve signed routes pass through Klagenfurt, so you can follow the signs out of town instead of planning your own line. Görtschitztalweg (R7A) runs for 10 of its 64 km through the municipality. Friesacherweg (R7) runs for 9 of its 54 km through the municipality. Ossiacher See Radweg (R2) runs for 8 of its 47 km through the municipality. Four more are local routes around Klagenfurt. One of them is marked for mountain bikes."
+    "body": "Which way you head out depends on how much climbing you want. The Friesacherweg is the easy one: 54 km to Friesach with only about 40 m of climbing. The Görtschitztalweg asks more, 64 km to Mühlen and about 520 m up. For a shorter ride, the Loiblweg takes you 15 km to Ferlach, and the Völkermarkter Radweg 29 km to Völkermarkt. On a mountain bike, the Virunum-Tour climbs about 610 m in 20 km to Magdalensberg. Twelve signed routes start or end in Klagenfurt."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 36 confirmed places to stay in Klagenfurt. Atrigon Dachhotel is 20 metres from Friesacherweg (R7). Campingplatz Klagenfurt am Wörthersee is 110 metres from Wörthersee Radweg (R4)."
+    "body": "Two hotels sit right on the Friesacherweg: the Atrigon Dachhotel, 20 metres from it, and the Sandwirth, about 180 metres. If you would rather camp by the water, Campingplatz Klagenfurt am Wörthersee is about 110 metres from the Wörthersee Radweg. The Jugendgästehaus Klagenfurt, a hostel, is about 1.1 km from the same route. In all, we could confirm 36 places to stay."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Klagenfurt has 142 confirmed places to eat. La Bottega is open Monday to Saturday, 11:30 to 23:00. Le Burger is 40 metres from Friesacherweg (R7)."
+    "body": "Many of the stops are on the Friesacherweg where it runs through town. Le Burger is 40 metres off and opens at 11:00 every day, staying open until 22:30 on Fridays and Saturdays. Das Kulinarium, about 140 metres off, cooks regional food from 11:30; on Wednesdays and Thursdays it closes at 15:00. For coffee, Café im LustGARTEN is open on weekdays from 10:00 to 22:00 and on Saturdays until 15:00. Klagenfurt has 142 places to eat that we could confirm."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 49 public water points, and 20 of them are within 150 metres of a signed route. There are 26 repair points and bike shops in town. Riding an e-bike? Klagenfurt has four public chargers marked for bikes."
+    "body": "Klagenfurt has 49 public water points, and 20 of them are within 150 metres of a signed route. For repairs you have 15 public repair stations and 11 bike shops. On an e-bike, four public chargers are marked for bikes."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Three sights are worth getting off the bike for. Museum Moderner Kunst Kärnten is 130 metres from Friesacherweg (R7). trinity column Klagenfurt is 60 metres from Friesacherweg (R7). Eboardmuseum is 250 metres from Friesacherweg (R7)."
+    "body": "Through the centre, the Friesacherweg takes you past the sights with no detour. The Maria Theresa monument is 30 metres off and the Trinity Column 60 metres. The Museum Moderner Kunst Kärnten is about 130 metres away, and the Eboardmuseum 250 metres."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
