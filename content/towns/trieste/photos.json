@@ -18,22 +18,6 @@
    ]
   },
   {
-   "author": "Tiesse at Italian Wikipedia",
-   "licence": "Public domain",
-   "licence_url": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Barcola_(TS)_Il_Lungomare_005.jpg",
-   "width": 1920,
-   "original": [
-    3072,
-    2304
-   ],
-   "src": "./assets/images/towns/trieste/photo-2.jpg",
-   "file": "Barcola (TS) Il Lungomare 005.jpg",
-   "caption": "The seaside promenade at Barcola, Trieste.",
-   "caption_de": "Die Strandpromenade von Barcola in Triest.",
-   "caption_sl": "Obalno sprehajališče v Barkovljah v Trstu."
-  },
-  {
    "author": "Michael Newman",
    "licence": "CC BY 3.0",
    "licence_url": "https://creativecommons.org/licenses/by/3.0",
@@ -64,6 +48,22 @@
    "caption": "The waterfront and harbour of Trieste on a clear spring day.",
    "caption_de": "Die Uferpromenade und der Hafen von Triest an einem klaren Frühlingstag.",
    "caption_sl": "Obala in pristanišče v Trstu na jasen spomladanski dan."
+  },
+  {
+   "author": "JensKunstfreund",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blick_auf_die_Molo_Audace_von_Triest_01.jpg",
+   "width": 1920,
+   "original": [
+    3990,
+    2515
+   ],
+   "src": "./assets/images/towns/trieste/photo-2.jpg",
+   "file": "Blick auf die Molo Audace von Triest 01.jpg",
+   "caption": "The Molo Audace and the harbour of Trieste from the Scala Santa.",
+   "caption_de": "Der Molo Audace und der Hafen von Triest von der Scala Santa aus.",
+   "caption_sl": "Pomol Molo Audace in tržaško pristanišče s Scala Santa."
   }
  ]
 }

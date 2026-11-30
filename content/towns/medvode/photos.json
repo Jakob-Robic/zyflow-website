@@ -7,7 +7,8 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Dng_kamniske_DT.jpg",
-      "caption": "Valburga with the Lazarini manor and the Kamnik-Savinja Alps behind, Municipality of Medvode."
+      "caption": "Valburga with the Lazarini manor and the Kamnik-Savinja Alps behind, Municipality of Medvode.",
+      "caption_sl": "Valburga z Lazarinijevim dvorcem in Kamniško-Savinjskimi Alpami v ozadju, občina Medvode."
     },
     {
       "author": "Savinjc",
@@ -25,21 +26,6 @@
       "caption_sl": "Sora v Medvodah, pred sotočjem s Savo."
     },
     {
-      "author": "Lars Plougmann from United States",
-      "licence": "CC BY-SA 4.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Church_and_Smarna_Gora_(54891653148).jpg",
-      "width": 1920,
-      "original": [
-        4039,
-        2935
-      ],
-      "src": "./assets/images/towns/medvode/photo-2.jpg",
-      "file": "Church and Smarna Gora (54891653148).jpg",
-      "caption": "A church in the fields, with Šmarna gora behind.",
-      "caption_sl": "Cerkev sredi polj, v ozadju Šmarna gora."
-    },
-    {
       "author": "Kasius Klej",
       "licence": "CC BY 3.0",
       "licence_url": "https://creativecommons.org/licenses/by/3.0",
@@ -51,8 +37,23 @@
       ],
       "src": "./assets/images/towns/medvode/photo-3.jpg",
       "file": "Pašnik - panoramio.jpg",
-      "caption": "Sheep on a pasture at Zavrh pod Šmarno goro.",
-      "caption_sl": "Ovce na pašniku v Zavrhu pod Šmarno goro."
+      "caption": "Sheep on a pasture in the Medvode countryside.",
+      "caption_sl": "Ovce na pašniku v okolici Medvod."
+    },
+    {
+      "author": "Doremo",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rakovnik_Medvode_Slovenia_2.jpg",
+      "width": 1920,
+      "original": [
+        5184,
+        3586
+      ],
+      "src": "./assets/images/towns/medvode/photo-2.jpg",
+      "file": "Rakovnik Medvode Slovenia 2.jpg",
+      "caption": "Rakovnik, a village in Medvode municipality, below wooded hills.",
+      "caption_sl": "Rakovnik, vas v občini Medvode, pod gozdnatimi griči."
     }
   ],
   "hero": "./assets/images/towns/medvode/hero.jpg",

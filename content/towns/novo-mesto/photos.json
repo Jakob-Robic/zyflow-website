@@ -7,7 +7,8 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Novo_mesto_2.jpg",
-      "caption": "Novo mesto old town on the bend of the Krka river."
+      "caption": "Novo mesto old town on the bend of the Krka river.",
+      "caption_sl": "Staro mestno jedro Novega mesta v okljuku Krke."
     },
     {
       "author": "gov.si",
@@ -40,19 +41,19 @@
       "caption_sl": "Novo mesto z Marofa na junijski večer."
     },
     {
-      "author": "Petar Milošević",
+      "author": "Andrejj",
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Samuel_Fernandez_Garcia_at_finish_of_Stage_5,_2026_Tour_of_Slovenia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Brv_Loka,_Novo_mesto.jpg",
       "width": 1920,
       "original": [
-        7275,
-        4741
+        4000,
+        3000
       ],
       "src": "./assets/images/towns/novo-mesto/photo-3.jpg",
-      "file": "Samuel Fernandez Garcia at finish of Stage 5, 2026 Tour of Slovenia.jpg",
-      "caption": "A stage finish of the 2026 Tour of Slovenia in Novo mesto.",
-      "caption_sl": "Cilj etape Dirke po Sloveniji 2026 v Novem mestu."
+      "file": "Brv Loka, Novo mesto.jpg",
+      "caption": "The Loka footbridge over the Krka in Novo mesto, in spring.",
+      "caption_sl": "Brv v Loki čez Krko v Novem mestu, spomladi."
     }
   ],
   "hero": "./assets/images/towns/novo-mesto/hero.jpg",

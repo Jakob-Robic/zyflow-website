@@ -34,22 +34,6 @@
    "caption_sl": "Zahodni konec Vrbskega jezera nad Vrbo, poleti."
   },
   {
-   "author": "Michielverbeek",
-   "licence": "CC BY-SA 4.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Tussen_Frojach_en_Sankt_Martin,_de_Drau_IMG_1857_2019-08-11_12.15.jpg",
-   "width": 1920,
-   "original": [
-    4913,
-    2963
-   ],
-   "src": "./assets/images/towns/velden/photo-3.jpg",
-   "file": "Tussen Frojach en Sankt Martin, de Drau IMG 1857 2019-08-11 12.15.jpg",
-   "caption": "The Drava between Frojach and Sankt Martin.",
-   "caption_de": "Die Drau zwischen Frojach und Sankt Martin.",
-   "caption_sl": "Drava med Frojachom in Sankt Martinom."
-  },
-  {
    "author": "Johann Jaritz",
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -64,6 +48,22 @@
    "caption": "The casino and the shore promenade Am Corso in Velden.",
    "caption_de": "Das Casino und die Uferpromenade Am Corso in Velden.",
    "caption_sl": "Igralnica in obalno sprehajališče Am Corso v Vrbi."
+  },
+  {
+   "author": "Michielverbeek",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Velden_am_W%C3%B6rthersee,_de_W%C3%B6rthersee_IMG_1888_2019-08-11_14.25.jpg",
+   "width": 1920,
+   "original": [
+    4872,
+    3248
+   ],
+   "src": "./assets/images/towns/velden/photo-3.jpg",
+   "file": "Velden am Wörthersee, de Wörthersee IMG 1888 2019-08-11 14.25.jpg",
+   "caption": "The Wörthersee at Velden in summer.",
+   "caption_de": "Der Wörthersee bei Velden im Sommer.",
+   "caption_sl": "Vrbsko jezero pri Vrbi poleti."
   }
  ]
 }

@@ -34,22 +34,6 @@
    "caption_sl": "Strehe Pulja, v daljavi arena."
   },
   {
-   "author": "Fr0nt",
-   "licence": "CC BY-SA 3.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Air_-_panoramio_-_Fr0nt.jpg",
-   "width": 1920,
-   "original": [
-    2035,
-    1527
-   ],
-   "src": "./assets/images/towns/pula/photo-3.jpg",
-   "file": "Air - panoramio - Fr0nt.jpg",
-   "caption": "The coast and fields of southern Istria around Pula, from the air.",
-   "caption_de": "Küste und Felder Südistriens rund um Pula, aus der Luft.",
-   "caption_sl": "Obala in polja južne Istre okoli Pulja, iz zraka."
-  },
-  {
    "author": "lienyuan lee",
    "licence": "CC BY 3.0",
    "licence_url": "https://creativecommons.org/licenses/by/3.0",
@@ -64,6 +48,22 @@
    "caption": "Sailing boats in the ACI marina in Pula.",
    "caption_de": "Segelboote in der ACI-Marina in Pula.",
    "caption_sl": "Jadrnice v marini ACI v Pulju."
+  },
+  {
+   "author": "Orlovic",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Stoja_peninsula_with_Medulin.jpg",
+   "width": 1920,
+   "original": [
+    2515,
+    1845
+   ],
+   "src": "./assets/images/towns/pula/photo-3.jpg",
+   "file": "Stoja peninsula with Medulin.jpg",
+   "caption": "The coastline at Stoja in Pula.",
+   "caption_de": "Die Küste bei Stoja in Pula.",
+   "caption_sl": "Obala pri Stoji v Pulju."
   }
  ]
 }
