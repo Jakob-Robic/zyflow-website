@@ -591,7 +591,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 19,
-   "km_inside": 12,
+   "km_inside": 11,
    "website": null,
    "line": {
     "type": "LineString",
@@ -850,7 +850,10 @@
      ]
     ]
    },
-   "ref": "2. Gorizia - Gradisca d'Isonzo"
+   "ref": "2. Gorizia - Gradisca d'Isonzo",
+   "from": "Gradisca d'Isonzo",
+   "to": "Gorizia",
+   "climb_m": 70
   },
   {
    "id": "osm-12632034",
@@ -1163,17 +1166,20 @@
      ]
     ]
    },
-   "ref": "1. Gorizia - Cormons/Collio"
+   "ref": "1. Gorizia - Cormons/Collio",
+   "from": "Gorizia",
+   "to": "Cormons",
+   "climb_m": 80
   },
   {
    "id": "osm-2371598",
    "osm_id": 2371598,
    "color": "#7C3AED",
    "code": "FVG 3",
-   "name": "Ciclovia Pedemontana",
+   "name": "FVG 3 Ciclovia Pedemontana",
    "level": "Regional route",
    "kind": "bicycle",
-   "length_km": 181,
+   "length_km": 170,
    "km_inside": 8,
    "website": null,
    "line": {
@@ -1421,7 +1427,16 @@
      ]
     ]
    },
-   "ref": "FVG 3"
+   "ref": "FVG 3",
+   "names": {
+    "en": "FVG 3 Ciclovia Pedemontana",
+    "de": "FVG 3 Ciclovia Pedemontana",
+    "sl": "FVG 3 Ciclovia Pedemontana"
+   },
+   "from": "Gorizia",
+   "to": "Sacile",
+   "climb_m": 560,
+   "page": "fvg3-ciclovia-pedemontana"
   },
   {
    "id": "osm-3588154",
@@ -1432,7 +1447,7 @@
    "level": "Marked route",
    "kind": "mtb",
    "length_km": 20,
-   "km_inside": 16,
+   "km_inside": 15,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2163,7 +2178,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Gorizia",
+   "to": "Gorizia",
+   "climb_m": 270
   },
   {
    "id": "osm-12452115",
@@ -2174,7 +2192,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 22,
-   "km_inside": 16,
+   "km_inside": 15,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2917,7 +2935,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Gorizia",
+   "to": "Gorizia",
+   "climb_m": 340
   }
  ],
  "featured": [],

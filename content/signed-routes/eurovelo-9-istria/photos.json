@@ -1,0 +1,20 @@
+{
+ "_note": "Photos for this route page, chosen by a person (2026-11-30, wave 1). cover: the route's cover on route cards and its share image, a Commons photo fetched at 1920 px through scripts/content-engine/eu/photos.py (passes the card rule). The export job never writes or deletes this file.",
+ "cover": {
+  "kind": "photo",
+  "src": "./assets/images/signed-routes/eurovelo-9-istria/cover.jpg",
+  "author": "Modzzak",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Abyss_of_Pazin,_Northwest_Croatia.JPG",
+  "width": 1920,
+  "original": [
+   2816,
+   2112
+  ],
+  "caption": "The Pazin abyss.",
+  "caption_de": "Die Pazinska jama.",
+  "caption_sl": "Pazinska jama.",
+  "chosen": "by hand: sight 7345302f, a landmark on the route and not the hero of a town it passes"
+ }
+}

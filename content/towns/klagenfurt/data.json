@@ -1634,7 +1634,10 @@
      ]
     ]
    },
-   "ref": "R7A"
+   "ref": "R7A",
+   "from": "Klagenfurt am Wörthersee",
+   "to": "Mühlen",
+   "climb_m": 520
   },
   {
    "id": "osm-1607000",
@@ -1645,7 +1648,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 54,
-   "km_inside": 10,
+   "km_inside": 9,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1884,7 +1887,10 @@
      ]
     ]
    },
-   "ref": "R7"
+   "ref": "R7",
+   "from": "Friesach",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 40
   },
   {
    "id": "osm-1165340",
@@ -1895,7 +1901,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 47,
-   "km_inside": 9,
+   "km_inside": 8,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2082,7 +2088,10 @@
      ]
     ]
    },
-   "ref": "R2"
+   "ref": "R2",
+   "from": "Villach",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 120
   },
   {
    "id": "osm-1694591",
@@ -2093,7 +2102,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 32,
-   "km_inside": 7,
+   "km_inside": 6,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2240,7 +2249,10 @@
      ]
     ]
    },
-   "ref": "R4"
+   "ref": "R4",
+   "from": "Wernberg",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 30
   },
   {
    "id": "osm-306282",
@@ -2402,7 +2414,10 @@
      ]
     ]
    },
-   "ref": "R4A"
+   "ref": "R4A",
+   "from": "Velden am Wörther See",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 120
   },
   {
    "id": "osm-2975789",
@@ -2720,7 +2735,10 @@
      ]
     ]
    },
-   "ref": "R6"
+   "ref": "R6",
+   "from": "Klagenfurt am Wörthersee",
+   "to": "Völkermarkt",
+   "climb_m": 40
   },
   {
    "id": "osm-3038517",
@@ -2731,7 +2749,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 15,
-   "km_inside": 3,
+   "km_inside": 2,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2874,7 +2892,10 @@
      ]
     ]
    },
-   "ref": "R7G"
+   "ref": "R7G",
+   "from": "Klagenfurt am Wörthersee",
+   "to": "Ferlach",
+   "climb_m": 220
   },
   {
    "id": "osm-15453688",
@@ -2976,7 +2997,10 @@
      ]
     ]
    },
-   "ref": "R4D"
+   "ref": "R4D",
+   "from": "Velden am Wörther See",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 30
   },
   {
    "id": "osm-6594446",
@@ -2987,7 +3011,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 17,
-   "km_inside": 9,
+   "km_inside": 8,
    "website": null,
    "line": {
     "type": "LineString",
@@ -3434,7 +3458,10 @@
      ]
     ]
    },
-   "ref": "MaSaal"
+   "ref": "MaSaal",
+   "from": "Klagenfurt am Wörthersee",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 70
   },
   {
    "id": "osm-2993185",
@@ -3656,7 +3683,10 @@
      ]
     ]
    },
-   "ref": "R7F"
+   "ref": "R7F",
+   "from": "Magdalensberg",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 10
   },
   {
    "id": "osm-11070263",
@@ -3667,7 +3697,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 6,
-   "km_inside": 2,
+   "km_inside": 1,
    "website": null,
    "line": {
     "type": "LineString",
@@ -3786,7 +3816,10 @@
      ]
     ]
    },
-   "ref": "KÖTT"
+   "ref": "KÖTT",
+   "from": "Klagenfurt am Wörthersee",
+   "to": "Köttmannsdorf",
+   "climb_m": 80
   },
   {
    "id": "osm-16235666",
@@ -3972,7 +4005,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Klagenfurt am Wörthersee",
+   "to": "Magdalensberg",
+   "climb_m": 610
   }
  ],
  "featured": [],

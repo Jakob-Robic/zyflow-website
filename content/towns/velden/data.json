@@ -1047,7 +1047,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 32,
-   "km_inside": 10,
+   "km_inside": 9,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1250,7 +1250,10 @@
      ]
     ]
    },
-   "ref": "R4"
+   "ref": "R4",
+   "from": "Wernberg",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 30
   },
   {
    "id": "osm-306282",
@@ -1261,7 +1264,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 27,
-   "km_inside": 5,
+   "km_inside": 4,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1472,7 +1475,10 @@
      ]
     ]
    },
-   "ref": "R4A"
+   "ref": "R4A",
+   "from": "Velden am Wörther See",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 120
   },
   {
    "id": "osm-15453688",
@@ -1483,7 +1489,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 19,
-   "km_inside": 4,
+   "km_inside": 3,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1586,7 +1592,10 @@
      ]
     ]
    },
-   "ref": "R4D"
+   "ref": "R4D",
+   "from": "Velden am Wörther See",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 30
   },
   {
    "id": "osm-12428160",
@@ -1597,7 +1606,7 @@
    "level": "Marked route",
    "kind": "bicycle",
    "length_km": 18,
-   "km_inside": 10,
+   "km_inside": 9,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2124,7 +2133,10 @@
      ]
     ]
    },
-   "ref": "T11"
+   "ref": "T11",
+   "from": "Ossiach",
+   "to": "Velden am Wörther See",
+   "climb_m": 500
   }
  ],
  "featured": [],

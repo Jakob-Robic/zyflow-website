@@ -2,10 +2,10 @@
   "status": "draft",
   "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
   "lede": "Wo du in Poreč fährst, schläfst, isst und Wasser auffüllst.",
-  "intro": "Poreč liegt auf 29 m über dem Meer. Fünf beschilderte Radrouten führen durch Poreč, darunter EuroVelo 8 in Kroatien und Parenzana. Du hast die Wahl zwischen 46 geprüften Unterkünften und 90 Lokalen, und an 9 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "intro": "Poreč liegt auf 29 m über dem Meer. Fünf beschilderte Radrouten führen durch Poreč, darunter EuroVelo 8 in Kroatien und Parenzana (PRZ). Du hast die Wahl zwischen 46 geprüften Unterkünften und 90 Lokalen, und an 9 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Poreč",
-    "body": "Fünf beschilderte Routen führen durch Poreč, also folgst du einfach den Schildern aus dem Ort. Von den 1.124 km der Route EuroVelo 8 in Kroatien verlaufen 12 durch die Gemeinde. Von den 118 km der Route Parenzana verlaufen 9 durch die Gemeinde. Von den 38 km der Route Staza sv. Maura (142) verlaufen 18 durch die Gemeinde. Dazu kommt eine lokale Route rund um Poreč."
+    "body": "Fünf beschilderte Routen führen durch Poreč, also folgst du einfach den Schildern aus dem Ort. Von den 1.124 km der Route EuroVelo 8 in Kroatien verlaufen 12 durch die Gemeinde. Von den 118 km der Route Parenzana (PRZ) verlaufen 9 durch die Gemeinde. Von den 38 km der Route Staza sv. Maura (142) verlaufen 17 durch die Gemeinde. Dazu kommt eine lokale Route rund um Poreč."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",

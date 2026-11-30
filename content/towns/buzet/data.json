@@ -835,11 +835,11 @@
    "osm_id": 21444664,
    "color": "#2563EB",
    "code": "EV9",
-   "name": "EuroVelo 9 – Baltic–Adriatic, Croatian part",
+   "name": "EuroVelo 9 in Istria",
    "level": "International route",
    "kind": "bicycle",
-   "length_km": 132,
-   "km_inside": 20,
+   "length_km": 125,
+   "km_inside": 19,
    "website": {
     "url": "https://en.eurovelo.com/ev9/croatia",
     "label": "en.eurovelo.com"
@@ -1575,10 +1575,14 @@
    },
    "ref": "EV9",
    "names": {
-    "en": "EuroVelo 9 in Croatia",
-    "de": "EuroVelo 9 in Kroatien",
-    "sl": "EuroVelo 9 na Hrvaškem"
-   }
+    "en": "EuroVelo 9 in Istria",
+    "de": "EuroVelo 9 in Istrien",
+    "sl": "EuroVelo 9 v Istri"
+   },
+   "from": "Buje",
+   "to": "Pula",
+   "climb_m": 1040,
+   "page": "eurovelo-9-istria"
   },
   {
    "id": "osm-18635009",
@@ -1589,7 +1593,7 @@
    "level": "Regional route",
    "kind": "mtb",
    "length_km": 45,
-   "km_inside": 13,
+   "km_inside": 12,
    "website": null,
    "line": {
     "type": "MultiLineString",
@@ -2206,7 +2210,10 @@
      ]
     ]
    },
-   "ref": "503"
+   "ref": "503",
+   "from": "Buzet",
+   "to": "Buzet",
+   "climb_m": 980
   },
   {
    "id": "osm-8975277",
@@ -2500,7 +2507,10 @@
      ]
     ]
    },
-   "ref": "281"
+   "ref": "281",
+   "from": "Karojba",
+   "to": "Motovun",
+   "climb_m": 1100
   }
  ],
  "featured": [],

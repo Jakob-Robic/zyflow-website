@@ -86,6 +86,38 @@ test("town addresses: unique per country and language, Slovenian towns unchanged
   }
 });
 
+test("one length per route: km inside never exceeds it, page routes use the page's length, texts agree", () => {
+  const pages = new Map();
+  const registry = readJson(path.join(CONTENT, "signed-routes/_eu_registry.json"));
+  for (const entry of registry.routes) {
+    const data = readJson(path.join(CONTENT, "signed-routes", entry.slug, "data.json"));
+    for (const id of entry.osm_ids) pages.set(id, data);
+  }
+  for (const town of REGISTRY.towns) {
+    const data = readJson(path.join(CONTENT, "towns", town.slugs.en, "data.json"));
+    for (const route of data.routes) {
+      assert.ok(route.km_inside <= route.length_km, `${town.slugs.en}: ${route.name} has ${route.km_inside} km inside but is ${route.length_km} km long`);
+      const page = pages.get(route.osm_id);
+      if (page) assert.equal(route.length_km, page.km, `${town.slugs.en}: ${route.name} is ${page.km} km on its page`);
+    }
+    const lengths = new Set(data.routes.map((r) => r.length_km));
+    const num = (x) => Number(String(x).replace(/[.,]/g, ""));
+    const said = {
+      en: [...readJson(path.join(CONTENT, "towns", town.slugs.en, "text.en.json")).routes.body.matchAll(/of its ([\d,]+) km/g)].map((m) => num(m[1])),
+      de: [...readJson(path.join(CONTENT, "towns", town.slugs.en, "text.de.json")).routes.body.matchAll(/Von den ([\d.]+) km/g)].map((m) => num(m[1])),
+      sl: [...readJson(path.join(CONTENT, "towns", town.slugs.en, "text.sl.json")).routes.body.matchAll(/Od ([\d.]+) km/g)].map((m) => num(m[1])),
+    };
+    for (const [lang, values] of Object.entries(said)) {
+      for (const km of values) assert.ok(lengths.has(km), `${town.slugs.en} ${lang}: the text says ${km} km, no route card has that length`);
+    }
+  }
+  for (const region of REGIONS) {
+    for (const route of readJson(path.join(CONTENT, "regions", region.slug, "data.json")).routes) {
+      assert.ok(route.km_inside <= route.length_km, `${region.slug}: ${route.name} ${route.km_inside} km inside, ${route.length_km} km long`);
+    }
+  }
+});
+
 test("draft wave 1 pages are not built for the live site", () => {
   const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-eu-live-"));
   execFileSync(process.execPath, [BUILD], {
@@ -126,6 +158,18 @@ test("preview: town, route, region and country pages in three languages", async 
       }
     });
   }
+
+  await t.test("route rails abroad: no route under 15 km, cards with real facts, route cards with a cover", () => {
+    for (const town of REGISTRY.towns) {
+      const data = readJson(path.join(CONTENT, "towns", town.slugs.en, "data.json"));
+      const html = read(townFile(data, "en"));
+      const rail = (html.match(/<div class="town-block" id="routes"[\s\S]*?<\/div>\s*<\/div>\s*<\/div>/) || [""])[0];
+      for (const m of rail.matchAll(/route, (\d+) km</g)) assert.ok(Number(m[1]) >= 15, `${town.slugs.en}: a ${m[1]} km route in the rail`);
+      assert.doesNotMatch(rail, /with its own signs/, `${town.slugs.en}: filler line on a route card`);
+      const here = (html.match(/id="routes-here"[\s\S]*?town-rail__nav/) || [""])[0];
+      assert.doesNotMatch(here, /tour-card__media--plain/, `${town.slugs.en}: a route card without a cover`);
+    }
+  });
 
   await t.test("country hubs list their towns", () => {
     for (const [cc, country] of Object.entries(REGISTRY.countries)) {

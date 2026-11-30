@@ -2,10 +2,10 @@
   "status": "draft",
   "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
   "lede": "Wo du in St. Kanzian am Klopeiner See fährst, schläfst, isst und Wasser auffüllst.",
-  "intro": "St. Kanzian liegt am Klopeiner See, auf 442 m Seehöhe. Sechs beschilderte Radrouten führen durch St. Kanzian am Klopeiner See, darunter Drauradweg. Du hast die Wahl zwischen 50 geprüften Unterkünften und 9 Lokalen, und an 17 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "intro": "St. Kanzian liegt am Klopeiner See, auf 442 m Seehöhe. Sechs beschilderte Radrouten führen durch St. Kanzian am Klopeiner See, darunter Drauradweg R1. Du hast die Wahl zwischen 50 geprüften Unterkünften und 9 Lokalen, und an 17 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten hier",
-    "body": "Sechs beschilderte Routen führen durch St. Kanzian am Klopeiner See, also folgst du einfach den Schildern aus dem Ort. Von den 508 km der Route Drauradweg verlaufen 4 durch die Gemeinde. Dazu kommen fünf lokale Routen rund um St. Kanzian am Klopeiner See."
+    "body": "Sechs beschilderte Routen führen durch St. Kanzian am Klopeiner See, also folgst du einfach den Schildern aus dem Ort. Von den 221 km der Route Drauradweg R1 verlaufen 4 durch die Gemeinde. Dazu kommen fünf lokale Routen rund um St. Kanzian am Klopeiner See."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",

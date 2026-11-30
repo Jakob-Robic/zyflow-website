@@ -794,7 +794,10 @@
     "en": "EuroVelo 8 stage 8 in Italy",
     "de": "Etappe 8 der EuroVelo 8 in Italien",
     "sl": "8. etapa EuroVela 8 v Italiji"
-   }
+   },
+   "from": "San Michele al Tagliamento",
+   "to": "Muggia",
+   "climb_m": 190
   },
   {
    "id": "osm-11733679",
@@ -1023,17 +1026,20 @@
      ]
     ]
    },
-   "ref": "AIDA"
+   "ref": "AIDA",
+   "from": null,
+   "to": null,
+   "climb_m": null
   },
   {
    "id": "osm-2446939",
    "osm_id": 2446939,
    "color": "#7C3AED",
    "code": "FVG 2",
-   "name": "Ciclovia del Mare Adriatico",
+   "name": "FVG 2 Ciclovia del Mare Adriatico",
    "level": "Regional route",
    "kind": "bicycle",
-   "length_km": 161,
+   "length_km": 155,
    "km_inside": 10,
    "website": null,
    "line": {
@@ -1249,7 +1255,16 @@
      ]
     ]
    },
-   "ref": "FVG 2"
+   "ref": "FVG 2",
+   "names": {
+    "en": "FVG 2 Ciclovia del Mare Adriatico",
+    "de": "FVG 2 Ciclovia del Mare Adriatico",
+    "sl": "FVG 2 Ciclovia del Mare Adriatico"
+   },
+   "from": "Muggia",
+   "to": "Lignano Sabbiadoro",
+   "climb_m": 170,
+   "page": "fvg2-ciclovia-del-mare-adriatico"
   },
   {
    "id": "osm-18220698",
@@ -1483,7 +1498,10 @@
      ]
     ]
    },
-   "ref": "FVG2b"
+   "ref": "FVG2b",
+   "from": "Duino Aurisina-Devin Nabreina",
+   "to": "Trieste",
+   "climb_m": 350
   },
   {
    "id": "osm-1478027",
@@ -1888,7 +1906,10 @@
      ]
     ]
    },
-   "ref": "Gemina"
+   "ref": "Gemina",
+   "from": "Duino Aurisina-Devin Nabreina",
+   "to": "Monrupino-Repentabor",
+   "climb_m": 340
   }
  ],
  "featured": [],

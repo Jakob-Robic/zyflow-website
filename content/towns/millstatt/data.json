@@ -599,7 +599,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 28,
-   "km_inside": 9,
+   "km_inside": 8,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1058,7 +1058,10 @@
      ]
     ]
    },
-   "ref": "R2B"
+   "ref": "R2B",
+   "from": "Seeboden am Millstätter See",
+   "to": "Seeboden am Millstätter See",
+   "climb_m": 70
   },
   {
    "id": "osm-12495265",
@@ -1069,7 +1072,7 @@
    "level": "Local route",
    "kind": "mtb",
    "length_km": 49,
-   "km_inside": 25,
+   "km_inside": 24,
    "website": null,
    "line": {
     "type": "MultiLineString",
@@ -2260,7 +2263,10 @@
      ]
     ]
    },
-   "ref": "49"
+   "ref": "49",
+   "from": "Millstatt am See",
+   "to": "Millstatt am See",
+   "climb_m": 1510
   },
   {
    "id": "osm-12495042",
@@ -2271,7 +2277,7 @@
    "level": "Marked route",
    "kind": "mtb",
    "length_km": 6,
-   "km_inside": 7,
+   "km_inside": 6,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2510,7 +2516,10 @@
      ]
     ]
    },
-   "ref": "T48"
+   "ref": "T48",
+   "from": "Millstatt am See",
+   "to": "Millstatt am See",
+   "climb_m": 0
   },
   {
    "id": "osm-5398068",
@@ -2521,7 +2530,7 @@
    "level": "Marked route",
    "kind": "mtb",
    "length_km": 5,
-   "km_inside": 5,
+   "km_inside": 4,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2744,7 +2753,10 @@
      ]
     ]
    },
-   "ref": "nockT48"
+   "ref": "nockT48",
+   "from": "Millstatt am See",
+   "to": "Millstatt am See",
+   "climb_m": 0
   }
  ],
  "featured": [],

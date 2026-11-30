@@ -30,5 +30,6 @@
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
   },
-  "seoDescription": "Gailtal Radweg R3, von Kötschach-Mauthen nach Villach: 85 km, etwa 50 m Anstieg. Wo du schläfst, isst, Wasser auffüllst und dein Rad reparierst."
+  "seoDescription": "Gailtal Radweg R3, von Kötschach-Mauthen nach Villach: 85 km, etwa 50 m Anstieg. Wo du schläfst, isst, Wasser auffüllst und dein Rad reparierst.",
+  "card": "Durch das Gailtal von Kötschach-Mauthen nach Villach, fast flach."
 }

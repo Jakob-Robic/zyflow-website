@@ -1820,13 +1820,16 @@
     "en": "EuroVelo 8 in Croatia",
     "de": "EuroVelo 8 in Kroatien",
     "sl": "EuroVelo 8 na Hrvaškem"
-   }
+   },
+   "from": null,
+   "to": null,
+   "climb_m": null
   },
   {
    "id": "osm-1775016",
    "osm_id": 1775016,
    "color": "#E8590C",
-   "code": null,
+   "code": "PRZ",
    "name": "Parenzana",
    "level": "International route",
    "kind": "bicycle",
@@ -2058,7 +2061,15 @@
      ]
     ]
    },
-   "ref": "PRZ"
+   "ref": "PRZ",
+   "names": {
+    "en": "Parenzana",
+    "sl": "Parenzana"
+   },
+   "from": "Farnei",
+   "to": "Grad Poreč",
+   "climb_m": 770,
+   "page": "parenzana"
   },
   {
    "id": "osm-2258961",
@@ -2069,7 +2080,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 38,
-   "km_inside": 18,
+   "km_inside": 17,
    "website": null,
    "line": {
     "type": "MultiLineString",
@@ -2684,7 +2695,10 @@
      ]
     ]
    },
-   "ref": "142"
+   "ref": "142",
+   "from": "Poreč",
+   "to": "Poreč",
+   "climb_m": 220
   },
   {
    "id": "osm-8975277",
@@ -2870,7 +2884,10 @@
      ]
     ]
    },
-   "ref": "281"
+   "ref": "281",
+   "from": "Karojba",
+   "to": "Motovun",
+   "climb_m": 1100
   },
   {
    "id": "osm-2710475",
@@ -2975,7 +2992,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Buje",
+   "to": "Poreč",
+   "climb_m": 230
   }
  ],
  "featured": [],

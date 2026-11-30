@@ -2196,7 +2196,10 @@
     "en": "EuroVelo 8 in Croatia",
     "de": "EuroVelo 8 in Kroatien",
     "sl": "EuroVelo 8 na Hrvaškem"
-   }
+   },
+   "from": null,
+   "to": null,
+   "climb_m": null
   },
   {
    "id": "osm-20608159",
@@ -2207,7 +2210,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 14,
-   "km_inside": 15,
+   "km_inside": 14,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2618,7 +2621,10 @@
      ]
     ]
    },
-   "ref": "319"
+   "ref": "319",
+   "from": "Medulin",
+   "to": "Medulin",
+   "climb_m": 50
   }
  ],
  "featured": [],

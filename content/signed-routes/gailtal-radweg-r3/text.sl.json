@@ -31,5 +31,6 @@
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
   },
-  "seoDescription": "Ziljska kolesarska pot R3, od kraja Kötschach-Mauthen do Beljaka: 85 km, približno 50 m vzpona. Kje prespati, jesti, napolniti bidon in popraviti kolo."
+  "seoDescription": "Ziljska kolesarska pot R3, od kraja Kötschach-Mauthen do Beljaka: 85 km, približno 50 m vzpona. Kje prespati, jesti, napolniti bidon in popraviti kolo.",
+  "card": "Po Ziljski dolini od kraja Kötschach-Mauthen do Beljaka, skoraj ravno."
 }

@@ -1098,8 +1098,8 @@
    "name": "Alpe Adria Radweg",
    "level": "International route",
    "kind": "bicycle",
-   "length_km": 405,
-   "km_inside": 16,
+   "length_km": 381,
+   "km_inside": 15,
    "website": {
     "url": "https://www.alpe-adria-radweg.com/",
     "label": "alpe-adria-radweg.com"
@@ -1501,7 +1501,16 @@
      ]
     ]
    },
-   "ref": "CAAR"
+   "ref": "CAAR",
+   "names": {
+    "en": "Alpe Adria Radweg",
+    "de": "Alpe Adria Radweg",
+    "sl": "Alpe Adria Radweg"
+   },
+   "from": "Salzburg",
+   "to": "Grado",
+   "climb_m": 1470,
+   "page": "alpe-adria-radweg"
   },
   {
    "id": "osm-16811911",
@@ -1778,7 +1787,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Tarvisio",
+   "to": null,
+   "climb_m": 690
   },
   {
    "id": "osm-195670",
@@ -1789,7 +1801,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 170,
-   "km_inside": 16,
+   "km_inside": 15,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2128,7 +2140,10 @@
      ]
     ]
    },
-   "ref": "FVG 1"
+   "ref": "FVG 1",
+   "from": "Tarvisio",
+   "to": "Grado",
+   "climb_m": 230
   },
   {
    "id": "osm-195678",
@@ -2278,7 +2293,10 @@
      ]
     ]
    },
-   "ref": "FVG1a"
+   "ref": "FVG1a",
+   "from": null,
+   "to": "Tarvisio",
+   "climb_m": 0
   }
  ],
  "featured": [],

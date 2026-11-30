@@ -1762,7 +1762,10 @@
     "en": "EuroVelo 8 in Croatia",
     "de": "EuroVelo 8 in Kroatien",
     "sl": "EuroVelo 8 na Hrvaškem"
-   }
+   },
+   "from": null,
+   "to": null,
+   "climb_m": null
   },
   {
    "id": "osm-8888925",
@@ -1773,7 +1776,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 82,
-   "km_inside": 2,
+   "km_inside": 1,
    "website": {
     "url": "https://www.plotaroute.com/route/2077030",
     "label": "plotaroute.com"
@@ -1911,7 +1914,10 @@
      ]
     ]
    },
-   "ref": "241"
+   "ref": "241",
+   "from": "Bale",
+   "to": "Bale",
+   "climb_m": 650
   },
   {
    "id": "osm-2258970",
@@ -2408,7 +2414,10 @@
      ]
     ]
    },
-   "ref": "171"
+   "ref": "171",
+   "from": "Funtana",
+   "to": "Funtana",
+   "climb_m": 110
   }
  ],
  "featured": [],

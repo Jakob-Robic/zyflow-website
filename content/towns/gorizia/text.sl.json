@@ -5,7 +5,7 @@
   "intro": "Gorica leži na 88 m nadmorske višine. V Gorici je 5 označenih kolesarskih poti, med njimi Amare in bici n. 2 in Amare in bici n. 1. Izbiraš lahko med 10 preverjenimi nastanitvami in 59 lokali, bidon pa napolniš na 29 javnih točkah s pitno vodo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Gorici vodi 5 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 19 km poti Amare in bici n. 2 jih skozi občino vodi 12. Od 33 km poti Amare in bici n. 1 jih skozi občino vodi 10. Od 181 km poti Ciclovia Pedemontana (FVG 3) jih skozi občino vodi 8. Poleg teh sta še 2 lokalni poti. Ena od njih je označena za gorsko kolo."
+    "body": "V Gorici vodi 5 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 19 km poti Amare in bici n. 2 jih skozi občino vodi 11. Od 33 km poti Amare in bici n. 1 jih skozi občino vodi 10. Od 170 km poti FVG 3 Ciclovia Pedemontana jih skozi občino vodi 8. Poleg teh sta še 2 lokalni poti. Ena od njih je označena za gorsko kolo."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Grad Gorica je 190 metrov od poti Amare in bici n. 2. Palača Coronini Cronberg je 110 metrov od poti Ciclovia Pedemontana (FVG 3). Sacrario Militare di Oslavia je 100 metrov od poti Monte Calvario-Podgora e del Collio Goriziano."
+    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Grad Gorica je 190 metrov od poti Amare in bici n. 2. Palača Coronini Cronberg je 110 metrov od poti FVG 3 Ciclovia Pedemontana. Sacrario Militare di Oslavia je 100 metrov od poti Monte Calvario-Podgora e del Collio Goriziano."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

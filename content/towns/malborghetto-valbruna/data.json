@@ -906,7 +906,7 @@
    "name": "Alpe Adria Radweg",
    "level": "International route",
    "kind": "bicycle",
-   "length_km": 405,
+   "length_km": 381,
    "km_inside": 10,
    "website": {
     "url": "https://www.alpe-adria-radweg.com/",
@@ -1125,7 +1125,16 @@
      ]
     ]
    },
-   "ref": "CAAR"
+   "ref": "CAAR",
+   "names": {
+    "en": "Alpe Adria Radweg",
+    "de": "Alpe Adria Radweg",
+    "sl": "Alpe Adria Radweg"
+   },
+   "from": "Salzburg",
+   "to": "Grado",
+   "climb_m": 1470,
+   "page": "alpe-adria-radweg"
   },
   {
    "id": "osm-195670",
@@ -1351,7 +1360,10 @@
      ]
     ]
    },
-   "ref": "FVG 1"
+   "ref": "FVG 1",
+   "from": "Tarvisio",
+   "to": "Grado",
+   "climb_m": 230
   },
   {
    "id": "osm-21040278",
@@ -1361,7 +1373,7 @@
    "name": "Silence Bike Tour",
    "level": "Marked route",
    "kind": "mtb",
-   "length_km": 53,
+   "length_km": 52,
    "km_inside": 20,
    "website": {
     "url": "https://www.maca.tours/en/tour/silence-bike-tour",
@@ -2208,7 +2220,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Pontebba",
+   "to": "Pontebba",
+   "climb_m": 940
   }
  ],
  "featured": [],

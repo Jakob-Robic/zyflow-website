@@ -113,6 +113,70 @@ def sign_code(code):
     return code if code and SIGN_CODE.match(code.strip()) else None
 
 
+def route_pages():
+    """Route pages outside Slovenia by OpenStreetMap relation id: {osm id: (page data, texts)},
+    including the relations _eu_registry.json links to an existing page (Parenzana)."""
+    base = os.path.join(REPO, "content", "signed-routes")
+    reg = json.load(open(os.path.join(base, "_eu_registry.json"), encoding="utf-8"))
+    out = {}
+
+    def load(slug):
+        folder = os.path.join(base, slug)
+        if not os.path.exists(os.path.join(folder, "data.json")):
+            return None
+        texts = {lang: json.load(open(os.path.join(folder, f"text.{lang}.json"), encoding="utf-8"))
+                 for lang in ("en", "de", "sl") if os.path.exists(os.path.join(folder, f"text.{lang}.json"))}
+        return json.load(open(os.path.join(folder, "data.json"), encoding="utf-8")), texts
+
+    for entry in reg["routes"]:
+        page = load(entry["slug"])
+        for osm_id in entry["osm_ids"]:
+            if page:
+                out[int(osm_id)] = page
+    for osm_id, link in reg.get("links", {}).items():
+        page = load(link["slug"])
+        if page:
+            out[int(osm_id)] = page
+    return out
+
+
+def route_facts(route, mid, borders, pages):
+    """One length per route and kilometres in town that never exceed it.
+
+    - A route with its own page takes the page's length and name (the ridden line: the Alpe Adria
+      Radweg is 381 km, not its relation's 405, which counts the Tauern railway; the Drauradweg
+      in Carinthia is the R1 page). Elsewhere the relation's stitched length.
+    - km_inside is measured on the line with the borders lookup. The routes index counted points
+      every half kilometre, which overshoots short routes (Warmbaderweg: 6.6 km in Villach of 6.1).
+    - from, to and climb for the town page's route cards, from the route file.
+    """
+    rec = route_file(route["osm_id"])
+    page = pages.get(int(route["osm_id"]))
+    length = float(rec.get("km_exact") or rec.get("km") or 0)
+    if page:
+        data, texts = page
+        length = float(data["km"])
+        route["names"] = {lang: t.get("name") or data["official_name"] for lang, t in texts.items()}
+        route["name"] = route["names"].get("en") or route["name"]
+        route["code"] = data.get("code") or route.get("code")
+        route["from"], route["to"], route["climb_m"] = data.get("from"), data.get("to"), data.get("climb_m")
+        route["page"] = data["slug"]
+    elif length <= 250:
+        route["from"], route["to"], route["climb_m"] = rec.get("start_town"), rec.get("end_town"), rec.get("climb_m")
+    else:
+        # A long route cut by our extracts (Aida, EuroVelo 8 in Croatia) has ends that are only
+        # where the data stops: no from, to or climb rather than wrong ones.
+        route["from"] = route["to"] = route["climb_m"] = None
+    inside = None
+    if rec.get("line"):
+        hit = next((x for x in borders.km_by_municipality(rec["line"]) if x["id"] == mid), None)
+        inside = hit["km"] if hit else 0.0
+    km_inside = float(route.get("km_inside") or 0) if inside is None else inside
+    route["length_km"] = round(length)
+    route["km_inside"] = min(round(km_inside), route["length_km"])
+    return route
+
+
 def load_registry():
     return json.load(open(REGISTRY, encoding="utf-8"))
 
@@ -426,6 +490,17 @@ def export(town, reg, munis, borders, today):
     nearest_shop = None if any(p["type"] == "bicycle_shop" for p in repair) else nearest(borders, munis, ["bicycle_shop"], *centre)
     nearest_charger = None if chargers else nearest(borders, munis, ["charging_station"], *centre, bike_only=True)
 
+    pages = route_pages()
+    route_items = []
+    for i, r in enumerate(labels):
+        item = {
+            "id": f"osm-{r['osm_id']}", "osm_id": r["osm_id"], "color": ROUTE_COLORS[i % len(ROUTE_COLORS)], "code": r["code"], "ref": r["rec"].get("code"),
+            "name": r["display"], "level": r["level"] if r["level"] in LEVEL_KEY else "Marked route", "kind": r["rec"].get("kind"),
+            **({"names": ROUTE_NAMES_LANG[r["rec"].get("official_name")]} if r["rec"].get("official_name") in ROUTE_NAMES_LANG else {}),
+            "km_inside": r["km_inside"],
+            "website": site(r["rec"].get("website")), "line": clip_line([r["rec"]["line"]], bound, bounds) if r["rec"].get("line") else None,
+        }
+        route_items.append(route_facts(item, mid, borders, pages))
     data = {
         "slug": slug, "area_code": mid, "name": town["names"]["en"], "official_name": row["name_official"] or row["name"],
         "region": region["names"]["en"], "region_names": region["names"], "region_id": town["region"],
@@ -440,16 +515,7 @@ def export(town, reg, munis, borders, today):
         },
         "unnamed_routes": [],
         "water_near_route": sum(1 for p in water if p["near_m"] <= WATER_NEAR_ROUTE_M),
-        "routes": [
-            {
-                "id": f"osm-{r['osm_id']}", "osm_id": r["osm_id"], "color": ROUTE_COLORS[i % len(ROUTE_COLORS)], "code": r["code"], "ref": r["rec"].get("code"),
-                "name": r["display"], "level": r["level"] if r["level"] in LEVEL_KEY else "Marked route", "kind": r["rec"].get("kind"),
-                "length_km": round(float(r["rec"].get("km") or r.get("km") or 0)), "km_inside": round(float(r["km_inside"])),
-                **({"names": ROUTE_NAMES_LANG[r["rec"].get("official_name")]} if r["rec"].get("official_name") in ROUTE_NAMES_LANG else {}),
-                "website": site(r["rec"].get("website")), "line": clip_line([r["rec"]["line"]], bound, bounds) if r["rec"].get("line") else None,
-            }
-            for i, r in enumerate(labels)
-        ],
+        "routes": route_items,
         "featured": [],
         "stays": [place(p, "accommodation") for p in stays],
         "food": [place(p, None) for p in food],

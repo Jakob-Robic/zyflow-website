@@ -1043,7 +1043,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 34,
-   "km_inside": 9,
+   "km_inside": 8,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1270,7 +1270,10 @@
      ]
     ]
    },
-   "ref": "R2C"
+   "ref": "R2C",
+   "from": "Feldkirchen in Kärnten",
+   "to": "Reichenau",
+   "climb_m": 540
   }
  ],
  "featured": [],

@@ -558,12 +558,12 @@
    "id": "osm-9727518",
    "osm_id": 9727518,
    "color": "#2563EB",
-   "code": null,
-   "name": "Drauradweg",
+   "code": "R1",
+   "name": "Drauradweg R1",
    "level": "International route",
    "kind": "bicycle",
-   "length_km": 508,
-   "km_inside": 14,
+   "length_km": 221,
+   "km_inside": 13,
    "website": {
     "url": "https://www.drauradweg.com",
     "label": "drauradweg.com"
@@ -877,7 +877,16 @@
      ]
     ]
    },
-   "ref": "Drau"
+   "ref": "Drau",
+   "names": {
+    "en": "Drauradweg R1",
+    "de": "Drauradweg R1",
+    "sl": "Dravska kolesarska pot R1"
+   },
+   "from": "Oberdrauburg",
+   "to": "Lavamünd",
+   "climb_m": 310,
+   "page": "drauradweg-r1"
   },
   {
    "id": "osm-19738530",
@@ -887,8 +896,8 @@
    "name": "Alpe Adria Radweg",
    "level": "International route",
    "kind": "bicycle",
-   "length_km": 405,
-   "km_inside": 14,
+   "length_km": 381,
+   "km_inside": 13,
    "website": {
     "url": "https://www.alpe-adria-radweg.com/",
     "label": "alpe-adria-radweg.com"
@@ -1202,7 +1211,16 @@
      ]
     ]
    },
-   "ref": "CAAR"
+   "ref": "CAAR",
+   "names": {
+    "en": "Alpe Adria Radweg",
+    "de": "Alpe Adria Radweg",
+    "sl": "Alpe Adria Radweg"
+   },
+   "from": "Salzburg",
+   "to": "Grado",
+   "climb_m": 1470,
+   "page": "alpe-adria-radweg"
   },
   {
    "id": "osm-28605",
@@ -1668,7 +1686,10 @@
      ]
     ]
    },
-   "ref": "R2B"
+   "ref": "R2B",
+   "from": "Seeboden am Millstätter See",
+   "to": "Seeboden am Millstätter See",
+   "climb_m": 70
   },
   {
    "id": "osm-3074640",
@@ -1679,7 +1700,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 18,
-   "km_inside": 3,
+   "km_inside": 2,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1890,7 +1911,10 @@
      ]
     ]
    },
-   "ref": "R9"
+   "ref": "R9",
+   "from": "Gmünd in Kärnten",
+   "to": "Spittal an der Drau",
+   "climb_m": 50
   }
  ],
  "featured": [],

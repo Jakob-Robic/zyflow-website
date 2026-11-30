@@ -411,7 +411,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 32,
-   "km_inside": 6,
+   "km_inside": 5,
    "website": null,
    "line": {
     "type": "LineString",
@@ -558,7 +558,10 @@
      ]
     ]
    },
-   "ref": "R4"
+   "ref": "R4",
+   "from": "Wernberg",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 30
   },
   {
    "id": "osm-15454067",
@@ -569,7 +572,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 6,
-   "km_inside": 3,
+   "km_inside": 2,
    "website": null,
    "line": {
     "type": "LineString",
@@ -720,7 +723,10 @@
      ]
     ]
    },
-   "ref": "R2F"
+   "ref": "R2F",
+   "from": "Moosburg",
+   "to": "Pörtschach am Wörther See",
+   "climb_m": 10
   },
   {
    "id": "osm-5976168",
@@ -731,7 +737,7 @@
    "level": "Local route",
    "kind": "mtb",
    "length_km": 8,
-   "km_inside": 8,
+   "km_inside": 7,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1022,7 +1028,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Pörtschach am Wörther See",
+   "to": "Pörtschach am Wörther See",
+   "climb_m": 200
   }
  ],
  "featured": [],

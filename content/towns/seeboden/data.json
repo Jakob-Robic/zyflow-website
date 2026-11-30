@@ -739,7 +739,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 18,
-   "km_inside": 8,
+   "km_inside": 7,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1150,7 +1150,10 @@
      ]
     ]
    },
-   "ref": "R9"
+   "ref": "R9",
+   "from": "Gmünd in Kärnten",
+   "to": "Spittal an der Drau",
+   "climb_m": 50
   },
   {
    "id": "osm-28605",
@@ -1392,7 +1395,10 @@
      ]
     ]
    },
-   "ref": "R2B"
+   "ref": "R2B",
+   "from": "Seeboden am Millstätter See",
+   "to": "Seeboden am Millstätter See",
+   "climb_m": 70
   }
  ],
  "featured": [],

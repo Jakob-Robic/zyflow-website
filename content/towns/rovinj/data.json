@@ -2612,7 +2612,10 @@
     "en": "EuroVelo 8 in Croatia",
     "de": "EuroVelo 8 in Kroatien",
     "sl": "EuroVelo 8 na Hrvaškem"
-   }
+   },
+   "from": null,
+   "to": null,
+   "climb_m": null
   },
   {
    "id": "osm-14063729",
@@ -2838,7 +2841,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Rovinj",
+   "to": "Kanfanar",
+   "climb_m": 270
   },
   {
    "id": "osm-8870342",
@@ -2849,7 +2855,7 @@
    "level": "Marked route",
    "kind": "bicycle",
    "length_km": 27,
-   "km_inside": 10,
+   "km_inside": 9,
    "website": null,
    "line": {
     "type": "LineString",
@@ -3024,7 +3030,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Kanfanar",
+   "to": "Rovinj",
+   "climb_m": 120
   },
   {
    "id": "osm-8881768",
@@ -3035,7 +3044,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 7,
-   "km_inside": 8,
+   "km_inside": 7,
    "website": null,
    "line": {
     "type": "LineString",
@@ -3254,7 +3263,10 @@
      ]
     ]
    },
-   "ref": "221"
+   "ref": "221",
+   "from": "Rovinj",
+   "to": "Rovinj",
+   "climb_m": 0
   }
  ],
  "featured": [],

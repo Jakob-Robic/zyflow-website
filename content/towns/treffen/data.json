@@ -962,7 +962,10 @@
      ]
     ]
    },
-   "ref": "R2"
+   "ref": "R2",
+   "from": "Villach",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 120
   },
   {
    "id": "osm-16260290",
@@ -973,7 +976,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 9,
-   "km_inside": 10,
+   "km_inside": 9,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1180,7 +1183,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Treffen am Ossiacher See",
+   "to": "Treffen am Ossiacher See",
+   "climb_m": 870
   },
   {
    "id": "osm-16260407",
@@ -1546,7 +1552,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Steindorf am Ossiacher See",
+   "to": "Steindorf am Ossiacher See",
+   "climb_m": 0
   },
   {
    "id": "osm-12809404",
@@ -1557,7 +1566,7 @@
    "level": "Marked route",
    "kind": "mtb",
    "length_km": 12,
-   "km_inside": 5,
+   "km_inside": 4,
    "website": {
     "url": "https://www.visitvillach.at/de/tours/tour-rund-um-den-oswaldiberg-mountainbiken-in-der-region-villach.html",
     "label": "visitvillach.at"
@@ -1859,7 +1868,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Villach",
+   "to": "Villach",
+   "climb_m": 160
   }
  ],
  "featured": [],

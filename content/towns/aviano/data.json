@@ -651,10 +651,10 @@
    "osm_id": 2371598,
    "color": "#2563EB",
    "code": "FVG 3",
-   "name": "Ciclovia Pedemontana",
+   "name": "FVG 3 Ciclovia Pedemontana",
    "level": "Regional route",
    "kind": "bicycle",
-   "length_km": 181,
+   "length_km": 170,
    "km_inside": 11,
    "website": null,
    "line": {
@@ -1054,7 +1054,16 @@
      ]
     ]
    },
-   "ref": "FVG 3"
+   "ref": "FVG 3",
+   "names": {
+    "en": "FVG 3 Ciclovia Pedemontana",
+    "de": "FVG 3 Ciclovia Pedemontana",
+    "sl": "FVG 3 Ciclovia Pedemontana"
+   },
+   "from": "Gorizia",
+   "to": "Sacile",
+   "climb_m": 560,
+   "page": "fvg3-ciclovia-pedemontana"
   },
   {
    "id": "osm-13921837",
@@ -1723,7 +1732,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Caneva",
+   "to": "Vito d'Asio",
+   "climb_m": 1600
   },
   {
    "id": "osm-2386840",
@@ -2129,7 +2141,10 @@
      ]
     ]
    },
-   "ref": "IPP"
+   "ref": "IPP",
+   "from": "Cordignano",
+   "to": "Pinzano al Tagliamento",
+   "climb_m": 390
   }
  ],
  "featured": [],

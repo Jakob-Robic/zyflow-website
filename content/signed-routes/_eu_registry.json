@@ -110,14 +110,11 @@
   "9727518": {
    "slug": "drauradweg-r1",
    "why": "The whole Drauradweg (superroute); in Carinthia its page is the R1."
-  },
-  "195670": {
-   "slug": "alpe-adria-radweg",
-   "why": "FVG 1, Ciclovia Alpe Adria, is the Italian part of the Alpe Adria Radweg and runs on the same line."
   }
  },
  "candidates_not_built": {
   "_note": "Pass the route-page rule but wait for a later round (regional lake loops): Wörthersee Radweg R4 (1694591), Ossiacher See Radweg R2 (1165340), Millstätter See Radweg R2B (28605), Lavantradweg R10 (2232285), FVG 1 Ciclovia Alpe Adria (Italian part of the Alpe Adria Radweg, covered by its page). Not built: EuroVelo 8 in Croatia and Italy (the Croatian part runs 1,124 km far beyond Istria; the Italian record is fragmented)."
  },
- "_note_links_not_made": "Not linked yet (uncertain whether the OpenStreetMap relation is the same route as the Slovenian page): Kolesarska Jakobova pot – Gorenjska veja (16811911, Tarvisio) and Kolesarska Jakobova pot Slovenija Camino (Trieste)."
+ "_note_links_not_made": "Not linked yet (uncertain whether the OpenStreetMap relation is the same route as the Slovenian page): Kolesarska Jakobova pot – Gorenjska veja (16811911, Tarvisio) and Kolesarska Jakobova pot Slovenija Camino (Trieste).",
+ "_note_fvg1": "FVG 1 (195670) is not linked to the Alpe Adria page: it is a relation of its own (170 km) and a link would show two lengths for one card. It stays a plain route row."
 }

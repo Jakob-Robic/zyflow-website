@@ -1254,7 +1254,10 @@
      ]
     ]
    },
-   "ref": "R2B"
+   "ref": "R2B",
+   "from": "Seeboden am Millstätter See",
+   "to": "Seeboden am Millstätter See",
+   "climb_m": 70
   },
   {
    "id": "osm-12495265",
@@ -2080,7 +2083,10 @@
      ]
     ]
    },
-   "ref": "49"
+   "ref": "49",
+   "from": "Millstatt am See",
+   "to": "Millstatt am See",
+   "climb_m": 1510
   },
   {
    "id": "osm-4651481",
@@ -2790,7 +2796,10 @@
      ]
     ]
    },
-   "ref": "14"
+   "ref": "14",
+   "from": "Bad Kleinkirchheim",
+   "to": "Bad Kleinkirchheim",
+   "climb_m": 470
   },
   {
    "id": "osm-4651553",
@@ -3428,7 +3437,10 @@
      ]
     ]
    },
-   "ref": "nock23"
+   "ref": "nock23",
+   "from": "Ferndorf",
+   "to": "Ferndorf",
+   "climb_m": 540
   },
   {
    "id": "osm-9819575",
@@ -3438,7 +3450,7 @@
    "name": "Tour um den Kolmnock",
    "level": "Local route",
    "kind": "mtb",
-   "length_km": 23,
+   "length_km": 24,
    "km_inside": 3,
    "website": null,
    "line": {
@@ -3812,7 +3824,10 @@
      ]
     ]
    },
-   "ref": "08"
+   "ref": "08",
+   "from": "Bad Kleinkirchheim",
+   "to": "Bad Kleinkirchheim",
+   "climb_m": 890
   },
   {
    "id": "osm-9849218",
@@ -3823,7 +3838,7 @@
    "level": "Marked route",
    "kind": "mtb",
    "length_km": 5,
-   "km_inside": 2,
+   "km_inside": 1,
    "website": null,
    "line": {
     "type": "LineString",
@@ -3954,7 +3969,10 @@
      ]
     ]
    },
-   "ref": "20"
+   "ref": "20",
+   "from": "Radenthein",
+   "to": "Feld am See",
+   "climb_m": 460
   },
   {
    "id": "osm-16336851",
@@ -4192,7 +4210,10 @@
      ]
     ]
    },
-   "ref": "T25"
+   "ref": "T25",
+   "from": "Radenthein",
+   "to": "Ferndorf",
+   "climb_m": 550
   }
  ],
  "featured": [],

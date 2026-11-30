@@ -1317,17 +1317,20 @@
      ]
     ]
    },
-   "ref": "FVG 3/d"
+   "ref": "FVG 3/d",
+   "from": "Tarcento",
+   "to": "Cormons",
+   "climb_m": 130
   },
   {
    "id": "osm-2371598",
    "osm_id": 2371598,
    "color": "#E8590C",
    "code": "FVG 3",
-   "name": "Ciclovia Pedemontana",
+   "name": "FVG 3 Ciclovia Pedemontana",
    "level": "Regional route",
    "kind": "bicycle",
-   "length_km": 181,
+   "length_km": 170,
    "km_inside": 3,
    "website": null,
    "line": {
@@ -1567,7 +1570,16 @@
      ]
     ]
    },
-   "ref": "FVG 3"
+   "ref": "FVG 3",
+   "names": {
+    "en": "FVG 3 Ciclovia Pedemontana",
+    "de": "FVG 3 Ciclovia Pedemontana",
+    "sl": "FVG 3 Ciclovia Pedemontana"
+   },
+   "from": "Gorizia",
+   "to": "Sacile",
+   "climb_m": 560,
+   "page": "fvg3-ciclovia-pedemontana"
   },
   {
    "id": "osm-12705186",
@@ -2001,7 +2013,10 @@
      ]
     ]
    },
-   "ref": "3. Cormons/Collio - Abbazia di Rosazzo"
+   "ref": "3. Cormons/Collio - Abbazia di Rosazzo",
+   "from": "Manzano",
+   "to": "Cormons",
+   "climb_m": 140
   },
   {
    "id": "osm-3360141",
@@ -2211,7 +2226,10 @@
      ]
     ]
    },
-   "ref": "P006"
+   "ref": "P006",
+   "from": "Cividale del Friuli",
+   "to": null,
+   "climb_m": 130
   },
   {
    "id": "osm-18793018",
@@ -2222,7 +2240,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 13,
-   "km_inside": 2,
+   "km_inside": 1,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2325,7 +2343,10 @@
      ]
     ]
    },
-   "ref": "A13"
+   "ref": "A13",
+   "from": "Povoletto",
+   "to": "Cividale del Friuli",
+   "climb_m": 20
   }
  ],
  "featured": [],

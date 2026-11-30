@@ -1548,7 +1548,10 @@
     "en": "EuroVelo 8 in Croatia",
     "de": "EuroVelo 8 in Kroatien",
     "sl": "EuroVelo 8 na Hrvaškem"
-   }
+   },
+   "from": null,
+   "to": null,
+   "climb_m": null
   },
   {
    "id": "osm-2256841",
@@ -1559,7 +1562,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 45,
-   "km_inside": 25,
+   "km_inside": 24,
    "website": null,
    "line": {
     "type": "MultiLineString",
@@ -2556,7 +2559,10 @@
      ]
     ]
    },
-   "ref": "402"
+   "ref": "402",
+   "from": "Labin",
+   "to": "Labin",
+   "climb_m": 650
   },
   {
    "id": "osm-2209958",
@@ -2567,7 +2573,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 30,
-   "km_inside": 13,
+   "km_inside": 12,
    "website": null,
    "line": {
     "type": "MultiLineString",
@@ -3292,7 +3298,10 @@
      ]
     ]
    },
-   "ref": "401"
+   "ref": "401",
+   "from": "Labin",
+   "to": "Labin",
+   "climb_m": 610
   },
   {
    "id": "osm-16400324",
@@ -3561,7 +3570,10 @@
      ]
     ]
    },
-   "ref": "402"
+   "ref": "402",
+   "from": "Labin",
+   "to": "Labin",
+   "climb_m": 40
   }
  ],
  "featured": [],

@@ -750,8 +750,8 @@
    "name": "Tour um den Kolmnock",
    "level": "Local route",
    "kind": "mtb",
-   "length_km": 23,
-   "km_inside": 14,
+   "length_km": 24,
+   "km_inside": 13,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1386,7 +1386,10 @@
      ]
     ]
    },
-   "ref": "08"
+   "ref": "08",
+   "from": "Bad Kleinkirchheim",
+   "to": "Bad Kleinkirchheim",
+   "climb_m": 890
   },
   {
    "id": "osm-16336786",
@@ -1397,7 +1400,7 @@
    "level": "Local route",
    "kind": "mtb",
    "length_km": 13,
-   "km_inside": 13,
+   "km_inside": 11,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1972,7 +1975,10 @@
      ]
     ]
    },
-   "ref": "FCT"
+   "ref": "FCT",
+   "from": "Bad Kleinkirchheim",
+   "to": "Bad Kleinkirchheim",
+   "climb_m": 0
   },
   {
    "id": "osm-4651481",
@@ -1983,7 +1989,7 @@
    "level": "Local route",
    "kind": "mtb",
    "length_km": 26,
-   "km_inside": 11,
+   "km_inside": 10,
    "website": null,
    "line": {
     "type": "MultiLineString",
@@ -2622,7 +2628,10 @@
      ]
     ]
    },
-   "ref": "14"
+   "ref": "14",
+   "from": "Bad Kleinkirchheim",
+   "to": "Bad Kleinkirchheim",
+   "climb_m": 470
   }
  ],
  "featured": [],

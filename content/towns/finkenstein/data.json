@@ -815,7 +815,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 18,
-   "km_inside": 14,
+   "km_inside": 13,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1182,7 +1182,10 @@
      ]
     ]
    },
-   "ref": "R1C"
+   "ref": "R1C",
+   "from": "Villach",
+   "to": "St. Jakob im Rosental",
+   "climb_m": 100
   },
   {
    "id": "osm-8738803",
@@ -1192,7 +1195,7 @@
    "name": "Radendorfer Radweg",
    "level": "Regional route",
    "kind": "bicycle",
-   "length_km": 13,
+   "length_km": 12,
    "km_inside": 6,
    "website": null,
    "line": {
@@ -1428,7 +1431,10 @@
      ]
     ]
    },
-   "ref": "R3E"
+   "ref": "R3E",
+   "from": "Arnoldstein",
+   "to": "Finkenstein am Faaker See",
+   "climb_m": 70
   },
   {
    "id": "osm-3125960",
@@ -1854,7 +1860,10 @@
      ]
     ]
    },
-   "ref": "24"
+   "ref": "24",
+   "from": "Finkenstein am Faaker See",
+   "to": "Finkenstein am Faaker See",
+   "climb_m": 220
   },
   {
    "id": "osm-3125959",
@@ -2192,7 +2201,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Finkenstein am Faaker See",
+   "to": null,
+   "climb_m": 670
   },
   {
    "id": "osm-6348858",
@@ -2203,7 +2215,7 @@
    "level": "Marked route",
    "kind": "mtb",
    "length_km": 11,
-   "km_inside": 8,
+   "km_inside": 7,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2470,7 +2482,10 @@
      ]
     ]
    },
-   "ref": "21"
+   "ref": "21",
+   "from": "Finkenstein am Faaker See",
+   "to": "Finkenstein am Faaker See",
+   "climb_m": 130
   },
   {
    "id": "osm-13045758",
@@ -2732,7 +2747,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Finkenstein am Faaker See",
+   "to": "Finkenstein am Faaker See",
+   "climb_m": 0
   }
  ],
  "featured": [],

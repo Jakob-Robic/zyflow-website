@@ -829,7 +829,7 @@
    "level": "International route",
    "kind": "bicycle",
    "length_km": 156,
-   "km_inside": 26,
+   "km_inside": 25,
    "website": {
     "url": "http://www.eurovelo8.com/countries/italy",
     "label": "eurovelo8.com"
@@ -1372,7 +1372,10 @@
     "en": "EuroVelo 8 stage 8 in Italy",
     "de": "Etappe 8 der EuroVelo 8 in Italien",
     "sl": "8. etapa EuroVela 8 v Italiji"
-   }
+   },
+   "from": "San Michele al Tagliamento",
+   "to": "Muggia",
+   "climb_m": 190
   },
   {
    "id": "osm-11733679",
@@ -1589,7 +1592,10 @@
      ]
     ]
    },
-   "ref": "AIDA"
+   "ref": "AIDA",
+   "from": null,
+   "to": null,
+   "climb_m": null
   },
   {
    "id": "osm-16825905",
@@ -1954,17 +1960,20 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": null,
+   "to": null,
+   "climb_m": null
   },
   {
    "id": "osm-2446939",
    "osm_id": 2446939,
    "color": "#0F9D58",
    "code": "FVG 2",
-   "name": "Ciclovia del Mare Adriatico",
+   "name": "FVG 2 Ciclovia del Mare Adriatico",
    "level": "Regional route",
    "kind": "bicycle",
-   "length_km": 161,
+   "length_km": 155,
    "km_inside": 25,
    "website": null,
    "line": {
@@ -2588,7 +2597,16 @@
      ]
     ]
    },
-   "ref": "FVG 2"
+   "ref": "FVG 2",
+   "names": {
+    "en": "FVG 2 Ciclovia del Mare Adriatico",
+    "de": "FVG 2 Ciclovia del Mare Adriatico",
+    "sl": "FVG 2 Ciclovia del Mare Adriatico"
+   },
+   "from": "Muggia",
+   "to": "Lignano Sabbiadoro",
+   "climb_m": 170,
+   "page": "fvg2-ciclovia-del-mare-adriatico"
   },
   {
    "id": "osm-18220698",
@@ -2599,7 +2617,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 43,
-   "km_inside": 20,
+   "km_inside": 19,
    "website": null,
    "line": {
     "type": "MultiLineString",
@@ -3346,7 +3364,10 @@
      ]
     ]
    },
-   "ref": "FVG2b"
+   "ref": "FVG2b",
+   "from": "Duino Aurisina-Devin Nabreina",
+   "to": "Trieste",
+   "climb_m": 350
   },
   {
    "id": "osm-2164914",
@@ -3504,7 +3525,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Trieste",
+   "to": null,
+   "climb_m": 30
   }
  ],
  "featured": [],

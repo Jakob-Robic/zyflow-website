@@ -2,10 +2,10 @@
   "status": "draft",
   "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
   "lede": "Wo du in Umag fährst, schläfst, isst und Wasser auffüllst.",
-  "intro": "Acht beschilderte Radrouten führen durch Umag, darunter EuroVelo 8 in Kroatien und Parenzana. Du hast die Wahl zwischen 33 geprüften Unterkünften und 59 Lokalen, und an 7 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "intro": "Acht beschilderte Radrouten führen durch Umag, darunter EuroVelo 8 in Kroatien und Parenzana (PRZ). Du hast die Wahl zwischen 33 geprüften Unterkünften und 59 Lokalen, und an 7 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Umag",
-    "body": "Acht beschilderte Routen führen durch Umag, also folgst du einfach den Schildern aus dem Ort. Von den 1.124 km der Route EuroVelo 8 in Kroatien verlaufen 29 durch die Gemeinde. Von den 118 km der Route Parenzana verlaufen 2 durch die Gemeinde. Von den 17 km der Route Blago Umaške rivijere verlaufen 17 durch die Gemeinde. Dazu kommen fünf lokale Routen rund um Umag. Zwei davon sind für Mountainbikes ausgeschildert."
+    "body": "Acht beschilderte Routen führen durch Umag, also folgst du einfach den Schildern aus dem Ort. Von den 1.124 km der Route EuroVelo 8 in Kroatien verlaufen 29 durch die Gemeinde. Von den 118 km der Route Parenzana (PRZ) verlaufen 2 durch die Gemeinde. Von den 17 km der Route Blago Umaške rivijere verlaufen 17 durch die Gemeinde. Dazu kommen fünf lokale Routen rund um Umag. Zwei davon sind für Mountainbikes ausgeschildert."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",

@@ -2,10 +2,10 @@
   "status": "draft",
   "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
   "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Beljaku.",
-  "intro": "Beljak leži ob Dravi, na 501 m nadmorske višine. V Beljaku je 11 označenih kolesarskih poti, med njimi Alpe Adria Radweg in Drauradweg. Izbiraš lahko med 60 preverjenimi nastanitvami in 128 lokali, bidon pa napolniš na 63 javnih točkah s pitno vodo.",
+  "intro": "Beljak leži ob Dravi, na 501 m nadmorske višine. V Beljaku je 11 označenih kolesarskih poti, med njimi Alpe Adria Radweg in Dravska kolesarska pot R1. Izbiraš lahko med 60 preverjenimi nastanitvami in 128 lokali, bidon pa napolniš na 63 javnih točkah s pitno vodo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Beljaku vodi 11 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 405 km poti Alpe Adria Radweg jih skozi občino vodi 22. Od 508 km poti Drauradweg jih skozi občino vodi 14. Od 87 km poti Gailtal Radweg (R3) jih skozi občino vodi 12. Poleg teh je še 5 lokalnih poti. 3 od njih so označene za gorsko kolo."
+    "body": "V Beljaku vodi 11 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 381 km poti Alpe Adria Radweg jih skozi občino vodi 21. Od 221 km poti Dravska kolesarska pot R1 jih skozi občino vodi 14. Od 85 km poti Ziljska kolesarska pot R3 jih skozi občino vodi 12. Poleg teh je še 5 lokalnih poti. 3 od njih so označene za gorsko kolo."
   },
   "stays": {
     "title": "Kje prespati s kolesom",

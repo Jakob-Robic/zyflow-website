@@ -1592,13 +1592,16 @@
     "en": "EuroVelo 8 in Croatia",
     "de": "EuroVelo 8 in Kroatien",
     "sl": "EuroVelo 8 na Hrvaškem"
-   }
+   },
+   "from": null,
+   "to": null,
+   "climb_m": null
   },
   {
    "id": "osm-1775016",
    "osm_id": 1775016,
    "color": "#E8590C",
-   "code": null,
+   "code": "PRZ",
    "name": "Parenzana",
    "level": "International route",
    "kind": "bicycle",
@@ -1858,7 +1861,15 @@
      ]
     ]
    },
-   "ref": "PRZ"
+   "ref": "PRZ",
+   "names": {
+    "en": "Parenzana",
+    "sl": "Parenzana"
+   },
+   "from": "Farnei",
+   "to": "Grad Poreč",
+   "climb_m": 770,
+   "page": "parenzana"
   },
   {
    "id": "osm-2706389",
@@ -2168,7 +2179,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Umag",
+   "to": "Umag",
+   "climb_m": 30
   },
   {
    "id": "osm-1527411",
@@ -2179,7 +2193,7 @@
    "level": "Local route",
    "kind": "mtb",
    "length_km": 35,
-   "km_inside": 32,
+   "km_inside": 30,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2946,7 +2960,10 @@
      ]
     ]
    },
-   "ref": "15"
+   "ref": "15",
+   "from": "Umag",
+   "to": "Umag",
+   "climb_m": 110
   },
   {
    "id": "osm-2377308",
@@ -2957,7 +2974,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 30,
-   "km_inside": 30,
+   "km_inside": 29,
    "website": {
     "url": "http://www.istria-bike.com/hr/staze/interaktivni-popis-staza/55-ch-0?&l_over=1",
     "label": "istria-bike.com"
@@ -3539,7 +3556,10 @@
      ]
     ]
    },
-   "ref": "02"
+   "ref": "02",
+   "from": "Umag",
+   "to": "Umag",
+   "climb_m": 80
   },
   {
    "id": "osm-2710475",
@@ -3932,7 +3952,10 @@
      ]
     ]
    },
-   "ref": null
+   "ref": null,
+   "from": "Buje",
+   "to": "Poreč",
+   "climb_m": 230
   },
   {
    "id": "osm-1688207",
@@ -3943,7 +3966,7 @@
    "level": "Local route",
    "kind": "mtb",
    "length_km": 40,
-   "km_inside": 18,
+   "km_inside": 17,
    "website": null,
    "line": {
     "type": "MultiLineString",
@@ -4632,7 +4655,10 @@
      ]
     ]
    },
-   "ref": "14"
+   "ref": "14",
+   "from": "Umag",
+   "to": "Umag",
+   "climb_m": 270
   },
   {
    "id": "osm-2375656",
@@ -4946,7 +4972,10 @@
      ]
     ]
    },
-   "ref": "06"
+   "ref": "06",
+   "from": "Novigrad",
+   "to": "Novigrad",
+   "climb_m": 140
   }
  ],
  "featured": [],

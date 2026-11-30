@@ -743,7 +743,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 9,
-   "km_inside": 6,
+   "km_inside": 5,
    "website": {
     "url": "https://www.kaernten.at/seenschleife",
     "label": "kaernten.at"
@@ -1017,7 +1017,10 @@
      ]
     ]
    },
-   "ref": "Kärnten Seen-Schleife"
+   "ref": "Kärnten Seen-Schleife",
+   "from": "Greifenburg",
+   "to": "Weißensee",
+   "climb_m": 350
   },
   {
    "id": "osm-4863710",
@@ -1028,7 +1031,7 @@
    "level": "Local route",
    "kind": "mtb",
    "length_km": 31,
-   "km_inside": 26,
+   "km_inside": 25,
    "website": {
     "url": "https://regio.outdooractive.com/oar-weissensee/de/tour/mountainbike/grosse-seerunde-weissensee/6578060/",
     "label": "regio.outdooractive.com"
@@ -1822,7 +1825,10 @@
      ]
     ]
    },
-   "ref": "W10"
+   "ref": "W10",
+   "from": "Weißensee",
+   "to": "Weißensee",
+   "climb_m": 630
   },
   {
    "id": "osm-9963242",
@@ -1833,7 +1839,7 @@
    "level": "Local route",
    "kind": "mtb",
    "length_km": 16,
-   "km_inside": 16,
+   "km_inside": 15,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2308,7 +2314,10 @@
      ]
     ]
    },
-   "ref": "W5"
+   "ref": "W5",
+   "from": "Weißensee",
+   "to": "Weißensee",
+   "climb_m": 390
   },
   {
    "id": "osm-9963201",
@@ -2319,7 +2328,7 @@
    "level": "Local route",
    "kind": "mtb",
    "length_km": 9,
-   "km_inside": 8,
+   "km_inside": 7,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2606,7 +2615,10 @@
      ]
     ]
    },
-   "ref": "W8"
+   "ref": "W8",
+   "from": "Weißensee",
+   "to": "Stockenboi",
+   "climb_m": 0
   },
   {
    "id": "osm-9993164",
@@ -2617,7 +2629,7 @@
    "level": "Local route",
    "kind": "mtb",
    "length_km": 5,
-   "km_inside": 5,
+   "km_inside": 4,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2832,7 +2844,10 @@
      ]
     ]
    },
-   "ref": "W12"
+   "ref": "W12",
+   "from": "Weißensee",
+   "to": "Weißensee",
+   "climb_m": 0
   }
  ],
  "featured": [],

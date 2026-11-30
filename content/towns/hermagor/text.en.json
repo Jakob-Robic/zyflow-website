@@ -2,14 +2,14 @@
   "status": "draft",
   "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
   "lede": "Know where to ride, stay, eat and refill in Hermagor.",
-  "intro": "The municipality is named after the town and the Pressegger See, and Hermagor lies at 602 m above sea level. Seven signed cycle routes pass through Hermagor, among them Gailtal Radweg (R3) and Presseggersee Radweg (R3A). You can choose from 47 places to stay and 32 places to eat that we could confirm, and refill at 33 public water points.",
+  "intro": "The municipality is named after the town and the Pressegger See, and Hermagor lies at 602 m above sea level. Seven signed cycle routes pass through Hermagor, among them Gailtal Radweg R3 and Presseggersee Radweg (R3A). You can choose from 47 places to stay and 32 places to eat that we could confirm, and refill at 33 public water points.",
   "routes": {
     "title": "Cycle routes through Hermagor",
-    "body": "Seven signed routes pass through Hermagor, so you can follow the signs out of town instead of planning your own line. Gailtal Radweg (R3) runs for 24 of its 87 km through the municipality. Presseggersee Radweg (R3A) runs for 14 of its 14 km through the municipality. Weissensee-Radweg (R3B) runs for 5 of its 13 km through the municipality. Four more are local routes around Hermagor. Three of them are marked for mountain bikes."
+    "body": "Seven signed routes pass through Hermagor, so you can follow the signs out of town instead of planning your own line. Gailtal Radweg R3 runs for 23 of its 85 km through the municipality. Presseggersee Radweg (R3A) runs for 13 of its 14 km through the municipality. Weissensee-Radweg (R3B) runs for 5 of its 13 km through the municipality. Four more are local routes around Hermagor. Three of them are marked for mountain bikes."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 47 confirmed places to stay in Hermagor. Gasthof Durnthaler is 10 metres from Gailtal Radweg (R3). Booknassfeld is 70 metres from Gailtal Radweg (R3)."
+    "body": "You have 47 confirmed places to stay in Hermagor. Gasthof Durnthaler is 10 metres from Gailtal Radweg R3. Booknassfeld is 70 metres from Gailtal Radweg R3."
   },
   "food": {
     "title": "Where to stop and eat",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Three sights are worth getting off the bike for. Burgruine Khünburg is 1.2 km from Presseggersee Radweg (R3A). Golz is 900 metres from Radniger Alm (HP4). Schloss Möderndorf is 280 metres from Gailtal Radweg (R3)."
+    "body": "Three sights are worth getting off the bike for. Burgruine Khünburg is 1.2 km from Presseggersee Radweg (R3A). Golz is 900 metres from Radniger Alm (HP4). Schloss Möderndorf is 280 metres from Gailtal Radweg R3."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

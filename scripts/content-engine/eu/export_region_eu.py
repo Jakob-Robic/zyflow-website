@@ -32,7 +32,7 @@ from db import query  # noqa: E402
 from export_region import climate  # noqa: E402
 from export_route import SIGHT_KIND  # noqa: E402
 from export_town import LEVEL_ORDER, sql_list  # noqa: E402
-from export_town_eu import DATA, LEVEL_KEY, sign_code, strip_code, tidy, LIVE, ROUTE_NAMES, WHOLE_EUROVELO, ancestors, is_sentiero_italia, places, route_file, town_routes  # noqa: E402
+from export_town_eu import DATA, LEVEL_KEY, sign_code, strip_code, tidy, route_pages, LIVE, ROUTE_NAMES, WHOLE_EUROVELO, ancestors, is_sentiero_italia, places, route_file, town_routes  # noqa: E402
 from lookup import Borders  # noqa: E402
 
 REPO = os.path.abspath(os.path.join(ENGINE, "..", ".."))
@@ -134,6 +134,16 @@ def export(entry, borders, today):
         code = sign_code(rec.get("code"))
         return tidy(strip_code(display, code))
 
+    # One length per route (a route with a page takes the page's), and kilometres in the region
+    # measured on the line, never more than the route is long.
+    pages = route_pages()
+
+    def facts(r):
+        rec, page = r["rec"], pages.get(int(r["osm_id"]))
+        length = float(page[0]["km"]) if page else float(rec.get("km_exact") or rec.get("km") or 0)
+        inside = sum(x["km"] for x in borders.km_by_municipality(rec["line"]) if x["id"] in ids) if rec.get("line") else r["km_inside"]
+        return round(length), min(round(inside), round(length)), page
+
     towns_reg = json.load(open(TOWNS_REG, encoding="utf-8"))
     country = towns_reg["countries"][cc]
     region_label = entry["name"]["en"]
@@ -148,12 +158,14 @@ def export(entry, borders, today):
         "counts": {"municipalities": len(munis), "routes": len(routes), "routes_shown": len(shown), "stays": stays, "food": food, **counts},
         "routes": [
             {
-                "id": f"osm-{r['osm_id']}", "code": sign_code(r["rec"].get("code")), "name": name(r["rec"]),
+                "id": f"osm-{r['osm_id']}", "code": (f[2][0].get("code") if f[2] else None) or sign_code(r["rec"].get("code")),
+                "name": (f[2][1].get("en", {}).get("name") if f[2] else None) or name(r["rec"]),
+                **({"names": {lang: t.get("name") for lang, t in f[2][1].items() if t.get("name")}} if f[2] else {}),
                 "level": r["level"] if r["level"] in LEVEL_KEY else "Signed route", "kind": r["rec"].get("kind"),
-                "length_km": round(float(r["rec"].get("km") or 0)), "km_inside": round(r["km_inside"]),
+                "length_km": f[0], "km_inside": f[1],
                 "website": r["rec"].get("website"), "line": clip(r["rec"].get("line") or [], bounds),
             }
-            for r in shown
+            for r, f in ((r, facts(r)) for r in shown)
         ],
         "climate": climate(entry["climate"]),
         "sources": {"routes": "OpenStreetMap cycle route relations, extract of 2026-11-29", "places": "OpenStreetMap places checked against Overture Maps and their websites (2026-11-29 to 30)"},

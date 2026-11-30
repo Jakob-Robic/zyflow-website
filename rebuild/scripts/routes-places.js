@@ -391,7 +391,8 @@ function routeEntries({ townsPublic = townsArePublicDefault() } = {}) {
         // The ends as the page names them in each language (Beljak, Triest), from text.<lang>.json.
         ends: (lang) => {
           const written = (route.text && route.text[lang]) || {};
-          return { from: written.from || route.from, to: written.to || route.to, name: written.name || route.official_name };
+          // card: a one-line description for route cards (text.<lang>.json), else the route's name.
+          return { from: written.from || route.from, to: written.to || route.to, name: written.name || route.official_name, card: written.card };
         },
         climb: route.climb_m,
         country: countryIdOf(route.country || "slovenia"),
@@ -608,7 +609,7 @@ function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = ""
             <h3 class="tour-card__name">${esc(title)}</h3>
             <div class="tour-card__meta"><span>${esc(`${entry.km} km`)}</span><span class="motif" aria-hidden="true"></span><span>${esc(t.signedKindLabel)}</span></div>
           </div>
-          <p class="tour-card__desc">${esc(ends.name || entry.name)}</p>
+          <p class="tour-card__desc">${esc(ends.card || ends.name || entry.name)}</p>
           <div class="tour-card__foot">
             <p class="tour-card__price"><span>${esc(t.signedPrice(entry))}</span><span>${esc(t.signedUnit(entry))}</span></p>
             <a class="tour-card__cta" href="${href}"><span>${esc(t.viewRoute)}</span> <img src="./assets/images/icons/arrow-right-sm.svg" alt="" aria-hidden="true" /></a>

@@ -2,10 +2,10 @@
   "status": "draft",
   "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
   "lede": "Wo du in Cividale del Friuli fährst, schläfst, isst und Wasser auffüllst.",
-  "intro": "Cividale del Friuli liegt auf 135 m über dem Meer. Fünf beschilderte Radrouten führen durch Cividale del Friuli, darunter Variante dei vigneti (FVG 3/d) und Ciclovia Pedemontana (FVG 3). Du hast die Wahl zwischen 20 geprüften Unterkünften und 32 Lokalen, und an 23 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "intro": "Cividale del Friuli liegt auf 135 m über dem Meer. Fünf beschilderte Radrouten führen durch Cividale del Friuli, darunter Variante dei vigneti (FVG 3/d) und FVG 3 Ciclovia Pedemontana. Du hast die Wahl zwischen 20 geprüften Unterkünften und 32 Lokalen, und an 23 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Cividale del Friuli",
-    "body": "Fünf beschilderte Routen führen durch Cividale del Friuli, also folgst du einfach den Schildern aus dem Ort. Von den 57 km der Route Variante dei vigneti (FVG 3/d) verlaufen 15 durch die Gemeinde. Von den 181 km der Route Ciclovia Pedemontana (FVG 3) verlaufen 3 durch die Gemeinde. Von den 23 km der Route Amare in bici n. 3 verlaufen 3 durch die Gemeinde. Dazu kommen zwei lokale Routen rund um Cividale del Friuli."
+    "body": "Fünf beschilderte Routen führen durch Cividale del Friuli, also folgst du einfach den Schildern aus dem Ort. Von den 57 km der Route Variante dei vigneti (FVG 3/d) verlaufen 15 durch die Gemeinde. Von den 170 km der Route FVG 3 Ciclovia Pedemontana verlaufen 3 durch die Gemeinde. Von den 23 km der Route Amare in bici n. 3 verlaufen 3 durch die Gemeinde. Dazu kommen zwei lokale Routen rund um Cividale del Friuli."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",

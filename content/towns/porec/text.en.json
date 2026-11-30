@@ -2,10 +2,10 @@
   "status": "draft",
   "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
   "lede": "Know where to ride, stay, eat and refill in Poreč.",
-  "intro": "Poreč lies at 29 m above sea level. Five signed cycle routes pass through Poreč, among them EuroVelo 8 in Croatia and Parenzana. You can choose from 46 places to stay and 90 places to eat that we could confirm, and refill at 9 public water points.",
+  "intro": "Poreč lies at 29 m above sea level. Five signed cycle routes pass through Poreč, among them EuroVelo 8 in Croatia and Parenzana (PRZ). You can choose from 46 places to stay and 90 places to eat that we could confirm, and refill at 9 public water points.",
   "routes": {
     "title": "Cycle routes through Poreč",
-    "body": "Five signed routes pass through Poreč, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 in Croatia runs for 12 of its 1,124 km through the municipality. Parenzana runs for 9 of its 118 km through the municipality. Staza sv. Maura (142) runs for 18 of its 38 km through the municipality. One more is a local route around Poreč."
+    "body": "Five signed routes pass through Poreč, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 in Croatia runs for 12 of its 1,124 km through the municipality. Parenzana (PRZ) runs for 9 of its 118 km through the municipality. Staza sv. Maura (142) runs for 17 of its 38 km through the municipality. One more is a local route around Poreč."
   },
   "stays": {
     "title": "Where to stay with your bike",

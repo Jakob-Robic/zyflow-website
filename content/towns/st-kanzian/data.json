@@ -686,11 +686,11 @@
    "id": "osm-9727518",
    "osm_id": 9727518,
    "color": "#2563EB",
-   "code": null,
-   "name": "Drauradweg",
+   "code": "R1",
+   "name": "Drauradweg R1",
    "level": "International route",
    "kind": "bicycle",
-   "length_km": 508,
+   "length_km": 221,
    "km_inside": 4,
    "website": {
     "url": "https://www.drauradweg.com",
@@ -941,7 +941,16 @@
      ]
     ]
    },
-   "ref": "Drau"
+   "ref": "Drau",
+   "names": {
+    "en": "Drauradweg R1",
+    "de": "Drauradweg R1",
+    "sl": "Dravska kolesarska pot R1"
+   },
+   "from": "Oberdrauburg",
+   "to": "Lavamünd",
+   "climb_m": 310,
+   "page": "drauradweg-r1"
   },
   {
    "id": "osm-3081221",
@@ -952,7 +961,7 @@
    "level": "Local route",
    "kind": "bicycle",
    "length_km": 15,
-   "km_inside": 16,
+   "km_inside": 15,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1299,7 +1308,10 @@
      ]
     ]
    },
-   "ref": "3Seen"
+   "ref": "3Seen",
+   "from": "Sankt Kanzian am Klopeiner See",
+   "to": "Sankt Kanzian am Klopeiner See",
+   "climb_m": 120
   },
   {
    "id": "osm-3436335",
@@ -1813,7 +1825,10 @@
      ]
     ]
    },
-   "ref": "Ki1"
+   "ref": "Ki1",
+   "from": "Völkermarkt",
+   "to": "Völkermarkt",
+   "climb_m": 330
   },
   {
    "id": "osm-2973104",
@@ -2071,7 +2086,10 @@
      ]
     ]
    },
-   "ref": "R1F"
+   "ref": "R1F",
+   "from": "Sankt Kanzian am Klopeiner See",
+   "to": "Globasnitz",
+   "climb_m": 140
   },
   {
    "id": "osm-2973378",
@@ -2081,8 +2099,8 @@
    "name": "Wasserhofner Radweg",
    "level": "Local route",
    "kind": "bicycle",
-   "length_km": 7,
-   "km_inside": 4,
+   "length_km": 8,
+   "km_inside": 3,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2297,7 +2315,10 @@
      ]
     ]
    },
-   "ref": "R1H"
+   "ref": "R1H",
+   "from": "Sankt Kanzian am Klopeiner See",
+   "to": "Eberndorf",
+   "climb_m": 10
   },
   {
    "id": "osm-3187571",
@@ -2307,7 +2328,7 @@
    "name": "Geschichtetour",
    "level": "Local route",
    "kind": "bicycle",
-   "length_km": 59,
+   "length_km": 60,
    "km_inside": 4,
    "website": null,
    "line": {
@@ -2989,7 +3010,10 @@
      ]
     ]
    },
-   "ref": "Gesch"
+   "ref": "Gesch",
+   "from": "Gallizien",
+   "to": "Gallizien",
+   "climb_m": 540
   }
  ],
  "featured": [],

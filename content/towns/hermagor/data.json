@@ -1243,11 +1243,11 @@
    "osm_id": 47952,
    "color": "#2563EB",
    "code": "R3",
-   "name": "Gailtal Radweg",
+   "name": "Gailtal Radweg R3",
    "level": "Regional route",
    "kind": "bicycle",
-   "length_km": 87,
-   "km_inside": 24,
+   "length_km": 85,
+   "km_inside": 23,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1678,7 +1678,16 @@
      ]
     ]
    },
-   "ref": "R3"
+   "ref": "R3",
+   "names": {
+    "en": "Gailtal Radweg R3",
+    "de": "Gailtal Radweg R3",
+    "sl": "Ziljska kolesarska pot R3"
+   },
+   "from": "Kötschach-Mauthen",
+   "to": "Villach",
+   "climb_m": 50,
+   "page": "gailtal-radweg-r3"
   },
   {
    "id": "osm-1162703",
@@ -1689,7 +1698,7 @@
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 14,
-   "km_inside": 14,
+   "km_inside": 13,
    "website": null,
    "line": {
     "type": "LineString",
@@ -1996,7 +2005,10 @@
      ]
     ]
    },
-   "ref": "R3A"
+   "ref": "R3A",
+   "from": "Hermagor-Pressegger See",
+   "to": "Hermagor-Pressegger See",
+   "climb_m": 30
   },
   {
    "id": "osm-3649709",
@@ -2210,7 +2222,10 @@
      ]
     ]
    },
-   "ref": "R3B"
+   "ref": "R3B",
+   "from": "Gitschtal",
+   "to": "Hermagor-Pressegger See",
+   "climb_m": 10
   },
   {
    "id": "osm-3030788",
@@ -2221,7 +2236,7 @@
    "level": "Marked route",
    "kind": "mtb",
    "length_km": 19,
-   "km_inside": 19,
+   "km_inside": 18,
    "website": null,
    "line": {
     "type": "LineString",
@@ -2740,7 +2755,10 @@
      ]
     ]
    },
-   "ref": "HP2"
+   "ref": "HP2",
+   "from": "Hermagor-Pressegger See",
+   "to": "Hermagor-Pressegger See",
+   "climb_m": 1090
   },
   {
    "id": "osm-9969563",
@@ -3190,7 +3208,10 @@
      ]
     ]
    },
-   "ref": "HP4"
+   "ref": "HP4",
+   "from": "Hermagor-Pressegger See",
+   "to": "Hermagor-Pressegger See",
+   "climb_m": 1020
   },
   {
    "id": "osm-3028830",
@@ -3201,7 +3222,7 @@
    "level": "Marked route",
    "kind": "mtb",
    "length_km": 29,
-   "km_inside": 12,
+   "km_inside": 11,
    "website": null,
    "line": {
     "type": "MultiLineString",
@@ -3872,7 +3893,10 @@
      ]
     ]
    },
-   "ref": "HP3"
+   "ref": "HP3",
+   "from": "Hermagor-Pressegger See",
+   "to": "Pontebba",
+   "climb_m": 1090
   },
   {
    "id": "osm-1720932",
@@ -3883,7 +3907,7 @@
    "level": "Marked route",
    "kind": "bicycle",
    "length_km": 11,
-   "km_inside": 12,
+   "km_inside": 11,
    "website": null,
    "line": {
     "type": "LineString",
@@ -4238,7 +4262,10 @@
      ]
     ]
    },
-   "ref": "HP7"
+   "ref": "HP7",
+   "from": "Hermagor-Pressegger See",
+   "to": "Hermagor-Pressegger See",
+   "climb_m": 20
   }
  ],
  "featured": [],

@@ -114,6 +114,8 @@ const TEXT = {
     routeVia: (stops) => `By way of ${listAnd(stops)}.`,
     routeDirect: (stops) => `Between ${stops[0]} and ${stops[1]}.`,
     routeNamed: "A long-distance route with its own signs.",
+    factsFromTo: (a, b, climb) => `From ${a} to ${b}${climb ? `, about ${climb.toLocaleString("en-GB")} m of climbing` : ""}.`,
+    factsLoop: (a, climb) => `A loop from ${a}${climb ? `, about ${climb.toLocaleString("en-GB")} m of climbing` : ""}.`,
     routeLocal: "A local route with its own signs.",
     routeLoop: (r) =>
       `A loop from ${r.start}${{ road: ", for road bikes", trekking: ", for trekking bikes", mtb: ", for mountain bikes" }[r.bike] || ""}.`,
@@ -296,6 +298,8 @@ const TEXT = {
     routeVia: (stops) => `Mimo krajev ${listAndSl(stops)}.`,
     routeDirect: (stops) => `Med krajema ${stops[0]} in ${stops[1]}.`,
     routeNamed: "Daljinska pot z lastnimi oznakami.",
+    factsFromTo: (a, b, climb) => `Od kraja ${a} do kraja ${b}${climb ? `, približno ${climb.toLocaleString("sl-SI")} m vzpona` : ""}.`,
+    factsLoop: (a, climb) => `Krožna pot z izhodiščem v kraju ${a}${climb ? `, približno ${climb.toLocaleString("sl-SI")} m vzpona` : ""}.`,
     routeLocal: "Lokalna pot z lastnimi oznakami.",
     routeLoop: (r) =>
       `Krožna pot z izhodiščem ${r.start === "Koper railway station" ? "na železniški postaji Koper" : `v kraju ${r.start}`}${{ road: ", za cestno kolo", trekking: ", za treking kolo", mtb: ", za gorsko kolo" }[r.bike] || ""}.`,
@@ -468,6 +472,8 @@ const TEXT = {
     routeVia: (stops) => `Über ${listAndDe(stops)}.`,
     routeDirect: (stops) => `Zwischen ${stops[0]} und ${stops[1]}.`,
     routeNamed: "Eine Fernroute mit eigener Beschilderung.",
+    factsFromTo: (a, b, climb) => `Von ${a} nach ${b}${climb ? `, etwa ${climb.toLocaleString("de-DE")} m Anstieg` : ""}.`,
+    factsLoop: (a, climb) => `Eine Runde ab ${a}${climb ? `, etwa ${climb.toLocaleString("de-DE")} m Anstieg` : ""}.`,
     routeLocal: "Eine lokale Route mit eigener Beschilderung.",
     routeLoop: (r) =>
       `Eine Runde ab ${r.start}${{ road: ", für das Rennrad", trekking: ", für das Trekkingrad", mtb: ", für das Mountainbike" }[r.bike] || ""}.`,
@@ -676,6 +682,23 @@ function listOr(items) {
  * on the map keeps a colour of its own. The rest are counted and left to the app.
  */
 const MAX_ROUTES_SHOWN = 8;
+/** Towns outside Slovenia: a route shows as a card only from this length (shorter ones are counted, and in the app). */
+const RAIL_MIN_KM_ABROAD = 15;
+
+/**
+ * The card line for a route abroad, from the route's data: where it runs and roughly how much it
+ * climbs ("From Kötschach-Mauthen to Villach, about 50 m of climbing."). Town names on the way are
+ * shown in the page's language where they have a page (Beljak). Empty when the data has no ends.
+ */
+function routeFacts(route, t, lang) {
+  if (!route.from || !route.to) return "";
+  const local = (name) => {
+    const page = TOWNS.find((x) => x.names && (x.names.en === name || x.official_name === name || x.name === name));
+    return page ? page.names[lang] || name : name;
+  };
+  const climb = route.climb_m >= 20 ? Number(route.climb_m) : 0;
+  return route.from === route.to ? t.factsLoop(local(route.from), climb) : t.factsFromTo(local(route.from), local(route.to), climb);
+}
 
 /**
  * A route name without dashes for reading: "EuroVelo 8 – Mediterranean Route" becomes
@@ -1608,10 +1631,13 @@ function renderBody(town, t, lang) {
   // A signed route with its own published page is a card in "Routes from here" already; one
   // whose page does not list this town (Parenzana from Buje) stays in the list with a link.
   const hereHrefs = new Set(ourRoutes(town, lang).map(({ entry }) => entry.href(lang)));
-  const railRoutes = town.routes.filter((route) => {
+  const notAbove = town.routes.filter((route) => {
     const link = signedRouteLink(route, t, lang, town);
     return !(link && hereHrefs.has(link.href));
   });
+  // Towns outside Slovenia: the rail keeps routes a rider would follow for a ride, 15 km or longer
+  // (Jakob, 2026-11-30: "routes of 7 km are not useful"); the short ones stay in the count and the app.
+  const railRoutes = isAbroad(town) ? notAbove.filter((route) => route.length_km >= RAIL_MIN_KM_ABROAD) : notAbove;
   const signed = railRoutes.slice(0, MAX_ROUTES_SHOWN).map((route) => {
     const stops = route.name.split(STOPS).map((part) => part.trim());
     const coded = route.code && stops.length > 1;
@@ -1626,8 +1652,9 @@ function renderBody(town, t, lang) {
           ? `${route.code} · ${spokenName(route.name)}`
           : route.name,
       facts: [`${route.level}, ${route.length_km} km`],
-      desc:
-        coded && stops.length > 2
+      desc: isAbroad(town)
+        ? routeFacts(route, t, lang)
+        : coded && stops.length > 2
           ? t.routeVia(stops.slice(1, -1))
           : coded
             ? t.routeDirect(stops)
@@ -1644,9 +1671,21 @@ function renderBody(town, t, lang) {
           : null),
     });
   });
-  const hiddenRoutes = railRoutes.length - Math.min(railRoutes.length, MAX_ROUTES_SHOWN);
+  const hiddenRoutes = notAbove.length - Math.min(railRoutes.length, MAX_ROUTES_SHOWN);
+  const moreRoutes = hiddenRoutes
+    ? `\n        <p class="town-more--cards"><a class="link link--arrow" href="{{appStoreUrl}}" data-app-modal-open>${esc(t.moreRoutes ? t.moreRoutes(hiddenRoutes) : t.more(hiddenRoutes, "signed routes"))}</a></p>`
+    : "";
+  // A town abroad whose routes are all above or short keeps the section's words and map, without cards.
+  const routesNoRail =
+    !signed.length && isAbroad(town) && town.routes.length
+      ? `      <div class="town-block" id="routes" data-section="town.routes">
+        <h2 class="town-block__title" id="routes-title">${esc((written.routes && written.routes.title) || t.routesTitle)}</h2>
+        <p class="town-lead${written.routes ? " town-answer" : ""}">${esc((written.routes && written.routes.body) || t.routesLead(town))}</p>
+        ${town.heroPhoto ? `<div class="town-map">${mapMedia(town)}</div>` : ""}${moreRoutes}
+      </div>`
+      : "";
   // No routes section at all for a town with neither a signed nor a described route.
-  const routes = signed.length
+  const routes = routesNoRail || (signed.length
     ? cardSection({
         id: "routes",
         title: t.routesTitle,
@@ -1655,11 +1694,9 @@ function renderBody(town, t, lang) {
         rail: true,
         written: written.routes,
         before: town.heroPhoto ? `\n        <div class="town-map">${mapMedia(town)}</div>` : "",
-        after: hiddenRoutes
-          ? `\n        <p class="town-more--cards"><a class="link link--arrow" href="{{appStoreUrl}}" data-app-modal-open>${esc(t.moreRoutes ? t.moreRoutes(hiddenRoutes) : t.more(hiddenRoutes, "signed routes"))}</a></p>`
-          : "",
+        after: moreRoutes,
       })
-    : "";
+    : "");
 
   // A photo-hero town with no route section still needs its map: a block of its own.
   const mapBlock =
