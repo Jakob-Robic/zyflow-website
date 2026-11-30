@@ -61,8 +61,8 @@
         "description": "Internal design tokens and components for the Zyflow rebuild."
       },
       "business": {
-        "title": "Zyflow: For Businesses",
-        "description": "Put your café, restaurant, stay or bike shop in front of cyclists and e-bike riders. Show your bike parking, storage or charger on the Zyflow map."
+        "title": "Zyflow for businesses: free listing and bike maps",
+        "description": "List your stay, café, restaurant or bike shop on the Zyflow cycling map for free. Live in 8 countries. Stays can add a bike map for their own website."
       },
       "press": {
         "title": "Zyflow: Press & Investors",
@@ -187,6 +187,10 @@
       "legal-pages-business-dpa": {
         "title": "Zyflow, Data processing for businesses",
         "description": "When Zyflow processes personal data for business customers, and our standard GDPR Article 28 data processing agreement."
+      },
+      "business-stays": {
+        "title": "Zyflow for stays: a cycling guide for your guests",
+        "description": "Give your guests rides from your door, coffee stops and bike repair nearby. The listing in the Zyflow app is free; a bike map for your website opens soon."
       }
     }
   },
@@ -1050,110 +1054,104 @@
   "business": {
     "hero": {
       "crumb1": "For businesses",
-      "crumb2": "Cafés, stays, bike shops",
-      "titleHtml": "Zyflow for cafés, stays and bike shops",
-      "lede": "Riders choose where to stop in Zyflow before they leave. Show them your bike parking, storage or charger, and become a stop on the routes that pass your door. You manage your listing yourself.",
+      "titleHtml": "Zyflow for businesses",
+      "brandHtml": "Be where riders<br>plan their day",
+      "lede": "Riders plan their stops in Zyflow before they set off. Put your place on the map for free, and give your guests a cycling guide on your own website.",
       "price": "Free",
-      "unit": " · during launch",
-      "nextLabel": "Live in",
-      "nextValue": "8 countries",
+      "unit": " · listing for every place",
       "cta": "List your place",
-      "brandHtml": "put your place<br />on the map"
+      "photoAlt": "Cyclist laughing over an espresso at a café table, road bikes racked outside a bike shop"
     },
-    "tiles": [
-      {
-        "value": "On the map",
-        "label": "Riders see you in Explore"
-      },
-      {
-        "value": "Bike facilities",
-        "label": "Parking, storage, pump, charger"
-      },
-      {
-        "value": "On routes",
-        "label": "Shown on routes that pass you"
-      },
-      {
-        "value": "You’re in control",
-        "label": "Edit hours, photos and details"
-      }
-    ],
     "who": {
-      "title": "who it’s for",
-      "link": "Ask us anything",
-      "chip": "on the map",
-      "price": "Free",
-      "unit": " · during launch",
-      "cta": "List your place",
+      "title": "Which one are you?",
       "cards": [
         {
-          "tag": "Coffee & food",
-          "title": "Cafés & restaurants",
-          "meta0": "Coffee",
-          "meta1": "Restaurants",
-          "body": "Be the stop riders plan their break around. Show that bikes are welcome, where to park them and whether they can charge."
-        },
-        {
           "tag": "Stays",
-          "title": "Hotels & guesthouses",
-          "meta0": "Stay",
-          "meta1": "Overnight",
-          "body": "Riders on multi-day routes look for one thing first: a safe place for the bike. Show your storage and charging and get picked for the night."
+          "chip": "for your guests",
+          "title": "Hotels, hostels & campsites",
+          "meta0": "Guesthouses",
+          "meta1": "Apartments",
+          "body": "A free listing, plus a bike map with your rides for your own website and reception.",
+          "price": "Free",
+          "unit": " · bike map soon",
+          "cta": "For stays",
+          "alt": "E-bike riders overlooking an alpine valley"
         },
         {
-          "tag": "Utility",
-          "title": "Bike shops & services",
-          "meta0": "Repair",
-          "meta1": "Charging",
-          "body": "Repair, rental, charging or a pump at the door. Appear in the utility layer riders open when something goes wrong."
+          "tag": "Cafés & shops",
+          "chip": "on the map",
+          "title": "Cafés, restaurants & bike shops",
+          "meta0": "Coffee",
+          "meta1": "Repair",
+          "body": "A free listing with your bike parking, charging and repairs, on the rides that pass your door.",
+          "price": "Free",
+          "unit": "",
+          "cta": "List your place",
+          "alt": "Cyclists outside a café bar"
+        },
+        {
+          "tag": "Destinations",
+          "chip": "route networks",
+          "title": "Tourism boards & route networks",
+          "meta0": "Regions",
+          "meta1": "Clubs",
+          "body": "Publish your routes once and show them on every partner’s website and in the app.",
+          "price": "On request",
+          "unit": "",
+          "cta": "Talk to us",
+          "alt": "Mountain biker overlooking a valley at sunset"
         }
       ]
     },
-    "how": {
-      "title": "how it works",
-      "stepLabel": "step",
-      "steps": [
+    "where": {
+      "eyebrow": "Already on the map?",
+      "titleHtml": "Live in <br>8 countries",
+      "names": "Slovenia, Croatia, Austria, Italy, Germany, Switzerland, Hungary and Czechia.",
+      "claim": "Your place is probably on Zyflow already. Find it and claim it, so you decide what riders see.",
+      "cta": "Find my place",
+      "else": "Somewhere else?",
+      "elseLink": "Tell us where you are",
+      "mapLabel": "Map of Europe with the eight countries where Zyflow is live: Slovenia, Croatia, Austria, Italy, Germany, Switzerland, Hungary and Czechia"
+    },
+    "steps": {
+      "titleHtml": "Free listing<br>in 3 steps",
+      "polaroidAlt": "A café’s place card in the Zyflow app",
+      "items": [
         {
-          "title": "Request access",
-          "body": "Create an account and tell us about your business. It takes two minutes."
+          "label": "3 min",
+          "title": "Get listed",
+          "body": "Name, photo, contact and opening hours."
         },
         {
-          "title": "We approve your place",
-          "body": "We check your request and connect your place on the map."
+          "label": "3 min",
+          "title": "Bike basics",
+          "body": "Where bikes stay, charging, water, pump and tools."
         },
         {
-          "title": "Manage it yourself",
-          "body": "Edit details, opening hours, photos and bike facilities any time."
-        },
-        {
-          "title": "Riders find you",
-          "body": "You show up in Explore and on the routes that pass you."
+          "label": "5 min",
+          "title": "Details that sell",
+          "body": "Prices, photos of your bike room, more languages."
         }
       ]
-    },
-    "data": {
-      "title": "tourism boards & data partners",
-      "body": "We work with open data providers and local partners to keep places, chargers and routes accurate. If you manage cycling data, tourism listings or a network of venues, let’s connect it.",
-      "cta": "Become a data partner"
     },
     "faq": {
       "title": "questions from businesses",
       "items": [
         {
-          "q": "Does it cost anything?",
-          "a": "Listing your place is free during our launch phase. Later we plan to add paid options, for example extra visibility on routes. We’ll tell you well in advance before anything changes."
+          "q": "What is free and what is paid?",
+          "a": "Your listing on the Zyflow map is free for every place. Stays can add a bike map for their own website; that is a paid plan, opening soon."
         },
         {
-          "q": "What counts as bike-friendly?",
-          "a": "Any of these helps: a place to park or lock a bike, secure storage, a pump or tools, or a socket where riders can charge an e-bike."
+          "q": "Is my place already on Zyflow?",
+          "a": "Probably. Most places come from open map data. Search for it when you list your place, then claim it."
         },
         {
-          "q": "Which countries do you cover?",
-          "a": "Zyflow is live in 8 countries, starting from Slovenia and its neighbours."
+          "q": "Can one account manage several places?",
+          "a": "Yes."
         },
         {
-          "q": "How do I change my details?",
-          "a": "Sign in to the partner portal and edit your place directly. Changes to the map pin or place type go through our team."
+          "q": "Who is behind Zyflow?",
+          "a": "HERKO d.o.o., Slovenia."
         }
       ],
       "footnote": "Not sure if you fit?",
@@ -1166,6 +1164,156 @@
       "ctaSecondary": "Talk to us first"
     },
     "signin": "Already a partner? Sign in"
+  },
+  "businessStays": {
+    "hero": {
+      "crumb": "Stays",
+      "h1": "Zyflow for hotels, hostels and campsites",
+      "titleHtml": "A cycling guide<br>for your guests",
+      "sub": "Rides from your door, coffee stops and bike repair along the way. On your website, at reception and in the Zyflow app.",
+      "cta": "List your place",
+      "micro0": "Free listing",
+      "micro1": "Bike map opening soon"
+    },
+    "day": {
+      "title": "A guest’s day",
+      "items": [
+        {
+          "cap": "Scans the QR code at reception",
+          "alt": "Bike-friendly places on the Zyflow map"
+        },
+        {
+          "cap": "Rides out from your door",
+          "alt": "Two riders on a gravel road in an alpine valley"
+        },
+        {
+          "cap": "Stops for coffee where bikes are welcome",
+          "alt": "Cyclist laughing over an espresso at a café table"
+        },
+        {
+          "cap": "Finds bike repair along the way",
+          "alt": "Hands adjusting a road bike in a workshop"
+        },
+        {
+          "cap": "Back at yours, bike parked safe",
+          "alt": "Bikes parked on a historic town square"
+        }
+      ]
+    },
+    "rides": {
+      "title": "Rides from your door",
+      "meta0": "Up to 11 languages",
+      "meta1": "Room QR codes",
+      "meta2": "GPX import",
+      "example": "Example: a hotel in Bled",
+      "day": "1 day",
+      "around": "Around you",
+      "kinds": {
+        "cafe": "Café",
+        "repair": "Repair",
+        "sight": "Sight",
+        "charging": "Charging",
+        "shop": "Bike shop"
+      },
+      "hotel": "Your hotel",
+      "mapLabel": "Map of Bled with the Blejčanka ride and bike-friendly places around the hotel",
+      "places": {
+        "repairStation": "Bike repair station",
+        "castle": "Bled Castle",
+        "island": "Bled Island"
+      }
+    },
+    "parts": {
+      "listing": {
+        "eyebrow": "In the Zyflow app",
+        "title": "Listing",
+        "items": [
+          "Photos, hours and contact",
+          "Bike room, charging, tools",
+          "Found by riders looking for a safe place for the bike"
+        ],
+        "price": "Free",
+        "cta": "List your place"
+      },
+      "map": {
+        "eyebrow": "On your website",
+        "title": "Bike map",
+        "items": [
+          "Your rides and the places around you",
+          "Map + list, place carousel, route card or full page",
+          "A page of its own, QR codes and guest statistics"
+        ],
+        "price": "Opening soon",
+        "cta": "Ask about it"
+      }
+    },
+    "setup": {
+      "title": "Set up in an afternoon",
+      "steps": [
+        {
+          "title": "Claim your place",
+          "body": "Find it on the map and make it yours."
+        },
+        {
+          "title": "Add your rides",
+          "body": "Draw them on the map or import a GPX file."
+        },
+        {
+          "title": "Put it on your site",
+          "body": "Paste one code, or send it to your web designer."
+        }
+      ]
+    },
+    "faq": {
+      "title": "questions stays ask",
+      "groups": [
+        {
+          "label": "Getting started",
+          "items": [
+            {
+              "q": "Do I need a website?",
+              "a": "No. Your map also has a page of its own and QR codes."
+            },
+            {
+              "q": "Is my place already on Zyflow?",
+              "a": "Probably. Most places come from open map data. Search for it when you list your place, then claim it."
+            },
+            {
+              "q": "Which countries do you cover?",
+              "a": "Slovenia, Croatia, Austria, Italy, Germany, Switzerland, Hungary and Czechia."
+            }
+          ]
+        },
+        {
+          "label": "Your website",
+          "items": [
+            {
+              "q": "Which website builders work?",
+              "a": "Any that lets you add an HTML block: WordPress, Wix, Squarespace and others. You can send the code to your web designer from the portal."
+            },
+            {
+              "q": "Where does the map data come from?",
+              "a": "Open map data (OpenStreetMap) and our partners, checked and added to by the Zyflow team."
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "q": "What does it cost?",
+              "a": "The listing is free. The bike map for your website is a paid plan, opening soon."
+            },
+            {
+              "q": "Will this bring me more bookings?",
+              "a": "It’s a service for your guests, not an ad."
+            }
+          ]
+        }
+      ],
+      "footnote": "Still have questions?",
+      "footLink": "Talk to us"
+    }
   },
   "press": {
     "hero": {
