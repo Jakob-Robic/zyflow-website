@@ -1,5 +1,6 @@
 {
   "status": "published",
+  "card": "From Ljubljana through the Savinja valley, Celje and Ptuj to Kobilje in Prekmurje.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Kilometres run from Ljubljana (km 0) to Kobilje, as in data.json. Place lines written from data only: d14e4859 and 45b98553 (grof.eu shows only a security check page), 4ef07aaf (Pušn šank: Facebook page), f08f95b2 (Pomaranča: not checked against its website yet), c12a4918 (Zbelovo Castle: no website or Wikipedia entry), e737e7b3 (Železne Dveri: no website or Wikipedia entry). Sight lines from Wikipedia: 1da6ed85, df9d22c1. Lines reused from other route pages: ed8b5cae, 8ca836cf, 1a90d755, bbdeb1d1, 3789a578, 82a1678a.",
   "name": "Jakobova pot, Prekmurje arm",
   "title": "Jakobova pot: Ljubljana to Kobilje",

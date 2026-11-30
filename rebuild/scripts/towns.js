@@ -2062,6 +2062,7 @@ module.exports = {
   parts: { esc, readableHours, shortHours, usefulDesc, spokenName, cap, listAnd, listAndSl, slPl, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, photoCredit, iconFor, TEXT, TOWN_LANGS },
   showDrafts: () => SHOW_DRAFTS,
   townPath,
+  spokenName,
   townLangs,
   countryHubPath,
   isAbroad,

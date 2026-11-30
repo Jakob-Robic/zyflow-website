@@ -590,7 +590,7 @@ function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = ""
   const t = text(lang);
   // No dash in page text (brand rule): "D2: Rateče → Ljubljana", the ends in the page's language.
   const ends = entry.ends ? entry.ends(lang) : { from: entry.from, to: entry.to };
-  const title = entry.code ? `${entry.code}: ${ends.from} → ${ends.to}` : entry.name;
+  const title = entry.code ? `${entry.code}: ${ends.from} → ${ends.to}` : towns.spokenName(ends.name || entry.name);
   const where = [placeLabel("region", entry.region, lang), placeLabel("country", entry.country, lang)].filter(Boolean).join(", ");
   // The route's cover (photo or map of the line) in the card's media slot, as on the featured loops.
   const media = entry.cover
@@ -609,7 +609,7 @@ function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = ""
             <h3 class="tour-card__name">${esc(title)}</h3>
             <div class="tour-card__meta"><span>${esc(`${entry.km} km`)}</span><span class="motif" aria-hidden="true"></span><span>${esc(t.signedKindLabel)}</span></div>
           </div>
-          <p class="tour-card__desc">${esc(ends.card || ends.name || entry.name)}</p>
+          <p class="tour-card__desc">${esc(ends.card || towns.spokenName(ends.name || entry.name))}</p>
           <div class="tour-card__foot">
             <p class="tour-card__price"><span>${esc(t.signedPrice(entry))}</span><span>${esc(t.signedUnit(entry))}</span></p>
             <a class="tour-card__cta" href="${href}"><span>${esc(t.viewRoute)}</span> <img src="./assets/images/icons/arrow-right-sm.svg" alt="" aria-hidden="true" /></a>

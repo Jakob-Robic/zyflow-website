@@ -1,5 +1,6 @@
 {
   "status": "published",
+  "card": "From near Brežice through Novo mesto, Ljubljana and the Karst to Trieste.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Start named Brežice (data start: Slovenska vas, in the municipality of Brežice); end Trieste (data: Trst). Kilometres run from Slovenska vas (km 0) to Trieste, as in data.json. Place lines written from data only: 5b7420a7 (Kavarna Napoleon: ninine-tortice.si has an expired certificate and could not be read). Sight lines from Wikipedia or well-known facts: 16ed0ae7, cdc56d81, 0ad5998c, 19cf5392. Lines reused from other route pages: ddbbc7d6, ed8b5cae, 8ca836cf, 27d3ca88, bbdeb1d1, 508f6961, 3789a578.",
   "name": "Jakobova pot, main line",
   "title": "Jakobova pot: Brežice to Trieste",
