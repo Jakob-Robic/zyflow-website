@@ -1,0 +1,21 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q41753, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/klagenfurt/photo-1.jpg",
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Klagenfurt_01.jpg",
+   "file": "Klagenfurt 01.jpg",
+   "caption": "A view over Klagenfurt.",
+   "caption_de": "Blick über Klagenfurt.",
+   "caption_sl": "Pogled na Celovec.",
+   "width": 2560,
+   "original": [
+    3008,
+    2000
+   ]
+  }
+ ]
+}

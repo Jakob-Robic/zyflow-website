@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v občini Reichenau.",
+  "intro": "Reichenau leži na 1095 m nadmorske višine. V občini Reichenau je 1 označena kolesarska pot: Turracher Radweg (R2C). Izbiraš lahko med 10 preverjenimi nastanitvami in 8 lokali, bidon pa napolniš na 16 javnih točkah s pitno vodo.",
+  "routes": {
+    "title": "Kolesarske poti skozi kraj",
+    "body": "V občini Reichenau vodi 1 označena pot, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 34 km poti Turracher Radweg (R2C) jih skozi občino vodi 8."
+  },
+  "stays": {
+    "title": "Kje prespati s kolesom",
+    "body": "V občini Reichenau imaš 10 preverjenih nastanitev. Quercus Appartements je 40 metrov od poti Turracher Radweg (R2C)."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "V občini Reichenau je 8 preverjenih lokalov, kjer lahko ješ."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Bidon lahko napolniš na 16 javnih točkah s pitno vodo, od tega 1 točka leži manj kot 150 metrov od označene poti. V kraju je ena javna servisna točka. Najbližja kolesarska trgovina je Armin's Radlwerkstatt (Radenthein), 14 km stran. Voziš e-kolo? V občini Reichenau ni javne polnilnice za kolesa. Najbližja je Nock IN Charging Station (Bad Kleinkirchheim), 9,7 km stran."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "published",
+  "_note": "Osnutek 2026-11-30 iz data.json poti. Pred objavo naj ga prebere nekdo, ki pot pozna, in naravni govorec. Vzpon je ocena iz podatkov o terenu. Sources: Route data; the train through the Tauern tunnel between Böckstein and Mallnitz and the end at Grado on the Adriatic: alpe-adria-radweg.com (the route's official site).",
+  "name": "Alpe Adria Radweg",
+  "from": "Salzburg",
+  "to": "Gradež",
+  "from_gen": "Salzburga",
+  "to_gen": "Gradeža",
+  "title": "Alpe Adria Radweg: od Salzburga do Gradeža",
+  "lede": "381 km od Salzburga čez Alpe do Gradeža ob Jadranu, s približno 1.470 m vzpona.",
+  "intro": "Alpe Adria Radweg povezuje Salzburg in Gradež, 381 km kolesarjenja. Pot vodi proti jugu skozi Hallein, Werfen in dolino Gastein, med Böcksteinom in Mallnitzem se z vlakom pelje skozi predor pod Turami, nato pa mimo Špitala ob Dravi do Beljaka. Pri Trbižu prestopi v Italijo in nadaljuje skozi Naborjet, Pontebbo in Venzone do Vidma in Gradeža. Računaj na približno 1.470 m vzpona in 1.920 m spusta. Najvišja točka je 1.213 m pri Mallnitzu.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Pot si deli 53 občin. Najdaljši odsek ima Beljak, 22 km od 191. kilometra. Sledijo Bad Gastein in Trbiž s po 15 km, Špital ob Dravi s 13 in Videm z 10."
+  },
+  "stays": {
+    "title": "Kje prespati ob poti",
+    "body": "Do 400 metrov od poti je 362 nastanitev. Hotel Bismarck v Bad Hofgasteinu je 120 metrov od poti pri 94. kilometru. Hotel Raibl v Trbižu, prvem italijanskem kraju, je pri 233. kilometru, Ambassador v Vidmu pa pri 334. kilometru."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Do 300 metrov od poti je 531 lokalov. Silberkrug v Bad Gasteinu ima odprto vsak dan od 10.00 do 22.00. V Venzoneju je Allo Spiedo 40 metrov od poti pri 289. kilometru, v Vidmu pa Banshi 10 metrov od poti pri 333. kilometru."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Mimo poti je 191 javnih točk s pitno vodo, oddaljenih do 150 metrov, od tega 30 v Vidmu in 12 v Beljaku. Do kilometra od poti je 108 servisnih točk in kolesarskih trgovin ter 58 polnilnic za kolesa."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Postanki po vrsti, kot jih dosežeš. Trdnjava Hohensalzburg v Salzburgu je 440 metrov od poti pri 3. kilometru. Soteska Liechtensteinklamm pri kraju Sankt Johann im Pongau je 1,2 km od poti pri 67. kilometru. Razvalina gradu Federaun pri Beljaku je 240 metrov od poti pri 209. kilometru. V Vidmu je nekdanja cerkev San Francesco, danes muzej, 180 metrov od poti pri 333. kilometru."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
+  },
+  "card": "Od Salzburga čez Alpe do Gradeža ob Jadranu, z vlakom skozi predor pod Turami."
+}

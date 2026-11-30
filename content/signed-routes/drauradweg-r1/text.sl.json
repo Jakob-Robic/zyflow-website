@@ -1,0 +1,36 @@
+{
+  "status": "published",
+  "_note": "Osnutek 2026-11-30 iz data.json poti. Pred objavo naj ga prebere nekdo, ki pot pozna, in naravni govorec. Vzpon je ocena iz podatkov o terenu. Sources: Route data (OpenStreetMap relations 10102927, 9733289, 10103325, the three Carinthian parts of the R1). The Tyrol border at the start: the Kärntner Tor entry on Wikidata.",
+  "name": "Dravska kolesarska pot R1",
+  "from": "Oberdrauburg",
+  "to": "Labot",
+  "to_gen": "Labota",
+  "title": "Dravska kolesarska pot R1: od kraja Oberdrauburg do Labota",
+  "lede": "221 km ob Dravi skozi avstrijsko Koroško, od kraja Oberdrauburg do Labota, večinoma navzdol.",
+  "intro": "R1 je koroški del Dravske kolesarske poti: 221 km po toku navzdol od kraja Oberdrauburg ob meji s Tirolsko do Labota. Pelje mimo Špitala ob Dravi in Beljaka, sledi Rožni dolini do Borovelj in doseže Velikovec pred zadnjim delom do Labota. Več višine izgubiš, kot je pridobiš: približno 310 m vzpona in 570 m spusta. Slovenski del Dravske poti ima svojo stran.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Pot R1 si deli 31 občin. Najdaljši odsek ima Velikovec, 19 km od 171. kilometra. Beljak in Šentjakob v Rožu imata po 14 km, Špital ob Dravi in Borovlje po 13."
+  },
+  "stays": {
+    "title": "Kje prespati ob poti",
+    "body": "Do 400 metrov od poti je 33 nastanitev. Gasthof Lampersberger v kraju Sachsenburg je 30 metrov od poti pri 45. kilometru. Hotel Mosser v Beljaku je 90 metrov od poti pri 98. kilometru, GH Krone v Labotu pa 20 metrov od poti pri 215. kilometru."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Do 300 metrov od poti je 61 lokalov. La Mattina v Beljaku ob delavnikih odpre ob 8.00. Tik pred ciljem je Landgasthof Hafner v kraju Neuhaus 50 metrov od poti pri 207. kilometru."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Mimo poti je 47 javnih točk s pitno vodo, oddaljenih do 150 metrov, od tega 11 v Beljaku. Javna servisna stojala stojijo tik ob poti v krajih Oberdrauburg, Lendorf, Špital ob Dravi, Beljak in Šentjakob v Rožu. Do kilometra od poti je 14 polnilnic za kolesa."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Postanki po vrsti, kot jih dosežeš. Kärntner Tor, ozka soteska Dravske doline ob meji s Tirolsko, je 260 metrov od poti na začetku. Grad Rožek je 40 metrov od poti pri 115. kilometru, Črni grad pri Velikovcu pa 90 metrov od poti pri 175. kilometru."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
+  },
+  "card": "Ob Dravi skozi avstrijsko Koroško, od tirolske meje do Labota, večinoma navzdol.",
+  "from_gen": "kraja Oberdrauburg"
+}

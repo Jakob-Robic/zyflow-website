@@ -1,0 +1,35 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-30 from the route's data.json (OpenStreetMap line, place files, terrain tiles). Needs a read by someone who knows the route before publishing. Climb is a terrain estimate. Sources: Route data (OpenStreetMap relation 2446939). Muggia at the Slovenian border: the Parenzana page and the borders file.",
+  "name": "FVG 2 Ciclovia del Mare Adriatico",
+  "from": "Muggia",
+  "to": "Lignano Sabbiadoro",
+  "title": "FVG 2: Muggia to Lignano Sabbiadoro",
+  "lede": "155 km along the Adriatic side of Friuli Venezia Giulia, from Muggia to Lignano Sabbiadoro, almost flat.",
+  "intro": "FVG 2, the Ciclovia del Mare Adriatico, runs 155 km from Muggia, at the Slovenian border, through Trieste, Duino Aurisina, Monfalcone, Grado and Aquileia to Lignano Sabbiadoro. It is almost flat: about 170 m of climbing, and the highest point is 89 m by Duino.",
+  "towns": {
+    "title": "Towns along the route",
+    "body": "21 municipalities share the route. Grado has the longest stretch, 29 km from kilometre 60. Trieste follows with 24 km, Precenicco with 13 and Duino Aurisina with 11."
+  },
+  "stays": {
+    "title": "Where to stay on the route",
+    "body": "137 places to stay lie within 400 metres of the route. In Grado, Caneo Bar Albergo Ristorante is 40 metres off at kilometre 66. Alla Dama Bianca in Duino Aurisina is at kilometre 38, and B&B Hotel Trieste at kilometre 18."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "265 places to eat lie within 300 metres of the route. In Trieste, Rossopomodoro is 40 metres off at kilometre 16. Ristorante al Pesce d'Oro in Monfalcone is 20 metres off at kilometre 47, and Da Gigi Marchetto in Lignano Sabbiadoro 30 metres off near the end."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You pass 104 public water points within 150 metres of the route, 47 of them in Trieste and 15 in Grado. Bike shops lie by the route in Trieste at kilometres 9 and 14 and in Grado at kilometre 83. Within a kilometre there are 11 chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Stops in the order you reach them. The Roman Theatre of Trieste is 370 metres off at kilometre 17, and the Vittoria Light 110 metres off at kilometre 20. Miramare Castle is 400 metres off at kilometre 25. The Duino Mithraeum is 120 metres off at kilometre 39, and the Museo paleocristiano in Aquileia 500 metres off at kilometre 95."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
+  },
+  "seoDescription": "FVG 2 by bike, Muggia to Lignano Sabbiadoro: 155 km along the Adriatic side, almost flat. Where to stay, eat, refill water and fix your bike.",
+  "card": "Along the Adriatic side of Friuli from Muggia to Lignano, almost flat."
+}

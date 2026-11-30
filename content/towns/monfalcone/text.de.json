@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Monfalcone fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Monfalcone liegt auf 7 m über dem Meer. Drei beschilderte Radrouten führen durch Monfalcone, darunter Etappe 8 der EuroVelo 8 in Italien und Aida. Du hast die Wahl zwischen 13 geprüften Unterkünften und 29 Lokalen, und an 6 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Monfalcone",
+    "body": "Drei beschilderte Routen führen durch Monfalcone, also folgst du einfach den Schildern aus dem Ort. Von den 156 km der Route Etappe 8 der EuroVelo 8 in Italien verlaufen 9 durch die Gemeinde. Von den 942 km der Route Aida verlaufen 7 durch die Gemeinde. Von den 155 km der Route FVG 2 Ciclovia del Mare Adriatico verlaufen 9 durch die Gemeinde."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Monfalcone hast du 13 geprüfte Unterkünfte. B&B L’ormeggio liegt 280 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Monfalcone hat 29 geprüfte Lokale. Ristorante al Pesce d'Oro liegt 20 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 6 öffentlichen Wasserstellen auf, 2 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 3 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Monfalcone hat eine öffentliche Ladestation für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Rocca di Monfalcone liegt 900 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt. Polo museale della cantieristica navale di Monfalcone liegt 660 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt. Museo Carsico Geologico e Paleontologico liegt 400 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

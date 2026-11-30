@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Grado fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Grado liegt auf 2 m über dem Meer. Fünf beschilderte Radrouten führen durch Grado, darunter Etappe 8 der EuroVelo 8 in Italien und Alpe Adria Radweg. Du hast die Wahl zwischen 78 geprüften Unterkünften und 108 Lokalen, und an 75 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Grado",
+    "body": "Fünf beschilderte Routen führen durch Grado, also folgst du einfach den Schildern aus dem Ort. Von den 156 km der Route Etappe 8 der EuroVelo 8 in Italien verlaufen 29 durch die Gemeinde. Von den 381 km der Route Alpe Adria Radweg verlaufen 6 durch die Gemeinde. Von den 155 km der Route FVG 2 Ciclovia del Mare Adriatico verlaufen 29 durch die Gemeinde."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Grado hast du 78 geprüfte Unterkünfte. Hotel Ville Bianchi liegt 30 Meter von der Route Amare in bici n. 9 entfernt. Villa Venezia liegt 100 Meter von der Route Amare in bici n. 9 entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Grado hat 108 geprüfte Lokale. Al Pontil de' Tripoli hat täglich von 19:00 bis 22:00 geöffnet. Da Ovidio liegt 10 Meter von der Route Amare in bici n. 9 entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 75 öffentlichen Wasserstellen auf, 30 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 7 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Grado hat vier öffentliche Ladestationen für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Zwei Sehenswürdigkeiten lohnen einen Halt. Grado war memorial liegt 10 Meter von der Route Alpe Adria Radweg entfernt. Lapidario del Duomo di Sant'Eufemia liegt 40 Meter von der Route Amare in bici n. 9 entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

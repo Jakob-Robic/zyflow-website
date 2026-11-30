@@ -1,0 +1,21 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q875805, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/poertschach/photo-1.jpg",
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 3.0 at",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Poertschach_Blick_von_Hoher_Gloriette_11082013_344.jpg",
+   "file": "Poertschach Blick von Hoher Gloriette 11082013 344.jpg",
+   "caption": "Pörtschach seen from the Hohe Gloriette.",
+   "caption_de": "Pörtschach von der Hohen Gloriette aus.",
+   "caption_sl": "Pörtschach z razgledišča Hohe Gloriette.",
+   "width": 2560,
+   "original": [
+    4256,
+    2832
+   ]
+  }
+ ]
+}

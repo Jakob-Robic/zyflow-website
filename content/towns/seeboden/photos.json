@@ -1,0 +1,21 @@
+{
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "photos": [
+  {
+   "author": "Giorgio Galeotti",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Millst%C3%A4tter_See_-_Seeboden,_Spittal_an_der_Drau,_Carinthia,_Austria_-_July_2,_2025_05.jpg",
+   "width": 2560,
+   "original": [
+    9520,
+    6336
+   ],
+   "src": "./assets/images/towns/seeboden/photo-1.jpg",
+   "file": "Millstätter See - Seeboden, Spittal an der Drau, Carinthia, Austria - July 2, 2025 05.jpg",
+   "caption": "The Millstätter See at Seeboden.",
+   "caption_de": "Der Millstätter See bei Seeboden.",
+   "caption_sl": "Milštatsko jezero pri kraju Seeboden."
+  }
+ ]
+}

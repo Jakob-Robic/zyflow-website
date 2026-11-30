@@ -1,0 +1,16 @@
+{
+ "status": "draft",
+ "_note": "Osnutek 2026-11-30 iz data.json (cela regija) in strani krajev. Jezera in reke so omenjene le, kjer jih nosi uradno ime kraja. Pred objavo naj ga prebere naravni govorec.",
+ "seoTitle": "Kolesarjenje v Istri: poti, kraji in kdaj iti | Zyflow",
+ "seoDescription": "Kolesarjenje v hrvaški Istri: EuroVelo 8 in 9, Parenzana in oštevilčene lokalne poti, kje se nastaniti in najboljši meseci za kolo.",
+ "nameIn": "v Istri",
+ "sub": "Hrvaška Istrska županija, z EuroVelom 8 ob obali, EuroVelom 9 v notranjosti in staro železnico Parenzana. Kje se nastaniti, katere poti prevoziti in kdaj priti.",
+ "card": "EuroVelo 8 in 9, Parenzana in poti v notranjosti.",
+ "intro": [
+  "Ta stran opisuje hrvaško Istrsko županijo, 41 občin z 39 označenimi kolesarskimi potmi. EuroVelo 8 ima tu 244 km, EuroVelo 9 prečka notranjost v dolžini 125 km, Parenzana pa sledi stari železnici 80 km. Veliko lokalnih poti ima na tablah številko, na primer 281, 98 km for 98 views.",
+  "Vodo načrtuj vnaprej: v vsej županiji je 159 javnih točk s pitno vodo in 742 lokalov. Devet krajev s svojo stranjo je Poreč, Rovinj, Umag, Vrsar, Medulin in Pulj ob obalnih poteh ter Buje, Buzet in Labin v notranjosti."
+ ],
+ "bases": {
+  "body": "Vsak kraj spodaj ima svojo stran s potmi, nastanitvami, lokali, pitno vodo in servisom. Za EuroVelo 8 se nastani v Umagu, Poreču, Rovinju ali Pulju. Za EuroVelo 9 in Parenzano ležita Buje in Buzet ob poteh."
+ }
+}

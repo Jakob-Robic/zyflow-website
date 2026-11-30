@@ -1,0 +1,20 @@
+{
+ "_note": "Photos for this route page, chosen by a person (2026-11-30, wave 1). cover: the route's cover on route cards and its share image, a Commons photo fetched at 1920 px through scripts/content-engine/eu/photos.py (passes the card rule). The export job never writes or deletes this file.",
+ "cover": {
+  "kind": "photo",
+  "src": "./assets/images/signed-routes/gailtal-radweg-r3/cover.jpg",
+  "author": "Johann Jaritz",
+  "licence": "CC BY-SA 3.0 at",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Arnoldstein_Ruine_des_Benediktinerklosters_West-Ansicht_20072012_155.jpg",
+  "width": 1920,
+  "original": [
+   4256,
+   2832
+  ],
+  "caption": "The ruin of Arnoldstein Abbey.",
+  "caption_de": "Die Ruine des Stifts Arnoldstein.",
+  "caption_sl": "Razvalina samostana v Podkloštru.",
+  "chosen": "by hand: sight 5dfd36df, a landmark on the route and not the hero of a town it passes"
+ }
+}

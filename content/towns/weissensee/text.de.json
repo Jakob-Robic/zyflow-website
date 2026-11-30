@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Weißensee fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Die Gemeinde trägt den Namen ihres Sees und liegt auf 945 m Seehöhe. Fünf beschilderte Radrouten führen durch Weißensee, darunter Kärnten Seen-Schleife: Etappe 2: Millstatt-Techendorf. Du hast die Wahl zwischen 37 geprüften Unterkünften und 12 Lokalen, und an 11 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Weißensee",
+    "body": "Fünf beschilderte Routen führen durch Weißensee, also folgst du einfach den Schildern aus dem Ort. Von den 9 km der Route Kärnten Seen-Schleife: Etappe 2: Millstatt-Techendorf verlaufen 5 durch die Gemeinde. Dazu kommen vier lokale Routen rund um Weißensee. Vier davon sind für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Weißensee hast du 37 geprüfte Unterkünfte. Die Forelle liegt 30 Meter von der Route Kärnten Seen-Schleife: Etappe 2: Millstatt-Techendorf entfernt. Knaller liegt 50 Meter von der Route Naggler Alm Runde Weissensee (W5) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Weißensee hat 12 geprüfte Lokale. Zimmermanns Gasthaus liegt 10 Meter von der Route Kärnten Seen-Schleife: Etappe 2: Millstatt-Techendorf entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 11 öffentlichen Wasserstellen auf, 4 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 2 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Weißensee hat keine öffentliche Ladestation für Räder. Die nächste ist Charging Station in Stockenboi, 4,8 km entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

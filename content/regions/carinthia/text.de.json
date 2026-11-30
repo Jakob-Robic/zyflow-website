@@ -1,0 +1,15 @@
+{
+ "status": "draft",
+ "_note": "Entwurf vom 2026-11-30 aus data.json (ganze Region) und den Ortsseiten. Seen und Flüsse nur dort genannt, wo sie im amtlichen Namen eines Ortes stehen. Vor dem Veröffentlichen lesen lassen, auch von einer deutschen Muttersprachlerin.",
+ "seoTitle": "Radfahren in Kärnten: Routen, Orte und beste Zeit | Zyflow",
+ "seoDescription": "Radfahren in Kärnten, Österreich: Drauradweg, Alpe Adria Radweg und die Seenrouten, wo du dich einquartierst und die besten Monate zum Fahren.",
+ "sub": "Kärntens Seen und Flüsse, durch die der Drauradweg und der Alpe Adria Radweg führen. Wo du dich einquartierst, welche Routen du fährst und wann du kommst.",
+ "card": "Seen, die Drau und der Alpe Adria Radweg.",
+ "intro": [
+  "Kärntens 132 Gemeinden teilen sich 111 beschilderte Radrouten. Die langen sind der Drauradweg R1 mit 221 km in der Region, der Alpe Adria Radweg mit 116 km und die EuroVelo 7 mit 83 km. Regionale Routen folgen den Tälern: dem Gailtal, dem Mölltal, dem Lavanttal und der Glan.",
+  "Die Orte mit eigener Seite liegen am Wasser: Klagenfurt, Velden und Pörtschach am Wörthersee, Millstatt und Seeboden am Millstätter See, Finkenstein am Faaker See, St. Kanzian am Klopeiner See sowie Villach und Spittal an der Drau."
+ ],
+ "bases": {
+  "body": "Jeder Ort unten hat eine eigene Seite mit Routen, Unterkünften, Lokalen, Wasser und Reparatur. Lieber flache Tage am See? Dann nimm einen der Seeorte. Lieber die langen Routen? Villach und Spittal liegen am Drauradweg und am Alpe Adria Radweg."
+ }
+}

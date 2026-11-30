@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Aviano fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Aviano liegt auf 159 m über dem Meer. Drei beschilderte Radrouten führen durch Aviano, darunter FVG 3 Ciclovia Pedemontana und Montanevie: Itinerario turistico nel Friuli occidentale. Du hast die Wahl zwischen 8 geprüften Unterkünften und 16 Lokalen, und an 29 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Aviano",
+    "body": "Drei beschilderte Routen führen durch Aviano, also folgst du einfach den Schildern aus dem Ort. Von den 170 km der Route FVG 3 Ciclovia Pedemontana verlaufen 11 durch die Gemeinde. Von den 91 km der Route Montanevie: Itinerario turistico nel Friuli occidentale verlaufen 9 durch die Gemeinde. Dazu kommt eine lokale Route rund um Aviano."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Aviano hast du 8 geprüfte Unterkünfte. Le Facchine B&B e Affittacamere liegt 20 Meter von der Route FVG 3 Ciclovia Pedemontana entfernt. Hotel Antares liegt 100 Meter von der Route Montanevie: Itinerario turistico nel Friuli occidentale entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Aviano hat 16 geprüfte Lokale."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 29 öffentlichen Wasserstellen auf, 9 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es keinen öffentlichen Reparaturpunkt. Der nächste Radladen ist Bike Shop in San Quirino, 9,4 km entfernt. Mit dem E-Bike unterwegs? Aviano hat keine öffentliche Ladestation für Räder. Die nächste ist Charging Station in Claut, 19 km entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

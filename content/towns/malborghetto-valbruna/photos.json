@@ -1,0 +1,21 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q53278, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/malborghetto-valbruna/photo-1.jpg",
+   "author": "Kasa Fue",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Malborghetto_Valbruna_Sept_2026_9.jpg",
+   "file": "Malborghetto Valbruna Sept 2026 9.jpg",
+   "caption": "Malborghetto Valbruna from the air.",
+   "caption_de": "Malborghetto Valbruna aus der Luft.",
+   "caption_sl": "Naborjet Ovčja vas iz zraka.",
+   "width": 2560,
+   "original": [
+    12288,
+    8192
+   ]
+  }
+ ]
+}

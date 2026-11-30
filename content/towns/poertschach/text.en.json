@@ -1,0 +1,29 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Pörtschach am Wörther See.",
+  "intro": "Pörtschach lies on the Wörthersee, at 461 m above sea level. Three signed cycle routes pass through Pörtschach am Wörther See, among them Wörthersee Radweg (R4) and Moosburger Radweg (R2F). You can choose from 35 places to stay and 11 places to eat that we could confirm, and refill at 3 public water points.",
+  "routes": {
+    "title": "Cycle routes here",
+    "body": "Three signed routes pass through Pörtschach am Wörther See, so you can follow the signs out of town instead of planning your own line. Wörthersee Radweg (R4) runs for 5 of its 32 km through the municipality. Moosburger Radweg (R2F) runs for 2 of its 6 km through the municipality. One more is a local route around Pörtschach am Wörther See. One of them is marked for mountain bikes."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 35 confirmed places to stay in Pörtschach am Wörther See. Hotel Kärntnerhof is 20 metres from Wörthersee Radweg (R4). Ferienhaus Simon is 20 metres from Moosburger Radweg (R2F)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Pörtschach am Wörther See has 11 confirmed places to eat. Restaurant Magnolia is open every day from 11:30 to 22:00. Pörtschacher Stüberl is 40 metres from Wörthersee Radweg (R4)."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 3 public water points, and 1 of them is within 150 metres of a signed route. There are 2 repair points and bike shops in town. Riding an e-bike? Pörtschach am Wörther See has two public chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Three sights are worth getting off the bike for. Burgruine Leonstein is 240 metres from Wörthersee Radweg (R4). Schloss Leonstain is 20 metres from Wörthersee Radweg (R4). Werzer-Bad, Pörtschach am Wörthersee is 170 metres from Wörthersee Radweg (R4)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

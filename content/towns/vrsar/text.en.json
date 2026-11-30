@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Vrsar.",
+  "intro": "Vrsar lies at 23 m above sea level. Three signed cycle routes pass through Vrsar, among them EuroVelo 8 in Croatia and Trail of 365 Flavours (241). You can choose from 16 places to stay and 29 places to eat that we could confirm, and refill at 7 public water points.",
+  "routes": {
+    "title": "Cycle routes through Vrsar",
+    "body": "Three signed routes pass through Vrsar, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 in Croatia runs for 14 of its 1,124 km through the municipality. Trail of 365 Flavours (241) runs for 1 of its 82 km through the municipality. One more is a local route around Vrsar."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 16 confirmed places to stay in Vrsar."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Vrsar has 29 confirmed places to eat. Restaurant Fjord is open every day from 10:00 to 22:00."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 7 public water points, and 3 of them are within 150 metres of a signed route. There is one public repair point in town. For a bike shop, ride to Bike Planet in Rovinj, 8.2 km away. Riding an e-bike? Vrsar has no public charger marked for bikes. The nearest is Valamar Charging Station in Poreč, 8.6 km away."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

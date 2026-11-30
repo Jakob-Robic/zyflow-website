@@ -1,0 +1,36 @@
+{
+  "status": "published",
+  "_note": "Osnutek 2026-11-30 iz data.json poti. Pred objavo naj ga prebere nekdo, ki pot pozna, in naravni govorec. Vzpon je ocena iz podatkov o terenu. Sources: Route data (OpenStreetMap relation 21444664); the route's name gives the Baltic to Adriatic span.",
+  "name": "EuroVelo 9 v Istri",
+  "from": "Buje",
+  "to": "Pulj",
+  "from_gen": "Buj",
+  "to_gen": "Pulja",
+  "title": "EuroVelo 9: od Buj do Pulja",
+  "lede": "125 km po notranjosti Istre, od Buj do Pulja, s približno 1.040 m vzpona.",
+  "intro": "EuroVelo 9 vodi od Baltika do Jadrana. Njen hrvaški del prečka Istro v dolžini 125 km, od Buj skozi Grožnjan, Buzet in Pazin do Vodnjana in Pulja. Pot je razgibana: približno 1.040 m vzpona in prav toliko spusta, najvišja točka je 436 m pri Pazinu.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Pot si deli 11 občin. Najdaljši odsek ima Buzet, 19 km od 36. kilometra. Sledijo Barban z 18 km, Oprtalj in Cerovlje s po 15 ter Buje z 12."
+  },
+  "stays": {
+    "title": "Kje prespati ob poti",
+    "body": "Do 400 metrov od poti je le 9 nastanitev, zato prenočitve načrtuj vnaprej. Hotel Vela Vrata v Buzetu je pri 45. kilometru, Stancija Guran v Vodnjanu pri 111. kilometru, v Pulju na cilju pa so trije predlogi do približno 200 metrov od poti."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Do 300 metrov od poti je 34 lokalov. V Bujah je Sergio 140 metrov od poti pri 8. kilometru. Konoba Mirna v Oprtlju je 50 metrov od poti pri 36. kilometru."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Vode je malo: do 150 metrov od poti je 10 javnih točk s pitno vodo, po 3 v Bujah in Oprtlju. Do kilometra od poti so 3 servisne točke, kolesarska trgovina TurboSport je v Pulju. E-kolo napolniš v Bujah pri 11. kilometru ali v Pulju."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Postanki po vrsti, kot jih dosežeš. Grad Petrapilosa pri Buzetu je 1,2 km od poti pri 39. kilometru. Pazinska jama je 990 metrov od poti pri 73. kilometru. V Pulju na cilju je arena 170 metrov od poti, Dvojna vrata pa 370 metrov."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
+  },
+  "card": "Čez notranjost Istre od Buj do Pulja, razgibano skozi Buzet in Pazin."
+}

@@ -1,0 +1,35 @@
+{
+  "status": "draft",
+  "_note": "Entwurf vom 2026-11-30 aus data.json der Route. Vor dem Veröffentlichen von jemandem lesen lassen, der die Route kennt, und von einer deutschen Muttersprachlerin. Der Anstieg ist eine Schätzung aus Geländedaten. Sources: Route data (OpenStreetMap relation 2371598). Pedemontana is Italian for at the foot of the mountains.",
+  "name": "FVG 3 Ciclovia Pedemontana",
+  "from": "Görz",
+  "to": "Sacile",
+  "title": "FVG 3: Görz nach Sacile",
+  "lede": "170 km am Fuß der Berge, von Görz nach Sacile, mit etwa 560 m Anstieg.",
+  "intro": "Die FVG 3, Ciclovia Pedemontana, führt 170 km von Görz über Cormons, Cividale del Friuli, Gemona del Friuli und Maniago nach Aviano und Sacile. Pedemontana heißt am Fuß der Berge, und dort bleibt die Route: etwa 560 m Anstieg, der höchste Punkt liegt auf 335 m bei Montereale Valcellina.",
+  "towns": {
+    "title": "Orte entlang der Route",
+    "body": "33 Gemeinden teilen sich die Route. Povoletto und Aviano haben die längsten Stücke, 12 und 11 km. Pinzano al Tagliamento hat 10, Trasaghis und Maniago je 9."
+  },
+  "stays": {
+    "title": "Wo du unterwegs schläfst",
+    "body": "23 Unterkünfte liegen höchstens 400 Meter von der Route entfernt. B&B A cjase di Lise in Gemona del Friuli liegt 90 Meter abseits bei Kilometer 77. In Aviano liegt Le Facchine B&B e Affittacamere 30 Meter abseits bei Kilometer 153, das Hotel Due Leoni in Sacile 90 Meter abseits am Ziel."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "57 Lokale liegen höchstens 300 Meter von der Route entfernt. Die Pizzeria Trattoria Al Lampione in Görz liegt 10 Meter abseits am Start. In Reana del Rojale, bei Kilometer 58, liegen die Antica Trattoria da Rochet und das Ristorante Val Rojale beide höchstens 30 Meter entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Du kommst an 58 öffentlichen Wasserstellen vorbei, die höchstens 150 Meter von der Route entfernt liegen, 8 davon in Aviano und je 6 in Travesio und Sacile. Öffentliche Reparaturstationen stehen an der Route in Görz und Cormons. Im Umkreis von einem Kilometer gibt es 10 Ladestationen für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Stopps in der Reihenfolge, in der du sie erreichst. Die Burg von Görz liegt 250 Meter abseits bei Kilometer 1, der Palazzo Coronini Cronberg 110 Meter abseits bei Kilometer 2. Die Ponte di Pinzano, eine Brücke über den Tagliamento, liegt 500 Meter abseits bei Kilometer 102. In Maniago liegt das Museum für Schmiedekunst und Messer 560 Meter abseits bei Kilometer 129."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
+  },
+  "seoDescription": "FVG 3 mit dem Rad, von Görz nach Sacile: 170 km, etwa 560 m Anstieg. Wo du unterwegs schläfst, isst, Wasser auffüllst und dein Rad reparierst.",
+  "card": "Am Fuß der Berge von Görz nach Sacile, über Cividale und Gemona."
+}

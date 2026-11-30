@@ -1,0 +1,29 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Trbižu.",
+  "intro": "Trbiž leži na 754 m nadmorske višine. V Trbižu so 4 označene kolesarske poti, med njimi Alpe Adria Radweg in Kolesarska Jakobova pot: Gorenjska veja. Izbiraš lahko med 20 preverjenimi nastanitvami in 41 lokali, bidon pa napolniš na 42 javnih točkah s pitno vodo.",
+  "routes": {
+    "title": "Kolesarske poti skozi kraj",
+    "body": "V Trbižu vodijo 4 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 381 km poti Alpe Adria Radweg jih skozi občino vodi 15. Od 137 km poti Kolesarska Jakobova pot: Gorenjska veja jih skozi občino vodi 15. Od 170 km poti Ciclovia Alpe Adria (FVG 1) jih skozi občino vodi 15."
+  },
+  "stays": {
+    "title": "Kje prespati s kolesom",
+    "body": "V Trbižu imaš 20 preverjenih nastanitev. Hotel Raibl je 140 metrov od poti Alpe Adria Radweg."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "V Trbižu je 41 preverjenih lokalov, kjer lahko ješ. Ex Posta je 10 metrov od poti Alpe Adria Radweg."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Bidon lahko napolniš na 42 javnih točkah s pitno vodo, od tega 9 točk leži manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 2. Voziš e-kolo? V Trbižu sta 2 javni polnilnici za kolesa."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Grad Bela peč je 940 metrov od poti Ciclovia Alpe Adria Diramazione Valico di Fusine (FVG1a). Forte del Lago Predil je 9,5 km od poti Alpe Adria Radweg. Museo Minerario je 7,1 km od poti Alpe Adria Radweg."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

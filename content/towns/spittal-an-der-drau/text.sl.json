@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Špitalu ob Dravi.",
+  "intro": "Špital ob Dravi leži na 560 m nadmorske višine. V Špitalu ob Dravi so 4 označene kolesarske poti, med njimi Dravska kolesarska pot R1 in Alpe Adria Radweg. Izbiraš lahko med 9 preverjenimi nastanitvami in 16 lokali, bidon pa napolniš na 5 javnih točkah s pitno vodo.",
+  "routes": {
+    "title": "Kolesarske poti skozi kraj",
+    "body": "V Špitalu ob Dravi vodijo 4 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 221 km poti Dravska kolesarska pot R1 jih skozi občino vodi 13. Od 381 km poti Alpe Adria Radweg jih skozi občino vodi 13. Od 28 km poti Millstätter See Radweg (R2B) jih skozi občino vodi 6."
+  },
+  "stays": {
+    "title": "Kje prespati s kolesom",
+    "body": "V Špitalu ob Dravi imaš 9 preverjenih nastanitev. Freizeitheim Schlossvilla je 10 metrov od poti Millstätter See Radweg (R2B)."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "V Špitalu ob Dravi je 16 preverjenih lokalov, kjer lahko ješ. Buschenschank Egger ima odprto vsak dan od 11.00 do 22.00. Laddas Thai Kitchen je 10 metrov od poti Drauradweg."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Bidon lahko napolniš na 5 javnih točkah s pitno vodo, nobena pa ni manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 4. Voziš e-kolo? V Špitalu ob Dravi so 3 javne polnilnice za kolesa."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Grad Rothenthurn je 1,5 km od poti Drauradweg. Museum für Volkskultur je 200 metrov od poti Lieserweg (R9). Muzej Carantana je 250 metrov od poti Drauradweg."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

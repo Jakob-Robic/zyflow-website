@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Radenthein.",
+  "intro": "Radenthein lies at 746 m above sea level. Seven signed cycle routes pass through Radenthein, among them Millstätter See Radweg (R2B). You can choose from 13 places to stay and 11 places to eat that we could confirm, and refill at 10 public water points.",
+  "routes": {
+    "title": "Cycle routes through Radenthein",
+    "body": "Seven signed routes pass through Radenthein, so you can follow the signs out of town instead of planning your own line. Millstätter See Radweg (R2B) runs for 3 of its 28 km through the municipality. Six more are local routes around Radenthein. Six of them are marked for mountain bikes."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 13 confirmed places to stay in Radenthein. Camping Brunner is 90 metres from Millstätter See Radweg (R2B). Hotel Burgstaller is 120 metres from Millstätter Alm Tour (49)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Radenthein has 11 confirmed places to eat. s'Kunstwerk is open Wednesday to Monday, 07:00 to 17:00. Rathaus Cafe & Bistro is 30 metres from Millstätter Alm Tour (49)."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 10 public water points, and 7 of them are within 150 metres of a signed route. There are 3 repair points and bike shops in town. Riding an e-bike? Radenthein has two public chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "One sight is worth getting off the bike for. Granatium is 330 metres from Millstätter Alm Tour (49)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

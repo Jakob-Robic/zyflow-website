@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Labin.",
+  "intro": "Labin lies at 320 m above sea level. Four signed cycle routes pass through Labin, among them EuroVelo 8 in Croatia. You can choose from 16 places to stay and 26 places to eat that we could confirm, and refill at 2 public water points.",
+  "routes": {
+    "title": "Cycle routes through Labin",
+    "body": "Four signed routes pass through Labin, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 in Croatia runs for 10 of its 1,124 km through the municipality. Three more are local routes around Labin. One of them is marked for mountain bikes."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 16 confirmed places to stay in Labin. Valamar Bellevue is 30 metres from Teran (402). Floria Glamping is 90 metres from Teran (402)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Labin has 26 confirmed places to eat. Pizzeria Pineta is 40 metres from EuroVelo 8 in Croatia."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 2 public water points, though none is within 150 metres of a signed route. There is no public repair point in town. For a bike shop, ride to Matić servis in Pazin, 24 km away. Riding an e-bike? Labin has one public charger marked for bikes."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

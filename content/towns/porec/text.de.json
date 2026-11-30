@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Poreč fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Poreč liegt auf 29 m über dem Meer. Fünf beschilderte Radrouten führen durch Poreč, darunter EuroVelo 8 in Kroatien und Parenzana (PRZ). Du hast die Wahl zwischen 46 geprüften Unterkünften und 90 Lokalen, und an 9 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Poreč",
+    "body": "Fünf beschilderte Routen führen durch Poreč, also folgst du einfach den Schildern aus dem Ort. Von den 1.124 km der Route EuroVelo 8 in Kroatien verlaufen 12 durch die Gemeinde. Von den 118 km der Route Parenzana (PRZ) verlaufen 9 durch die Gemeinde. Von den 38 km der Route Staza sv. Maura (142) verlaufen 17 durch die Gemeinde. Dazu kommt eine lokale Route rund um Poreč."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Poreč hast du 46 geprüfte Unterkünfte. Valamar Parentino Hotel liegt 120 Meter von der Route EuroVelo 8 in Kroatien entfernt. Boutique Camping Materada Beach liegt 140 Meter von der Route EuroVelo 8 in Kroatien entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Poreč hat 90 geprüfte Lokale. Ćakula Konoba hat Dienstag bis Sonntag von 12:30 bis 21:30 geöffnet. Spinnaker hat Dienstag bis Sonntag von 18:00 bis 00:00 geöffnet. Imbiss-Baderna liegt 30 Meter von der Route 98 KM FOR 98 VIEWS (281) entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 9 öffentlichen Wasserstellen auf, 6 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 7 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Poreč hat eine öffentliche Ladestation für Räder."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

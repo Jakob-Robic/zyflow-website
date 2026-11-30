@@ -18,13 +18,15 @@ const places = () => require("./routes-places");
 
 const REPO_ROOT = path.join(__dirname, "..", "..");
 const REGIONS_DIR = process.env.REGIONS_CONTENT || path.join(REPO_ROOT, "content/regions");
-const LANGS = ["en", "sl"];
+const LANGS = ["en", "de", "sl"];
 const COLORS = ["#2563EB", "#7C3AED", "#E8590C", "#0F9D58", "#D6336C", "#0891B2", "#B45309", "#4F46E5", "#059669", "#DC2626", "#9333EA", "#0D9488"];
 const LONG_LEVELS = new Set(["International route", "National route", "Regional route"]);
 const MONTHS = {
   en: "January February March April May June July August September October November December".split(" "),
   sl: "januar februar marec april maj junij julij avgust september oktober november december".split(" "),
+  de: "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split(" "),
 };
+const listAndDe = (items) => (items.length > 1 ? `${items.slice(0, -1).join(", ")} und ${items[items.length - 1]}` : items[0] || "");
 
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 function slPl(n, [one, two, few, many]) {
@@ -34,11 +36,11 @@ function slPl(n, [one, two, few, many]) {
 
 const TEXT = {
   en: {
-    eyebrow: (r) => `Cycling in ${r.nameIn}, Slovenia`,
+    eyebrow: (r) => `Cycling in ${r.nameIn}, ${r.countryLabel}`,
     title: (r) => `${r.name} <br />by bike`,
     seoTitle: (r) => `Cycling in ${r.nameIn}: routes, towns and when to go | Zyflow`,
     seoDescription: (r) =>
-      `Cycling in ${r.nameIn}, Slovenia: ${plural(r.counts.routes, "signed route", "signed routes")}, ${r.counts.stays} places to stay, where to base yourself and the best months to ride.`,
+      `Cycling in ${r.nameIn}, ${r.countryLabel}: ${plural(r.counts.routes, "signed route", "signed routes")}, ${r.counts.stays} places to stay, where to base yourself and the best months to ride.`,
     sub: (r) => `Know where to base yourself in ${r.nameIn}, which routes to ride and when to come.`,
     intro: (r) => [
       `${cap(r.nameIn)} has ${plural(r.counts.routes, "signed cycle route", "signed cycle routes")} across ${plural(r.counts.municipalities, "municipality", "municipalities")}, with ${r.counts.stays} places to stay and ${r.counts.water} public water points.`,
@@ -128,7 +130,7 @@ const TEXT = {
     llms: (r, url) => `- [Cycling in ${r.nameIn}](${url}): ${r.kind === "region" ? "region" : "riding area"}, ${plural(r.counts.routes, "signed route", "signed routes")}, ${r.counts.stays} places to stay, ${r.counts.water} water points, best months to ride.`,
   },
   sl: {
-    eyebrow: (r) => `Kolesarjenje: ${r.name}, Slovenija`,
+    eyebrow: (r) => `Kolesarjenje: ${r.name}, ${r.countryLabel}`,
     title: (r) => `${r.name} <br />s kolesom`,
     seoTitle: (r) => `Kolesarjenje: ${r.name}, poti, kraji in kdaj iti | Zyflow`,
     seoDescription: (r) =>
@@ -221,6 +223,100 @@ const TEXT = {
     reportLink: "Sporočite nam",
     llms: () => "",
   },
+  de: {
+    eyebrow: (r) => `Radfahren in ${r.nameIn}, ${r.countryLabel}`,
+    title: (r) => `${r.name} <br />mit dem Rad`,
+    seoTitle: (r) => `Radfahren in ${r.nameIn}: Routen, Orte und beste Zeit | Zyflow`,
+    seoDescription: (r) =>
+      `Radfahren in ${r.nameIn}, ${r.countryLabel}: ${r.counts.routes === 1 ? "1 beschilderte Route" : `${r.counts.routes} beschilderte Routen`}, ${r.counts.stays} Unterkünfte, wo du dich einquartierst und die besten Monate zum Fahren.`,
+    sub: (r) => `Wo du dich in ${r.nameIn} einquartierst, welche Routen du fährst und wann du kommst.`,
+    intro: (r) => [
+      `${r.nameIn} hat ${r.counts.routes === 1 ? "eine beschilderte Radroute" : `${r.counts.routes} beschilderte Radrouten`} in ${r.counts.municipalities} Gemeinden, dazu ${r.counts.stays} Unterkünfte und ${r.counts.water} öffentliche Wasserstellen.`,
+    ],
+    cta: "Standort wählen",
+    ctaArea: "Routen ansehen",
+    cardLabel: (r) => (r.kind === "region" ? `Region · ${r.counts.municipalities} Gemeinden` : `Gebiet · ${listAndDe(r.regionNames)}`),
+    cardTitle: (r) => `${r.baseTowns.length === 1 ? "1 Ort" : `${r.baseTowns.length} Orte`} · ${r.counts.routes === 1 ? "1 Route" : `${r.counts.routes} Routen`}`,
+    cardDate: (r) => `${r.counts.stays} Unterkünfte · ${r.counts.water} Wasser`,
+    asideTitle: (r) => `In ${r.nameIn}:`,
+    aside: (r) => [
+      r.counts.routes === 1 ? "1 beschilderte Radroute" : `${r.counts.routes} beschilderte Radrouten`,
+      ...(r.rides.length ? [r.rides.length === 1 ? "1 von Zyflow beschriebene Tour" : `${r.rides.length} von Zyflow beschriebene Touren`] : []),
+      `${r.counts.stays} Unterkünfte`,
+      `${r.counts.food} Lokale`,
+      `${r.counts.water} Wasserstellen`,
+      r.baseTowns.length === 1 ? "1 Ort mit eigener Seite" : `${r.baseTowns.length} Orte mit eigener Seite`,
+    ],
+    asideNote: "Alle Stopps, Öffnungszeiten und die Karte findest du in der App.",
+    getApp: "App holen",
+    mosaicLabel: (r) => `${r.nameIn} in Bildern`,
+    basesTitle: "Wähl deinen Standort",
+    basesBody: () => "Jeder Ort unten hat eine eigene Seite mit Routen, Unterkünften, Lokalen, Wasser und Reparatur.",
+    basesTitleArea: "Wo du dich einquartierst",
+    routesTitle: (r) => `Radrouten in ${r.nameIn}`,
+    routesBody: (r) =>
+      `${r.counts.routes === 1 ? "Eine beschilderte Route führt" : `${r.counts.routes} beschilderte Routen führen`} durch ${r.nameIn}. Routen mit eigener Zyflow Seite zeigen jede Unterkunft, jedes Café und jede Wasserstelle unterwegs.`,
+    longRoutes: "Fernrouten",
+    localRoutes: "Lokale Routen",
+    inArea: (r) => ` · in ${r.nameIn}`,
+    viewRoute: "Route ansehen",
+    through: (names) => `Durch ${listAndDe(names)}.`,
+    ridesTitle: "Touren, die wir beschrieben haben",
+    ridesBody: (r) => `Tagestouren in ${r.nameIn}, von uns gefahren und beschrieben, mit Anstiegen, Stopps und Einkehr.`,
+    areasTitle: (r) => `Radgebiete in ${r.nameIn}`,
+    areasBody: "Radfahrer planen nicht nach Regionsgrenzen. Diese Seiten zeigen ein Gebiet so, wie du es fährst, auch über die Grenze zur nächsten Region.",
+    regionsTitle: "Teil dieser Regionen",
+    regionsBody: (r) => `${r.nameIn} reicht in ${listAndDe(r.regionNames)}. Die Regionsseiten zeigen jeden Ort und jede Route darin.`,
+    viewArea: "Gebiet ansehen",
+    viewRegion: "Region ansehen",
+    townsCount: (n) => (n === 1 ? "1 Ort" : `${n} Orte`),
+    routesCount: (n) => (n === 1 ? "1 Route" : `${n} Routen`),
+    stays: (n) => `${n} Unterkünfte`,
+    water: " · Wasserstellen",
+    viewTown: "Ort ansehen",
+    seasonTitle: (r) => `Wann du in ${r.nameIn} fährst`,
+    seasonBody: (r, best) => `${best} sind die besten Monate zum Fahren, mit Tageshöchstwerten zwischen 17° und 27°.`,
+    bestMonths: "Beste Monate",
+    bestSub: "Tageshöchstwerte von 17° bis 27°",
+    warmest: "Am wärmsten",
+    wettest: "Am nassesten",
+    days: (n) => (n === 1 ? "1 Tag" : `${n} Tage`),
+    and: " und ",
+    to: " bis ",
+    keyGood: "Tageshöchstwert, beste Monate",
+    keyOther: "Tageshöchstwert, andere Monate",
+    keyRain: "Regentage",
+    colLabel: (m, high, wet) => `${m}: ${high}° am Tag, ${wet} Regentage`,
+    tipHigh: (h) => `${h}° am Tag`,
+    tipWet: (w) => `${w} Regentage`,
+    chartLabel: (place) => `Durchschnittlicher Tageshöchstwert und Regentage pro Monat in ${place}`,
+    tableMonth: "Monat",
+    tableHigh: "Tageshöchstwert",
+    tableWet: "Regentage",
+    seasonNote: (place) => `Durchschnittlicher Tageshöchstwert und Tage mit mindestens 1 mm Regen, ${place}, 2016 bis 2025 (Open-Meteo). Grün: die besten Monate zum Fahren.`,
+    gettingTitle: (r) => `Anreise nach ${r.nameIn}`,
+    staysTitle: "Unterkünfte direkt an einer Route",
+    staysBody: (r) => `Unterkünfte höchstens 100 Meter von einer beschilderten Route: aus der Tür und direkt auf die Schilder. Jede Unterkunft in ${r.nameIn} findest du in der App.`,
+    partnersTitle: "Mit Partnern vor Ort",
+    partnersBody: "Routen und Stopps, geprüft mit den Menschen, die sich um sie kümmern.",
+    faqTitle: "Häufige Fragen",
+    faq: (r) => [
+      {
+        q: `Welche beschilderten Radrouten führen durch ${r.nameIn}?`,
+        a: r.longRoutes.length
+          ? `Die Fernrouten sind ${listAndDe(r.longRoutes.slice(0, 5).map((x) => x.label))}. ${r.localRoutes.length ? `Dazu kommen ${r.localRoutes.length === 1 ? "eine lokale Route" : `${r.localRoutes.length} lokale Routen`}.` : ""}`.trim()
+          : `${r.counts.routes === 1 ? "Eine lokale beschilderte Route führt" : `${r.counts.routes} lokale beschilderte Routen führen`} durch ${r.nameIn}.`,
+      },
+      ...(r.baseTowns.length
+        ? [{ q: `Wo übernachte ich zum Radfahren in ${r.nameIn}?`, a: `Orte mit eigener Zyflow Seite sind ${listAndDe(r.baseTowns.map((t) => t.name))}. Jeder zeigt Unterkünfte nahe einer beschilderten Route.` }]
+        : []),
+      { q: `Wann ist die beste Zeit zum Radfahren in ${r.nameIn}?`, a: `${r.bestSpan} haben meist Tageshöchstwerte zwischen 17° und 27°.` },
+      { q: `Wo kann ich in ${r.nameIn} meine Trinkflasche füllen?`, a: `${r.nameIn} hat ${r.counts.water} öffentliche Wasserstellen. Die App zeigt sie alle auf der Karte.` },
+    ],
+    report: "Stimmt etwas auf dieser Seite nicht?",
+    reportLink: "Sag es uns",
+    llms: () => "",
+  },
 };
 
 /* ---------- loading ---------- */
@@ -264,7 +360,10 @@ function regionLangs(region) {
   });
 }
 
-const regionPath = (region, lang) => `${towns.TOWN_BASE[lang]}/${region.slugs[lang] || region.slug}`;
+/** Regions outside Slovenia sit under their country hub, like their towns (/cycling/austria/carinthia). */
+const regionPath = (region, lang) =>
+  `${towns.TOWN_BASE[lang]}${region.country_slugs ? `/${region.country_slugs[lang] || region.country_slugs.en}` : ""}/${region.slugs[lang] || region.slug}`;
+const regionCountry = (region) => region.country_id || "slovenia";
 
 /** The built page for a statistical region by its database name (Gorenjska), for town breadcrumbs. */
 function regionPageFor(dbRegion, lang) {
@@ -285,13 +384,19 @@ function inBounds([lon, lat], [w, s, e, n]) {
 }
 
 function routeLabel(route, lang) {
+  // No dash in page text: "Itinerario 2 - Dai territori" reads "Itinerario 2: Dai territori".
+  return towns.parts.spokenName(routeLabelRaw(route, lang));
+}
+
+function routeLabelRaw(route, lang) {
   const page = route.page;
   const written = page && page.text[lang];
   if (written && written.name) return written.name;
   if (route.code && written && written.from && written.to) return `${route.code} · ${written.from}${lang === "sl" ? " do " : " to "}${written.to}`;
   const name = route.name || "";
-  if (name.includes("–")) {
-    const parts = name.split("–").map((p) => p.trim());
+  // "Koper–Sečovlje" lists stops; "EuroVelo 7 – Sun Route" (spaced dash) is a title, not stops.
+  if (/(?<! )–(?! )/.test(name)) {
+    const parts = name.split(/(?<! )–(?! )/).map((p) => p.trim());
     const label = `${parts[0]}${lang === "sl" ? " do " : " to "}${parts[parts.length - 1]}`;
     return route.code && route.code !== name ? `${route.code} · ${label}` : label;
   }
@@ -303,7 +408,10 @@ function prepare(source, lang) {
   const written = source.text[lang] || {};
   const name = written.name || source.names[lang] || source.names.en;
   const codes = new Set(source.municipalities.map((m) => m.area_code));
-  const baseTowns = towns.TOWNS.filter((t) => codes.has(t.area_code) && towns.townLangs(t).includes(lang));
+  // Towns outside Slovenia show their name in this language (Beljak, Trst).
+  const baseTowns = towns.TOWNS.filter((t) => codes.has(t.area_code) && towns.townLangs(t).includes(lang)).map((t) =>
+    t.names ? { ...t, name: t.names[lang] || t.name } : t
+  );
   // Order bases by the hand-written list where there is one, else by places to stay.
   const order = written.bases && written.bases.order;
   baseTowns.sort((a, b) => (order ? order.indexOf(a.slug) - order.indexOf(b.slug) : b.counts.stays - a.counts.stays));
@@ -320,7 +428,7 @@ function prepare(source, lang) {
     } else merged.push({ ...route, line: [...route.line], ids: [route.id] });
   }
   const routes = merged.map((route, i) => {
-    const page = routePages.find((p) => (p.records || []).some((id) => route.ids.includes(id))) || null;
+    const page = routePages.find((p) => (p.records || []).some((id) => route.ids.includes(id))) || signed.routePageForRecords(route.ids, lang);
     const item = { ...route, page, color: COLORS[i % COLORS.length] };
     item.label = routeLabel(item, lang);
     return item;
@@ -334,7 +442,8 @@ function prepare(source, lang) {
     .filter((entry) => entry.source === "featured")
     .filter((entry) => {
       const coords = entry.coords();
-      return coords.length && inBounds(coords[0], source.bounds);
+      // A box around Carinthia also covers Jezersko: rides count only in the region's own country.
+      return coords.length && inBounds(coords[0], source.bounds) && (entry.country || "slovenia") === regionCountry(source);
     });
   const months = source.climate.months;
   const best = months.filter((m) => m.high >= 17 && m.high <= 27);
@@ -343,7 +452,9 @@ function prepare(source, lang) {
   const bestSpan = best.length ? `${cap(M[best[0].m - 1])}${t.to}${M[best[best.length - 1].m - 1]}` : "";
   return {
     ...source,
-    counts: { ...source.counts, routes: routes.length },
+    // Regions outside Slovenia list the long routes and the top local ones; the count stays the full one.
+    counts: { ...source.counts, routes: source.counts.routes_shown != null ? source.counts.routes : routes.length },
+    countryLabel: (source.country_names && source.country_names[lang]) || { en: "Slovenia", de: "Slowenien", sl: "Slovenija" }[lang],
     lang,
     name,
     nameIn: written.nameIn || name,
@@ -368,7 +479,7 @@ function sightPhotos(r) {
   const out = [];
   for (const town of r.baseTowns) {
     for (const sight of town.sights) {
-      const label = (r.lang !== "en" && sight.local_name) || sight.name;
+      const label = (r.lang !== "en" && ((sight.names && sight.names[r.lang]) || sight.local_name)) || sight.name;
       if (sight.image) out.push({ src: sight.image.src, name: sight.name, town: town.name, caption: `${label}, ${town.name}` });
     }
   }
@@ -401,21 +512,22 @@ function townCard(town, why, t, lang) {
   const local = { ...town };
   const href = `.${towns.townPath(town, lang)}.html`;
   const written = (town.text && town.text[lang]) || {};
-  const desc = why || String(written.intro || "").split(/(?<=\.)\s/)[0] || "";
+  // First sentence; "St. Kanzian" is not a sentence end.
+  const desc = why || String(written.intro || "").split(/(?<!\bSt\.)(?<=\.)\s/)[0] || "";
   return `      <article class="tour-card">
         <div class="tour-card__media">
           ${cardPicture(townPhoto(local, lang))}
-          ${locLabel(town.region, lang === "sl" ? "Slovenija" : "Slovenia")}
+          ${locLabel(towns.localTown(town, lang).regionLabel, towns.localTown(town, lang).country)}
         </div>
         <div class="tour-card__body">
           <div>
-            <h3 class="tour-card__name"><a href="${href}">${esc(town.name)}</a></h3>
+            <h3 class="tour-card__name"><a href="${href}">${esc((town.names && town.names[lang]) || town.name)}</a></h3>
             <div class="tour-card__meta"><span>${esc(t.routesCount(town.counts.routes))}</span>${MOTIF}<span>${esc(t.stays(town.counts.stays))}</span></div>
           </div>
           <p class="tour-card__desc">${esc(desc)}</p>
           <div class="tour-card__foot">
             <p class="tour-card__price">${town.counts.water}<span>${esc(t.water)}</span></p>
-            <a class="tour-card__cta" href="${href}" aria-label="${esc(`${t.viewTown}: ${town.name}`)}"><span>${esc(t.viewTown)}</span> ${ARROW}</a>
+            <a class="tour-card__cta" href="${href}" aria-label="${esc(`${t.viewTown}: ${(town.names && town.names[lang]) || town.name}`)}"><span>${esc(t.viewTown)}</span> ${ARROW}</a>
           </div>
         </div>
       </article>`;
@@ -430,11 +542,11 @@ const hasCover = (route) => Boolean(route.page && signed.routeCover(route.page))
 
 function routeCard(route, r, t, lang) {
   const towns3 = route.page ? route.page.towns.map((x) => x.name).slice(0, 3) : [];
-  const level = lang === "sl" ? slLevel(route.level) : route.level;
+  const level = lang === "sl" ? slLevel(route.level) : lang === "de" ? deLevel(route.level) : route.level;
   // A route with its own page shows its cover (photo or map of the line) in the card's media slot.
   const cover = route.page ? signed.routeCover(route.page) : null;
   return infoCard({
-    image: cover ? { src: cover.src, alt: "", label: lang === "sl" ? slLevel(route.level) : route.level } : null,
+    image: cover ? { src: cover.src, alt: "", label: level } : null,
     color: cover ? null : route.color,
     name: route.label,
     facts: [`${level}${route.length_km ? `, ${route.length_km} km` : ""}`],
@@ -442,9 +554,15 @@ function routeCard(route, r, t, lang) {
     value: `${route.km_inside} km`,
     unit: t.inArea(r),
     link: route.page
-      ? { href: `.${route.page && (lang === "en" ? `/tours/${route.page.slug}` : `/sl/tours/${route.page.slug}`)}.html`, label: t.viewRoute, name: `${t.viewRoute}: ${route.label}` }
+      ? { href: `.${signed.routePath(route.page, lang)}.html`, label: t.viewRoute, name: `${t.viewRoute}: ${route.label}` }
       : null,
   });
+}
+
+function deLevel(level) {
+  return (
+    { "International route": "Internationale Route", "National route": "Nationale Route", "Regional route": "Regionale Route", "Local route": "Lokale Route", "Signed route": "Beschilderte Route" }[level] || level
+  );
 }
 
 function slLevel(level) {
@@ -461,7 +579,7 @@ function areaCard(page, t, lang) {
   return `      <article class="tour-card">
         <div class="tour-card__media">
           ${cardPicture(photo)}
-          ${locLabel(page.kind === "region" ? (lang === "sl" ? "Regija" : "Region") : listAnd(page.regionNames), lang === "sl" ? "Slovenija" : "Slovenia")}
+          ${locLabel(page.kind === "region" ? ({ sl: "Regija", de: "Region" }[lang] || "Region") : listAnd(page.regionNames), page.countryLabel)}
         </div>
         <div class="tour-card__body">
           <div>
@@ -633,7 +751,7 @@ function crumbs(r, lang) {
   return [
     { name: nav.home, path: lang === "en" ? "/" : `/${lang}`, home: true },
     { name: nav.places, path: towns.TOWN_BASE[lang] },
-    { name: lang === "sl" ? "Slovenija" : "Slovenia", path: "" },
+    { name: r.countryLabel, path: towns.countryHubPath(regionCountry(r), lang) },
     { name: r.name, path: regionPath(r, lang), current: true },
   ];
 }
@@ -770,6 +888,7 @@ function regionPages() {
     const langs = regionLangs(source);
     const alternates = Object.fromEntries(langs.map((lang) => [lang, regionPath(source, lang)]));
     const langSwitch = { en: alternates.en || towns.TOWN_BASE.en, sl: alternates.sl || towns.TOWN_BASE.sl };
+    if (alternates.de) langSwitch.de = alternates.de;
     for (const lang of langs) {
       const r = prepare(source, lang);
       const t = TEXT[lang];
@@ -838,7 +957,7 @@ function regionStructuredNodes(page, origin) {
       url,
       touristType: "Cyclists",
       geo: { "@type": "GeoCoordinates", latitude: r.center[1], longitude: r.center[0] },
-      containedInPlace: { "@type": "Country", name: "Slovenia" },
+      containedInPlace: { "@type": "Country", name: r.countryLabel },
       containsPlace: r.baseTowns.map((town) => ({ "@type": "City", name: town.name, url: `${origin}${towns.townPath(town, lang)}` })),
     },
     {
@@ -857,9 +976,10 @@ function regionLlmsLines(origin) {
 }
 
 /** Cards for the /cycling hub: every built region, then every built area. */
-function hubCards(lang) {
+function hubCards(lang, countryId = "slovenia") {
   const t = TEXT[lang];
   return builtRegions(lang)
+    .filter((source) => regionCountry(source) === countryId)
     .sort((a, b) => (a.kind === b.kind ? 0 : a.kind === "region" ? -1 : 1))
     .map((source) => areaCard(prepare(source, lang), t, lang));
 }

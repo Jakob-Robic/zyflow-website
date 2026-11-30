@@ -1,0 +1,29 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Velden am Wörther See.",
+  "intro": "Velden lies on the Wörthersee, at 460 m above sea level. Four signed cycle routes pass through Velden am Wörther See, among them Wörthersee Radweg (R4) and Vier-Seental-Radweg (R4A). You can choose from 54 places to stay and 20 places to eat that we could confirm, and refill at 5 public water points.",
+  "routes": {
+    "title": "Cycle routes through Velden am Wörther See",
+    "body": "Four signed routes pass through Velden am Wörther See, so you can follow the signs out of town instead of planning your own line. Wörthersee Radweg (R4) runs for 9 of its 32 km through the municipality. Vier-Seental-Radweg (R4A) runs for 4 of its 27 km through the municipality. Wörthersee-Südufer-Radweg (R4D) runs for 3 of its 19 km through the municipality. One more is a local route around Velden am Wörther See."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 54 confirmed places to stay in Velden am Wörther See. Seeappartements Excelsior is 20 metres from Wörthersee-Südufer-Radweg (R4D). Tennis + Yacht Hotel is 30 metres from Wörthersee-Südufer-Radweg (R4D)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Velden am Wörther See has 20 confirmed places to eat. Seerestaurant Rosé is open every day from 11:00 to 23:00. freindal Wirtschaft is open Tuesday to Saturday, 12:00 to 22:30. Veldener Traumschiff is 10 metres from Wörthersee-Südufer-Radweg (R4D)."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 5 public water points, and 4 of them are within 150 metres of a signed route. There are 3 repair points and bike shops in town. Riding an e-bike? Velden am Wörther See has two public chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Two sights are worth getting off the bike for. Schloss Velden is 50 metres from Wörthersee-Südufer-Radweg (R4D). Burgruine Hohenwart is 1.7 km from Ossiacher See zum Wörthersee (T11)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

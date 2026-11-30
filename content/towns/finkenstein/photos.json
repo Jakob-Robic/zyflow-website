@@ -1,0 +1,21 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q662080, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/finkenstein/photo-1.jpg",
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Finkenstein_Faak_am_See_Faaker_See_18052007_8302.jpg",
+   "file": "Finkenstein Faak am See Faaker See 18052007 8302.jpg",
+   "caption": "Faak am See and the Faaker See.",
+   "caption_de": "Faak am See und der Faaker See.",
+   "caption_sl": "Faak am See in Baško jezero.",
+   "width": 2560,
+   "original": [
+    3872,
+    2592
+   ]
+  }
+ ]
+}

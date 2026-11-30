@@ -3,7 +3,7 @@
 # The map can be bigger than the journal: /blog only shows a place once a post uses it.
 countries:
   - id: slovenia
-    label: { en: Slovenia, sl: Slovenija }
+    label: { en: Slovenia, sl: Slovenija, de: Slowenien }
     regions:
       - id: gorenjska
         label: { en: Gorenjska, sl: Gorenjska }
@@ -62,10 +62,10 @@ countries:
           - { id: goricko, label: { en: Goričko, sl: Goričko } }
 
   - id: austria
-    label: { en: Austria, sl: Avstrija }
+    label: { en: Austria, sl: Avstrija, de: Österreich }
     regions:
       - id: carinthia
-        label: { en: Carinthia, sl: Avstrijska Koroška }
+        label: { en: Carinthia, sl: Avstrijska Koroška, de: Kärnten }
         areas:
           - { id: klagenfurt, label: { en: Klagenfurt, sl: Celovec } }
           - { id: worthersee, label: { en: Wörthersee, sl: Vrbsko jezero } }
@@ -92,10 +92,10 @@ countries:
           - { id: saalfelden-leogang, label: { en: Saalfelden Leogang, sl: Saalfelden Leogang } }
 
   - id: italy
-    label: { en: Italy, sl: Italija }
+    label: { en: Italy, sl: Italija, de: Italien }
     regions:
       - id: friuli-venezia-giulia
-        label: { en: Friuli Venezia Giulia, sl: Furlanija - Julijska krajina }
+        label: { en: Friuli Venezia Giulia, sl: Furlanija Julijska krajina, de: Friaul-Julisch Venetien }
         areas:
           - { id: trieste, label: { en: Trieste, sl: Trst } }
           - { id: gorizia, label: { en: Gorizia, sl: Gorica } }
@@ -116,10 +116,10 @@ countries:
           - { id: lake-garda, label: { en: Lake Garda, sl: Gardsko jezero } }
 
   - id: croatia
-    label: { en: Croatia, sl: Hrvaška }
+    label: { en: Croatia, sl: Hrvaška, de: Kroatien }
     regions:
       - id: istria
-        label: { en: Istria, sl: Istra }
+        label: { en: Istria, sl: Istra, de: Istrien }
         areas:
           - { id: rovinj, label: { en: Rovinj, sl: Rovinj } }
           - { id: porec, label: { en: Poreč, sl: Poreč } }

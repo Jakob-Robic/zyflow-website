@@ -1,5 +1,5 @@
 {
- "_note": "Region and riding-area pages. data.json per slug is written by scripts/content-engine/export_region.py; text.<lang>.json is written by hand.",
+ "_note": "Region and riding-area pages. data.json per slug is written by scripts/content-engine/export_region.py; text.<lang>.json is written by hand. Entries with \"country\" (AT, IT, HR) are regions outside Slovenia: scripts/content-engine/eu/export_region_eu.py writes them from _data/eu and matches municipalities on the borders file's state_name; export_region.py skips them.",
  "pages": [
   {
    "slug": "gorenjska",
@@ -375,6 +375,72 @@
     "name": "Metlika",
     "lat": 45.647,
     "lon": 15.314
+   }
+  },
+  {
+   "slug": "carinthia",
+   "kind": "region",
+   "country": "AT",
+   "match": {
+    "state_name": "Kärnten"
+   },
+   "name": {
+    "en": "Carinthia",
+    "de": "Kärnten",
+    "sl": "Avstrijska Koroška"
+   },
+   "slugs": {
+    "de": "kaernten",
+    "sl": "avstrijska-koroska"
+   },
+   "climate": {
+    "name": "Klagenfurt",
+    "lat": 46.624,
+    "lon": 14.305
+   }
+  },
+  {
+   "slug": "friuli-venezia-giulia",
+   "kind": "region",
+   "country": "IT",
+   "match": {
+    "state_name": "Friuli-Venezia Giulia"
+   },
+   "name": {
+    "en": "Friuli Venezia Giulia",
+    "de": "Friaul-Julisch Venetien",
+    "sl": "Furlanija Julijska krajina"
+   },
+   "slugs": {
+    "de": "friaul-julisch-venetien",
+    "sl": "furlanija-julijska-krajina"
+   },
+   "climate": {
+    "name": "Udine",
+    "lat": 46.063,
+    "lon": 13.235
+   }
+  },
+  {
+   "slug": "istria",
+   "kind": "region",
+   "country": "HR",
+   "match": {
+    "state_name": "Istarska županija"
+   },
+   "name": {
+    "en": "Istria",
+    "de": "Istrien",
+    "sl": "Istra"
+   },
+   "slugs": {
+    "de": "istrien",
+    "sl": "istra"
+   },
+   "climate": {
+    "name": "Pazin",
+    "lat": 45.24,
+    "lon": 13.937
    }
   }
  ]

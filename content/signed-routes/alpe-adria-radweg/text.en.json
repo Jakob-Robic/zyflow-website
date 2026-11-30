@@ -1,0 +1,34 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-30 from the route's data.json (OpenStreetMap line, place files, terrain tiles). Needs a read by someone who knows the route before publishing. Climb is a terrain estimate. Sources: Route data; the train through the Tauern tunnel between Böckstein and Mallnitz and the end at Grado on the Adriatic: alpe-adria-radweg.com (the route's official site).",
+  "name": "Alpe Adria Radweg",
+  "from": "Salzburg",
+  "to": "Grado",
+  "title": "Alpe Adria Radweg: Salzburg to Grado",
+  "lede": "381 km from Salzburg across the Alps to Grado on the Adriatic, with about 1,470 m of climbing.",
+  "intro": "The Alpe Adria Radweg links Salzburg with Grado in 381 km of riding. It heads south through Hallein, Werfen and the Gastein valley, takes the train through the Tauern tunnel from Böckstein to Mallnitz, then runs past Spittal an der Drau to Villach. At Tarvisio it crosses into Italy and continues through Malborghetto, Pontebba and Venzone to Udine and Grado. Expect about 1,470 m of climbing and 1,920 m of descent. The highest point is 1,213 m near Mallnitz.",
+  "towns": {
+    "title": "Towns along the route",
+    "body": "53 municipalities share the route. Villach has the longest stretch, 22 km from kilometre 191. Bad Gastein and Tarvisio follow with 15 km each, Spittal an der Drau with 13 and Udine with 10."
+  },
+  "stays": {
+    "title": "Where to stay on the route",
+    "body": "362 places to stay lie within 400 metres of the route. Hotel Bismarck in Bad Hofgastein is 120 metres off at kilometre 94. Hotel Raibl in Tarvisio, the first Italian town, is at kilometre 233, and the Ambassador in Udine at kilometre 334."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "531 places to eat lie within 300 metres of the route. Silberkrug in Bad Gastein is open every day from 10:00 to 22:00. In Venzone, Allo Spiedo is 40 metres off at kilometre 289, and in Udine Banshi is 10 metres off at kilometre 333."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You pass 191 public water points within 150 metres of the route, 30 of them in Udine and 12 in Villach. Within a kilometre of the route there are 108 repair points and bike shops and 58 chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Stops in the order you reach them. Hohensalzburg Fortress in Salzburg is 440 metres off at kilometre 3. The Liechtensteinklamm gorge by Sankt Johann im Pongau is 1.2 km off at kilometre 67. Burgruine Federaun, a castle ruin by Villach, is 240 metres off at kilometre 209. In Udine, the former church of San Francesco, now a museum, is 180 metres off at kilometre 333."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
+  },
+  "card": "From Salzburg across the Alps to Grado on the Adriatic, with the train through the Tauern tunnel."
+}

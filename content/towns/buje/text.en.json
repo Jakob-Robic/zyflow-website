@@ -1,0 +1,29 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Buje.",
+  "intro": "Buje lies at 222 m above sea level. Eight signed cycle routes pass through Buje, among them Parenzana (PRZ) and EuroVelo 9 in Istria. You can choose from 14 places to stay and 18 places to eat that we could confirm, and refill at 12 public water points.",
+  "routes": {
+    "title": "Cycle routes through Buje",
+    "body": "Eight signed routes pass through Buje, so you can follow the signs out of town instead of planning your own line. Parenzana (PRZ) runs for 19 of its 118 km through the municipality. EuroVelo 9 in Istria runs for 12 of its 125 km through the municipality. EuroVelo 8 in Croatia runs for 4 of its 1,124 km through the municipality. Four more are local routes around Buje. Two of them are marked for mountain bikes."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 14 confirmed places to stay in Buje. Casa romantica LA PARENZANA is 10 metres from Idyll of the Istrian inland (14). Camping Kanegra FKK is 130 metres from Idyll of the Istrian inland (14)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Buje has 18 confirmed places to eat. Sergio is 160 metres from Parenzana."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 12 public water points, and 7 of them are within 150 metres of a signed route. There is no public repair point in town. For a bike shop, ride to Ritoša in Izola, 12 km away. Riding an e-bike? Buje has two public chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "One sight is worth getting off the bike for. Momjan Castle is 100 metres from Staza momjanskog muškata (09)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

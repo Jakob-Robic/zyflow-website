@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Pörtschach am Wörther See fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Pörtschach liegt am Wörthersee, auf 461 m Seehöhe. Drei beschilderte Radrouten führen durch Pörtschach am Wörther See, darunter Wörthersee Radweg (R4) und Moosburger Radweg (R2F). Du hast die Wahl zwischen 35 geprüften Unterkünften und 11 Lokalen, und an 3 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten hier",
+    "body": "Drei beschilderte Routen führen durch Pörtschach am Wörther See, also folgst du einfach den Schildern aus dem Ort. Von den 32 km der Route Wörthersee Radweg (R4) verlaufen 5 durch die Gemeinde. Von den 6 km der Route Moosburger Radweg (R2F) verlaufen 2 durch die Gemeinde. Dazu kommt eine lokale Route rund um Pörtschach am Wörther See. Eine davon ist für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Pörtschach am Wörther See hast du 35 geprüfte Unterkünfte. Hotel Kärntnerhof liegt 20 Meter von der Route Wörthersee Radweg (R4) entfernt. Ferienhaus Simon liegt 20 Meter von der Route Moosburger Radweg (R2F) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Pörtschach am Wörther See hat 11 geprüfte Lokale. Restaurant Magnolia hat täglich von 11:30 bis 22:00 geöffnet. Pörtschacher Stüberl liegt 40 Meter von der Route Wörthersee Radweg (R4) entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 3 öffentlichen Wasserstellen auf, 1 davon liegt höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 2 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Pörtschach am Wörther See hat zwei öffentliche Ladestationen für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Burgruine Leonstein liegt 240 Meter von der Route Wörthersee Radweg (R4) entfernt. Schloss Leonstain liegt 20 Meter von der Route Wörthersee Radweg (R4) entfernt. Badehaus Werzer liegt 170 Meter von der Route Wörthersee Radweg (R4) entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

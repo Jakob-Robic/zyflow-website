@@ -1,0 +1,21 @@
+{
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "photos": [
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Villach_Innenstadt_Drau_Blick_gen_Westen_18082021_1188.jpg",
+   "width": 2560,
+   "original": [
+    7360,
+    4912
+   ],
+   "src": "./assets/images/towns/villach/photo-1.jpg",
+   "file": "Villach Innenstadt Drau Blick gen Westen 18082021 1188.jpg",
+   "caption": "The Drava in Villach, looking west.",
+   "caption_de": "Die Drau in Villach, Blick nach Westen.",
+   "caption_sl": "Drava v Beljaku, pogled proti zahodu."
+  }
+ ]
+}

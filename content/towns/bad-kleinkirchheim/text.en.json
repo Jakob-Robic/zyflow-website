@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Bad Kleinkirchheim.",
+  "intro": "Bad Kleinkirchheim lies at 1,087 m above sea level. Three signed cycle routes pass through Bad Kleinkirchheim, among them Tour um den Kolmnock (08) and Flow Country Trail Bad Kleinkirchheim. You can choose from 44 places to stay and 16 places to eat that we could confirm, and refill at 3 public water points.",
+  "routes": {
+    "title": "Cycle routes through Bad Kleinkirchheim",
+    "body": "Three signed routes pass through Bad Kleinkirchheim, so you can follow the signs out of town instead of planning your own line. Tour um den Kolmnock (08) runs for 13 of its 24 km through the municipality. Flow Country Trail Bad Kleinkirchheim runs for 11 of its 13 km through the municipality. Priedröf-Runde (14) runs for 10 of its 26 km through the municipality. Three of them are marked for mountain bikes."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 44 confirmed places to stay in Bad Kleinkirchheim. Aparthotel Alpenlandhof is 80 metres from Priedröf-Runde (14). Rosie Design Chalet is 170 metres from Priedröf-Runde (14)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Bad Kleinkirchheim has 16 confirmed places to eat. Gellius is open every day from 11:00 to 23:00. Zum Sepp is open every day from 09:00 to 21:00. Trattler's Einkehr is 10 metres from Tour um den Kolmnock (08)."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 3 public water points, and 1 of them is within 150 metres of a signed route. There is no public repair point in town. For a bike shop, ride to Armin's Radlwerkstatt in Radenthein, 7.6 km away. Riding an e-bike? Bad Kleinkirchheim has one public charger marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Two sights are worth getting off the bike for. Saint Ulrich of Augsburg Church (Bad Kleinkirchheim) is 330 metres from Flow Country Trail Bad Kleinkirchheim. Sankt Oswald in Bad Kleinkirchheim is 350 metres from Priedröf-Runde (14)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

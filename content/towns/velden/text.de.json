@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Velden am Wörther See fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Velden liegt am Wörthersee, auf 460 m Seehöhe. Vier beschilderte Radrouten führen durch Velden am Wörther See, darunter Wörthersee Radweg (R4) und Vier-Seental-Radweg (R4A). Du hast die Wahl zwischen 54 geprüften Unterkünften und 20 Lokalen, und an 5 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Velden am Wörther See",
+    "body": "Vier beschilderte Routen führen durch Velden am Wörther See, also folgst du einfach den Schildern aus dem Ort. Von den 32 km der Route Wörthersee Radweg (R4) verlaufen 9 durch die Gemeinde. Von den 27 km der Route Vier-Seental-Radweg (R4A) verlaufen 4 durch die Gemeinde. Von den 19 km der Route Wörthersee-Südufer-Radweg (R4D) verlaufen 3 durch die Gemeinde. Dazu kommt eine lokale Route rund um Velden am Wörther See."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Velden am Wörther See hast du 54 geprüfte Unterkünfte. Seeappartements Excelsior liegt 20 Meter von der Route Wörthersee-Südufer-Radweg (R4D) entfernt. Tennis + Yacht Hotel liegt 30 Meter von der Route Wörthersee-Südufer-Radweg (R4D) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Velden am Wörther See hat 20 geprüfte Lokale. Seerestaurant Rosé hat täglich von 11:00 bis 23:00 geöffnet. freindal Wirtschaft hat Dienstag bis Samstag von 12:00 bis 22:30 geöffnet. Veldener Traumschiff liegt 10 Meter von der Route Wörthersee-Südufer-Radweg (R4D) entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 5 öffentlichen Wasserstellen auf, 4 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 3 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Velden am Wörther See hat zwei öffentliche Ladestationen für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Zwei Sehenswürdigkeiten lohnen einen Halt. Schloss Velden (Kärnten) liegt 50 Meter von der Route Wörthersee-Südufer-Radweg (R4D) entfernt. Burgruine Hohenwart liegt 1,7 km von der Route Ossiacher See zum Wörthersee (T11) entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

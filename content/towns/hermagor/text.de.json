@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Hermagor fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Die Gemeinde trägt den Namen der Stadt und des Pressegger Sees, Hermagor liegt auf 602 m Seehöhe. Sieben beschilderte Radrouten führen durch Hermagor, darunter Gailtal Radweg R3 und Presseggersee Radweg (R3A). Du hast die Wahl zwischen 47 geprüften Unterkünften und 32 Lokalen, und an 33 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Hermagor",
+    "body": "Sieben beschilderte Routen führen durch Hermagor, also folgst du einfach den Schildern aus dem Ort. Von den 85 km der Route Gailtal Radweg R3 verlaufen 23 durch die Gemeinde. Von den 14 km der Route Presseggersee Radweg (R3A) verlaufen 13 durch die Gemeinde. Von den 13 km der Route Weissensee-Radweg (R3B) verlaufen 5 durch die Gemeinde. Dazu kommen vier lokale Routen rund um Hermagor. Drei davon sind für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Hermagor hast du 47 geprüfte Unterkünfte. Gasthof Durnthaler liegt 10 Meter von der Route Gailtal Radweg R3 entfernt. Booknassfeld liegt 70 Meter von der Route Gailtal Radweg R3 entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Hermagor hat 32 geprüfte Lokale. Bärenwirt liegt 10 Meter von der Route Weissensee-Radweg (R3B) entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 33 öffentlichen Wasserstellen auf, 9 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 3 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Hermagor hat eine öffentliche Ladestation für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Burgruine Khünburg liegt 1,2 km von der Route Presseggersee Radweg (R3A) entfernt. Golz liegt 900 Meter von der Route Radniger Alm (HP4) entfernt. Schloss Möderndorf (Hermagor) liegt 280 Meter von der Route Gailtal Radweg R3 entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

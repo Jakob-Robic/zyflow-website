@@ -1,0 +1,15 @@
+{
+ "status": "published",
+ "_note": "Drafted 2026-11-30 from data.json (whole region: borders file, place files, OpenStreetMap routes, Open-Meteo climate) and the town pages. Lakes and rivers named only where a town's official name carries them. Needs a read before publishing.",
+ "seoTitle": "Cycling in Friuli Venezia Giulia: routes, towns, season | Zyflow",
+ "seoDescription": "Cycling in Friuli Venezia Giulia, Italy: the Alpe Adria Radweg, the numbered FVG routes and the coast, where to base yourself and when to ride.",
+ "sub": "From Tarvisio in the mountains to Trieste and Grado at sea level, on the Alpe Adria Radweg and the numbered FVG routes. Know where to base yourself, which routes to ride and when to come.",
+ "card": "From Tarvisio to the coast, on the FVG routes.",
+ "intro": [
+  "Friuli Venezia Giulia's 215 municipalities share 49 signed cycle routes. The region numbers its own: FVG 1 is the Italian part of the Alpe Adria Radweg, FVG 2 follows the Adriatic side, FVG 3 the foot of the mountains, FVG 4 the plains and FVG 6 the Tagliamento. EuroVelo 8 and the long Aida route cross it too.",
+  "The ten towns with their own page run from Tarvisio at 754 m and Malborghetto Valbruna in the north, through Udine, Cividale del Friuli, Gorizia and Aviano, down to Monfalcone, Duino Aurisina, Trieste and Grado on the coast."
+ ],
+ "bases": {
+  "body": "Each town below has its own page with routes, places to stay and eat, water and repair. For the coast and FVG 2, stay in Trieste or Grado. For the Alpe Adria Radweg, Tarvisio and Udine sit right on it."
+ }
+}

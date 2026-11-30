@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Vrsarju.",
+  "intro": "Vrsar leži na 23 m nadmorske višine. V Vrsarju so 3 označene kolesarske poti, med njimi EuroVelo 8 na Hrvaškem in Trail of 365 Flavours (241). Izbiraš lahko med 16 preverjenimi nastanitvami in 29 lokali, bidon pa napolniš na 7 javnih točkah s pitno vodo.",
+  "routes": {
+    "title": "Kolesarske poti skozi kraj",
+    "body": "V Vrsarju vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 1.124 km poti EuroVelo 8 na Hrvaškem jih skozi občino vodi 14. Od 82 km poti Trail of 365 Flavours (241) jih skozi občino vodi 1. Poleg teh je še 1 lokalna pot."
+  },
+  "stays": {
+    "title": "Kje prespati s kolesom",
+    "body": "V Vrsarju imaš 16 preverjenih nastanitev."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "V Vrsarju je 29 preverjenih lokalov, kjer lahko ješ. Restaurant Fjord ima odprto vsak dan od 10.00 do 22.00."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Bidon lahko napolniš na 7 javnih točkah s pitno vodo, od tega 3 točke ležijo manj kot 150 metrov od označene poti. V kraju je ena javna servisna točka. Najbližja kolesarska trgovina je Bike Planet (Rovinj), 8,2 km stran. Voziš e-kolo? V Vrsarju ni javne polnilnice za kolesa. Najbližja je Valamar Charging Station (Poreč), 8,6 km stran."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

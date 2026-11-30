@@ -54,6 +54,13 @@ const towns = fs
   .filter((entry) => entry.isDirectory() && !entry.name.startsWith("_") && fs.existsSync(path.join(TOWNS_DIR, entry.name, "data.json")))
   .map((entry) => ({ slug: entry.name, data: JSON.parse(fs.readFileSync(path.join(TOWNS_DIR, entry.name, "data.json"), "utf8")) }));
 
+const BASE = { en: "cycling", de: "de/radfahren", sl: "sl/kolesarjenje" };
+/** A town page's file in dist: towns outside Slovenia sit under their country (cycling/austria/villach.html). */
+function townFile(data, lang = "en") {
+  const country = data.country_slugs ? `${data.country_slugs[lang]}/` : "";
+  return `${BASE[lang]}/${country}${(data.slugs && data.slugs[lang]) || data.slug}.html`;
+}
+
 test("switch off: no town pages, no footer link, crawlers kept out", () => {
   const dist = buildDist({});
   assert.equal(fs.existsSync(path.join(dist, "cycling")), false, "no /cycling pages while TOWNS_PUBLIC is off");
@@ -78,10 +85,10 @@ test("production build: published towns indexed, in the sitemap, hub linked", ()
     const file = path.join(TOWNS_DIR, slug, "text.en.json");
     return fs.existsSync(file) && JSON.parse(fs.readFileSync(file, "utf8")).status === "published";
   });
-  for (const { slug } of published) {
-    const html = read(dist, `cycling/${slug}.html`);
+  for (const { slug, data } of published) {
+    const html = read(dist, townFile(data));
     assert.match(html, /<meta name="robots" content="index, follow"/, `${slug} indexable`);
-    assert.match(read(dist, "sitemap.xml"), new RegExp(`/cycling/${slug}<`), `${slug} in sitemap`);
+    assert.match(read(dist, "sitemap.xml"), new RegExp(`/${townFile(data).replace(/\.html$/, "")}<`), `${slug} in sitemap`);
   }
   if (published.length) {
     assert.doesNotMatch(read(dist, "robots.txt"), /Disallow: \/cycling/);
@@ -99,13 +106,17 @@ test("every town page builds whole (preview with drafts)", async (t) => {
   const hub = read(dist, "cycling.html");
 
   await t.test("hub lists every town and never says 0 or 1 routes", () => {
-    for (const { slug } of towns) assert.match(hub, new RegExp(`/cycling/${slug}"`), `hub misses ${slug}`);
+    // Slovenian towns on the main hub; a town abroad on its country's hub (cycling/austria).
+    for (const { slug, data } of towns) {
+      const page = data.country_slugs ? read(dist, `cycling/${data.country_slugs.en}.html`) : hub;
+      assert.match(page, new RegExp(`/${townFile(data).replace(/\.html$/, "")}"`), `hub misses ${slug}`);
+    }
     assert.doesNotMatch(visibleText(hub), /\b0 routes\b|\b1 routes\b/);
   });
 
   for (const { slug, data } of towns) {
     await t.test(slug, () => {
-      const html = read(dist, `cycling/${slug}.html`);
+      const html = read(dist, townFile(data));
       const text = visibleText(html);
       assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, "exactly one h1");
       assert.doesNotMatch(html, /<!-- TOWN_[A-Z]+ -->/, "every template marker replaced");
@@ -126,6 +137,16 @@ test("every town page builds whole (preview with drafts)", async (t) => {
       assert.match(html, /class="crumbs[^"]*"[\s\S]{0,400}href="\/cycling"/, "breadcrumb back to the hub");
       if (data.routes.length) assert.match(html, /id="routes"/, "a routes section when the town has routes");
 
+      // The route list keeps rides: 15 km or longer, or a national or international route of any
+      // length (Jakob, 2026-11-30). Shorter local routes are counted in "more in the app" only.
+      const rail = (html.match(/<div class="town-block" id="routes"[\s\S]*?(?=<div class="town-block" id="(?:stays|food)"|<figure)/) || [""])[0];
+      for (const m of rail.matchAll(/(Local|Regional|Marked|Signed) route, (\d+) km</g)) {
+        assert.ok(Number(m[2]) >= 15, `a ${m[2]} km ${m[1].toLowerCase()} route in the route list`);
+      }
+      const more = Number((rail.match(/(\d+) more signed routes? in the app/) || [0, 0])[1]);
+      const shortLocal = data.routes.filter((r) => r.length_km < 15 && !["International route", "National route"].includes(r.level));
+      assert.ok(more >= shortLocal.length, `the ${shortLocal.length} short local routes are counted in the more link (says ${more})`);
+
       // The map is on the page exactly once.
       assert.equal((html.match(/data-tour-map/g) || []).length, 1, "one map");
 
@@ -137,7 +158,7 @@ test("every town page builds whole (preview with drafts)", async (t) => {
 
       // A Slovenian page, where the town has a Slovenian text: whole, and no English left.
       if (fs.existsSync(path.join(TOWNS_DIR, slug, "text.sl.json"))) {
-        const sl = read(dist, `sl/kolesarjenje/${slug}.html`);
+        const sl = read(dist, townFile(data, "sl"));
         const main = visibleText(sl.slice(sl.indexOf("<main"), sl.indexOf("</main>")));
         assert.equal((sl.match(/<h1[\s>]/g) || []).length, 1, "sl: exactly one h1");
         assert.match(sl, /<html[^>]* lang="sl"/, "sl: page language");

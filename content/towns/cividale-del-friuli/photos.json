@@ -1,0 +1,21 @@
+{
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "photos": [
+  {
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cividale_del_Friuli_Altstadt_1.JPG",
+   "width": 2560,
+   "original": [
+    4428,
+    2504
+   ],
+   "src": "./assets/images/towns/cividale-del-friuli/photo-1.jpg",
+   "file": "Cividale del Friuli Altstadt 1.JPG",
+   "caption": "A square in the old town of Cividale del Friuli.",
+   "caption_de": "Ein Platz in der Altstadt von Cividale del Friuli.",
+   "caption_sl": "Trg v starem mestnem jedru Čedada."
+  }
+ ]
+}

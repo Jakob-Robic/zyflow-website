@@ -1,0 +1,53 @@
+{
+ "_note": "Wave 1 of the town pages outside Slovenia: the border ring (Carinthia, Friuli Venezia Giulia, Istria). Approved by Jakob on 2026-11-30 (\"All 35 ring towns\"); every town passed the Slovenian bar in _data/eu/towns/bar_<CC>.csv on that day. Written by a person; scripts/content-engine/eu/export_town_eu.py reads it and copies names, slugs and the Slovenian place form into each town's data.json. Slovenian names: the established exonyms from Wikidata's Slovenian labels (checked 2026-11-30); the less known Carinthian ones (Milje, Jezernica, Radenče, Trebinja, Poreče) are not used, the German name stays. sl_loc is the Slovenian 'in <town>' form; where a declined form is uncertain it is 'v kraju <name>' or 'v občini <name>'.",
+ "decided": "2026-11-30",
+ "bar": "8 confirmed places to stay, 8 confirmed places to eat, 2 water points, 3 sights (the Slovenian bar of 2026-11-16)",
+ "url_decision": "Country level under the existing hubs, e.g. /cycling/austria/villach, /de/radfahren/oesterreich/villach, /sl/kolesarjenje/avstrija/beljak. Default chosen on 2026-11-30 for Jakob to confirm or change; Slovenian town URLs are unchanged.",
+ "countries": {
+  "AT": {"id": "austria", "names": {"en": "Austria", "de": "Österreich", "sl": "Avstrija"}, "slugs": {"en": "austria", "de": "oesterreich", "sl": "avstrija"}},
+  "IT": {"id": "italy", "names": {"en": "Italy", "de": "Italien", "sl": "Italija"}, "slugs": {"en": "italy", "de": "italien", "sl": "italija"}},
+  "HR": {"id": "croatia", "names": {"en": "Croatia", "de": "Kroatien", "sl": "Hrvaška"}, "slugs": {"en": "croatia", "de": "kroatien", "sl": "hrvaska"}}
+ },
+ "regions": {
+  "carinthia": {"country": "AT", "names": {"en": "Carinthia", "de": "Kärnten", "sl": "Avstrijska Koroška"}},
+  "friuli-venezia-giulia": {"country": "IT", "names": {"en": "Friuli Venezia Giulia", "de": "Friaul-Julisch Venetien", "sl": "Furlanija Julijska krajina"}},
+  "istria": {"country": "HR", "names": {"en": "Istria", "de": "Istrien", "sl": "Istra"}}
+ },
+ "towns": [
+  {"id": "AT-20201", "region": "carinthia", "names": {"en": "Villach", "de": "Villach", "sl": "Beljak"}, "slugs": {"en": "villach", "de": "villach", "sl": "beljak"}, "sl_loc": "v Beljaku"},
+  {"id": "AT-20101", "region": "carinthia", "names": {"en": "Klagenfurt", "de": "Klagenfurt", "sl": "Celovec"}, "slugs": {"en": "klagenfurt", "de": "klagenfurt", "sl": "celovec"}, "sl_loc": "v Celovcu"},
+  {"id": "AT-20725", "region": "carinthia", "names": {"en": "Velden am Wörther See", "de": "Velden am Wörther See", "sl": "Vrba"}, "slugs": {"en": "velden", "de": "velden", "sl": "vrba"}, "sl_loc": "na Vrbi"},
+  {"id": "AT-20813", "region": "carinthia", "names": {"en": "St. Kanzian am Klopeiner See", "de": "St. Kanzian am Klopeiner See", "sl": "Škocjan v Podjuni"}, "slugs": {"en": "st-kanzian", "de": "st-kanzian", "sl": "skocjan-v-podjuni"}, "sl_loc": "v Škocjanu v Podjuni"},
+  {"id": "AT-20305", "region": "carinthia", "names": {"en": "Hermagor", "de": "Hermagor", "sl": "Šmohor"}, "slugs": {"en": "hermagor", "de": "hermagor", "sl": "smohor"}, "sl_loc": "v Šmohorju"},
+  {"id": "AT-20601", "region": "carinthia", "names": {"en": "Bad Kleinkirchheim", "de": "Bad Kleinkirchheim", "sl": "Bad Kleinkirchheim"}, "slugs": {"en": "bad-kleinkirchheim", "de": "bad-kleinkirchheim", "sl": "bad-kleinkirchheim"}, "sl_loc": "v kraju Bad Kleinkirchheim"},
+  {"id": "AT-20639", "region": "carinthia", "names": {"en": "Weissensee", "de": "Weißensee", "sl": "Weißensee"}, "slugs": {"en": "weissensee", "de": "weissensee", "sl": "weissensee"}, "sl_loc": "v občini Weißensee"},
+  {"id": "AT-20711", "region": "carinthia", "names": {"en": "Finkenstein am Faaker See", "de": "Finkenstein am Faaker See", "sl": "Bekštanj"}, "slugs": {"en": "finkenstein", "de": "finkenstein", "sl": "bekstanj"}, "sl_loc": "v Bekštanju"},
+  {"id": "AT-20620", "region": "carinthia", "names": {"en": "Millstatt am See", "de": "Millstatt am See", "sl": "Millstatt"}, "slugs": {"en": "millstatt", "de": "millstatt", "sl": "millstatt"}, "sl_loc": "v kraju Millstatt"},
+  {"id": "AT-20424", "region": "carinthia", "names": {"en": "Pörtschach am Wörther See", "de": "Pörtschach am Wörther See", "sl": "Pörtschach"}, "slugs": {"en": "poertschach", "de": "poertschach", "sl": "poertschach"}, "sl_loc": "v kraju Pörtschach"},
+  {"id": "AT-20634", "region": "carinthia", "names": {"en": "Seeboden am Millstätter See", "de": "Seeboden am Millstätter See", "sl": "Seeboden"}, "slugs": {"en": "seeboden", "de": "seeboden", "sl": "seeboden"}, "sl_loc": "v kraju Seeboden"},
+  {"id": "AT-20923", "region": "carinthia", "names": {"en": "Wolfsberg", "de": "Wolfsberg", "sl": "Volšperk"}, "slugs": {"en": "wolfsberg", "de": "wolfsberg", "sl": "volsperk"}, "sl_loc": "v Volšperku"},
+  {"id": "AT-20630", "region": "carinthia", "names": {"en": "Radenthein", "de": "Radenthein", "sl": "Radenthein"}, "slugs": {"en": "radenthein", "de": "radenthein", "sl": "radenthein"}, "sl_loc": "v kraju Radenthein"},
+  {"id": "AT-21007", "region": "carinthia", "names": {"en": "Reichenau", "de": "Reichenau", "sl": "Reichenau"}, "slugs": {"en": "reichenau", "de": "reichenau", "sl": "reichenau"}, "sl_loc": "v občini Reichenau"},
+  {"id": "AT-20635", "region": "carinthia", "names": {"en": "Spittal an der Drau", "de": "Spittal an der Drau", "sl": "Špital ob Dravi"}, "slugs": {"en": "spittal-an-der-drau", "de": "spittal-an-der-drau", "sl": "spital-ob-dravi"}, "sl_loc": "v Špitalu ob Dravi"},
+  {"id": "AT-20724", "region": "carinthia", "names": {"en": "Treffen am Ossiacher See", "de": "Treffen am Ossiacher See", "sl": "Treffen"}, "slugs": {"en": "treffen", "de": "treffen", "sl": "treffen"}, "sl_loc": "v kraju Treffen"},
+  {"id": "IT-031009", "region": "friuli-venezia-giulia", "names": {"en": "Grado", "de": "Grado", "sl": "Gradež"}, "slugs": {"en": "grado", "de": "grado", "sl": "gradez"}, "sl_loc": "v Gradežu"},
+  {"id": "IT-032006", "region": "friuli-venezia-giulia", "names": {"en": "Trieste", "de": "Triest", "sl": "Trst"}, "slugs": {"en": "trieste", "de": "triest", "sl": "trst"}, "sl_loc": "v Trstu"},
+  {"id": "IT-030129", "region": "friuli-venezia-giulia", "names": {"en": "Udine", "de": "Udine", "sl": "Videm"}, "slugs": {"en": "udine", "de": "udine", "sl": "videm"}, "sl_loc": "v Vidmu"},
+  {"id": "IT-030026", "region": "friuli-venezia-giulia", "names": {"en": "Cividale del Friuli", "de": "Cividale del Friuli", "sl": "Čedad"}, "slugs": {"en": "cividale-del-friuli", "de": "cividale-del-friuli", "sl": "cedad"}, "sl_loc": "v Čedadu"},
+  {"id": "IT-030117", "region": "friuli-venezia-giulia", "names": {"en": "Tarvisio", "de": "Tarvis", "sl": "Trbiž"}, "slugs": {"en": "tarvisio", "de": "tarvis", "sl": "trbiz"}, "sl_loc": "v Trbižu"},
+  {"id": "IT-032001", "region": "friuli-venezia-giulia", "names": {"en": "Duino Aurisina", "de": "Duino Aurisina", "sl": "Devin Nabrežina"}, "slugs": {"en": "duino-aurisina", "de": "duino-aurisina", "sl": "devin-nabrezina"}, "sl_loc": "v občini Devin Nabrežina"},
+  {"id": "IT-031012", "region": "friuli-venezia-giulia", "names": {"en": "Monfalcone", "de": "Monfalcone", "sl": "Tržič"}, "slugs": {"en": "monfalcone", "de": "monfalcone", "sl": "trzic"}, "sl_loc": "v Tržiču"},
+  {"id": "IT-031007", "region": "friuli-venezia-giulia", "names": {"en": "Gorizia", "de": "Görz", "sl": "Gorica"}, "slugs": {"en": "gorizia", "de": "goerz", "sl": "gorica"}, "sl_loc": "v Gorici"},
+  {"id": "IT-030054", "region": "friuli-venezia-giulia", "names": {"en": "Malborghetto Valbruna", "de": "Malborghetto Valbruna", "sl": "Naborjet Ovčja vas"}, "slugs": {"en": "malborghetto-valbruna", "de": "malborghetto-valbruna", "sl": "naborjet-ovcja-vas"}, "sl_loc": "v občini Naborjet Ovčja vas"},
+  {"id": "IT-093004", "region": "friuli-venezia-giulia", "names": {"en": "Aviano", "de": "Aviano", "sl": "Aviano"}, "slugs": {"en": "aviano", "de": "aviano", "sl": "aviano"}, "sl_loc": "v Avianu"},
+  {"id": "HR-r6466255", "region": "istria", "names": {"en": "Poreč", "de": "Poreč", "sl": "Poreč"}, "slugs": {"en": "porec", "de": "porec", "sl": "porec"}, "sl_loc": "v Poreču"},
+  {"id": "HR-r2277596", "region": "istria", "names": {"en": "Rovinj", "de": "Rovinj", "sl": "Rovinj"}, "slugs": {"en": "rovinj", "de": "rovinj", "sl": "rovinj"}, "sl_loc": "v Rovinju"},
+  {"id": "HR-r2277604", "region": "istria", "names": {"en": "Umag", "de": "Umag", "sl": "Umag"}, "slugs": {"en": "umag", "de": "umag", "sl": "umag"}, "sl_loc": "v Umagu"},
+  {"id": "HR-r2277603", "region": "istria", "names": {"en": "Medulin", "de": "Medulin", "sl": "Medulin"}, "slugs": {"en": "medulin", "de": "medulin", "sl": "medulin"}, "sl_loc": "v Medulinu"},
+  {"id": "HR-r2259875", "region": "istria", "names": {"en": "Pula", "de": "Pula", "sl": "Pulj"}, "slugs": {"en": "pula", "de": "pula", "sl": "pulj"}, "sl_loc": "v Pulju"},
+  {"id": "HR-r2136013", "region": "istria", "names": {"en": "Labin", "de": "Labin", "sl": "Labin"}, "slugs": {"en": "labin", "de": "labin", "sl": "labin"}, "sl_loc": "v Labinu"},
+  {"id": "HR-r6449310", "region": "istria", "names": {"en": "Vrsar", "de": "Vrsar", "sl": "Vrsar"}, "slugs": {"en": "vrsar", "de": "vrsar", "sl": "vrsar"}, "sl_loc": "v Vrsarju"},
+  {"id": "HR-r6466285", "region": "istria", "names": {"en": "Buje", "de": "Buje", "sl": "Buje"}, "slugs": {"en": "buje", "de": "buje", "sl": "buje"}, "sl_loc": "v Bujah"},
+  {"id": "HR-r2269939", "region": "istria", "names": {"en": "Buzet", "de": "Buzet", "sl": "Buzet"}, "slugs": {"en": "buzet", "de": "buzet", "sl": "buzet"}, "sl_loc": "v Buzetu"}
+ ]
+}

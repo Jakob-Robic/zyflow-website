@@ -1,0 +1,34 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-30 from the route's data.json (OpenStreetMap line, place files, terrain tiles). Needs a read by someone who knows the route before publishing. Climb is a terrain estimate. Sources: Route data (OpenStreetMap relations 10102927, 9733289, 10103325, the three Carinthian parts of the R1). The Tyrol border at the start: the Kärntner Tor entry on Wikidata.",
+  "name": "Drauradweg R1",
+  "from": "Oberdrauburg",
+  "to": "Lavamünd",
+  "title": "Drauradweg R1: Oberdrauburg to Lavamünd",
+  "lede": "221 km down the Drava through Carinthia, from Oberdrauburg to Lavamünd, mostly downhill.",
+  "intro": "The R1 is Carinthia's stretch of the Drauradweg: 221 km downstream from Oberdrauburg, by the border with Tyrol, to Lavamünd. It passes Spittal an der Drau and Villach, follows the Rosental to Ferlach and reaches Völkermarkt before the last stretch to Lavamünd. It loses more height than it gains: about 310 m of climbing and 570 m of descent. The Slovenian part of the Drava route has its own page.",
+  "towns": {
+    "title": "Towns along the route",
+    "body": "31 municipalities share the R1. Völkermarkt has the longest stretch, 19 km from kilometre 171. Villach and St. Jakob im Rosental have 14 km each, Spittal an der Drau and Ferlach 13."
+  },
+  "stays": {
+    "title": "Where to stay on the route",
+    "body": "33 places to stay lie within 400 metres of the route. Gasthof Lampersberger in Sachsenburg is 30 metres off at kilometre 45. Hotel Mosser in Villach is 90 metres off at kilometre 98, and GH Krone in Lavamünd is 20 metres off at kilometre 215."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "61 places to eat lie within 300 metres of the route. La Mattina in Villach opens at 8:00 on weekdays. Near the end, Landgasthof Hafner in Neuhaus is 50 metres off at kilometre 207."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You pass 47 public water points within 150 metres of the route, 11 of them in Villach. Public repair stands stand right by the route in Oberdrauburg, Lendorf, Spittal an der Drau, Villach and St. Jakob im Rosental. Within a kilometre there are 14 chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Stops in the order you reach them. The Kärntner Tor, a narrow pass of the Drava valley at the Tyrolean border, is 260 metres off at the start. Schloss Rosegg is 40 metres off at kilometre 115, and Burg Neudenstein by Völkermarkt is 90 metres off at kilometre 175."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
+  },
+  "card": "Down the Drava through Carinthia, from the Tyrolean border to Lavamünd, mostly downhill."
+}

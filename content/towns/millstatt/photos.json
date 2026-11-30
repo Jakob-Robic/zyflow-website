@@ -1,0 +1,21 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q668044, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/millstatt/photo-1.jpg",
+   "author": "JOADL",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Millstatt_Ost_Steinschicht_2006.JPG",
+   "file": "Millstatt Ost Steinschicht 2006.JPG",
+   "caption": "Millstatt on the Millstätter See.",
+   "caption_de": "Millstatt am Millstätter See.",
+   "caption_sl": "Millstatt ob Milštatskem jezeru.",
+   "width": 2560,
+   "original": [
+    3264,
+    2448
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2141 @@
+{
+ "slug": "gailtal-radweg-r3",
+ "tier": 1,
+ "records": [
+  "osm-47952"
+ ],
+ "osm_ids": [
+  47952
+ ],
+ "code": "R3",
+ "official_name": "Gailtal Radweg",
+ "level": "Regional route",
+ "kind": "bicycle",
+ "country": "Austria",
+ "country_code": "AT",
+ "country_names": {
+  "en": "Austria",
+  "de": "Österreich",
+  "sl": "Avstrija"
+ },
+ "countries_km": {
+  "AT": 87
+ },
+ "checked": "2026-11-30",
+ "website": null,
+ "km": 85,
+ "km_exact": 84.7,
+ "not_ridden_km": 0,
+ "mapped_km": 94.8,
+ "line_share": 1.0,
+ "from": "Kötschach-Mauthen",
+ "to": "Villach",
+ "ends": {
+  "start": "Kötschach-Mauthen",
+  "end": "Villach",
+  "high": "Kötschach-Mauthen"
+ },
+ "climb_m": 50,
+ "descent_m": 260,
+ "climb_source": "AWS terrain tiles (zoom 13), sampled every 250 m along the ridden line",
+ "high_m": 701,
+ "high_at_km": 0,
+ "low_m": 489,
+ "start_m": 701,
+ "end_m": 489,
+ "high_place": "Kötschach-Mauthen",
+ "gaps": [],
+ "bounds": [
+  12.99878,
+  46.54745,
+  13.87939,
+  46.66978
+ ],
+ "line": [
+  [
+   12.99878,
+   46.66886
+  ],
+  [
+   13.00021,
+   46.66798
+  ],
+  [
+   13.0031,
+   46.66781
+  ],
+  [
+   13.00582,
+   46.66808
+  ],
+  [
+   13.00848,
+   46.66868
+  ],
+  [
+   13.01101,
+   46.66925
+  ],
+  [
+   13.01376,
+   46.66978
+  ],
+  [
+   13.01637,
+   46.66958
+  ],
+  [
+   13.01862,
+   46.66845
+  ],
+  [
+   13.02151,
+   46.66767
+  ],
+  [
+   13.02505,
+   46.66672
+  ],
+  [
+   13.02855,
+   46.66576
+  ],
+  [
+   13.03148,
+   46.66495
+  ],
+  [
+   13.03396,
+   46.66419
+  ],
+  [
+   13.03642,
+   46.66331
+  ],
+  [
+   13.03835,
+   46.66206
+  ],
+  [
+   13.04052,
+   46.66089
+  ],
+  [
+   13.0478,
+   46.65923
+  ],
+  [
+   13.05327,
+   46.65799
+  ],
+  [
+   13.05612,
+   46.65751
+  ],
+  [
+   13.05889,
+   46.65759
+  ],
+  [
+   13.06159,
+   46.65764
+  ],
+  [
+   13.0645,
+   46.65724
+  ],
+  [
+   13.06735,
+   46.65679
+  ],
+  [
+   13.06998,
+   46.65644
+  ],
+  [
+   13.07268,
+   46.65597
+  ],
+  [
+   13.07541,
+   46.65556
+  ],
+  [
+   13.07848,
+   46.65534
+  ],
+  [
+   13.0817,
+   46.65466
+  ],
+  [
+   13.08576,
+   46.65413
+  ],
+  [
+   13.08839,
+   46.65366
+  ],
+  [
+   13.09165,
+   46.65306
+  ],
+  [
+   13.0945,
+   46.6525
+  ],
+  [
+   13.09688,
+   46.65173
+  ],
+  [
+   13.0991,
+   46.65084
+  ],
+  [
+   13.10178,
+   46.64972
+  ],
+  [
+   13.10429,
+   46.64881
+  ],
+  [
+   13.10674,
+   46.64799
+  ],
+  [
+   13.10947,
+   46.64712
+  ],
+  [
+   13.11218,
+   46.64625
+  ],
+  [
+   13.1149,
+   46.64539
+  ],
+  [
+   13.1176,
+   46.64455
+  ],
+  [
+   13.12014,
+   46.64378
+  ],
+  [
+   13.12264,
+   46.64128
+  ],
+  [
+   13.12553,
+   46.63923
+  ],
+  [
+   13.12797,
+   46.63836
+  ],
+  [
+   13.13048,
+   46.6393
+  ],
+  [
+   13.13331,
+   46.63926
+  ],
+  [
+   13.13666,
+   46.63825
+  ],
+  [
+   13.1394,
+   46.63738
+  ],
+  [
+   13.14211,
+   46.63636
+  ],
+  [
+   13.14327,
+   46.63474
+  ],
+  [
+   13.14569,
+   46.63397
+  ],
+  [
+   13.14829,
+   46.63307
+  ],
+  [
+   13.15093,
+   46.63342
+  ],
+  [
+   13.15357,
+   46.63284
+  ],
+  [
+   13.15651,
+   46.63229
+  ],
+  [
+   13.15925,
+   46.63269
+  ],
+  [
+   13.16046,
+   46.63414
+  ],
+  [
+   13.1607,
+   46.63595
+  ],
+  [
+   13.16279,
+   46.63709
+  ],
+  [
+   13.16549,
+   46.63749
+  ],
+  [
+   13.16808,
+   46.63702
+  ],
+  [
+   13.17007,
+   46.63573
+  ],
+  [
+   13.17209,
+   46.6347
+  ],
+  [
+   13.17487,
+   46.63509
+  ],
+  [
+   13.1776,
+   46.63498
+  ],
+  [
+   13.18221,
+   46.63458
+  ],
+  [
+   13.18499,
+   46.63393
+  ],
+  [
+   13.18772,
+   46.633
+  ],
+  [
+   13.19106,
+   46.63202
+  ],
+  [
+   13.19316,
+   46.63089
+  ],
+  [
+   13.19558,
+   46.6299
+  ],
+  [
+   13.19738,
+   46.62864
+  ],
+  [
+   13.19942,
+   46.62728
+  ],
+  [
+   13.20241,
+   46.62656
+  ],
+  [
+   13.20736,
+   46.62536
+  ],
+  [
+   13.21481,
+   46.62501
+  ],
+  [
+   13.21744,
+   46.62497
+  ],
+  [
+   13.22019,
+   46.62553
+  ],
+  [
+   13.22316,
+   46.62741
+  ],
+  [
+   13.22572,
+   46.62799
+  ],
+  [
+   13.22939,
+   46.62778
+  ],
+  [
+   13.23165,
+   46.62872
+  ],
+  [
+   13.2342,
+   46.6286
+  ],
+  [
+   13.23686,
+   46.62858
+  ],
+  [
+   13.23921,
+   46.62761
+  ],
+  [
+   13.24394,
+   46.62634
+  ],
+  [
+   13.24638,
+   46.62552
+  ],
+  [
+   13.24891,
+   46.62487
+  ],
+  [
+   13.25141,
+   46.62417
+  ],
+  [
+   13.25156,
+   46.62238
+  ],
+  [
+   13.25417,
+   46.62165
+  ],
+  [
+   13.25695,
+   46.62177
+  ],
+  [
+   13.2599,
+   46.62113
+  ],
+  [
+   13.26327,
+   46.62056
+  ],
+  [
+   13.26607,
+   46.62015
+  ],
+  [
+   13.2685,
+   46.6193
+  ],
+  [
+   13.27075,
+   46.61808
+  ],
+  [
+   13.27281,
+   46.61693
+  ],
+  [
+   13.27562,
+   46.61603
+  ],
+  [
+   13.27693,
+   46.61454
+  ],
+  [
+   13.27953,
+   46.61467
+  ],
+  [
+   13.27982,
+   46.61638
+  ],
+  [
+   13.28022,
+   46.61883
+  ],
+  [
+   13.28044,
+   46.6212
+  ],
+  [
+   13.28416,
+   46.62276
+  ],
+  [
+   13.28691,
+   46.62297
+  ],
+  [
+   13.28981,
+   46.62236
+  ],
+  [
+   13.29262,
+   46.6217
+  ],
+  [
+   13.29627,
+   46.62129
+  ],
+  [
+   13.2989,
+   46.62138
+  ],
+  [
+   13.30158,
+   46.62138
+  ],
+  [
+   13.30504,
+   46.62082
+  ],
+  [
+   13.30795,
+   46.6208
+  ],
+  [
+   13.31092,
+   46.62099
+  ],
+  [
+   13.31424,
+   46.62085
+  ],
+  [
+   13.31686,
+   46.62061
+  ],
+  [
+   13.32016,
+   46.62008
+  ],
+  [
+   13.32275,
+   46.61959
+  ],
+  [
+   13.32522,
+   46.61881
+  ],
+  [
+   13.32783,
+   46.61815
+  ],
+  [
+   13.3311,
+   46.61747
+  ],
+  [
+   13.33369,
+   46.61661
+  ],
+  [
+   13.336,
+   46.6156
+  ],
+  [
+   13.33871,
+   46.61505
+  ],
+  [
+   13.3419,
+   46.61522
+  ],
+  [
+   13.34536,
+   46.61488
+  ],
+  [
+   13.34889,
+   46.6144
+  ],
+  [
+   13.35136,
+   46.61371
+  ],
+  [
+   13.35447,
+   46.61343
+  ],
+  [
+   13.35714,
+   46.61345
+  ],
+  [
+   13.3608,
+   46.61355
+  ],
+  [
+   13.36359,
+   46.61353
+  ],
+  [
+   13.36604,
+   46.61286
+  ],
+  [
+   13.36576,
+   46.61106
+  ],
+  [
+   13.36637,
+   46.60926
+  ],
+  [
+   13.36679,
+   46.60745
+  ],
+  [
+   13.36792,
+   46.60553
+  ],
+  [
+   13.36984,
+   46.60426
+  ],
+  [
+   13.37066,
+   46.6051
+  ],
+  [
+   13.3718,
+   46.60665
+  ],
+  [
+   13.37287,
+   46.60838
+  ],
+  [
+   13.37384,
+   46.6101
+  ],
+  [
+   13.37646,
+   46.61021
+  ],
+  [
+   13.38058,
+   46.60928
+  ],
+  [
+   13.38448,
+   46.60852
+  ],
+  [
+   13.38703,
+   46.60803
+  ],
+  [
+   13.39109,
+   46.60746
+  ],
+  [
+   13.39446,
+   46.60721
+  ],
+  [
+   13.39842,
+   46.60725
+  ],
+  [
+   13.40192,
+   46.60736
+  ],
+  [
+   13.40495,
+   46.60744
+  ],
+  [
+   13.40769,
+   46.60701
+  ],
+  [
+   13.41044,
+   46.60643
+  ],
+  [
+   13.41279,
+   46.60524
+  ],
+  [
+   13.41484,
+   46.60405
+  ],
+  [
+   13.4187,
+   46.6027
+  ],
+  [
+   13.42125,
+   46.60194
+  ],
+  [
+   13.42485,
+   46.60147
+  ],
+  [
+   13.4281,
+   46.60124
+  ],
+  [
+   13.43111,
+   46.60122
+  ],
+  [
+   13.43374,
+   46.60116
+  ],
+  [
+   13.43654,
+   46.60109
+  ],
+  [
+   13.43987,
+   46.60118
+  ],
+  [
+   13.44389,
+   46.60149
+  ],
+  [
+   13.44682,
+   46.602
+  ],
+  [
+   13.44982,
+   46.60254
+  ],
+  [
+   13.45513,
+   46.60352
+  ],
+  [
+   13.45836,
+   46.60429
+  ],
+  [
+   13.4609,
+   46.60472
+  ],
+  [
+   13.46352,
+   46.60566
+  ],
+  [
+   13.46651,
+   46.6067
+  ],
+  [
+   13.4691,
+   46.60764
+  ],
+  [
+   13.4712,
+   46.60871
+  ],
+  [
+   13.47252,
+   46.61042
+  ],
+  [
+   13.47405,
+   46.61199
+  ],
+  [
+   13.47624,
+   46.61308
+  ],
+  [
+   13.47931,
+   46.61371
+  ],
+  [
+   13.48313,
+   46.61341
+  ],
+  [
+   13.48581,
+   46.61308
+  ],
+  [
+   13.4887,
+   46.61187
+  ],
+  [
+   13.49124,
+   46.61088
+  ],
+  [
+   13.4944,
+   46.61001
+  ],
+  [
+   13.49686,
+   46.60939
+  ],
+  [
+   13.50109,
+   46.60797
+  ],
+  [
+   13.50357,
+   46.6069
+  ],
+  [
+   13.50645,
+   46.60608
+  ],
+  [
+   13.5101,
+   46.60515
+  ],
+  [
+   13.51285,
+   46.60479
+  ],
+  [
+   13.51562,
+   46.60418
+  ],
+  [
+   13.51901,
+   46.60258
+  ],
+  [
+   13.52166,
+   46.60176
+  ],
+  [
+   13.5243,
+   46.6011
+  ],
+  [
+   13.52499,
+   46.60015
+  ],
+  [
+   13.5238,
+   46.59849
+  ],
+  [
+   13.52283,
+   46.59639
+  ],
+  [
+   13.52359,
+   46.59578
+  ],
+  [
+   13.5259,
+   46.59707
+  ],
+  [
+   13.52747,
+   46.59851
+  ],
+  [
+   13.52953,
+   46.59998
+  ],
+  [
+   13.53143,
+   46.60043
+  ],
+  [
+   13.53424,
+   46.59926
+  ],
+  [
+   13.53653,
+   46.59794
+  ],
+  [
+   13.53842,
+   46.59638
+  ],
+  [
+   13.54042,
+   46.59522
+  ],
+  [
+   13.54261,
+   46.59548
+  ],
+  [
+   13.54521,
+   46.59494
+  ],
+  [
+   13.54785,
+   46.59451
+  ],
+  [
+   13.55038,
+   46.59383
+  ],
+  [
+   13.55338,
+   46.59329
+  ],
+  [
+   13.55658,
+   46.5922
+  ],
+  [
+   13.55869,
+   46.5911
+  ],
+  [
+   13.56214,
+   46.58816
+  ],
+  [
+   13.56429,
+   46.58642
+  ],
+  [
+   13.56655,
+   46.58885
+  ],
+  [
+   13.56813,
+   46.59077
+  ],
+  [
+   13.56926,
+   46.5934
+  ],
+  [
+   13.57004,
+   46.59536
+  ],
+  [
+   13.57301,
+   46.59522
+  ],
+  [
+   13.57556,
+   46.59565
+  ],
+  [
+   13.57941,
+   46.5963
+  ],
+  [
+   13.58225,
+   46.59625
+  ],
+  [
+   13.58338,
+   46.59739
+  ],
+  [
+   13.58597,
+   46.59715
+  ],
+  [
+   13.58849,
+   46.59669
+  ],
+  [
+   13.59105,
+   46.59642
+  ],
+  [
+   13.5942,
+   46.59605
+  ],
+  [
+   13.59704,
+   46.59527
+  ],
+  [
+   13.60239,
+   46.59417
+  ],
+  [
+   13.60647,
+   46.59302
+  ],
+  [
+   13.60911,
+   46.59241
+  ],
+  [
+   13.61287,
+   46.59113
+  ],
+  [
+   13.61528,
+   46.59042
+  ],
+  [
+   13.61802,
+   46.58998
+  ],
+  [
+   13.61816,
+   46.5884
+  ],
+  [
+   13.62122,
+   46.58878
+  ],
+  [
+   13.62292,
+   46.59015
+  ],
+  [
+   13.62587,
+   46.58953
+  ],
+  [
+   13.62841,
+   46.58906
+  ],
+  [
+   13.63,
+   46.5879
+  ],
+  [
+   13.63095,
+   46.5861
+  ],
+  [
+   13.63273,
+   46.5851
+  ],
+  [
+   13.63514,
+   46.58429
+  ],
+  [
+   13.63762,
+   46.58334
+  ],
+  [
+   13.64159,
+   46.58307
+  ],
+  [
+   13.64414,
+   46.5828
+  ],
+  [
+   13.64666,
+   46.58311
+  ],
+  [
+   13.64879,
+   46.58189
+  ],
+  [
+   13.65159,
+   46.58146
+  ],
+  [
+   13.65389,
+   46.58029
+  ],
+  [
+   13.65643,
+   46.57984
+  ],
+  [
+   13.65883,
+   46.57891
+  ],
+  [
+   13.66111,
+   46.57757
+  ],
+  [
+   13.66324,
+   46.57673
+  ],
+  [
+   13.66591,
+   46.57593
+  ],
+  [
+   13.66811,
+   46.57497
+  ],
+  [
+   13.67075,
+   46.57457
+  ],
+  [
+   13.67341,
+   46.57402
+  ],
+  [
+   13.67601,
+   46.5729
+  ],
+  [
+   13.67842,
+   46.57283
+  ],
+  [
+   13.68107,
+   46.57266
+  ],
+  [
+   13.68375,
+   46.57314
+  ],
+  [
+   13.68639,
+   46.57343
+  ],
+  [
+   13.68893,
+   46.57408
+  ],
+  [
+   13.69153,
+   46.57434
+  ],
+  [
+   13.69411,
+   46.57388
+  ],
+  [
+   13.69756,
+   46.57444
+  ],
+  [
+   13.70018,
+   46.57481
+  ],
+  [
+   13.70271,
+   46.57511
+  ],
+  [
+   13.7055,
+   46.57565
+  ],
+  [
+   13.7078,
+   46.57463
+  ],
+  [
+   13.71026,
+   46.57354
+  ],
+  [
+   13.71055,
+   46.57197
+  ],
+  [
+   13.71009,
+   46.57022
+  ],
+  [
+   13.71173,
+   46.56908
+  ],
+  [
+   13.70984,
+   46.56846
+  ],
+  [
+   13.70887,
+   46.56693
+  ],
+  [
+   13.70981,
+   46.56513
+  ],
+  [
+   13.7096,
+   46.56341
+  ],
+  [
+   13.71053,
+   46.56168
+  ],
+  [
+   13.70919,
+   46.56018
+  ],
+  [
+   13.70682,
+   46.55924
+  ],
+  [
+   13.70596,
+   46.55761
+  ],
+  [
+   13.70568,
+   46.5557
+  ],
+  [
+   13.7082,
+   46.55302
+  ],
+  [
+   13.70942,
+   46.55147
+  ],
+  [
+   13.70928,
+   46.54965
+  ],
+  [
+   13.71189,
+   46.54911
+  ],
+  [
+   13.71524,
+   46.54861
+  ],
+  [
+   13.71795,
+   46.54838
+  ],
+  [
+   13.72087,
+   46.5483
+  ],
+  [
+   13.7243,
+   46.54812
+  ],
+  [
+   13.72692,
+   46.5475
+  ],
+  [
+   13.73072,
+   46.54745
+  ],
+  [
+   13.73334,
+   46.54758
+  ],
+  [
+   13.73613,
+   46.54801
+  ],
+  [
+   13.73937,
+   46.54803
+  ],
+  [
+   13.74224,
+   46.54772
+  ],
+  [
+   13.74492,
+   46.54751
+  ],
+  [
+   13.74882,
+   46.54759
+  ],
+  [
+   13.7516,
+   46.54761
+  ],
+  [
+   13.75442,
+   46.54751
+  ],
+  [
+   13.75745,
+   46.54762
+  ],
+  [
+   13.76031,
+   46.54823
+  ],
+  [
+   13.76306,
+   46.54923
+  ],
+  [
+   13.76573,
+   46.55004
+  ],
+  [
+   13.76857,
+   46.55038
+  ],
+  [
+   13.77126,
+   46.55032
+  ],
+  [
+   13.77469,
+   46.55001
+  ],
+  [
+   13.77732,
+   46.54998
+  ],
+  [
+   13.77969,
+   46.55074
+  ],
+  [
+   13.78022,
+   46.55238
+  ],
+  [
+   13.78052,
+   46.55428
+  ],
+  [
+   13.78071,
+   46.55587
+  ],
+  [
+   13.78038,
+   46.55784
+  ],
+  [
+   13.78063,
+   46.55997
+  ],
+  [
+   13.78226,
+   46.5612
+  ],
+  [
+   13.78493,
+   46.56175
+  ],
+  [
+   13.78771,
+   46.56256
+  ],
+  [
+   13.78927,
+   46.564
+  ],
+  [
+   13.7904,
+   46.56607
+  ],
+  [
+   13.79163,
+   46.56779
+  ],
+  [
+   13.79395,
+   46.56856
+  ],
+  [
+   13.79746,
+   46.56844
+  ],
+  [
+   13.80135,
+   46.56849
+  ],
+  [
+   13.80442,
+   46.56859
+  ],
+  [
+   13.80709,
+   46.56846
+  ],
+  [
+   13.81042,
+   46.56916
+  ],
+  [
+   13.81307,
+   46.56949
+  ],
+  [
+   13.81612,
+   46.56925
+  ],
+  [
+   13.81986,
+   46.56944
+  ],
+  [
+   13.82249,
+   46.56964
+  ],
+  [
+   13.82542,
+   46.56984
+  ],
+  [
+   13.82842,
+   46.57002
+  ],
+  [
+   13.83108,
+   46.57025
+  ],
+  [
+   13.83545,
+   46.57061
+  ],
+  [
+   13.83828,
+   46.57094
+  ],
+  [
+   13.84147,
+   46.57126
+  ],
+  [
+   13.84316,
+   46.57267
+  ],
+  [
+   13.84311,
+   46.57436
+  ],
+  [
+   13.84139,
+   46.57573
+  ],
+  [
+   13.83939,
+   46.57719
+  ],
+  [
+   13.83786,
+   46.57899
+  ],
+  [
+   13.8377,
+   46.58089
+  ],
+  [
+   13.83871,
+   46.58257
+  ],
+  [
+   13.84094,
+   46.58357
+  ],
+  [
+   13.84361,
+   46.5836
+  ],
+  [
+   13.84567,
+   46.58445
+  ],
+  [
+   13.84722,
+   46.58604
+  ],
+  [
+   13.84763,
+   46.58786
+  ],
+  [
+   13.8491,
+   46.58984
+  ],
+  [
+   13.85111,
+   46.59117
+  ],
+  [
+   13.85322,
+   46.59247
+  ],
+  [
+   13.85566,
+   46.59327
+  ],
+  [
+   13.85873,
+   46.59404
+  ],
+  [
+   13.86124,
+   46.59524
+  ],
+  [
+   13.8637,
+   46.59671
+  ],
+  [
+   13.86577,
+   46.59795
+  ],
+  [
+   13.86776,
+   46.59916
+  ],
+  [
+   13.87042,
+   46.6008
+  ],
+  [
+   13.8726,
+   46.60212
+  ],
+  [
+   13.87526,
+   46.60381
+  ],
+  [
+   13.8755,
+   46.6056
+  ],
+  [
+   13.87734,
+   46.608
+  ],
+  [
+   13.87939,
+   46.60998
+  ],
+  [
+   13.87888,
+   46.61299
+  ],
+  [
+   13.87854,
+   46.61482
+  ],
+  [
+   13.87862,
+   46.61492
+  ]
+ ],
+ "towns": [
+  {
+   "name": "Kötschach-Mauthen",
+   "area_code": "AT-20307",
+   "region": "Kärnten",
+   "country_code": "AT",
+   "km_inside": 3,
+   "at_km": 0
+  },
+  {
+   "name": "Dellach",
+   "area_code": "AT-20302",
+   "region": "Kärnten",
+   "country_code": "AT",
+   "km_inside": 6,
+   "at_km": 3
+  },
+  {
+   "name": "Kirchbach",
+   "area_code": "AT-20306",
+   "region": "Kärnten",
+   "country_code": "AT",
+   "km_inside": 13,
+   "at_km": 9
+  },
+  {
+   "name": "Hermagor",
+   "area_code": "AT-20305",
+   "region": "Kärnten",
+   "country_code": "AT",
+   "km_inside": 23,
+   "at_km": 21
+  },
+  {
+   "name": "Sankt Stefan im Gailtal",
+   "area_code": "AT-20316",
+   "region": "Kärnten",
+   "country_code": "AT",
+   "km_inside": 7,
+   "at_km": 44
+  },
+  {
+   "name": "Nötsch im Gailtal",
+   "area_code": "AT-20719",
+   "region": "Kärnten",
+   "country_code": "AT",
+   "km_inside": 13,
+   "at_km": 50
+  },
+  {
+   "name": "Arnoldstein",
+   "area_code": "AT-20702",
+   "region": "Kärnten",
+   "country_code": "AT",
+   "km_inside": 11,
+   "at_km": 63
+  },
+  {
+   "name": "Villach",
+   "area_code": "AT-20201",
+   "region": "Kärnten",
+   "country_code": "AT",
+   "km_inside": 12,
+   "at_km": 73
+  }
+ ],
+ "counts": {
+  "towns": 8,
+  "stays": 16,
+  "food": 17,
+  "water": 16,
+  "repair": 7,
+  "chargers": 6
+ },
+ "stays": [
+  {
+   "id": "fccd4c74-ff81-48b3-958e-142d8ec22eee",
+   "name": "Hotel Beim Winkler",
+   "kind": "Hotel",
+   "pin": "accommodation",
+   "lon": 13.2741152,
+   "lat": 46.6122537,
+   "town": "Hermagor",
+   "country_code": "AT",
+   "km": 24,
+   "m": 331,
+   "site": {
+    "url": "https://www.gawi.at",
+    "label": "gawi.at"
+   },
+   "hours": null
+  },
+  {
+   "id": "c99b4742-bf2a-4502-ac6e-4cbc0a1d1d70",
+   "name": "Gasthof Durnthaler",
+   "kind": "Guesthouse",
+   "pin": "accommodation",
+   "lon": 13.2793522,
+   "lat": 46.6147262,
+   "town": "Hermagor",
+   "country_code": "AT",
+   "km": 24,
+   "m": 11,
+   "site": {
+    "url": "https://durnthaler.at/",
+    "label": "durnthaler.at"
+   },
+   "hours": null
+  },
+  {
+   "id": "e60b34bf-3698-4175-9f44-17ab5842af02",
+   "name": "Booknassfeld",
+   "kind": "Apartment",
+   "pin": "accommodation",
+   "lon": 13.2783917,
+   "lat": 46.6152155,
+   "town": "Hermagor",
+   "country_code": "AT",
+   "km": 24,
+   "m": 84,
+   "site": {
+    "url": "https://www.booknassfeld.cz/",
+    "label": "booknassfeld.cz"
+   },
+   "hours": null
+  },
+  {
+   "id": "5beef365-6328-4a79-9cce-d53308cc5c68",
+   "name": "Hotel Garni Zerza",
+   "kind": "Hotel",
+   "pin": "accommodation",
+   "lon": 13.2820489,
+   "lat": 46.6162327,
+   "town": "Hermagor",
+   "country_code": "AT",
+   "km": 24,
+   "m": 163,
+   "site": {
+    "url": "https://www.hotel-garni-nassfeld.at/",
+    "label": "hotel-garni-nassfeld.at"
+   },
+   "hours": null
+  },
+  {
+   "id": "b29ac54c-8c25-4c46-acc9-4e25ec8adb2e",
+   "name": "Familienhotel Ramsi",
+   "kind": "Hotel",
+   "pin": "accommodation",
+   "lon": 13.3029204,
+   "lat": 46.62439,
+   "town": "Hermagor",
+   "country_code": "AT",
+   "km": 27,
+   "m": 347,
+   "site": {
+    "url": "https://www.ramsi.at/",
+    "label": "ramsi.at"
+   },
+   "hours": null
+  },
+  {
+   "id": "be363118-c556-4af4-9d8a-6f3e4fe55bbe",
+   "name": "Gästehaus Melcher",
+   "kind": "Hotel",
+   "pin": "accommodation",
+   "lon": 13.8769985,
+   "lat": 46.6017301,
+   "town": "Villach",
+   "country_code": "AT",
+   "km": 83,
+   "m": 262,
+   "site": {
+    "url": "https://www.gaestehaus-melcher.at/",
+    "label": "gaestehaus-melcher.at"
+   },
+   "hours": null
+  }
+ ],
+ "food": [
+  {
+   "id": "33336e37-ada1-4ffb-8e9e-fcda6a228535",
+   "name": "Pfeffermühle",
+   "kind": "Restaurant",
+   "pin": "restaurant",
+   "lon": 12.9992439,
+   "lat": 46.6682697,
+   "town": "Kötschach-Mauthen",
+   "country_code": "AT",
+   "km": 0,
+   "m": 24,
+   "site": {
+    "url": "https://www.pfeffermuehle.com/",
+    "label": "pfeffermuehle.com"
+   },
+   "hours": null
+  },
+  {
+   "id": "df7cd474-7a56-4401-8aae-770bdc5a80ca",
+   "name": "Werksküche \"Zur Säge\"",
+   "kind": "Café",
+   "pin": "cafe",
+   "lon": 12.9997821,
+   "lat": 46.6685967,
+   "town": "Kötschach-Mauthen",
+   "country_code": "AT",
+   "km": 0,
+   "m": 65,
+   "site": {
+    "url": "https://www.resthurant.at/",
+    "label": "resthurant.at"
+   },
+   "hours": "Mo–Sa 06:00–15:00"
+  },
+  {
+   "id": "5eade508-bc9e-402c-b640-67e1bfd3e712",
+   "name": "Gasthof Michal",
+   "kind": "Restaurant",
+   "pin": "restaurant",
+   "lon": 13.1416498,
+   "lat": 46.636426,
+   "town": "Kirchbach",
+   "country_code": "AT",
+   "km": 12,
+   "m": 13,
+   "site": {
+    "url": "http://www.buchacher.org/",
+    "label": "buchacher.org"
+   },
+   "hours": null
+  },
+  {
+   "id": "18dcf193-35dc-4584-9b7d-e07ba6d69bf7",
+   "name": "Zum Nont",
+   "kind": "Restaurant",
+   "pin": "restaurant",
+   "lon": 13.6234881,
+   "lat": 46.5904119,
+   "town": "Nötsch im Gailtal",
+   "country_code": "AT",
+   "km": 56,
+   "m": 44,
+   "site": {
+    "url": "https://zum-nont.at/",
+    "label": "zum-nont.at"
+   },
+   "hours": "Sa–Tu and holidays 09:00–24:00; We–Fr off"
+  },
+  {
+   "id": "0ae299b7-7981-4c2d-85ec-67ad863da5b6",
+   "name": "Südrast Dreiländereck",
+   "kind": "Restaurant",
+   "pin": "restaurant",
+   "lon": 13.6963864,
+   "lat": 46.5714126,
+   "town": "Arnoldstein",
+   "country_code": "AT",
+   "km": 62,
+   "m": 291,
+   "site": {
+    "url": "https://www.suedrast.at/",
+    "label": "suedrast.at"
+   },
+   "hours": "Mo–Su and holidays 06:30–22:00"
+  },
+  {
+   "id": "e75e9497-7ebf-4ec9-8cb4-1968c03b849f",
+   "name": "Eis-Cafe Lisa",
+   "kind": "Café",
+   "pin": "cafe",
+   "lon": 13.7097432,
+   "lat": 46.5496938,
+   "town": "Arnoldstein",
+   "country_code": "AT",
+   "km": 66,
+   "m": 26,
+   "site": {
+    "url": "https://de-de.facebook.com/eiscafelisa/",
+    "label": "de-de.facebook.com"
+   },
+   "hours": "Mo–Fr 09:00–20:00; Sa–Su 10:00–20:00"
+  }
+ ],
+ "sights": [
+  {
+   "id": "1d865d60-0113-4deb-ae6d-c097ac87c611",
+   "name": "Schloss Möderndorf",
+   "local_name": "Schloss Möderndorf",
+   "names": {
+    "en": "Schloss Möderndorf",
+    "de": "Schloss Möderndorf (Hermagor)",
+    "sl": "Schloss Möderndorf"
+   },
+   "kind": "Historic site",
+   "pin": "historic",
+   "lon": 13.3620717,
+   "lat": 46.6105882,
+   "town": "Hermagor",
+   "km": 32,
+   "m": 286,
+   "about": "building in Hermagor-Pressegger See, Austria",
+   "wiki": null,
+   "wikidata": "Q2242503",
+   "image": {
+    "src": "./assets/images/signed-routes/gailtal-radweg-r3/sight-1d865d60.jpg",
+    "author": "Mefusbren69",
+    "licence": "Public domain",
+    "licence_url": null,
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_M%C3%B6derndorf.JPG",
+    "width": 1920,
+    "original": [
+     4272,
+     2848
+    ]
+   }
+  },
+  {
+   "id": "4a2ce39d-0445-41ed-9fd8-6d04314b0794",
+   "name": "Burgruine Aichelburg",
+   "local_name": "Burgruine Aichelburg",
+   "names": {
+    "en": "Burgruine Aichelburg",
+    "de": "Ruine Aichelburg",
+    "sl": "Burgruine Aichelburg"
+   },
+   "kind": "Historic site",
+   "pin": "historic",
+   "lon": 13.5126694,
+   "lat": 46.6107222,
+   "town": "Sankt Stefan im Gailtal",
+   "km": 45,
+   "m": 647,
+   "about": "building in Sankt Stefan im Gailtal, Austria",
+   "wiki": null,
+   "wikidata": "Q15843320"
+  },
+  {
+   "id": "5cae6946-9b7b-4854-b2ac-691a3156b865",
+   "name": "Museum des Nötscher Kreises",
+   "local_name": "Museum des Nötscher Kreises",
+   "names": {
+    "en": "Museum des Nötscher Kreises",
+    "de": "Museum des Nötscher Kreises",
+    "sl": "Museum des Nötscher Kreises"
+   },
+   "kind": "Museum",
+   "pin": "museum",
+   "lon": 13.6235539,
+   "lat": 46.591533,
+   "town": "Nötsch im Gailtal",
+   "km": 56,
+   "m": 160,
+   "about": "museum in Carinthia, Austria",
+   "wiki": null,
+   "wikidata": "Q86459541",
+   "image": {
+    "src": "./assets/images/signed-routes/gailtal-radweg-r3/sight-5cae6946.jpg",
+    "author": "Johann Jaritz",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:N%C3%B6tsch_Haus_Wiegele_39_Museum_N%C3%B6tscher_Kreis_08052015_3407.jpg",
+    "width": 1920,
+    "original": [
+     7360,
+     4912
+    ]
+   }
+  },
+  {
+   "id": "26824dc9-3a3a-4219-b113-9864f524118d",
+   "name": "Wasserleonburg",
+   "local_name": "Schloss Wasserleonburg",
+   "names": {
+    "en": "Wasserleonburg",
+    "de": "Schloss Wasserleonburg",
+    "sl": "Grad Wasserleonburg"
+   },
+   "kind": "Historic site",
+   "pin": "historic",
+   "lon": 13.6289745,
+   "lat": 46.5923827,
+   "town": "Nötsch im Gailtal",
+   "km": 56,
+   "m": 362,
+   "about": "building in Nötsch im Gailtal, Austria",
+   "wiki": null,
+   "wikidata": "Q2243975",
+   "image": {
+    "src": "./assets/images/signed-routes/gailtal-radweg-r3/sight-26824dc9.jpg",
+    "author": "Joadl",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Noetsch_Wasserleonburg_2008_02.JPG",
+    "width": 1600,
+    "original": [
+     1600,
+     1200
+    ]
+   }
+  },
+  {
+   "id": "5dfd36df-5d42-4ba3-aad8-8c3938a43668",
+   "name": "Arnoldstein Abbey",
+   "local_name": "Klosterruine Arnoldstein",
+   "names": {
+    "en": "Arnoldstein Abbey",
+    "de": "Stift Arnoldstein",
+    "sl": "Klosterruine Arnoldstein"
+   },
+   "kind": "Historic site",
+   "pin": "historic",
+   "lon": 13.7094104,
+   "lat": 46.5483518,
+   "town": "Arnoldstein",
+   "km": 66,
+   "m": 122,
+   "about": "building in Arnoldstein, Austria",
+   "wiki": "https://en.wikipedia.org/wiki/Arnoldstein_Abbey",
+   "wikidata": "Q1760632",
+   "image": {
+    "src": "./assets/images/signed-routes/gailtal-radweg-r3/sight-5dfd36df.jpg",
+    "author": "Johann Jaritz",
+    "licence": "CC BY-SA 3.0 at",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Arnoldstein_Ruine_des_Benediktinerklosters_West-Ansicht_20072012_155.jpg",
+    "width": 1920,
+    "original": [
+     4256,
+     2832
+    ]
+   }
+  },
+  {
+   "id": "015a786c-f9af-47cd-9c67-7d5950e4cbcd",
+   "name": "Burgruine Federaun",
+   "local_name": "Burgruine Federaun",
+   "names": {
+    "en": "Burgruine Federaun",
+    "de": "Burgruine Federaun",
+    "sl": "Burgruine Federaun"
+   },
+   "kind": "Historic site",
+   "pin": "historic",
+   "lon": 13.8131881,
+   "lat": 46.5716103,
+   "town": "Villach",
+   "km": 76,
+   "m": 236,
+   "about": "castle ruin",
+   "wiki": "https://en.wikipedia.org/wiki/Burgruine_Federaun",
+   "wikidata": "Q1015284",
+   "image": {
+    "src": "./assets/images/signed-routes/gailtal-radweg-r3/sight-015a786c.jpg",
+    "author": "Johann Jaritz",
+    "licence": "CC BY-SA 3.0 at",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Villach_Unterfederaun_Burgruine_Federaun_20102008_21.jpg",
+    "width": 1920,
+    "original": [
+     2848,
+     4288
+    ]
+   }
+  }
+ ],
+ "service": [
+  {
+   "id": "b44da6ed-f5e0-4cce-aaa6-9caf60a9ecfc",
+   "name": "Bike repair station",
+   "type": "bicycle_repair",
+   "town": "Kötschach-Mauthen",
+   "km": 0,
+   "m": 10,
+   "lon": 12.9983018,
+   "lat": 46.6683974
+  },
+  {
+   "id": "dad015fc-5529-4c7b-a7ff-03a279cf20c1",
+   "name": "Bike repair station",
+   "type": "bicycle_repair",
+   "town": "Kirchbach",
+   "km": 10,
+   "m": 14,
+   "lon": 13.1202286,
+   "lat": 46.6432341
+  },
+  {
+   "id": "83e52869-523a-4b6b-933c-ec735bc56ede",
+   "name": "Charging Station",
+   "type": "charging_station",
+   "town": "Kirchbach",
+   "km": 10,
+   "m": 6,
+   "lon": 13.1199644,
+   "lat": 46.6432901
+  },
+  {
+   "id": "856cc17f-6490-4cdb-8bf6-daddccc7f03d",
+   "name": "Bike repair station",
+   "type": "bicycle_repair",
+   "town": "Kirchbach",
+   "km": 17,
+   "m": 2,
+   "lon": 13.196864,
+   "lat": 46.6290711
+  },
+  {
+   "id": "41343465-d004-4d52-9fa3-f7f4f0f752ac",
+   "name": "Bike repair station",
+   "type": "bicycle_repair",
+   "town": "Hermagor",
+   "km": 29,
+   "m": 4,
+   "lon": 13.333063,
+   "lat": 46.6168955
+  },
+  {
+   "id": "c757d9fe-6975-4e96-ae92-756a4235a613",
+   "name": "Bike repair station",
+   "type": "bicycle_repair",
+   "town": "Arnoldstein",
+   "km": 66,
+   "m": 25,
+   "lon": 13.7098643,
+   "lat": 46.5496718
+  },
+  {
+   "id": "6ee4adc0-ecdf-46bf-987d-97b3aa25a824",
+   "name": "bike-energy Charging Station",
+   "type": "charging_station",
+   "town": "Arnoldstein",
+   "km": 66,
+   "m": 31,
+   "lon": 13.7100425,
+   "lat": 46.549675
+  },
+  {
+   "id": "37b0398e-c481-4bf0-9ec7-239e4288173f",
+   "name": "bike energy Charging Station",
+   "type": "charging_station",
+   "town": "Arnoldstein",
+   "km": 67,
+   "m": 796,
+   "lon": 13.7143562,
+   "lat": 46.5414395
+  },
+  {
+   "id": "5fbfeef8-8f87-4f12-95d8-002e19677bb0",
+   "name": "bike-energy Charging Station",
+   "type": "charging_station",
+   "town": "Arnoldstein",
+   "km": 67,
+   "m": 776,
+   "lon": 13.7142929,
+   "lat": 46.5416306
+  },
+  {
+   "id": "11bbfbdd-d67a-40cb-b3c2-8824f06f378b",
+   "name": "GS E-Bike GmbH",
+   "type": "bicycle_shop",
+   "town": "Finkenstein am Faaker See",
+   "km": 77,
+   "m": 799,
+   "lon": 13.825701,
+   "lat": 46.5626515
+  },
+  {
+   "id": "221a03eb-d650-45f7-9ff5-5d91a7328519",
+   "name": "Sportfachhandel tyl4sports GmbH",
+   "type": "bicycle_shop",
+   "town": "Villach",
+   "km": 81,
+   "m": 512,
+   "lon": 13.8501506,
+   "lat": 46.5966317
+  },
+  {
+   "id": "536cba25-cb68-4bdd-b2e0-f295f9d8a434",
+   "name": "Bellaflora Charging Station",
+   "type": "charging_station",
+   "town": "Villach",
+   "km": 83,
+   "m": 676,
+   "lon": 13.8651449,
+   "lat": 46.6057047
+  },
+  {
+   "id": "a4fb3f2d-d4fb-463c-a11d-47fa9cdba0aa",
+   "name": "Wifi Villach Charging Station",
+   "type": "charging_station",
+   "town": "Villach",
+   "km": 84,
+   "m": 349,
+   "lon": 13.884223,
+   "lat": 46.6098431
+  }
+ ],
+ "water_by_town": {
+  "Kötschach-Mauthen": 1,
+  "Dellach": 0,
+  "Kirchbach": 3,
+  "Hermagor": 2,
+  "Sankt Stefan im Gailtal": 1,
+  "Nötsch im Gailtal": 3,
+  "Arnoldstein": 4,
+  "Villach": 2
+ },
+ "sources": {
+  "line": "OpenStreetMap relation 47952, extract of 2026-11-29"
+ }
+}

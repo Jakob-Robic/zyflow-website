@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Avianu.",
+  "intro": "Aviano leži na 159 m nadmorske višine. V Avianu so 3 označene kolesarske poti, med njimi FVG 3 Ciclovia Pedemontana in Montanevie: Itinerario turistico nel Friuli occidentale. Izbiraš lahko med 8 preverjenimi nastanitvami in 16 lokali, bidon pa napolniš na 29 javnih točkah s pitno vodo.",
+  "routes": {
+    "title": "Kolesarske poti skozi kraj",
+    "body": "V Avianu vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 170 km poti FVG 3 Ciclovia Pedemontana jih skozi občino vodi 11. Od 91 km poti Montanevie: Itinerario turistico nel Friuli occidentale jih skozi občino vodi 9. Poleg teh je še 1 lokalna pot."
+  },
+  "stays": {
+    "title": "Kje prespati s kolesom",
+    "body": "V Avianu imaš 8 preverjenih nastanitev. Le Facchine B&B e Affittacamere je 20 metrov od poti FVG 3 Ciclovia Pedemontana. Hotel Antares je 100 metrov od poti Montanevie: Itinerario turistico nel Friuli occidentale."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "V Avianu je 16 preverjenih lokalov, kjer lahko ješ."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Bidon lahko napolniš na 29 javnih točkah s pitno vodo, od tega 9 točk leži manj kot 150 metrov od označene poti. V kraju ni javne servisne točke. Najbližja kolesarska trgovina je Bike Shop (San Quirino), 9,4 km stran. Voziš e-kolo? V Avianu ni javne polnilnice za kolesa. Najbližja je Charging Station (Claut), 19 km stran."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

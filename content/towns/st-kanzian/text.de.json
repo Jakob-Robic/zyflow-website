@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in St. Kanzian am Klopeiner See fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "St. Kanzian liegt am Klopeiner See, auf 442 m Seehöhe. Sechs beschilderte Radrouten führen durch St. Kanzian am Klopeiner See, darunter Drauradweg R1. Du hast die Wahl zwischen 50 geprüften Unterkünften und 9 Lokalen, und an 17 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten hier",
+    "body": "Sechs beschilderte Routen führen durch St. Kanzian am Klopeiner See, also folgst du einfach den Schildern aus dem Ort. Von den 221 km der Route Drauradweg R1 verlaufen 4 durch die Gemeinde. Dazu kommen fünf lokale Routen rund um St. Kanzian am Klopeiner See."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In St. Kanzian am Klopeiner See hast du 50 geprüfte Unterkünfte. See & Genuss Hotel Silvia liegt 20 Meter von der Route Dreiseenweg entfernt. Apartments Jesse liegt 40 Meter von der Route Dreiseenweg entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "St. Kanzian am Klopeiner See hat 9 geprüfte Lokale. Seerose hat täglich von 11:30 bis 20:45 geöffnet. Zum Grinzing Heurigen hat Mittwoch bis Montag von 11:00 bis 21:00 geöffnet. Caputo liegt 10 Meter von der Route Dreiseenweg entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 17 öffentlichen Wasserstellen auf, 9 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es keinen öffentlichen Reparaturpunkt. Der nächste Radladen ist Krois Kühnsdorf in Eberndorf, 5,2 km entfernt. Mit dem E-Bike unterwegs? St. Kanzian am Klopeiner See hat keine öffentliche Ladestation für Räder. Die nächste ist Charging Station in Zell, 17 km entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

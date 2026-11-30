@@ -1,0 +1,21 @@
+{
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "photos": [
+  {
+   "author": "Naturpuur",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Annenheim_-_Kanzelbahn_Schiffsstation,_Gemeinde_Treffen_am_Ossiacher_See.jpg",
+   "width": 2560,
+   "original": [
+    5000,
+    3333
+   ],
+   "src": "./assets/images/towns/treffen/photo-1.jpg",
+   "file": "Annenheim - Kanzelbahn Schiffsstation, Gemeinde Treffen am Ossiacher See.jpg",
+   "caption": "The boat landing at Annenheim, on the Ossiacher See.",
+   "caption_de": "Die Schiffsanlegestelle in Annenheim am Ossiacher See.",
+   "caption_sl": "Pristan v kraju Annenheim ob Osojskem jezeru."
+  }
+ ]
+}

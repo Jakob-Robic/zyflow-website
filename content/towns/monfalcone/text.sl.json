@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Tržiču.",
+  "intro": "Tržič leži na 7 m nadmorske višine. Italijansko ime mesta je Monfalcone. V Tržiču so 3 označene kolesarske poti, med njimi 8. etapa EuroVela 8 v Italiji in Aida. Izbiraš lahko med 13 preverjenimi nastanitvami in 29 lokali, bidon pa napolniš na 6 javnih točkah s pitno vodo.",
+  "routes": {
+    "title": "Kolesarske poti skozi kraj",
+    "body": "V Tržiču vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 156 km poti 8. etapa EuroVela 8 v Italiji jih skozi občino vodi 9. Od 942 km poti Aida jih skozi občino vodi 7. Od 155 km poti FVG 2 Ciclovia del Mare Adriatico jih skozi občino vodi 9."
+  },
+  "stays": {
+    "title": "Kje prespati s kolesom",
+    "body": "V Tržiču imaš 13 preverjenih nastanitev. B&B L’ormeggio je 280 metrov od poti 8. etapa EuroVela 8 v Italiji."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "V Tržiču je 29 preverjenih lokalov, kjer lahko ješ. Ristorante al Pesce d'Oro je 20 metrov od poti 8. etapa EuroVela 8 v Italiji."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Bidon lahko napolniš na 6 javnih točkah s pitno vodo, od tega 2 točki ležita manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 3. Voziš e-kolo? V Tržiču je 1 javna polnilnica za kolesa."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Rocca di Monfalcone je 900 metrov od poti 8. etapa EuroVela 8 v Italiji. Museo della Cantieristica je 660 metrov od poti 8. etapa EuroVela 8 v Italiji. Museo Carsico Geologico e Paleontologico je 400 metrov od poti 8. etapa EuroVela 8 v Italiji."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

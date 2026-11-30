@@ -1,0 +1,29 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Finkenstein am Faaker See.",
+  "intro": "Finkenstein lies on the Faaker See, at 662 m above sea level. Six signed cycle routes pass through Finkenstein am Faaker See, among them Rosentalweg (R1C) and Radendorfer Radweg (R3E). You can choose from 36 places to stay and 16 places to eat that we could confirm, and refill at 17 public water points.",
+  "routes": {
+    "title": "Cycle routes here",
+    "body": "Six signed routes pass through Finkenstein am Faaker See, so you can follow the signs out of town instead of planning your own line. Rosentalweg (R1C) runs for 13 of its 18 km through the municipality. Radendorfer Radweg (R3E) runs for 6 of its 12 km through the municipality. Four more are local routes around Finkenstein am Faaker See. Three of them are marked for mountain bikes."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 36 confirmed places to stay in Finkenstein am Faaker See. Hotel Restaurant Baumgartnerhof is 40 metres from Transfer. Strandcamping Gruber is 150 metres from Rosentalweg (R1C)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Finkenstein am Faaker See has 16 confirmed places to eat. Mykonos is open every day from 12:00 to 24:00. Burgschenke is open Tuesday to Sunday, 10:00 to 21:00. Kirchenwirt is 20 metres from Rosentalweg (R1C)."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 17 public water points, and 5 of them are within 150 metres of a signed route. There are 3 repair points and bike shops in town. Riding an e-bike? Finkenstein am Faaker See has no public charger marked for bikes. The nearest is Wifi Villach Charging Station in Villach, 7.2 km away."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "One sight is worth getting off the bike for. Burgruine Finkenstein is 430 metres from Transfer."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Medulin fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Zwei beschilderte Radrouten führen durch Medulin, darunter EuroVelo 8 in Kroatien. Du hast die Wahl zwischen 28 geprüften Unterkünften und 50 Lokalen, und an 6 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Medulin",
+    "body": "Zwei beschilderte Routen führen durch Medulin, also folgst du einfach den Schildern aus dem Ort. Von den 1.124 km der Route EuroVelo 8 in Kroatien verlaufen 10 durch die Gemeinde. Dazu kommt eine lokale Route rund um Medulin."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Medulin hast du 28 geprüfte Unterkünfte. Apartmani Sandra liegt 30 Meter von der Route Banjolka (319) entfernt. Centinera Resort & Camping liegt 80 Meter von der Route Banjolka (319) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Medulin hat 50 geprüfte Lokale. Pizzeria Nina liegt 70 Meter von der Route Banjolka (319) entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 6 öffentlichen Wasserstellen auf, 3 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 2 Reparaturpunkte und Radläden. Der nächste Radladen ist BRB Sport in Ližnjan, 4,4 km entfernt. Mit dem E-Bike unterwegs? Medulin hat keine öffentliche Ladestation für Räder. Die nächste ist e-Spot MAX Charging Station in Pula, 7,3 km entfernt."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Eine Sehenswürdigkeit lohnt einen Halt. Kap Kamenjak liegt 6,2 km von der Route EuroVelo 8 in Kroatien entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "photos": [
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tarvisio_Coccau_mit_Mangart_und_Cinque_Punte_18032016_0987.jpg",
+   "width": 2560,
+   "original": [
+    7360,
+    4912
+   ],
+   "src": "./assets/images/towns/tarvisio/photo-1.jpg",
+   "file": "Tarvisio Coccau mit Mangart und Cinque Punte 18032016 0987.jpg",
+   "caption": "Coccau, part of Tarvisio, with the Mangart behind.",
+   "caption_de": "Coccau bei Tarvis mit dem Mangart.",
+   "caption_sl": "Kokova pri Trbižu z Mangartom."
+  }
+ ]
+}

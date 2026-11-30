@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Buje fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Buje liegt auf 222 m über dem Meer. Acht beschilderte Radrouten führen durch Buje, darunter Parenzana (PRZ) und EuroVelo 9 in Istrien. Du hast die Wahl zwischen 14 geprüften Unterkünften und 18 Lokalen, und an 12 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Buje",
+    "body": "Acht beschilderte Routen führen durch Buje, also folgst du einfach den Schildern aus dem Ort. Von den 118 km der Route Parenzana (PRZ) verlaufen 19 durch die Gemeinde. Von den 125 km der Route EuroVelo 9 in Istrien verlaufen 12 durch die Gemeinde. Von den 1.124 km der Route EuroVelo 8 in Kroatien verlaufen 4 durch die Gemeinde. Dazu kommen vier lokale Routen rund um Buje. Zwei davon sind für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Buje hast du 14 geprüfte Unterkünfte. Casa romantica LA PARENZANA liegt 10 Meter von der Route Idyll of the Istrian inland (14) entfernt. Camping Kanegra FKK liegt 130 Meter von der Route Idyll of the Istrian inland (14) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Buje hat 18 geprüfte Lokale. Sergio liegt 160 Meter von der Route Parenzana entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 12 öffentlichen Wasserstellen auf, 7 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es keinen öffentlichen Reparaturpunkt. Der nächste Radladen ist Ritoša in Izola, 12 km entfernt. Mit dem E-Bike unterwegs? Buje hat zwei öffentliche Ladestationen für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Eine Sehenswürdigkeit lohnt einen Halt. Mimiliano liegt 100 Meter von der Route Staza momjanskog muškata (09) entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "photos": [
+  {
+   "author": "Isiwal",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rovinj_Valdibora_Crkva_svete_Eufemije-1663.jpg",
+   "width": 2560,
+   "original": [
+    5040,
+    3360
+   ],
+   "src": "./assets/images/towns/rovinj/photo-1.jpg",
+   "file": "Rovinj Valdibora Crkva svete Eufemije-1663.jpg",
+   "caption": "The old town and the church of St. Euphemia, from Valdibora.",
+   "caption_de": "Die Altstadt mit der Kirche der hl. Euphemia, von Valdibora aus.",
+   "caption_sl": "Staro mesto s cerkvijo sv. Evfemije, pogled z Valdibore."
+  }
+ ]
+}

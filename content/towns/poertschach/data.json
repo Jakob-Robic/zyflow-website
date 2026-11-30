@@ -1,0 +1,1413 @@
+{
+ "slug": "poertschach",
+ "area_code": "AT-20424",
+ "name": "Pörtschach am Wörther See",
+ "official_name": "Pörtschach am Wörther See",
+ "region": "Carinthia",
+ "region_names": {
+  "en": "Carinthia",
+  "de": "Kärnten",
+  "sl": "Avstrijska Koroška"
+ },
+ "region_id": "carinthia",
+ "country": "Austria",
+ "country_code": "AT",
+ "country_id": "austria",
+ "country_names": {
+  "en": "Austria",
+  "de": "Österreich",
+  "sl": "Avstrija"
+ },
+ "country_slugs": {
+  "en": "austria",
+  "de": "oesterreich",
+  "sl": "avstrija"
+ },
+ "names": {
+  "en": "Pörtschach am Wörther See",
+  "de": "Pörtschach am Wörther See",
+  "sl": "Pörtschach"
+ },
+ "slugs": {
+  "en": "poertschach",
+  "de": "poertschach",
+  "sl": "poertschach"
+ },
+ "sl_loc": "v kraju Pörtschach",
+ "district": "Bezirk Klagenfurt-Land",
+ "wikidata": "Q875805",
+ "checked": "2026-11-30",
+ "center": [
+  14.15338,
+  46.63593
+ ],
+ "bounds": [
+  14.11468,
+  46.615354,
+  14.190451,
+  46.654144
+ ],
+ "boundary": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     14.12449,
+     46.62985
+    ],
+    [
+     14.13308,
+     46.62963
+    ],
+    [
+     14.13642,
+     46.62779
+    ],
+    [
+     14.14054,
+     46.62867
+    ],
+    [
+     14.14204,
+     46.62513
+    ],
+    [
+     14.15281,
+     46.62649
+    ],
+    [
+     14.15728,
+     46.62578
+    ],
+    [
+     14.15927,
+     46.62331
+    ],
+    [
+     14.16696,
+     46.62255
+    ],
+    [
+     14.16954,
+     46.61704
+    ],
+    [
+     14.17383,
+     46.6162
+    ],
+    [
+     14.18167,
+     46.61535
+    ],
+    [
+     14.18183,
+     46.61838
+    ],
+    [
+     14.1903,
+     46.61859
+    ],
+    [
+     14.1903,
+     46.61953
+    ],
+    [
+     14.18686,
+     46.61993
+    ],
+    [
+     14.18693,
+     46.62145
+    ],
+    [
+     14.19024,
+     46.62094
+    ],
+    [
+     14.19029,
+     46.62152
+    ],
+    [
+     14.1877,
+     46.62199
+    ],
+    [
+     14.18821,
+     46.62275
+    ],
+    [
+     14.1864,
+     46.62326
+    ],
+    [
+     14.18664,
+     46.6241
+    ],
+    [
+     14.18576,
+     46.62503
+    ],
+    [
+     14.1838,
+     46.62587
+    ],
+    [
+     14.18277,
+     46.62692
+    ],
+    [
+     14.18381,
+     46.62804
+    ],
+    [
+     14.18227,
+     46.62998
+    ],
+    [
+     14.18178,
+     46.63153
+    ],
+    [
+     14.18121,
+     46.63176
+    ],
+    [
+     14.18134,
+     46.63366
+    ],
+    [
+     14.17998,
+     46.6338
+    ],
+    [
+     14.178,
+     46.63508
+    ],
+    [
+     14.17789,
+     46.6361
+    ],
+    [
+     14.1787,
+     46.63705
+    ],
+    [
+     14.17841,
+     46.63863
+    ],
+    [
+     14.17874,
+     46.64009
+    ],
+    [
+     14.1777,
+     46.64055
+    ],
+    [
+     14.17776,
+     46.64139
+    ],
+    [
+     14.17658,
+     46.64214
+    ],
+    [
+     14.17655,
+     46.64376
+    ],
+    [
+     14.17764,
+     46.64401
+    ],
+    [
+     14.17679,
+     46.64559
+    ],
+    [
+     14.17404,
+     46.6462
+    ],
+    [
+     14.17264,
+     46.64585
+    ],
+    [
+     14.16709,
+     46.64755
+    ],
+    [
+     14.16332,
+     46.64624
+    ],
+    [
+     14.15368,
+     46.64717
+    ],
+    [
+     14.14195,
+     46.65184
+    ],
+    [
+     14.14254,
+     46.65252
+    ],
+    [
+     14.14145,
+     46.65291
+    ],
+    [
+     14.14082,
+     46.65219
+    ],
+    [
+     14.13916,
+     46.65261
+    ],
+    [
+     14.13857,
+     46.65414
+    ],
+    [
+     14.1348,
+     46.65199
+    ],
+    [
+     14.1339,
+     46.6523
+    ],
+    [
+     14.13276,
+     46.65185
+    ],
+    [
+     14.13145,
+     46.65202
+    ],
+    [
+     14.12755,
+     46.65382
+    ],
+    [
+     14.12342,
+     46.64859
+    ],
+    [
+     14.12225,
+     46.64906
+    ],
+    [
+     14.12134,
+     46.64845
+    ],
+    [
+     14.11775,
+     46.64796
+    ],
+    [
+     14.11637,
+     46.64716
+    ],
+    [
+     14.11649,
+     46.64637
+    ],
+    [
+     14.11479,
+     46.64519
+    ],
+    [
+     14.11521,
+     46.64445
+    ],
+    [
+     14.11661,
+     46.64465
+    ],
+    [
+     14.11794,
+     46.64355
+    ],
+    [
+     14.12116,
+     46.64351
+    ],
+    [
+     14.12174,
+     46.64232
+    ],
+    [
+     14.12251,
+     46.64309
+    ],
+    [
+     14.1243,
+     46.64275
+    ],
+    [
+     14.12266,
+     46.6422
+    ],
+    [
+     14.1223,
+     46.64149
+    ],
+    [
+     14.11919,
+     46.63973
+    ],
+    [
+     14.11845,
+     46.63858
+    ],
+    [
+     14.12015,
+     46.63812
+    ],
+    [
+     14.12251,
+     46.63876
+    ],
+    [
+     14.12249,
+     46.63762
+    ],
+    [
+     14.12422,
+     46.63654
+    ],
+    [
+     14.12568,
+     46.63664
+    ],
+    [
+     14.12592,
+     46.6361
+    ],
+    [
+     14.12449,
+     46.62985
+    ]
+   ]
+  ]
+ },
+ "counts": {
+  "routes": 3,
+  "stays": 35,
+  "food": 11,
+  "water": 3,
+  "repair": 2,
+  "chargers": 2,
+  "sights": 11
+ },
+ "unnamed_routes": [],
+ "water_near_route": 1,
+ "routes": [
+  {
+   "id": "osm-1694591",
+   "osm_id": 1694591,
+   "color": "#2563EB",
+   "code": "R4",
+   "name": "Wörthersee Radweg",
+   "level": "Regional route",
+   "kind": "bicycle",
+   "length_km": 32,
+   "km_inside": 5,
+   "website": null,
+   "line": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      14.09253,
+      46.62791
+     ],
+     [
+      14.0982,
+      46.62932
+     ],
+     [
+      14.09982,
+      46.63007
+     ],
+     [
+      14.10422,
+      46.6315
+     ],
+     [
+      14.10743,
+      46.63304
+     ],
+     [
+      14.11101,
+      46.63416
+     ],
+     [
+      14.11175,
+      46.63402
+     ],
+     [
+      14.11191,
+      46.6344
+     ],
+     [
+      14.11438,
+      46.63517
+     ],
+     [
+      14.11999,
+      46.63535
+     ],
+     [
+      14.12502,
+      46.63636
+     ],
+     [
+      14.13119,
+      46.63705
+     ],
+     [
+      14.13575,
+      46.63687
+     ],
+     [
+      14.13924,
+      46.63641
+     ],
+     [
+      14.13909,
+      46.63579
+     ],
+     [
+      14.14002,
+      46.63553
+     ],
+     [
+      14.14823,
+      46.6342
+     ],
+     [
+      14.14841,
+      46.63506
+     ],
+     [
+      14.15196,
+      46.63476
+     ],
+     [
+      14.15779,
+      46.63363
+     ],
+     [
+      14.15837,
+      46.63377
+     ],
+     [
+      14.16011,
+      46.6333
+     ],
+     [
+      14.16434,
+      46.63001
+     ],
+     [
+      14.16468,
+      46.63033
+     ],
+     [
+      14.16665,
+      46.62932
+     ],
+     [
+      14.17121,
+      46.62825
+     ],
+     [
+      14.17733,
+      46.62593
+     ],
+     [
+      14.17911,
+      46.62509
+     ],
+     [
+      14.17888,
+      46.62487
+     ],
+     [
+      14.18246,
+      46.62172
+     ],
+     [
+      14.18403,
+      46.62103
+     ],
+     [
+      14.18626,
+      46.62056
+     ],
+     [
+      14.19816,
+      46.6205
+     ],
+     [
+      14.19992,
+      46.62072
+     ],
+     [
+      14.21775,
+      46.62523
+     ]
+    ]
+   },
+   "ref": "R4",
+   "from": "Wernberg",
+   "to": "Klagenfurt am Wörthersee",
+   "climb_m": 30
+  },
+  {
+   "id": "osm-15454067",
+   "osm_id": 15454067,
+   "color": "#E8590C",
+   "code": "R2F",
+   "name": "Moosburger Radweg",
+   "level": "Regional route",
+   "kind": "bicycle",
+   "length_km": 6,
+   "km_inside": 2,
+   "website": null,
+   "line": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      14.17051,
+      46.66098
+     ],
+     [
+      14.16826,
+      46.66068
+     ],
+     [
+      14.16721,
+      46.66018
+     ],
+     [
+      14.16594,
+      46.66045
+     ],
+     [
+      14.16501,
+      46.66028
+     ],
+     [
+      14.16385,
+      46.66108
+     ],
+     [
+      14.16244,
+      46.66076
+     ],
+     [
+      14.16175,
+      46.66122
+     ],
+     [
+      14.16111,
+      46.66133
+     ],
+     [
+      14.1598,
+      46.6609
+     ],
+     [
+      14.15846,
+      46.66166
+     ],
+     [
+      14.15763,
+      46.66181
+     ],
+     [
+      14.15629,
+      46.66144
+     ],
+     [
+      14.15449,
+      46.66054
+     ],
+     [
+      14.14883,
+      46.66261
+     ],
+     [
+      14.14764,
+      46.66282
+     ],
+     [
+      14.14715,
+      46.66265
+     ],
+     [
+      14.14634,
+      46.66133
+     ],
+     [
+      14.14569,
+      46.65895
+     ],
+     [
+      14.14212,
+      46.65516
+     ],
+     [
+      14.14183,
+      46.65364
+     ],
+     [
+      14.1401,
+      46.65117
+     ],
+     [
+      14.13655,
+      46.64747
+     ],
+     [
+      14.13128,
+      46.64283
+     ],
+     [
+      14.13138,
+      46.64232
+     ],
+     [
+      14.13282,
+      46.6408
+     ],
+     [
+      14.13523,
+      46.64072
+     ],
+     [
+      14.13742,
+      46.64019
+     ],
+     [
+      14.13807,
+      46.63952
+     ],
+     [
+      14.13811,
+      46.63919
+     ],
+     [
+      14.13889,
+      46.63883
+     ],
+     [
+      14.13913,
+      46.6384
+     ],
+     [
+      14.13982,
+      46.63819
+     ],
+     [
+      14.13842,
+      46.63732
+     ],
+     [
+      14.13766,
+      46.63741
+     ],
+     [
+      14.13737,
+      46.63669
+     ]
+    ]
+   },
+   "ref": "R2F",
+   "from": "Moosburg",
+   "to": "Pörtschach am Wörther See",
+   "climb_m": 10
+  },
+  {
+   "id": "osm-5976168",
+   "osm_id": 5976168,
+   "color": "#7C3AED",
+   "code": null,
+   "name": "Pörtschach - Bannwaldtour",
+   "level": "Local route",
+   "kind": "mtb",
+   "length_km": 8,
+   "km_inside": 7,
+   "website": null,
+   "line": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      14.15669,
+      46.64247
+     ],
+     [
+      14.15467,
+      46.64242
+     ],
+     [
+      14.15418,
+      46.64303
+     ],
+     [
+      14.1532,
+      46.64326
+     ],
+     [
+      14.15579,
+      46.6438
+     ],
+     [
+      14.15662,
+      46.64439
+     ],
+     [
+      14.15718,
+      46.645
+     ],
+     [
+      14.1569,
+      46.64563
+     ],
+     [
+      14.15771,
+      46.6465
+     ],
+     [
+      14.15957,
+      46.64697
+     ],
+     [
+      14.15923,
+      46.64775
+     ],
+     [
+      14.1569,
+      46.64767
+     ],
+     [
+      14.15612,
+      46.64811
+     ],
+     [
+      14.15556,
+      46.64801
+     ],
+     [
+      14.15529,
+      46.6481
+     ],
+     [
+      14.15537,
+      46.64865
+     ],
+     [
+      14.15452,
+      46.64896
+     ],
+     [
+      14.15181,
+      46.6485
+     ],
+     [
+      14.15152,
+      46.64881
+     ],
+     [
+      14.15096,
+      46.64882
+     ],
+     [
+      14.15032,
+      46.64802
+     ],
+     [
+      14.14789,
+      46.64831
+     ],
+     [
+      14.14778,
+      46.64787
+     ],
+     [
+      14.14717,
+      46.64749
+     ],
+     [
+      14.1467,
+      46.64662
+     ],
+     [
+      14.14629,
+      46.64635
+     ],
+     [
+      14.14372,
+      46.64573
+     ],
+     [
+      14.14267,
+      46.64374
+     ],
+     [
+      14.14225,
+      46.64328
+     ],
+     [
+      14.14067,
+      46.64253
+     ],
+     [
+      14.14069,
+      46.642
+     ],
+     [
+      14.13846,
+      46.64214
+     ],
+     [
+      14.13694,
+      46.64168
+     ],
+     [
+      14.13827,
+      46.64151
+     ],
+     [
+      14.13899,
+      46.64091
+     ],
+     [
+      14.13873,
+      46.6402
+     ],
+     [
+      14.13773,
+      46.63997
+     ],
+     [
+      14.13811,
+      46.63919
+     ],
+     [
+      14.13853,
+      46.63906
+     ],
+     [
+      14.13626,
+      46.63848
+     ],
+     [
+      14.13571,
+      46.63808
+     ],
+     [
+      14.13743,
+      46.63769
+     ],
+     [
+      14.13766,
+      46.63741
+     ],
+     [
+      14.13735,
+      46.63665
+     ],
+     [
+      14.14167,
+      46.63604
+     ],
+     [
+      14.1419,
+      46.6376
+     ],
+     [
+      14.14233,
+      46.63836
+     ],
+     [
+      14.14512,
+      46.63884
+     ],
+     [
+      14.14774,
+      46.63841
+     ],
+     [
+      14.15111,
+      46.63942
+     ],
+     [
+      14.15333,
+      46.63887
+     ],
+     [
+      14.15381,
+      46.63937
+     ],
+     [
+      14.15496,
+      46.639
+     ],
+     [
+      14.15669,
+      46.63916
+     ],
+     [
+      14.15705,
+      46.63897
+     ],
+     [
+      14.15749,
+      46.63809
+     ],
+     [
+      14.15844,
+      46.63771
+     ],
+     [
+      14.16226,
+      46.63937
+     ],
+     [
+      14.16296,
+      46.64031
+     ],
+     [
+      14.16258,
+      46.64111
+     ],
+     [
+      14.16278,
+      46.64187
+     ],
+     [
+      14.16533,
+      46.64306
+     ],
+     [
+      14.16624,
+      46.64376
+     ],
+     [
+      14.16625,
+      46.64419
+     ],
+     [
+      14.1674,
+      46.64598
+     ],
+     [
+      14.1674,
+      46.64639
+     ],
+     [
+      14.16637,
+      46.64631
+     ],
+     [
+      14.16556,
+      46.64595
+     ],
+     [
+      14.16439,
+      46.64447
+     ],
+     [
+      14.16292,
+      46.64443
+     ],
+     [
+      14.16195,
+      46.64362
+     ]
+    ]
+   },
+   "ref": null,
+   "from": "Pörtschach am Wörther See",
+   "to": "Pörtschach am Wörther See",
+   "climb_m": 200
+  }
+ ],
+ "featured": [],
+ "stays": [
+  {
+   "id": "76c9627f-b0ef-4be9-b5b2-80ce992d4d7c",
+   "name": "Hotel Kärntnerhof",
+   "kind": "Hotel",
+   "pin": "accommodation",
+   "lon": 14.1375959,
+   "lat": 46.6364847,
+   "site": {
+    "url": "https://www.strandhotel-kaerntnerhof.at/",
+    "label": "strandhotel-kaerntnerhof.at"
+   },
+   "near": {
+    "route": "R4",
+    "m": 16
+   }
+  },
+  {
+   "id": "671fa480-9a37-4d0a-8f82-188362550031",
+   "name": "Astoria",
+   "kind": "Hotel",
+   "pin": "accommodation",
+   "lon": 14.1413551,
+   "lat": 46.634534,
+   "site": {
+    "url": "https://www.seehotel-astoria.at/",
+    "label": "seehotel-astoria.at"
+   },
+   "near": {
+    "route": "R4",
+    "m": 84
+   }
+  },
+  {
+   "id": "20a3999c-6ac5-423c-b6ea-881786eb845b",
+   "name": "Werzer Strandcasino Hotel",
+   "kind": "Apartment",
+   "pin": "accommodation",
+   "lon": 14.1390401,
+   "lat": 46.6341209,
+   "site": {
+    "url": "https://www.werzer-strandcasino.at/",
+    "label": "werzer-strandcasino.at"
+   },
+   "near": {
+    "route": "R4",
+    "m": 173
+   }
+  },
+  {
+   "id": "04187dc7-c14b-48f4-bd74-720b47cbc036",
+   "name": "Schlossvilla Miralago",
+   "kind": "Guesthouse",
+   "pin": "accommodation",
+   "lon": 14.1501038,
+   "lat": 46.6339117,
+   "site": {
+    "url": "https://www.miralago.at/",
+    "label": "miralago.at"
+   },
+   "near": {
+    "route": "R4",
+    "m": 111
+   }
+  },
+  {
+   "id": "069fd9be-8bda-4d59-816d-40094439f8a8",
+   "name": "Ferienhaus Simon",
+   "kind": "Apartment",
+   "pin": "accommodation",
+   "lon": 14.1400346,
+   "lat": 46.6515545,
+   "site": {
+    "url": "https://www.ferienhaus-simon.at/",
+    "label": "ferienhaus-simon.at"
+   },
+   "near": {
+    "route": "R2F",
+    "m": 23
+   }
+  }
+ ],
+ "food": [
+  {
+   "id": "5fc703c3-672e-4f69-b175-6971e2e136af",
+   "name": "Pörtschacher Stüberl",
+   "kind": "Restaurant",
+   "pin": "restaurant",
+   "lon": 14.1478939,
+   "lat": 46.6352594,
+   "site": {
+    "url": "https://poertschacher-stueberl.at/",
+    "label": "poertschacher-stueberl.at"
+   },
+   "near": {
+    "route": "R4",
+    "m": 45
+   },
+   "hours": "\"vorübergehend geschlossen\"",
+   "extras": [
+    "Austrian"
+   ]
+  },
+  {
+   "id": "5a565e28-0a10-48c0-9d7e-989a0b4c3052",
+   "name": "Restaurant Magnolia",
+   "kind": "Restaurant",
+   "pin": "restaurant",
+   "lon": 14.1637669,
+   "lat": 46.6293252,
+   "site": {
+    "url": "https://magnolia-restaurant.at",
+    "label": "magnolia-restaurant.at"
+   },
+   "near": {
+    "route": "R4",
+    "m": 88
+   },
+   "hours": "Mo–Su 11:30–22:00",
+   "extras": [
+    "International"
+   ]
+  },
+  {
+   "id": "464e2e85-9370-475e-932f-4db06df49d21",
+   "name": "Astoria",
+   "kind": "Restaurant",
+   "pin": "restaurant",
+   "lon": 14.1413469,
+   "lat": 46.6344576,
+   "site": {
+    "url": "https://www.seehotel-astoria.at/",
+    "label": "seehotel-astoria.at"
+   },
+   "near": {
+    "route": "R4",
+    "m": 93
+   },
+   "hours": null,
+   "extras": [
+    "Regional",
+    "Outdoor seating"
+   ]
+  }
+ ],
+ "sights": [
+  {
+   "id": "8954dea5-94ae-48eb-a9be-219d232c0fa5",
+   "name": "Burgruine Leonstein",
+   "local_name": "Burgruine Leonstein",
+   "names": {
+    "en": "Burgruine Leonstein",
+    "de": "Burgruine Leonstein",
+    "sl": "Burgruine Leonstein"
+   },
+   "kind": "Historic site",
+   "pin": "historic",
+   "lon": 14.1290551,
+   "lat": 46.6390035,
+   "about": "castle ruin",
+   "near": {
+    "route": "R4",
+    "m": 241
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Burgruine_Leonstein",
+   "wikidata": "Q1015393",
+   "image": {
+    "src": "./assets/images/towns/poertschach/sight-8954dea5.jpg",
+    "author": "Johann Jaritz",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Burgruine_Leonstein_S-Ansicht_22012006_4108.jpg",
+    "width": 1920,
+    "original": [
+     2268,
+     1392
+    ]
+   },
+   "image_file": "Pörtschach Burgruine Leonstein S-Ansicht 22012006 4108.jpg"
+  },
+  {
+   "id": "0b16329b-69c2-48b6-a703-ad4acc53c5c0",
+   "name": "Schloss Leonstain",
+   "local_name": "Schloss Leonstain",
+   "names": {
+    "en": "Schloss Leonstain",
+    "de": "Schloss Leonstain",
+    "sl": "Schloss Leonstain"
+   },
+   "kind": "Historic site",
+   "pin": "historic",
+   "lon": 14.1377382,
+   "lat": 46.6367439,
+   "about": "château",
+   "near": {
+    "route": "R4",
+    "m": 15
+   },
+   "wiki": null,
+   "wikidata": "Q1328730",
+   "image": {
+    "src": "./assets/images/towns/poertschach/sight-0b16329b.jpg",
+    "author": "Johann Jaritz",
+    "licence": "CC BY-SA 3.0 at",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Poertschach_Schloss_Leonstain_01.jpg",
+    "width": 1920,
+    "original": [
+     3008,
+     2000
+    ]
+   },
+   "image_file": "Poertschach Schloss Leonstain 01.jpg"
+  },
+  {
+   "id": "97179467-e09b-4474-9d4e-1910dd1f23eb",
+   "name": "Werzer-Bad, Pörtschach am Wörthersee",
+   "local_name": "Werzer's Badehaus (anno 1895)",
+   "names": {
+    "en": "Werzer-Bad, Pörtschach am Wörthersee",
+    "de": "Badehaus Werzer",
+    "sl": "Werzer's Badehaus (anno 1895)"
+   },
+   "kind": "Attraction",
+   "pin": "attraction",
+   "lon": 14.1378443,
+   "lat": 46.634486,
+   "about": "building in Pörtschach am Wörthersee, Austria",
+   "near": {
+    "route": "R4",
+    "m": 173
+   },
+   "wiki": null,
+   "wikidata": "Q30415130",
+   "image": {
+    "src": "./assets/images/towns/poertschach/sight-97179467.jpg",
+    "author": "Geolina",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Werzerbad_P%C3%B6rtschach_01.jpg",
+    "width": 1920,
+    "original": [
+     4112,
+     3088
+    ]
+   },
+   "image_file": "Werzerbad Pörtschach 01.jpg"
+  },
+  {
+   "id": "42e25f39-d752-4414-832f-ef2e10f0c99b",
+   "name": "Hohe Gloriette, Pörtschach am Wörther See",
+   "local_name": "Hohe Gloriette",
+   "names": {
+    "en": "Hohe Gloriette, Pörtschach am Wörther See",
+    "de": "Aussichtswarte Hohe Gloriette",
+    "sl": "Hohe Gloriette"
+   },
+   "kind": "Viewpoint",
+   "pin": "viewpoint",
+   "lon": 14.1285817,
+   "lat": 46.6378401,
+   "about": null,
+   "near": {
+    "route": "R4",
+    "m": 119
+   },
+   "wiki": null,
+   "wikidata": "Q37826556",
+   "image": {
+    "src": "./assets/images/towns/poertschach/sight-42e25f39.jpg",
+    "author": "Johann Jaritz",
+    "licence": "CC BY-SA 3.0 at",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Hohe_Gloriette_10012010_669.jpg",
+    "width": 1920,
+    "original": [
+     3184,
+     2120
+    ]
+   },
+   "image_file": "Pörtschach Hohe Gloriette 10012010 669.jpg"
+  },
+  {
+   "id": "08cd16c2-f6e7-4a07-8f5a-a465661bfa4f",
+   "name": "Ernst Wahliss bust, Pörtschach",
+   "local_name": "Wahliß Denkmal",
+   "names": {
+    "en": "Ernst Wahliss bust, Pörtschach",
+    "de": "Persönlichkeitsdenkmal Ernst Wahliß",
+    "sl": "Wahliß Denkmal"
+   },
+   "kind": "Attraction",
+   "pin": "attraction",
+   "lon": 14.1439171,
+   "lat": 46.6309222,
+   "about": null,
+   "near": {
+    "route": "R4",
+    "m": 430
+   },
+   "wiki": null,
+   "wikidata": "Q37828508",
+   "image": {
+    "src": "./assets/images/towns/poertschach/sight-08cd16c2.jpg",
+    "author": "Johann Jaritz",
+    "licence": "CC BY-SA 3.0 at",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Poertschach_Wahliss_Bueste_02.jpg",
+    "width": 1920,
+    "original": [
+     2000,
+     3008
+    ]
+   },
+   "image_file": "Poertschach Wahliss Bueste 02.jpg"
+  },
+  {
+   "id": "48e8a55f-501e-4c8c-8d21-f23f2ea32c36",
+   "name": "Herbecks-Ruhe",
+   "local_name": "Herbecks Ruhe",
+   "names": {
+    "en": "Herbecks-Ruhe",
+    "de": "Persönlichkeitsdenkmal Herbecks Ruhe",
+    "sl": "Herbecks Ruhe"
+   },
+   "kind": "Historic site",
+   "pin": "historic",
+   "lon": 14.1454305,
+   "lat": 46.6288258,
+   "about": null,
+   "near": {
+    "route": "R4",
+    "m": 631
+   },
+   "wiki": null,
+   "wikidata": "Q37828493",
+   "image": {
+    "src": "./assets/images/towns/poertschach/sight-48e8a55f.jpg",
+    "author": "Johann Jaritz",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Halbinselpromenade_Herbecks_Ruhe_Denkmal_22042007_7103.jpg",
+    "width": 1920,
+    "original": [
+     2340,
+     3708
+    ]
+   },
+   "image_file": "Pörtschach Halbinselpromenade Herbecks Ruhe Denkmal 22042007 7103.jpg"
+  }
+ ],
+ "repair": [
+  {
+   "id": "ccaef3de-3c4a-406e-8b80-62a2c510e74d",
+   "name": "Bike repair station",
+   "type": "bicycle_repair",
+   "lon": 14.1585588,
+   "lat": 46.6336746
+  },
+  {
+   "id": "268bf56b-51dd-4df8-b9e3-faf803755a98",
+   "name": "Sione Bikes & Framesets",
+   "type": "bicycle_shop",
+   "lon": 14.1422907,
+   "lat": 46.6358258
+  }
+ ],
+ "nearest_shop": null,
+ "nearest_charger": null,
+ "neighbours": [],
+ "sources": {
+  "boundary": "OpenStreetMap (ODbL)",
+  "places": "OpenStreetMap places checked against Overture Maps (release 2026-11-18.0) and their websites (checked 2026-11-29 to 30)",
+  "routes": "OpenStreetMap cycle route relations, extract of 2026-11-29"
+ }
+}

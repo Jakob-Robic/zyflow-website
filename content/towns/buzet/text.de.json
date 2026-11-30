@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Buzet fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Buzet liegt auf 151 m über dem Meer. Drei beschilderte Radrouten führen durch Buzet, darunter EuroVelo 9 in Istrien und Po obroncima Ćićarije (503). Du hast die Wahl zwischen 9 geprüften Unterkünften und 12 Lokalen, und an 15 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Buzet",
+    "body": "Drei beschilderte Routen führen durch Buzet, also folgst du einfach den Schildern aus dem Ort. Von den 125 km der Route EuroVelo 9 in Istrien verlaufen 19 durch die Gemeinde. Von den 45 km der Route Po obroncima Ćićarije (503) verlaufen 12 durch die Gemeinde. Von den 96 km der Route 98 KM FOR 98 VIEWS (281) verlaufen 6 durch die Gemeinde. Eine davon ist für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Buzet hast du 9 geprüfte Unterkünfte. Roža liegt 110 Meter von der Route Po obroncima Ćićarije (503) entfernt. Hotel Vela Vrata liegt 250 Meter von der Route EuroVelo 9 in Istrien entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Buzet hat 12 geprüfte Lokale. Konoba Valter hat Mittwoch bis Montag von 12:00 bis 22:00 geöffnet."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 15 öffentlichen Wasserstellen auf, 7 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es keinen öffentlichen Reparaturpunkt. Der nächste Radladen ist Matić servis in Pazin, 18 km entfernt. Mit dem E-Bike unterwegs? Buzet hat keine öffentliche Ladestation für Räder. Die nächste ist Istria e-mobility Charging Station in Gračišće, 18 km entfernt."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Eine Sehenswürdigkeit lohnt einen Halt. Pietrapelosa liegt 1,2 km von der Route EuroVelo 9 in Istrien entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

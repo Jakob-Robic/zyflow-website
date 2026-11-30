@@ -1,0 +1,37 @@
+{
+  "status": "published",
+  "_note": "Osnutek 2026-11-30 iz data.json poti. Pred objavo naj ga prebere nekdo, ki pot pozna, in naravni govorec. Vzpon je ocena iz podatkov o terenu. Sources: Route data (OpenStreetMap relation 2446939). Muggia at the Slovenian border: the Parenzana page and the borders file.",
+  "name": "FVG 2 Ciclovia del Mare Adriatico",
+  "from": "Milje",
+  "to": "Lignano Sabbiadoro",
+  "from_gen": "Milj",
+  "title": "FVG 2: od Milj do kraja Lignano Sabbiadoro",
+  "lede": "155 km ob jadranski strani Furlanije Julijske krajine, od Milj do kraja Lignano Sabbiadoro, skoraj brez vzponov.",
+  "intro": "FVG 2, Ciclovia del Mare Adriatico, vodi 155 km od Milj ob slovenski meji skozi Trst, Devin Nabrežino, Tržič, Gradež in Oglej do kraja Lignano Sabbiadoro. Je skoraj ravna: približno 170 m vzpona, najvišja točka je 89 m pri Devinu.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Pot si deli 21 občin. Najdaljši odsek ima Gradež, 29 km od 60. kilometra. Sledijo Trst s 24 km, Precenicco s 13 in Devin Nabrežina z 11."
+  },
+  "stays": {
+    "title": "Kje prespati ob poti",
+    "body": "Do 400 metrov od poti je 137 nastanitev. V Gradežu je Caneo Bar Albergo Ristorante 40 metrov od poti pri 66. kilometru. Alla Dama Bianca v Devinu Nabrežini je pri 38. kilometru, B&B Hotel Trieste pa pri 18. kilometru."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Do 300 metrov od poti je 265 lokalov. V Trstu je Rossopomodoro 40 metrov od poti pri 16. kilometru. Ristorante al Pesce d'Oro v Tržiču je 20 metrov od poti pri 47. kilometru, Da Gigi Marchetto v kraju Lignano Sabbiadoro pa 30 metrov od poti tik pred ciljem."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Mimo poti je 104 javnih točk s pitno vodo, oddaljenih do 150 metrov, od tega 47 v Trstu in 15 v Gradežu. Kolesarske trgovine so ob poti v Trstu pri 9. in 14. kilometru ter v Gradežu pri 83. kilometru. Do kilometra od poti je 11 polnilnic za kolesa."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Postanki po vrsti, kot jih dosežeš. Rimsko gledališče v Trstu je 370 metrov od poti pri 17. kilometru, svetilnik Faro della Vittoria pa 110 metrov od poti pri 20. kilometru. Grad Miramar je 400 metrov od poti pri 25. kilometru. Mitrejeva jama pri Devinu je 120 metrov od poti pri 39. kilometru, Museo paleocristiano v Ogleju pa 500 metrov od poti pri 95. kilometru."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
+  },
+  "seoDescription": "FVG 2 s kolesom, od Milj do kraja Lignano Sabbiadoro: 155 km ob Jadranu, skoraj ravno. Kje prespati, jesti, napolniti bidon in popraviti kolo.",
+  "card": "Ob jadranski strani Furlanije od Milj do Lignana, skoraj ravno.",
+  "to_gen": "kraja Lignano Sabbiadoro"
+}

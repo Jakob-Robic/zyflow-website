@@ -1,0 +1,29 @@
+{
+  "status": "published",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Trieste.",
+  "intro": "Trieste lies at 2 m above sea level. Six signed cycle routes pass through Trieste, among them EuroVelo 8 stage 8 in Italy and Aida. You can choose from 69 places to stay and 347 places to eat that we could confirm, and refill at 249 public water points.",
+  "routes": {
+    "title": "Cycle routes through Trieste",
+    "body": "Six signed routes pass through Trieste, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 stage 8 in Italy runs for 25 of its 156 km through the municipality. Aida runs for 14 of its 942 km through the municipality. Kolesarska Jakobova pot Slovenija Camino runs for 11 of its 299 km through the municipality. One more is a local route around Trieste."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 69 confirmed places to stay in Trieste. DoubleTree by Hilton Trieste is 40 metres from Kolesarska Jakobova pot Slovenija Camino. Dependance Center Hotel is 50 metres from Ciclovia Variante del Carso (FVG2b)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Trieste has 347 confirmed places to eat. Eppinger Caffè is 30 metres from Kolesarska Jakobova pot Slovenija Camino."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 249 public water points, and 75 of them are within 150 metres of a signed route. There are 11 repair points and bike shops in town. Riding an e-bike? Trieste has two public chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Three sights are worth getting off the bike for. Miramare Castle is 400 metres from EuroVelo 8 stage 8 in Italy. Risiera di San Sabba is 570 metres from EuroVelo 8 stage 8 in Italy. Roman Theatre of Trieste is 110 metres from Kolesarska Jakobova pot Slovenija Camino."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

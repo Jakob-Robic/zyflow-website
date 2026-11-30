@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Wolfsberg.",
+  "intro": "Wolfsberg lies at 463 m above sea level. Three signed cycle routes pass through Wolfsberg, among them Lavantradweg (R10). You can choose from 17 places to stay and 12 places to eat that we could confirm, and refill at 8 public water points.",
+  "routes": {
+    "title": "Cycle routes through Wolfsberg",
+    "body": "Three signed routes pass through Wolfsberg, so you can follow the signs out of town instead of planning your own line. Lavantradweg (R10) runs for 11 of its 58 km through the municipality. Two more are local routes around Wolfsberg. Two of them are marked for mountain bikes."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 17 confirmed places to stay in Wolfsberg. Friesacherhof is 130 metres from Schulterkogel: Tour (MTB 12)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Wolfsberg has 12 confirmed places to eat. Kogelhütte „Mei Hoamat“ is 20 metres from Schulterkogel: Tour (MTB 12)."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 8 public water points, and 7 of them are within 150 metres of a signed route. There is one public repair point in town. Riding an e-bike? Wolfsberg has no public charger marked for bikes. The nearest is Charging Station in Lavamünd, 27 km away."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Three sights are worth getting off the bike for. Burgruine Hartneidstein is 5.1 km from Lavantradweg (R10). Schloss Himmelau is 3.3 km from Lavantradweg (R10). Mausoleum Henckel-Donnersmarck is 630 metres from Lavantradweg (R10)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

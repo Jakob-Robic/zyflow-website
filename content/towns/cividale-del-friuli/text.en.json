@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Cividale del Friuli.",
+  "intro": "Cividale del Friuli lies at 135 m above sea level. Five signed cycle routes pass through Cividale del Friuli, among them Variante dei vigneti (FVG 3/d) and FVG 3 Ciclovia Pedemontana. You can choose from 20 places to stay and 32 places to eat that we could confirm, and refill at 23 public water points.",
+  "routes": {
+    "title": "Cycle routes through Cividale del Friuli",
+    "body": "Five signed routes pass through Cividale del Friuli, so you can follow the signs out of town instead of planning your own line. Variante dei vigneti (FVG 3/d) runs for 15 of its 57 km through the municipality. FVG 3 Ciclovia Pedemontana runs for 3 of its 170 km through the municipality. Amare in bici n. 3 runs for 3 of its 23 km through the municipality. Two more are local routes around Cividale del Friuli."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 20 confirmed places to stay in Cividale del Friuli. Area Camper Cividale del Friuli is 60 metres from Variante dei vigneti (FVG 3/d). Agriturismo Al Bosco Romagno is 90 metres from Variante dei vigneti (FVG 3/d)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Cividale del Friuli has 32 confirmed places to eat. Bar Trattoria Al Campanile is 10 metres from Variante dei vigneti (FVG 3/d)."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 23 public water points, and 13 of them are within 150 metres of a signed route. There are 3 repair points and bike shops in town. Riding an e-bike? Cividale del Friuli has two public chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Three sights are worth getting off the bike for. Oratorio di Santa Maria in Valle is 180 metres from Variante dei vigneti (FVG 3/d). National Archaeological Museum of Cividale del Friuli is 100 metres from Variante dei vigneti (FVG 3/d). Christian Diocesan Museum and Treasure of the Cathedral of Cividale del Friuli is 60 metres from Variante dei vigneti (FVG 3/d)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

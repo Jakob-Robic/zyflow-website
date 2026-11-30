@@ -250,7 +250,12 @@ test("/tours: every route in the HTML, paging after the page size, canonical sta
     assert.match(html, new RegExp(`<link rel="canonical" href="${canonical}"`));
     assert.doesNotMatch(html, /<meta name="robots" content="noindex/);
     assert.match(html, /data-tours-filter="length" data-value="60-100"/);
-    assert.match(html, /aria-labelledby="tours-filter-country" hidden/, "one country: its row stays hidden");
+    // Since batch 1 abroad (2026-11-30) routes are public in four countries: the country row shows,
+    // one chip per country that has a card, and every card carries its country for the filter.
+    assert.doesNotMatch(html, /aria-labelledby="tours-filter-country" hidden/, "several countries: the country row shows");
+    const chips = [...html.matchAll(/data-tours-filter="country" data-value="([a-z-]+)"/g)].map((m) => m[1]);
+    const used = new Set([...html.matchAll(/<article class="tour-card[^"]*"[^>]*data-country="([a-z-]+)"/g)].map((m) => m[1]));
+    assert.deepEqual([...chips].sort(), [...used].sort(), "a chip for every country with routes, and no empty country");
     assert.equal((html.match(/loading="lazy"/g) || []).length >= entries.length - 3, true, "only the first row loads at once");
   }
   const tour = fs.readFileSync(path.join(dist, "tours/blejcanka.html"), "utf8");
