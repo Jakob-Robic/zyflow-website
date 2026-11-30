@@ -35,7 +35,7 @@ from datetime import date
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from db import query  # noqa: E402
-from export_route import FOOD_KIND, LEVELS, SIGHT_KIND, STAY_KIND, commons_photo, get, hours, site  # noqa: E402
+from export_route import FOOD_KIND, LEVELS, PHOTO_WIDTH, SIGHT_KIND, STAY_KIND, commons_photo, get, hours, site  # noqa: E402
 from geo import NearIndex  # noqa: E402
 from names import name_routes  # noqa: E402
 import urllib.error  # noqa: E402
@@ -378,7 +378,7 @@ def export(area_code, today=None):
                 item["image"], item["image_file"] = old["image"], files[0]
             else:
                 try:
-                    photo = patiently(commons_photo, files[0], image_dir, file_name, width=960)
+                    photo = patiently(commons_photo, files[0], image_dir, file_name, width=PHOTO_WIDTH)
                 except Exception as exc:  # noqa: BLE001
                     print(f"   ! {slug}: photo for {item['name']} failed: {exc}")
                     photo = None

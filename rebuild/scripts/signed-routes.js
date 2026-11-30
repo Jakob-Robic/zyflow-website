@@ -27,6 +27,21 @@ const dist = (m, lang = "en") =>
 /** "od Radovljice do Sorice": text.sl.json may give the genitive (from_gen, to_gen); otherwise "od kraja X do kraja Y". */
 const slSpan = (r) => `od ${r.from_gen || `kraja ${r.from}`} do ${r.to_gen || `kraja ${r.to}`}`;
 
+/** How many places of a list lie in each town, in ride order: [[town, n], ...]. Places abroad (no town) count under "". */
+function perTown(items) {
+  const out = new Map();
+  for (const item of [...items].sort((a, b) => a.km - b.km)) {
+    const town = item.town || "";
+    out.set(town, (out.get(town) || 0) + 1);
+  }
+  return [...out.entries()];
+}
+const perTownEn = (items) => listAnd(perTown(items).map(([town, n]) => (town ? `${n} in ${town}` : `${n} outside Slovenia`)));
+const perTownSl = (items) => perTown(items).map(([town, n]) => `${town || "zunaj Slovenije"} ${n}`).join(", ");
+const plural = (n, noun) => `${n} ${noun}${n === 1 ? "" : "s"}`;
+// Up to this many places a card names each one; above it, the card counts them per town (like the water card).
+const NAME_UP_TO = 4;
+
 const TEXT = {
   en: {
     lang: "en",
@@ -89,14 +104,23 @@ const TEXT = {
     repair: (r) => {
       const items = r.service.filter((s) => s.type !== "charging_station");
       if (!items.length) return "There is no public repair point near the route.";
+      if (items.length > NAME_UP_TO) {
+        const shops = items.filter((s) => s.type === "bicycle_shop").length;
+        const stands = items.length - shops;
+        const kinds = listAnd([shops ? plural(shops, "bike shop") : "", stands ? plural(stands, "public repair stand") : ""].filter(Boolean));
+        return `${cap(kinds)} lie near the route: ${perTownEn(items)}.`;
+      }
       return `${listAnd(
-        items.map((s) => `${s.type === "bicycle_shop" ? `${s.name} (bike shop)` : "a public repair stand"} in ${s.town} at kilometre ${s.km}`)
+        items.map((s) => `${s.type === "bicycle_shop" ? `${s.name} (bike shop)` : "a public repair stand"} ${s.town ? `in ${s.town}` : "outside Slovenia"} at kilometre ${s.km}`)
       )}.`.replace(/^./, (c) => c.toUpperCase());
     },
     charge: (r) => {
       const items = r.service.filter((s) => s.type === "charging_station");
       if (!items.length) return "There is no public e-bike charger near the route, so leave with a full battery.";
-      return `${listAnd(items.map((s) => `${s.name} in ${s.town} at kilometre ${s.km}, ${dist(s.m)} off the route`))}.`;
+      if (items.length > NAME_UP_TO) {
+        return `${plural(items.length, "public e-bike charger")} lie near the route: ${perTownEn(items)}.`;
+      }
+      return `${listAnd(items.map((s) => `${s.name} ${s.town ? `in ${s.town}` : "outside Slovenia"} at kilometre ${s.km}, ${dist(s.m)} off the route`))}.`;
     },
     faqTitle: "Common questions",
     faq: (r) => [
@@ -178,14 +202,28 @@ const TEXT = {
     repair: (r) => {
       const items = r.service.filter((s) => s.type !== "charging_station");
       if (!items.length) return "Ob poti ni javne servisne točke.";
+      if (items.length > NAME_UP_TO) {
+        const shops = items.filter((s) => s.type === "bicycle_shop").length;
+        const stands = items.length - shops;
+        const kinds = listAndSl(
+          [
+            shops ? slPl(shops, ["kolesarska trgovina s servisom", "kolesarski trgovini s servisom", "kolesarske trgovine s servisom", "kolesarskih trgovin s servisom"]) : "",
+            stands ? slPl(stands, ["javno servisno stojalo", "javni servisni stojali", "javna servisna stojala", "javnih servisnih stojal"]) : "",
+          ].filter(Boolean)
+        );
+        return `Ob poti: ${kinds} (${perTownSl(items)}).`;
+      }
       return `${listAndSl(
-        items.map((s) => `${s.type === "bicycle_shop" ? `${s.name} (trgovina s servisom)` : "javno servisno stojalo"}, ${s.town}, ${s.km}. km`)
+        items.map((s) => `${s.type === "bicycle_shop" ? `${s.name} (trgovina s servisom)` : "javno servisno stojalo"}, ${s.town || "zunaj Slovenije"}, ${s.km}. km`)
       )}.`.replace(/^./, (c) => c.toUpperCase());
     },
     charge: (r) => {
       const items = r.service.filter((s) => s.type === "charging_station");
       if (!items.length) return "Ob poti ni javne polnilnice za e-kolesa, zato se odpravi s polno baterijo.";
-      return `${listAndSl(items.map((s) => `${s.name}, ${s.town}, ${s.km}. km, ${dist(s.m, "sl")} od poti`))}.`;
+      if (items.length > NAME_UP_TO) {
+        return `Ob poti: ${slPl(items.length, ["javna polnilnica za e-kolesa", "javni polnilnici za e-kolesa", "javne polnilnice za e-kolesa", "javnih polnilnic za e-kolesa"])} (${perTownSl(items)}).`;
+      }
+      return `${listAndSl(items.map((s) => `${s.name}, ${s.town || "zunaj Slovenije"}, ${s.km}. km, ${dist(s.m, "sl")} od poti`))}.`;
     },
     faqTitle: "Pogosta vprašanja",
     faq: (r) => {
@@ -247,7 +285,13 @@ function loadRoutes(dir = ROUTES_DIR) {
       const photos = fs.existsSync(photosFile) ? JSON.parse(fs.readFileSync(photosFile, "utf8")) : {};
       route.cover = photos.cover || null;
       const chosen = photos.sights || {};
-      route.sights = (route.sights || []).map((sight) => (sight.image || !chosen[sight.id.slice(0, 8)] ? sight : { ...sight, image: chosen[sight.id.slice(0, 8)] }));
+      // A chosen photo also replaces a weak encyclopedia photo; null drops it (the info card is better than a blurry photo).
+      route.sights = (route.sights || []).map((sight) => {
+        const key = sight.id.slice(0, 8);
+        if (!(key in chosen)) return sight;
+        const { image, ...rest } = sight;
+        return chosen[key] === null ? rest : { ...rest, image: chosen[key] };
+      });
       route.text = {};
       for (const lang of Object.keys(TEXT)) {
         const textFile = path.join(path.dirname(file), `text.${lang}.json`);
@@ -314,10 +358,16 @@ function signedRoutePages() {
   return pages;
 }
 
+/** The published town page for a town on the route (matched on the database code; the page slug is a cleaned name, senana -> sezana). */
+function townPage(town, lang) {
+  return towns.TOWNS.find((entry) => (entry.area_code || entry.slug) === town.area_code && towns.townLangs(entry).includes(lang)) || null;
+}
+
+const townPhoto = (town, lang) => (townPage(town, lang) || {}).heroPhoto || null;
+
 /** A town on the route: links to its town page where one is published in this language. */
 function townCard(town, route, t, lang) {
-  // Towns are matched on the database code; the page slug is a cleaned name (senana -> sezana).
-  const page = towns.TOWNS.find((entry) => (entry.area_code || entry.slug) === town.area_code && towns.townLangs(entry).includes(lang));
+  const page = townPage(town, lang);
   const written = page && page.text[lang];
   const intro = written && written.intro ? (written.intro.match(/[^.!?]+[.!?]+/g) || [written.intro])[0].trim() : "";
   const photo = page && page.heroPhoto;
@@ -461,7 +511,8 @@ function renderBody(route, t, lang, written) {
         })
   );
   const blocks = [
-    cardSection({ id: "towns", title: t.townsTitle, cards: route.towns.map((town) => townCard(town, route, t, lang)), written: written.towns }),
+    // Towns with a photo first (ride order kept within each group), so photo and plain cards do not mix in the grid.
+    cardSection({ id: "towns", title: t.townsTitle, cards: [...route.towns.filter((town) => townPhoto(town, lang)), ...route.towns.filter((town) => !townPhoto(town, lang))].map((town) => townCard(town, route, t, lang)), written: written.towns }),
     cardSection({ id: "stays", title: t.staysTitle, cards: route.stays.map((p) => placeCard(p, t, written)), after: moreLink(route.stays.length, route.counts.stays, t.moreStays), written: written.stays }),
     cardSection({ id: "food", title: t.foodTitle, cards: route.food.map((p) => placeCard(p, t, written)), after: moreLink(route.food.length, route.counts.food, t.moreFood), written: written.food }),
     cardSection({

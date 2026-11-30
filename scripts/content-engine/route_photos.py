@@ -4,6 +4,7 @@
     python3 scripts/content-engine/route_photos.py --sights [slug ...]
     python3 scripts/content-engine/route_photos.py --covers [slug ...]
     python3 scripts/content-engine/route_photos.py --cover <slug> <choice> [caption]
+    python3 scripts/content-engine/route_photos.py --sight <slug> <id start> <File:Name.jpg | none>
 
 Writes content/signed-routes/<slug>/photos.json, which export_route.py never touches:
   cover    the route's cover (route cards, the page's share image), with credit
@@ -19,6 +20,8 @@ Writes content/signed-routes/<slug>/photos.json, which export_route.py never tou
            then a map of the line. Never a town page's own photos: the route's card shows on
            that town page, which must not repeat its hero (test-towns.js).
            A cover already in photos.json is kept; pass --force to choose again.
+--sight    replace a sight's photo with a Commons file (also a weak encyclopedia photo), or
+           drop it with "none" (the info card is better than a blurry photo).
 --cover    set one by hand. choice is "File:<Commons file>", "sight:<id start>" or "map".
 
 Only freely licensed photos (CC0, public domain, CC BY, CC BY-SA), with author,
@@ -44,10 +47,11 @@ TOWNS_DIR = os.path.join(REPO, "content", "towns")
 REBUILD = os.path.join(REPO, "rebuild")
 API = "https://commons.wikimedia.org/w/api.php?"
 PAUSE = 1.0
+MIN_SIGHT_WIDTH = 1200  # card photos need about 800 x 540 after the crop
 NOTE = (
     "Photos for this route page, chosen by route_photos.py or by a person. The export job never writes or deletes this file. "
     "cover: the route's cover on route cards and its share image (kind photo or map). "
-    "sights: a photo for a sight whose encyclopedia entry has none, keyed by the start of the sight's id. "
+    "sights: a photo for a sight whose encyclopedia entry has none or a weak one, keyed by the start of the sight's id (null drops the photo). "
     "rejected: sights (by id start) whose found photo a person turned down, with the reason; the job does not look for them again. "
     "To swap a cover, run route_photos.py --cover <slug> <choice>, or edit this entry and its image by hand."
 )
@@ -85,7 +89,7 @@ def save_photos(slug, photos):
     if photos.get("cover"):
         ordered["cover"] = photos["cover"]
     if photos.get("sights"):
-        ordered["sights"] = dict(sorted(photos["sights"].items()))
+        ordered["sights"] = dict(sorted(photos["sights"].items()))  # null = photo dropped
     if photos.get("rejected"):
         ordered["rejected"] = dict(sorted(photos["rejected"].items()))
     with open(path, "w") as out:
@@ -222,7 +226,7 @@ def fill_sights(slugs):
             continue
         for title in candidates[:4]:
             info = file_info(title)
-            if not usable(info, 600):
+            if not usable(info, MIN_SIGHT_WIDTH) or info["width"] / max(1, info["height"]) > 2:
                 continue
             first = item["routes"][0]
             photo = commons_photo(title.replace("File:", ""), os.path.join(IMAGES_DIR, first), f"chosen-{key}.jpg")
@@ -257,7 +261,8 @@ def route_sights(slug, data, photos):
     extra = photos.get("sights", {})
     out = []
     for sight in data["sights"]:
-        image = sight.get("image") or extra.get(sight["id"][:8])
+        key = sight["id"][:8]
+        image = extra[key] if key in extra else sight.get("image")  # a chosen photo wins; null drops one
         if image and os.path.exists(os.path.join(REBUILD, image["src"][2:])):
             out.append((sight, image))
     return out
@@ -286,7 +291,7 @@ def auto_cover(slug, data, photos):
 
     def wide(image):
         w, h = image_size(os.path.join(REBUILD, image["src"][2:]))
-        return h and w / h >= 1.25
+        return h and 1.25 <= w / h <= 2 and w >= 800 and h >= 540  # crisp in a card, no panoramas
 
     good = [(s, i) for s, i in sights if s["m"] <= 800 and not MEMORIAL.search(f"{s['name']} {s.get('local_name') or ''}") and wide(i)]
     # Landscape first, then the best known kinds, then the closest to the line.
@@ -295,7 +300,11 @@ def auto_cover(slug, data, photos):
     if good:
         sight, image = good[0]
         return cover_from_image(slug, image, f"{sight['name']}, {sight['town']}" if sight.get("town") else sight["name"], sight.get("local_name") and (f"{sight['local_name']}, {sight['town']}" if sight.get("town") else sight["local_name"]), f"auto: sight {sight['id'][:8]}, {sight['m']} m from the line")
-    plain = [(s, i) for s, i in sights if not MEMORIAL.search(f"{s['name']} {s.get('local_name') or ''}")]
+    def sharp_enough(image):
+        w, h = image_size(os.path.join(REBUILD, image["src"][2:]))
+        return w >= 800 and h >= 540 and w / h <= 2
+
+    plain = [(s, i) for s, i in sights if not MEMORIAL.search(f"{s['name']} {s.get('local_name') or ''}") and sharp_enough(i)]
     if plain:
         sight, image = sorted(plain, key=lambda si: si[0]["m"])[0]
         return cover_from_image(slug, image, sight["name"], sight.get("local_name"), f"auto: sight {sight['id'][:8]} (no wide photo near the line)")
@@ -324,7 +333,7 @@ def hand_cover(slug, data, photos, choice, caption):
             sys.exit(f"{choice}: not a freely licensed JPEG of 1000 px or more ({info['licence']}, {info['mime']}, {info['width']} px)")
         if info["at"]:
             print(f"   taken {round(Line(data['line']).locate(*info['at'])[1])} m from the line")
-        photo = commons_photo(choice[5:], os.path.join(IMAGES_DIR, slug), "cover.jpg", width=1600)
+        photo = commons_photo(choice[5:], os.path.join(IMAGES_DIR, slug), "cover.jpg")
         pause()
         if not photo:
             sys.exit(f"{choice}: no usable licence")
@@ -361,6 +370,21 @@ def main():
         photos["cover"] = hand_cover(slug, data, photos, choice, args[3] if len(args) > 3 else None)
         save_photos(slug, photos)
         print(f"{slug}: {photos['cover']['chosen']}")
+    elif args[0] == "--sight" and len(args) == 4:
+        slug, key, choice = args[1], args[2][:8], args[3]
+        photos = load_json(os.path.join(ROUTES_DIR, slug, "photos.json"), {})
+        if choice == "none":
+            photos.setdefault("sights", {})[key] = None
+        else:
+            info = file_info(choice)
+            if not usable(info, MIN_SIGHT_WIDTH):
+                sys.exit(f"{choice}: not a freely licensed JPEG of {MIN_SIGHT_WIDTH} px or more ({info['licence']}, {info['mime']}, {info['width']} px)")
+            photo = commons_photo(choice[5:], os.path.join(IMAGES_DIR, slug), f"chosen-{key}.jpg")
+            if not photo:
+                sys.exit(f"{choice}: no usable licence")
+            photos.setdefault("sights", {})[key] = {**photo, "found": f"by hand: {choice}"}
+        save_photos(slug, photos)
+        print(f"{slug} {key}: {choice}")
     else:
         sys.exit(__doc__)
 

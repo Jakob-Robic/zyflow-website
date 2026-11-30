@@ -558,9 +558,11 @@ function loadTowns(dir = TOWNS_DIR) {
       // without one keeps the map hero. The hero photo is not repeated further down.
       town.heroPhoto = chosen.hero ? town.photos.find((p) => p.src === chosen.hero) || null : town.photos[0] || null;
       town.bodyPhotos = town.photos.filter((p) => p !== town.heroPhoto);
+      // A chosen photo also replaces a weak encyclopedia photo, and null drops it (the info card is better than a blurry photo).
       for (const sight of town.sights) {
-        const key = Object.keys(chosen.sights || {}).find((id) => String(sight.id || "").startsWith(id));
-        if (!sight.image && key) sight.image = chosen.sights[key];
+        const key = Object.keys(chosen.sights || {}).find((id) => id !== "_note" && String(sight.id || "").startsWith(id));
+        if (key && chosen.sights[key] === null) delete sight.image;
+        else if (key) sight.image = chosen.sights[key];
       }
       return town;
     })

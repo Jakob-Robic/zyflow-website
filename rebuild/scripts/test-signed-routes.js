@@ -118,7 +118,7 @@ for (const route of routes) {
   test(`${route.slug}: chosen sight photos belong to sights, are credited and exist`, () => {
     const chosen = photosOf(route).sights || {};
     for (const [key, image] of Object.entries(chosen)) {
-      if (key.startsWith("_")) continue;
+      if (key.startsWith("_") || image === null) continue;
       assert.ok(route.data.sights.some((s) => String(s.id).startsWith(key)), `${key} is a sight of the route`);
       credited(image, key);
       assert.ok(fs.existsSync(path.join(REBUILD, image.src.replace(/^\.\//, ""))), `${image.src} exists`);
@@ -144,4 +144,28 @@ test("no route cover is the hero photo of a town it passes (that town page shows
       assert.notEqual(cover.source, heroes[town.area_code], `${route.slug}: cover is the hero of ${town.area_code}`);
     }
   }
+});
+
+test("card photos on published town and route pages are big enough to stay crisp at 2x (800 x 540, no panoramas)", async () => {
+  const sharp = require("sharp");
+  const towns = require("./towns");
+  const signed = require("./signed-routes");
+  const photos = new Map();
+  const add = (image, where) => {
+    if (image && image.src && !/\.png$/.test(image.src)) photos.set(image.src, where);
+  };
+  for (const town of towns.TOWNS.filter((entry) => towns.townLangs(entry).length)) {
+    add(town.heroPhoto, `${town.slug} hero`);
+    for (const sight of town.sights || []) add(sight.image, `${town.slug}: ${sight.name}`);
+  }
+  for (const route of signed.ROUTES.filter((entry) => signed.routeLangs(entry).length)) {
+    add(signed.routeCover(route), `${route.slug} cover`);
+    for (const sight of route.sights || []) add(sight.image, `${route.slug}: ${sight.name}`);
+  }
+  const weak = [];
+  for (const [src, where] of photos) {
+    const { width, height } = await sharp(path.join(REBUILD, src.replace(/^\.\//, ""))).metadata();
+    if (width < 800 || height < 540 || width / height > 2) weak.push(`${where}: ${width}x${height} (${src})`);
+  }
+  assert.deepEqual(weak, [], "replace, upscale from Commons (upgrade_photos.py) or drop these");
 });
