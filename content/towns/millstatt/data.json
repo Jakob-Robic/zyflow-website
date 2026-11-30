@@ -2992,7 +2992,12 @@
     "author": "Mefusbren69",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Millstatt_-_Schloss_Heroldeck6.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Millstatt_-_Schloss_Heroldeck6.jpg",
+    "width": 1920,
+    "original": [
+     3510,
+     2485
+    ]
    },
    "image_file": "Millstatt - Schloss Heroldeck6.jpg"
   },

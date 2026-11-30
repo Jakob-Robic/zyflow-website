@@ -22,7 +22,9 @@ import urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__))
 ENGINE = os.path.abspath(os.path.join(HERE, ".."))
 sys.path.insert(0, ENGINE)
-from export_route import commons_photo, get  # noqa: E402
+from export_route import get  # noqa: E402
+sys.path.insert(0, HERE)
+from photos import commons_image  # noqa: E402
 from export_town import patiently  # noqa: E402
 
 REPO = os.path.abspath(os.path.join(ENGINE, "..", ".."))
@@ -47,10 +49,11 @@ def main():
         if not files or not files[0]:
             print(f"{slug}: no image on {qid}")
             continue
-        photo = patiently(commons_photo, files[0], os.path.join(IMAGES_DIR, slug), "photo-1.jpg", width=1920)  # a standard thumbnail width (Wikimedia asks for those)
+        # Hero size (2560 px, or the original); a file under 2000 px wide or not landscape is refused.
+        photo = patiently(commons_image, files[0], os.path.join(IMAGES_DIR, slug), "photo-1.jpg", "hero")
         time.sleep(4)
         if not photo:
-            print(f"{slug}: {files[0]} has no stated licence, no photo")
+            print(f"{slug}: {files[0]} has no stated licence or is too small for a hero, no photo")
             continue
         photo["src"] = f"./assets/images/towns/{slug}/photo-1.jpg"
         out = {

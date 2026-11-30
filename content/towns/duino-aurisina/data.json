@@ -2118,7 +2118,12 @@
     "author": "Daniele Iurissevich",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grotta_del_Mitreo.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Grotta_del_Mitreo.jpg",
+    "width": 1920,
+    "original": [
+     2739,
+     1826
+    ]
    },
    "image_file": "Grotta del Mitreo.jpg"
   },
@@ -2147,7 +2152,12 @@
     "author": "Zavijavah",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Castello_vecchio_Duino_020.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Castello_vecchio_Duino_020.jpg",
+    "width": 1920,
+    "original": [
+     1920,
+     2560
+    ]
    },
    "image_file": "Castello vecchio Duino 020.jpg"
   },
@@ -2176,7 +2186,12 @@
     "author": "Tiesse",
     "licence": "CC0",
     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Grotta_Torri_di_Slivia.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Grotta_Torri_di_Slivia.JPG",
+    "width": 1920,
+    "original": [
+     1920,
+     2560
+    ]
    },
    "image_file": "Grotta Torri di Slivia.JPG"
   },
@@ -2205,7 +2220,12 @@
     "author": "Bojan Marušič",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grotta_sul_monte_Ermada_22.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Grotta_sul_monte_Ermada_22.jpg",
+    "width": 1920,
+    "original": [
+     6048,
+     4024
+    ]
    },
    "image_file": "Grotta sul monte Ermada 22.jpg"
   },

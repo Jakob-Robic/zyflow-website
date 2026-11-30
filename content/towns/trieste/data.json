@@ -3757,7 +3757,12 @@
     "author": "Michał Bulsa",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Castello_di_Miramare_(Trieste)_(7).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Castello_di_Miramare_(Trieste)_(7).jpg",
+    "width": 1920,
+    "original": [
+     4608,
+     3456
+    ]
    },
    "image_file": "Castello di Miramare (Trieste) (7).jpg"
   },
@@ -3786,7 +3791,12 @@
     "author": "Twice25 & Rinina25",
     "licence": "CC BY 2.5",
     "licence_url": "https://creativecommons.org/licenses/by/2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:Trieste-Risiera_di_San_Sabba-DSCF1482.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Trieste-Risiera_di_San_Sabba-DSCF1482.JPG",
+    "width": 1600,
+    "original": [
+     1600,
+     1200
+    ]
    },
    "image_file": "Trieste-Risiera di San Sabba-DSCF1482.JPG"
   },
@@ -3815,7 +3825,12 @@
     "author": "Tiesse",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Teatro_Romano_di_Trieste_4.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Teatro_Romano_di_Trieste_4.jpg",
+    "width": 1920,
+    "original": [
+     3072,
+     2304
+    ]
    },
    "image_file": "Teatro Romano di Trieste 4.jpg"
   },
@@ -3844,7 +3859,12 @@
     "author": "Dans",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Foiba_di_Basovizza.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Foiba_di_Basovizza.JPG",
+    "width": 1920,
+    "original": [
+     4608,
+     3456
+    ]
    },
    "image_file": "Foiba di Basovizza.JPG"
   },
@@ -3873,7 +3893,12 @@
     "author": "Johannes Pock",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Faro_della_Vittoria.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Faro_della_Vittoria.jpg",
+    "width": 1920,
+    "original": [
+     3264,
+     4912
+    ]
    },
    "image_file": "Faro della Vittoria.jpg"
   },
@@ -3902,7 +3927,12 @@
     "author": "Zinn",
     "licence": "CC BY-SA 3.0",
     "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Arcoromano.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Arcoromano.jpg",
+    "width": 1392,
+    "original": [
+     1392,
+     1056
+    ]
    },
    "image_file": "Arcoromano.jpg"
   }

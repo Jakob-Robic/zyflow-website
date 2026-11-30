@@ -2878,7 +2878,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Bad_Kleinkirchheim_Pfarrkirche_heiliger_Ulrich_20072007_51.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Bad_Kleinkirchheim_Pfarrkirche_heiliger_Ulrich_20072007_51.jpg",
+    "width": 1920,
+    "original": [
+     2592,
+     3872
+    ]
    },
    "image_file": "Bad Kleinkirchheim Pfarrkirche heiliger Ulrich 20072007 51.jpg"
   },
@@ -2907,7 +2912,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Bad_Kleinkirchheim_Sankt_Oswald_Pfarrkirche_12082007_01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Bad_Kleinkirchheim_Sankt_Oswald_Pfarrkirche_12082007_01.jpg",
+    "width": 1920,
+    "original": [
+     2464,
+     1632
+    ]
    },
    "image_file": "Bad Kleinkirchheim Sankt Oswald Pfarrkirche 12082007 01.jpg"
   }

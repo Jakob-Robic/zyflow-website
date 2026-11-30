@@ -10,7 +10,12 @@
    "file": "Radenthein 29042007 01.jpg",
    "caption": "A view over Radenthein.",
    "caption_de": "Blick über Radenthein.",
-   "caption_sl": "Pogled na Radenthein."
+   "caption_sl": "Pogled na Radenthein.",
+   "width": 2560,
+   "original": [
+    3872,
+    2592
+   ]
   }
  ]
 }

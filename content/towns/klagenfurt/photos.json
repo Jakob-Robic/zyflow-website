@@ -10,7 +10,12 @@
    "file": "Klagenfurt 01.jpg",
    "caption": "A view over Klagenfurt.",
    "caption_de": "Blick über Klagenfurt.",
-   "caption_sl": "Pogled na Celovec."
+   "caption_sl": "Pogled na Celovec.",
+   "width": 2560,
+   "original": [
+    3008,
+    2000
+   ]
   }
  ]
 }

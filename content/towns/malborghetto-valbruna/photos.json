@@ -10,7 +10,12 @@
    "file": "Malborghetto Valbruna Sept 2026 9.jpg",
    "caption": "Malborghetto Valbruna from the air.",
    "caption_de": "Malborghetto Valbruna aus der Luft.",
-   "caption_sl": "Naborjet Ovčja vas iz zraka."
+   "caption_sl": "Naborjet Ovčja vas iz zraka.",
+   "width": 2560,
+   "original": [
+    12288,
+    8192
+   ]
   }
  ]
 }

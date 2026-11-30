@@ -2022,7 +2022,12 @@
     "author": "JJ55",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Ruine_Alttreffen1.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Ruine_Alttreffen1.JPG",
+    "width": 1920,
+    "original": [
+     2848,
+     4272
+    ]
    },
    "image_file": "Ruine Alttreffen1.JPG"
   },
@@ -2051,7 +2056,12 @@
     "author": "MoserB",
     "licence": "Copyrighted free use",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Pilzmuseum_Treffen.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Pilzmuseum_Treffen.jpg",
+    "width": 1920,
+    "original": [
+     4128,
+     2322
+    ]
    },
    "image_file": "Pilzmuseum Treffen.jpg"
   },
@@ -2080,7 +2090,12 @@
     "author": "MyName (JJ55)",
     "licence": "CC BY-SA 3.0",
     "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Treffen.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Treffen.JPG",
+    "width": 1920,
+    "original": [
+     3072,
+     2304
+    ]
    },
    "image_file": "Schloss Treffen.JPG"
   },
@@ -2109,7 +2124,12 @@
     "author": "Naturpuur",
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Elli_Riehl_Puppenwelt,_K%C3%A4rnten.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Elli_Riehl_Puppenwelt,_K%C3%A4rnten.jpg",
+    "width": 1322,
+    "original": [
+     1322,
+     1104
+    ]
    },
    "image_file": "Elli Riehl Puppenwelt, Kärnten.jpg"
   }

@@ -10,7 +10,12 @@
    "file": "Weißensee - Brücke.JPG",
    "caption": "The bridge over the Weissensee.",
    "caption_de": "Die Brücke über den Weißensee.",
-   "caption_sl": "Most čez jezero Weißensee."
+   "caption_sl": "Most čez jezero Weißensee.",
+   "width": 2560,
+   "original": [
+    4272,
+    2848
+   ]
   }
  ]
 }

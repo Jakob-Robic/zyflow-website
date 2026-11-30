@@ -4226,7 +4226,12 @@
     "author": "C.Stadler/Bwag",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Festung_Hohensalzburg.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Festung_Hohensalzburg.JPG",
+    "width": 1920,
+    "original": [
+     5460,
+     3641
+    ]
    }
   },
   {
@@ -4247,14 +4252,7 @@
    "m": 1168,
    "about": "ravine of Großarler Ache in Salzburg",
    "wiki": "https://en.wikipedia.org/wiki/Liechtensteinklamm",
-   "wikidata": "Q259959",
-   "image": {
-    "src": "./assets/images/signed-routes/alpe-adria-radweg/sight-647319fd.jpg",
-    "author": "RHolzlechner",
-    "licence": "CC BY-SA 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Liechtensteinklamm,_Bild_1.jpg"
-   }
+   "wikidata": "Q259959"
   },
   {
    "id": "5f49719b-112a-4613-a96f-914be56c86c4",
@@ -4280,7 +4278,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Spittal_Rothenthurn_Schloss_17052007_07.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Spittal_Rothenthurn_Schloss_17052007_07.jpg",
+    "width": 1920,
+    "original": [
+     3872,
+     2592
+    ]
    }
   },
   {
@@ -4307,7 +4310,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Villach_Unterfederaun_Burgruine_Federaun_20102008_21.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Villach_Unterfederaun_Burgruine_Federaun_20102008_21.jpg",
+    "width": 1920,
+    "original": [
+     2848,
+     4288
+    ]
    }
   },
   {
@@ -4334,7 +4342,12 @@
     "author": "Lessormore",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Museo_Civico,_Gemona.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_Civico,_Gemona.jpg",
+    "width": 1920,
+    "original": [
+     3436,
+     3000
+    ]
    }
   },
   {
@@ -4361,7 +4374,12 @@
     "author": "Sebi1",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Udine_Chiesa_di_San_Francesco.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Udine_Chiesa_di_San_Francesco.jpg",
+    "width": 1920,
+    "original": [
+     2848,
+     2134
+    ]
    }
   }
  ],

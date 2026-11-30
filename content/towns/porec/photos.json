@@ -10,7 +10,12 @@
    "file": "HR -Porec2.JPG",
    "caption": "The harbour of Poreč.",
    "caption_de": "Der Hafen von Poreč.",
-   "caption_sl": "Pristanišče v Poreču."
+   "caption_sl": "Pristanišče v Poreču.",
+   "width": 2560,
+   "original": [
+    3648,
+    2736
+   ]
   }
  ]
 }

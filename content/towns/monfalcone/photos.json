@@ -10,7 +10,12 @@
    "file": "Monfalcone (2).jpg",
    "caption": "A square in Monfalcone.",
    "caption_de": "Ein Platz in Monfalcone.",
-   "caption_sl": "Trg v Tržiču."
+   "caption_sl": "Trg v Tržiču.",
+   "width": 2560,
+   "original": [
+    4608,
+    3456
+   ]
   }
  ]
 }

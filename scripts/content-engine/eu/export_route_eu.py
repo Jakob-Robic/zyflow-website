@@ -34,11 +34,12 @@ sys.path.insert(0, ENGINE)
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(HERE, "borders"))
 from db import query  # noqa: E402
-from export_route import FOOD_KIND, REACH, SIGHT_KIND, STAY_KIND, commons_photo, hours, pick_spread, site  # noqa: E402
+from export_route import FOOD_KIND, REACH, SIGHT_KIND, STAY_KIND, hours, pick_spread, site  # noqa: E402
 from export_town import WIKI_PAUSE, patiently, sql_list  # noqa: E402
 from export_town_eu import DATA, LIVE, NOT_SIGHTS, municipality_rows, place_details, places, route_file, sight_entities  # noqa: E402
 from geo import Line, NearIndex, hav_km, main_line  # noqa: E402
 from lookup import Borders  # noqa: E402
+from photos import commons_image  # noqa: E402
 import terrain  # noqa: E402
 
 REPO = os.path.abspath(os.path.join(ENGINE, "..", ".."))
@@ -315,7 +316,7 @@ def export(entry, munis, borders, pages, today):
     previous = {}
     if os.path.exists(os.path.join(folder, "data.json")):
         for old in json.load(open(os.path.join(folder, "data.json"), encoding="utf-8")).get("sights", []):
-            if old.get("image") and os.path.exists(os.path.join(REPO, "rebuild", old["image"]["src"].lstrip("./"))):
+            if old.get("image") and old["image"].get("width") and os.path.exists(os.path.join(REPO, "rebuild", old["image"]["src"].lstrip("./"))):
                 previous[old["id"]] = old["image"]
     sights = []
     for p in pick_spread(unique, line.km):
@@ -334,7 +335,9 @@ def export(entry, munis, borders, pages, today):
             item["image"] = previous[p["id"]]
         elif files and files[0]:
             try:
-                photo = patiently(commons_photo, files[0], os.path.join(IMAGES_DIR, slug), f"sight-{p['id'][:8]}.jpg")
+                photo = patiently(commons_image, files[0], os.path.join(IMAGES_DIR, slug), f"sight-{p['id'][:8]}.jpg", "card")
+                if photo:
+                    photo["src"] = f"./assets/images/signed-routes/{slug}/sight-{p['id'][:8]}.jpg"
             except Exception as exc:  # noqa: BLE001
                 print(f"   ! photo for {item['name']} failed: {exc}")
                 photo = None

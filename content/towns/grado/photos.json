@@ -10,7 +10,12 @@
    "file": "Aerial image of Grado (view from the west).jpg",
    "caption": "Grado from the air, seen from the west.",
    "caption_de": "Grado aus der Luft, von Westen.",
-   "caption_sl": "Gradež iz zraka, pogled z zahoda."
+   "caption_sl": "Gradež iz zraka, pogled z zahoda.",
+   "width": 2560,
+   "original": [
+    5400,
+    3500
+   ]
   }
  ]
 }

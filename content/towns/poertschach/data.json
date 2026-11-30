@@ -1197,7 +1197,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Burgruine_Leonstein_S-Ansicht_22012006_4108.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Burgruine_Leonstein_S-Ansicht_22012006_4108.jpg",
+    "width": 1920,
+    "original": [
+     2268,
+     1392
+    ]
    },
    "image_file": "Pörtschach Burgruine Leonstein S-Ansicht 22012006 4108.jpg"
   },
@@ -1226,7 +1231,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Poertschach_Schloss_Leonstain_01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Poertschach_Schloss_Leonstain_01.jpg",
+    "width": 1920,
+    "original": [
+     3008,
+     2000
+    ]
    },
    "image_file": "Poertschach Schloss Leonstain 01.jpg"
   },
@@ -1255,7 +1265,12 @@
     "author": "Geolina",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Werzerbad_P%C3%B6rtschach_01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Werzerbad_P%C3%B6rtschach_01.jpg",
+    "width": 1920,
+    "original": [
+     4112,
+     3088
+    ]
    },
    "image_file": "Werzerbad Pörtschach 01.jpg"
   },
@@ -1284,7 +1299,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Hohe_Gloriette_10012010_669.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Hohe_Gloriette_10012010_669.jpg",
+    "width": 1920,
+    "original": [
+     3184,
+     2120
+    ]
    },
    "image_file": "Pörtschach Hohe Gloriette 10012010 669.jpg"
   },
@@ -1313,7 +1333,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Poertschach_Wahliss_Bueste_02.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Poertschach_Wahliss_Bueste_02.jpg",
+    "width": 1920,
+    "original": [
+     2000,
+     3008
+    ]
    },
    "image_file": "Poertschach Wahliss Bueste 02.jpg"
   },
@@ -1342,7 +1367,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Halbinselpromenade_Herbecks_Ruhe_Denkmal_22042007_7103.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Halbinselpromenade_Herbecks_Ruhe_Denkmal_22042007_7103.jpg",
+    "width": 1920,
+    "original": [
+     2340,
+     3708
+    ]
    },
    "image_file": "Pörtschach Halbinselpromenade Herbecks Ruhe Denkmal 22042007 7103.jpg"
   }

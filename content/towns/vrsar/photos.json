@@ -10,7 +10,12 @@
    "file": "Aerial view to Vrsar.jpg",
    "caption": "Vrsar from the air.",
    "caption_de": "Vrsar aus der Luft.",
-   "caption_sl": "Vrsar iz zraka."
+   "caption_sl": "Vrsar iz zraka.",
+   "width": 2560,
+   "original": [
+    5464,
+    3640
+   ]
   }
  ]
 }

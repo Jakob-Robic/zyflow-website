@@ -2985,7 +2985,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Finkenstein_Ruine_Altfinkenstein_18052007_01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Finkenstein_Ruine_Altfinkenstein_18052007_01.jpg",
+    "width": 1920,
+    "original": [
+     3872,
+     2592
+    ]
    },
    "image_file": "Finkenstein Ruine Altfinkenstein 18052007 01.jpg"
   }

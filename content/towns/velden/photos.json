@@ -10,7 +10,12 @@
    "file": "Velden Bucht (Blick von Süden).jpg",
    "caption": "The bay of Velden, seen from the south.",
    "caption_de": "Die Bucht von Velden, von Süden gesehen.",
-   "caption_sl": "Zaliv na Vrbi, pogled z juga."
+   "caption_sl": "Zaliv na Vrbi, pogled z juga.",
+   "width": 2560,
+   "original": [
+    2816,
+    2112
+   ]
   }
  ]
 }

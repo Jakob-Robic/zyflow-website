@@ -44,13 +44,14 @@ ENGINE = os.path.abspath(os.path.join(HERE, ".."))
 sys.path.insert(0, ENGINE)
 sys.path.insert(0, os.path.join(HERE, "borders"))
 from db import query  # noqa: E402
-from export_route import FOOD_KIND, SIGHT_KIND, commons_photo, get, hours, site  # noqa: E402
+from export_route import FOOD_KIND, SIGHT_KIND, get, hours, site  # noqa: E402
 from export_town import (  # noqa: E402
     LEVEL_ORDER, PICKS, ROUTE_COLORS, SAME_KIND_MAX, STAY_KINDS, WATER_NEAR_ROUTE_M, WIKI_PAUSE,
     NEAR_TIE_M, ROUTE_MIN_KM, ROUTE_MIN_LENGTH_KM, clip_line, cuisine, patiently, pick, sql_list,
 )
 from geo import NearIndex, hav_km  # noqa: E402
 from lookup import Borders  # noqa: E402
+from photos import commons_image  # noqa: E402
 
 import pyarrow.parquet as pq  # noqa: E402
 from shapely.geometry import mapping, shape  # noqa: E402
@@ -402,11 +403,12 @@ def export(town, reg, munis, borders, today):
         if files and files[0]:
             file_name = f"sight-{p['id'][:8]}.jpg"
             old = previous.get(p["id"])
-            if old and old["image_file"] == files[0] and os.path.exists(os.path.join(image_dir, file_name)):
+            # Kept only when it was fetched at card size (photos.py); older 960 px files are fetched again.
+            if old and old["image_file"] == files[0] and old["image"].get("width") and os.path.exists(os.path.join(image_dir, file_name)):
                 item["image"], item["image_file"] = old["image"], files[0]
             else:
                 try:
-                    photo = patiently(commons_photo, files[0], image_dir, file_name, width=960)
+                    photo = patiently(commons_image, files[0], image_dir, file_name, "card")
                 except Exception as exc:  # noqa: BLE001
                     print(f"   ! {slug}: photo for {item['name']} failed: {exc}")
                     photo = None

@@ -3104,7 +3104,12 @@
     "author": "Twice25 & Rinina25",
     "licence": "CC BY 2.5",
     "licence_url": "https://creativecommons.org/licenses/by/2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:Trieste-Risiera_di_San_Sabba-DSCF1482.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Trieste-Risiera_di_San_Sabba-DSCF1482.JPG",
+    "width": 1600,
+    "original": [
+     1600,
+     1200
+    ]
    }
   },
   {
@@ -3131,7 +3136,12 @@
     "author": "Tiesse",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Teatro_Romano_di_Trieste_4.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Teatro_Romano_di_Trieste_4.jpg",
+    "width": 1920,
+    "original": [
+     3072,
+     2304
+    ]
    }
   },
   {
@@ -3158,7 +3168,12 @@
     "author": "Johannes Pock",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Faro_della_Vittoria.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Faro_della_Vittoria.jpg",
+    "width": 1920,
+    "original": [
+     3264,
+     4912
+    ]
    }
   },
   {
@@ -3185,7 +3200,12 @@
     "author": "Michał Bulsa",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Castello_di_Miramare_(Trieste)_(7).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Castello_di_Miramare_(Trieste)_(7).jpg",
+    "width": 1920,
+    "original": [
+     4608,
+     3456
+    ]
    }
   },
   {
@@ -3212,7 +3232,12 @@
     "author": "Daniele Iurissevich",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grotta_del_Mitreo.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Grotta_del_Mitreo.jpg",
+    "width": 1920,
+    "original": [
+     2739,
+     1826
+    ]
    }
   },
   {
@@ -3239,7 +3264,12 @@
     "author": "F.giusto",
     "licence": "CC0",
     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Museo_palecristiano_di_Monastero_(Aquileia).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_palecristiano_di_Monastero_(Aquileia).jpg",
+    "width": 1098,
+    "original": [
+     1098,
+     916
+    ]
    }
   }
  ],

@@ -10,7 +10,12 @@
    "file": "Finkenstein Faak am See Faaker See 18052007 8302.jpg",
    "caption": "Faak am See and the Faaker See.",
    "caption_de": "Faak am See und der Faaker See.",
-   "caption_sl": "Faak am See in Baško jezero."
+   "caption_sl": "Faak am See in Baško jezero.",
+   "width": 2560,
+   "original": [
+    3872,
+    2592
+   ]
   }
  ]
 }

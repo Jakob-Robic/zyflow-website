@@ -1,16 +1,21 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q397724, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
  "photos": [
   {
+   "author": "Wolfgang Sauber",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Buje_F%C3%BCnfeckiger_Turm_-_Blick_auf_die_Altstadt_1.jpg",
+   "width": 2560,
+   "original": [
+    4000,
+    3000
+   ],
    "src": "./assets/images/towns/buje/photo-1.jpg",
-   "author": "Sl-Ziga",
-   "licence": "Public domain",
-   "licence_url": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Buje1.jpg",
-   "file": "Buje1.jpg",
-   "caption": "Buje on its hill.",
-   "caption_de": "Buje auf seinem Hügel.",
-   "caption_sl": "Buje na griču."
+   "file": "Buje Fünfeckiger Turm - Blick auf die Altstadt 1.jpg",
+   "caption": "The old town of Buje from the pentagonal tower.",
+   "caption_de": "Die Altstadt von Buje vom fünfeckigen Turm aus.",
+   "caption_sl": "Staro mestno jedro Buj s peterokotnega stolpa."
   }
  ]
 }

@@ -3646,7 +3646,12 @@
     "author": "Limonadis",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Castello_da_piazza_vittoria.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Castello_da_piazza_vittoria.jpg",
+    "width": 1920,
+    "original": [
+     4000,
+     3000
+    ]
    }
   },
   {
@@ -3673,7 +3678,12 @@
     "author": "Limonadis",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Villa_Coronini.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Villa_Coronini.jpg",
+    "width": 1920,
+    "original": [
+     4000,
+     3000
+    ]
    }
   },
   {
@@ -3700,7 +3710,12 @@
     "author": "Fabio Piuzzi",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:L%27Antiquarium.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:L%27Antiquarium.jpg",
+    "width": 1501,
+    "original": [
+     1501,
+     1126
+    ]
    }
   },
   {
@@ -3727,7 +3742,12 @@
     "author": "Lessormore",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Museo_Civico,_Gemona.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_Civico,_Gemona.jpg",
+    "width": 1920,
+    "original": [
+     3436,
+     3000
+    ]
    }
   },
   {
@@ -3754,7 +3774,12 @@
     "author": "Diego Cruciat",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Ponte_Pinzano.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Ponte_Pinzano.JPG",
+    "width": 1920,
+    "original": [
+     3648,
+     2736
+    ]
    }
   },
   {
@@ -3781,7 +3806,12 @@
     "author": "Shabicht",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Maniago_Museum.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Maniago_Museum.jpg",
+    "width": 1920,
+    "original": [
+     3648,
+     2736
+    ]
    }
   }
  ],

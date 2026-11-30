@@ -3118,7 +3118,12 @@
     "author": "Limonadis",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Castello_da_piazza_vittoria.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Castello_da_piazza_vittoria.jpg",
+    "width": 1920,
+    "original": [
+     4000,
+     3000
+    ]
    },
    "image_file": "Castello da piazza vittoria.jpg"
   },
@@ -3147,7 +3152,12 @@
     "author": "Limonadis",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Villa_Coronini.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Villa_Coronini.jpg",
+    "width": 1920,
+    "original": [
+     4000,
+     3000
+    ]
    },
    "image_file": "Villa Coronini.jpg"
   },
@@ -3176,7 +3186,12 @@
     "author": "Limonadis",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Sacrario_militare_di_oslavia_2.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Sacrario_militare_di_oslavia_2.jpg",
+    "width": 1920,
+    "original": [
+     3000,
+     4000
+    ]
    },
    "image_file": "Sacrario militare di oslavia 2.jpg"
   },

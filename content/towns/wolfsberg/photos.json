@@ -10,7 +10,12 @@
    "file": "Wolfsberg2.JPG",
    "caption": "The centre of Wolfsberg.",
    "caption_de": "Das Zentrum von Wolfsberg.",
-   "caption_sl": "Središče Volšperka."
+   "caption_sl": "Središče Volšperka.",
+   "width": 2560,
+   "original": [
+    5184,
+    3456
+   ]
   }
  ]
 }

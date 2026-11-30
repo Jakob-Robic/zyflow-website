@@ -2501,7 +2501,12 @@
     "author": "Đuro Jiří",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grado_war_memorial.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Grado_war_memorial.jpg",
+    "width": 1920,
+    "original": [
+     3061,
+     4329
+    ]
    },
    "image_file": "Grado war memorial.jpg"
   },
@@ -2530,7 +2535,12 @@
     "author": "BAJO DONATELLA",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grado_-_Museo_lapidario_del_duomo_di_S._Eufemia_-_2025-09-26_11-33-22_001.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Grado_-_Museo_lapidario_del_duomo_di_S._Eufemia_-_2025-09-26_11-33-22_001.JPG",
+    "width": 1920,
+    "original": [
+     3643,
+     5465
+    ]
    },
    "image_file": "Grado - Museo lapidario del duomo di S. Eufemia - 2025-09-26 11-33-22 001.JPG"
   }

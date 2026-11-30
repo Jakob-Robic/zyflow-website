@@ -1622,7 +1622,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Seeboden_Treffling_Burg_Sommeregg_24082007_01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Seeboden_Treffling_Burg_Sommeregg_24082007_01.jpg",
+    "width": 1920,
+    "original": [
+     3756,
+     2508
+    ]
    },
    "image_file": "Seeboden Treffling Burg Sommeregg 24082007 01.jpg"
   },
@@ -1651,7 +1656,12 @@
     "author": "Löwe 48",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bonsaimuseum_Seeboden_-_K%C3%A4rnten_-_panoramio.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Bonsaimuseum_Seeboden_-_K%C3%A4rnten_-_panoramio.jpg",
+    "width": 1920,
+    "original": [
+     3264,
+     2448
+    ]
    },
    "image_file": "Bonsaimuseum Seeboden - Kärnten - panoramio.jpg"
   },

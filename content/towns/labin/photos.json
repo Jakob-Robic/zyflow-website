@@ -10,7 +10,12 @@
    "file": "Labin.JPG",
    "caption": "Houses of Labin.",
    "caption_de": "Häuser in Labin.",
-   "caption_sl": "Hiše v Labinu."
+   "caption_sl": "Hiše v Labinu.",
+   "width": 2560,
+   "original": [
+    2592,
+    1944
+   ]
   }
  ]
 }

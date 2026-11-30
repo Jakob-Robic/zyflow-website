@@ -4473,7 +4473,12 @@
     "author": "C.Stadler/Bwag",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Villach_-_Burg_Landskron_(a).JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Villach_-_Burg_Landskron_(a).JPG",
+    "width": 1920,
+    "original": [
+     5025,
+     2930
+    ]
    },
    "image_file": "Villach - Burg Landskron (a).JPG"
   },
@@ -4502,7 +4507,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Villach_Unterfederaun_Burgruine_Federaun_20102008_21.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Villach_Unterfederaun_Burgruine_Federaun_20102008_21.jpg",
+    "width": 1920,
+    "original": [
+     2848,
+     4288
+    ]
    },
    "image_file": "Villach Unterfederaun Burgruine Federaun 20102008 21.jpg"
   },
@@ -4531,7 +4541,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Villach_Innenstadt_Widmanngasse_38_Stadtmuseum_04122009_8155.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Villach_Innenstadt_Widmanngasse_38_Stadtmuseum_04122009_8155.jpg",
+    "width": 1920,
+    "original": [
+     4256,
+     2832
+    ]
    },
    "image_file": "Villach Innenstadt Widmanngasse 38 Stadtmuseum 04122009 8155.jpg"
   },
@@ -4560,7 +4575,12 @@
     "author": "Mefusbren69",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Villach,_St_Martin_-_Dinzschloss.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Villach,_St_Martin_-_Dinzschloss.JPG",
+    "width": 1920,
+    "original": [
+     4272,
+     2848
+    ]
    },
    "image_file": "Villach, St Martin - Dinzschloss.JPG"
   },
@@ -4589,7 +4609,12 @@
     "author": "Naturpuur",
     "licence": "Copyrighted free use",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Tscheltschnigkogel,_696_m,_Naturpark_Dobratsch,_Villach,_K%C3%A4rnten.jpeg"
+    "source": "https://commons.wikimedia.org/wiki/File:Tscheltschnigkogel,_696_m,_Naturpark_Dobratsch,_Villach,_K%C3%A4rnten.jpeg",
+    "width": 1500,
+    "original": [
+     1500,
+     995
+    ]
    },
    "image_file": "Tscheltschnigkogel, 696 m, Naturpark Dobratsch, Villach, Kärnten.jpeg"
   },
@@ -4618,7 +4643,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Villach_Voelkendorf_Werthenau_19.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Villach_Voelkendorf_Werthenau_19.jpg",
+    "width": 1920,
+    "original": [
+     2304,
+     2892
+    ]
    },
    "image_file": "Villach Voelkendorf Werthenau 19.jpg"
   }

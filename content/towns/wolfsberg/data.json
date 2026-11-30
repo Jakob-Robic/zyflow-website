@@ -3713,7 +3713,12 @@
     "author": "Naturpuur",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Burgruine_Hartneidstein,_Eitweg,_Stadtgemeinde_Sankt_Andr%C3%A4_im_Lavanttal,_K%C3%A4rnten.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Burgruine_Hartneidstein,_Eitweg,_Stadtgemeinde_Sankt_Andr%C3%A4_im_Lavanttal,_K%C3%A4rnten.jpg",
+    "width": 1500,
+    "original": [
+     1500,
+     1062
+    ]
    },
    "image_file": "Burgruine Hartneidstein, Eitweg, Stadtgemeinde Sankt Andrä im Lavanttal, Kärnten.jpg"
   },
@@ -3742,7 +3747,12 @@
     "author": "Mefusbren69",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Himmelau1.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Himmelau1.JPG",
+    "width": 1920,
+    "original": [
+     4272,
+     2848
+    ]
    },
    "image_file": "Schloss Himmelau1.JPG"
   },
@@ -3771,7 +3781,12 @@
     "author": "Neithan90",
     "licence": "CC0",
     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Wolfsberg_-_Mausoleum_Henckel-_Donnersmarck.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Wolfsberg_-_Mausoleum_Henckel-_Donnersmarck.JPG",
+    "width": 1920,
+    "original": [
+     5184,
+     3456
+    ]
    },
    "image_file": "Wolfsberg - Mausoleum Henckel- Donnersmarck.JPG"
   },
@@ -3800,7 +3815,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Wolfsberg_Reinfelsdorf_20_Schloss_Weissenau_29082014_777.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Wolfsberg_Reinfelsdorf_20_Schloss_Weissenau_29082014_777.jpg",
+    "width": 1920,
+    "original": [
+     4624,
+     3077
+    ]
    },
    "image_file": "Wolfsberg Reinfelsdorf 20 Schloss Weissenau 29082014 777.jpg"
   },
@@ -3829,7 +3849,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Wolfsberg_Reideben_1_Schloss_Ost-Ansicht_03092014_330.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Wolfsberg_Reideben_1_Schloss_Ost-Ansicht_03092014_330.jpg",
+    "width": 1920,
+    "original": [
+     4256,
+     2832
+    ]
    },
    "image_file": "Wolfsberg Reideben 1 Schloss Ost-Ansicht 03092014 330.jpg"
   },
@@ -3858,7 +3883,12 @@
     "author": "Naturpuur",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Museum_im_Lavanthaus,_Wolfsberg_(K%C3%A4rnten)_01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Museum_im_Lavanthaus,_Wolfsberg_(K%C3%A4rnten)_01.jpg",
+    "width": 1920,
+    "original": [
+     5000,
+     2699
+    ]
    },
    "image_file": "Museum im Lavanthaus, Wolfsberg (Kärnten) 01.jpg"
   }

@@ -1635,7 +1635,12 @@
     "author": "Tiesse at Italian Wikipedia",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Monfalcone_041.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Monfalcone_041.jpg",
+    "width": 1920,
+    "original": [
+     3072,
+     2304
+    ]
    },
    "image_file": "Monfalcone 041.jpg"
   },
@@ -1664,7 +1669,12 @@
     "author": "Ale.mania311",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Monfalcone_-_Panzano_-_Ex_Albergo_Operai_(Museo_della_Cantieristica).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Monfalcone_-_Panzano_-_Ex_Albergo_Operai_(Museo_della_Cantieristica).jpg",
+    "width": 1920,
+    "original": [
+     3264,
+     2448
+    ]
    },
    "image_file": "Monfalcone - Panzano - Ex Albergo Operai (Museo della Cantieristica).jpg"
   },

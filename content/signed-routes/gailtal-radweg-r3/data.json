@@ -1836,7 +1836,12 @@
     "author": "Mefusbren69",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Schloss_M%C3%B6derndorf.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_M%C3%B6derndorf.JPG",
+    "width": 1920,
+    "original": [
+     4272,
+     2848
+    ]
    }
   },
   {
@@ -1857,14 +1862,7 @@
    "m": 647,
    "about": "building in Sankt Stefan im Gailtal, Austria",
    "wiki": null,
-   "wikidata": "Q15843320",
-   "image": {
-    "src": "./assets/images/signed-routes/gailtal-radweg-r3/sight-4a2ce39d.jpg",
-    "author": "Johann Weikhard von Valvasor",
-    "licence": "Public domain",
-    "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Aichelburg_Valvasor_1688.jpg"
-   }
+   "wikidata": "Q15843320"
   },
   {
    "id": "5cae6946-9b7b-4854-b2ac-691a3156b865",
@@ -1890,7 +1888,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:N%C3%B6tsch_Haus_Wiegele_39_Museum_N%C3%B6tscher_Kreis_08052015_3407.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:N%C3%B6tsch_Haus_Wiegele_39_Museum_N%C3%B6tscher_Kreis_08052015_3407.jpg",
+    "width": 1920,
+    "original": [
+     7360,
+     4912
+    ]
    }
   },
   {
@@ -1917,7 +1920,12 @@
     "author": "Joadl",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Noetsch_Wasserleonburg_2008_02.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Noetsch_Wasserleonburg_2008_02.JPG",
+    "width": 1600,
+    "original": [
+     1600,
+     1200
+    ]
    }
   },
   {
@@ -1944,7 +1952,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Arnoldstein_Ruine_des_Benediktinerklosters_West-Ansicht_20072012_155.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Arnoldstein_Ruine_des_Benediktinerklosters_West-Ansicht_20072012_155.jpg",
+    "width": 1920,
+    "original": [
+     4256,
+     2832
+    ]
    }
   },
   {
@@ -1971,7 +1984,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Villach_Unterfederaun_Burgruine_Federaun_20102008_21.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Villach_Unterfederaun_Burgruine_Federaun_20102008_21.jpg",
+    "width": 1920,
+    "original": [
+     2848,
+     4288
+    ]
    }
   }
  ],

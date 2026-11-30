@@ -1970,7 +1970,12 @@
     "author": "Sebi1",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Udine_Chiesa_di_San_Francesco.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Udine_Chiesa_di_San_Francesco.jpg",
+    "width": 1920,
+    "original": [
+     2848,
+     2134
+    ]
    },
    "image_file": "Udine Chiesa di San Francesco.jpg"
   },
@@ -1993,15 +1998,7 @@
     "m": 227
    },
    "wiki": null,
-   "wikidata": "Q3868359",
-   "image": {
-    "src": "./assets/images/towns/udine/sight-cc805b8d.jpg",
-    "author": "Sebi1",
-    "licence": "CC BY-SA 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Udine-Palazzo_Giacomelli_2.jpg"
-   },
-   "image_file": "Udine-Palazzo Giacomelli 2.jpg"
+   "wikidata": "Q3868359"
   },
   {
    "id": "02ad2e22-26d4-4805-b8e1-3ff1f088a90a",
@@ -2028,7 +2025,12 @@
     "author": "YukioSanjo",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Duomo_Udine_-_Arca_Beato_Bertrando.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Duomo_Udine_-_Arca_Beato_Bertrando.jpg",
+    "width": 1920,
+    "original": [
+     2797,
+     3959
+    ]
    },
    "image_file": "Duomo Udine - Arca Beato Bertrando.jpg"
   },
@@ -2057,7 +2059,12 @@
     "author": "Udine2812",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Casa_Cavazzini_(2).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Cavazzini_(2).jpg",
+    "width": 1920,
+    "original": [
+     3120,
+     4160
+    ]
    },
    "image_file": "Casa Cavazzini (2).jpg"
   },
@@ -2086,7 +2093,12 @@
     "author": "Sebi1",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:UdineCastelloparteanteriore.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:UdineCastelloparteanteriore.jpg",
+    "width": 1920,
+    "original": [
+     2848,
+     2134
+    ]
    },
    "image_file": "UdineCastelloparteanteriore.jpg"
   },
@@ -2109,15 +2121,7 @@
     "m": 196
    },
    "wiki": null,
-   "wikidata": "Q3868340",
-   "image": {
-    "src": "./assets/images/towns/udine/sight-9085f222.jpg",
-    "author": "Sebi1",
-    "licence": "CC BY-SA 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Udine-PalazzoArcivescovilePatriarcale-MuseoDiocesano.jpg"
-   },
-   "image_file": "Udine-PalazzoArcivescovilePatriarcale-MuseoDiocesano.jpg"
+   "wikidata": "Q3868340"
   }
  ],
  "repair": [

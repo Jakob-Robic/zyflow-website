@@ -1,0 +1,21 @@
+{
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "photos": [
+  {
+   "author": "Michal Klajban",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Houses_of_Umag_with_peaking_tower_of_the_Church_of_the_Assumption,_Croatia.jpg",
+   "width": 2560,
+   "original": [
+    5472,
+    3648
+   ],
+   "src": "./assets/images/towns/umag/photo-1.jpg",
+   "file": "Houses of Umag with peaking tower of the Church of the Assumption, Croatia.jpg",
+   "caption": "Houses of Umag and the tower of the Church of the Assumption.",
+   "caption_de": "Häuser in Umag mit dem Turm der Mariä-Himmelfahrt-Kirche.",
+   "caption_sl": "Hiše v Umagu in zvonik cerkve Marijinega vnebovzetja."
+  }
+ ]
+}

@@ -2373,7 +2373,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Velden_Schloss_05.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Velden_Schloss_05.jpg",
+    "width": 1920,
+    "original": [
+     3008,
+     2000
+    ]
    },
    "image_file": "Velden Schloss 05.jpg"
   },
@@ -2402,7 +2407,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Velden_am_W%C3%B6rther_See_K%C3%B6stenberg_Hohenwartweg_Burgruine_Hohenwart_06012007_51.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Velden_am_W%C3%B6rther_See_K%C3%B6stenberg_Hohenwartweg_Burgruine_Hohenwart_06012007_51.jpg",
+    "width": 1920,
+    "original": [
+     2592,
+     3872
+    ]
    },
    "image_file": "Velden am Wörther See Köstenberg Hohenwartweg Burgruine Hohenwart 06012007 51.jpg"
   }

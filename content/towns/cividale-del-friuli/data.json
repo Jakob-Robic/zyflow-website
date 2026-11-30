@@ -2576,7 +2576,12 @@
     "author": "Welleschik",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cividale_tempietto4.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Cividale_tempietto4.JPG",
+    "width": 1920,
+    "original": [
+     3168,
+     2376
+    ]
    },
    "image_file": "Cividale tempietto4.JPG"
   },
@@ -2605,7 +2610,12 @@
     "author": "sailko",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cividale,_man,_esterno,_palazzo_palladio.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Cividale,_man,_esterno,_palazzo_palladio.JPG",
+    "width": 1920,
+    "original": [
+     2592,
+     1944
+    ]
    },
    "image_file": "Cividale, man, esterno, palazzo palladio.JPG"
   },
@@ -2634,7 +2644,12 @@
     "author": "Christian Diocesan Museum and Treasure of the Cathedral of C",
     "licence": "CC0",
     "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Museo_cristiano_e_tesoro_del_duomo_di_Cividale_del_Friuli_-_Sala_1_-_Sala_Longobarda_foto_2.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Museo_cristiano_e_tesoro_del_duomo_di_Cividale_del_Friuli_-_Sala_1_-_Sala_Longobarda_foto_2.jpg",
+    "width": 1920,
+    "original": [
+     4032,
+     2268
+    ]
    },
    "image_file": "Museo cristiano e tesoro del duomo di Cividale del Friuli - Sala 1 - Sala Longobarda foto 2.jpg"
   },
@@ -2663,7 +2678,12 @@
     "author": "sailko",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cividale,_museo_cristiano,_battistero_di_callisto_01.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Cividale,_museo_cristiano,_battistero_di_callisto_01.JPG",
+    "width": 1656,
+    "original": [
+     1656,
+     2280
+    ]
    },
    "image_file": "Cividale, museo cristiano, battistero di callisto 01.JPG"
   },
@@ -2692,7 +2712,12 @@
     "author": "Moliva",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cividale_vecchia_stazione_FV_lato_campagna_20120414.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Cividale_vecchia_stazione_FV_lato_campagna_20120414.JPG",
+    "width": 1920,
+    "original": [
+     3072,
+     2304
+    ]
    },
    "image_file": "Cividale vecchia stazione FV lato campagna 20120414.JPG"
   },
@@ -2721,7 +2746,12 @@
     "author": "Aconcagua (talk)",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cividale_0904_San_Francesco.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Cividale_0904_San_Francesco.jpg",
+    "width": 1920,
+    "original": [
+     3600,
+     2400
+    ]
    },
    "image_file": "Cividale 0904 San Francesco.jpg"
   }

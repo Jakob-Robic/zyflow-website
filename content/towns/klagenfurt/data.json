@@ -4223,7 +4223,12 @@
     "author": "JJ55",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Klagenfurt_-_Museum_Moderner_Kunst_Kaernten.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Klagenfurt_-_Museum_Moderner_Kunst_Kaernten.JPG",
+    "width": 1920,
+    "original": [
+     3456,
+     2304
+    ]
    },
    "image_file": "Klagenfurt - Museum Moderner Kunst Kaernten.JPG"
   },
@@ -4252,7 +4257,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Klagenfurt_Innere_Stadt_Alter_Platz_Basis_der_Dreifaltigkeitss%C3%A4ule_14072009_19.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Klagenfurt_Innere_Stadt_Alter_Platz_Basis_der_Dreifaltigkeitss%C3%A4ule_14072009_19.jpg",
+    "width": 1920,
+    "original": [
+     2800,
+     4144
+    ]
    },
    "image_file": "Klagenfurt Innere Stadt Alter Platz Basis der Dreifaltigkeitssäule 14072009 19.jpg"
   },
@@ -4281,7 +4291,12 @@
     "author": "Iko1992",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Eboardmuseum_1.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Eboardmuseum_1.JPG",
+    "width": 1920,
+    "original": [
+     2848,
+     2136
+    ]
    },
    "image_file": "Eboardmuseum 1.JPG"
   },
@@ -4310,7 +4325,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0",
     "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Klagenfurt_Woelfnitz_Seltenheim_Schloss_10112009_97.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Klagenfurt_Woelfnitz_Seltenheim_Schloss_10112009_97.jpg",
+    "width": 1920,
+    "original": [
+     4288,
+     2848
+    ]
    },
    "image_file": "Klagenfurt Woelfnitz Seltenheim Schloss 10112009 97.jpg"
   },
@@ -4339,7 +4359,12 @@
     "author": "Original uploader was Annabichl at de.wikipedia (Original te",
     "licence": "CC BY-SA 3.0",
     "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Schloss_annabichl.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_annabichl.jpg",
+    "width": 1024,
+    "original": [
+     1024,
+     576
+    ]
    },
    "image_file": "Schloss annabichl.jpg"
   },
@@ -4368,7 +4393,12 @@
     "author": "JJ55",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Klagenfurt_-_Neuer_Platz_-_Maria_Theresia2.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Klagenfurt_-_Neuer_Platz_-_Maria_Theresia2.JPG",
+    "width": 1920,
+    "original": [
+     2848,
+     4272
+    ]
    },
    "image_file": "Klagenfurt - Neuer Platz - Maria Theresia2.JPG"
   }

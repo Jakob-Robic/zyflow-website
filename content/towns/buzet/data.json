@@ -2587,7 +2587,12 @@
     "author": "Dinko Gubic",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pietrapelosa.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Pietrapelosa.jpg",
+    "width": 1920,
+    "original": [
+     2000,
+     1334
+    ]
    },
    "image_file": "Pietrapelosa.jpg"
   }

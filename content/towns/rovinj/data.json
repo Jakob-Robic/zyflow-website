@@ -3501,7 +3501,12 @@
     "author": "Ivana",
     "licence": "CC BY-SA 3.0",
     "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Balbi_Arch.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Balbi_Arch.JPG",
+    "width": 1704,
+    "original": [
+     1704,
+     2272
+    ]
    },
    "image_file": "Balbi Arch.JPG"
   },
@@ -3530,7 +3535,12 @@
     "author": "Georg Karl Ell",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Croatia_Rovinj_Trg_Giacoma_Matteottija_14_Stadtpalast.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Croatia_Rovinj_Trg_Giacoma_Matteottija_14_Stadtpalast.jpg",
+    "width": 1920,
+    "original": [
+     3537,
+     4952
+    ]
    },
    "image_file": "Croatia Rovinj Trg Giacoma Matteottija 14 Stadtpalast.jpg"
   },
@@ -3559,7 +3569,12 @@
     "author": "Roberta F.",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Batana_Rovinj_kolovoz_2008_2.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Batana_Rovinj_kolovoz_2008_2.jpg",
+    "width": 1280,
+    "original": [
+     1280,
+     960
+    ]
    },
    "image_file": "Batana Rovinj kolovoz 2008 2.jpg"
   }

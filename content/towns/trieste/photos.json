@@ -10,7 +10,12 @@
    "file": "Trieste (28766391880).jpg",
    "caption": "A view over Trieste to the sea.",
    "caption_de": "Blick über Triest aufs Meer.",
-   "caption_sl": "Pogled čez Trst proti morju."
+   "caption_sl": "Pogled čez Trst proti morju.",
+   "width": 2560,
+   "original": [
+    5834,
+    3895
+   ]
   }
  ]
 }

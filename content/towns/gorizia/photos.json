@@ -10,7 +10,12 @@
    "file": "Panorama Gorizia (tramonto).jpg",
    "caption": "Gorizia and its castle at sunset.",
    "caption_de": "Görz mit seiner Burg im Abendlicht.",
-   "caption_sl": "Gorica z gradom ob sončnem zahodu."
+   "caption_sl": "Gorica z gradom ob sončnem zahodu.",
+   "width": 2560,
+   "original": [
+    3868,
+    2590
+   ]
   }
  ]
 }

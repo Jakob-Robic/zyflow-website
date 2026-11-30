@@ -4469,7 +4469,12 @@
     "author": "JJ55",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Kaerntner_Tor.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Kaerntner_Tor.JPG",
+    "width": 1920,
+    "original": [
+     4272,
+     2848
+    ]
    }
   },
   {
@@ -4496,7 +4501,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Spittal_Rothenthurn_Schloss_17052007_07.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Spittal_Rothenthurn_Schloss_17052007_07.jpg",
+    "width": 1920,
+    "original": [
+     3872,
+     2592
+    ]
    }
   },
   {
@@ -4523,7 +4533,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Villach_Innenstadt_Widmanngasse_38_Stadtmuseum_04122009_8155.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Villach_Innenstadt_Widmanngasse_38_Stadtmuseum_04122009_8155.jpg",
+    "width": 1920,
+    "original": [
+     4256,
+     2832
+    ]
    }
   },
   {
@@ -4550,7 +4565,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Rosegg_Schloss_S-Seite_25092013_3196.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Rosegg_Schloss_S-Seite_25092013_3196.jpg",
+    "width": 1920,
+    "original": [
+     4928,
+     3264
+    ]
    }
   },
   {
@@ -4577,7 +4597,12 @@
     "author": "Mefusbren69",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Neudenstein3.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Neudenstein3.JPG",
+    "width": 1920,
+    "original": [
+     4272,
+     2848
+    ]
    }
   },
   {
@@ -4604,7 +4629,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0",
     "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Ruden_Weissenegg_01.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Ruden_Weissenegg_01.jpg",
+    "width": 1920,
+    "original": [
+     3872,
+     2592
+    ]
    }
   }
  ],

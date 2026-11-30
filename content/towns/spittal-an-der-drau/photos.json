@@ -1,16 +1,21 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q487500, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
  "photos": [
   {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spittal_an_der_Drau_Lieser-Fluss_31082023_4378.jpg",
+   "width": 2560,
+   "original": [
+    7360,
+    4912
+   ],
    "src": "./assets/images/towns/spittal-an-der-drau/photo-1.jpg",
-   "author": "Hedwig Storch",
-   "licence": "CC BY-SA 3.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:1024_Goldeck-3105.jpg",
-   "file": "1024 Goldeck-3105.jpg",
-   "caption": "The Drava valley at Spittal, seen from the Goldeck.",
-   "caption_de": "Das Drautal bei Spittal, vom Goldeck aus.",
-   "caption_sl": "Dravska dolina pri Špitalu, pogled z Goldecka."
+   "file": "Spittal an der Drau Lieser-Fluss 31082023 4378.jpg",
+   "caption": "The Lieser river in Spittal an der Drau.",
+   "caption_de": "Die Lieser in Spittal an der Drau.",
+   "caption_sl": "Reka Lieser v Špitalu ob Dravi."
   }
  ]
 }

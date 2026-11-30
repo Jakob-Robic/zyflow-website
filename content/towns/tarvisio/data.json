@@ -2494,7 +2494,12 @@
     "author": "Johann Weikhard von Valvasor",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Valvasor_-_Grad_Bela_pe%C4%8D.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Valvasor_-_Grad_Bela_pe%C4%8D.jpg",
+    "width": 1499,
+    "original": [
+     1499,
+     847
+    ]
    },
    "image_file": "Valvasor - Grad Bela peč.jpg"
   },

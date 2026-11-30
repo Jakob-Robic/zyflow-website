@@ -4487,7 +4487,12 @@
     "author": "Muck",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Burgruine_Kh%C3%BCnburg-02.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Burgruine_Kh%C3%BCnburg-02.jpg",
+    "width": 1920,
+    "original": [
+     3240,
+     4320
+    ]
    },
    "image_file": "Burgruine Khünburg-02.jpg"
   },
@@ -4516,7 +4521,12 @@
     "author": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Golz,_Gailtal_Alps.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Golz,_Gailtal_Alps.jpg",
+    "width": 814,
+    "original": [
+     814,
+     605
+    ]
    },
    "image_file": "Golz, Gailtal Alps.jpg"
   },
@@ -4545,7 +4555,12 @@
     "author": "Mefusbren69",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Schloss_M%C3%B6derndorf.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_M%C3%B6derndorf.JPG",
+    "width": 1920,
+    "original": [
+     4272,
+     2848
+    ]
    },
    "image_file": "Schloss Möderndorf.JPG"
   },
@@ -4574,7 +4589,12 @@
     "author": "Naturpuur",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Burgruine_Malenthein.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Burgruine_Malenthein.jpg",
+    "width": 1144,
+    "original": [
+     1144,
+     960
+    ]
    },
    "image_file": "Burgruine Malenthein.jpg"
   }

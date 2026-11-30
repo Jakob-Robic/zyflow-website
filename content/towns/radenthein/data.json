@@ -4426,7 +4426,12 @@
     "author": "Radenthein_Granatium_22052008_01.jpg: Johann Jaritz derivati",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Radenthein_Granatium_22052008_01-2.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Radenthein_Granatium_22052008_01-2.jpg",
+    "width": 1920,
+    "original": [
+     2731,
+     1816
+    ]
    },
    "image_file": "Radenthein Granatium 22052008 01-2.jpg"
   }

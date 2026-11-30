@@ -3655,7 +3655,12 @@
     "author": "Jeroen Komen from Utrecht, Netherlands",
     "licence": "CC BY-SA 2.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:The_new_old_amphitheater_in_Pula_Istria_(19629095974).jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:The_new_old_amphitheater_in_Pula_Istria_(19629095974).jpg",
+    "width": 1920,
+    "original": [
+     4443,
+     2962
+    ]
    },
    "image_file": "The new old amphitheater in Pula Istria (19629095974).jpg"
   },
@@ -3684,7 +3689,12 @@
     "author": "Unknown authorUnknown author",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Pola_Porta_Gemine_1900.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Pola_Porta_Gemine_1900.jpg",
+    "width": 1920,
+    "original": [
+     3477,
+     2607
+    ]
    },
    "image_file": "Pola Porta Gemine 1900.jpg"
   },
@@ -3713,7 +3723,12 @@
     "author": "Miroslav.vajdic",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:P-5287_Zgrada_Arheolo%C5%A1kog_muzeja_Istre.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:P-5287_Zgrada_Arheolo%C5%A1kog_muzeja_Istre.jpg",
+    "width": 1920,
+    "original": [
+     6000,
+     3375
+    ]
    },
    "image_file": "P-5287 Zgrada Arheološkog muzeja Istre.jpg"
   },
@@ -3742,7 +3757,12 @@
     "author": "Wikimedia Commons",
     "licence": "Public domain",
     "licence_url": null,
-    "source": "https://commons.wikimedia.org/wiki/File:Pula-kastel.JPG"
+    "source": "https://commons.wikimedia.org/wiki/File:Pula-kastel.JPG",
+    "width": 1066,
+    "original": [
+     1066,
+     800
+    ]
    },
    "image_file": "Pula-kastel.JPG"
   }

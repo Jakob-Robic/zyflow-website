@@ -2109,7 +2109,12 @@
     "author": "Johann Jaritz",
     "licence": "CC BY-SA 3.0 at",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Spittal_Rothenthurn_Schloss_17052007_07.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Spittal_Rothenthurn_Schloss_17052007_07.jpg",
+    "width": 1920,
+    "original": [
+     3872,
+     2592
+    ]
    },
    "image_file": "Spittal Rothenthurn Schloss 17052007 07.jpg"
   },
@@ -2138,7 +2143,12 @@
     "author": "Wikimedia Commons",
     "licence": "CC BY-SA 3.0",
     "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Spittal_schloss_porcia.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Spittal_schloss_porcia.jpg",
+    "width": 1920,
+    "original": [
+     2048,
+     943
+    ]
    },
    "image_file": "Spittal schloss porcia.jpg"
   },
@@ -2167,7 +2177,12 @@
     "author": "JOADL",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Molzbichl_Kirche_02_2006.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Molzbichl_Kirche_02_2006.jpg",
+    "width": 1920,
+    "original": [
+     2448,
+     3264
+    ]
    },
    "image_file": "Molzbichl Kirche 02 2006.jpg"
   },
@@ -2196,7 +2211,12 @@
     "author": "MPhernambucq",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Parkschl%C3%B6ssl,_Spittal_an_der_Drau.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Parkschl%C3%B6ssl,_Spittal_an_der_Drau.jpg",
+    "width": 1920,
+    "original": [
+     4032,
+     3024
+    ]
    },
    "image_file": "Parkschlössl, Spittal an der Drau.jpg"
   },
@@ -2225,7 +2245,12 @@
     "author": "JJ55",
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Filialkirche_Unsere_Liebe_Frau_vor_Spittal,_Spittal_an_der_Drau.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Filialkirche_Unsere_Liebe_Frau_vor_Spittal,_Spittal_an_der_Drau.jpg",
+    "width": 1920,
+    "original": [
+     2352,
+     2194
+    ]
    },
    "image_file": "Filialkirche Unsere Liebe Frau vor Spittal, Spittal an der Drau.jpg"
   }

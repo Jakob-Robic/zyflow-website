@@ -1,16 +1,4 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q53151, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
- "photos": [
-  {
-   "src": "./assets/images/towns/aviano/photo-1.jpg",
-   "author": "ozarkcode",
-   "licence": "CC BY-SA 3.0",
-   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:View_from_the_sanctuary_towards_Aviano_-_panoramio.jpg",
-   "file": "View from the sanctuary towards Aviano - panoramio.jpg",
-   "caption": "A view towards Aviano from the sanctuary.",
-   "caption_de": "Blick vom Heiligtum Richtung Aviano.",
-   "caption_sl": "Pogled s svetišča proti Avianu."
-  }
- ]
+ "_note": "2026-11-30: no hero: the Wikidata image is 1,280 px wide and Commons searches found only US air base photos; a person can pick one later.",
+ "photos": []
 }

@@ -10,7 +10,12 @@
    "file": "Buzet-Stari grad.jpg",
    "caption": "The old town of Buzet.",
    "caption_de": "Die Altstadt von Buzet.",
-   "caption_sl": "Staro mestno jedro Buzeta."
+   "caption_sl": "Staro mestno jedro Buzeta.",
+   "width": 2560,
+   "original": [
+    2816,
+    2112
+   ]
   }
  ]
 }

@@ -2794,7 +2794,12 @@
     "author": "Jarba",
     "licence": "CC BY 3.0",
     "licence_url": "https://creativecommons.org/licenses/by/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Islet_Porer_from_the_cape_Kamenjak.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Islet_Porer_from_the_cape_Kamenjak.jpg",
+    "width": 1920,
+    "original": [
+     2848,
+     2134
+    ]
    },
    "image_file": "Islet Porer from the cape Kamenjak.jpg"
   }
