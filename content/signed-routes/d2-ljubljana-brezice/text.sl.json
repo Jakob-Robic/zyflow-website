@@ -1,29 +1,29 @@
 {
   "status": "published",
   "card": "Ob Savi od Brežic proti Ljubljani, z enim velikim vzponom čez Veliko Gobo.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Kilometres run from Nova vas pri Mokricah near Brežice (km 0) to Kamnica in Dol pri Ljubljani, as in data.json. Websites that did not confirm the place, so the line comes from data only: 2d53c38f (site shows only the name), 5cc44477 (Facebook page shows only the name). 65f39cd3: site names no town; Krško is from data.",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Kilometres run from Nova vas pri Mokricah near Brežice (km 0) to Kamnica in Dol pri Ljubljani, as in data.json. Websites that did not confirm the place, so the line comes from data only: 2d53c38f (site shows only the name), 5cc44477 (Facebook page shows only the name). 65f39cd3: site names no town; Krško is from data. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "title": "D2: od Brežic do Ljubljane",
-  "lede": "114 km ob Savi od Brežic proti Ljubljani, z enim velikim vzponom čez Veliko Gobo.",
-  "intro": "D2, Savska kolesarska pot, je državna kolesarska pot ob Savi. Ta stran opisuje spodnjo polovico, od Nove vasi pri Mokricah pri Brežicah do Kamnice v občini Dol pri Ljubljani: 114 km skozi Krško, Sevnico, Radeče in Litijo. Začneš nizko, na 151 m. Najvišja točka je Velika Goba na 787 m, okoli 78. kilometra, skupaj pa se povzpneš za približno 870 m. Zgornja polovica, 96 km od Rateč do Ljubljane, ima svojo stran.",
+  "lede": "114 km ob Savi navzgor od Brežic proti Ljubljani, vmes pa en velik vzpon čez Veliko Gobo.",
+  "intro": "D2, Savska kolesarska pot, sledi Savi čez Slovenijo, ta stran pa opisuje njeno spodnjo polovico. Začneš nizko, na 151 m v Novi vasi pri Mokricah blizu Brežic, in greš proti toku skozi Krško, Sevnico in Radeče. Za Zagorjem ob Savi pride vzpon: okoli 78. kilometra, v občini Litija, pot doseže 787 m na Veliki Gobi. Nato se spustiš skozi Šmartno pri Litiji in končaš v Kamnici v občini Dol pri Ljubljani, po 114 km in približno 870 m vzpona. Zgornja polovica, 96 km od Rateč do Ljubljane, ima svojo stran.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Prvih 17 km ima občina Brežice, nato pride Krško okoli 17. kilometra in Sevnica okoli 33. kilometra. Radeče so okoli 56. kilometra, Zagorje ob Savi okoli 66. kilometra. Litija ima od 69. kilometra najdaljši del poti, 31 km, z najvišjo točko na Veliki Gobi. Šmartno pri Litiji pride okoli 87. kilometra, zadnjih nekaj kilometrov pa ima Dol pri Ljubljani."
+    "body": "Brežice imajo prvih 17 km. Okoli 17. kilometra sledi Krško, okoli 33. kilometra pa Sevnica s 23 km. Radeče pridejo okoli 56. kilometra, Zagorje ob Savi okoli 66. Litija ima od 69. kilometra najdaljši del poti, 31 km, in z njim vzpon čez Veliko Gobo. Šmartno pri Litiji pride okoli 87. kilometra, zadnjih nekaj kilometrov pa je v občini Dol pri Ljubljani."
   },
   "stays": {
     "title": "Kje prespati ob D2",
-    "body": "Ob poti je le 6 nastanitev, zato prenočišče izberi, preden se odpraviš. MC hostel Brežice je na 12. kilometru."
+    "body": "Prenočišč je na tej poti malo, ob njej le 6, zato noč načrtuj, preden se odpraviš. MC hostel Brežice je na 12. kilometru, čisto na začetku vožnje."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ob poti je 8 krajev, kjer lahko ješ. Gostilna pension Les v Brežicah je 19 metrov od poti na 10. kilometru. Raceland pri Krškem na 18. kilometru je odprt vsak dan od 9.00 do 21.00. Naslednja, ki jo navajamo, je Kavarna Art & Caffe v Litiji na 96. kilometru, zato za hribe vzemi hrano s seboj."
+    "body": "Jej zgodaj. Gostilna pension Les v Brežicah je 19 metrov od poti na 10. kilometru, Raceland pri Krškem na 18. kilometru pa je odprt vsak dan od 9.00 do 21.00. Naslednji kraj, ki ga navajamo, je šele Kavarna Art & Caffe v Litiji na 96. kilometru, za vzponom, zato vzemi hrano za hribe. Ob poti je skupaj 8 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Mimo te pelje 19 javnih točk s pitno vodo, večina v prvi polovici: 7 v Sevnici, po 3 v Brežicah in Radečah ter 2 v Krškem. Litija jih ima še 4. Bidon napolni v Radečah, preden se začne vzpon. Kolesarska trgovina Prah bike je na 12. kilometru v Brežicah, javno servisno stojalo je v Sevnici na 43. kilometru, še dve pa v Litiji na 95. kilometru. Voziš e-kolo? Polnilnici sta dve, v Brežicah na 13. kilometru in v Sevnici na 42. kilometru. Baterijo napolni v Sevnici: za njo ni nobene več."
+    "body": "Večina vode je v prvi polovici: 3 javne točke s pitno vodo v Brežicah, 2 v Krškem, 7 v Sevnici in 3 v Radečah. V Radečah natoči do vrha, saj so naslednje šele v Litiji, ki jih ima 4, skupaj 19. Prah bike, kolesarska trgovina v Brežicah, je na 12. kilometru. Javna servisna stojala so v Sevnici na 43. kilometru in dve v Litiji na 95. kilometru. Z e-kolesom polni v Brežicah na 13. kilometru ali v Sevnici na 42. kilometru: za Sevnico polnilnice ni več."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Šest gradov in znamenitosti, po vrsti, kot prideš do njih. Grad Mokrice je 215 metrov od poti na 2. kilometru. V Brežicah na 13. kilometru pelješ mimo gradu in vodovodnega stolpa. Štrajbarski Turn pri Krškem je 1,4 km od poti na 24. kilometru. Grad Sevnica stoji nad mestom na 42. kilometru, grad Pogonik v Litiji pa je 44 metrov od poti na 100. kilometru."
+    "body": "Pot zaznamujejo gradovi. Grad Mokrice je 215 metrov od poti na 2. kilometru. Na 13. kilometru v Brežicah pelješ mimo gradu in vodovodnega stolpa. Štrajbarski Turn pri Krškem je 1,4 km od poti na 24. kilometru. Grad Sevnica stoji nad mestom na 42. kilometru, blizu konca pa je grad Pogonik v Litiji 44 metrov od poti na 100. kilometru."
   },
   "from": "Brežice",
   "to": "Ljubljana",

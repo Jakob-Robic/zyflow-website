@@ -1,39 +1,39 @@
 {
   "status": "published",
   "card": "Od avstrijske meje pri Šentilju skozi Maribor do Celja, z malo vzponi.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker before publishing. The page covers only the part mapped so far, Šentilj to Celje. Place lines written from data only: f15b3b81 (reused from the Drava page, where it was also from data only), 6e51efab (Spomenik NOB: no website or Wikipedia entry). Sight lines from Wikipedia or well-known facts: cc609cb3, 8df9b7f3. Lines reused from the Drava page: 419dde37, feccd4d3, 078fa7b7. Hotel Betnava in Hotel Celeia sta izločena (curation.json): njuni spletni strani nista več njuni.",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker before publishing. The page covers only the part mapped so far, Šentilj to Celje. Place lines written from data only: f15b3b81 (reused from the Drava page, where it was also from data only), 6e51efab (Spomenik NOB: no website or Wikipedia entry). Sight lines from Wikipedia or well-known facts: cc609cb3, 8df9b7f3. Lines reused from the Drava page: 419dde37, feccd4d3, 078fa7b7. Hotel Betnava in Hotel Celeia sta izločena (curation.json): njuni spletni strani nista več njuni. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "title": "EV9: od Šentilja do Celja",
-  "lede": "121 km poti EuroVelo 9 od avstrijske meje v Šentilju skozi Maribor do Celja, z le približno 390 m vzpona.",
-  "intro": "EuroVelo 9 je evropska kolesarska pot od Baltskega morja do Jadrana. V Slovenijo pride iz Avstrije v Šentilju. Ta stran opisuje del, ki je doslej vrisan: 121 km od Šentilja v Slovenskih goricah skozi Maribor, Slovensko Bistrico, Poljčane in Rogaško Slatino do Celja. Vožnja je lahka. Začneš na 271 m, najvišjo točko, 383 m, dosežeš v Belem Potoku pri Lembergu okoli 87. kilometra in končaš na 243 m, s skupaj približno 390 m vzpona. Preostanek poti skozi Slovenijo proti morju dodamo, ko bo vrisan.",
+  "lede": "121 km poti EuroVelo 9, od avstrijske meje pri Šentilju skozi Maribor do Celja, ves čas po lahkem terenu.",
+  "intro": "EuroVelo 9 vodi od Baltskega morja do Jadrana, v Slovenijo pa pride iz Avstrije pri Šentilju. Tam začneš na 271 m in po 20 km si v Mariboru. Južno od mesta pelješ mimo Slovenske Bistrice in Poljčan, okoli 87. kilometra, v Belem Potoku pri Lembergu v občini Rogaška Slatina, pa dosežeš najvišjo točko, le 383 m. Od tam nadaljuješ skozi Šmarje pri Jelšah do Celja, kjer končaš na 243 m, po 121 km in približno 390 m vzpona. Preostanek poti proti morju bo sledil, ko bo vrisan.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Pelješ se skozi 13 občin. Za Šentiljem in Pesnico prideš v Maribor na 20. kilometru, ki ima 12 km poti. Dva kratka odseka južno od mesta te pripeljeta do Slovenske Bistrice na 47. kilometru, ki ima najdaljši del poti, 20 km. Sledita Makole in Poljčane, nato Rogaška Slatina na 86. kilometru in Šmarje pri Jelšah s 15 km. Šentjur in Štore te pripeljeta do Celja na 118. kilometru."
+    "body": "Šentilj in Pesnica te pripeljeta do Maribora na 20. kilometru, ki ima 12 km poti. Dva kratka odseka južno od mesta vodita do Slovenske Bistrice na 47. kilometru, ki ima najdaljši del, 20 km. Sledita Makole in Poljčane, nato Rogaška Slatina na 86. kilometru in Šmarje pri Jelšah s 15 km. Šentjur in Štore te pripeljeta do Celja na 118. kilometru, zadnje od 13 občin."
   },
   "stays": {
     "title": "Kje prespati ob EV9",
-    "body": "Ob poti je 12 nastanitev. Gostilna Lesjak v Orehovi vasi, družinska gostilna s sobami, je 29 metrov od poti na 37. kilometru. V Celju je Hotel Evropa na 121. kilometru, blizu pa je tudi postajališče za avtodome ob Savinji."
+    "body": "Tik južno od Maribora je Gostilna Lesjak v Orehovi vasi, družinska gostilna s sobami, 29 metrov od poti na 37. kilometru. Na cilju v Celju je Hotel Evropa na 121. kilometru, blizu pa še postajališče za avtodome ob Savinji. Ob poti je skupaj 12 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ob poti je 41 krajev, kjer lahko ješ, večina v Mariboru. Sedem, šolska restavracija mariborske višje šole za gostinstvo, je 65 metrov od poti na 26. kilometru. La Cantina, restavracija Interspar in čokoladna kavarna Teta Frida so vse na 27. kilometru; La Cantina in Interspar sta ob nedeljah zaprti. Gostilna Krpan v Šmarju pri Jelšah je na 97. kilometru in odprta vsak dan. V Celju je Stari pisker na 121. kilometru."
+    "body": "Jest se ustavi v Mariboru: tam je večina od 41 krajev ob poti. Sedem, šolska restavracija mariborske višje šole za gostinstvo, je 65 metrov od poti na 26. kilometru. Kilometer naprej so na 27. kilometru skupaj La Cantina, restavracija Interspar in čokoladna kavarna Teta Frida; La Cantina in Interspar sta ob nedeljah zaprti. Južneje je Gostilna Krpan v Šmarju pri Jelšah na 97. kilometru odprta vsak dan, v Celju pa te na 121. kilometru čaka Stari pisker."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Vode je malo: mimo te pelje le 9 javnih točk s pitno vodo. Maribor jih ima 3, Šmarje pri Jelšah 2, po ena pa je v vsaki od obeh občin tik južno od Maribora, v Poljčanah in v Šentjurju. Šentilj, Pesnica, Slovenska Bistrica in Celje nimajo nobene, zato vzemi dovolj s seboj. Javna servisna stojala so v Pesnici na 16. kilometru, v Mariboru na 26., v Rogaški Slatini na 87. in v Celju na 121. kilometru. Maribor ima več kolesarskih trgovin med 26. in 30. kilometrom, Celje pa tri na 120. in 121. kilometru. Voziš e-kolo? Edina polnilnica ob poti je v Mariboru na 27. kilometru."
+    "body": "Vzemi dovolj vode: mimo pelješ le 9 javnih točk s pitno vodo. Maribor jih ima 3, Šmarje pri Jelšah 2, po ena pa je v obeh občinah tik južno od Maribora, v Poljčanah in v Šentjurju. Šentilj, Pesnica, Slovenska Bistrica in Celje nimajo nobene. Javna servisna stojala so v Pesnici na 16. kilometru, v Mariboru na 26., v Rogaški Slatini na 87. in v Celju na 121. kilometru. Maribor ima med 26. in 30. kilometrom več kolesarskih trgovin, Celje pa tri na 120. in 121. kilometru. Z e-kolesom imaš ob poti eno samo polnilnico, v Mariboru na 27. kilometru."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Šest postankov, po vrsti, kot prideš do njih. V Mariboru na 27. kilometru sta mariborski grad in stara sinagoga 202 in 234 metrov od poti, Stara trta na Lentu pa 495 metrov. Spomenik NOB v Slovenski Bistrici je na 53. kilometru. Grad Štatenberg v občini Makole je 211 metrov od poti na 72. kilometru. Celjski grad stoji na svojem griču 1,1 km od poti na cilju."
+    "body": "Šest postankov, po vrsti, kot prideš do njih. V Mariboru sta na 27. kilometru grad in stara sinagoga 202 in 234 metrov od poti, Stara trta na Lentu pa 495 metrov. Spomenik NOB v Slovenski Bistrici pride na 53. kilometru, grad Štatenberg v Makolah pa je 211 metrov od poti na 72. kilometru. Na cilju stoji Celjski grad na svojem hribu 1,1 km od poti."
   },
   "from": "Šentilj",
   "to": "Celje",
   "from_gen": "Šentilja",
   "to_gen": "Celja",
   "places": {
+    "90495994": "Postajališče za avtodome ob mostu čez Savinjo, približno 200 metrov od središča Celja in blizu železniške postaje.",
     "_note": "Ena ali dve povedi na kraj, slovenska različica vrstic iz text.en.json.",
     "ef6ef2fc": "Družinska gostilna v Orehovi vasi, ki jo ista družina vodi od leta 1908, s sobami in domačo slovensko hrano.",
     "ffb9f658": "Hotel v starem mestnem jedru Celja, blizu gradu, zgrajen okoli srednjeveškega stolpa mestnega obzidja. Njegova kavarna slovi po domačih tortah.",
-    "90495994": "Postajališče za avtodome ob mostu čez Savinjo, približno 200 metrov od središča Celja in blizu železniške postaje.",
     "dbdafc96": "Šolska restavracija mariborske višje šole za gostinstvo in turizem, kjer študenti pod mentorstvom kuhajo sezonski degustacijski meni.",
     "19045aec": "Picerija in špageterija v Mariboru, odprta od ponedeljka do sobote od 7.00 do 23.00.",
     "f15b3b81": "Restavracija v Mariboru, odprta od ponedeljka do sobote od 9.00 do 20.00.",

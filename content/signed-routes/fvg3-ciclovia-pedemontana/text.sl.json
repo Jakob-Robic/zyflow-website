@@ -7,26 +7,26 @@
   "from_gen": "Gorice",
   "title": "FVG 3: od Gorice do kraja Sacile",
   "lede": "170 km ob vznožju gora, od Gorice do kraja Sacile, s približno 560 m vzpona.",
-  "intro": "FVG 3, Ciclovia Pedemontana, vodi 170 km od Gorice skozi Krmin, Čedad, Humin in Maniago do krajev Aviano in Sacile. Pedemontana pomeni ob vznožju gora in pot se tega drži: približno 560 m vzpona, najvišja točka je 335 m pri kraju Montereale Valcellina.",
+  "intro": "FVG 3, Ciclovia Pedemontana, se drži svojega imena: pedemontana pomeni ob vznožju gora. Začneš v Gorici in pelješ proti zahodu skozi Krmin do Čedada, nato naprej do Humina okoli 74. kilometra. Mimo krajev Pinzano al Tagliamento in Maniago pot okoli 145. kilometra doseže najvišjo točko, 335 m pri kraju Montereale Valcellina, nato pa vodi skozi Aviano do kraja Sacile. Na 170 km je vzpona približno 560 m.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Pot si deli 33 občin. Najdaljša odseka imata Povoletto in Aviano, 12 in 11 km. Pinzano al Tagliamento ima 10, Trasaghis in Maniago po 9."
+    "body": "Pot prečka 33 občin, mnoge le na kratkih odsekih. Najdaljši del ima Povoletto, 12 km od 46. kilometra. Pinzano al Tagliamento ima 10 km, Trasaghis in Maniago po 9, Aviano blizu cilja pa 11."
   },
   "stays": {
     "title": "Kje prespati ob poti",
-    "body": "Do 400 metrov od poti je 23 nastanitev. B&B A cjase di Lise v Huminu je 90 metrov od poti pri 77. kilometru. V Avianu je Le Facchine B&B e Affittacamere 30 metrov od poti pri 153. kilometru, Hotel Due Leoni v kraju Sacile pa 90 metrov od poti na cilju."
+    "body": "Relais Russiz Superiore v kraju Capriva del Friuli je na 12. kilometru. V Huminu je B&B A cjase di Lise 89 metrov od poti na 77. kilometru. V Avianu je Le Facchine B&B e Affittacamere 27 metrov od poti na 153. kilometru, Hotel Due Leoni v kraju Sacile pa 92 metrov od poti na cilju. Do 400 metrov od poti je skupaj 23 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Do 300 metrov od poti je 57 lokalov. Pizzeria Trattoria Al Lampione v Gorici je 10 metrov od poti na začetku. V kraju Reana del Rojale, pri 58. kilometru, sta Antica Trattoria da Rochet in Ristorante Val Rojale oba do 30 metrov od poti."
+    "body": "Pizzeria Trattoria Al Lampione v Gorici je 9 metrov od poti na začetku. V kraju Reana del Rojale, na 58. kilometru, sta Antica Trattoria da Rochet in Ristorante Val Rojale oba do 30 metrov od poti. V Huminu je Aghegole na 77. kilometru ob torkih in sredah zaprt. Do 300 metrov od poti je skupaj 57 lokalov."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Mimo poti je 58 javnih točk s pitno vodo, oddaljenih do 150 metrov, od tega 8 v Avianu ter po 6 v krajih Travesio in Sacile. Javni servisni stojali sta ob poti v Gorici in Krminu. Do kilometra od poti je 10 polnilnic za kolesa."
+    "body": "Mimo pelješ 58 javnih točk s pitno vodo do 150 metrov od poti, od tega 8 v Avianu ter po 6 v krajih Travesio in Sacile. Javna servisna stojala so tik ob poti v Gorici na začetku, nekaj sto metrov od poti pa še v Huminu na 77. kilometru in v kraju Pinzano al Tagliamento na 102. kilometru. Do kilometra od poti je 10 polnilnic za kolesa, od tega tri v Huminu."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Postanki po vrsti, kot jih dosežeš. Goriški grad je 250 metrov od poti pri 1. kilometru, palača Coronini Cronberg pa 110 metrov od poti pri 2. kilometru. Ponte di Pinzano, most čez Tilment, je 500 metrov od poti pri 102. kilometru. V Maniagu je muzej kovaštva in nožarstva 560 metrov od poti pri 129. kilometru."
+    "body": "Postanki po vrsti, kot jih dosežeš. V Gorici je grad 246 metrov od poti na 1. kilometru, palača Coronini Cronberg pa 113 metrov od poti na 2. kilometru. V Huminu je mestni muzej 598 metrov od poti na 77. kilometru. Ponte di Pinzano, most čez Tilment, je 499 metrov od poti na 102. kilometru. V Maniagu je muzej kovaštva in nožarstva 562 metrov od poti na 129. kilometru."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."

@@ -7,27 +7,27 @@
   "from_gen": "Buj",
   "to_gen": "Pulja",
   "title": "EuroVelo 9: od Buj do Pulja",
-  "lede": "125 km po notranjosti Istre, od Buj do Pulja, s približno 1.040 m vzpona.",
-  "intro": "EuroVelo 9 vodi od Baltika do Jadrana. Njen hrvaški del prečka Istro v dolžini 125 km, od Buj skozi Grožnjan, Buzet in Pazin do Vodnjana in Pulja. Pot je razgibana: približno 1.040 m vzpona in prav toliko spusta, najvišja točka je 436 m pri Pazinu.",
+  "lede": "125 km po notranjosti Istre, od Buj skozi Buzet in Pazin do Pulja, večinoma gor in dol.",
+  "intro": "EuroVelo 9 vodi od Baltika do Jadrana, njen hrvaški del pa prečka Istro. Začneš v Bujah in pelješ v notranjost skozi Grožnjan in Oprtalj do Buzeta. Od tam pot zavije proti jugu do Pazina in okoli 80. kilometra doseže najvišjo točko, 436 m. Druga polovica te skozi Barban in Vodnjan pripelje do morja v Pulju, 125 km od začetka. Pot je razgibana: približno 1.040 m vzpona in prav toliko spusta.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Pot si deli 11 občin. Najdaljši odsek ima Buzet, 19 km od 36. kilometra. Sledijo Barban z 18 km, Oprtalj in Cerovlje s po 15 ter Buje z 12."
+    "body": "Buje imajo prvih 12 km, nato prideta Grožnjan in Oprtalj, ki ima 15 km. Buzet ima najdaljši del, 19 km od 36. kilometra, sledi Cerovlje s 15. Za Pazinom in Gračišćem ti Barban da 18 km, nato pa še Marčana, Vodnjan in Pulj na cilju. Pot skupaj prečka 11 občin."
   },
   "stays": {
     "title": "Kje prespati ob poti",
-    "body": "Do 400 metrov od poti je le 9 nastanitev, zato prenočitve načrtuj vnaprej. Hotel Vela Vrata v Buzetu je pri 45. kilometru, Stancija Guran v Vodnjanu pri 111. kilometru, v Pulju na cilju pa so trije predlogi do približno 200 metrov od poti."
+    "body": "Prenočišč je malo, do 400 metrov od poti le 9, zato noči načrtuj vnaprej. Hotel Vela Vrata v Buzetu je na 45. kilometru, Stancija Guran v Vodnjanu na 111. kilometru. V Pulju na cilju so trije predlogi do približno 200 metrov od poti."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Do 300 metrov od poti je 34 lokalov. V Bujah je Sergio 140 metrov od poti pri 8. kilometru. Konoba Mirna v Oprtlju je 50 metrov od poti pri 36. kilometru."
+    "body": "Restaurant Stari Kaštel v Bujah je 178 metrov od poti na 3. kilometru, ob torkih zaprt. Sergio, prav tako v Bujah, je 144 metrov od poti na 8. kilometru. Konoba Mirna v Oprtlju je 51 metrov od poti na 36. kilometru. Do 300 metrov od poti je skupaj 34 lokalov."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Vode je malo: do 150 metrov od poti je 10 javnih točk s pitno vodo, po 3 v Bujah in Oprtlju. Do kilometra od poti so 3 servisne točke, kolesarska trgovina TurboSport je v Pulju. E-kolo napolniš v Bujah pri 11. kilometru ali v Pulju."
+    "body": "Vode je malo: do 150 metrov od poti je le 10 javnih točk s pitno vodo. Buje in Oprtalj jih imajo po 3, zato natoči zgodaj; nato je ena v Buzetu, potem pa nobene do Vodnjana, ki ima 2, in Pulja z eno. Do kilometra od poti so 3 servisne točke, kolesarska trgovina TurboSport pa je v Pulju. E-kolo napolniš v Bujah na 11. kilometru ali v Pulju."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Postanki po vrsti, kot jih dosežeš. Grad Petrapilosa pri Buzetu je 1,2 km od poti pri 39. kilometru. Pazinska jama je 990 metrov od poti pri 73. kilometru. V Pulju na cilju je arena 170 metrov od poti, Dvojna vrata pa 370 metrov."
+    "body": "Postanki po vrsti, kot jih dosežeš. Grad Petrapilosa pri Buzetu je 1,2 km od poti na 39. kilometru. Pazinska jama je 987 metrov od poti na 73. kilometru. Pulj največ prihrani za konec: arena je 169 metrov od poti, Dvojna vrata 365 metrov, Arheološki muzej Istre ter Zgodovinski in pomorski muzej Istre pa sta oba do 500 metrov."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."

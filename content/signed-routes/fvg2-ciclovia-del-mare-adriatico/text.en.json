@@ -5,27 +5,27 @@
   "from": "Muggia",
   "to": "Lignano Sabbiadoro",
   "title": "FVG 2: Muggia to Lignano Sabbiadoro",
-  "lede": "155 km along the Adriatic side of Friuli Venezia Giulia, from Muggia to Lignano Sabbiadoro, almost flat.",
-  "intro": "FVG 2, the Ciclovia del Mare Adriatico, runs 155 km from Muggia, at the Slovenian border, through Trieste, Duino Aurisina, Monfalcone, Grado and Aquileia to Lignano Sabbiadoro. It is almost flat: about 170 m of climbing, and the highest point is 89 m by Duino.",
+  "lede": "155 km along the Adriatic side of Friuli Venezia Giulia, from Muggia past Trieste and Grado to Lignano Sabbiadoro.",
+  "intro": "FVG 2, the Ciclovia del Mare Adriatico, starts at sea level in Muggia, by the Slovenian border. You ride through Trieste, then up to the highest point, only 89 m, by Duino around kilometre 33. From there the route comes back down through Monfalcone to Grado and turns inland to Aquileia. The last part takes you through a string of small municipalities to Lignano Sabbiadoro, 155 km and only about 170 m of climbing from the start.",
   "towns": {
     "title": "Towns along the route",
-    "body": "21 municipalities share the route. Grado has the longest stretch, 29 km from kilometre 60. Trieste follows with 24 km, Precenicco with 13 and Duino Aurisina with 11."
+    "body": "Trieste has 24 km from kilometre 7. Duino Aurisina follows with 11, and Grado has the longest stretch, 29 km from kilometre 60. Near the end, Precenicco has 13. In all the route crosses 21 municipalities."
   },
   "stays": {
     "title": "Where to stay on the route",
-    "body": "137 places to stay lie within 400 metres of the route. In Grado, Caneo Bar Albergo Ristorante is 40 metres off at kilometre 66. Alla Dama Bianca in Duino Aurisina is at kilometre 38, and B&B Hotel Trieste at kilometre 18."
+    "body": "In Trieste, B&B Hotel Trieste is at kilometre 18, and Alla Dama Bianca in Duino Aurisina at kilometre 38. In Grado, Caneo Bar Albergo Ristorante is 44 metres off at kilometre 66, and Hotel Ville Bianchi comes at kilometre 83. In all, 137 places to stay lie within 400 metres of the route."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "265 places to eat lie within 300 metres of the route. In Trieste, Rossopomodoro is 40 metres off at kilometre 16. Ristorante al Pesce d'Oro in Monfalcone is 20 metres off at kilometre 47, and Da Gigi Marchetto in Lignano Sabbiadoro 30 metres off near the end."
+    "body": "In Trieste, Rossopomodoro is 37 metres off at kilometre 16. Ristorante al Pesce d'Oro in Monfalcone is 24 metres off at kilometre 47. In Grado, Da Renata at kilometre 74 is closed on Tuesdays, and at the end Da Gigi Marchetto in Lignano Sabbiadoro is 31 metres off. In all, 265 places to eat lie within 300 metres of the route."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You pass 104 public water points within 150 metres of the route, 47 of them in Trieste and 15 in Grado. Bike shops lie by the route in Trieste at kilometres 9 and 14 and in Grado at kilometre 83. Within a kilometre there are 11 chargers marked for bikes."
+    "body": "Water is easy: 104 public water points lie within 150 metres of the route, 47 of them in Trieste and 15 in Grado. Bike shops sit by the route in Trieste at kilometres 9 and 14 and in Grado at kilometre 83, and there is a public repair stand 8 metres off in Terzo d'Aquileia at kilometre 97. Within a kilometre there are 11 chargers marked for bikes."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Stops in the order you reach them. The Roman Theatre of Trieste is 370 metres off at kilometre 17, and the Vittoria Light 110 metres off at kilometre 20. Miramare Castle is 400 metres off at kilometre 25. The Duino Mithraeum is 120 metres off at kilometre 39, and the Museo paleocristiano in Aquileia 500 metres off at kilometre 95."
+    "body": "Stops in the order you reach them. In Trieste, the Roman theatre is 367 metres off at kilometre 17 and the Vittoria Light 109 metres off at kilometre 20. Miramare Castle is 400 metres off at kilometre 25. The Duino Mithraeum, a cave, is 119 metres off at kilometre 39, and the Museo paleocristiano in Aquileia 504 metres off at kilometre 95."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
