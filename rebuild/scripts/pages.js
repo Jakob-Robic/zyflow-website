@@ -6,6 +6,7 @@ const { GUIDE_PAGES } = require("./guides");
 const { ROUTE_PAGES } = require("./routes");
 const { townPages } = require("./towns");
 const { signedRoutePages } = require("./signed-routes");
+const { regionPages } = require("./regions");
 
 const SITE_ORIGIN = process.env.SITE_ORIGIN || "https://www.zyflow.eu";
 const LOCALES = ["en", "sl"];
@@ -307,7 +308,7 @@ const PAGES = [
 ];
 
 // Town pages and the signed route pages they link to go public together.
-if (TOWNS_ARE_PUBLIC) PAGES.push(...townPages(), ...signedRoutePages());
+if (TOWNS_ARE_PUBLIC) PAGES.push(...townPages(), ...signedRoutePages(), ...regionPages());
 
 function pageLocales(page) {
   return page.locales || LOCALES;

@@ -1,0 +1,116 @@
+{
+ "status": "published",
+ "seoTitle": "Kolesarjenje po Gorenjski: poti, kraji in kdaj iti | Zyflow",
+ "seoDescription": "Kolesarjenje po Gorenjski: označene poti na enem zemljevidu, kje se nastaniti, prenočišča ob poti in najboljši meseci za kolo.",
+ "hero": "bohinj",
+ "thumb": "bled",
+ "sub": "Gorenjska je alpski sever Slovenije: Julijske Alpe in Karavanke, Blejsko in Bohinjsko jezero ter dolina Save do Kranja. Kje se nastaniti, katere poti prevoziti in kdaj priti.",
+ "card": "Alpski sever: jezera, dolina Save, Kranj in Karavanke.",
+ "intro": [
+  "Na Gorenjskem se Slovenija sreča z Alpami. Državna pot D2 sledi Savi od Rateč ob italijanski meji do Ljubljane, G2 se vzpne od Lesc mimo Bleda in Bohinja proti Soči, gorenjski krak Jakobove poti pa prečka vso regijo.",
+  "Tu kolesariš na dva načina. V dolini so ravne označene poti med jezeri, starimi mesti in polji. V hribih pa so nekateri najtežji vzponi v državi: Vršič, Ljubelj, Jezerski vrh in ceste na Pokljuko."
+ ],
+ "mosaic": [
+  {
+   "sight": "Bled Island",
+   "caption": "Blejski otok"
+  },
+  {
+   "sight": "Vintgar Gorge",
+   "caption": "Soteska Vintgar, Bled"
+  },
+  {
+   "sight": "Savica Falls",
+   "caption": "Slap Savica, Bohinj"
+  },
+  {
+   "sight": "Martuljek Falls",
+   "caption": "Martuljški slapovi, Kranjska Gora"
+  },
+  {
+   "sight": "Kamen Castle",
+   "caption": "Grad Kamen, Radovljica"
+  }
+ ],
+ "bases": {
+  "body": "Vsak kraj spodaj ima svojo stran s potmi, prenočišči, gostilnami, pitniki in servisi. Si želiš jezer in lahkih dni? Nastani se na Bledu ali v Bohinju. Si želiš velikih vzponov? Nastani se v Kranjski Gori.",
+  "order": [
+   "bled",
+   "kranjska-gora",
+   "bohinj",
+   "radovljica",
+   "cerklje-na-gorenjskem"
+  ],
+  "why": {
+   "bled": "Jezero, otok in dve državni poti, ki se srečata v kraju. Najlažje izhodišče za prvi obisk.",
+   "kranjska-gora": "Pod Vršičem, z začetkom poti D2 nekaj kilometrov stran v Ratečah ter Italijo in Avstrijo čisto blizu.",
+   "bohinj": "Mirnejše jezero v Triglavskem narodnem parku, na koncu G2 in vzpona na Sorico.",
+   "radovljica": "Srednjeveško staro mesto na terasi nad Savo, kjer se križa več označenih poti. Dobro za enodnevne kroge.",
+   "cerklje-na-gorenjskem": "Ravna polja pod Kamniškimi Alpami, ob letališču. Lahka vožnja po G7 in Jakobovi poti."
+  }
+ },
+ "rides": {
+  "body": "Enodnevne ture iz Kranja, Tržiča in Škofje Loke, ki smo jih prevozili in opisali, z vzponi, postanki in tem, kje se dobro je."
+ },
+ "season": {
+  "body": "Glavna sezona traja od maja do septembra. Junij in september sta najboljša: topli dnevi, manj ljudi in odprti visoki prelazi. Julija in avgusta začni zgodaj, saj so popoldanske nevihte v hribih pogoste."
+ },
+ "gettingThere": {
+  "title": "Kako priti na Gorenjsko",
+  "body": "Ljubljansko letališče je v regiji, železnica iz Ljubljane pa pelje po dolini do Jesenic in naprej v Avstrijo.",
+  "cards": [
+   {
+    "icon": "navigation",
+    "name": "Letališče Ljubljana",
+    "detail": "Brnik, ob Kranju",
+    "desc": "Glavno letališče v državi je na Gorenjskem, ob poti G7. Torbe s kolesi gredo na letališki prevoz ali taksi."
+   },
+   {
+    "icon": "route",
+    "name": "Z vlakom",
+    "detail": "Kranj · Lesce-Bled · Jesenice",
+    "desc": "Vlaki iz Ljubljane ustavljajo v Kranju, Lescah-Bledu in na Jesenicah. Večina regionalnih vlakov sprejme kolo z vozovnico za kolo."
+   },
+   {
+    "icon": "flag",
+    "name": "Čez mejo",
+    "detail": "Rateče · Korensko sedlo · Ljubelj · Jezerski vrh",
+    "desc": "Iz Italije se pot D2 začne na meji v Ratečah. Iz Avstrije čez Karavanke vodijo trije cestni prelazi; avtocestni predor je za kolesa zaprt."
+   }
+  ]
+ },
+ "stays": {
+  "body": "Prenočišča do 100 metrov od označene poti: iz vrat greš naravnost na označeno pot. Vsa prenočišča na Gorenjskem so v aplikaciji."
+ },
+ "partners": {
+  "body": "Poti in postanke preverimo s tistimi, ki zanje skrbijo.",
+  "cards": [
+   {
+    "icon": "users",
+    "name": "BSC Kranj",
+    "detail": "Regionalna razvojna agencija Gorenjske",
+    "desc": "Na Zyflow objavlja gorenjsko kolesarsko mrežo: poti K, enodnevne ture in njihove postanke.",
+    "href": "/sl/tours/blejcanka",
+    "link": "Poglej njihove poti"
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": "Katera so najboljša izhodišča za kolesarjenje na Gorenjskem?",
+   "a": "Bled in Bohinj za jezera in lahke dni, Kranjska Gora za prelaze, Radovljica za enodnevne kroge v vse smeri in Cerklje na Gorenjskem za ravno vožnjo blizu letališča."
+  },
+  {
+   "q": "Katere daljinske kolesarske poti vodijo čez Gorenjsko?",
+   "a": "D2 od Rateč do Ljubljane, G2 od Lesc proti Mostu na Soči, gorenjski krak Jakobove poti in gorska pot Trans Karavanke ob meji."
+  },
+  {
+   "q": "Ali lahko kolo vzamem na vlak?",
+   "a": "Da. Večina regionalnih vlakov med Ljubljano, Kranjem, Lescami-Bledom in Jesenicami sprejme kolesa. Kupi vozovnico za kolo in v voznem redu poišči znak za kolo."
+  },
+  {
+   "q": "Kdaj je najboljši čas za kolesarjenje na Gorenjskem?",
+   "a": "Od maja do septembra. Junij in september imata tople dneve in manj ljudi; visoki prelazi se običajno zaprejo s prvim snegom."
+  }
+ ]
+}

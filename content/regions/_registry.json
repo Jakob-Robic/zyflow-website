@@ -1,0 +1,381 @@
+{
+ "_note": "Region and riding-area pages. data.json per slug is written by scripts/content-engine/export_region.py; text.<lang>.json is written by hand.",
+ "pages": [
+  {
+   "slug": "gorenjska",
+   "kind": "region",
+   "db_region": "Gorenjska",
+   "name": {
+    "en": "Gorenjska",
+    "sl": "Gorenjska"
+   },
+   "climate": {
+    "name": "Bled",
+    "lat": 46.3683,
+    "lon": 14.1146
+   }
+  },
+  {
+   "slug": "goriska",
+   "kind": "region",
+   "db_region": "Goriška",
+   "name": {
+    "en": "Goriška",
+    "sl": "Goriška"
+   },
+   "climate": {
+    "name": "Nova Gorica",
+    "lat": 45.956,
+    "lon": 13.648
+   }
+  },
+  {
+   "slug": "jugovzhodna-slovenija",
+   "kind": "region",
+   "db_region": "Jugovzhodna Slovenija",
+   "name": {
+    "en": "Southeast Slovenia",
+    "sl": "Jugovzhodna Slovenija"
+   },
+   "climate": {
+    "name": "Novo mesto",
+    "lat": 45.8,
+    "lon": 15.17
+   }
+  },
+  {
+   "slug": "koroska",
+   "kind": "region",
+   "db_region": "Koroška",
+   "name": {
+    "en": "Koroška",
+    "sl": "Koroška"
+   },
+   "climate": {
+    "name": "Slovenj Gradec",
+    "lat": 46.51,
+    "lon": 15.08
+   }
+  },
+  {
+   "slug": "obalno-kraska",
+   "kind": "region",
+   "db_region": "Obalno-kraška",
+   "name": {
+    "en": "Coast and Karst",
+    "sl": "Obalno-kraška"
+   },
+   "climate": {
+    "name": "Koper",
+    "lat": 45.548,
+    "lon": 13.73
+   }
+  },
+  {
+   "slug": "osrednjeslovenska",
+   "kind": "region",
+   "db_region": "Osrednjeslovenska",
+   "name": {
+    "en": "Central Slovenia",
+    "sl": "Osrednjeslovenska"
+   },
+   "climate": {
+    "name": "Ljubljana",
+    "lat": 46.05,
+    "lon": 14.51
+   }
+  },
+  {
+   "slug": "podravska",
+   "kind": "region",
+   "db_region": "Podravska",
+   "name": {
+    "en": "Podravska",
+    "sl": "Podravska"
+   },
+   "climate": {
+    "name": "Maribor",
+    "lat": 46.557,
+    "lon": 15.646
+   }
+  },
+  {
+   "slug": "pomurska",
+   "kind": "region",
+   "db_region": "Pomurska",
+   "name": {
+    "en": "Pomurska",
+    "sl": "Pomurska"
+   },
+   "climate": {
+    "name": "Murska Sobota",
+    "lat": 46.66,
+    "lon": 16.166
+   }
+  },
+  {
+   "slug": "posavska",
+   "kind": "region",
+   "db_region": "Posavska",
+   "name": {
+    "en": "Posavje",
+    "sl": "Posavska"
+   },
+   "climate": {
+    "name": "Krško",
+    "lat": 45.96,
+    "lon": 15.49
+   }
+  },
+  {
+   "slug": "primorsko-notranjska",
+   "kind": "region",
+   "db_region": "Primorsko-notranjska",
+   "name": {
+    "en": "Primorsko-notranjska",
+    "sl": "Primorsko-notranjska"
+   },
+   "climate": {
+    "name": "Postojna",
+    "lat": 45.776,
+    "lon": 14.214
+   }
+  },
+  {
+   "slug": "savinjska",
+   "kind": "region",
+   "db_region": "Savinjska",
+   "name": {
+    "en": "Savinjska",
+    "sl": "Savinjska"
+   },
+   "climate": {
+    "name": "Celje",
+    "lat": 46.23,
+    "lon": 15.26
+   }
+  },
+  {
+   "slug": "zasavska",
+   "kind": "region",
+   "db_region": "Zasavska",
+   "name": {
+    "en": "Zasavje",
+    "sl": "Zasavska"
+   },
+   "climate": {
+    "name": "Trbovlje",
+    "lat": 46.155,
+    "lon": 15.05
+   }
+  },
+  {
+   "slug": "julian-alps",
+   "kind": "area",
+   "name": {
+    "en": "Julian Alps",
+    "sl": "Julijske Alpe"
+   },
+   "municipalities": [
+    "Kranjska Gora",
+    "Gorje",
+    "Bled",
+    "Bohinj",
+    "Bovec",
+    "Kobarid",
+    "Tolmin"
+   ],
+   "climate": {
+    "name": "Bovec",
+    "lat": 46.3378,
+    "lon": 13.5522
+   },
+   "slugs": {
+    "sl": "julijske-alpe"
+   }
+  },
+  {
+   "slug": "upper-sava-valley-karavanke",
+   "kind": "area",
+   "name": {
+    "en": "Upper Sava Valley and Karavanke",
+    "sl": "Zgornjesavska dolina in Karavanke"
+   },
+   "municipalities": [
+    "Kranjska Gora",
+    "Jesenice",
+    "Žirovnica",
+    "Tržič",
+    "Jezersko"
+   ],
+   "climate": {
+    "name": "Kranjska Gora",
+    "lat": 46.485,
+    "lon": 13.785
+   },
+   "slugs": {
+    "sl": "zgornjesavska-dolina-in-karavanke"
+   }
+  },
+  {
+   "slug": "soca-valley",
+   "kind": "area",
+   "name": {
+    "en": "Soča Valley",
+    "sl": "Dolina Soče"
+   },
+   "municipalities": [
+    "Bovec",
+    "Kobarid",
+    "Tolmin",
+    "Kanal ob Soči",
+    "Nova Gorica"
+   ],
+   "climate": {
+    "name": "Kobarid",
+    "lat": 46.247,
+    "lon": 13.579
+   },
+   "slugs": {
+    "sl": "dolina-soce"
+   }
+  },
+  {
+   "slug": "slovenian-istria",
+   "kind": "area",
+   "name": {
+    "en": "Slovenian Istria",
+    "sl": "Slovenska Istra"
+   },
+   "municipalities": [
+    "Ankaran",
+    "Koper",
+    "Izola",
+    "Piran"
+   ],
+   "climate": {
+    "name": "Piran",
+    "lat": 45.528,
+    "lon": 13.568
+   },
+   "slugs": {
+    "sl": "slovenska-istra"
+   }
+  },
+  {
+   "slug": "karst",
+   "kind": "area",
+   "name": {
+    "en": "Karst",
+    "sl": "Kras"
+   },
+   "municipalities": [
+    "Sežana",
+    "Divača",
+    "Komen",
+    "Hrpelje - Kozina",
+    "Miren - Kostanjevica"
+   ],
+   "climate": {
+    "name": "Sežana",
+    "lat": 45.709,
+    "lon": 13.873
+   },
+   "slugs": {
+    "sl": "kras"
+   }
+  },
+  {
+   "slug": "vipava-valley",
+   "kind": "area",
+   "name": {
+    "en": "Vipava Valley",
+    "sl": "Vipavska dolina"
+   },
+   "municipalities": [
+    "Ajdovščina",
+    "Vipava",
+    "Renče - Vogrsko",
+    "Šempeter - Vrtojba",
+    "Nova Gorica"
+   ],
+   "climate": {
+    "name": "Ajdovščina",
+    "lat": 45.887,
+    "lon": 13.909
+   },
+   "slugs": {
+    "sl": "vipavska-dolina"
+   }
+  },
+  {
+   "slug": "pohorje",
+   "kind": "area",
+   "name": {
+    "en": "Pohorje",
+    "sl": "Pohorje"
+   },
+   "municipalities": [
+    "Maribor",
+    "Ruše",
+    "Hoče - Slivnica",
+    "Slovenska Bistrica",
+    "Zreče",
+    "Lovrenc na Pohorju",
+    "Ribnica na Pohorju",
+    "Mislinja",
+    "Slovenj Gradec",
+    "Oplotnica",
+    "Podvelka"
+   ],
+   "climate": {
+    "name": "Pohorje",
+    "lat": 46.5,
+    "lon": 15.55
+   }
+  },
+  {
+   "slug": "kamnik-savinja-alps",
+   "kind": "area",
+   "name": {
+    "en": "Kamnik-Savinja Alps",
+    "sl": "Kamniško-Savinjske Alpe"
+   },
+   "municipalities": [
+    "Kamnik",
+    "Solčava",
+    "Luče",
+    "Ljubno",
+    "Gornji Grad",
+    "Jezersko",
+    "Preddvor"
+   ],
+   "climate": {
+    "name": "Luče",
+    "lat": 46.356,
+    "lon": 14.746
+   },
+   "slugs": {
+    "sl": "kamnisko-savinjske-alpe"
+   }
+  },
+  {
+   "slug": "bela-krajina",
+   "kind": "area",
+   "name": {
+    "en": "Bela Krajina",
+    "sl": "Bela krajina"
+   },
+   "municipalities": [
+    "Črnomelj",
+    "Metlika",
+    "Semič"
+   ],
+   "climate": {
+    "name": "Metlika",
+    "lat": 45.647,
+    "lon": 15.314
+   }
+  }
+ ]
+}

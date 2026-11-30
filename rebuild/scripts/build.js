@@ -66,6 +66,12 @@ const {
   signedRouteStructuredNodes,
   signedRouteLlmsLines,
 } = require("./signed-routes");
+const {
+  injectRegion,
+  regionSitemapDate,
+  regionStructuredNodes,
+  regionLlmsLines,
+} = require("./regions");
 const { renderLegalMarkdown } = require("./legal-markdown");
 // Routes ↔ Places (2026-11-18): /tours list + filters, breadcrumbs, route ↔ town links, slug checks.
 const {
@@ -1259,7 +1265,8 @@ function structuredData(page, locale, messages, html = "") {
     graph.push(...guideNodes);
     return { "@context": "https://schema.org", "@graph": graph };
   }
-  const townNodes = townStructuredNodes(page, SITE_ORIGIN) || signedRouteStructuredNodes(page, SITE_ORIGIN);
+  const townNodes =
+    townStructuredNodes(page, SITE_ORIGIN) || signedRouteStructuredNodes(page, SITE_ORIGIN) || regionStructuredNodes(page, SITE_ORIGIN);
   if (townNodes) {
     graph.push(...townNodes);
     return { "@context": "https://schema.org", "@graph": graph };
@@ -1386,7 +1393,7 @@ function buildHead(page, locale, messages) {
       `<link rel="preload" href="/assets/images/home/hero.jpg" as="image" fetchpriority="high" />`
     );
   }
-  if (page.routeSlug || page.townSlug || page.signedRouteSlug) {
+  if (page.routeSlug || page.townSlug || page.signedRouteSlug || page.regionSlug) {
     const tileOrigin = MAPTILER_KEY
       ? "https://api.maptiler.com"
       : "https://tiles.openfreemap.org";
@@ -1597,6 +1604,8 @@ function nativeLastmod(page, locale) {
   if (town !== null) return town;
   const signed = signedRouteSitemapDate(page);
   if (signed !== null) return signed;
+  const region = regionSitemapDate(page);
+  if (region !== null) return region;
   const guide = guideSitemapDate(page);
   if (guide !== null) return guide;
   return sitemapDate(page, locale);
@@ -1634,6 +1643,9 @@ function pageContentPaths(page) {
   }
   if (page.townHub) {
     return ["content/towns", "rebuild/scripts/towns.js", `rebuild/pages/${page.file}`];
+  }
+  if (page.regionSlug) {
+    return [`content/regions/${page.regionSlug}`, "content/towns", "content/signed-routes", "rebuild/scripts/regions.js", `rebuild/pages/${page.file}`];
   }
   if (page.signedRouteSlug) {
     return [`content/signed-routes/${page.signedRouteSlug}`, "rebuild/scripts/signed-routes.js", `rebuild/pages/${page.file}`];
@@ -1756,6 +1768,10 @@ ${urls.join("\n")}
       `- [All towns](${urlFor(TOWN_BASE.en)})`,
       ...townLines
     );
+  }
+  const regionLines = TOWNS_ARE_PUBLIC ? regionLlmsLines(SITE_ORIGIN) : [];
+  if (regionLines.length) {
+    llms.push("", "## Cycling by region", "One page per region and riding area: signed routes on one map, towns to base yourself in, places to stay on a route and the best months to ride.", ...regionLines);
   }
   const routePages = indexable.filter((p) => p.routeSlug);
   const signedLines = TOWNS_ARE_PUBLIC ? signedRouteLlmsLines(SITE_ORIGIN) : [];
@@ -1990,6 +2006,7 @@ function buildPage(page, locale, messages) {
   }
   html = injectTown(html, page);
   html = injectSignedRoute(html, page);
+  html = injectRegion(html, page);
   html = resolveIncludes(html);
   html = injectToursList(html, locale);
   html = applyPublicationFlags(html, pageRel);

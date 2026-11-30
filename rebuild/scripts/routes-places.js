@@ -474,7 +474,8 @@ function townCrumbs(town, lang) {
     { name: nav.home, path: lang === "en" ? "/" : `/${lang}`, home: true },
     { name: nav.places, path: towns.TOWN_BASE[lang] },
     placeCrumb("country", where.country, lang),
-    placeCrumb("region", where.region, lang),
+    // The statistical region's own page once it is built (Gorenjska), else the tourist region label.
+    require("./regions").regionPageFor(town.region, lang) || placeCrumb("region", where.region, lang),
     { name: town.name, path: towns.townPath(town, lang), current: true },
   ].filter(Boolean);
 }
@@ -743,6 +744,7 @@ function assertPlaceSlugs(opts) {
 }
 
 module.exports = {
+  NAV,
   LENGTH_BUCKETS,
   TOURS_PAGE_SIZE,
   PLACE_PAGES,

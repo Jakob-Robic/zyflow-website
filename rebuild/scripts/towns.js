@@ -950,7 +950,8 @@ const TYPE_ICONS = {
   charging_station: "zap",
   route: "route",
 };
-const iconFor = (type) => TYPE_ICONS[type] || "marker-pin";
+// "icon:<name>" names a design-system icon directly (hand-written cards on region pages).
+const iconFor = (type) => (String(type).startsWith("icon:") ? String(type).slice(5) : TYPE_ICONS[type] || "marker-pin");
 const pinFor = (type) => type || "unknown";
 
 /**
@@ -1520,13 +1521,29 @@ ${t
     </div>
   </div>
 </section>
-<section class="tours-grid section" data-section="towns.grid">
+${regionsRow(lang)}<section class="tours-grid section" data-section="towns.grid">
   <div class="container">
     <div class="tours-grid__list">
 ${cards.join("\n")}
     </div>
   </div>
 </section>`;
+}
+
+/** "Regions and areas" above the town grid on the hub, once any region page is built. */
+function regionsRow(lang) {
+  const cards = require("./regions").hubCards(lang);
+  if (!cards.length) return "";
+  const title = lang === "sl" ? "Regije in območja" : "Regions and areas";
+  return `<section class="tours-grid section" data-section="towns.regions">
+  <div class="container">
+    <h2 class="town-block__title" id="hub-regions-title">${esc(title)}</h2>
+    <div class="tours-grid__list">
+${cards.join("\n")}
+    </div>
+  </div>
+</section>
+`;
 }
 
 function firstSentences(text, count) {

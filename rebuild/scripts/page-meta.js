@@ -500,7 +500,7 @@ function collectMetaIssues(messagesByLocale, pages, pageLocales) {
   for (const page of pages) {
     // Post, author and guide titles live in frontmatter, checked by blog.js / guides.js.
     if (page.blogKind || page.guideKind === "guide") continue;
-    if (page.townSlug || page.townHub || page.signedRouteSlug) {
+    if (page.townSlug || page.townHub || page.signedRouteSlug || page.regionSlug) {
       // Town titles and descriptions are generated from data, so check the result.
       const lang = page.townLang;
       for (const problem of descriptionIssues(lang, page.seo && page.seo.description)) {
