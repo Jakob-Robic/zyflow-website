@@ -1,0 +1,24 @@
+{
+  "_note": "Photos for this route page, chosen by route_photos.py or by a person. The export job never writes or deletes this file. cover: the route's cover on route cards and its share image (kind photo or map). sights: a photo for a sight whose encyclopedia entry has none or a weak one, keyed by the start of the sight's id (null drops the photo). rejected: sights (by id start) whose found photo a person turned down, with the reason; the job does not look for them again. To swap a cover, run route_photos.py --cover <slug> <choice>, or edit this entry and its image by hand.",
+  "cover": {
+    "kind": "photo",
+    "src": "./assets/images/signed-routes/jakobova-pot/cover.jpg",
+    "author": "Mariposa.que.vuela",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:El_Castillo_de_Predjama.JPG",
+    "caption": "Predjama Castle",
+    "caption_sl": "Predjamski grad",
+    "chosen": "by hand: sight 0ad5998c"
+  },
+  "sights": {
+    "cdc56d81": {
+      "src": "./assets/images/signed-routes/jakobova-pot/chosen-cdc56d81.jpg",
+      "author": "This Photo was taken by Miha Peče. Feel free to use my photo",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sti%C4%8Dna_Abbey_2025_I.jpg",
+      "found": "by hand 2026-11-30: File:Stična Abbey 2025 I.jpg (the encyclopedia photo was too small or a panorama)"
+    }
+  }
+}

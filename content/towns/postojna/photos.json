@@ -11,5 +11,16 @@
     }
   ],
   "hero": "./assets/images/towns/postojna/hero.jpg",
-  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 2."
+  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 2.",
+  "sights": {
+    "_note": "Photos for sights, keyed by the start of the sight's id: one the encyclopedia entry lacks, or a better one; null drops a photo too small for a card.",
+    "71e1c5ae": {
+      "src": "./assets/images/towns/postojna/chosen-71e1c5ae.jpg",
+      "author": "JYB Devot",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Postojna_Cave_4772-4773_mod.jpg",
+      "found": "by hand 2026-11-30: File:Postojna Cave 4772-4773 mod.jpg (the encyclopedia photo is 865 x 540)"
+    }
+  }
 }

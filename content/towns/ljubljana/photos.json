@@ -11,5 +11,12 @@
     }
   ],
   "hero": "./assets/images/towns/ljubljana/hero.jpg",
-  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 1."
+  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 1.",
+  "sights": {
+    "_note": "Photos for sights, keyed by the start of the sight's id: one the encyclopedia entry lacks, or a better one; null drops a photo too small for a card.",
+    "7d9fdd6f": null
+  },
+  "sights_dropped": {
+    "7d9fdd6f": "Commons original is 781 x 785, too small for a card (2026-11-30)."
+  }
 }

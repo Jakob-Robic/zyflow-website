@@ -533,11 +533,21 @@ function townCard(town, why, t, lang) {
       </article>`;
 }
 
+/** Cards with a photo first, the order kept within each group, so photo and plain cards do not mix in a grid. */
+function photosFirst(items, hasPhoto) {
+  return [...items.filter((x) => hasPhoto(x)), ...items.filter((x) => !hasPhoto(x))];
+}
+
+const hasCover = (route) => Boolean(route.page && signed.routeCover(route.page));
+
 function routeCard(route, r, t, lang) {
   const towns3 = route.page ? route.page.towns.map((x) => x.name).slice(0, 3) : [];
   const level = lang === "sl" ? slLevel(route.level) : lang === "de" ? deLevel(route.level) : route.level;
+  // A route with its own page shows its cover (photo or map of the line) in the card's media slot.
+  const cover = route.page ? signed.routeCover(route.page) : null;
   return infoCard({
-    color: route.color,
+    image: cover ? { src: cover.src, alt: "", label: level } : null,
+    color: cover ? null : route.color,
     name: route.label,
     facts: [`${level}${route.length_km ? `, ${route.length_km} km` : ""}`],
     desc: towns3.length ? t.through(towns3) : "",
@@ -820,11 +830,11 @@ function renderSections(r, t, lang) {
   const w = r.written;
   const isRegion = r.kind === "region";
   const why = (w.bases && w.bases.why) || {};
-  const bases = section("bases", w.bases, isRegion ? t.basesTitle : t.basesTitleArea, t.basesBody(r), r.baseTowns.map((town) => townCard(town, why[town.slug], t, lang)), false);
+  const bases = section("bases", w.bases, isRegion ? t.basesTitle : t.basesTitleArea, t.basesBody(r), photosFirst(r.baseTowns, (town) => townPhoto(town, lang)).map((town) => townCard(town, why[town.slug], t, lang)), false);
   const routeBody =
     mapBlock(r) +
-    (r.longRoutes.length ? `<h3 class="region-sub">${esc(t.longRoutes)}</h3>` + grid("routes-long", r.longRoutes.map((x) => routeCard(x, r, t, lang)), true) : "") +
-    (r.localRoutes.length ? `<h3 class="region-sub">${esc(t.localRoutes)}</h3>` + grid("routes-local", r.localRoutes.map((x) => routeCard(x, r, t, lang)), true) : "");
+    (r.longRoutes.length ? `<h3 class="region-sub">${esc(t.longRoutes)}</h3>` + grid("routes-long", photosFirst(r.longRoutes, hasCover).map((x) => routeCard(x, r, t, lang)), true) : "") +
+    (r.localRoutes.length ? `<h3 class="region-sub">${esc(t.localRoutes)}</h3>` + grid("routes-local", photosFirst(r.localRoutes, hasCover).map((x) => routeCard(x, r, t, lang)), true) : "");
   const routes = r.routes.length ? block("routes", (w.routes && w.routes.title) || t.routesTitle(r), (w.routes && w.routes.body) || t.routesBody(r), routeBody) : "";
   const rides = section("rides", w.rides, t.ridesTitle, t.ridesBody(r), r.rides.map((entry) => places().renderRouteCard(entry, lang, { lazy: true, attrs: false })));
   const linked = linkedPages(r, lang);

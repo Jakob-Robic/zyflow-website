@@ -65,6 +65,7 @@ const {
   signedRouteSitemapDate,
   signedRouteStructuredNodes,
   signedRouteLlmsLines,
+  signedRouteOgSources,
 } = require("./signed-routes");
 const {
   injectRegion,
@@ -2201,6 +2202,14 @@ async function writeTownOgImages() {
     const dest = path.join(DIST, "assets/images/og/towns", `${source.slug}.jpg`);
     ensureDir(path.dirname(dest));
     await sharp(file).resize(TOUR_OG_WIDTH, TOUR_OG_HEIGHT, { fit: "cover", position: "centre" }).jpeg({ quality: 82 }).toFile(dest);
+  }
+  // Signed route pages share their cover (photo or map of the line).
+  for (const source of signedRouteOgSources()) {
+    const file = path.join(ROOT, source.file);
+    if (!fs.existsSync(file)) throw new Error(`Missing cover for route OG crop ${source.slug}: ${source.file}`);
+    const dest = path.join(DIST, "assets/images/og/signed-routes", `${source.slug}.jpg`);
+    ensureDir(path.dirname(dest));
+    await sharp(file).flatten({ background: "#f0eee6" }).resize(TOUR_OG_WIDTH, TOUR_OG_HEIGHT, { fit: "cover", position: "centre" }).jpeg({ quality: 82 }).toFile(dest);
   }
 }
 

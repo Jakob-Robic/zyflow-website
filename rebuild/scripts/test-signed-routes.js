@@ -91,3 +91,86 @@ test("draft route pages are not built for the live site", () => {
     }
   }
 });
+
+/** photos.json next to data.json: the cover and chosen sight photos (route_photos.py or a person). */
+const REBUILD = path.join(__dirname, "..");
+const photosOf = (route) => {
+  const file = path.join(ROUTES_DIR, route.slug, "photos.json");
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {};
+};
+const credited = (image, what) => {
+  for (const key of ["author", "licence", "source"]) assert.ok(String(image[key] || "").trim(), `${what}: ${key}`);
+  assert.match(image.source, /^https:\/\//, `${what}: source is a link`);
+  assert.doesNotMatch(image.licence, /fair use|non-free|all rights/i, `${what}: free licence`);
+};
+
+for (const route of routes.filter((r) => Object.values(r.text).some((t) => t.status === "published"))) {
+  test(`${route.slug}: published route has a cover (photo with credit, or map) whose file exists`, () => {
+    const cover = photosOf(route).cover;
+    assert.ok(cover, "photos.json has a cover");
+    assert.ok(["photo", "map"].includes(cover.kind), "cover kind is photo or map");
+    assert.ok(fs.existsSync(path.join(REBUILD, cover.src.replace(/^\.\//, ""))), `${cover.src} exists`);
+    if (cover.kind === "photo") credited(cover, "cover");
+  });
+}
+
+for (const route of routes) {
+  test(`${route.slug}: chosen sight photos belong to sights, are credited and exist`, () => {
+    const chosen = photosOf(route).sights || {};
+    for (const [key, image] of Object.entries(chosen)) {
+      if (key.startsWith("_") || image === null) continue;
+      assert.ok(route.data.sights.some((s) => String(s.id).startsWith(key)), `${key} is a sight of the route`);
+      credited(image, key);
+      assert.ok(fs.existsSync(path.join(REBUILD, image.src.replace(/^\.\//, ""))), `${image.src} exists`);
+    }
+  });
+}
+
+test("no route cover is the hero photo of a town it passes (that town page shows the route's card)", () => {
+  const TOWNS_DIR = path.join(__dirname, "..", "..", "content", "towns");
+  const heroes = {};
+  for (const slug of fs.readdirSync(TOWNS_DIR)) {
+    const photosFile = path.join(TOWNS_DIR, slug, "photos.json");
+    const dataFile = path.join(TOWNS_DIR, slug, "data.json");
+    if (!fs.existsSync(photosFile) || !fs.existsSync(dataFile)) continue;
+    const photos = JSON.parse(fs.readFileSync(photosFile, "utf8"));
+    const hero = (photos.photos || []).find((p) => p.src === photos.hero) || (photos.photos || [])[0];
+    if (hero) heroes[JSON.parse(fs.readFileSync(dataFile, "utf8")).area_code || slug] = hero.source;
+  }
+  for (const route of routes) {
+    const cover = photosOf(route).cover;
+    if (!cover || !cover.source) continue;
+    for (const town of route.data.towns || []) {
+      assert.notEqual(cover.source, heroes[town.area_code], `${route.slug}: cover is the hero of ${town.area_code}`);
+    }
+  }
+});
+
+const CARD_RATIO = 411 / 279;
+
+test("card photos on published town and route pages are big enough to stay crisp at 2x (800 x 540, no panoramas)", async () => {
+  const sharp = require("sharp");
+  const towns = require("./towns");
+  const signed = require("./signed-routes");
+  const photos = new Map();
+  const add = (image, where) => {
+    if (image && image.src && !/\.png$/.test(image.src)) photos.set(image.src, where);
+  };
+  for (const town of towns.TOWNS.filter((entry) => towns.townLangs(entry).length)) {
+    add(town.heroPhoto, `${town.slug} hero`);
+    for (const sight of town.sights || []) add(sight.image, `${town.slug}: ${sight.name}`);
+  }
+  for (const route of signed.ROUTES.filter((entry) => signed.routeLangs(entry).length)) {
+    add(signed.routeCover(route), `${route.slug} cover`);
+    for (const sight of route.sights || []) add(sight.image, `${route.slug}: ${sight.name}`);
+  }
+  const weak = [];
+  for (const [src, where] of photos) {
+    const { width, height } = await sharp(path.join(REBUILD, src.replace(/^\.\//, ""))).metadata();
+    // What a card (about 411 x 279 CSS px) keeps after its cover crop, at 2x.
+    const keptW = Math.min(width, height * CARD_RATIO);
+    const keptH = Math.min(height, width / CARD_RATIO);
+    if (keptW < 800 || keptH < 540 || width / height > 2) weak.push(`${where}: ${width}x${height} (${src})`);
+  }
+  assert.deepEqual(weak, [], "replace, upscale from Commons (upgrade_photos.py) or drop these");
+});

@@ -26,9 +26,23 @@ too few picks, an open question in the registry).
 | `<slug>/data.json` | the job | line, length, climb, towns, counts, picks, sights. Never edit by hand |
 | `<slug>/text.<lang>.json` | a person or a writing agent | page texts, `places` (one line per place, by id), `from` / `to` names, `status` |
 | `<slug>/curation.json` | a person, optional | `{"exclude": ["<place id>"]}` to drop a pick; for towns also `{"picks": {"stays": [ids], "food": [ids]}}` to keep hand-chosen picks ahead of the rule |
+| `<slug>/photos.json` | `route_photos.py` or a person | `cover` (photo with credit, or `kind: "map"`) for route cards and the share image; `sights`: photos for sights whose encyclopedia entry has none; `rejected`: found photos a person turned down |
 
 A page is built only when its text file has `"status": "published"` (or in a preview
 with `TOWNS_DRAFTS=true`).
+
+**Photos** (cover and missing sight photos; never touched by `export_route.py`):
+
+```bash
+python3 scripts/content-engine/route_photos.py --sights
+python3 scripts/content-engine/route_photos.py --covers
+python3 scripts/content-engine/route_photos.py --cover parenzana sight:7f00e46d "Praetorian Palace, Koper"
+```
+
+`--cover` takes `File:<Commons file>`, `sight:<id start>` or `map`. A map cover is drawn from
+the line by `rebuild/scripts/route-map-cover.js` (no tiles, no key). Covers are never a town
+page's hero photo: the route's card shows on that town page (checked in test-signed-routes.js).
+Only CC0, public domain, CC BY and CC BY-SA photos; credits go to the photo credits page.
 
 **How the job decides**
 

@@ -11,5 +11,12 @@
     }
   ],
   "hero": "./assets/images/towns/tolmin/hero.jpg",
-  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 2."
+  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 2.",
+  "sights": {
+    "_note": "Photos for sights, keyed by the start of the sight's id: one the encyclopedia entry lacks, or a better one; null drops a photo too small for a card.",
+    "0fedd952": null
+  },
+  "sights_dropped": {
+    "0fedd952": "Commons original is 600 x 450 (2026-11-30)."
+  }
 }

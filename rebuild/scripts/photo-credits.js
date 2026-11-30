@@ -59,9 +59,19 @@ function routeSection(lang) {
   const out = [];
   for (const route of signed.ROUTES.filter((entry) => signed.routeLangs(entry).includes(lang))) {
     const written = route.text[lang] || {};
-    const lines = (route.sights || [])
-      .filter((sight) => sight.image && sight.image.author)
-      .map((sight) => line((lang !== "en" && sight.local_name) || sight.name, sight.image));
+    const lines = [];
+    // The cover (route cards, share image); a map cover is our own drawing and needs no credit.
+    const cover = signed.routeCover(route);
+    if (cover && cover.author) lines.push(line(cover[`caption_${lang}`] || cover.caption || written.name || route.official_name, cover));
+    // Towns along the route show their town page's hero photo.
+    for (const stop of route.towns || []) {
+      const town = towns.TOWNS.find((entry) => (entry.area_code || entry.slug) === stop.area_code && towns.townLangs(entry).includes(lang));
+      const photo = town && town.heroPhoto;
+      if (photo && photo.author) lines.push(line(photo[`caption_${lang}`] || photo.caption || town.name, photo));
+    }
+    for (const sight of route.sights || []) {
+      if (sight.image && sight.image.author) lines.push(line((lang !== "en" && sight.local_name) || sight.name, sight.image));
+    }
     const name = written.name || route.code || route.official_name;
     if (lines.length) out.push(`### ${md(name)}\n\n${unique(lines).join("\n")}`);
   }
