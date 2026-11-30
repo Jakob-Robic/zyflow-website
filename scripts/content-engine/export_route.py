@@ -40,6 +40,9 @@ UA = {"User-Agent": "zyflow-content-engine/0.1 (route page export)"}
 # How far from the line a place may be to count as "on the route" (metres).
 REACH = {"stays": 400, "food": 300, "water": 150, "service": 1000, "sights": 1500}
 PICKS = 6
+# Photo downloads: wide enough for a card (about 400 CSS px) on a 2x screen after the crop.
+# A standard Commons thumbnail width (https://w.wiki/GHai): other widths are rate limited.
+PHOTO_WIDTH = 1920
 LEVELS = {"international": "International route", "national": "National route", "regional": "Regional route", "local": "Local route"}
 STAY_KIND = {"guesthouse": "Guesthouse", "guest_house": "Guesthouse", "bnb": "Guesthouse", "hotel": "Hotel", "apartment": "Apartment", "hostel": "Hostel", "campsite": "Campsite", "camp_site": "Campsite"}
 FOOD_KIND = {"restaurant": "Restaurant", "cafe": "Café"}
@@ -122,7 +125,8 @@ def pick_spread(rows, line_km, count=PICKS):
     return sorted(chosen, key=lambda r: r["km"])
 
 
-def commons_photo(file_name, dest_dir, dest_name, width=1280):
+def commons_photo(file_name, dest_dir, dest_name, width=None):
+    width = width or PHOTO_WIDTH
     data = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "titles": "File:" + file_name, "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": width, "format": "json"}))
     info = (list(data["query"]["pages"].values())[0].get("imageinfo") or [None])[0]
     if not info:

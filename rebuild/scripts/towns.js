@@ -558,9 +558,11 @@ function loadTowns(dir = TOWNS_DIR) {
       // without one keeps the map hero. The hero photo is not repeated further down.
       town.heroPhoto = chosen.hero ? town.photos.find((p) => p.src === chosen.hero) || null : town.photos[0] || null;
       town.bodyPhotos = town.photos.filter((p) => p !== town.heroPhoto);
+      // A chosen photo also replaces a weak encyclopedia photo, and null drops it (the info card is better than a blurry photo).
       for (const sight of town.sights) {
-        const key = Object.keys(chosen.sights || {}).find((id) => String(sight.id || "").startsWith(id));
-        if (!sight.image && key) sight.image = chosen.sights[key];
+        const key = Object.keys(chosen.sights || {}).find((id) => id !== "_note" && String(sight.id || "").startsWith(id));
+        if (key && chosen.sights[key] === null) delete sight.image;
+        else if (key) sight.image = chosen.sights[key];
       }
       return town;
     })
@@ -895,7 +897,7 @@ function placeRow(place, t) {
  * The route card without its photo: a lead mark (map pin or route colour),
  * name, a line of facts, a short description, and a foot with one figure and a link.
  */
-function infoCard({ pin, color, name, facts = [], detail = "", hours = "", desc, value = "", unit = "", link, lon, lat }) {
+function infoCard({ pin, color, name, facts = [], detail = "", hours = "", desc, value = "", unit = "", link, lon, lat, image }) {
   const meta = facts
     .filter(Boolean)
     .map(
@@ -912,7 +914,22 @@ function infoCard({ pin, color, name, facts = [], detail = "", hours = "", desc,
     ? `<a class="tour-card__cta" href="${esc(link.href)}"${link.name ? ` aria-label="${esc(link.name)}"` : ""}${link.external ? ' target="_blank" rel="noopener nofollow"' : ""}><span>${esc(link.label)}</span> <img src="./assets/images/icons/arrow-right-sm.svg" alt="" aria-hidden="true" width="18" height="18" /></a>`
     : "";
   const at = lon != null && lat != null ? ` data-lon="${esc(lon)}" data-lat="${esc(lat)}" data-name="${esc(name)}"` : "";
-  return `      <article class="tour-card town-place"${at}>
+  // An optional photo fills the route card's own media slot (as on sight cards), with its location pill.
+  const media = image
+    ? `
+        <div class="tour-card__media">
+          <img src="${esc(image.src)}" alt="${esc(image.alt || "")}" loading="lazy" decoding="async" />${
+            image.label
+              ? `
+          <div class="tour-card__loc">
+            <div class="tour-card__pin"><img src="./assets/images/icons/location.svg" alt="" aria-hidden="true" /></div>
+            <div class="tour-card__loc-text"><span>${esc(image.label)}</span></div>
+          </div>`
+              : ""
+          }
+        </div>`
+    : "";
+  return `      <article class="tour-card town-place${image ? " town-place--photo" : ""}"${at}>${media}
         <div class="tour-card__body">
           <div class="town-place__head">
             ${lead}

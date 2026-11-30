@@ -381,7 +381,7 @@ function routeEntries({ townsPublic = townsArePublicDefault() } = {}) {
         langs,
         path: (lang) => signed.routePath(route, lang),
         href: (lang) => fileHref(signed.routePath(route, lang)),
-        cover: "",
+        cover: (signed.routeCover(route) || {}).src || "",
         coords: () => signedCoords(route),
       });
     }
@@ -566,8 +566,13 @@ function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = ""
   const t = text(lang);
   const title = entry.code ? `${entry.code}: ${entry.from} – ${entry.to}` : entry.name;
   const where = [placeLabel("region", entry.region, lang), placeLabel("country", entry.country, lang)].filter(Boolean).join(", ");
+  // The route's cover (photo or map of the line) in the card's media slot, as on the featured loops.
+  const media = entry.cover
+    ? `<div class="tour-card__media">
+          <img src="${esc(entry.cover)}" alt=""${loading} />`
+    : `<div class="tour-card__media tour-card__media--plain">`;
   return `      <article class="${cls}"${data}>
-        <div class="tour-card__media tour-card__media--plain">
+        ${media}
           <div class="tour-card__loc">
             <div class="tour-card__pin"><img src="./assets/images/icons/location.svg" alt="" aria-hidden="true" /></div>
             <div class="tour-card__loc-text"><span>${esc(`${entry.from} → ${entry.to}`)}</span><span>${esc(where)}</span></div>

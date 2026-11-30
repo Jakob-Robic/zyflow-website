@@ -1,0 +1,18 @@
+{
+  "_note": "Photos for this route page, chosen by route_photos.py or by a person. The export job never writes or deletes this file. cover: the route's cover on route cards and its share image (kind photo or map). sights: a photo for a sight whose encyclopedia entry has none or a weak one, keyed by the start of the sight's id (null drops the photo). rejected: sights (by id start) whose found photo a person turned down, with the reason; the job does not look for them again. To swap a cover, run route_photos.py --cover <slug> <choice>, or edit this entry and its image by hand.",
+  "cover": {
+    "kind": "map",
+    "src": "./assets/images/signed-routes/cerknisko-jezero-rakov-skocjan/cover-map.png",
+    "chosen": "auto: map of the line (no photo near the route)"
+  },
+  "sights": {
+    "71e1c5ae": {
+      "src": "./assets/images/signed-routes/cerknisko-jezero-rakov-skocjan/chosen-71e1c5ae.jpg",
+      "author": "JYB Devot",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Postojna_Cave_4772-4773_mod.jpg",
+      "found": "by hand 2026-11-30: File:Postojna Cave 4772-4773 mod.jpg (the encyclopedia photo is 865 x 540)"
+    }
+  }
+}

@@ -11,5 +11,16 @@
     }
   ],
   "hero": "./assets/images/towns/kranjska-gora/hero.jpg",
-  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 1."
+  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 1.",
+  "sights": {
+    "_note": "Photos for sights, keyed by the start of the sight's id: one the encyclopedia entry lacks, or a better one; null drops a photo too small for a card.",
+    "9d9f9bbd": {
+      "src": "./assets/images/towns/kranjska-gora/chosen-9d9f9bbd.jpg",
+      "author": "Aleš Zdešar",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Slap_Peri%C4%8Dnik_(Ale%C5%A1_Zde%C5%A1ar).jpg",
+      "found": "by hand 2026-11-30: File:Slap Peričnik (Aleš Zdešar).jpg (the encyclopedia photo was too small or a panorama)"
+    }
+  }
 }

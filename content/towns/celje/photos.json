@@ -11,5 +11,16 @@
     }
   ],
   "hero": "./assets/images/towns/celje/hero.jpg",
-  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 1."
+  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 1.",
+  "sights": {
+    "_note": "Photos for sights, keyed by the start of the sight's id: one the encyclopedia entry lacks, or a better one; null drops a photo too small for a card.",
+    "8df9b7f3": {
+      "src": "./assets/images/towns/celje/chosen-8df9b7f3.jpg",
+      "author": "xJaM",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Celje_Celjski_grad_006.jpg",
+      "found": "by hand 2026-11-30: File:Celje Celjski grad 006.jpg (the encyclopedia photo is a panorama)"
+    }
+  }
 }
