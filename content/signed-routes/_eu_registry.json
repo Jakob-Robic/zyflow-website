@@ -1,0 +1,123 @@
+{
+ "_note": "Route pages outside Slovenia (wave 1, 2026-11-30). Each entry names the OpenStreetMap relations that make one page (several are stitched into one line); scripts/content-engine/eu/export_route_eu.py writes data.json from _data/eu. Tier 1 = known by name, long, through wave 1 towns; all pass the route-page rule (through a town with a page, 3+ confirmed places within 400 m, 10 km or longer, a real name). 'links' maps a relation to an existing page that already covers the whole route, so town pages link there instead of a duplicate. code: the code a rider sees on the signs; null where the OpenStreetMap ref is a mapper's label (CAAR).",
+ "routes": [
+  {
+   "slug": "alpe-adria-radweg",
+   "tier": 1,
+   "osm_ids": [
+    19738530
+   ],
+   "code": null,
+   "official_name": "Alpe Adria Radweg",
+   "country": "AT",
+   "start_near": [
+    13.044,
+    47.814
+   ],
+   "not_ridden": [
+    {
+     "from": [
+      13.1352,
+      47.0768
+     ],
+     "to": [
+      13.1747,
+      47.0016
+     ],
+     "why": "Riders take the Tauern railway car shuttle (Tauernschleuse) between Böckstein and Mallnitz through the tunnel; the official route says so (alpe-adria-radweg.com). Heights are not sampled there and its length is not counted."
+    }
+   ]
+  },
+  {
+   "slug": "drauradweg-r1",
+   "tier": 1,
+   "osm_ids": [
+    10102927,
+    9733289,
+    10103325
+   ],
+   "code": "R1",
+   "official_name": "Drauradweg",
+   "country": "AT",
+   "start_near": [
+    12.97,
+    46.75
+   ],
+   "why": "The three Carinthian parts of the Drauradweg (R1), Oberdrauburg to Lavamünd. The Slovenian part has its own page (drava-cycle-route); East Tyrol and Italy are left out."
+  },
+  {
+   "slug": "gailtal-radweg-r3",
+   "tier": 1,
+   "osm_ids": [
+    47952
+   ],
+   "code": "R3",
+   "official_name": "Gailtal Radweg",
+   "country": "AT",
+   "start_near": [
+    12.99,
+    46.67
+   ]
+  },
+  {
+   "slug": "fvg2-ciclovia-del-mare-adriatico",
+   "tier": 1,
+   "osm_ids": [
+    2446939
+   ],
+   "code": "FVG 2",
+   "official_name": "Ciclovia del Mare Adriatico",
+   "country": "IT",
+   "start_near": [
+    13.77,
+    45.6
+   ]
+  },
+  {
+   "slug": "fvg3-ciclovia-pedemontana",
+   "tier": 1,
+   "osm_ids": [
+    2371598
+   ],
+   "code": "FVG 3",
+   "official_name": "Ciclovia Pedemontana",
+   "country": "IT",
+   "start_near": [
+    13.62,
+    45.94
+   ]
+  },
+  {
+   "slug": "eurovelo-9-istria",
+   "tier": 1,
+   "osm_ids": [
+    21444664
+   ],
+   "code": "EV9",
+   "official_name": "EuroVelo 9, Croatian part",
+   "country": "HR",
+   "start_near": [
+    13.66,
+    45.41
+   ]
+  }
+ ],
+ "links": {
+  "1775016": {
+   "slug": "parenzana",
+   "why": "The live Parenzana page already maps the whole route, Muggia to Poreč, including Istria."
+  },
+  "9727518": {
+   "slug": "drauradweg-r1",
+   "why": "The whole Drauradweg (superroute); in Carinthia its page is the R1."
+  },
+  "195670": {
+   "slug": "alpe-adria-radweg",
+   "why": "FVG 1, Ciclovia Alpe Adria, is the Italian part of the Alpe Adria Radweg and runs on the same line."
+  }
+ },
+ "candidates_not_built": {
+  "_note": "Pass the route-page rule but wait for a later round (regional lake loops): Wörthersee Radweg R4 (1694591), Ossiacher See Radweg R2 (1165340), Millstätter See Radweg R2B (28605), Lavantradweg R10 (2232285), FVG 1 Ciclovia Alpe Adria (Italian part of the Alpe Adria Radweg, covered by its page). Not built: EuroVelo 8 in Croatia and Italy (the Croatian part runs 1,124 km far beyond Istria; the Italian record is fragmented)."
+ },
+ "_note_links_not_made": "Not linked yet (uncertain whether the OpenStreetMap relation is the same route as the Slovenian page): Kolesarska Jakobova pot – Gorenjska veja (16811911, Tarvisio) and Kolesarska Jakobova pot Slovenija Camino (Trieste)."
+}

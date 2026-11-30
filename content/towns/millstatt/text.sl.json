@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v kraju Millstatt.",
+  "intro": "Millstatt leži ob Milštatskem jezeru, na 611 m nadmorske višine. V kraju Millstatt so 4 označene kolesarske poti, med njimi Millstätter See Radweg (R2B). Izbiraš lahko med 36 preverjenimi nastanitvami in 15 lokali, bidon pa napolniš na 14 javnih točkah s pitno vodo.",
+  "routes": {
+    "title": "Kolesarske poti skozi kraj",
+    "body": "V kraju Millstatt vodijo 4 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 28 km poti Millstätter See Radweg (R2B) jih skozi občino vodi 9. Poleg teh so še 3 lokalne poti. 3 od njih so označene za gorsko kolo."
+  },
+  "stays": {
+    "title": "Kje prespati s kolesom",
+    "body": "V kraju Millstatt imaš 36 preverjenih nastanitev. Villa Margarethe je 30 metrov od poti Millstätter See Radweg (R2B). Villa Verdin je 50 metrov od poti Millstätter See Radweg (R2B)."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "V kraju Millstatt je 15 preverjenih lokalov, kjer lahko ješ. Lindenhof Wirtshaus ima odprto vsak dan od 11.00 do 23.00. Due Cuori e un Prosciutto je 20 metrov od poti Millstätter See Radweg (R2B)."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Bidon lahko napolniš na 14 javnih točkah s pitno vodo, od tega 8 točk leži manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 4. Voziš e-kolo? V kraju Millstatt ni javne polnilnice za kolesa. Najbližja je Charging Station (Radenthein), 6,2 km stran."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Dve znamenitosti sta vredni, da stopiš s kolesa. Schloss Heroldeck je 70 metrov od poti Millstätter See Radweg (R2B). Stiftsmuseum Kreuzgang Millstatt je 80 metrov od poti Millstätter See Radweg (R2B)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

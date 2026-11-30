@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Radenthein fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Radenthein liegt auf 746 m Seehöhe. Sieben beschilderte Radrouten führen durch Radenthein, darunter Millstätter See Radweg (R2B). Du hast die Wahl zwischen 13 geprüften Unterkünften und 11 Lokalen, und an 10 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Radenthein",
+    "body": "Sieben beschilderte Routen führen durch Radenthein, also folgst du einfach den Schildern aus dem Ort. Von den 28 km der Route Millstätter See Radweg (R2B) verlaufen 3 durch die Gemeinde. Dazu kommen sechs lokale Routen rund um Radenthein. Sechs davon sind für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Radenthein hast du 13 geprüfte Unterkünfte. Camping Brunner liegt 90 Meter von der Route Millstätter See Radweg (R2B) entfernt. Hotel Burgstaller liegt 120 Meter von der Route Millstätter Alm Tour (49) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Radenthein hat 11 geprüfte Lokale. s'Kunstwerk hat Mittwoch bis Montag von 07:00 bis 17:00 geöffnet. Rathaus Cafe & Bistro liegt 30 Meter von der Route Millstätter Alm Tour (49) entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 10 öffentlichen Wasserstellen auf, 7 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 3 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Radenthein hat zwei öffentliche Ladestationen für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Eine Sehenswürdigkeit lohnt einen Halt. Granatium liegt 330 Meter von der Route Millstätter Alm Tour (49) entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q53245, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/cividale-del-friuli/photo-1.jpg",
+   "author": "Mattana",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cividale_del_Friuli_005.JPG",
+   "file": "Cividale del Friuli 005.JPG",
+   "caption": "Houses and a bridge in Cividale del Friuli.",
+   "caption_de": "Häuser und eine Brücke in Cividale del Friuli.",
+   "caption_sl": "Hiše in most v Čedadu."
+  }
+ ]
+}

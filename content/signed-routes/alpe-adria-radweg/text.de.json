@@ -1,0 +1,33 @@
+{
+  "status": "draft",
+  "_note": "Entwurf vom 2026-11-30 aus data.json der Route. Vor dem Veröffentlichen von jemandem lesen lassen, der die Route kennt, und von einer deutschen Muttersprachlerin. Der Anstieg ist eine Schätzung aus Geländedaten. Sources: Route data; the train through the Tauern tunnel between Böckstein and Mallnitz and the end at Grado on the Adriatic: alpe-adria-radweg.com (the route's official site).",
+  "name": "Alpe Adria Radweg",
+  "from": "Salzburg",
+  "to": "Grado",
+  "title": "Alpe Adria Radweg: Salzburg nach Grado",
+  "lede": "381 km von Salzburg über die Alpen nach Grado an der Adria, mit etwa 1.470 m Anstieg.",
+  "intro": "Der Alpe Adria Radweg verbindet Salzburg mit Grado, 381 km im Sattel. Er führt nach Süden über Hallein, Werfen und das Gasteinertal, nimmt zwischen Böckstein und Mallnitz den Zug durch den Tauerntunnel und läuft dann an Spittal an der Drau vorbei nach Villach. In Tarvis geht es nach Italien und weiter über Malborghetto, Pontebba und Venzone nach Udine und Grado. Rechne mit etwa 1.470 m Anstieg und 1.920 m Abfahrt. Der höchste Punkt liegt auf 1.213 m bei Mallnitz.",
+  "towns": {
+    "title": "Orte entlang der Route",
+    "body": "53 Gemeinden teilen sich die Route. Villach hat das längste Stück, 22 km ab Kilometer 191. Bad Gastein und Tarvis folgen mit je 15 km, Spittal an der Drau mit 13 und Udine mit 10."
+  },
+  "stays": {
+    "title": "Wo du unterwegs schläfst",
+    "body": "362 Unterkünfte liegen höchstens 400 Meter von der Route entfernt. Das Hotel Bismarck in Bad Hofgastein liegt 120 Meter abseits bei Kilometer 94. Das Hotel Raibl in Tarvis, dem ersten Ort in Italien, liegt bei Kilometer 233, das Ambassador in Udine bei Kilometer 334."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "531 Lokale liegen höchstens 300 Meter von der Route entfernt. Der Silberkrug in Bad Gastein hat täglich von 10:00 bis 22:00 geöffnet. In Venzone liegt Allo Spiedo 40 Meter abseits bei Kilometer 289, in Udine Banshi 10 Meter abseits bei Kilometer 333."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Du kommst an 191 öffentlichen Wasserstellen vorbei, die höchstens 150 Meter von der Route entfernt liegen, 30 davon in Udine und 12 in Villach. Im Umkreis von einem Kilometer gibt es 108 Reparaturpunkte und Radläden und 58 Ladestationen für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Stopps in der Reihenfolge, in der du sie erreichst. Die Festung Hohensalzburg in Salzburg liegt 440 Meter abseits bei Kilometer 3. Die Liechtensteinklamm bei Sankt Johann im Pongau liegt 1,2 km abseits bei Kilometer 67. Die Burgruine Federaun bei Villach liegt 240 Meter abseits bei Kilometer 209. In Udine liegt die frühere Kirche San Francesco, heute ein Museum, 180 Meter abseits bei Kilometer 333."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
+  }
+}

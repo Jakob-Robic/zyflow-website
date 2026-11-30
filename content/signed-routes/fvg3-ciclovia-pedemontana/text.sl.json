@@ -1,0 +1,34 @@
+{
+  "status": "draft",
+  "_note": "Osnutek 2026-11-30 iz data.json poti. Pred objavo naj ga prebere nekdo, ki pot pozna, in naravni govorec. Vzpon je ocena iz podatkov o terenu. Sources: Route data (OpenStreetMap relation 2371598). Pedemontana is Italian for at the foot of the mountains.",
+  "name": "FVG 3 Ciclovia Pedemontana",
+  "from": "Gorica",
+  "to": "Sacile",
+  "from_gen": "Gorice",
+  "title": "FVG 3: od Gorice do kraja Sacile",
+  "lede": "170 km ob vznožju gora, od Gorice do kraja Sacile, s približno 560 m vzpona.",
+  "intro": "FVG 3, Ciclovia Pedemontana, vodi 170 km od Gorice skozi Krmin, Čedad, Humin in Maniago do krajev Aviano in Sacile. Pedemontana pomeni ob vznožju gora in pot se tega drži: približno 560 m vzpona, najvišja točka je 335 m pri kraju Montereale Valcellina.",
+  "towns": {
+    "title": "Kraji ob poti",
+    "body": "Pot si deli 33 občin. Najdaljša odseka imata Povoletto in Aviano, 12 in 11 km. Pinzano al Tagliamento ima 10, Trasaghis in Maniago po 9."
+  },
+  "stays": {
+    "title": "Kje prespati ob poti",
+    "body": "Do 400 metrov od poti je 23 nastanitev. B&B A cjase di Lise v Huminu je 90 metrov od poti pri 77. kilometru. V Avianu je Le Facchine B&B e Affittacamere 30 metrov od poti pri 153. kilometru, Hotel Due Leoni v kraju Sacile pa 90 metrov od poti na cilju."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "Do 300 metrov od poti je 57 lokalov. Pizzeria Trattoria Al Lampione v Gorici je 10 metrov od poti na začetku. V kraju Reana del Rojale, pri 58. kilometru, sta Antica Trattoria da Rochet in Ristorante Val Rojale oba do 30 metrov od poti."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Mimo poti je 58 javnih točk s pitno vodo, oddaljenih do 150 metrov, od tega 8 v Avianu ter po 6 v krajih Travesio in Sacile. Javni servisni stojali sta ob poti v Gorici in Krminu. Do kilometra od poti je 10 polnilnic za kolesa."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Postanki po vrsti, kot jih dosežeš. Goriški grad je 250 metrov od poti pri 1. kilometru, palača Coronini Cronberg pa 110 metrov od poti pri 2. kilometru. Ponte di Pinzano, most čez Tilment, je 500 metrov od poti pri 102. kilometru. V Maniagu je muzej kovaštva in nožarstva 560 metrov od poti pri 129. kilometru."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
+  }
+}

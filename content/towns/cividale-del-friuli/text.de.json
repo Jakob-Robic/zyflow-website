@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Cividale del Friuli fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Cividale del Friuli liegt auf 135 m über dem Meer. Fünf beschilderte Radrouten führen durch Cividale del Friuli, darunter Variante dei vigneti (FVG 3/d) und Ciclovia Pedemontana (FVG 3). Du hast die Wahl zwischen 20 geprüften Unterkünften und 32 Lokalen, und an 23 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Cividale del Friuli",
+    "body": "Fünf beschilderte Routen führen durch Cividale del Friuli, also folgst du einfach den Schildern aus dem Ort. Von den 57 km der Route Variante dei vigneti (FVG 3/d) verlaufen 15 durch die Gemeinde. Von den 181 km der Route Ciclovia Pedemontana (FVG 3) verlaufen 3 durch die Gemeinde. Von den 23 km der Route Amare in bici n. 3 verlaufen 3 durch die Gemeinde. Dazu kommen zwei lokale Routen rund um Cividale del Friuli."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Cividale del Friuli hast du 20 geprüfte Unterkünfte. Area Camper Cividale del Friuli liegt 60 Meter von der Route Variante dei vigneti (FVG 3/d) entfernt. Agriturismo Al Bosco Romagno liegt 90 Meter von der Route Variante dei vigneti (FVG 3/d) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Cividale del Friuli hat 32 geprüfte Lokale. Bar Trattoria Al Campanile liegt 10 Meter von der Route Variante dei vigneti (FVG 3/d) entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 23 öffentlichen Wasserstellen auf, 13 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 3 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Cividale del Friuli hat zwei öffentliche Ladestationen für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Oratorio di Santa Maria in Valle liegt 180 Meter von der Route Variante dei vigneti (FVG 3/d) entfernt. Museo archeologico nazionale in Cividale liegt 100 Meter von der Route Variante dei vigneti (FVG 3/d) entfernt. Christliches Diözesanmuseum und Schatz des Doms von Cividale del Friuli liegt 60 Meter von der Route Variante dei vigneti (FVG 3/d) entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

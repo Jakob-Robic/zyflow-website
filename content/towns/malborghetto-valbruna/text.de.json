@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Malborghetto Valbruna fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Malborghetto Valbruna liegt auf 721 m über dem Meer. Drei beschilderte Radrouten führen durch Malborghetto Valbruna, darunter Alpe Adria Radweg und Ciclovia Alpe Adria (FVG 1). Du hast die Wahl zwischen 9 geprüften Unterkünften und 12 Lokalen, und an 19 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Malborghetto Valbruna",
+    "body": "Drei beschilderte Routen führen durch Malborghetto Valbruna, also folgst du einfach den Schildern aus dem Ort. Von den 405 km der Route Alpe Adria Radweg verlaufen 10 durch die Gemeinde. Von den 170 km der Route Ciclovia Alpe Adria (FVG 1) verlaufen 10 durch die Gemeinde. Dazu kommt eine lokale Route rund um Malborghetto Valbruna. Eine davon ist für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Malborghetto Valbruna hast du 9 geprüfte Unterkünfte. Hotel Saisera liegt 160 Meter von der Route Silence Bike Tour entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Malborghetto Valbruna hat 12 geprüfte Lokale. Trattoria All'Orso liegt 170 Meter von der Route Alpe Adria Radweg entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 19 öffentlichen Wasserstellen auf, 5 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 2 Reparaturpunkte und Radläden. Der nächste Radladen ist Bikeparadies Härle in Hermagor-Pressegger See, 14 km entfernt. Mit dem E-Bike unterwegs? Malborghetto Valbruna hat zwei öffentliche Ladestationen für Räder."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Seeboden am Millstätter See fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Seeboden liegt am Millstätter See, auf 618 m Seehöhe. Zwei beschilderte Radrouten führen durch Seeboden am Millstätter See, darunter Lieserweg (R9) und Millstätter See Radweg (R2B). Du hast die Wahl zwischen 25 geprüften Unterkünften und 10 Lokalen, und an 8 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten hier",
+    "body": "Zwei beschilderte Routen führen durch Seeboden am Millstätter See, also folgst du einfach den Schildern aus dem Ort. Von den 18 km der Route Lieserweg (R9) verlaufen 8 durch die Gemeinde. Von den 28 km der Route Millstätter See Radweg (R2B) verlaufen 7 durch die Gemeinde."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Seeboden am Millstätter See hast du 25 geprüfte Unterkünfte. Seecamping Winkler liegt 70 Meter von der Route Millstätter See Radweg (R2B) entfernt. Hotel Moserhof liegt 130 Meter von der Route Millstätter See Radweg (R2B) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Seeboden am Millstätter See hat 10 geprüfte Lokale. Bachlwirt hat Freitag bis Montag von 11:30 bis 22:00 geöffnet. Habe d'Ehre! liegt 50 Meter von der Route Millstätter See Radweg (R2B) entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 8 öffentlichen Wasserstellen auf, 1 davon liegt höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 2 Reparaturpunkte und Radläden. Der nächste Radladen ist Trek in Spittal an der Drau, 4,6 km entfernt. Mit dem E-Bike unterwegs? Seeboden am Millstätter See hat eine öffentliche Ladestation für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Burg Sommeregg liegt 1,9 km von der Route Millstätter See Radweg (R2B) entfernt. Bonsaimuseum liegt 1,8 km von der Route Millstätter See Radweg (R2B) entfernt. 1. Kärntner Fischereimuseum liegt 10 Meter von der Route Millstätter See Radweg (R2B) entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

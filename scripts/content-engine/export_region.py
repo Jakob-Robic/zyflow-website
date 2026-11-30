@@ -152,7 +152,8 @@ def export(entry, today=None):
 
 
 def main():
-    registry = json.load(open(REGISTRY))["pages"]
+    # Regions outside Slovenia have their own job (eu/export_region_eu.py).
+    registry = [e for e in json.load(open(REGISTRY))["pages"] if not e.get("country")]
     args = sys.argv[1:]
     wanted = registry if args == ["--all"] else [e for e in registry if e["slug"] in args]
     if not wanted:

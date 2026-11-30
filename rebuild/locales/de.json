@@ -109,5 +109,21 @@
     "accessed": "abgerufen am {date}",
     "related": "Weitere Ratgeber",
     "fixtureNote": "Testratgeber für die Vorschau des Layouts. Er wird nie veröffentlicht."
+  },
+  "home": {
+    "faq": {
+      "footnote": "Fragen, Feedback oder ein Ort, der uns fehlt? Schreib an support@zyflow.eu. Wir lesen jede Nachricht.",
+      "contactLink": "Kontakt"
+    },
+    "appBanner": {
+      "eyebrow": "Die Zyflow App",
+      "titleHtml": "Jeder Stopp.<br />Eine Karte.",
+      "body": "Unterkünfte, Cafés, Restaurants, Ladestationen, Wasser und Radreparatur, und bei jedem siehst du, was ihn radfreundlich macht. Kostenlos für iOS und Android.",
+      "cta": "Download"
+    }
+  },
+  "alts": {
+    "appMap": "Zyflow App Karte mit radfreundlichen Orten, Ladestationen und Wasserstellen",
+    "polaroid1": "Zwei Radfahrer auf einem steinigen Bergweg"
   }
 }

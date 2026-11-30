@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Umag fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Acht beschilderte Radrouten führen durch Umag, darunter EuroVelo 8 in Kroatien und Parenzana. Du hast die Wahl zwischen 33 geprüften Unterkünften und 59 Lokalen, und an 7 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Umag",
+    "body": "Acht beschilderte Routen führen durch Umag, also folgst du einfach den Schildern aus dem Ort. Von den 1.124 km der Route EuroVelo 8 in Kroatien verlaufen 29 durch die Gemeinde. Von den 118 km der Route Parenzana verlaufen 2 durch die Gemeinde. Von den 17 km der Route Blago Umaške rivijere verlaufen 17 durch die Gemeinde. Dazu kommen fünf lokale Routen rund um Umag. Zwei davon sind für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Umag hast du 33 geprüfte Unterkünfte. Zlatna Vala liegt 10 Meter von der Route EuroVelo 8 in Kroatien entfernt. Pansion Gisella liegt 20 Meter von der Route EuroVelo 8 in Kroatien entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Umag hat 59 geprüfte Lokale. Restoran Porto Salvore hat täglich von 08:00 bis 23:00 geöffnet. La Capannina hat täglich von 12:00 bis 02:00 geöffnet. St. Andreas liegt 20 Meter von der Route Blago Umaške rivijere entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 7 öffentlichen Wasserstellen auf, 4 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 5 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Umag hat keine öffentliche Ladestation für Räder. Die nächste ist Charging Station in Buje, 9,5 km entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

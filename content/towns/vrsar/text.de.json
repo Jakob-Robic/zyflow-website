@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Vrsar fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Vrsar liegt auf 23 m über dem Meer. Drei beschilderte Radrouten führen durch Vrsar, darunter EuroVelo 8 in Kroatien und Trail of 365 Flavours (241). Du hast die Wahl zwischen 16 geprüften Unterkünften und 29 Lokalen, und an 7 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Vrsar",
+    "body": "Drei beschilderte Routen führen durch Vrsar, also folgst du einfach den Schildern aus dem Ort. Von den 1.124 km der Route EuroVelo 8 in Kroatien verlaufen 14 durch die Gemeinde. Von den 82 km der Route Trail of 365 Flavours (241) verlaufen 2 durch die Gemeinde. Dazu kommt eine lokale Route rund um Vrsar."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Vrsar hast du 16 geprüfte Unterkünfte."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Vrsar hat 29 geprüfte Lokale. Restaurant Fjord hat täglich von 10:00 bis 22:00 geöffnet."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 7 öffentlichen Wasserstellen auf, 3 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es einen öffentlichen Reparaturpunkt. Der nächste Radladen ist Bike Planet in Rovinj, 8,2 km entfernt. Mit dem E-Bike unterwegs? Vrsar hat keine öffentliche Ladestation für Räder. Die nächste ist Valamar Charging Station in Poreč, 8,6 km entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q660576, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/seeboden/photo-1.jpg",
+   "author": "Joadl3",
+   "licence": "CC BY-SA 3.0 at",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Seeboden_U_2008_0822.JPG",
+   "file": "Seeboden U 2008 0822.JPG",
+   "caption": "Seeboden on the Millstätter See.",
+   "caption_de": "Seeboden am Millstätter See.",
+   "caption_sl": "Seeboden ob Milštatskem jezeru."
+  }
+ ]
+}

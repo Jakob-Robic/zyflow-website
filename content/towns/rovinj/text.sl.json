@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Rovinju.",
+  "intro": "Rovinj leži ob Jadranskem morju. V Rovinju so 4 označene kolesarske poti, med njimi EuroVelo 8 na Hrvaškem. Izbiraš lahko med 44 preverjenimi nastanitvami in 123 lokali, bidon pa napolniš na 12 javnih točkah s pitno vodo.",
+  "routes": {
+    "title": "Kolesarske poti skozi kraj",
+    "body": "V Rovinju vodijo 4 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 1.124 km poti EuroVelo 8 na Hrvaškem jih skozi občino vodi 26. Poleg teh so še 3 lokalne poti."
+  },
+  "stays": {
+    "title": "Kje prespati s kolesom",
+    "body": "V Rovinju imaš 44 preverjenih nastanitev. CUVI appartments je 10 metrov od poti EuroVelo 8 na Hrvaškem. Ulika je 40 metrov od poti EuroVelo 8 na Hrvaškem."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "V Rovinju je 123 preverjenih lokalov, kjer lahko ješ. Trattoria Tugurio ima odprto vsak dan od 11.00 do 23.00. Da Piero ima odprto vsak dan od 11.00 do 24.00. Konoba Mofardin je 10 metrov od poti EuroVelo 8 na Hrvaškem."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Bidon lahko napolniš na 12 javnih točkah s pitno vodo, od tega 3 točke ležijo manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 2. Voziš e-kolo? V Rovinju ni javne polnilnice za kolesa. Najbližja je Valamar Charging Station (Poreč), 16 km stran."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Balbijev luk je 420 metrov od poti EuroVelo 8 na Hrvaškem. Grad Rovinj je 440 metrov od poti EuroVelo 8 na Hrvaškem. Ecomuseo della Batana je 540 metrov od poti EuroVelo 8 na Hrvaškem."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

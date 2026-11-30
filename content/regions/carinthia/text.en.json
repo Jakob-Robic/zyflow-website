@@ -1,0 +1,15 @@
+{
+ "status": "draft",
+ "_note": "Drafted 2026-11-30 from data.json (whole region: borders file, place files, OpenStreetMap routes, Open-Meteo climate) and the town pages. Lakes and rivers named only where a town's official name carries them. Needs a read before publishing.",
+ "seoTitle": "Cycling in Carinthia: routes, towns and when to go | Zyflow",
+ "seoDescription": "Cycling in Carinthia, Austria: the Drauradweg, the Alpe Adria Radweg and the lake routes, where to base yourself and the best months to ride.",
+ "sub": "Carinthia's lakes and rivers, with the Drauradweg and the Alpe Adria Radweg running through them. Know where to base yourself, which routes to ride and when to come.",
+ "card": "Lakes, the Drava and the Alpe Adria Radweg.",
+ "intro": [
+  "Carinthia's 132 municipalities share 111 signed cycle routes. The long ones are the Drauradweg, with 230 km in the region, the Alpe Adria Radweg with 117 km and EuroVelo 7 with 84 km. Regional routes follow the valleys: the Gailtal, the Mölltal, the Lavanttal and the Glan.",
+  "The towns with their own page sit by the water: Klagenfurt, Velden and Pörtschach on the Wörthersee, Millstatt and Seeboden on the Millstätter See, Finkenstein on the Faaker See, St. Kanzian on the Klopeiner See, and Villach and Spittal on the Drava."
+ ],
+ "bases": {
+  "body": "Each town below has its own page with routes, places to stay and eat, water and repair. Want flat days by a lake? Pick one of the lake towns. Want to ride the long routes? Villach and Spittal sit on both the Drauradweg and the Alpe Adria Radweg."
+ }
+}

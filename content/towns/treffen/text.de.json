@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Treffen am Ossiacher See fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Treffen liegt auf 542 m Seehöhe, die Gemeinde reicht bis an den Ossiacher See. Vier beschilderte Radrouten führen durch Treffen am Ossiacher See, darunter Ossiacher See Radweg (R2). Du hast die Wahl zwischen 9 geprüften Unterkünften und 12 Lokalen, und an 10 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten hier",
+    "body": "Vier beschilderte Routen führen durch Treffen am Ossiacher See, also folgst du einfach den Schildern aus dem Ort. Von den 47 km der Route Ossiacher See Radweg (R2) verlaufen 7 durch die Gemeinde. Dazu kommen drei lokale Routen rund um Treffen am Ossiacher See. Eine davon ist für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Treffen am Ossiacher See hast du 9 geprüfte Unterkünfte. Gasthof Lindenhof liegt 140 Meter von der Route Ossiacher See Radweg (R2) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Treffen am Ossiacher See hat 12 geprüfte Lokale. Hotel-Restaurant Kuchlerwirt hat täglich von 10:00 bis 22:00 geöffnet. Cielo hat täglich von 09:00 bis 17:00 geöffnet. Westbucht liegt 90 Meter von der Route Ossiacher See Radweg (R2) entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 10 öffentlichen Wasserstellen auf, 2 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 2 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Treffen am Ossiacher See hat zwei öffentliche Ladestationen für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Burg Treffen liegt 1,7 km von der Route Treffen-Kanzelhöhe entfernt. Pilzmuseum Treffen liegt 2,2 km von der Route Treffen-Kanzelhöhe entfernt. Schloss Treffen liegt 50 Meter von der Route Tour rund um den Oswaldiberg entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

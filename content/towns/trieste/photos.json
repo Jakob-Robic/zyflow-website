@@ -1,0 +1,16 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q546, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/trieste/photo-1.jpg",
+   "author": "Nick Savchenko from Kiev, Ukraine",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trieste_(28766391880).jpg",
+   "file": "Trieste (28766391880).jpg",
+   "caption": "A view over Trieste to the sea.",
+   "caption_de": "Blick über Triest aufs Meer.",
+   "caption_sl": "Pogled čez Trst proti morju."
+  }
+ ]
+}

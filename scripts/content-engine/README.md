@@ -135,3 +135,39 @@ TOWNS_PUBLIC=true TOWNS_DRAFTS=true node rebuild/scripts/build.js
 Outside services used: AWS terrain tiles (elevation, cached in `.terrain-tiles/`), Nominatim (end point names), Wikidata
 and Wikimedia Commons (sight names and photos). They receive coordinates, place names
 and Wikidata ids only. The review sheet's website check opens the picks' own websites.
+
+## Austria, Italy and Croatia (wave 1, 2026-11-30)
+
+The data for towns outside Slovenia stays in files under `~/Zyflow/_data/eu/` (the database
+is at its 500 MB cap). The jobs in `eu/` read those files and, for water points, sights,
+repair, chargers and the opening hours of picked places, production `pois` with SELECT only.
+Run them with the EU virtualenv (duckdb, pyarrow, shapely):
+
+```bash
+PY=~/Zyflow/_data/eu/.venv/bin/python
+$PY scripts/content-engine/eu/export_town_eu.py --wave 1        # content/towns/<slug>/data.json, 35 towns, ~15 min (Wikimedia pauses)
+$PY scripts/content-engine/eu/export_route_eu.py --tier 1       # content/signed-routes/<slug>/data.json
+$PY scripts/content-engine/eu/export_region_eu.py --all         # content/regions/{carinthia,friuli-venezia-giulia,istria}/data.json
+$PY scripts/content-engine/eu/town_photos.py --wave 1           # draft photos.json from the town's Wikidata image (never overwrites)
+python3 scripts/content-engine/eu/draft_texts_eu.py             # draft text.{en,de,sl}.json from data (only where none exists)
+```
+
+**What is whose**
+
+| File | Written by | Holds |
+|---|---|---|
+| `content/towns/_eu_wave1.json` | a person | the 35 towns: municipality id, names, slugs and the Slovenian "in" form per language, country and region names |
+| `content/towns/_eu_facts.json` | a person | one sourced sentence per town and language about where it lies (Wikidata elevation or water body, the lake in the official name) |
+| `content/signed-routes/_eu_registry.json` | a person | which OpenStreetMap relations make one route page, plus `links` to existing pages that cover a route whole (Parenzana) |
+| `content/regions/_registry.json` | a person | the region pages; entries with `country` are made by `eu/export_region_eu.py` (export_region.py skips them) |
+
+**Rules that differ from Slovenia** (each is in the job's docstring): superroutes stand for their
+stages; a whole EuroVelo route gives way to its country part (our extracts cut it); fragmented
+routes and the Italian Sentiero Italia mountain-bike stages are left out; only sign codes are
+kept as codes (R3, FVG 2, EV9; CAAR or Drau are mappers' labels); chargers count only when
+OpenStreetMap marks them for bicycles; on route pages a stretch the registry marks `not_ridden`
+(the Tauern railway on the Alpe Adria Radweg) and height samples steeper than 20% (tunnels,
+gorge walls) are left out of the climb.
+
+The copied data jobs (`eu/borders`, `eu/routes`, `eu/places`, `eu/towns`) are the ones that built
+`_data/eu/`; their READMEs say how to run them again.

@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Udine.",
+  "intro": "Udine lies at 113 m above sea level. Three signed cycle routes pass through Udine, among them Alpe Adria Radweg and Aida. You can choose from 34 places to stay and 176 places to eat that we could confirm, and refill at 155 public water points.",
+  "routes": {
+    "title": "Cycle routes through Udine",
+    "body": "Three signed routes pass through Udine, so you can follow the signs out of town instead of planning your own line. Alpe Adria Radweg runs for 10 of its 405 km through the municipality. Aida runs for 8 of its 942 km through the municipality. Ciclovia Alpe Adria (FVG 1) runs for 10 of its 170 km through the municipality."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 34 confirmed places to stay in Udine. Ambassador is 140 metres from Alpe Adria Radweg."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Udine has 176 confirmed places to eat. Love Street Food is open every day from 11:00 to 22:00. Banshi Udine is 20 metres from Alpe Adria Radweg."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 155 public water points, and 39 of them are within 150 metres of a signed route. There are 17 repair points and bike shops in town. Riding an e-bike? Udine has three public chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Three sights are worth getting off the bike for. San Francesco is 180 metres from Alpe Adria Radweg. Museo etnografico del Friuli is 230 metres from Aida. Museo del Duomo-Cattedrale di Udine is 10 metres from Alpe Adria Radweg."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

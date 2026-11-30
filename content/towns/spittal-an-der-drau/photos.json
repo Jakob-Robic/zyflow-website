@@ -1,0 +1,16 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q487500, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/spittal-an-der-drau/photo-1.jpg",
+   "author": "Hedwig Storch",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1024_Goldeck-3105.jpg",
+   "file": "1024 Goldeck-3105.jpg",
+   "caption": "The Drava valley at Spittal, seen from the Goldeck.",
+   "caption_de": "Das Drautal bei Spittal, vom Goldeck aus.",
+   "caption_sl": "Dravska dolina pri Špitalu, pogled z Goldecka."
+  }
+ ]
+}

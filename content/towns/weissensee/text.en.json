@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Weissensee.",
+  "intro": "The municipality takes its name from its lake, the Weissensee, and lies at 945 m above sea level. Five signed cycle routes pass through Weissensee, among them Kärnten Seen-Schleife: Etappe 2: Millstatt-Techendorf. You can choose from 37 places to stay and 12 places to eat that we could confirm, and refill at 11 public water points.",
+  "routes": {
+    "title": "Cycle routes through Weissensee",
+    "body": "Five signed routes pass through Weissensee, so you can follow the signs out of town instead of planning your own line. Kärnten Seen-Schleife: Etappe 2: Millstatt-Techendorf runs for 6 of its 9 km through the municipality. Four more are local routes around Weissensee. Four of them are marked for mountain bikes."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 37 confirmed places to stay in Weissensee. Die Forelle is 30 metres from Kärnten Seen-Schleife: Etappe 2: Millstatt-Techendorf. Knaller is 50 metres from Naggler Alm Runde Weissensee (W5)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Weissensee has 12 confirmed places to eat. Zimmermanns Gasthaus is 10 metres from Kärnten Seen-Schleife: Etappe 2: Millstatt-Techendorf."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 11 public water points, and 4 of them are within 150 metres of a signed route. There are 2 repair points and bike shops in town. Riding an e-bike? Weissensee has no public charger marked for bikes. The nearest is Charging Station in Stockenboi, 4.8 km away."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

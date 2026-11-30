@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Villach.",
+  "intro": "Villach lies on the Drava, at 501 m above sea level. Eleven signed cycle routes pass through Villach, among them Alpe Adria Radweg and Drauradweg. You can choose from 60 places to stay and 128 places to eat that we could confirm, and refill at 63 public water points.",
+  "routes": {
+    "title": "Cycle routes through Villach",
+    "body": "Eleven signed routes pass through Villach, so you can follow the signs out of town instead of planning your own line. Alpe Adria Radweg runs for 22 of its 405 km through the municipality. Drauradweg runs for 14 of its 508 km through the municipality. Gailtal Radweg (R3) runs for 12 of its 87 km through the municipality. Five more are local routes around Villach. Three of them are marked for mountain bikes."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 60 confirmed places to stay in Villach. Seecamping Berghof is 160 metres from Ossiacherweg (R2A)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Villach has 128 confirmed places to eat. Gasthaus Gasser is 10 metres from Tour rund um den Oswaldiberg."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 63 public water points, and 21 of them are within 150 metres of a signed route. There are 11 repair points and bike shops in town. Riding an e-bike? Villach has five public chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Three sights are worth getting off the bike for. Landskron Castle is 260 metres from Burg Tour: Nr. 13. Burgruine Federaun is 240 metres from Alpe Adria Radweg. City Museum Villach is 160 metres from Warmbaderweg (R3D)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

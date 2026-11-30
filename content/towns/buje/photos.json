@@ -1,0 +1,16 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q397724, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/buje/photo-1.jpg",
+   "author": "Sl-Ziga",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Buje1.jpg",
+   "file": "Buje1.jpg",
+   "caption": "Buje on its hill.",
+   "caption_de": "Buje auf seinem Hügel.",
+   "caption_sl": "Buje na griču."
+  }
+ ]
+}

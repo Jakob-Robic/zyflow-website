@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v kraju Treffen.",
+  "intro": "Treffen leži na 542 m nadmorske višine, občina pa sega do Osojskega jezera. V kraju Treffen so 4 označene kolesarske poti, med njimi Ossiacher See Radweg (R2). Izbiraš lahko med 9 preverjenimi nastanitvami in 12 lokali, bidon pa napolniš na 10 javnih točkah s pitno vodo.",
+  "routes": {
+    "title": "Kolesarske poti skozi kraj",
+    "body": "V kraju Treffen vodijo 4 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 47 km poti Ossiacher See Radweg (R2) jih skozi občino vodi 7. Poleg teh so še 3 lokalne poti. Ena od njih je označena za gorsko kolo."
+  },
+  "stays": {
+    "title": "Kje prespati s kolesom",
+    "body": "V kraju Treffen imaš 9 preverjenih nastanitev. Gasthof Lindenhof je 140 metrov od poti Ossiacher See Radweg (R2)."
+  },
+  "food": {
+    "title": "Kje se ustaviti in jesti",
+    "body": "V kraju Treffen je 12 preverjenih lokalov, kjer lahko ješ. Hotel-Restaurant Kuchlerwirt ima odprto vsak dan od 10.00 do 22.00. Cielo ima odprto vsak dan od 09.00 do 17.00. Westbucht je 90 metrov od poti Ossiacher See Radweg (R2)."
+  },
+  "practical": {
+    "title": "Voda, servis in polnjenje",
+    "body": "Bidon lahko napolniš na 10 javnih točkah s pitno vodo, od tega 2 točki ležita manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 2. Voziš e-kolo? V kraju Treffen sta 2 javni polnilnici za kolesa."
+  },
+  "sights": {
+    "title": "Kaj videti ob poti",
+    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Grad Trebinje je 1,7 km od poti Treffen-Kanzelhöhe. Pilzmuseum je 2,2 km od poti Treffen-Kanzelhöhe. Schloss Treffen je 50 metrov od poti Tour rund um den Oswaldiberg."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

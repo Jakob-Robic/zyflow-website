@@ -1,0 +1,16 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q375582, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/labin/photo-1.jpg",
+   "author": "A. Rehazek (user Senne)",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Labin.JPG",
+   "file": "Labin.JPG",
+   "caption": "Houses of Labin.",
+   "caption_de": "Häuser in Labin.",
+   "caption_sl": "Hiše v Labinu."
+  }
+ ]
+}

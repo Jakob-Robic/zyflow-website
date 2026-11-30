@@ -1,0 +1,16 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q1007517, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/medulin/photo-1.jpg",
+   "author": "Juloml",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Medulin_2008.JPG",
+   "file": "Medulin 2008.JPG",
+   "caption": "Medulin seen from the water.",
+   "caption_de": "Medulin vom Wasser aus.",
+   "caption_sl": "Medulin z morja."
+  }
+ ]
+}

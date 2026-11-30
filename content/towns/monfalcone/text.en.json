@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Monfalcone.",
+  "intro": "Monfalcone lies at 7 m above sea level. Three signed cycle routes pass through Monfalcone, among them EuroVelo 8 stage 8 in Italy and Aida. You can choose from 13 places to stay and 29 places to eat that we could confirm, and refill at 6 public water points.",
+  "routes": {
+    "title": "Cycle routes through Monfalcone",
+    "body": "Three signed routes pass through Monfalcone, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 stage 8 in Italy runs for 9 of its 156 km through the municipality. Aida runs for 8 of its 942 km through the municipality. Ciclovia del Mare Adriatico (FVG 2) runs for 9 of its 161 km through the municipality."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 13 confirmed places to stay in Monfalcone. B&B L’ormeggio is 280 metres from EuroVelo 8 stage 8 in Italy."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Monfalcone has 29 confirmed places to eat. Ristorante al Pesce d'Oro is 20 metres from EuroVelo 8 stage 8 in Italy."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 6 public water points, and 2 of them are within 150 metres of a signed route. There are 3 repair points and bike shops in town. Riding an e-bike? Monfalcone has one public charger marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Three sights are worth getting off the bike for. Rocca di Monfalcone is 900 metres from EuroVelo 8 stage 8 in Italy. Polo museale della cantieristica navale di Monfalcone is 660 metres from EuroVelo 8 stage 8 in Italy. Museo Carsico Geologico e Paleontologico is 400 metres from EuroVelo 8 stage 8 in Italy."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

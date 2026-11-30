@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Udine fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Udine liegt auf 113 m über dem Meer. Drei beschilderte Radrouten führen durch Udine, darunter Alpe Adria Radweg und Aida. Du hast die Wahl zwischen 34 geprüften Unterkünften und 176 Lokalen, und an 155 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Udine",
+    "body": "Drei beschilderte Routen führen durch Udine, also folgst du einfach den Schildern aus dem Ort. Von den 405 km der Route Alpe Adria Radweg verlaufen 10 durch die Gemeinde. Von den 942 km der Route Aida verlaufen 8 durch die Gemeinde. Von den 170 km der Route Ciclovia Alpe Adria (FVG 1) verlaufen 10 durch die Gemeinde."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Udine hast du 34 geprüfte Unterkünfte. Ambassador liegt 140 Meter von der Route Alpe Adria Radweg entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Udine hat 176 geprüfte Lokale. Love Street Food hat täglich von 11:00 bis 22:00 geöffnet. Banshi Udine liegt 20 Meter von der Route Alpe Adria Radweg entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 155 öffentlichen Wasserstellen auf, 39 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 17 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Udine hat drei öffentliche Ladestationen für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. San Francesco liegt 180 Meter von der Route Alpe Adria Radweg entfernt. Museo etnografico del Friuli liegt 230 Meter von der Route Aida entfernt. Museo del Duomo-Cattedrale di Udine liegt 10 Meter von der Route Alpe Adria Radweg entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

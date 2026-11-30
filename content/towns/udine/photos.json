@@ -1,0 +1,16 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q2790, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/udine/photo-1.jpg",
+   "author": "Gian77 at Italian Wikipedia",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Piazza_san_giacomo.jpg",
+   "file": "Piazza san giacomo.jpg",
+   "caption": "Piazza San Giacomo in Udine.",
+   "caption_de": "Die Piazza San Giacomo in Udine.",
+   "caption_sl": "Trg Piazza San Giacomo v Vidmu."
+  }
+ ]
+}

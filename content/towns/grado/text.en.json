@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Grado.",
+  "intro": "Grado lies at 2 m above sea level. Five signed cycle routes pass through Grado, among them EuroVelo 8 stage 8 in Italy and Alpe Adria Radweg. You can choose from 78 places to stay and 108 places to eat that we could confirm, and refill at 75 public water points.",
+  "routes": {
+    "title": "Cycle routes through Grado",
+    "body": "Five signed routes pass through Grado, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 stage 8 in Italy runs for 29 of its 156 km through the municipality. Alpe Adria Radweg runs for 6 of its 405 km through the municipality. Ciclovia del Mare Adriatico (FVG 2) runs for 30 of its 161 km through the municipality."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 78 confirmed places to stay in Grado. Hotel Ville Bianchi is 30 metres from Amare in bici n. 9. Villa Venezia is 100 metres from Amare in bici n. 9."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Grado has 108 confirmed places to eat. Al Pontil de' Tripoli is open every day from 19:00 to 22:00. Da Ovidio is 10 metres from Amare in bici n. 9."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 75 public water points, and 30 of them are within 150 metres of a signed route. There are 7 repair points and bike shops in town. Riding an e-bike? Grado has four public chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Two sights are worth getting off the bike for. Grado war memorial is 10 metres from Alpe Adria Radweg. Lapidario del Duomo di Sant'Eufemia is 40 metres from Amare in bici n. 9."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

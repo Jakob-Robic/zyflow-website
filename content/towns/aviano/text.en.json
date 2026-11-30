@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Aviano.",
+  "intro": "Aviano lies at 159 m above sea level. Three signed cycle routes pass through Aviano, among them Ciclovia Pedemontana (FVG 3) and Montanevie: Itinerario turistico nel Friuli occidentale. You can choose from 8 places to stay and 16 places to eat that we could confirm, and refill at 29 public water points.",
+  "routes": {
+    "title": "Cycle routes through Aviano",
+    "body": "Three signed routes pass through Aviano, so you can follow the signs out of town instead of planning your own line. Ciclovia Pedemontana (FVG 3) runs for 11 of its 181 km through the municipality. Montanevie: Itinerario turistico nel Friuli occidentale runs for 9 of its 91 km through the municipality. One more is a local route around Aviano."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 8 confirmed places to stay in Aviano. Le Facchine B&B e Affittacamere is 20 metres from Ciclovia Pedemontana (FVG 3). Hotel Antares is 100 metres from Montanevie: Itinerario turistico nel Friuli occidentale."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Aviano has 16 confirmed places to eat."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 29 public water points, and 9 of them are within 150 metres of a signed route. There is no public repair point in town. For a bike shop, ride to Bike Shop in San Quirino, 9.4 km away. Riding an e-bike? Aviano has no public charger marked for bikes. The nearest is Charging Station in Claut, 19 km away."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

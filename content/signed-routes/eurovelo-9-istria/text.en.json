@@ -1,0 +1,33 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from the route's data.json (OpenStreetMap line, place files, terrain tiles). Needs a read by someone who knows the route before publishing. Climb is a terrain estimate. Sources: Route data (OpenStreetMap relation 21444664); the route's name gives the Baltic to Adriatic span.",
+  "name": "EuroVelo 9 in Istria",
+  "from": "Buje",
+  "to": "Pula",
+  "title": "EuroVelo 9: Buje to Pula",
+  "lede": "125 km across inland Istria, from Buje to Pula, with about 1,040 m of climbing.",
+  "intro": "EuroVelo 9 runs from the Baltic to the Adriatic. Its Croatian part crosses Istria for 125 km, from Buje through Grožnjan, Buzet and Pazin to Vodnjan and Pula. It is a hilly ride: about 1,040 m of climbing and as much descent, with the highest point at 436 m near Pazin.",
+  "towns": {
+    "title": "Towns along the route",
+    "body": "11 municipalities share the route. Buzet has the longest stretch, 19 km from kilometre 36. Barban follows with 18 km, Oprtalj and Cerovlje with 15 each, and Buje with 12."
+  },
+  "stays": {
+    "title": "Where to stay on the route",
+    "body": "Only 9 places to stay lie within 400 metres of the route, so plan your nights. Hotel Vela Vrata in Buzet is at kilometre 45, Stancija Guran in Vodnjan at kilometre 111, and in Pula, at the end, there are three picks within about 200 metres."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "34 places to eat lie within 300 metres of the route. In Buje, Sergio is 140 metres off at kilometre 8. Konoba Mirna in Oprtalj is 50 metres off at kilometre 36."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "Water is scarce: 10 public water points lie within 150 metres of the route, 3 each in Buje and Oprtalj. There are 3 repair points within a kilometre, and the bike shop TurboSport is in Pula. Charge your e-bike in Buje at kilometre 11 or in Pula."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Stops in the order you reach them. Pietrapelosa castle near Buzet is 1.2 km off at kilometre 39. The Pazin pit is 990 metres off at kilometre 73. In Pula, at the end, the Arena is 170 metres off and Porta Gemina 370 metres off."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
+  }
+}

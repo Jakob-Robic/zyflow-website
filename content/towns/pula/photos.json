@@ -1,0 +1,16 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q4656, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/pula/photo-1.jpg",
+   "author": "Orlovic",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Pula_Aerial_View.jpg",
+   "file": "Pula Aerial View.jpg",
+   "caption": "Pula from the air, with the harbour and the Arena.",
+   "caption_de": "Pula aus der Luft, mit dem Hafen und der Arena.",
+   "caption_sl": "Pulj iz zraka, s pristaniščem in areno."
+  }
+ ]
+}

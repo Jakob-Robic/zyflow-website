@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Triest fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Triest liegt auf 2 m über dem Meer. Sechs beschilderte Radrouten führen durch Triest, darunter Etappe 8 der EuroVelo 8 in Italien und Aida. Du hast die Wahl zwischen 69 geprüften Unterkünften und 347 Lokalen, und an 249 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Triest",
+    "body": "Sechs beschilderte Routen führen durch Triest, also folgst du einfach den Schildern aus dem Ort. Von den 156 km der Route Etappe 8 der EuroVelo 8 in Italien verlaufen 26 durch die Gemeinde. Von den 942 km der Route Aida verlaufen 14 durch die Gemeinde. Von den 299 km der Route Kolesarska Jakobova pot Slovenija Camino verlaufen 11 durch die Gemeinde. Dazu kommt eine lokale Route rund um Triest."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Triest hast du 69 geprüfte Unterkünfte. DoubleTree by Hilton Trieste liegt 40 Meter von der Route Kolesarska Jakobova pot Slovenija Camino entfernt. Dependance Center Hotel liegt 50 Meter von der Route Ciclovia Variante del Carso (FVG2b) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Triest hat 347 geprüfte Lokale. Eppinger Caffè liegt 30 Meter von der Route Kolesarska Jakobova pot Slovenija Camino entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 249 öffentlichen Wasserstellen auf, 75 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 11 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Triest hat zwei öffentliche Ladestationen für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Schloss Miramare liegt 400 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt. Risiera di San Sabba liegt 570 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt. Teatro Romano di Trieste liegt 110 Meter von der Route Kolesarska Jakobova pot Slovenija Camino entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

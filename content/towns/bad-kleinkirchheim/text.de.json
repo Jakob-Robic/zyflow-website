@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Bad Kleinkirchheim fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Bad Kleinkirchheim liegt auf 1.087 m Seehöhe. Drei beschilderte Radrouten führen durch Bad Kleinkirchheim, darunter Tour um den Kolmnock (08) und Flow Country Trail Bad Kleinkirchheim. Du hast die Wahl zwischen 44 geprüften Unterkünften und 16 Lokalen, und an 3 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Bad Kleinkirchheim",
+    "body": "Drei beschilderte Routen führen durch Bad Kleinkirchheim, also folgst du einfach den Schildern aus dem Ort. Von den 23 km der Route Tour um den Kolmnock (08) verlaufen 14 durch die Gemeinde. Von den 13 km der Route Flow Country Trail Bad Kleinkirchheim verlaufen 13 durch die Gemeinde. Von den 26 km der Route Priedröf-Runde (14) verlaufen 11 durch die Gemeinde. Drei davon sind für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Bad Kleinkirchheim hast du 44 geprüfte Unterkünfte. Aparthotel Alpenlandhof liegt 80 Meter von der Route Priedröf-Runde (14) entfernt. Rosie Design Chalet liegt 170 Meter von der Route Priedröf-Runde (14) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Bad Kleinkirchheim hat 16 geprüfte Lokale. Gellius hat täglich von 11:00 bis 23:00 geöffnet. Zum Sepp hat täglich von 09:00 bis 21:00 geöffnet. Trattler's Einkehr liegt 10 Meter von der Route Tour um den Kolmnock (08) entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 3 öffentlichen Wasserstellen auf, 1 davon liegt höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es keinen öffentlichen Reparaturpunkt. Der nächste Radladen ist Armin's Radlwerkstatt in Radenthein, 7,6 km entfernt. Mit dem E-Bike unterwegs? Bad Kleinkirchheim hat eine öffentliche Ladestation für Räder."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Zwei Sehenswürdigkeiten lohnen einen Halt. Pfarrkirche Bad Kleinkirchheim liegt 330 Meter von der Route Flow Country Trail Bad Kleinkirchheim entfernt. Pfarrkirche St. Oswald ob Bad Kleinkirchheim liegt 350 Meter von der Route Priedröf-Runde (14) entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

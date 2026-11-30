@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Klagenfurt.",
+  "intro": "Klagenfurt lies on the Wörthersee, at 446 m above sea level. Twelve signed cycle routes pass through Klagenfurt, among them Görtschitztalweg (R7A) and Friesacherweg (R7). You can choose from 36 places to stay and 142 places to eat that we could confirm, and refill at 49 public water points.",
+  "routes": {
+    "title": "Cycle routes through Klagenfurt",
+    "body": "Twelve signed routes pass through Klagenfurt, so you can follow the signs out of town instead of planning your own line. Görtschitztalweg (R7A) runs for 10 of its 64 km through the municipality. Friesacherweg (R7) runs for 10 of its 54 km through the municipality. Ossiacher See Radweg (R2) runs for 9 of its 47 km through the municipality. Four more are local routes around Klagenfurt. One of them is marked for mountain bikes."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 36 confirmed places to stay in Klagenfurt. Atrigon Dachhotel is 20 metres from Friesacherweg (R7). Campingplatz Klagenfurt am Wörthersee is 110 metres from Wörthersee Radweg (R4)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Klagenfurt has 142 confirmed places to eat. La Bottega is open Monday to Saturday, 11:30 to 23:00. Le Burger is 40 metres from Friesacherweg (R7)."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 49 public water points, and 20 of them are within 150 metres of a signed route. There are 26 repair points and bike shops in town. Riding an e-bike? Klagenfurt has four public chargers marked for bikes."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Three sights are worth getting off the bike for. Museum Moderner Kunst Kärnten is 130 metres from Friesacherweg (R7). trinity column Klagenfurt is 60 metres from Friesacherweg (R7). Eboardmuseum is 250 metres from Friesacherweg (R7)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

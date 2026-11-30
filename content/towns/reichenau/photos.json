@@ -1,0 +1,16 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q662068, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. Author set by hand from the Commons file page (uploader, or the name without contact details).",
+ "photos": [
+  {
+   "src": "./assets/images/towns/reichenau/photo-1.jpg",
+   "author": "Popie",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Ebene_Reichenau.jpg",
+   "file": "Ebene Reichenau.jpg",
+   "caption": "Ebene Reichenau.",
+   "caption_de": "Ebene Reichenau.",
+   "caption_sl": "Vas Ebene Reichenau."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Finkenstein am Faaker See fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Finkenstein liegt am Faaker See, auf 662 m Seehöhe. Sechs beschilderte Radrouten führen durch Finkenstein am Faaker See, darunter Rosentalweg (R1C) und Radendorfer Radweg (R3E). Du hast die Wahl zwischen 36 geprüften Unterkünften und 16 Lokalen, und an 17 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten hier",
+    "body": "Sechs beschilderte Routen führen durch Finkenstein am Faaker See, also folgst du einfach den Schildern aus dem Ort. Von den 18 km der Route Rosentalweg (R1C) verlaufen 14 durch die Gemeinde. Von den 13 km der Route Radendorfer Radweg (R3E) verlaufen 6 durch die Gemeinde. Dazu kommen vier lokale Routen rund um Finkenstein am Faaker See. Drei davon sind für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Finkenstein am Faaker See hast du 36 geprüfte Unterkünfte. Hotel Restaurant Baumgartnerhof liegt 40 Meter von der Route Transfer entfernt. Strandcamping Gruber liegt 150 Meter von der Route Rosentalweg (R1C) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Finkenstein am Faaker See hat 16 geprüfte Lokale. Mykonos hat täglich von 12:00 bis 24:00 geöffnet. Burgschenke hat Dienstag bis Sonntag von 10:00 bis 21:00 geöffnet. Kirchenwirt liegt 20 Meter von der Route Rosentalweg (R1C) entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 17 öffentlichen Wasserstellen auf, 5 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 3 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Finkenstein am Faaker See hat keine öffentliche Ladestation für Räder. Die nächste ist Wifi Villach Charging Station in Villach, 7,2 km entfernt."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Eine Sehenswürdigkeit lohnt einen Halt. Burgruine Finkenstein liegt 430 Meter von der Route Transfer entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

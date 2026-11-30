@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Görz fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Görz liegt auf 88 m über dem Meer. Fünf beschilderte Radrouten führen durch Görz, darunter Amare in bici n. 2 und Amare in bici n. 1. Du hast die Wahl zwischen 10 geprüften Unterkünften und 59 Lokalen, und an 29 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Görz",
+    "body": "Fünf beschilderte Routen führen durch Görz, also folgst du einfach den Schildern aus dem Ort. Von den 19 km der Route Amare in bici n. 2 verlaufen 12 durch die Gemeinde. Von den 33 km der Route Amare in bici n. 1 verlaufen 10 durch die Gemeinde. Von den 181 km der Route Ciclovia Pedemontana (FVG 3) verlaufen 8 durch die Gemeinde. Dazu kommen zwei lokale Routen rund um Görz. Eine davon ist für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Görz hast du 10 geprüfte Unterkünfte. Urban Homy Gorizia liegt 20 Meter von der Route Amare in bici n. 2 entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Görz hat 59 geprüfte Lokale. Pizzeria Trattoria Al Lampione liegt 10 Meter von der Route Amare in bici n. 2 entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 29 öffentlichen Wasserstellen auf, 10 davon liegen höchstens 150 Meter von einer beschilderten Route entfernt. Im Ort gibt es 5 Reparaturpunkte und Radläden. Mit dem E-Bike unterwegs? Görz hat keine öffentliche Ladestation für Räder. Die nächste ist Charging Station in Savogna d'Isonzo-Sovodnje ob So?i, 4,8 km entfernt."
+  },
+  "sights": {
+    "title": "Was du unterwegs siehst",
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Castello di Gorizia liegt 190 Meter von der Route Amare in bici n. 2 entfernt. Palazzo Coronini Cronberg liegt 110 Meter von der Route Ciclovia Pedemontana (FVG 3) entfernt. Oslavia War Memorial liegt 100 Meter von der Route Monte Calvario-Podgora e del Collio Goriziano entfernt."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

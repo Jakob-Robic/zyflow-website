@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Medulin.",
+  "intro": "Two signed cycle routes pass through Medulin, among them EuroVelo 8 in Croatia. You can choose from 28 places to stay and 50 places to eat that we could confirm, and refill at 6 public water points.",
+  "routes": {
+    "title": "Cycle routes through Medulin",
+    "body": "Two signed routes pass through Medulin, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 in Croatia runs for 10 of its 1,124 km through the municipality. One more is a local route around Medulin."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 28 confirmed places to stay in Medulin. Apartmani Sandra is 30 metres from Banjolka (319). Centinera Resort & Camping is 80 metres from Banjolka (319)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Medulin has 50 confirmed places to eat. Pizzeria Nina is 70 metres from Banjolka (319)."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 6 public water points, and 3 of them are within 150 metres of a signed route. There are 2 repair points and bike shops in town. For a bike shop, ride to BRB Sport in Ližnjan, 4.4 km away. Riding an e-bike? Medulin has no public charger marked for bikes. The nearest is e-Spot MAX Charging Station in Pula, 7.3 km away."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "One sight is worth getting off the bike for. Rt Kamenjak is 6.2 km from EuroVelo 8 in Croatia."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

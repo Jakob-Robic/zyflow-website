@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Duino Aurisina.",
+  "intro": "Duino Aurisina lies at 144 m above sea level. Five signed cycle routes pass through Duino Aurisina, among them EuroVelo 8 stage 8 in Italy and Aida. You can choose from 18 places to stay and 31 places to eat that we could confirm, and refill at 28 public water points.",
+  "routes": {
+    "title": "Cycle routes through Duino Aurisina",
+    "body": "Five signed routes pass through Duino Aurisina, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 stage 8 in Italy runs for 10 of its 156 km through the municipality. Aida runs for 10 of its 942 km through the municipality. Ciclovia del Mare Adriatico (FVG 2) runs for 10 of its 161 km through the municipality. One more is a local route around Duino Aurisina."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 18 confirmed places to stay in Duino Aurisina. Villa Borgo Duino is 160 metres from EuroVelo 8 stage 8 in Italy. Lupinc is 190 metres from Ciclovia Variante del Carso (FVG2b)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Duino Aurisina has 31 confirmed places to eat. Il Rilketto is 20 metres from EuroVelo 8 stage 8 in Italy."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 28 public water points, and 11 of them are within 150 metres of a signed route. There is one public repair point in town. Riding an e-bike? Duino Aurisina has no public charger marked for bikes. The nearest is Repower Charging Station in Sgonico-Zgonik, 8.6 km away."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Three sights are worth getting off the bike for. Duino Mithraeum is 120 metres from EuroVelo 8 stage 8 in Italy. Old castle of Duino is 500 metres from EuroVelo 8 stage 8 in Italy. Grotta delle Torri di Slivia / Pejca v Lazcu is 580 metres from Ciclovia Variante del Carso (FVG2b)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

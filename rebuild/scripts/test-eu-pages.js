@@ -1,0 +1,170 @@
+/**
+ * Wave 1 outside Slovenia (2026-11-30): town, route and region pages for Carinthia,
+ * Friuli Venezia Giulia and Istria in English, German and Slovenian, under a country
+ * level (/cycling/austria/villach, /de/radfahren/oesterreich/villach,
+ * /sl/kolesarjenje/avstrija/beljak). Checks the texts (draft gate, no dashes, all three
+ * languages), the addresses and the built pages of a preview with drafts.
+ */
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("fs");
+const os = require("os");
+const path = require("path");
+const { execFileSync } = require("child_process");
+
+const BUILD = path.join(__dirname, "build.js");
+const CONTENT = path.join(__dirname, "..", "..", "content");
+const REGISTRY = JSON.parse(fs.readFileSync(path.join(CONTENT, "towns/_eu_wave1.json"), "utf8"));
+const ROUTES = JSON.parse(fs.readFileSync(path.join(CONTENT, "signed-routes/_eu_registry.json"), "utf8")).routes;
+const REGIONS = JSON.parse(fs.readFileSync(path.join(CONTENT, "regions/_registry.json"), "utf8")).pages.filter((p) => p.country);
+const LANGS = ["en", "de", "sl"];
+const BASE = { en: "cycling", de: "de/radfahren", sl: "sl/kolesarjenje" };
+const ROUTE_BASE = { en: "tours", de: "de/tours", sl: "sl/tours" };
+const DASHES = /[–—]|\s-\s|\s-$|^-\s/;
+
+const readJson = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
+
+/** Every string a reader sees in a text file (not the notes, not the keys). */
+function pageStrings(value, key = "") {
+  if (key.startsWith("_")) return [];
+  if (typeof value === "string") return [value];
+  if (Array.isArray(value)) return value.flatMap((v) => pageStrings(v));
+  if (value && typeof value === "object") return Object.entries(value).flatMap(([k, v]) => pageStrings(v, k));
+  return [];
+}
+
+function visibleMain(html) {
+  const main = html.slice(html.indexOf("<main"), html.indexOf("</main>"));
+  return main
+    .replace(/<script[\s\S]*?<\/script>/g, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/\s+/g, " ");
+}
+
+const townFile = (data, lang) => `${BASE[lang]}/${data.country_slugs[lang]}/${data.slugs[lang]}.html`;
+
+test("wave 1 has its 35 towns, 3 regions and route pages, each with data", () => {
+  assert.equal(REGISTRY.towns.length, 35);
+  assert.equal(REGIONS.length, 3);
+  for (const town of REGISTRY.towns) assert.ok(fs.existsSync(path.join(CONTENT, "towns", town.slugs.en, "data.json")), `${town.slugs.en}: data.json`);
+  for (const route of ROUTES) assert.ok(fs.existsSync(path.join(CONTENT, "signed-routes", route.slug, "data.json")), `${route.slug}: data.json`);
+  for (const region of REGIONS) assert.ok(fs.existsSync(path.join(CONTENT, "regions", region.slug, "data.json")), `${region.slug}: data.json`);
+});
+
+test("every wave 1 text exists in three languages, is a draft and has no dash", () => {
+  const folders = [
+    ...REGISTRY.towns.map((t) => path.join(CONTENT, "towns", t.slugs.en)),
+    ...ROUTES.map((r) => path.join(CONTENT, "signed-routes", r.slug)),
+    ...REGIONS.map((r) => path.join(CONTENT, "regions", r.slug)),
+  ];
+  for (const folder of folders) {
+    for (const lang of LANGS) {
+      const file = path.join(folder, `text.${lang}.json`);
+      assert.ok(fs.existsSync(file), `${path.basename(folder)}: text.${lang}.json`);
+      const text = readJson(file);
+      assert.equal(text.status, "draft", `${path.basename(folder)} ${lang}: still a draft`);
+      for (const line of pageStrings(text)) assert.doesNotMatch(line, DASHES, `${path.basename(folder)} ${lang}: dash in "${line.slice(0, 80)}"`);
+    }
+  }
+});
+
+test("town addresses: unique per country and language, Slovenian towns unchanged", () => {
+  for (const lang of LANGS) {
+    const seen = new Set();
+    for (const town of REGISTRY.towns) {
+      const data = readJson(path.join(CONTENT, "towns", town.slugs.en, "data.json"));
+      const key = townFile(data, lang);
+      assert.ok(!seen.has(key), `${key} used twice`);
+      seen.add(key);
+      assert.equal(data.slugs[lang], town.slugs[lang]);
+    }
+  }
+  for (const slug of ["bled", "koper", "kranjska-gora"]) {
+    const data = readJson(path.join(CONTENT, "towns", slug, "data.json"));
+    assert.equal(data.country_slugs, undefined, `${slug} stays at /cycling/${slug}`);
+  }
+});
+
+test("draft wave 1 pages are not built for the live site", () => {
+  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-eu-live-"));
+  execFileSync(process.execPath, [BUILD], {
+    env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "true", TOWNS_DRAFTS: "", SITE_INDEX: "" },
+    stdio: "pipe",
+  });
+  assert.equal(fs.existsSync(path.join(dist, "cycling/austria")), false, "no Austrian town pages while they are drafts");
+  assert.equal(fs.existsSync(path.join(dist, "de/radfahren")), false, "no German town pages while they are drafts");
+  assert.doesNotMatch(fs.readFileSync(path.join(dist, "sitemap.xml"), "utf8"), /\/cycling\/(austria|italy|croatia)|\/de\/radfahren|\/tours\/alpe-adria-radweg/);
+  assert.ok(fs.existsSync(path.join(dist, "cycling/bled.html")), "published Slovenian town still built at its address");
+});
+
+test("preview: town, route, region and country pages in three languages", async (t) => {
+  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-eu-preview-"));
+  execFileSync(process.execPath, [BUILD], {
+    env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "true", TOWNS_DRAFTS: "true", SITE_INDEX: "" },
+    stdio: "pipe",
+  });
+  const read = (rel) => fs.readFileSync(path.join(dist, rel), "utf8");
+  const english = ["Places to stay", "Common questions", "Get the app", "View route", "National route", "Local route", "Regional route", "International route", "Signed route", "in total", "Hours on their website", "signed routes in"];
+
+  for (const town of REGISTRY.towns) {
+    await t.test(town.slugs.en, () => {
+      const data = readJson(path.join(CONTENT, "towns", town.slugs.en, "data.json"));
+      for (const lang of LANGS) {
+        const html = read(townFile(data, lang));
+        const text = visibleMain(html);
+        assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `${lang}: one h1`);
+        assert.match(html, new RegExp(`<html[^>]* lang="${lang}"`), `${lang}: page language`);
+        assert.doesNotMatch(text, /\bundefined\b|\bNaN\b|\[object Object\]/, `${lang}: no broken values`);
+        assert.doesNotMatch(html, /<!-- TOWN_[A-Z]+ -->/, `${lang}: every marker replaced`);
+        for (const other of LANGS) assert.match(html, new RegExp(`hreflang="${other}"`), `${lang}: links its ${other} version`);
+        assert.match(html, /data-lang="de"/, `${lang}: the language switch offers German`);
+        assert.ok(text.includes(data.country_names[lang]), `${lang}: names the country ${data.country_names[lang]}`);
+        assert.ok(!/\bSlovenia\b|\bSlowenien\b/.test(text.split(/Towns nearby|Orte in der Nähe|Kraji v bližini/)[0].replace(/Slovenija Camino/g, "")), `${lang}: no Slovenia claim above the nearby towns`);
+        if (lang !== "en") for (const word of english) assert.ok(!text.includes(word), `${lang}: English left: "${word}"`);
+        assert.equal((html.match(/data-tour-map/g) || []).length, 1, `${lang}: one map`);
+      }
+    });
+  }
+
+  await t.test("country hubs list their towns", () => {
+    for (const [cc, country] of Object.entries(REGISTRY.countries)) {
+      for (const lang of LANGS) {
+        const hub = read(`${BASE[lang]}/${country.slugs[lang]}.html`);
+        for (const town of REGISTRY.towns.filter((x) => x.id.startsWith(cc))) {
+          assert.match(hub, new RegExp(`/${BASE[lang]}/${country.slugs[lang]}/${town.slugs[lang]}"`), `${lang} ${cc} hub lists ${town.slugs.en}`);
+        }
+      }
+    }
+    assert.match(read("cycling.html"), /href="\/cycling\/austria"/, "main hub links the Austrian hub");
+  });
+
+  await t.test("route pages", () => {
+    for (const route of ROUTES) {
+      for (const lang of LANGS) {
+        const html = read(`${ROUTE_BASE[lang]}/${route.slug}.html`);
+        const text = visibleMain(html);
+        assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `${route.slug} ${lang}: one h1`);
+        assert.doesNotMatch(text, /\bundefined\b|\bNaN\b|\bin None\b/, `${route.slug} ${lang}: no broken values`);
+        if (lang !== "en") for (const word of english) assert.ok(!text.includes(word), `${route.slug} ${lang}: English left: "${word}"`);
+      }
+    }
+    // Buje links the live Parenzana page rather than a copy of it.
+    assert.match(read("cycling/croatia/buje.html"), /href="\/tours\/parenzana"/);
+  });
+
+  await t.test("region pages", () => {
+    for (const region of REGIONS) {
+      const data = readJson(path.join(CONTENT, "regions", region.slug, "data.json"));
+      for (const lang of LANGS) {
+        const slug = (region.slugs && region.slugs[lang]) || region.slug;
+        const html = read(`${BASE[lang]}/${data.country_slugs[lang]}/${slug}.html`);
+        const text = visibleMain(html);
+        assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `${region.slug} ${lang}: one h1`);
+        assert.ok(text.includes(data.country_names[lang]), `${region.slug} ${lang}: names its country`);
+        assert.doesNotMatch(text, /\bundefined\b|\bNaN\b/, `${region.slug} ${lang}: no broken values`);
+        if (lang !== "en") for (const word of english) assert.ok(!text.includes(word), `${region.slug} ${lang}: English left: "${word}"`);
+      }
+    }
+  });
+});

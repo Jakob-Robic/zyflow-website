@@ -107,6 +107,7 @@ const TEXT = {
     signedUnit: (r) => (r.climb ? ` · ${Number(r.climb).toLocaleString("en-GB")} m` : ""),
     signedKindLabel: "Signed route",
     viewRoute: "View route",
+    to: "to",
   },
   sl: {
     crumbLabel: "Drobtinice",
@@ -121,6 +122,22 @@ const TEXT = {
     signedUnit: (r) => (r.climb ? ` · ${Number(r.climb).toLocaleString("sl-SI")} m` : ""),
     signedKindLabel: "Označena pot",
     viewRoute: "Poglej pot",
+    to: "do",
+  },
+  de: {
+    crumbLabel: "Navigationspfad",
+    routesHereTitle: "Routen ab hier",
+    routesHereLead: (town) => `Routen mit eigener Seite auf Zyflow, die in ${town.name} beginnen oder durch den Ort führen.`,
+    starts: "Beginnt hier",
+    passes: "Führt durch",
+    townsTitle: "Orte an dieser Route",
+    townsLead: "Wo die Route beginnt und durch welche Orte mit eigener Seite sie führt.",
+    viewTown: "Ort ansehen",
+    signedPrice: (r) => `${r.km} km`,
+    signedUnit: (r) => (r.climb ? ` · ${Number(r.climb).toLocaleString("de-DE")} m` : ""),
+    signedKindLabel: "Beschilderte Route",
+    viewRoute: "Route ansehen",
+    to: "bis",
   },
 };
 const text = (lang) => TEXT[lang] || TEXT.en;
@@ -371,6 +388,11 @@ function routeEntries({ townsPublic = townsArePublicDefault() } = {}) {
         name: route.official_name,
         from: route.from,
         to: route.to,
+        // The ends as the page names them in each language (Beljak, Triest), from text.<lang>.json.
+        ends: (lang) => {
+          const written = (route.text && route.text[lang]) || {};
+          return { from: written.from || route.from, to: written.to || route.to, name: written.name || route.official_name };
+        },
         climb: route.climb_m,
         country: countryIdOf(route.country || "slovenia"),
         regions,
@@ -450,7 +472,8 @@ const fileHref = (p) => `.${p}.html`;
 
 function placeCrumb(kind, id, lang) {
   if (!id) return null;
-  const pagePath = PLACE_PAGES[id] && PLACE_PAGES[id][lang];
+  // A country outside Slovenia links its town hub once that is built (towns.countryHubPath).
+  const pagePath = (PLACE_PAGES[id] && PLACE_PAGES[id][lang]) || (kind === "country" ? towns.countryHubPath(id, lang) : "");
   return { name: placeLabel(kind, id, lang), path: pagePath || "" };
 }
 
@@ -564,13 +587,15 @@ function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = ""
       </article>`;
   }
   const t = text(lang);
-  const title = entry.code ? `${entry.code}: ${entry.from} – ${entry.to}` : entry.name;
+  // No dash in page text (brand rule): "D2: Rateče → Ljubljana", the ends in the page's language.
+  const ends = entry.ends ? entry.ends(lang) : { from: entry.from, to: entry.to };
+  const title = entry.code ? `${entry.code}: ${ends.from} → ${ends.to}` : entry.name;
   const where = [placeLabel("region", entry.region, lang), placeLabel("country", entry.country, lang)].filter(Boolean).join(", ");
   return `      <article class="${cls}"${data}>
         <div class="tour-card__media tour-card__media--plain">
           <div class="tour-card__loc">
             <div class="tour-card__pin"><img src="./assets/images/icons/location.svg" alt="" aria-hidden="true" /></div>
-            <div class="tour-card__loc-text"><span>${esc(`${entry.from} → ${entry.to}`)}</span><span>${esc(where)}</span></div>
+            <div class="tour-card__loc-text"><span>${esc(`${ends.from} → ${ends.to}`)}</span><span>${esc(where)}</span></div>
           </div>
         </div>
         <div class="tour-card__body">
@@ -578,7 +603,7 @@ function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = ""
             <h3 class="tour-card__name">${esc(title)}</h3>
             <div class="tour-card__meta"><span>${esc(`${entry.km} km`)}</span><span class="motif" aria-hidden="true"></span><span>${esc(t.signedKindLabel)}</span></div>
           </div>
-          <p class="tour-card__desc">${esc(entry.name)}</p>
+          <p class="tour-card__desc">${esc(ends.name || entry.name)}</p>
           <div class="tour-card__foot">
             <p class="tour-card__price"><span>${esc(t.signedPrice(entry))}</span><span>${esc(t.signedUnit(entry))}</span></p>
             <a class="tour-card__cta" href="${href}"><span>${esc(t.viewRoute)}</span> <img src="./assets/images/icons/arrow-right-sm.svg" alt="" aria-hidden="true" /></a>
@@ -720,7 +745,11 @@ function placeSlugProblems({ townList = towns.TOWNS, routeList = null, index = P
   for (const lang of langs) {
     const seen = new Map();
     for (const town of townList) {
-      const slug = (town.slugs && town.slugs[lang]) || town.slug;
+      // Towns outside Slovenia sit under their country (/cycling/italy/trieste): a slug only has
+      // to be unique within its country, so the key is the country segment plus the slug.
+      const plain = (town.slugs && town.slugs[lang]) || town.slug;
+      const prefix = town.country_slugs ? `${town.country_slugs[lang] || town.country_slugs.en}/` : "";
+      const slug = `${prefix}${plain}`;
       const where = townPlace(town, index);
       if (seen.has(slug)) {
         const other = seen.get(slug);
@@ -729,7 +758,7 @@ function placeSlugProblems({ townList = towns.TOWNS, routeList = null, index = P
         );
       }
       seen.set(slug, { name: town.name, country: where.country });
-      const area = index.areas.get(slug);
+      const area = prefix ? null : index.areas.get(slug);
       if (area && area.country !== where.country) {
         problems.push(`Town slug "${slug}" (${town.name}, ${where.country}) is also a taxonomy place in ${area.country}; suffix one with its region.`);
       }

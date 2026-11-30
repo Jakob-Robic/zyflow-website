@@ -1,0 +1,29 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "lede": "Know where to ride, stay, eat and refill in Millstatt am See.",
+  "intro": "Millstatt lies on the Millstätter See, at 611 m above sea level. Four signed cycle routes pass through Millstatt am See, among them Millstätter See Radweg (R2B). You can choose from 36 places to stay and 15 places to eat that we could confirm, and refill at 14 public water points.",
+  "routes": {
+    "title": "Cycle routes through Millstatt am See",
+    "body": "Four signed routes pass through Millstatt am See, so you can follow the signs out of town instead of planning your own line. Millstätter See Radweg (R2B) runs for 9 of its 28 km through the municipality. Three more are local routes around Millstatt am See. Three of them are marked for mountain bikes."
+  },
+  "stays": {
+    "title": "Where to stay with your bike",
+    "body": "You have 36 confirmed places to stay in Millstatt am See. Villa Margarethe is 30 metres from Millstätter See Radweg (R2B). Villa Verdin is 50 metres from Millstätter See Radweg (R2B)."
+  },
+  "food": {
+    "title": "Where to stop and eat",
+    "body": "Millstatt am See has 15 confirmed places to eat. Lindenhof Wirtshaus is open every day from 11:00 to 23:00. Due Cuori e un Prosciutto is 20 metres from Millstätter See Radweg (R2B)."
+  },
+  "practical": {
+    "title": "Water, repair and charging",
+    "body": "You can refill a bottle at 14 public water points, and 8 of them are within 150 metres of a signed route. There are 4 repair points and bike shops in town. Riding an e-bike? Millstatt am See has no public charger marked for bikes. The nearest is Charging Station in Radenthein, 6.2 km away."
+  },
+  "sights": {
+    "title": "What to see on the way",
+    "body": "Two sights are worth getting off the bike for. Schloss Heroldeck is 70 metres from Millstätter See Radweg (R2B). Stift Millstatt Kreuzgang is 80 metres from Millstätter See Radweg (R2B)."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}

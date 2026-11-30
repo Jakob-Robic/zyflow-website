@@ -1,0 +1,16 @@
+{
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q18801, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "photos": [
+  {
+   "src": "./assets/images/towns/tarvisio/photo-1.jpg",
+   "author": "Žiga",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Trbiz.JPG",
+   "file": "Trbiz.JPG",
+   "caption": "A church in the centre of Tarvisio.",
+   "caption_de": "Eine Kirche im Zentrum von Tarvis.",
+   "caption_sl": "Cerkev v središču Trbiža."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "status": "draft",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "lede": "Wo du in Labin fährst, schläfst, isst und Wasser auffüllst.",
+  "intro": "Labin liegt auf 320 m über dem Meer. Vier beschilderte Radrouten führen durch Labin, darunter EuroVelo 8 in Kroatien. Du hast die Wahl zwischen 16 geprüften Unterkünften und 26 Lokalen, und an 2 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "routes": {
+    "title": "Radrouten durch Labin",
+    "body": "Vier beschilderte Routen führen durch Labin, also folgst du einfach den Schildern aus dem Ort. Von den 1.124 km der Route EuroVelo 8 in Kroatien verlaufen 10 durch die Gemeinde. Dazu kommen drei lokale Routen rund um Labin. Eine davon ist für Mountainbikes ausgeschildert."
+  },
+  "stays": {
+    "title": "Wo du mit dem Rad schläfst",
+    "body": "In Labin hast du 16 geprüfte Unterkünfte. Valamar Bellevue liegt 30 Meter von der Route Teran (402) entfernt. Floria Glamping liegt 90 Meter von der Route Teran (402) entfernt."
+  },
+  "food": {
+    "title": "Wo du einkehrst",
+    "body": "Labin hat 26 geprüfte Lokale. Pizzeria Pineta liegt 40 Meter von der Route EuroVelo 8 in Kroatien entfernt."
+  },
+  "practical": {
+    "title": "Wasser, Reparatur und Laden",
+    "body": "Deine Flasche füllst du an 2 öffentlichen Wasserstellen auf, keine davon liegt näher als 150 Meter an einer beschilderten Route. Im Ort gibt es keinen öffentlichen Reparaturpunkt. Der nächste Radladen ist Matić servis in Pazin, 24 km entfernt. Mit dem E-Bike unterwegs? Labin hat eine öffentliche Ladestation für Räder."
+  },
+  "places": {
+    "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
+  }
+}
