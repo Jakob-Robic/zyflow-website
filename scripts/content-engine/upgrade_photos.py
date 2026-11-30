@@ -81,14 +81,15 @@ def main():
             continue
         w, h = size(path)
         # 1200 x 800 is comfortably sharp for a card; only smaller files are fetched again.
-        if check or (w >= 1200 and h >= 800):
+        if check or (w >= 1200 and h >= 800) or w >= PHOTO_WIDTH:
             if weak(w, h):
                 left.append((os.path.relpath(path, REPO), w, h, title))
             continue
         data = get(API + urllib.parse.urlencode({"action": "query", "titles": title, "prop": "imageinfo", "iiprop": "size|url", "iiurlwidth": PHOTO_WIDTH, "format": "json"}))
         time.sleep(1)
         info = (list(data["query"]["pages"].values())[0].get("imageinfo") or [{}])[0]
-        if info.get("width", 0) > w * 1.05 and info.get("thumburl"):
+        # The thumbnail Commons serves (PHOTO_WIDTH, or the original when smaller) must be bigger than what we have.
+        if min(info.get("thumbwidth", 0), info.get("width", 0)) > w * 1.05 and info.get("thumburl"):
             body = fetch(info["thumburl"])
             with open(path, "wb") as out:
                 out.write(body)

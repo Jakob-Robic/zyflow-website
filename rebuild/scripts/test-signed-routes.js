@@ -146,6 +146,8 @@ test("no route cover is the hero photo of a town it passes (that town page shows
   }
 });
 
+const CARD_RATIO = 411 / 279;
+
 test("card photos on published town and route pages are big enough to stay crisp at 2x (800 x 540, no panoramas)", async () => {
   const sharp = require("sharp");
   const towns = require("./towns");
@@ -165,7 +167,10 @@ test("card photos on published town and route pages are big enough to stay crisp
   const weak = [];
   for (const [src, where] of photos) {
     const { width, height } = await sharp(path.join(REBUILD, src.replace(/^\.\//, ""))).metadata();
-    if (width < 800 || height < 540 || width / height > 2) weak.push(`${where}: ${width}x${height} (${src})`);
+    // What a card (about 411 x 279 CSS px) keeps after its cover crop, at 2x.
+    const keptW = Math.min(width, height * CARD_RATIO);
+    const keptH = Math.min(height, width / CARD_RATIO);
+    if (keptW < 800 || keptH < 540 || width / height > 2) weak.push(`${where}: ${width}x${height} (${src})`);
   }
   assert.deepEqual(weak, [], "replace, upscale from Commons (upgrade_photos.py) or drop these");
 });

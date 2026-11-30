@@ -48,6 +48,7 @@ REBUILD = os.path.join(REPO, "rebuild")
 API = "https://commons.wikimedia.org/w/api.php?"
 PAUSE = 1.0
 MIN_SIGHT_WIDTH = 1200  # card photos need about 800 x 540 after the crop
+CARD_RATIO = 411 / 279
 NOTE = (
     "Photos for this route page, chosen by route_photos.py or by a person. The export job never writes or deletes this file. "
     "cover: the route's cover on route cards and its share image (kind photo or map). "
@@ -291,7 +292,7 @@ def auto_cover(slug, data, photos):
 
     def wide(image):
         w, h = image_size(os.path.join(REBUILD, image["src"][2:]))
-        return h and 1.25 <= w / h <= 2 and w >= 800 and h >= 540  # crisp in a card, no panoramas
+        return h and 1.25 <= w / h <= 2 and min(w, h * CARD_RATIO) >= 800 and min(h, w / CARD_RATIO) >= 540  # crisp in a card, no panoramas
 
     good = [(s, i) for s, i in sights if s["m"] <= 800 and not MEMORIAL.search(f"{s['name']} {s.get('local_name') or ''}") and wide(i)]
     # Landscape first, then the best known kinds, then the closest to the line.
@@ -301,8 +302,9 @@ def auto_cover(slug, data, photos):
         sight, image = good[0]
         return cover_from_image(slug, image, f"{sight['name']}, {sight['town']}" if sight.get("town") else sight["name"], sight.get("local_name") and (f"{sight['local_name']}, {sight['town']}" if sight.get("town") else sight["local_name"]), f"auto: sight {sight['id'][:8]}, {sight['m']} m from the line")
     def sharp_enough(image):
+        # What a card (about 411 x 279 CSS px) keeps after its cover crop must fill it at 2x.
         w, h = image_size(os.path.join(REBUILD, image["src"][2:]))
-        return w >= 800 and h >= 540 and w / h <= 2
+        return h and min(w, h * CARD_RATIO) >= 800 and min(h, w / CARD_RATIO) >= 540 and w / h <= 2
 
     plain = [(s, i) for s, i in sights if not MEMORIAL.search(f"{s['name']} {s.get('local_name') or ''}") and sharp_enough(i)]
     if plain:

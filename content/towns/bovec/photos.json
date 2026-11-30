@@ -11,5 +11,12 @@
     }
   ],
   "hero": "./assets/images/towns/bovec/hero.jpg",
-  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 2."
+  "hero_note": "Hero photo picked 2026-11-17 from three Commons candidates (Jakob asked Claude to choose); candidate 2.",
+  "sights": {
+    "_note": "Photos for sights, keyed by the start of the sight's id: one the encyclopedia entry lacks, or a better one; null drops a photo too small for a card.",
+    "b992dbe3": null
+  },
+  "sights_dropped": {
+    "b992dbe3": "Commons original is 600 x 389 (2026-11-30)."
+  }
 }
