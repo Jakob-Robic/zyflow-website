@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Beljaku.",
-  "intro": "Beljak leži ob Dravi, na 501 m nadmorske višine. V Beljaku je 11 označenih kolesarskih poti, med njimi Alpe Adria Radweg in Dravska kolesarska pot R1. Izbiraš lahko med 60 preverjenimi nastanitvami in 128 lokali, bidon pa napolniš na 63 javnih točkah s pitno vodo.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: preoblikovano kot vzorec v slogu zgodbe (osnutek PR, ne za združitev): ista dejstva in polja, le besedilo.",
+  "lede": "Kjer se srečajo tri dolge poti: kje kolesariti, prespati in se ustaviti.",
+  "intro": "Beljak leži ob Dravi, na 501 m nadmorske višine, in tu se srečajo tri dolge poti. Po poti Alpe Adria Radweg prideš v mesto na 191. kilometru, približno na polovici med Salzburgom in Gradežem. Dravska kolesarska pot pelje ob reki naravnost skozi mesto, Ziljska kolesarska pot pa se tu konča, ko se spusti po Ziljski dolini. Zato je Beljak dober postanek na dolgi turi in dobro izhodišče za enodnevne izlete do bližnjih jezer.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Beljaku vodi 11 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 381 km poti Alpe Adria Radweg jih skozi občino vodi 21. Od 221 km poti Dravska kolesarska pot R1 jih skozi občino vodi 14. Od 85 km poti Ziljska kolesarska pot R3 jih skozi občino vodi 12. Poleg teh je še 5 lokalnih poti. 3 od njih so označene za gorsko kolo."
+    "body": "Kam zapelješ iz mesta, je odvisno od dneva, ki si ga želiš. Po poti Alpe Adria Radweg proti jugu prestopiš v Italijo pri Trbižu. Po Dravski kolesarski poti R1 ostaneš ob reki: 221 km od tirolske meje do Labota, večinoma navzdol. Ziljska kolesarska pot R3 pride 85 km po Ziljski dolini iz kraja Kötschach-Mauthen in je skoraj ravna. Za vožnjo ob jezeru izberi Ossiacher See Radweg, 47 km do Celovca s približno 120 m vzpona. Z gorskim kolesom izberi Burg Tour, 16 km dolg krog s približno 290 m vzpona. Skupaj skozi Beljak vodi 11 označenih poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Beljaku imaš 60 preverjenih nastanitev. Seecamping Berghof je 160 metrov od poti Ossiacherweg (R2A)."
+    "body": "Prenočišče izberi po poti, ki jo voziš naslednji dan. Seecamping Berghof je 160 metrov od poti Ossiacherweg, ki pelje proti Osojam (Ossiach). Gasthof Hopf je 440 metrov od Dravske kolesarske poti, Seehotel Ressmann pa 510 metrov od poti Faaker See Radweg. V Beljaku smo preverili 60 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Beljaku je 128 preverjenih lokalov, kjer lahko ješ. Gasthaus Gasser je 10 metrov od poti Tour rund um den Oswaldiberg."
+    "body": "En postanek je kar ob poti za gorska kolesa: Gasthaus Gasser je le nekaj metrov od kroga okoli Oswaldiberga in od četrtka do ponedeljka, od 11.00 do 22.30, kuha avstrijske jedi. Ob poti Alpe Adria Radweg ima kavarna La Mattina kavo in torte ob delavnikih od 8.00 do 17.00, ob sobotah pa do 14.00. Restavracija Delphi, 120 metrov od iste poti, kuha grške jedi in ima mize zunaj. V Beljaku smo preverili 128 lokalov, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bidon lahko napolniš na 63 javnih točkah s pitno vodo, od tega 21 točk leži manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 11. Voziš e-kolo? V Beljaku je 5 javnih polnilnic za kolesa."
+    "body": "Vode je dovolj: v Beljaku je 63 javnih točk s pitno vodo, 21 od njih je manj kot 150 metrov od označene poti. Če se kaj pokvari, sta v mestu dve javni servisni postaji in devet kolesarskih trgovin. Voziš e-kolo? Pet javnih polnilnic je označenih za kolesa."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Grad Vajškra je 260 metrov od poti Burg Tour: Nr. 13. Burgruine Federaun je 240 metrov od poti Alpe Adria Radweg. Museum der Stadt Villach je 160 metrov od poti Warmbaderweg (R3D)."
+    "body": "Trije postanki so vredni, da stopiš s kolesa, vsi blizu poti. Južno od mesta, ob poti Alpe Adria Radweg, so razvaline gradu Federaun 240 metrov od poti. Ob poti Burg Tour stojijo razvaline gradu Vajškra 260 metrov od poti, severovzhodno od Beljaka. V mestu je mestni muzej 160 metrov od poti Warmbaderweg."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
