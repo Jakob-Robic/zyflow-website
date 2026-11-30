@@ -939,12 +939,12 @@ def main() -> None:
         data["home"]["adventures"]["cards"] = FEATURED_HOME[lang]
         # listing hero
         if lang == "en":
-            data["tours"]["hero"]["title"] = "cycling routes across gorenjska"
+            data["tours"]["hero"]["title"] = "cycling routes in four countries"
             data["tours"]["hero"]["lede"] = (
                 "Twenty rides from Kranj, Tržič and Jezersko — lake loops, alpine passes and quiet gravel. Pick a route, then open it in Zyflow."
             )
             data["meta"]["pages"]["tours"] = {
-                "title": "Zyflow: Cycling Routes in Gorenjska",
+                "title": "Zyflow: Cycling Routes in Slovenia, Austria, Italy and Croatia",
                 "description": "20 cycling routes across Kranj, Tržič and Jezersko. Open any route in Zyflow.",
             }
         else:

@@ -21,8 +21,8 @@
         "description": "Meet the team behind Zyflow, the app for finding bike-friendly stays, coffee stops, restaurants and chargers. Made in Slovenia by HERKO d.o.o."
       },
       "tours": {
-        "title": "Zyflow: Cycling Routes in Gorenjska",
-        "description": "20 cycling routes across Kranj, Tržič and Jezersko. Open any route in Zyflow."
+        "title": "Zyflow: Cycling Routes in Slovenia, Austria, Italy and Croatia",
+        "description": "Cycling routes in Slovenia, Austria, Italy and Croatia, with places to stay, eat and fill water along the way. Open any route in Zyflow."
       },
       "tour": {
         "title": "Zyflow: Cycling Routes",
@@ -513,10 +513,10 @@
   },
   "tours": {
     "hero": {
-      "title": "cycling routes across gorenjska",
-      "lede": "Twenty rides from Kranj, Tržič and Jezersko, lake loops, alpine passes and quiet gravel. Pick a route, then open it in Zyflow.",
+      "title": "cycling routes in four countries",
+      "lede": "Hand picked rides around Kranj, Tržič and Jezersko, and signed cycle routes across Slovenia, Austria, Italy and Croatia. Pick a route, then open it in Zyflow.",
       "quals": [
-        "20 Gorenjska routes",
+        "Routes in 4 countries",
         "GPX and descriptions ready",
         "Open in Zyflow",
         "iOS & Android",
