@@ -388,6 +388,7 @@
       "kayak": "austria",
       "fourwd": "italy",
       "cta": "See routes",
+      "ctaCountry": "Towns and routes",
       "comingSoon": "routes coming soon",
       "comingSoonHint": "Places live, routes in progress"
     },

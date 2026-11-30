@@ -54,6 +54,7 @@ const {
 const {
   injectTown,
   TOWN_BASE,
+  countryHubPath,
   assertTownsBuildable,
   townSitemapDate,
   townStructuredNodes,
@@ -824,7 +825,12 @@ function injectGuides(html, page, locale, messages) {
   const townsIndex = PAGES.some((p) => p.townHub && p.townLang === locale) ? TOWN_BASE[locale] : TOWN_BASE.en;
   return html
     .replaceAll("{{guidesIndex}}", GUIDE_BASE[locale] || GUIDE_BASE.en)
-    .replaceAll("{{townsIndex}}", townsIndex);
+    .replaceAll("{{townsIndex}}", townsIndex)
+    // A country's towns page in this language (homepage country cards); while a country
+    // has no published town in this language, its routes on /tours instead.
+    .replace(/\{\{countryHub:([a-z]+)\}\}/g, (_, id) =>
+      countryHubPath(id, locale) || `${locale === "en" ? "" : `/${locale}`}/tours?country=${id}`
+    );
 }
 
 function galleryFigure(src) {
