@@ -69,10 +69,7 @@ const ROUTES = [
     "difficulty": "intermediate",
     "region": "slovenia",
     "cover": "./assets/images/tours/jezerski-vrh/cover.jpg",
-    "gallery": [
-      "./assets/images/tours/jezerski-vrh/gallery/01.jpg",
-      "./assets/images/tours/jezerski-vrh/gallery/02.jpg"
-    ],
+    "gallery": [],
     "gpx": "./assets/gpx/jezerski-vrh.gpx",
     "deepLink": "https://navigate.zyflow.eu/login?next=/route/jezerski-vrh",
     "featuredHome": false,
@@ -363,10 +360,7 @@ const ROUTES = [
     "difficulty": "easy",
     "region": "slovenia",
     "cover": "./assets/images/tours/mali-vrh/cover.jpg",
-    "gallery": [
-      "./assets/images/tours/mali-vrh/gallery/01.jpg",
-      "./assets/images/tours/mali-vrh/gallery/02.jpg"
-    ],
+    "gallery": [],
     "gpx": "./assets/gpx/mali-vrh.gpx",
     "deepLink": "https://navigate.zyflow.eu/login?next=/route/mali-vrh",
     "featuredHome": true,
@@ -386,10 +380,7 @@ const ROUTES = [
     "difficulty": "intermediate",
     "region": "slovenia",
     "cover": "./assets/images/tours/ravenska-kocna/cover.jpg",
-    "gallery": [
-      "./assets/images/tours/ravenska-kocna/gallery/01.jpg",
-      "./assets/images/tours/ravenska-kocna/gallery/02.jpg"
-    ],
+    "gallery": [],
     "gpx": "./assets/gpx/ravenska-kocna.gpx",
     "deepLink": "https://navigate.zyflow.eu/login?next=/route/ravenska-kocna",
     "featuredHome": false,
@@ -409,10 +400,7 @@ const ROUTES = [
     "difficulty": "easy",
     "region": "slovenia",
     "cover": "./assets/images/tours/spodnji-virnik/cover.jpg",
-    "gallery": [
-      "./assets/images/tours/spodnji-virnik/gallery/01.jpg",
-      "./assets/images/tours/spodnji-virnik/gallery/02.jpg"
-    ],
+    "gallery": [],
     "gpx": "./assets/gpx/spodnji-virnik.gpx",
     "deepLink": "https://navigate.zyflow.eu/login?next=/route/spodnji-virnik",
     "featuredHome": false,

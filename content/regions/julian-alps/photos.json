@@ -1,0 +1,12 @@
+{
+  "_note": "The region's own photo (one photo, one page; Jakob, 2026-12-01): its hero and its region card. Chosen by hand on Wikimedia Commons, 2560 px.",
+  "hero": {
+    "src": "./assets/images/regions/julian-alps/hero.jpg",
+    "author": "dziambel from Polska",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Slovenia..._Trenta_Valley_(29153495512).jpg",
+    "caption": "The Trenta valley",
+    "caption_sl": "Dolina Trenta"
+  }
+}

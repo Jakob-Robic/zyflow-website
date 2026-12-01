@@ -3,13 +3,13 @@
   "cover": {
     "kind": "photo",
     "src": "./assets/images/signed-routes/spa-cycle-route-d8/cover.jpg",
-    "author": "Lan G.",
+    "author": "LeaBabič",
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grad_Oto%C4%8Dec_in_most_%C4%8Dez_Krko.jpg",
-    "caption": "Otočec Castle on the Krka",
-    "caption_sl": "Grad Otočec",
-    "chosen": "by hand: sight 9386c8ce"
+    "source": "https://commons.wikimedia.org/wiki/File:Bizeljsko_-_pogled_od_sv._Vida.jpg",
+    "caption": "Bizeljsko from St Vitus's Church",
+    "caption_sl": "Bizeljsko s pogledom od sv. Vida",
+    "chosen": "by hand: File:Bizeljsko_-_pogled_od_sv._Vida.jpg (2026-12-01, one photo, one page: the old cover was a town page's sight photo)"
   },
   "sights": {
     "9386c8ce": {

@@ -499,57 +499,68 @@ function townPage(town, lang) {
 
 const townPhoto = (town, lang) => (townPage(town, lang) || {}).heroPhoto || null;
 
-/** A town photo's caption in this language ("" when that language has none). */
+/**
+ * One photo, one page (Jakob, 2026-11-30, confirmed 2026-12-01: "Yes, give each route its own
+ * photo"). A sight photo belongs to exactly one page:
+ *   1. a published town page that lists the sight (the town page shows every sight it lists);
+ *   2. else the route whose cover it is;
+ *   3. else the route that passes nearest to the sight (ties: slug order).
+ * A route page shows only the sight photos it owns; any other sight is a plain card. Town photos
+ * appear on a route page only as town cards, which link to the town page that owns them.
+ * Checked on the built site by test-photo-reuse.js.
+ */
+const photoKey = (image) => (image && (image.source || image.src)) || "";
+let sightOwners = null;
+function sightPhotoOwner(image) {
+  if (!sightOwners) {
+    sightOwners = new Map();
+    for (const town of towns.TOWNS) {
+      if (!towns.townLangs(town).length) continue;
+      for (const sight of town.sights || []) if (sight.image && sight.image.src && !sightOwners.has(photoKey(sight.image))) sightOwners.set(photoKey(sight.image), `town:${town.slug}`);
+    }
+    const published = ROUTES.filter((route) => routeLangs(route).length);
+    for (const route of published) {
+      const cover = routeCover(route);
+      if (cover && cover.kind !== "map" && !sightOwners.has(photoKey(cover))) sightOwners.set(photoKey(cover), `route:${route.slug}`);
+    }
+    const claims = published
+      .flatMap((route) => (route.sights || []).filter((sight) => sight.image && sight.image.src).map((sight) => ({ slug: route.slug, m: Number(sight.m) || 0, key: photoKey(sight.image) })))
+      .sort((a, b) => a.m - b.m || a.slug.localeCompare(b.slug));
+    for (const claim of claims) if (!sightOwners.has(claim.key)) sightOwners.set(claim.key, `route:${claim.slug}`);
+  }
+  return sightOwners.get(photoKey(image)) || null;
+}
+
+/** True when this route page shows the sight with its photo (it owns the photo). */
+const ownsSightPhoto = (route, sight) => Boolean(sight && sight.image && sight.image.src) && sightPhotoOwner(sight.image) === `route:${route.slug}`;
+
+/** A photo's caption in this language ("" when that language has none). */
 const captionIn = (photo, lang) => (lang === "en" ? photo.caption : photo[`caption_${lang}`]) || "";
 
 /**
- * The photo under the intro (Jakob, 2026-11-30: "always place an image here"): a photo of a town
- * on the route, from that town page's photos between sections (route pages show the towns' hero photos only),
- * captioned in every language the route page has, never the route's cover or one of its sight
- * photos. Routes take turns: a photo already under another route's intro goes to the back.
- * A route without one borrows its first sight photo, which the sights rail then shows as a plain
- * card; a route with neither keeps the slot empty. Returns { photo, sightId } per route slug.
+ * The photo under the intro (Jakob, 2026-11-30: "always place an image here"), always the route's
+ * own: its cover photo (shown nowhere else as content; route cards elsewhere link here), else the
+ * first sight photo it owns. The sight whose photo moved up is a plain card in the sights rail,
+ * so the page never shows one photo twice. A route with neither keeps the slot empty.
+ * Returns { photo, sightId }.
  */
-let introPicks = null;
 function routeIntroPhoto(route) {
-  if (!introPicks) {
-    introPicks = new Map();
-    const taken = new Set();
-    for (const entry of ROUTES) {
-      const langs = routeLangs(entry);
-      if (!langs.length) continue;
-      const shown = new Set([entry.cover && entry.cover.source, ...(entry.sights || []).map((sight) => sight.image && sight.image.source)].filter(Boolean));
-      const candidates = [];
-      for (const stop of entry.towns || []) {
-        const page = towns.TOWNS.find((town) => (town.area_code || town.slug) === stop.area_code && langs.every((lang) => towns.townLangs(town).includes(lang)));
-        // The town's photos between sections first: its intro photo already opens its own page.
-        const body = (page && page.bodyPhotos) || [];
-        for (const photo of [...body.slice(1), ...body.slice(0, 1)]) {
-          if (!shown.has(photo.source) && langs.every((lang) => captionIn(photo, lang))) candidates.push(photo);
-        }
-      }
-      const pick = candidates.find((photo) => !taken.has(photo.src)) || candidates[0];
-      if (pick) {
-        taken.add(pick.src);
-        introPicks.set(entry.slug, { photo: pick, sightId: null });
-        continue;
-      }
-      const sight = (entry.sights || []).find((x) => x.image && x.image.src);
-      introPicks.set(entry.slug, sight ? { photo: sight.image, sightId: sight.id } : { photo: null, sightId: null });
-    }
+  const cover = routeCover(route);
+  if (cover && cover.kind !== "map") {
+    const same = (route.sights || []).find((sight) => sight.image && photoKey(sight.image) === photoKey(cover));
+    return { photo: cover, sightId: same ? same.id : null };
   }
-  return introPicks.get(route.slug) || { photo: null, sightId: null };
+  const sight = (route.sights || []).find((x) => ownsSightPhoto(route, x));
+  return sight ? { photo: sight.image, sightId: sight.id } : { photo: null, sightId: null };
 }
 
-/** The intro photo with its caption in this language (a borrowed sight photo is captioned with the sight's name). */
+/** The intro photo with its caption in this language (a sight photo is captioned with the sight's name). */
 function introPhotoIn(route, lang) {
   const { photo, sightId } = routeIntroPhoto(route);
   if (!photo) return null;
-  if (sightId) {
-    const sight = route.sights.find((x) => x.id === sightId);
-    return { ...photo, caption: (sight && sight.name) || "" };
-  }
-  return { ...photo, caption: captionIn(photo, lang) };
+  const sight = sightId ? route.sights.find((x) => x.id === sightId) : null;
+  const sightName = sight ? (lang !== "en" && ((sight.names && sight.names[lang]) || sight.local_name)) || sight.name : "";
+  return { ...photo, caption: captionIn(photo, lang) || sightName || "" };
 }
 
 /** A town on the route: links to its town page where one is published in this language. */
@@ -680,7 +691,7 @@ function renderBody(route, t, lang, written) {
   const intro = introPhotoIn(route, lang);
   const { sightId: movedId } = routeIntroPhoto(route);
   const sights = route.sights.map((sight) =>
-    sight.image && !(movedId && sight.id === movedId)
+    ownsSightPhoto(route, sight) && !(movedId && sight.id === movedId)
       ? sightCard(
           {
             ...sight,
@@ -952,6 +963,7 @@ module.exports = {
   signedRouteLlmsLines,
   routeCover,
   introPhotoIn,
+  ownsSightPhoto,
   signedRouteOgSources,
   localRoute,
   // Shared with routes-places.js (the /tours list and the route ↔ town links).

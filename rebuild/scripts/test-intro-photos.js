@@ -19,15 +19,14 @@ const { ROUTES: DESCRIBED } = require("./routes");
 
 /**
  * Pages allowed to keep the slot empty, with the reason. A town with no photo of its own and no
- * sight photo, or a route with no gallery, no town photo and no sight photo, belongs here.
- * 2026-11-30: the Tržič network routes have no gallery photos and ride through no town that has
- * a page (Tržič, Jezersko and Naklo have none yet); a Tržič town page or gallery photos from
- * Visit Tržič (the source already cleared for their covers) would fill them.
+ * sight photo, or a route with no photo of its own, belongs here. Since 2026-12-01 (one photo, one
+ * page; see test-photo-reuse.js) a route never borrows a town's photo, so a described route
+ * without gallery photos of its own (the Tržič network, the Radovljica loops, the Jezersko
+ * routes, whose gallery photos were each other's covers) keeps the slot empty.
  */
-const NO_GALLERY_NO_TOWN = "no gallery photo and no town page on the route (Tržič network)";
+const NO_GALLERY = "no gallery photo of its own (town photos belong to their town page)";
 const NO_PHOTO = new Map(
-  ["k11-planine-pod-kosuto", "k16-trzic-jezersko", "k21-dom-pod-storzicem", "k35-prelaz-ljubelj", "k51-udin-borst", "k52-pot-treh-zvonov", "k53-kriva-jelka", "k55-gozd-udin-borst"]
-    .flatMap((slug) => [[`/tours/${slug}`, NO_GALLERY_NO_TOWN], [`/sl/tours/${slug}`, NO_GALLERY_NO_TOWN]])
+  DESCRIBED.filter((route) => !route.gallery.length).flatMap((route) => [[`/tours/${route.slug}`, NO_GALLERY], [`/sl/tours/${route.slug}`, NO_GALLERY]])
 );
 
 let dist;

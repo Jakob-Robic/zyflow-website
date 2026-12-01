@@ -337,6 +337,11 @@ function loadRegions(dir = REGIONS_DIR) {
       const dataFile = path.join(folder, "data.json");
       if (!fs.existsSync(dataFile)) return null;
       const region = { ...readJson(dataFile), slugs: entry.slugs || {}, names: entry.name, text: {} };
+      // The region's own photo (photos.json, chosen by a person): its hero and the photo on its
+      // region card. One photo, one page (Jakob, 2026-12-01): a region never shows a town's photo
+      // as its own; town photos appear here only as cards and mosaic tiles that link to the town.
+      const photosFile = path.join(folder, "photos.json");
+      region.photos = fs.existsSync(photosFile) ? readJson(photosFile) : {};
       for (const lang of LANGS) {
         const file = path.join(folder, `text.${lang}.json`);
         if (fs.existsSync(file)) region.text[lang] = readJson(file);
@@ -498,7 +503,9 @@ function sightPhotos(r) {
   for (const town of r.baseTowns) {
     for (const sight of town.sights) {
       const label = (r.lang !== "en" && ((sight.names && sight.names[r.lang]) || sight.local_name)) || sight.name;
-      if (sight.image) out.push({ src: sight.image.src, name: sight.name, town: town.name, caption: `${label}, ${town.name}` });
+      // The tile links to the town page that owns the photo (its sight card there).
+      const href = `.${towns.townPath(town, r.lang)}.html`;
+      if (sight.image) out.push({ src: sight.image.src, name: sight.name, town: town.name, href, caption: `${label}, ${town.name}` });
     }
   }
   return out;
@@ -593,7 +600,7 @@ function slLevel(level) {
 }
 
 function areaCard(page, t, lang) {
-  const photo = page.baseTowns.length ? sightPhotos(page)[0] || townPhoto(page.baseTowns[0], lang) : null;
+  const photo = heroPhoto(page, lang);
   const href = `.${regionPath(page, lang)}.html`;
   const label = page.kind === "region" ? t.viewRegion : t.viewArea;
   const written = page.written || {};
@@ -709,7 +716,7 @@ function mosaic(r, t) {
   if (items.length < 5) return "";
   items = items.slice(0, 5);
   const cells = items
-    .map((p, i) => `<figure class="region-mosaic__cell${i ? "" : " region-mosaic__cell--big"}">${cardPicture(p, i ? "(max-width: 720px) 50vw, 320px" : "(max-width: 720px) 100vw, 640px")}<figcaption class="region-mosaic__cap">${esc(p.caption)}</figcaption></figure>`)
+    .map((p, i) => `<figure class="region-mosaic__cell${i ? "" : " region-mosaic__cell--big"}"><a class="region-mosaic__link" href="${esc(p.href)}">${cardPicture(p, i ? "(max-width: 720px) 50vw, 320px" : "(max-width: 720px) 100vw, 640px")}<figcaption class="region-mosaic__cap">${esc(p.caption)}</figcaption></a></figure>`)
     .join("");
   return `      <div class="town-block" id="pictures"><div class="region-mosaic" role="group" aria-label="${esc(t.mosaicLabel(r))}">${cells}</div></div>`;
 }
@@ -777,11 +784,12 @@ function crumbs(r, lang) {
   ];
 }
 
-/** The region's hero photo (the written hero town's, else the first base town with a hero photo). */
+/** The region's own hero photo (photos.json), captioned in this language, or null. */
 function heroPhoto(r, lang) {
-  const byName = (slug) => r.baseTowns.find((x) => x.slug === slug);
-  const heroTown = byName(r.written.hero) || r.baseTowns.find((x) => x.heroPhoto) || r.baseTowns[0];
-  return heroTown ? townPhoto(heroTown, lang) : null;
+  const own = r.photos && r.photos.hero;
+  if (!own || !own.src) return null;
+  const caption = (lang === "en" ? own.caption : own[`caption_${lang}`]) || own.caption || "";
+  return { ...own, caption, alt: caption || r.name };
 }
 
 /** Share-image crops for region pages, from the hero photo: [{ slug, file }] with file relative to rebuild/. */
@@ -796,11 +804,8 @@ function regionOgSources() {
 
 function renderHero(r, t, lang) {
   const w = r.written;
-  const byName = (slug) => r.baseTowns.find((x) => x.slug === slug);
-  const heroTown = byName(w.hero) || r.baseTowns.find((x) => x.heroPhoto) || r.baseTowns[0];
+  // The hero card has no thumbnail: it showed another town's hero photo, which belongs to that town page.
   const photo = heroPhoto(r, lang);
-  const thumbTown = byName(w.thumb) || r.baseTowns.find((x) => x !== heroTown && x.heroPhoto);
-  const thumb = thumbTown ? townPhoto(thumbTown, lang) : null;
   const cta = r.kind === "region" && r.baseTowns.length ? { href: "#bases", label: w.cta || t.cta } : { href: "#routes", label: w.cta || t.ctaArea };
   return `<section class="hero section town-hero" data-section="region.hero">
   ${places().renderCrumbs(crumbs(r, lang), lang, "crumbs--photo")}
@@ -817,8 +822,7 @@ function renderHero(r, t, lang) {
       <p class="hero__sub">${esc(w.sub || t.sub(r))}</p>
       <a class="btn btn--primary" href="${cta.href}">${esc(cta.label)}</a>
     </div>
-    <aside class="hero__card">${thumb ? `
-      <div class="hero__card-media"><img class="hero__card-thumb" src="${esc(thumb.src)}" alt="" sizes="(max-width: 720px) 80vw, 140px" loading="lazy" /></div>` : ""}
+    <aside class="hero__card">
       <div class="hero__card-body">
         <div class="hero__card-label">${MOTIF}<span>${esc(t.cardLabel(r))}</span></div>
         <div>

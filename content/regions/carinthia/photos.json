@@ -1,0 +1,13 @@
+{
+  "_note": "The region's own photo (one photo, one page; Jakob, 2026-12-01): its hero and its region card. Chosen by hand on Wikimedia Commons, 2560 px.",
+  "hero": {
+    "src": "./assets/images/regions/carinthia/hero.jpg",
+    "author": "Uoaei1",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Burg_Hochosterwitz_Westseite_02a.jpg",
+    "caption": "Hochosterwitz Castle",
+    "caption_sl": "Grad Ostrovica",
+    "caption_de": "Burg Hochosterwitz"
+  }
+}

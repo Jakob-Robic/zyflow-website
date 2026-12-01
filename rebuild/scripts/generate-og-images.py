@@ -16,9 +16,6 @@ OUT = Path(__file__).resolve().parents[1] / "assets" / "images" / "og" / "tours"
 TARGET = (1200, 630)
 ASPECT = TARGET[0] / TARGET[1]
 
-# mali-vrh/gallery/01.jpg and ravenska-kocna/gallery/02.jpg are the same
-# 1920×471 Jezersko banner, with a large wordmark. They are not used.
-#
 # k53-kriva-jelka's only photo is a group portrait. The page uses the site
 # hero instead of an Open Graph crop.
 # k43-dobrca's cover is a brochure. This box is the meadow and hillside

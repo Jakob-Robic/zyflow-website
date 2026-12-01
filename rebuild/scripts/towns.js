@@ -2041,8 +2041,9 @@ function countriesRow(lang) {
     .map((country) => {
       const listed = hubTowns(lang, country.id);
       const local = listed.map((town) => localTown(town, lang));
-      const photoTown = local.find((town) => town.heroPhoto) || local.find((town) => town.sights.some((x) => x.image));
-      const photo = photoTown ? photoTown.heroPhoto || { src: photoTown.sights.find((x) => x.image).image.src, caption: photoTown.name } : null;
+      // No photo: a town's photo belongs to its town page, and this card links to the country
+      // (one photo, one page; Jakob, 2026-12-01).
+      const photo = null;
       const name = country.names[lang] || country.names.en;
       const href = `.${countryHubPathFor(country, lang)}.html`;
       const regions = [...new Set(local.map((town) => town.regionLabel))];
