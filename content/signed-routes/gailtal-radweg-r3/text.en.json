@@ -5,27 +5,27 @@
   "from": "Kötschach-Mauthen",
   "to": "Villach",
   "title": "Gailtal Radweg R3: Kötschach-Mauthen to Villach",
-  "lede": "85 km down the Gail valley from Kötschach-Mauthen to Villach, with only about 50 m of climbing.",
-  "intro": "The Gailtal Radweg follows the Gail valley for 85 km, from Kötschach-Mauthen through Kirchbach, Hermagor, Nötsch and Arnoldstein to Villach. It drops about 260 m and climbs only about 50 m. In Villach it meets the Drauradweg and the Alpe Adria Radweg.",
+  "lede": "85 km down the Gail valley from Kötschach-Mauthen to Villach, gently downhill nearly all the way.",
+  "intro": "The Gailtal Radweg follows the Gail valley downstream. You start at 701 m in Kötschach-Mauthen, the highest point of the route, and ride through Kirchbach to Hermagor around kilometre 21. Past Nötsch and Arnoldstein you reach Villach at 489 m after 85 km. On the way you drop about 260 m and climb only about 50. In Villach the route meets the Drauradweg and the Alpe Adria Radweg.",
   "towns": {
     "title": "Towns along the route",
-    "body": "Eight municipalities share the route. Hermagor has the longest stretch, 23 km from kilometre 21. Kirchbach and Nötsch im Gailtal follow with 13 km each, Villach with 12 and Arnoldstein with 11."
+    "body": "After Kötschach-Mauthen and Dellach, Kirchbach gives you 13 km. Hermagor has the longest stretch, 23 km from kilometre 21, and Nötsch im Gailtal another 13. Arnoldstein follows with 11 km and Villach with the last 12, eight municipalities in all."
   },
   "stays": {
     "title": "Where to stay on the route",
-    "body": "16 places to stay lie within 400 metres of the route, most of them in Hermagor. Gasthof Durnthaler there is 10 metres off at kilometre 24. In Villach, Gästehaus Melcher is 260 metres off at kilometre 83."
+    "body": "Hermagor is the place to stop: most of the 16 places to stay within 400 metres of the route are there. Gasthof Durnthaler is 11 metres off at kilometre 24. In Villach, Gästehaus Melcher is 262 metres off at kilometre 83."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "17 places to eat lie within 300 metres of the route. At the start, Werksküche Zur Säge in Kötschach-Mauthen is open Monday to Saturday from 6:00 to 15:00. Gasthof Michal in Kirchbach is 10 metres off at kilometre 12, and Eis-Cafe Lisa in Arnoldstein 30 metres off at kilometre 66."
+    "body": "At the start, Werksküche Zur Säge in Kötschach-Mauthen is open Monday to Saturday from 6:00 to 15:00. Gasthof Michal in Kirchbach is 13 metres off at kilometre 12. In Nötsch, Zum Nont at kilometre 56 is closed from Wednesday to Friday. For an ice cream near the end, Eis-Cafe Lisa in Arnoldstein is 26 metres off at kilometre 66. In all, 17 places to eat lie within 300 metres of the route."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You pass 16 public water points within 150 metres of the route. Public repair stands stand right by the route in Kötschach-Mauthen, Kirchbach, Hermagor and Arnoldstein. Within a kilometre there are 6 chargers marked for bikes."
+    "body": "Public repair stands are never far: right by the route in Kötschach-Mauthen, Kirchbach, Hermagor and Arnoldstein. You pass 16 public water points within 150 metres of the route, 4 of them in Arnoldstein. Within a kilometre there are 6 chargers marked for bikes, and there are bike shops near Villach at the end."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Stops in the order you reach them. Schloss Möderndorf in Hermagor is 290 metres off at kilometre 32. In Nötsch the museum of the Nötscher Kreis is 160 metres off at kilometre 56. Arnoldstein Abbey is 120 metres off at kilometre 66, and Burgruine Federaun by Villach 240 metres off at kilometre 76."
+    "body": "Stops in the order you reach them. Schloss Möderndorf in Hermagor is 286 metres off at kilometre 32. At kilometre 56 in Nötsch, the museum of the Nötscher Kreis is 160 metres off and Schloss Wasserleonburg 362 metres. Arnoldstein Abbey is 122 metres off at kilometre 66, and the last is Burgruine Federaun by Villach, 236 metres off at kilometre 76."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."

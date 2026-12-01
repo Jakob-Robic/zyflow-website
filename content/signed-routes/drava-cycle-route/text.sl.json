@@ -2,30 +2,30 @@
   "name": "Dravska kolesarska pot",
   "status": "published",
   "card": "Po dolini Drave od hrvaške meje mimo Ptuja in Maribora do Dravograda.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. End named Dravograd (data end: Tribej). Place lines written from data only: 70ead77c, f15b3b81.",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. End named Dravograd (data end: Tribej). Place lines written from data only: 70ead77c, f15b3b81. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "title": "Od Središča ob Dravi do Dravograda",
   "seoTitle": "Dravska kolesarska pot od Središča do Dravograda | Zyflow",
-  "lede": "147 km po dolini Drave navzgor, od hrvaške meje mimo Ptuja in Maribora do Dravograda.",
-  "intro": "Dravska kolesarska pot sledi reki čez Slovenijo, med Hrvaško in Avstrijo. Ta stran teče proti toku: od Središča ob Dravi skozi Ormož, Ptuj in Maribor do Dravograda. Prva polovica je odprta, ravna pokrajina ob reki. Za Mariborom se dolina zoži med Pohorjem in Kozjakom, pot pa doseže najvišjo točko, 564 m, v Lovrencu na Pohorju na 105. kilometru. Skupaj se povzpneš približno 910 metrov; če pelješ v drugo smer, s tokom, jih je približno 710.",
+  "lede": "147 km ob Dravi proti toku, od hrvaške meje mimo Ptuja in Maribora na Koroško in naprej do Dravograda.",
+  "intro": "Dravska kolesarska pot sledi reki čez Slovenijo, med Hrvaško in Avstrijo, ta stran pa jo pelje proti toku. Začneš na 178 m v Središču ob Dravi in greš proti zahodu skozi Ormož do Ptuja na 41. kilometru. Na 65. kilometru pride Maribor. Za mestom se pot začne vzpenjati, do najvišje točke, 564 m, v Lovrencu na Pohorju na 105. kilometru. Nato slediš Dravi skozi Radlje ob Dravi in Vuzenico do Dravograda, po 147 km in približno 910 metrih vzpona. Če jo pelješ po toku navzdol, je vzpona le okoli 710 metrov.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Pelješ skozi 14 občin. Ormož je na 9. kilometru, Ptuj, najstarejše slovensko mesto, na 41. Sledi Maribor na 65. kilometru; on in Ormož imata vsak po 17 km poti, več kot katerikoli drug kraj. Od Ruš naprej pot sledi Dravi na Koroško, skozi Podvelko, Radlje ob Dravi in Vuzenico, in se konča s 14 km v Dravogradu."
+    "body": "Pot si deli štirinajst občin. Ormož pride na 9. kilometru s 17 km, kar je največ na poti, enako dolg del pa ima od 65. kilometra Maribor. Vmes, na 41. kilometru, je Ptuj. Od Ruš naprej slediš Dravi na Koroško, skozi Podvelko, Radlje ob Dravi in Vuzenico, zadnjih 14 km pa je v Dravogradu."
   },
   "stays": {
     "title": "Kje prespati ob Dravi",
-    "body": "Ob poti je 23 nastanitev. Večina predlogov je na Ptuju, okoli 45. kilometra: sobe v hiši iz leta 1618 s kavarno, sobe ob župnijski cerkvi in penzion nekaj korakov od reke. V Mariboru je na 74. kilometru S Hotel. Na koncu poti je v Dravogradu, na 147. kilometru, Ta Fabrika, picerija s sobami 26 metrov od poti."
+    "body": "Ptuj, okoli 45. kilometra, je pravi kraj za noč. Prespiš lahko v hiši iz leta 1618 s kavarno, v sobah ob župnijski cerkvi ali v gostišču nekaj korakov od reke. Maribor ima S Hotel na 74. kilometru. Čisto na koncu, na 147. kilometru, je Ta Fabrika v Dravogradu, picerija s sobami 26 metrov od poti. Ob poti je skupaj 23 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ob poti je 56 krajev, kjer lahko ješ. Krapek v Ormožu, na 15. kilometru, peče pice in pripravlja jedi z žara. Divino Momento Caffe na Ptuju, na 43. kilometru, je 285 metrov od poti. V Mariboru okoli 73. kilometra izbiraš med La Pizzerio, Fudom v starem mestnem jedru in restavracijo Interspar. Drava center na 79. kilometru je prostor ob reki z barom in plažo."
+    "body": "Krapek v Ormožu na 15. kilometru ponuja pico in jedi z žara. Na Ptuju je Divino Momento Caffe 285 metrov od poti na 43. kilometru. Okoli 73. kilometra v Mariboru izbiraš med La Pizzerio, Fudom v starem mestnem jedru in restavracijo Interspar, nekaj kilometrov naprej, na 79. kilometru, pa je Drava center, lokal ob reki z barom in plažo. Ob poti je skupaj 56 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Do 150 metrov od poti je 21 javnih točk s pitno vodo: 4 na Ptuju; po 3 v Mariboru, Radljah ob Dravi in Dravogradu; po 2 v Dupleku, Selnici ob Dravi in Lovrencu na Pohorju; ter po ena v Središču ob Dravi in Markovcih. Med Središčem ob Dravi in Markovci jih ni, zato bidon napolni na začetku. Za servis ima Ptuj okoli 45. kilometra tri kolesarske trgovine in dve javni stojali, Maribor okoli 73. kilometra šest trgovin in stojalo. Zadnja servisna točka na seznamu je Bike Center v Mariboru, na 75. kilometru. Voziš e-kolo? Štiri polnilnice so na Ptuju na 45. in 46. kilometru ter v Mariboru na 73. in 76. kilometru. Za 76. kilometrom ob poti ni nobene več."
+    "body": "Vodo natoči na začetku: za edino točko v Središču ob Dravi pride naslednja šele v Markovcih. Ptuj ima 4; Maribor, Radlje ob Dravi in Dravograd po 3; Duplek, Selnica ob Dravi in Lovrenc na Pohorju po 2, skupaj 21 do 150 metrov od poti. Popravila opravi v mestih. Ptuj ima okoli 45. kilometra tri kolesarske trgovine in dve javni stojali, Maribor okoli 73. kilometra šest trgovin in stojalo; zadnja servisna točka, ki jo navajamo, je Bike Center v Mariboru na 75. kilometru. Enako velja za polnjenje: štiri polnilnice so na Ptuju na 45. in 46. kilometru ter v Mariboru na 73. in 76. kilometru, potem ob poti ni nobene več."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Šest postankov, po vrsti, kot prideš do njih. Grad Ormož je 114 metrov od poti na 16. kilometru. Na Ptuju, na 45. kilometru, je grad na griču 137 metrov od poti. Maribor ima tri, okoli 73. kilometra: grad, staro sinagogo in Staro trto na Lentu, 19 metrov od poti. Blizu konca so na 140. kilometru ruševine gradu Pukštajn."
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Grad Ormož je 114 metrov od poti na 16. kilometru. Na Ptuju, na 45. kilometru, je grad na hribu 137 metrov stran. Maribor jih ima okoli 73. kilometra kar tri: grad, staro sinagogo in Staro trto na Lentu, le 19 metrov od poti. Blizu konca so na 140. kilometru razvaline gradu Pukštajn."
   },
   "from": "Središče ob Dravi",
   "to": "Dravograd",

@@ -5,27 +5,27 @@
   "from": "Buje",
   "to": "Pula",
   "title": "EuroVelo 9: Buje to Pula",
-  "lede": "125 km across inland Istria, from Buje to Pula, with about 1,040 m of climbing.",
-  "intro": "EuroVelo 9 runs from the Baltic to the Adriatic. Its Croatian part crosses Istria for 125 km, from Buje through Grožnjan, Buzet and Pazin to Vodnjan and Pula. It is a hilly ride: about 1,040 m of climbing and as much descent, with the highest point at 436 m near Pazin.",
+  "lede": "125 km across inland Istria, from Buje through Buzet and Pazin to Pula, up and down most of the way.",
+  "intro": "EuroVelo 9 runs from the Baltic to the Adriatic, and its Croatian part crosses Istria. You start in Buje and ride inland through Grožnjan and Oprtalj to Buzet. From there the route turns south to Pazin and reaches its highest point, 436 m, around kilometre 80. The second half runs through Barban and Vodnjan to the sea at Pula, 125 km from the start. It is a hilly ride: about 1,040 m of climbing and as much descent.",
   "towns": {
     "title": "Towns along the route",
-    "body": "11 municipalities share the route. Buzet has the longest stretch, 19 km from kilometre 36. Barban follows with 18 km, Oprtalj and Cerovlje with 15 each, and Buje with 12."
+    "body": "Buje has the first 12 km, then Grožnjan, and Oprtalj with 15. Buzet has the longest stretch, 19 km from kilometre 36, and Cerovlje follows with 15. After Pazin and Gračišće, Barban gives you 18 km before Marčana, Vodnjan and Pula at the end. In all the route crosses 11 municipalities."
   },
   "stays": {
     "title": "Where to stay on the route",
-    "body": "Only 9 places to stay lie within 400 metres of the route, so plan your nights. Hotel Vela Vrata in Buzet is at kilometre 45, Stancija Guran in Vodnjan at kilometre 111, and in Pula, at the end, there are three picks within about 200 metres."
+    "body": "Beds are few, only 9 within 400 metres of the route, so plan your nights. Hotel Vela Vrata in Buzet is at kilometre 45, and Stancija Guran in Vodnjan at kilometre 111. In Pula, at the end, there are three picks within about 200 metres."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "34 places to eat lie within 300 metres of the route. In Buje, Sergio is 140 metres off at kilometre 8. Konoba Mirna in Oprtalj is 50 metres off at kilometre 36."
+    "body": "Restaurant Stari Kaštel in Buje is 178 metres off at kilometre 3 and closed on Tuesdays. Sergio, also in Buje, is 144 metres off at kilometre 8. Konoba Mirna in Oprtalj is 51 metres off at kilometre 36. In all, 34 places to eat lie within 300 metres of the route."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "Water is scarce: 10 public water points lie within 150 metres of the route, 3 each in Buje and Oprtalj. There are 3 repair points within a kilometre, and the bike shop TurboSport is in Pula. Charge your e-bike in Buje at kilometre 11 or in Pula."
+    "body": "Water is scarce: only 10 public water points lie within 150 metres of the route. Buje and Oprtalj have 3 each, so fill up early; after that there is 1 in Buzet, then none until Vodnjan, which has 2, and Pula, with 1. There are 3 repair points within a kilometre of the route, and the bike shop TurboSport is in Pula. Charge your e-bike in Buje at kilometre 11 or in Pula."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Stops in the order you reach them. Pietrapelosa castle near Buzet is 1.2 km off at kilometre 39. The Pazin pit is 990 metres off at kilometre 73. In Pula, at the end, the Arena is 170 metres off and Porta Gemina 370 metres off."
+    "body": "Stops in the order you reach them. Pietrapelosa castle near Buzet is 1.2 km off at kilometre 39. The Pazin pit is 987 metres off at kilometre 73. Pula keeps the most for the end: the Arena is 169 metres off, Porta Gemina 365 metres, and the Archaeological Museum of Istria and the Historical and Maritime Museum of Istria are both within 500 metres."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."

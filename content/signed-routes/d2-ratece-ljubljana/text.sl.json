@@ -1,29 +1,29 @@
 {
   "status": "published",
   "card": "Ob Savi od Rateč do Ljubljane, večinoma navzdol.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 4c20b872 (Instagram shows only the name and 'poke bowls, brunch, matcha', no address).",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 4c20b872 (Instagram shows only the name and 'poke bowls, brunch, matcha', no address). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "title": "D2: od Rateč do Ljubljane",
-  "lede": "96 km ob Savi od Rateč do Ljubljane, večinoma navzdol, s približno 160 m vzpona.",
-  "intro": "D2 je državna kolesarska pot ob Savi, od Rateč ob italijanski meji do Ljubljane in naprej proti Brežicam. Ta stran opisuje zgornjo polovico, 96 km od Rateč do Ljubljane. Začneš na 850 m, najvišjo točko, 886 m, dosežeš na 1. kilometru, nato pa skoraj ves čas izgubljaš višino in končaš na 312 m. Vzponov je skupaj le okoli 160 m. Želiš naprej? Spodnja polovica, 114 km med Brežicami in Ljubljano, ima svojo stran.",
+  "lede": "96 km ob Savi od Rateč do Ljubljane, po prvem kilometru skoraj ves čas navzdol.",
+  "intro": "D2 je državna kolesarska pot ob Savi, ta stran pa opisuje njeno zgornjo polovico. Začneš na 850 m v Ratečah ob italijanski meji, po prvem kilometru dosežeš najvišjo točko, 886 m, od tam pa pot večinoma izgublja višino. Prvih 25 km te pelje po zgornji savski dolini skozi Kranjsko Goro, za Jesenicami pa mimo Radovljice, Kranja in Medvod. V Ljubljano pripelješ na 312 m, po 96 km in le okoli 160 m vzpona. Želiš naprej? Spodnja polovica, 114 km med Ljubljano in Brežicami, ima svojo stran.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Pelješ se skozi devet občin. Prva je Kranjska Gora, ki ima najdaljši del poti, skozi zgornjo savsko dolino. Okoli 25. kilometra sledijo Jesenice, okoli 37. in 44. kilometra Žirovnica in Radovljica. Naklo, Kranj in Šenčur pridejo med 56. in 72. kilometrom, Medvode in Ljubljana pa te pripeljeta do cilja."
+    "body": "Kranjska Gora ti da prvih 25 km, najdaljši del poti, po zgornji savski dolini. Okoli 25. kilometra jo zamenjajo Jesenice, okoli 37. in 44. kilometra pa sledita Žirovnica in Radovljica. Med 56. in 72. kilometrom pelješ skozi Naklo, Kranj in Šenčur. Medvode in Ljubljana te pripeljeta do cilja; skupaj je občin devet."
   },
   "stays": {
     "title": "Kje prespati ob D2",
-    "body": "Ob poti je 76 nastanitev. V Kranjski Gori je Ramada Resort 63 metrov od poti na 7. kilometru, hostel Lukn'a v Mojstrani pa 18 metrov od nje na 20. kilometru. Trivrh Outdoor Hotel v Žirovnici je na 38. kilometru. Bližje mestu sta Bolero v Naklem na 63. kilometru in Hotel Baron v Medvodah na 79. kilometru mirnejša postanka, City Hotel pa je na cilju v središču Ljubljane."
+    "body": "Blizu začetka je Ramada Resort v Kranjski Gori 63 metrov od poti na 7. kilometru, hostel Lukn'a v Mojstrani, kjer lahko shraniš kolo, pa 18 metrov od nje na 20. kilometru. Trivrh Outdoor Hotel v Žirovnici pride na 38. kilometru. Bližje mestu se lahko ustaviš v hotelu Bolero v Naklem na 63. kilometru ali v Hotelu Baron v Medvodah na 79. kilometru, na cilju v središču Ljubljane pa te čaka City Hotel. Ob poti je skupaj 76 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ob poti je 84 krajev, kjer lahko ješ. Okrepčevalnica Lačni Kekec v Kranjski Gori na 7. kilometru je ob sredah zaprta. Restavracija MANU v Žirovnici je na 38. kilometru. Marinšek v Naklem je 35 metrov od poti na 63. kilometru in odprt vsak dan od 11.00 do 22.00. Gostilna Buf v Kranju na 68. kilometru je odprta vsak dan od 11.00 do 21.00. V Ljubljani se povzpni v Kavarno Nebotičnik po razgled z 12. nadstropja."
+    "body": "V Kranjski Gori je Okrepčevalnica Lačni Kekec na 7. kilometru ob sredah zaprta. Restavracija MANU v Žirovnici pride na 38. kilometru. Za Radovljico je Marinšek v Naklem 35 metrov od poti na 63. kilometru in odprt vsak dan od 11.00 do 22.00, Gostilna Buf v Kranju na 68. kilometru pa peče pico v krušni peči in je odprta vsak dan od 11.00 do 21.00. Zadnji postanek prihrani za Ljubljano: Kavarna Nebotičnik ima razgled z 12. nadstropja. Ob poti je skupaj 84 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Mimo te pelje 22 javnih točk s pitno vodo. Osem jih je v Kranjski Gori na začetku, potem pa jih najdeš eno ali dve na kraj, do Ljubljane, ki jih ima štiri. Javna servisna stojala so na 7., 10. in 19. kilometru v Kranjski Gori, v Kranju na 67. in v Šenčurju na 73. kilometru. Kolesarske trgovine so v Kranjski Gori na 6. in 7. kilometru, v Naklem na 64. in v Kranju na 68. kilometru, Ljubljana pa jih ima od 90. kilometra naprej še veliko. Voziš e-kolo? Le dve polnilnici ob poti sta označeni za kolesa: v Kranjski Gori na 19. kilometru in v Ljubljani na 92. kilometru."
+    "body": "Vodo natoči zgodaj: Kranjska Gora ima 8 od 22 javnih točk s pitno vodo ob poti. Potem jih najdeš eno ali dve na kraj, v Ljubljani pa štiri. Javna servisna stojala so na 7., 10. in 19. kilometru v Kranjski Gori, nato v Kranju na 67. in v Šenčurju na 73. kilometru. Kolesarske trgovine so v Kranjski Gori na 6. in 7. kilometru, v Naklem na 64. in v Kranju na 68. kilometru, Ljubljana pa jih ima od 90. kilometra naprej še veliko. Z e-kolesom računaj na dve polnilnici, označeni za kolesa: v Kranjski Gori na 19. kilometru in v Ljubljani na 92. kilometru."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Šest postankov, po vrsti, kot prideš do njih. Liznjekova domačija, stara kmečka hiša z muzejem v Kranjski Gori, je 12 metrov od poti na 7. kilometru. Slovenski planinski muzej v Mojstrani je 539 metrov od poti na 20. kilometru. V Žirovnici je arheološko najdišče Ajdna 876 metrov stran na 37. kilometru. Na 48. kilometru pride grad Podvin, na 68. pa grad Khislstein v Kranju. Na koncu vožnje nate gleda Ljubljanski grad."
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Na 7. kilometru je 12 metrov od poti Liznjekova domačija, muzej v kmečki hiši iz 18. stoletja v Kranjski Gori. V Mojstrani je Slovenski planinski muzej 539 metrov od poti na 20. kilometru. Nad Žirovnico je poznoantična naselbina Ajdna 876 metrov stran na 37. kilometru. Grad Podvin pride na 48. kilometru, grad Khislstein na robu kranjskega starega mesta pa na 68. Vožnja se konča pod Ljubljanskim gradom."
   },
   "from": "Rateče",
   "to": "Ljubljana",

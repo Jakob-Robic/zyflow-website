@@ -6,27 +6,27 @@
   "to": "Beljak",
   "to_gen": "Beljaka",
   "title": "R3: od kraja Kötschach-Mauthen do Beljaka",
-  "lede": "85 km po Ziljski dolini od kraja Kötschach-Mauthen do Beljaka, z le približno 50 m vzpona.",
-  "intro": "Ziljska kolesarska pot sledi Ziljski dolini 85 km, od kraja Kötschach-Mauthen skozi Kirchbach, Šmohor, Čajno in Podklošter do Beljaka. Spusti se za približno 260 m, vzpona je le okoli 50 m. V Beljaku se sreča z Dravsko kolesarsko potjo in potjo Alpe Adria Radweg.",
+  "lede": "85 km po Ziljski dolini od kraja Kötschach-Mauthen do Beljaka, skoraj ves čas rahlo navzdol.",
+  "intro": "Ziljska kolesarska pot sledi Ziljski dolini po toku navzdol. Začneš na 701 m v kraju Kötschach-Mauthen, na najvišji točki poti, in pelješ skozi Kirchbach do Šmohorja okoli 21. kilometra. Mimo Čajne in Podkloštra po 85 km prideš v Beljak na 489 m. Na poti se spustiš za približno 260 m, vzpona pa je le okoli 50 m. V Beljaku se pot sreča z Dravsko kolesarsko potjo in potjo Alpe Adria Radweg.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Pot si deli osem občin. Najdaljši odsek ima Šmohor, 23 km od 21. kilometra. Sledita Kirchbach in Čajna s po 13 km, Beljak z 12 in Podklošter z 11."
+    "body": "Za krajema Kötschach-Mauthen in Dellach ti Kirchbach da 13 km. Najdaljši del ima Šmohor, 23 km od 21. kilometra, Čajna pa še 13. Sledita Podklošter z 11 km in Beljak z zadnjimi 12; skupaj je občin osem."
   },
   "stays": {
     "title": "Kje prespati ob poti",
-    "body": "Do 400 metrov od poti je 16 nastanitev, večina v Šmohorju. Gasthof Durnthaler je tam 10 metrov od poti pri 24. kilometru. V Beljaku je Gästehaus Melcher 260 metrov od poti pri 83. kilometru."
+    "body": "Za postanek je pravi kraj Šmohor: tam je večina od 16 nastanitev do 400 metrov od poti. Gasthof Durnthaler je 11 metrov od poti na 24. kilometru. V Beljaku je Gästehaus Melcher 262 metrov od poti na 83. kilometru."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Do 300 metrov od poti je 17 lokalov. Na začetku ima Werksküche Zur Säge v kraju Kötschach-Mauthen odprto od ponedeljka do sobote, od 6.00 do 15.00. Gasthof Michal v Kirchbachu je 10 metrov od poti pri 12. kilometru, Eis-Cafe Lisa v Podkloštru pa 30 metrov od poti pri 66. kilometru."
+    "body": "Na začetku ima Werksküche Zur Säge v kraju Kötschach-Mauthen odprto od ponedeljka do sobote, od 6.00 do 15.00. Gasthof Michal v Kirchbachu je 13 metrov od poti na 12. kilometru. V Čajni je Zum Nont na 56. kilometru od srede do petka zaprt. Za sladoled pred ciljem je Eis-Cafe Lisa v Podkloštru 26 metrov od poti na 66. kilometru. Do 300 metrov od poti je skupaj 17 lokalov."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Mimo poti je 16 javnih točk s pitno vodo, oddaljenih do 150 metrov. Javna servisna stojala stojijo tik ob poti v krajih Kötschach-Mauthen, Kirchbach, Šmohor in Podklošter. Do kilometra od poti je 6 polnilnic za kolesa."
+    "body": "Javna servisna stojala niso nikoli daleč: tik ob poti so v krajih Kötschach-Mauthen, Kirchbach, Šmohor in Podklošter. Mimo pelješ 16 javnih točk s pitno vodo do 150 metrov od poti, od tega 4 v Podkloštru. Do kilometra od poti je 6 polnilnic za kolesa, kolesarske trgovine pa so blizu Beljaka na cilju."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Postanki po vrsti, kot jih dosežeš. Grad Möderndorf v Šmohorju je 290 metrov od poti pri 32. kilometru. V Čajni je muzej skupine Nötscher Kreis 160 metrov od poti pri 56. kilometru. Samostan Podklošter je 120 metrov od poti pri 66. kilometru, razvalina gradu Federaun pri Beljaku pa 240 metrov od poti pri 76. kilometru."
+    "body": "Postanki po vrsti, kot jih dosežeš. Grad Möderndorf v Šmohorju je 286 metrov od poti na 32. kilometru. Na 56. kilometru v Čajni je muzej skupine Nötscher Kreis 160 metrov od poti, grad Wasserleonburg pa 362 metrov. Samostan Podklošter je 122 metrov od poti na 66. kilometru, zadnja pa je razvalina gradu Federaun pri Beljaku, 236 metrov od poti na 76. kilometru."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."

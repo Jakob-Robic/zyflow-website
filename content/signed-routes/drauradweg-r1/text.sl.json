@@ -6,27 +6,27 @@
   "to": "Labot",
   "to_gen": "Labota",
   "title": "R1: od kraja Oberdrauburg do Labota",
-  "lede": "221 km ob Dravi skozi avstrijsko Koroško, od kraja Oberdrauburg do Labota, večinoma navzdol.",
-  "intro": "R1 je koroški del Dravske kolesarske poti: 221 km po toku navzdol od kraja Oberdrauburg ob meji s Tirolsko do Labota. Pelje mimo Špitala ob Dravi in Beljaka, sledi Rožni dolini do Borovelj in doseže Velikovec pred zadnjim delom do Labota. Več višine izgubiš, kot je pridobiš: približno 310 m vzpona in 570 m spusta. Slovenski del Dravske poti ima svojo stran.",
+  "lede": "221 km ob Dravi navzdol skozi avstrijsko Koroško, od kraja Oberdrauburg mimo Beljaka in skozi Rož do Labota.",
+  "intro": "R1 je koroški del Dravske kolesarske poti, ki jo pelješ po toku navzdol. Začneš na 632 m v kraju Oberdrauburg ob meji s Tirolsko in slediš reki po Dravski dolini do Špitala ob Dravi. Okoli 92. kilometra pride Beljak. Od tam pot vodi skozi Rož do Borovelj in naprej do Velikovca, nato pa še zadnji del do Labota na 364 m. Več višine izgubiš, kot je pridobiš: na 221 km približno 310 m vzpona in 570 m spusta. Slovenski del Dravske poti ima svojo stran.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Pot R1 si deli 31 občin. Najdaljši odsek ima Velikovec, 19 km od 171. kilometra. Beljak in Šentjakob v Rožu imata po 14 km, Špital ob Dravi in Borovlje po 13."
+    "body": "Špital ob Dravi ima od 57. kilometra 13 km, Beljak od 92. kilometra 14. V Rožu ima Šentjakob v Rožu 14 km, Borovlje 13. Najdaljši del ima Velikovec, 19 km od 171. kilometra. Skupaj pelješ skozi 31 občin."
   },
   "stays": {
     "title": "Kje prespati ob poti",
-    "body": "Do 400 metrov od poti je 33 nastanitev. Gasthof Lampersberger v kraju Sachsenburg je 30 metrov od poti pri 45. kilometru. Hotel Mosser v Beljaku je 90 metrov od poti pri 98. kilometru, GH Krone v Labotu pa 20 metrov od poti pri 215. kilometru."
+    "body": "Campingplatz Dellach Drau je 270 metrov od poti na 15. kilometru, Gasthof Lampersberger v kraju Sachsenburg pa 29 metrov od poti na 45. kilometru. V Beljaku je Hotel Mosser 87 metrov od poti na 98. kilometru, Roseggerhof v Rožeku pa pride na 115. kilometru. Na cilju je GH Krone v Labotu 15 metrov od poti na 215. kilometru. Do 400 metrov od poti je skupaj 33 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Do 300 metrov od poti je 61 lokalov. La Mattina v Beljaku ob delavnikih odpre ob 8.00. Tik pred ciljem je Landgasthof Hafner v kraju Neuhaus 50 metrov od poti pri 207. kilometru."
+    "body": "Gasthof Post v kraju Oberdrauburg je čisto na začetku, na 5. kilometru. Brückenwirt v Špitalu ob Dravi pride na 61. kilometru, La Mattina v Beljaku pa ob delavnikih odpre ob 8.00. V Rožu je Die Hauswirtschaft v Šentjakobu na 132. kilometru. Tik pred ciljem je Landgasthof Hafner v kraju Neuhaus 51 metrov od poti na 207. kilometru. Do 300 metrov od poti je skupaj 61 lokalov."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Mimo poti je 47 javnih točk s pitno vodo, oddaljenih do 150 metrov, od tega 11 v Beljaku. Javna servisna stojala stojijo tik ob poti v krajih Oberdrauburg, Lendorf, Špital ob Dravi, Beljak in Šentjakob v Rožu. Do kilometra od poti je 14 polnilnic za kolesa."
+    "body": "Javna servisna stojala stojijo tik ob poti v krajih Oberdrauburg, Kleblach-Lind, Lendorf, Špital ob Dravi, Beljak in Šentjakob v Rožu, še eno pa je na cilju v Labotu. Mimo pelješ 47 javnih točk s pitno vodo do 150 metrov od poti, od tega 11 v Beljaku. Do kilometra od poti je 14 polnilnic za kolesa, Beljak pa ima kolesarsko trgovino na 100. kilometru."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Postanki po vrsti, kot jih dosežeš. Kärntner Tor, ozka soteska Dravske doline ob meji s Tirolsko, je 260 metrov od poti na začetku. Grad Rožek je 40 metrov od poti pri 115. kilometru, Črni grad pri Velikovcu pa 90 metrov od poti pri 175. kilometru."
+    "body": "Postanki po vrsti, kot jih dosežeš. Kärntner Tor, ozka soteska Dravske doline ob meji s Tirolsko, je 258 metrov od poti na začetku. Mestni muzej v Beljaku je 401 meter od poti na 98. kilometru. Grad Rožek je le 37 metrov od poti na 115. kilometru, Črni grad pri Velikovcu pa 87 metrov od poti na 175. kilometru."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."

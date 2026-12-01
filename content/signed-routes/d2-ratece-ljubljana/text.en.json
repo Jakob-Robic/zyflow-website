@@ -1,29 +1,29 @@
 {
   "status": "published",
   "card": "Along the Sava from Rateče to Ljubljana, mostly downhill.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 4c20b872 (Instagram shows only the name and 'poke bowls, brunch, matcha', no address).",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 4c20b872 (Instagram shows only the name and 'poke bowls, brunch, matcha', no address). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "title": "D2: Rateče to Ljubljana",
-  "lede": "96 km along the Sava from Rateče to Ljubljana, mostly downhill, with about 160 m of climbing.",
-  "intro": "D2 is the national cycle route along the Sava, from Rateče near the Italian border down to Ljubljana and on towards Brežice. This page covers the upper half, the 96 km mapped from Rateče to Ljubljana. You start at 850 m, reach the highest point of 886 m at kilometre 1 and then lose height nearly all the way, finishing at 312 m. The climbing adds up to only about 160 m. Want to keep going? The lower half, 114 km between Brežice and Ljubljana, has its own page.",
+  "lede": "96 km along the Sava from Rateče to Ljubljana, downhill nearly all the way after the first kilometre.",
+  "intro": "D2 is the national cycle route along the Sava, and this page covers its upper half. You set off at 850 m in Rateče near the Italian border, top out at 886 m after the first kilometre, and from there the route mostly loses height. The first 25 km take you down the upper Sava valley through Kranjska Gora; after Jesenice you pass Radovljica, Kranj and Medvode. You roll into Ljubljana at 312 m, 96 km and only about 160 m of climbing later. Want to keep going? The lower half, 114 km between Ljubljana and Brežice, has its own page.",
   "towns": {
     "title": "Towns along the route",
-    "body": "You ride through nine municipalities. Kranjska Gora comes first and has the longest stretch, through the upper Sava valley. Jesenice follows around kilometre 25, then Žirovnica and Radovljica around kilometres 37 and 44. Naklo, Kranj and Šenčur come between kilometres 56 and 72, and Medvode and Ljubljana take you to the end."
+    "body": "Kranjska Gora gives you the first 25 km, the longest stretch, down the upper Sava valley. Jesenice takes over around kilometre 25, and Žirovnica and Radovljica follow around kilometres 37 and 44. Between kilometres 56 and 72 you pass through Naklo, Kranj and Šenčur. Medvode and Ljubljana bring you to the end, nine municipalities in all."
   },
   "stays": {
     "title": "Where to stay along D2",
-    "body": "76 places to stay lie near the route. In Kranjska Gora, the Ramada Resort is 63 metres from it at kilometre 7, and Lukn'a hostel in Mojstrana is 18 metres from it at kilometre 20. Trivrh Outdoor Hotel in Žirovnica is at kilometre 38. Closer to the city, Bolero in Naklo at kilometre 63 and Hotel Baron in Medvode at kilometre 79 are quieter stops, and City Hotel is in central Ljubljana at the end."
+    "body": "Close to the start, the Ramada Resort in Kranjska Gora is 63 metres from the route at kilometre 7, and Lukn'a hostel in Mojstrana, where you can store your bike, is 18 metres off at kilometre 20. Trivrh Outdoor Hotel in Žirovnica comes at kilometre 38. Nearer the city you can stop at Bolero in Naklo at kilometre 63 or Hotel Baron in Medvode at kilometre 79, and City Hotel waits in central Ljubljana at the end. In all, 76 places to stay lie near the route."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "84 places to eat lie near the route. Okrepčevalnica Lačni Kekec in Kranjska Gora, at kilometre 7, is closed on Wednesdays. Restavracija MANU in Žirovnica is at kilometre 38. Marinšek in Naklo is 35 metres from the route at kilometre 63 and open every day from 11:00 to 22:00. Gostilna Buf in Kranj, at kilometre 68, is open every day from 11:00 to 21:00. In Ljubljana, ride up to Kavarna Nebotičnik for the view from the 12th floor."
+    "body": "In Kranjska Gora, Okrepčevalnica Lačni Kekec at kilometre 7 is closed on Wednesdays. Restavracija MANU in Žirovnica comes at kilometre 38. Past Radovljica, Marinšek in Naklo is 35 metres from the route at kilometre 63 and open every day from 11:00 to 22:00, and Gostilna Buf in Kranj, at kilometre 68, bakes its pizza in a bread oven and is open every day from 11:00 to 21:00. Save the last stop for Ljubljana: Kavarna Nebotičnik has a view from the 12th floor. In all, 84 places to eat lie near the route."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You pass 22 public water points. Eight are in Kranjska Gora at the start; after that you find one or two per town until Ljubljana, which has four. Public repair stands are at kilometres 7, 10 and 19 in Kranjska Gora, in Kranj at kilometre 67 and in Šenčur at kilometre 73. Bike shops are in Kranjska Gora at kilometres 6 and 7, in Naklo at kilometre 64 and in Kranj at kilometre 68, and Ljubljana has many more from kilometre 90 on. Riding an e-bike? Only two chargers along the way are marked for bikes: in Kranjska Gora at kilometre 19 and in Ljubljana at kilometre 92."
+    "body": "Fill your bottles early: Kranjska Gora has 8 of the 22 public water points along the route. After that you find one or two per town, and four in Ljubljana. Public repair stands are at kilometres 7, 10 and 19 in Kranjska Gora, then in Kranj at kilometre 67 and in Šenčur at 73. Bike shops are in Kranjska Gora at kilometres 6 and 7, in Naklo at 64 and in Kranj at 68, and Ljubljana has many more from kilometre 90 on. On an e-bike, plan around two chargers marked for bikes: in Kranjska Gora at kilometre 19 and in Ljubljana at kilometre 92."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Six stops, in the order you reach them. Liznjek Farm, an old farmhouse museum in Kranjska Gora, is 12 metres from the route at kilometre 7. The Slovenian Alpine Museum in Mojstrana is 539 metres off the route at kilometre 20. In Žirovnica, the archaeological site of Ajdna is 876 metres away at kilometre 37. Podvin Castle comes at kilometre 48 and Kieselstein Castle in Kranj at kilometre 68. Ljubljana Castle looks down on the end of the ride."
+    "body": "Six stops, in the order you reach them. At kilometre 7, Liznjek Farm, an 18th century farmhouse museum in Kranjska Gora, is 12 metres from the route. In Mojstrana, the Slovenian Alpine Museum is 539 metres off at kilometre 20. Above Žirovnica, the late antique settlement of Ajdna is 876 metres away at kilometre 37. Podvin Castle comes at kilometre 48 and Kieselstein Castle, at the edge of Kranj's old town, at kilometre 68. The ride ends below Ljubljana Castle."
   },
   "from": "Rateče",
   "to": "Ljubljana",
