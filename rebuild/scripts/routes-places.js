@@ -97,11 +97,16 @@ const TEXT = {
   en: {
     crumbLabel: "Breadcrumb",
     routesHereTitle: "Routes from here",
-    routesHereLead: (town) => `Routes with their own page on Zyflow that start in ${town.name} or ride through it.`,
+    routesHereLead: (town) =>
+      towns.parts.variant(`${town.slug}:routes-here`, [
+        `Rides that start in ${town.name} or pass through, each written up on its own page.`,
+        `Pick a ride from ${town.name}: these routes start here or pass through, each with its own page.`,
+        `These routes start in ${town.name} or come through on the way, each on its own page.`,
+      ]),
     starts: "Starts here",
     passes: "Rides through",
     townsTitle: "Towns on this route",
-    townsLead: "Where the route starts, and the towns it rides through that have their own page.",
+    townsLead: "Where the ride starts, and the towns on the way that have their own page.",
     viewTown: "View town",
     signedPrice: (r) => `${r.km} km`,
     signedUnit: (r) => (r.climb ? ` · ${Number(r.climb).toLocaleString("en-GB")} m` : ""),
@@ -112,11 +117,16 @@ const TEXT = {
   sl: {
     crumbLabel: "Drobtinice",
     routesHereTitle: "Poti od tod",
-    routesHereLead: (town, where) => `Poti z lastno stranjo na Zyflowu, ki se začnejo ${where || `v kraju ${town.name}`} ali peljejo skozi.`,
+    routesHereLead: (town, where) =>
+      towns.parts.variant(`${town.slug}:routes-here`, [
+        `Poti, ki se začnejo ${where || `v kraju ${town.name}`} ali peljejo skozi, vsaka opisana na svoji strani.`,
+        `Izberi vožnjo: te poti se začnejo ${where || `v kraju ${town.name}`} ali peljejo skozi, vsaka ima svojo stran.`,
+        `Te poti se začnejo ${where || `v kraju ${town.name}`} ali vodijo skozi kraj, vsaka z lastno stranjo.`,
+      ]),
     starts: "Začetek tukaj",
     passes: "Pelje skozi",
     townsTitle: "Kraji na tej poti",
-    townsLead: "Kje se pot začne in skozi katere kraje z lastno stranjo pelje.",
+    townsLead: "Kje se vožnja začne in skozi katere kraje z lastno stranjo pelješ.",
     viewTown: "Poglej kraj",
     signedPrice: (r) => `${r.km} km`,
     signedUnit: (r) => (r.climb ? ` · ${Number(r.climb).toLocaleString("sl-SI")} m` : ""),

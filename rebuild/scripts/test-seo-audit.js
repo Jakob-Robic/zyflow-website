@@ -196,10 +196,24 @@ test("Slovenian town counts agree with their number (1, 2, 3, 5)", () => {
   assert.equal(card(3), "3 poti · 3 nastanitve / 3 lokali · 3 točke s pitno vodo");
   assert.equal(card(5), "5 poti · 5 nastanitev / 5 lokalov · 5 točk s pitno vodo");
   const intro = (n) => sl.intro({ counts: { routes: n, stays: n, food: n, water: n }, name: "X", slug: "x", sl_loc: "v X" });
-  assert.match(intro(1), /V X je 1 označena kolesarska pot\..* 1 restavracijo ali kavarno /);
-  assert.match(intro(2), /V X sta 2 označeni kolesarski poti\..* 2 restavraciji ali kavarni /);
-  assert.match(intro(3), /V X so 3 označene kolesarske poti\..* 3 restavracije ali kavarne /);
-  assert.match(intro(5), /V X je 5 označenih kolesarskih poti\..* 5 restavracij in kavarn /);
+  assert.match(intro(1), /^V X je 1 označena kolesarska pot\./);
+  assert.match(intro(2), /^V X sta 2 označeni kolesarski poti\./);
+  assert.match(intro(3), /^V X so 3 označene kolesarske poti\./);
+  assert.match(intro(5), /^V X je 5 označenih kolesarskih poti\./);
+  // Water: every point near a route, and some of them.
+  const water = (w, near) => sl.water({ counts: { routes: 1, water: w }, water_near_route: near, name: "X", slug: "x", sl_loc: "v X" });
+  assert.equal(water(1, 1), "Edina javna točka s pitno vodo v X je manj kot 150 m od označene poti.");
+  assert.equal(water(2, 2), "Obe javni točki s pitno vodo v X sta manj kot 150 m od označene poti.");
+  assert.match(water(3, 3), /^Vse 3 javne točke s pitno vodo v X so manj kot 150 m/);
+  assert.match(water(5, 5), /^Vseh 5 javnih točk s pitno vodo v X je manj kot 150 m/);
+  for (const [w, near, verb] of [[9, 1, "je"], [9, 2, "sta"], [9, 3, "so"], [9, 5, "je"]]) {
+    assert.match(water(w, near), new RegExp(`(^${near} od ${w} javnih točk s pitno vodo v X ${verb} |, ${near} od njih ${verb} )manj kot 150 m`));
+  }
+  // The routes answer: "med 2 označenima potema", "med 5 označenimi potmi".
+  const routesAnswer = (n) => sl.faq({ counts: { routes: n, water: 0 }, routes: Array.from({ length: n }, (_, i) => ({ name: `Pot ${i}`, code: "" })), repair: [], name: "X", slug: "x", sl_loc: "v X" })[0].a;
+  assert.match(routesAnswer(1), /^Ena označena pot: /);
+  assert.match(routesAnswer(2), /^Izbiraš lahko med 2 označenima potema: /);
+  assert.match(routesAnswer(5), /^Izbiraš lahko med 5 označenimi potmi: /);
 });
 
 /* ---------- I. Alts in the page's language ---------- */
@@ -252,4 +266,108 @@ test("place names written in capitals read in normal case, acronyms and legal fo
   const drava = read("tours/drava-cycle-route.html");
   assert.ok(!drava.includes("GRILL KRAPEK") && drava.includes("Pizzeria&amp;Grill Krapek"));
   assert.ok(!read("cycling/croatia/pula.html").includes("MONTE ZARO"));
+});
+
+/* ---------- M. Template sentences: story style, no dashes, nothing left unfilled ---------- */
+
+/** Town, signed route, region and country pages: the pages whose sentences come from templates. */
+const generatedPages = () =>
+  indexable().filter(({ html }) => /data-section="(?:town|towns|signed-route|region)\.(?:hero|body)"/.test(html));
+/**
+ * The visible text of <main>, one string per text node, so a double space inside a sentence shows.
+ * Photo authors are left out: a credit quotes the author as the licence asks ("Lichtbildstelle - Wien").
+ */
+const textNodes = (html) =>
+  ((html.match(/<main[\s\S]*<\/main>/) || [""])[0])
+    .replace(/<script[\s\S]*?<\/script>/g, " ")
+    .replace(/(?:Photo|Foto|Fotografija): <a [^>]*>[^<]*<\/a>/g, " ")
+    .replace(/<style[\s\S]*?<\/style>/g, " ")
+    .split(/<[^>]+>/)
+    .map((s) => decode(s).replace(/\n\s*/g, " ").trim())
+    .filter(Boolean);
+
+test("generated page text has no dashes and no unfilled placeholders, in EN and SL", () => {
+  const pages = generatedPages();
+  const langs = new Set(pages.map(({ rel }) => (rel.startsWith("sl/") ? "sl" : "en")));
+  assert.deepEqual([...langs].sort(), ["en", "sl"]);
+  // Every kind is covered: towns, signed routes, regions, country hubs, in both languages.
+  for (const rel of ["cycling/bled.html", "sl/kolesarjenje/bled.html", "tours/drava-cycle-route.html", "sl/tours/drava-cycle-route.html", "cycling/gorenjska.html", "sl/kolesarjenje/gorenjska.html", "cycling/austria.html", "sl/kolesarjenje/avstrija.html"]) {
+    assert.ok(pages.some((p) => p.rel === rel), `${rel} is checked`);
+  }
+  const UNFILLED = /\bundefined\b|\bNaN\b|\{\{|\}\}|\bnull\b|\[object Object\]/;
+  for (const { rel, html } of pages) {
+    const description = decode((html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "");
+    const faq = [];
+    for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([^<]*)<\/script>/g)) {
+      const data = JSON.parse(json);
+      for (const node of data["@graph"] || [data]) if (node["@type"] === "FAQPage") for (const q of node.mainEntity) faq.push(q.name, q.acceptedAnswer.text);
+    }
+    for (const text of [...textNodes(html), description, ...faq]) {
+      assert.ok(!DASH.test(text), `${rel}: dash in "${text}"`);
+      assert.ok(!UNFILLED.test(text), `${rel}: unfilled placeholder in "${text}"`);
+      assert.ok(!/\S {2,}\S/.test(text), `${rel}: double space in "${text}"`);
+    }
+  }
+});
+
+test("FAQ answers on town and route pages match their JSON-LD and do not repeat the page's own paragraphs", () => {
+  for (const { rel, html } of generatedPages()) {
+    const visible = [...html.matchAll(/<p class="faq__a">([^<]*)<\/p>/g)].map((m) => decode(m[1]));
+    if (!visible.length) continue;
+    const ld = [];
+    for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([^<]*)<\/script>/g)) {
+      const data = JSON.parse(json);
+      for (const node of data["@graph"] || [data]) if (node["@type"] === "FAQPage") ld.push(...node.mainEntity.map((q) => q.acceptedAnswer.text));
+    }
+    assert.deepEqual(ld, visible, `${rel}: FAQPage JSON-LD matches the visible answers`);
+    const paragraphs = [...html.matchAll(/<p class="(?:town-lead[^"]*|town-intro__text|hero__sub|tour-hero__lede)">([^<]*)<\/p>/g)].map((m) => decode(m[1]));
+    const sentences = new Set(paragraphs.flatMap((p) => p.match(/[^.!?]+[.!?]/g) || []).map((s) => s.trim()).filter((s) => s.length > 40));
+    for (const answer of visible) {
+      for (const sentence of (answer.match(/[^.!?]+[.!?]/g) || []).map((s) => s.trim())) {
+        assert.ok(!sentences.has(sentence), `${rel}: FAQ repeats "${sentence}"`);
+      }
+    }
+  }
+});
+
+test("the hero subline does not repeat the intro's first sentence", () => {
+  for (const { rel, html } of generatedPages()) {
+    const sub = decode((html.match(/<p class="hero__sub">([^<]*)<\/p>/) || [])[1] || "");
+    const intro = decode((html.match(/<p class="town-intro__text">([^<]*)<\/p>/) || [])[1] || "");
+    if (!sub || !intro) continue;
+    const first = (intro.match(/[^.!?]+[.!?]/) || [""])[0].trim();
+    assert.ok(!first || !sub.includes(first), `${rel}: hero repeats "${first}"`);
+  }
+});
+
+test("template wordings vary by page and stay the same for the same page", () => {
+  const { variant } = towns.parts;
+  const options = ["a", "b", "c"];
+  assert.equal(variant("bled:nearby", options), variant("bled:nearby", options));
+  const picked = new Set(TOWN_SLUGS_FOR_VARIANTS.map((slug) => variant(`${slug}:nearby`, options)));
+  assert.ok(picked.size > 1, "neighbouring towns do not all read the same");
+  // Built pages: the "Towns nearby" lead does not open the same way on every town.
+  const openings = new Set(
+    generatedPages()
+      .filter(({ rel }) => !rel.startsWith("sl/"))
+      .map(({ html }) => (html.match(/<div class="town-block" id="nearby"[\s\S]*?<p class="town-lead">([^<]*)<\/p>/) || [])[1])
+      .filter(Boolean)
+      .map((lead) => lead.split(" ").slice(0, 3).join(" "))
+  );
+  assert.ok(openings.size > 1, `nearby leads open: ${[...openings].join(" | ")}`);
+});
+const TOWN_SLUGS_FOR_VARIANTS = ["bled", "bohinj", "radovljica", "kranjska-gora", "tolmin", "kobarid", "bovec", "koper", "piran", "izola"];
+
+/* ---------- N. Meta lengths that read whole in search results (Bing flags short ones) ---------- */
+
+test("titles of 35 characters or more and descriptions of 110 to 160 on town, route, region, country, tour and legal pages", () => {
+  const scope = /^(?:sl\/)?(?:cycling|kolesarjenje|tours|legal-pages)\/|^(?:sl\/)?(?:cycling|kolesarjenje|legal)\.html$/;
+  const checked = indexable().filter(({ rel }) => scope.test(rel));
+  assert.ok(checked.length > 150);
+  for (const { rel, html } of checked) {
+    const title = titleOf(html);
+    const description = decode((html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "");
+    assert.ok(title.length >= 35, `${rel}: title ${title.length} characters: ${title}`);
+    assert.ok(description.length >= 110 && description.length <= 160, `${rel}: description ${description.length} characters: ${description}`);
+  }
 });
