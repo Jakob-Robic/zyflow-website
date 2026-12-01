@@ -918,6 +918,24 @@ function countryHubPath(countryId, lang) {
   return country && hubTowns(lang, countryId).length ? countryHubPathFor(country, lang) : "";
 }
 
+const COUNTRIES_DIR = path.join(REPO_ROOT, "content/countries");
+/**
+ * A country's own photo (content/countries/<id>/photos.json, chosen by a person): the country
+ * hub's hero and the photo on its card on the main hub. One photo, one page (Jakob, 2026-12-01):
+ * a country never shows a town's photo as its own. Captioned in this language, or null.
+ */
+const countryPhotoCache = new Map();
+function countryPhoto(countryId, lang) {
+  if (!countryPhotoCache.has(countryId)) {
+    const file = path.join(COUNTRIES_DIR, countryId, "photos.json");
+    countryPhotoCache.set(countryId, fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {});
+  }
+  const own = countryPhotoCache.get(countryId).hero;
+  if (!own || !own.src) return null;
+  const caption = (lang === "en" ? own.caption : own[`caption_${lang}`]) || own.caption || "";
+  return { ...own, caption };
+}
+
 /** Country hub strings (towns outside Slovenia). SL needs the country's "in" form. */
 const SL_IN_COUNTRY = { austria: "v Avstriji", italy: "v Italiji", croatia: "na Hrvaškem", slovenia: "v Sloveniji" };
 const COUNTRY_HUB = {
@@ -930,6 +948,7 @@ const COUNTRY_HUB = {
     abroadTitle: "Across the border",
     countryMeta: (n) => (n === 1 ? "1 town" : `${n} towns`),
     viewCountry: "View towns",
+    cta: "Pick a town",
   },
   de: {
     eyebrow: "Radfahren nach Ort",
@@ -940,6 +959,7 @@ const COUNTRY_HUB = {
     abroadTitle: "Über die Grenze",
     countryMeta: (n) => (n === 1 ? "1 Ort" : `${n} Orte`),
     viewCountry: "Orte ansehen",
+    cta: "Ort wählen",
   },
   sl: {
     eyebrow: "kolesarjenje po krajih",
@@ -950,6 +970,7 @@ const COUNTRY_HUB = {
     abroadTitle: "Čez mejo",
     countryMeta: (n) => slPl(n, ["kraj", "kraja", "kraji", "krajev"]),
     viewCountry: "Poglej kraje",
+    cta: "Izberi kraj",
   },
 };
 
@@ -1982,7 +2003,8 @@ function renderHub(page) {
   const listed = hubTowns(lang, country ? country.id : null);
   const quals = listed.length ? listed : TOWNS.filter((town) => townLangs(town).includes(lang));
   const cards = listed.map((source) => townCard(source, lang));
-  const crumbs = country
+  const crumbsFor = (variant) =>
+    country
     ? places().renderCrumbs(
         [
           { name: places().NAV[lang].home, path: lang === "en" ? "/" : `/${lang}`, home: true },
@@ -1990,10 +2012,13 @@ function renderHub(page) {
           { name, path: page.path, current: true },
         ],
         lang,
-        "crumbs--hero"
+        variant
       )
     : "";
-  return `<section class="tours-hero section" data-section="towns.hero">
+  const crumbs = crumbsFor("crumbs--hero");
+  const photo = country ? countryPhoto(country.id, lang) : null;
+  const hero = photo ? countryPhotoHero({ country, name, photo, crumbs: crumbsFor("crumbs--photo"), quals: t.hubQuals(quals), lang }) : null;
+  return `${hero || `<section class="tours-hero section" data-section="towns.hero">
   <div class="tours-hero__glow" aria-hidden="true">
     <img src="./assets/images/home/map-contours-featured.svg" alt="" aria-hidden="true" />
   </div>
@@ -2018,10 +2043,10 @@ ${t
       </div>
     </div>
   </div>
-</section>
+</section>`}
 ${regionsRow(lang, country ? country.id : "slovenia")}${
     cards.length
-      ? `<section class="tours-grid section" data-section="towns.grid">
+      ? `<section class="tours-grid section" data-section="towns.grid" id="towns">
   <div class="container">
     <div class="tours-grid__list">
 ${cards.join("\n")}
@@ -2033,6 +2058,42 @@ ${cards.join("\n")}
   }${country ? "" : countriesRow(lang)}`;
 }
 
+/**
+ * A country hub's hero when the country has its own photo: the photo hero that region and town
+ * pages use (sections/home/hero.html, styles in home.css), with the hub's headline, lede and
+ * counts. The H1 stays the hub's title.
+ */
+function countryPhotoHero({ country, name, photo, crumbs, quals, lang }) {
+  const ch = COUNTRY_HUB[lang];
+  return `<section class="hero section town-hero" data-section="towns.hero">
+  ${crumbs}
+  <div class="hero__frame">
+    <div class="hero__media">
+      <img src="${esc(photo.src)}" alt="${esc(photo.caption || name)}" fetchpriority="high" />
+      <div class="hero__scrim"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__head">
+        <p class="hero__h1">${esc(ch.eyebrow)}</p>
+        <h1 class="hero__title">${esc(ch.title(name, country.id))}</h1>
+      </div>
+      <p class="hero__sub">${esc(ch.lede(name, country.id))}</p>
+      <a class="btn btn--primary" href="#towns">${esc(ch.cta)}</a>
+    </div>
+    <aside class="hero__card">
+      <div class="hero__card-body">
+        <div class="hero__card-label"><span class="motif" aria-hidden="true"></span><span>${esc(name)}</span></div>
+        <div>
+          <p class="hero__card-title">${esc(quals.slice(0, 2).join(" · "))}</p>
+          <p class="hero__card-date">${esc(quals[2] || "")}</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+  ${photo.caption ? `<p class="town-hero__credit">${esc(photo.caption)}</p>` : ""}
+</section>`;
+}
+
 /** "Across the border" on the main hub: one card per country with towns in this language. */
 function countriesRow(lang) {
   const ch = COUNTRY_HUB[lang];
@@ -2041,9 +2102,9 @@ function countriesRow(lang) {
     .map((country) => {
       const listed = hubTowns(lang, country.id);
       const local = listed.map((town) => localTown(town, lang));
-      // No photo: a town's photo belongs to its town page, and this card links to the country
-      // (one photo, one page; Jakob, 2026-12-01).
-      const photo = null;
+      // The country's own photo (its hub's hero). Never a town's photo: that belongs to its town
+      // page, and this card links to the country (one photo, one page; Jakob, 2026-12-01).
+      const photo = countryPhoto(country.id, lang);
       const name = country.names[lang] || country.names.en;
       const href = `.${countryHubPathFor(country, lang)}.html`;
       const regions = [...new Set(local.map((town) => town.regionLabel))];
@@ -2130,6 +2191,8 @@ module.exports = {
   spokenName,
   townLangs,
   countryHubPath,
+  abroadCountries,
+  countryPhoto,
   isAbroad,
   localTown,
   TOWNS,
