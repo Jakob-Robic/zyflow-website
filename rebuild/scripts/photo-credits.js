@@ -1,6 +1,6 @@
 /**
  * The photo credits page (/legal-pages/photo-credits): every third-party photo shown on a
- * published town, region or route page, with its author, licence and source. Built at build time from
+ * published country, town, region or route page, with its author, licence and source. Built at build time from
  * the same data the pages use, so it never goes stale. The page is linked only from the
  * Terms (section 14); photos carry no credit on the pages themselves.
  */
@@ -11,20 +11,22 @@ const regions = require("./regions");
 const TEXT = {
   en: {
     title: "Photo credits",
-    lede: "Photos on our town, region and route pages that come from other photographers, with their licences.",
+    lede: "Photos on our country, town, region and route pages that come from other photographers, with their licences.",
     intro:
       "Most of these photos come from Wikimedia Commons. Each is used under the licence named next to it; follow the link to see the original and its full licence terms.",
     towns: "Towns",
+    countries: "Countries",
     regions: "Regions",
     routes: "Routes",
     photo: "Photo",
   },
   sl: {
     title: "Avtorji fotografij",
-    lede: "Fotografije drugih avtorjev na naših straneh krajev, regij in poti, z njihovimi licencami.",
+    lede: "Fotografije drugih avtorjev na naših straneh držav, krajev, regij in poti, z njihovimi licencami.",
     intro:
       "Večina teh fotografij je iz zbirke Wikimedia Commons. Vsaka je uporabljena pod licenco, navedeno ob njej; povezava vodi do izvirnika in celotnih licenčnih pogojev.",
     towns: "Kraji",
+    countries: "Države",
     regions: "Regije",
     routes: "Poti",
     photo: "Fotografija",
@@ -54,6 +56,19 @@ function townSection(lang) {
       if (sight.image && sight.image.author) lines.push(line((lang !== "en" && sight.local_name) || sight.name, sight.image));
     }
     if (lines.length) out.push(`### ${md(town.name)}\n\n${unique(lines).join("\n")}`);
+  }
+  return out;
+}
+
+/** A country's own photo: its hub's hero (it also shows on the country's card on the main hub). */
+function countrySection(lang) {
+  const out = [];
+  for (const country of towns.abroadCountries()) {
+    if (!towns.TOWNS.some((town) => town.country_id === country.id && towns.townLangs(town).includes(lang))) continue;
+    const photo = towns.countryPhoto(country.id, lang);
+    if (!photo || !photo.author) continue;
+    const name = (country.names && (country.names[lang] || country.names.en)) || country.id;
+    out.push(`### ${md(name)}\n\n${line(photo.caption || name, photo)}`);
   }
   return out;
 }
@@ -102,9 +117,11 @@ function photoCreditsMarkdown(lang) {
   const t = TEXT[lang] || TEXT.en;
   const parts = [`# ${t.title}`, t.intro];
   const townParts = townSection(lang);
+  const countryParts = countrySection(lang);
   const regionParts = regionSection(lang);
   const routeParts = routeSection(lang);
   if (townParts.length) parts.push(`## ${t.towns}`, ...townParts);
+  if (countryParts.length) parts.push(`## ${t.countries}`, ...countryParts);
   if (regionParts.length) parts.push(`## ${t.regions}`, ...regionParts);
   if (routeParts.length) parts.push(`## ${t.routes}`, ...routeParts);
   return parts.join("\n\n") + "\n";
