@@ -433,7 +433,7 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.match(title(jezerski), /Jezerski vrh/);
 
   const virnik = read("tours/spodnji-virnik.html");
-  assert.equal(title(virnik), "Spodnji Virnik tufa quarry | Zyflow");
+  assert.equal(title(virnik), "Spodnji Virnik tufa quarry by bike | Zyflow");
   assert.match(desc(virnik), /tufa quarry/);
   assert.doesNotMatch(desc(virnik), /Kehnjak/);
   assert.equal(prop(virnik, "og:image:width"), "1200");
@@ -457,14 +457,14 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   const legal = read("sl/legal.html");
   assert.equal(
     desc(legal),
-    "Politika zasebnosti, politika piškotkov in pogoji uporabe za Zyflow in HERKO d.o.o."
+    "Politika zasebnosti, politika piškotkov, pogoji uporabe in podatki o družbi za Zyflow in upravljavca HERKO d.o.o., zbrani na enem mestu."
   );
   assert.equal(image(legal), `${SITE_ORIGIN}/assets/images/og/zyflow-sl.jpg`);
 
   const slPrivacy = read("sl/legal-privacy.html");
-  assert.equal(title(slPrivacy), "Politika zasebnosti | Zyflow");
+  assert.equal(title(slPrivacy), "Politika zasebnosti aplikacije Zyflow | Zyflow");
   const slCookies = read("sl/legal-cookies.html");
-  assert.equal(title(slCookies), "Politika piškotkov | Zyflow");
+  assert.equal(title(slCookies), "Politika piškotkov za zyflow.eu | Zyflow");
 
   const slJezerski = read("sl/tours/jezerski-vrh.html");
   assert.match(desc(slJezerski), /Odpri pot v aplikaciji Zyflow/);

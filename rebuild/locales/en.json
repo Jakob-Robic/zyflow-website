@@ -41,20 +41,20 @@
         "description": "List your place, ask about routes or talk to us about partnerships and investment. Reach the Zyflow team at support@zyflow.eu."
       },
       "legal": {
-        "title": "Legal | Zyflow",
-        "description": "Privacy policy, cookie policy and terms of service for Zyflow and HERKO d.o.o."
+        "title": "Legal: privacy, cookies and terms | Zyflow",
+        "description": "Privacy policy, cookie policy, terms of service and company details for Zyflow and its operator HERKO d.o.o., all in one place."
       },
       "legal-privacy": {
-        "title": "Privacy policy | Zyflow",
-        "description": "How HERKO d.o.o. collects, uses, stores, and protects your personal data when you use Zyflow."
+        "title": "Privacy policy: how Zyflow uses your data | Zyflow",
+        "description": "How HERKO d.o.o. collects, uses, stores and protects your personal data when you use the Zyflow app and website, and the rights you have."
       },
       "legal-cookies": {
-        "title": "Cookie policy | Zyflow",
-        "description": "How Zyflow uses cookies and similar technologies on zyflow.eu, and how you can control your preferences."
+        "title": "Cookie policy for zyflow.eu | Zyflow",
+        "description": "How Zyflow uses cookies and similar technologies on zyflow.eu, that only technically necessary storage is used today, and how you control it."
       },
       "legal-terms": {
-        "title": "Terms of service | Zyflow",
-        "description": "Terms of service for Zyflow: usage rules, subscriptions, liability, and legal information."
+        "title": "Terms of service for the Zyflow app | Zyflow",
+        "description": "The terms for using Zyflow: usage rules, subscriptions, liability and the legal information worth knowing before you use the app."
       },
       "styleguide": {
         "title": "Design system styleguide | Zyflow",
@@ -69,68 +69,68 @@
         "description": "Facts, team and contact for press and investors. Zyflow helps cyclists find bike-friendly places and ride there feeling safe."
       },
       "tour-blejcanka": {
-        "title": "Blejčanka | Zyflow",
-        "description": "Blejčanka: Kranj to Lake Bled past Kropa and Radovljica: 79 km and 944 m of climbing. Open in Zyflow."
+        "title": "Blejčanka: Kranj to Lake Bled by bike | Zyflow",
+        "description": "Ride from Kranj over Jamnik to Kropa and Lake Bled, then home through Radovljica's old town: 79 km and 944 m of climbing. Open it in Zyflow."
       },
       "tour-jezerjanka": {
         "title": "Jezerjanka | Zyflow",
-        "description": "Jezerjanka follows the Kokra from Kranj to Jezersko: 76 km and 603 m of climbing. Open in Zyflow."
+        "description": "Follow the Kokra from Kranj up the valley to Jezersko and its mountain lake, then roll back down: 76 km and 603 m of climbing. Open it in Zyflow."
       },
       "tour-jezerski-vrh": {
         "title": "Jezerski vrh to Ankova planina by bike | Zyflow",
         "description": "Jezerski vrh to Ankova planina, a panorama above Ravenska Kočna: 18.2 km and 457 m of climbing. Open in Zyflow."
       },
       "tour-k11-planine-pod-kosuto": {
-        "title": "Planine pod Košuto | Zyflow",
+        "title": "K11 Planine pod Košuto: alpine day from Tržič | Zyflow",
         "description": "One of Gorenjska’s most scenic MTB tours: shady forests and alpine pastures under the Košuta ridge (Pungrat, Šija, Kofce)."
       },
       "tour-k16-trzic-jezersko": {
-        "title": "Tržič to Jezersko | Zyflow",
+        "title": "K16 Tržič to Jezersko on forest roads | Zyflow",
         "description": "A demanding forest link from Tržič toward Jezersko, quiet, steep in places, rewarded with solitude and mountain views."
       },
       "tour-k21-dom-pod-storzicem": {
-        "title": "Dom pod Storžičem | Zyflow",
-        "description": "A shorter climb into Lomska dolina toward Dom pod Storžičem, a classic Tržič mountain hut approach."
+        "title": "K21 Dom pod Storžičem: hut climb from Tržič | Zyflow",
+        "description": "Ride from Tržič up the Lom valley, with Storžič ahead, to the mountain hut Dom pod Storžičem. Rest there, then roll back down the way you came."
       },
       "tour-k35-prelaz-ljubelj": {
         "title": "Prelaz Ljubelj | Zyflow",
         "description": "Climb the old Ljubelj / Loibl pass road, Europe’s oldest road pass, closed to cars, with 13 hairpins and big Karawanks views."
       },
       "tour-k42-roznovenska": {
-        "title": "Rožnovenska pot | Zyflow",
+        "title": "K42 Rožnovenska pot: villages south of Tržič | Zyflow",
         "description": "Follow the Rožnovenska pilgrimage route from Tržič through Brezje pri Tržiču: churches, villages and rolling Gorenjska roads."
       },
       "tour-k43-dobrca": {
-        "title": "Dobrča | Zyflow",
+        "title": "K43 Dobrča: alpine ride from Tržič | Zyflow",
         "description": "From Tržič along the Gorenjska “balcony” and up to the hut on Dobrča, a popular alpine day ride with big views."
       },
       "tour-k51-udin-borst": {
-        "title": "Udin boršt | Zyflow",
+        "title": "K51 Udin boršt: gravel loop from Tržič | Zyflow",
         "description": "Explore the karst forest of Udin boršt, sinkholes, quiet tracks and bandit lore, looping from Tržič through the foothills."
       },
       "tour-k52-pot-treh-zvonov": {
-        "title": "Pot treh zvonov | Zyflow",
+        "title": "K52 Pot treh zvonov: easy loop from Križe | Zyflow",
         "description": "An easy foothill ride through Udin boršt on the Path of Three Bells, ideal for families and an e-bike warm-up around Tržič."
       },
       "tour-k53-kriva-jelka": {
-        "title": "Kriva jelka | Zyflow",
-        "description": "Ride into Udin boršt to the Kriva jelka nature reserve, a calm mid-length forest loop from Tržič."
+        "title": "K53 Kriva jelka: gravel ride from Tržič | Zyflow",
+        "description": "From Tržič through the villages under Udin boršt, then into the forest to Kriva jelka, the crooked fir, and home past Križe. Open it in Zyflow."
       },
       "tour-k55-gozd-udin-borst": {
-        "title": "Gozd to Udin boršt | Zyflow",
+        "title": "K55 Gozd to Udin boršt on gravel | Zyflow",
         "description": "A varied foothill loop linking Gozd under Kriška gora with Udin boršt, mountain views without committing to high alpine terrain."
       },
       "tour-kamnicanka": {
-        "title": "Kamničanka | Zyflow",
-        "description": "Kamničanka from Kranj past Kamnik and Arboretum Volčji Potok: 70 km and 254 m of climbing. Open in Zyflow."
+        "title": "Kamničanka: easy loop from Kranj to Kamnik | Zyflow",
+        "description": "An almost flat day from Kranj to Kamnik's old town and Arboretum Volčji Potok: 70 km with only 254 m of climbing. Open it in Zyflow."
       },
       "tour-ljubljancanka": {
         "title": "Ljubljančanka | Zyflow",
-        "description": "Ljubljančanka: Kranj to Ljubljana past Smlednik Castle: 70 km and 460 m of climbing. Open in Zyflow."
+        "description": "Ride from Kranj along the Sava and over Topol nad Katarino to Ljubljana, then home past Smlednik Castle: 70 km and 460 m of climbing. Open it in Zyflow."
       },
       "tour-locanka": {
         "title": "Ločanka | Zyflow",
-        "description": "Ločanka: Kranj to Škofja Loka's old town and castle: 64 km and 930 m of climbing. Open in Zyflow."
+        "description": "From Kranj over Sedlo and Stari vrh to medieval Škofja Loka and its castle, then back to Kranj: 64 km and 930 m of climbing. Open it in Zyflow."
       },
       "tour-mali-vrh": {
         "title": "Jezersko and the Mali vrh lookout | Zyflow",
@@ -138,43 +138,43 @@
       },
       "tour-ravenska-kocna": {
         "title": "Ravenska Kočna to Štularjeva planina | Zyflow",
-        "description": "Ravenska Kočna past Planšarsko jezero to Štularjeva planina: 16.6 km and 408 m of climbing. Open in Zyflow."
+        "description": "Past Planšarsko jezero into Ravenska Kočna, then up to the pasture at Štularjeva planina, facing Skuta: 16.6 km and 408 m of climbing. Open it in Zyflow."
       },
       "tour-spodnji-virnik": {
-        "title": "Spodnji Virnik tufa quarry | Zyflow",
-        "description": "Short Jezersko loop to the tufa quarry and Spodnji Virnik farm: 9.4 km and 304 m of climbing. Open in Zyflow."
+        "title": "Spodnji Virnik tufa quarry by bike | Zyflow",
+        "description": "A short Jezersko loop to a tufa quarry where a spring still makes new rock, then up to Spodnji Virnik farm: 9.4 km and 304 m of climbing. Open it in Zyflow."
       },
       "tour-trzicanka": {
-        "title": "Tržičanka | Zyflow",
-        "description": "Tržičanka: Kranj to Tržič through the Kokra canyon and on to Kamen Castle: 68 km. Open in Zyflow."
+        "title": "Tržičanka: Kranj to Tržič and back | Zyflow",
+        "description": "From Kranj through the Kokra canyon to the old craft town of Tržič, then home along the Gorenjska balcony past Kamen Castle: 68 km. Open it in Zyflow."
       },
       "legal-pages-privacy-policy": {
-        "title": "Privacy policy | Zyflow",
-        "description": "How HERKO d.o.o. collects, uses, stores, and protects your personal data when you use Zyflow."
+        "title": "Privacy policy: how Zyflow uses your data | Zyflow",
+        "description": "How HERKO d.o.o. collects, uses, stores and protects your personal data when you use the Zyflow app and website, and the rights you have."
       },
       "legal-pages-terms": {
-        "title": "Terms of service | Zyflow",
-        "description": "Terms of service for Zyflow: usage rules, subscriptions, liability, and legal information."
+        "title": "Terms of service for the Zyflow app | Zyflow",
+        "description": "The terms for using Zyflow: usage rules, subscriptions, liability and the legal information worth knowing before you use the app."
       },
       "legal-pages-cookie-policy": {
-        "title": "Cookie policy | Zyflow",
-        "description": "How Zyflow uses cookies and similar technologies on zyflow.eu, and how you can control your preferences."
+        "title": "Cookie policy for zyflow.eu | Zyflow",
+        "description": "How Zyflow uses cookies and similar technologies on zyflow.eu, that only technically necessary storage is used today, and how you control it."
       },
       "legal-pages-photo-credits": {
-        "title": "Photo credits | Zyflow",
-        "description": "Who took the photos on Zyflow's town and route pages, and the licence each photo is used under."
+        "title": "Photo credits for town and route pages | Zyflow",
+        "description": "Who took the photos on Zyflow's town, route and region pages, the licence each photo is used under and a link to its original."
       },
       "legal-pages-impressum": {
-        "title": "Impressum | Zyflow",
-        "description": "Legal notice and company details for HERKO d.o.o., the operator of Zyflow."
+        "title": "Impressum: company details of HERKO d.o.o. | Zyflow",
+        "description": "Legal notice for Zyflow: company details, registration numbers and the contact for authorities and users at HERKO d.o.o. in Kranj."
       },
       "legal-pages-delete-account": {
-        "title": "Delete your account | Zyflow",
-        "description": "How to request deletion of your Zyflow account and what happens to your data."
+        "title": "Delete your Zyflow account | Zyflow",
+        "description": "Delete your Zyflow account in the app or by email to legal@zyflow.eu, and see what happens to your data once the account is gone."
       },
       "legal-pages-izbris-racuna": {
-        "title": "Izbris računa | Zyflow",
-        "description": "Kako zahtevate izbris računa Zyflow in kaj se zgodi z vašimi podatki."
+        "title": "Izbris računa Zyflow in vaših podatkov | Zyflow",
+        "description": "Izbrišite račun Zyflow v aplikaciji ali po e-pošti na legal@zyflow.eu in preberite, kaj se po izbrisu zgodi z vašimi podatki."
       },
       "e-plus-destinacije": {
         "title": "Model E+ pametne podeželske destinacije | Zyflow",
@@ -1275,8 +1275,8 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "Blejčanka (79 km to Bled) | Zyflow",
-      "metaDescription": "Blejčanka: Kranj to Lake Bled past Kropa and Radovljica: 79 km and 944 m of climbing. Open in Zyflow.",
+      "metaTitle": "Blejčanka: Kranj to Lake Bled by bike | Zyflow",
+      "metaDescription": "Ride from Kranj over Jamnik to Kropa and Lake Bled, then home through Radovljica's old town: 79 km and 944 m of climbing. Open it in Zyflow.",
       "climb": "944 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -1319,7 +1319,7 @@
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
       "metaTitle": "Jezerjanka (76 km to Jezersko) | Zyflow",
-      "metaDescription": "Jezerjanka follows the Kokra from Kranj to Jezersko: 76 km and 603 m of climbing. Open in Zyflow.",
+      "metaDescription": "Follow the Kokra from Kranj up the valley to Jezersko and its mountain lake, then roll back down: 76 km and 603 m of climbing. Open it in Zyflow.",
       "climb": "603 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -1404,7 +1404,7 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K11 Planine pod Košuto | Zyflow",
+      "metaTitle": "K11 Planine pod Košuto: alpine day from Tržič | Zyflow",
       "metaDescription": "One of Gorenjska’s most scenic MTB tours: shady forests and alpine pastures under the Košuta ridge (Pungrat, Šija, Kofce).",
       "climb": "1740 m",
       "climbLabel": "Elevation",
@@ -1447,7 +1447,7 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K16 Tržič to Jezersko | Zyflow",
+      "metaTitle": "K16 Tržič to Jezersko on forest roads | Zyflow",
       "metaDescription": "A demanding forest link from Tržič toward Jezersko, quiet, steep in places, rewarded with solitude and mountain views.",
       "climb": "1299 m",
       "climbLabel": "Elevation",
@@ -1490,8 +1490,8 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K21 Dom pod Storžičem | Zyflow",
-      "metaDescription": "A shorter climb into Lomska dolina toward Dom pod Storžičem, a classic Tržič mountain hut approach.",
+      "metaTitle": "K21 Dom pod Storžičem: hut climb from Tržič | Zyflow",
+      "metaDescription": "Ride from Tržič up the Lom valley, with Storžič ahead, to the mountain hut Dom pod Storžičem. Rest there, then roll back down the way you came.",
       "climb": "280 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -1576,7 +1576,7 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K42 Rožnovenska pot | Zyflow",
+      "metaTitle": "K42 Rožnovenska pot: villages south of Tržič | Zyflow",
       "metaDescription": "Follow the Rožnovenska pilgrimage route from Tržič through Brezje pri Tržiču: churches, villages and rolling Gorenjska roads.",
       "climb": "369 m",
       "climbLabel": "Elevation",
@@ -1619,7 +1619,7 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K43 Dobrča | Zyflow",
+      "metaTitle": "K43 Dobrča: alpine ride from Tržič | Zyflow",
       "metaDescription": "From Tržič along the Gorenjska “balcony” and up to the hut on Dobrča, a popular alpine day ride with big views.",
       "climb": "1070 m",
       "climbLabel": "Elevation",
@@ -1662,7 +1662,7 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K51 Udin boršt | Zyflow",
+      "metaTitle": "K51 Udin boršt: gravel loop from Tržič | Zyflow",
       "metaDescription": "Explore the karst forest of Udin boršt, sinkholes, quiet tracks and bandit lore, looping from Tržič through the foothills.",
       "climb": "286 m",
       "climbLabel": "Elevation",
@@ -1705,7 +1705,7 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K52 Pot treh zvonov | Zyflow",
+      "metaTitle": "K52 Pot treh zvonov: easy loop from Križe | Zyflow",
       "metaDescription": "An easy foothill ride through Udin boršt on the Path of Three Bells, ideal for families and an e-bike warm-up around Tržič.",
       "climb": "144 m",
       "climbLabel": "Elevation",
@@ -1748,8 +1748,8 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K53 Kriva jelka | Zyflow",
-      "metaDescription": "Ride into Udin boršt to the Kriva jelka nature reserve, a calm mid-length forest loop from Tržič.",
+      "metaTitle": "K53 Kriva jelka: gravel ride from Tržič | Zyflow",
+      "metaDescription": "From Tržič through the villages under Udin boršt, then into the forest to Kriva jelka, the crooked fir, and home past Križe. Open it in Zyflow.",
       "climb": "386 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -1791,7 +1791,7 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K55 Gozd to Udin boršt | Zyflow",
+      "metaTitle": "K55 Gozd to Udin boršt on gravel | Zyflow",
       "metaDescription": "A varied foothill loop linking Gozd under Kriška gora with Udin boršt, mountain views without committing to high alpine terrain.",
       "climb": "763 m",
       "climbLabel": "Elevation",
@@ -1834,8 +1834,8 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "Kamničanka (70 km) | Zyflow",
-      "metaDescription": "Kamničanka from Kranj past Kamnik and Arboretum Volčji Potok: 70 km and 254 m of climbing. Open in Zyflow.",
+      "metaTitle": "Kamničanka: easy loop from Kranj to Kamnik | Zyflow",
+      "metaDescription": "An almost flat day from Kranj to Kamnik's old town and Arboretum Volčji Potok: 70 km with only 254 m of climbing. Open it in Zyflow.",
       "climb": "254 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -1878,7 +1878,7 @@
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
       "metaTitle": "Ljubljančanka (70 km to Ljubljana) | Zyflow",
-      "metaDescription": "Ljubljančanka: Kranj to Ljubljana past Smlednik Castle: 70 km and 460 m of climbing. Open in Zyflow.",
+      "metaDescription": "Ride from Kranj along the Sava and over Topol nad Katarino to Ljubljana, then home past Smlednik Castle: 70 km and 460 m of climbing. Open it in Zyflow.",
       "climb": "460 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -1921,7 +1921,7 @@
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
       "metaTitle": "Ločanka (64 km to Škofja Loka) | Zyflow",
-      "metaDescription": "Ločanka: Kranj to Škofja Loka's old town and castle: 64 km and 930 m of climbing. Open in Zyflow.",
+      "metaDescription": "From Kranj over Sedlo and Stari vrh to medieval Škofja Loka and its castle, then back to Kranj: 64 km and 930 m of climbing. Open it in Zyflow.",
       "climb": "930 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -2007,7 +2007,7 @@
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
       "metaTitle": "Ravenska Kočna to Štularjeva planina | Zyflow",
-      "metaDescription": "Ravenska Kočna past Planšarsko jezero to Štularjeva planina: 16.6 km and 408 m of climbing. Open in Zyflow.",
+      "metaDescription": "Past Planšarsko jezero into Ravenska Kočna, then up to the pasture at Štularjeva planina, facing Skuta: 16.6 km and 408 m of climbing. Open it in Zyflow.",
       "climb": "408 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -2049,8 +2049,8 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "Spodnji Virnik tufa quarry | Zyflow",
-      "metaDescription": "Short Jezersko loop to the tufa quarry and Spodnji Virnik farm: 9.4 km and 304 m of climbing. Open in Zyflow.",
+      "metaTitle": "Spodnji Virnik tufa quarry by bike | Zyflow",
+      "metaDescription": "A short Jezersko loop to a tufa quarry where a spring still makes new rock, then up to Spodnji Virnik farm: 9.4 km and 304 m of climbing. Open it in Zyflow.",
       "climb": "304 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -2092,8 +2092,8 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "Tržičanka (68 km to Tržič) | Zyflow",
-      "metaDescription": "Tržičanka: Kranj to Tržič through the Kokra canyon and on to Kamen Castle: 68 km. Open in Zyflow.",
+      "metaTitle": "Tržičanka: Kranj to Tržič and back | Zyflow",
+      "metaDescription": "From Kranj through the Kokra canyon to the old craft town of Tržič, then home along the Gorenjska balcony past Kamen Castle: 68 km. Open it in Zyflow.",
       "climb": "850 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",

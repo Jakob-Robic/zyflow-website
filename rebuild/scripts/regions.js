@@ -43,7 +43,7 @@ const TEXT = {
       `Cycling in ${r.nameIn}, ${r.countryLabel}: ${plural(r.counts.routes, "signed route", "signed routes")}, ${r.counts.stays} places to stay, where to base yourself and the best months to ride.`,
     sub: (r) => `Know where to base yourself in ${r.nameIn}, which routes to ride and when to come.`,
     intro: (r) => [
-      `${cap(r.nameIn)} has ${plural(r.counts.routes, "signed cycle route", "signed cycle routes")} across ${plural(r.counts.municipalities, "municipality", "municipalities")}, with ${r.counts.stays} places to stay and ${r.counts.water} public water points.`,
+      `Signed cycle routes cross ${r.nameIn}, from long rides to short local loops. Pick a town to start from, and the pages below show where to sleep, eat and refill on the way.`,
     ],
     cta: "Pick a base",
     ctaArea: "See the routes",
@@ -67,7 +67,10 @@ const TEXT = {
     basesTitleArea: "Where to base yourself",
     routesTitle: (r) => `Cycle routes in ${r.nameIn}`,
     routesBody: (r) =>
-      `${plural(r.counts.routes, "signed route runs", "signed routes run")} through ${r.nameIn}. Routes with a Zyflow page show every stay, café and water point along the way.`,
+      towns.parts.variant(`${r.slug}:routes`, [
+        `Long rides and local routes cross ${r.nameIn}. Routes with a Zyflow page show every stay, café and water point along the way.`,
+        `Pick a long ride or a short local route in ${r.nameIn}. Routes with a Zyflow page show every stay, café and water point on the way.`,
+      ]),
     longRoutes: "Long-distance routes",
     localRoutes: "Local routes",
     inArea: (r) => ` · in ${r.nameIn}`,
@@ -117,14 +120,14 @@ const TEXT = {
       {
         q: `Which signed cycle routes cross ${r.nameIn}?`,
         a: r.longRoutes.length
-          ? `The long-distance routes are ${listAnd(r.longRoutes.slice(0, 5).map((x) => x.label))}. ${r.localRoutes.length ? `There are also ${plural(r.localRoutes.length, "local route", "local routes")}.` : ""}`.trim()
-          : `${plural(r.counts.routes, "local signed route", "local signed routes")} run through ${r.nameIn}.`,
+          ? `The long rides are ${listAnd(r.longRoutes.slice(0, 5).map((x) => x.label))}. ${r.localRoutes.length ? "Local routes add shorter days between the towns." : ""}`.trim()
+          : `Local signed routes run through ${r.nameIn}, good for shorter days between the towns.`,
       },
       ...(r.baseTowns.length
-        ? [{ q: `Where should I stay for cycling in ${r.nameIn}?`, a: `Towns with their own Zyflow page are ${listAnd(r.baseTowns.map((t) => t.name))}. Each lists places to stay close to a signed route.` }]
+        ? [{ q: `Where should I stay for cycling in ${r.nameIn}?`, a: `Pick from ${listAnd(r.baseTowns.map((t) => t.name))}. Each has its own page with places to stay close to a signed route.` }]
         : []),
-      { q: `When is the best time to cycle in ${r.nameIn}?`, a: `${r.bestSpan} usually have day highs between 17° and 27°.` },
-      { q: `Where can I fill my water bottle in ${r.nameIn}?`, a: `${r.nameIn} has ${r.counts.water} public water points. The app shows them all on the map.` },
+      { q: `When is the best time to cycle in ${r.nameIn}?`, a: `${r.bestSpan}. Day highs then usually sit between 17° and 27°.` },
+      { q: `Where can I fill my water bottle in ${r.nameIn}?`, a: `At the public water points along the way. The app shows every one in ${r.nameIn} on the map, so you see the next refill before you need it.` },
     ],
     report: "Something wrong on this page?",
     reportLink: "Tell us",
@@ -138,7 +141,7 @@ const TEXT = {
       `Kolesarjenje: ${r.name}. ${slPl(r.counts.routes, ["označena pot", "označeni poti", "označene poti", "označenih poti"])}, ${slPl(r.counts.stays, ["prenočišče", "prenočišči", "prenočišča", "prenočišč"])}, kje se nastaniti in najboljši meseci za kolo.`,
     sub: (r) => `Kje se nastaniti, katere poti prevoziti in kdaj priti.`,
     intro: (r) => [
-      `Na območju ${towns.parts.slJe(r.counts.routes)} ${slPl(r.counts.routes, ["označena kolesarska pot", "označeni kolesarski poti", "označene kolesarske poti", "označenih kolesarskih poti"])} v ${slPl(r.counts.municipalities, ["občini", "občinah", "občinah", "občinah"])}, ${slPl(r.counts.stays, ["prenočišče", "prenočišči", "prenočišča", "prenočišč"])} in ${slPl(r.counts.water, ["javni pitnik", "javna pitnika", "javni pitniki", "javnih pitnikov"])}.`,
+      "Čez območje vodijo označene kolesarske poti, od dolgih voženj do kratkih lokalnih krogov. Izberi kraj za izhodišče, strani spodaj pa pokažejo, kje prespati, jesti in natočiti vodo.",
     ],
     cta: "Izberi izhodišče",
     ctaArea: "Poglej poti",
@@ -162,7 +165,10 @@ const TEXT = {
     basesTitleArea: "Kje se nastaniti",
     routesTitle: () => "Kolesarske poti na območju",
     routesBody: (r) =>
-      `Čez območje vodi ${slPl(r.counts.routes, ["označena pot", "označeni poti", "označene poti", "označenih poti"])}. Poti s svojo stranjo na Zyflow pokažejo vsa prenočišča, kavarne in pitnike ob poti.`,
+      towns.parts.variant(`${r.slug}:routes`, [
+        "Čez območje vodijo daljinske in lokalne poti. Poti s svojo stranjo na Zyflowu pokažejo vsa prenočišča, kavarne in pitnike ob poti.",
+        "Izberi dolgo vožnjo ali krajšo lokalno pot. Poti s svojo stranjo na Zyflowu pokažejo vsa prenočišča, kavarne in pitnike ob poti.",
+      ]),
     longRoutes: "Daljinske poti",
     localRoutes: "Lokalne poti",
     inArea: () => " · na območju",
@@ -212,14 +218,14 @@ const TEXT = {
       {
         q: "Katere označene kolesarske poti vodijo čez območje?",
         a: r.longRoutes.length
-          ? `Daljinske poti so ${listAndSl(r.longRoutes.slice(0, 5).map((x) => x.label))}. ${r.localRoutes.length ? `Poleg njih je še ${slPl(r.localRoutes.length, ["lokalna pot", "lokalni poti", "lokalne poti", "lokalnih poti"])}.` : ""}`.trim()
-          : `Čez območje vodi ${slPl(r.counts.routes, ["lokalna označena pot", "lokalni označeni poti", "lokalne označene poti", "lokalnih označenih poti"])}.`,
+          ? `Dolge vožnje so ${listAndSl(r.longRoutes.slice(0, 5).map((x) => x.label))}. ${r.localRoutes.length ? "Lokalne poti dodajo krajše dneve med kraji." : ""}`.trim()
+          : "Čez območje vodijo lokalne označene poti, primerne za krajše dneve med kraji.",
       },
       ...(r.baseTowns.length
-        ? [{ q: "Kje se nastaniti za kolesarjenje?", a: `Kraji s svojo stranjo na Zyflow so ${listAndSl(r.baseTowns.map((t) => t.name))}. Vsak našteje prenočišča blizu označene poti.` }]
+        ? [{ q: "Kje se nastaniti za kolesarjenje?", a: `Izbiraš lahko med kraji ${listAndSl(r.baseTowns.map((t) => t.name))}. Vsak ima svojo stran s prenočišči blizu označene poti.` }]
         : []),
-      { q: "Kdaj je najboljši čas za kolesarjenje?", a: `Meseci ${r.bestSpan} imajo običajno dnevne najvišje temperature med 17° in 27°.` },
-      { q: "Kje lahko natočim vodo?", a: `Na območju ${towns.parts.slJe(r.counts.water)} ${slPl(r.counts.water, ["javni pitnik", "javna pitnika", "javni pitniki", "javnih pitnikov"])}. Aplikacija jih pokaže na zemljevidu.` },
+      { q: "Kdaj je najboljši čas za kolesarjenje?", a: `${cap(r.bestSpanSl)}. Takrat so dnevne najvišje temperature običajno med 17° in 27°.` },
+      { q: "Kje lahko natočim vodo?", a: "Na javnih pitnikih ob poti. Aplikacija pokaže vse na območju, zato vidiš naslednjega, še preden ga potrebuješ." },
     ],
     report: "Je na strani kaj narobe?",
     reportLink: "Sporočite nam",
@@ -473,6 +479,9 @@ function prepare(source, lang) {
   const M = MONTHS[lang];
   const t = TEXT[lang];
   const bestSpan = best.length ? `${cap(M[best[0].m - 1])}${t.to}${M[best[best.length - 1].m - 1]}` : "";
+  // Slovenian "od maja do septembra": the months in the genitive.
+  const SL_MONTH_GEN = ["januarja", "februarja", "marca", "aprila", "maja", "junija", "julija", "avgusta", "septembra", "oktobra", "novembra", "decembra"];
+  const bestSpanSl = best.length ? `od ${SL_MONTH_GEN[best[0].m - 1]} do ${SL_MONTH_GEN[best[best.length - 1].m - 1]}` : "";
   return {
     ...source,
     // Regions outside Slovenia list the long routes and the top local ones; the count stays the full one.
@@ -490,6 +499,7 @@ function prepare(source, lang) {
     rides,
     best,
     bestSpan,
+    bestSpanSl,
   };
 }
 
