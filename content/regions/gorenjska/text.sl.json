@@ -4,11 +4,11 @@
  "seoDescription": "Kolesarjenje po Gorenjski: označene poti na enem zemljevidu, kje se nastaniti, prenočišča ob poti in najboljši meseci za kolo.",
  "hero": "bohinj",
  "thumb": "bled",
- "sub": "Gorenjska je alpski sever Slovenije: Julijske Alpe in Karavanke, Blejsko in Bohinjsko jezero ter dolina Save do Kranja. Kje se nastaniti, katere poti prevoziti in kdaj priti.",
+ "sub": "Gorenjska je alpski sever Slovenije: Julijske Alpe in Karavanke, Blejsko in Bohinjsko jezero ter dolina Save do Kranja. Lahki dnevi v dolini in veliki vzponi v gorah so tu le kratko vožnjo narazen.",
  "card": "Alpski sever: jezera, dolina Save, Kranj in Karavanke.",
  "intro": [
-  "Na Gorenjskem se Slovenija sreča z Alpami. Državna pot D2 sledi Savi od Rateč ob italijanski meji do Ljubljane, G2 se vzpne od Lesc mimo Bleda in Bohinja proti Soči, gorenjski krak Jakobove poti pa prečka vso regijo.",
-  "Tu kolesariš na dva načina. V dolini so ravne označene poti med jezeri, starimi mesti in polji. V hribih pa so nekateri najtežji vzponi v državi: Vršič, Ljubelj, Jezerski vrh in ceste na Pokljuko."
+  "Sava teče po sredini Gorenjske in glavne poti ji sledijo. Državna pot D2 se začne na italijanski meji v Ratečah in pelje po dolini do Ljubljane. Od Lesc se G2 vzpne mimo Bleda in Bohinja proti Soči, gorenjski krak Jakobove poti pa prečka vso regijo.",
+  "Tu kolesariš na dva načina. V dolini so ravne označene poti med jezeri, starimi mesti in polji. V hribih pa te čakajo nekateri najtežji vzponi v državi: Vršič, Ljubelj, Jezerski vrh in ceste na Pokljuko."
  ],
  "mosaic": [
   {
@@ -33,7 +33,7 @@
   }
  ],
  "bases": {
-  "body": "Vsak kraj spodaj ima svojo stran s potmi, prenočišči, gostilnami, pitniki in servisi. Si želiš jezer in lahkih dni? Nastani se na Bledu ali v Bohinju. Si želiš velikih vzponov? Nastani se v Kranjski Gori.",
+  "body": "Izhodišče izberi po tem, kakšne dneve si želiš. Za jezera in lahko vožnjo se nastani na Bledu ali v Bohinju, za velike vzpone v Kranjski Gori. Vsak kraj spodaj ima svojo stran s potmi, prenočišči, gostilnami, pitniki in servisi.",
   "order": [
    "bled",
    "kranjska-gora",
@@ -50,7 +50,7 @@
   }
  },
  "rides": {
-  "body": "Enodnevne ture iz Kranja, Tržiča in Škofje Loke, ki smo jih prevozili in opisali, z vzponi, postanki in tem, kje se dobro je."
+  "body": "Enodnevne ture iz Kranja, Tržiča in z Jezerskega, opisane z vzponi, postanki in tem, kje se ustaviti za hrano."
  },
  "season": {
   "body": "Glavna sezona traja od maja do septembra. Junij in september sta najboljša: topli dnevi, manj ljudi in odprti visoki prelazi. Julija in avgusta začni zgodaj, saj so popoldanske nevihte v hribih pogoste."
