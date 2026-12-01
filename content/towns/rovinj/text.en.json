@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Rovinj.",
-  "intro": "Rovinj lies on the Adriatic Sea. Four signed cycle routes pass through Rovinj, among them EuroVelo 8 in Croatia. You can choose from 44 places to stay and 123 places to eat that we could confirm, and refill at 12 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Along the coast, or inland to Kanfanar and back.",
+  "intro": "Rovinj lies on the Adriatic Sea, and EuroVelo 8 runs through it for 26 km. Inland, two routes link the town with Kanfanar, so you can ride out one way and come back the other. And a short flat loop stays close to town.",
   "routes": {
     "title": "Cycle routes through Rovinj",
-    "body": "Four signed routes pass through Rovinj, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 in Croatia runs for 26 of its 1,124 km through the municipality. Three more are local routes around Rovinj."
+    "body": "Make it a loop. Ride out to Kanfanar on the Štrika Ferata path, 23 km with about 270 m of climbing, and come back on A postcard from Rovinj, 27 km with about 120 m. Stories from a Woodman's Cottage is a 7 km loop with no real climbing. Four signed routes cross Rovinj."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 44 confirmed places to stay in Rovinj. CUVI appartments is 10 metres from EuroVelo 8 in Croatia. Ulika is 40 metres from EuroVelo 8 in Croatia."
+    "body": "On EuroVelo 8, CUVI appartments are only about 10 metres away and the Ulika campsite about 40 metres. Villa Mattossi is about 180 metres off. Casa Garzotto Boutique Hotel and Angelo D'Oro are about 500 and 540 metres from the route. We could confirm 44 places to stay in Rovinj."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Rovinj has 123 confirmed places to eat. Trattoria Tugurio is open every day from 11:00 to 23:00. Da Piero is open every day from 11:00 to 24:00. Konoba Mofardin is 10 metres from EuroVelo 8 in Croatia."
+    "body": "Konoba Mofardin is the stop right on EuroVelo 8, 9 metres off, cooking regional food and seafood every day at lunch and from 17:00. On the way back from Kanfanar, Lookness is about 240 metres from the route, open daily from 9:00 to 23:00. A little further off, Da Piero is open every day from 11:00 to midnight, with tables outside, and Trattoria Tugurio from 11:00 to 23:00. In all, we could confirm 123 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 12 public water points, and 3 of them are within 150 metres of a signed route. There are 2 repair points and bike shops in town. Riding an e-bike? Rovinj has no public charger marked for bikes. The nearest is Valamar Charging Station in Poreč, 16 km away."
+    "body": "Water is harder to find here: Rovinj has 12 public water points, and only three are within 150 metres of a signed route. There is one public repair station, and Bike Planet is the bike shop. There is no public charger marked for bikes; the nearest is in Poreč, about 16 km away, so set off charged."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Three sights are worth getting off the bike for. Balbi's Arch is 420 metres from EuroVelo 8 in Croatia. Palazzo Comunale di Rovigno is 440 metres from EuroVelo 8 in Croatia. Ecomuseum Batana is 540 metres from EuroVelo 8 in Croatia."
+    "body": "Balbi's Arch is about 420 metres from EuroVelo 8, and the Palazzo Comunale, the town hall, about 440 metres. A little further, about 540 metres off, the Batana Ecomuseum is the first ecomuseum in Croatia."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

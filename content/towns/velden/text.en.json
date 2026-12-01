@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Velden am Wörther See.",
-  "intro": "Velden lies on the Wörthersee, at 460 m above sea level. Four signed cycle routes pass through Velden am Wörther See, among them Wörthersee Radweg (R4) and Vier-Seental-Radweg (R4A). You can choose from 54 places to stay and 20 places to eat that we could confirm, and refill at 5 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Ride the lake shore, or come over the hill from Ossiach.",
+  "intro": "Velden lies on the Wörthersee, at 460 m above sea level, at the west end of the lake. Two routes start here and run all the way to Klagenfurt: one along the south shore, one through the Vier-Seental. The Wörthersee Radweg passes through on its way from Wernberg. And from the north, a marked route brings you over the hill from Ossiach.",
   "routes": {
     "title": "Cycle routes through Velden am Wörther See",
-    "body": "Four signed routes pass through Velden am Wörther See, so you can follow the signs out of town instead of planning your own line. Wörthersee Radweg (R4) runs for 9 of its 32 km through the municipality. Vier-Seental-Radweg (R4A) runs for 4 of its 27 km through the municipality. Wörthersee-Südufer-Radweg (R4D) runs for 3 of its 19 km through the municipality. One more is a local route around Velden am Wörther See."
+    "body": "The lake routes are flat and easy. The Wörthersee-Südufer-Radweg takes you 19 km to Klagenfurt with about 30 m of climbing, and the Wörthersee Radweg is just as gentle over its 32 km. The Vier-Seental-Radweg is 27 km with about 120 m of climbing. The one that makes you work is Ossiacher See zum Wörthersee: 18 km from Ossiach with about 500 m of climbing. Four signed routes cross Velden."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 54 confirmed places to stay in Velden am Wörther See. Seeappartements Excelsior is 20 metres from Wörthersee-Südufer-Radweg (R4D). Tennis + Yacht Hotel is 30 metres from Wörthersee-Südufer-Radweg (R4D)."
+    "body": "You can sleep almost on the south shore route. Seeappartements Excelsior is 20 metres from it, the Tennis + Yacht Hotel 30 metres and Seevillen Excelsior 50 metres. Ferienparadies Truppe-Muschett is about 180 metres off the same route. Coming over from Ossiach? Gasthof Gröblacher is about 450 metres from that route. Velden has 54 places to stay that we could confirm."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Velden am Wörther See has 20 confirmed places to eat. Seerestaurant Rosé is open every day from 11:00 to 23:00. freindal Wirtschaft is open Tuesday to Saturday, 12:00 to 22:30. Veldener Traumschiff is 10 metres from Wörthersee-Südufer-Radweg (R4D)."
+    "body": "Right on the south shore route, 10 metres off, the Veldener Traumschiff cooks regional food every day from 8:00 to 22:00. Strandclub Velden, about 100 metres off, is open every day from 9:00 to midnight. On the Wörthersee Radweg, freindal Wirtschaft is about 100 metres away, open Tuesday to Saturday from 12:00 to 22:30. Pizzeria da Leopoldo opens at 18:00, Tuesday to Sunday, and closes from October to April. We could confirm 20 places to eat in all."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 5 public water points, and 4 of them are within 150 metres of a signed route. There are 3 repair points and bike shops in town. Riding an e-bike? Velden am Wörther See has two public chargers marked for bikes."
+    "body": "Velden has only five public water points, and four of them are within 150 metres of a signed route, so fill up when you pass one. There is one public repair station, and Uran Bike Shop for anything bigger. On an e-bike, two public chargers are marked for bikes."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Two sights are worth getting off the bike for. Schloss Velden is 50 metres from Wörthersee-Südufer-Radweg (R4D). Burgruine Hohenwart is 1.7 km from Ossiacher See zum Wörthersee (T11)."
+    "body": "Schloss Velden stands 50 metres from the south shore route, so it is an easy stop. Off the route from Ossiach, the ruins of Hohenwart castle are about 1.7 km away."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

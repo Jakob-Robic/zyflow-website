@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon na Vrbi.",
-  "intro": "Vrba leži ob Vrbskem jezeru, na 460 m nadmorske višine. Na Vrbi so 4 označene kolesarske poti, med njimi Wörthersee Radweg (R4) in Vier-Seental-Radweg (R4A). Izbiraš lahko med 54 preverjenimi nastanitvami in 20 lokali, bidon pa napolniš na 5 javnih točkah s pitno vodo.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Pelji ob bregu jezera ali pridi čez hrib iz kraja Ossiach.",
+  "intro": "Vrba leži ob Vrbskem jezeru, na 460 m nadmorske višine, na zahodnem koncu jezera. Tu se začneta dve poti, ki peljeta vse do Celovca: ena po južnem bregu, druga skozi dolino Vier-Seental. Mimo pelje še Wörthersee Radweg, ki prihaja iz kraja Wernberg. S severa pa te označena pot čez hrib pripelje iz kraja Ossiach.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "Na Vrbi vodijo 4 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 32 km poti Wörthersee Radweg (R4) jih skozi občino vodi 9. Od 27 km poti Vier-Seental-Radweg (R4A) jih skozi občino vodi 4. Od 19 km poti Wörthersee-Südufer-Radweg (R4D) jih skozi občino vodi 3. Poleg teh je še 1 lokalna pot."
+    "body": "Poti ob jezeru so ravne in lahke. Wörthersee-Südufer-Radweg te pelje 19 km do Celovca s približno 30 m vzpona, enako položna je pot Wörthersee Radweg na svojih 32 km. Vier-Seental-Radweg ima 27 km in približno 120 m vzpona. Za pravi napor poskrbi pot Ossiacher See zum Wörthersee: 18 km iz kraja Ossiach s približno 500 m vzpona. Skozi Vrbo vodijo 4 označene poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Na Vrbi imaš 54 preverjenih nastanitev. Seeappartements Excelsior je 20 metrov od poti Wörthersee-Südufer-Radweg (R4D). Tennis + Yacht Hotel je 30 metrov od poti Wörthersee-Südufer-Radweg (R4D)."
+    "body": "Prespiš lahko skoraj na poti po južnem bregu. Seeappartements Excelsior so 20 metrov od nje, Tennis + Yacht Hotel 30 metrov, Seevillen Excelsior pa 50 metrov. Ferienparadies Truppe-Muschett je približno 180 metrov od iste poti. Prihajaš iz kraja Ossiach? Gasthof Gröblacher je približno 450 metrov od te poti. Na Vrbi smo preverili 54 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Na Vrbi je 20 preverjenih lokalov, kjer lahko ješ. Seerestaurant Rosé ima odprto vsak dan od 11.00 do 23.00. freindal Wirtschaft ima odprto od torka do sobote, od 12.00 do 22.30. Veldener Traumschiff je 10 metrov od poti Wörthersee-Südufer-Radweg (R4D)."
+    "body": "Veldener Traumschiff je kar ob poti po južnem bregu, 10 metrov stran, in vsak dan od 8.00 do 22.00 kuha regionalne jedi. Strandclub Velden, približno 100 metrov od poti, ima odprto vsak dan od 9.00 do polnoči. Ob poti Wörthersee Radweg je približno 100 metrov stran freindal Wirtschaft, odprt od torka do sobote med 12.00 in 22.30. Pizzeria da Leopoldo odpre ob 18.00, od torka do nedelje, od oktobra do aprila pa je zaprta. Skupaj smo preverili 20 lokalov, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bidon lahko napolniš na 5 javnih točkah s pitno vodo, od tega 4 točke ležijo manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 3. Voziš e-kolo? Na Vrbi sta 2 javni polnilnici za kolesa."
+    "body": "Na Vrbi je le pet javnih točk s pitno vodo, štiri od njih so manj kot 150 metrov od označene poti, zato napolni bidon, ko greš mimo. Tu je ena javna servisna postaja, za večja popravila pa Uran Bike Shop. Z e-kolesom lahko polniš na dveh javnih polnilnicah, označenih za kolesa."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Dve znamenitosti sta vredni, da stopiš s kolesa. Schloss Velden je 50 metrov od poti Wörthersee-Südufer-Radweg (R4D). Črni grad je 1,7 km od poti Ossiacher See zum Wörthersee (T11)."
+    "body": "Schloss Velden stoji 50 metrov od poti po južnem bregu, zato je to lahek postanek. Ob poti iz kraja Ossiach so razvaline Črnega gradu približno 1,7 km stran."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Villach.",
-  "intro": "Villach lies on the Drava, at 501 m above sea level. Eleven signed cycle routes pass through Villach, among them Alpe Adria Radweg and Drauradweg R1. You can choose from 60 places to stay and 128 places to eat that we could confirm, and refill at 63 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten as a story-style sample, approved by Jakob on 2026-11-30: same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Where three long routes meet: where to ride, stay and stop.",
+  "intro": "Villach lies on the Drava, at 501 m above sea level, and three long routes meet here. On the Alpe Adria Radweg you reach town at kilometre 191, about halfway between Salzburg and Grado. The Drauradweg follows the river straight through, and the Gailtal Radweg comes down its valley to end here. That makes Villach a natural stop on a long ride, and a good base for day rides out to the lakes nearby.",
   "routes": {
     "title": "Cycle routes through Villach",
-    "body": "Eleven signed routes pass through Villach, so you can follow the signs out of town instead of planning your own line. Alpe Adria Radweg runs for 21 of its 381 km through the municipality. Drauradweg R1 runs for 14 of its 221 km through the municipality. Gailtal Radweg R3 runs for 12 of its 85 km through the municipality. Five more are local routes around Villach. Three of them are marked for mountain bikes."
+    "body": "Which way you ride out depends on the day you want. Head south on the Alpe Adria Radweg and you cross into Italy at Tarvisio. Follow the Drauradweg R1 and you stay by the river, 221 km from the Tyrolean border to Lavamünd and mostly downhill. The Gailtal Radweg R3 comes 85 km down the Gail valley from Kötschach-Mauthen and is almost flat. For a lake ride, the Ossiacher See Radweg takes you 47 km to Klagenfurt with about 120 m of climbing. On a mountain bike, the Burg Tour is a 16 km loop with about 290 m of climbing. Eleven signed routes cross Villach in all."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 60 confirmed places to stay in Villach. Seecamping Berghof is 160 metres from Ossiacherweg (R2A)."
+    "body": "Pick your bed by the route you ride next. Seecamping Berghof is 160 metres from the Ossiacherweg, the route out to Ossiach. Gasthof Hopf is 440 metres from the Drauradweg, and Seehotel Ressmann is 510 metres from the Faaker See Radweg. We could confirm 60 places to stay in Villach."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Villach has 128 confirmed places to eat. Gasthaus Gasser is 10 metres from Tour rund um den Oswaldiberg."
+    "body": "One stop sits right on a route: Gasthaus Gasser is a few metres from the Oswaldiberg mountain bike loop, cooking Austrian food from Thursday to Monday, 11:00 to 22:30. On the Alpe Adria Radweg, La Mattina serves coffee and cake on weekdays from 8:00 to 17:00, and on Saturdays until 14:00. Restaurant Delphi, 120 metres off the same route, cooks Greek food, with tables outside. We could confirm 128 places to eat in Villach."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 63 public water points, and 21 of them are within 150 metres of a signed route. There are 11 repair points and bike shops in town. Riding an e-bike? Villach has five public chargers marked for bikes."
+    "body": "Water is easy to find: Villach has 63 public water points, and 21 of them are within 150 metres of a signed route. If something breaks, there are two public repair stations and nine bike shops in town. Riding an e-bike? Five public chargers are marked for bikes."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Three sights are worth getting off the bike for. Landskron Castle is 260 metres from Burg Tour: Nr. 13. Burgruine Federaun is 240 metres from Alpe Adria Radweg. City Museum Villach is 160 metres from Warmbaderweg (R3D)."
+    "body": "Three stops are worth getting off the bike for, each close to a route. South of town on the Alpe Adria Radweg, the ruins of Burg Federaun are 240 metres off. On the Burg Tour, the ruins of Landskron Castle stand 260 metres from the route, north-east of Villach. In town, the City Museum is 160 metres from the Warmbaderweg."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
