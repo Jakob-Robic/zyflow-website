@@ -11,6 +11,7 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const { execFileSync } = require("child_process");
+const { tempDir } = require("./test-temp");
 
 const BUILD = path.join(__dirname, "build.js");
 const CONTENT = path.join(__dirname, "..", "..", "content");
@@ -127,7 +128,7 @@ test("one length per route: km inside never exceeds it, page routes use the page
 });
 
 test("live build: batch 1 in English and Slovenian, no German, no other wave 1 page", () => {
-  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-eu-live-"));
+  const dist = tempDir("zyflow-eu-live-");
   execFileSync(process.execPath, [BUILD], {
     env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "true", TOWNS_DRAFTS: "", SITE_INDEX: "true" },
     stdio: "pipe",
@@ -166,7 +167,7 @@ test("live build: batch 1 in English and Slovenian, no German, no other wave 1 p
 });
 
 test("preview: town, route, region and country pages in three languages", async (t) => {
-  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-eu-preview-"));
+  const dist = tempDir("zyflow-eu-preview-");
   execFileSync(process.execPath, [BUILD], {
     env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "true", TOWNS_DRAFTS: "true", SITE_INDEX: "" },
     stdio: "pipe",

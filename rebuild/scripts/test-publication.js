@@ -4,6 +4,7 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const { execFileSync } = require("child_process");
+const { tempDir } = require("./test-temp");
 const {
   applyToggleBlocks,
   stripUnpublishedCategories,
@@ -14,7 +15,7 @@ const {
 const BUILD = path.join(__dirname, "build.js");
 
 function buildDist(env) {
-  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-pub-"));
+  const dist = tempDir("zyflow-pub-");
   execFileSync(process.execPath, [BUILD], {
     env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", ...env },
     stdio: "pipe",

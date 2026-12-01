@@ -4,8 +4,9 @@ const assert = require("node:assert");
 const fs = require("fs");
 const path = require("path");
 const os = require("os");
+const { tempDir } = require("./test-temp");
 
-const file = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "stay-fac-")), "f.json");
+const file = path.join(tempDir("stay-fac-"), "f.json");
 fs.writeFileSync(file, JSON.stringify({ places: { a: ["bike_rental", "secure_storage", "bike_friendly"], b: ["unknown_key"] } }));
 process.env.STAY_FACILITIES = file;
 const { facilitiesLine, amenityFeature, ORDER, WORDS } = require("./stay-facilities");

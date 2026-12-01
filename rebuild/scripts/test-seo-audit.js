@@ -15,10 +15,11 @@ const BUILD = path.join(__dirname, "build.js");
 const names = require("./place-names");
 const towns = require("./towns");
 const signed = require("./signed-routes");
+const { tempDir } = require("./test-temp");
 
 let dist;
 test.before(() => {
-  dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-seo-"));
+  dist = tempDir("zyflow-seo-");
   execFileSync(process.execPath, [BUILD], {
     env: { ...process.env, REBUILD_DIST: dist, SITE_INDEX: "true", TOWNS_DRAFTS: "" },
     stdio: "pipe",

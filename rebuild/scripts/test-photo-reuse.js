@@ -25,6 +25,7 @@ const os = require("os");
 const path = require("path");
 const { execFileSync } = require("child_process");
 const cheerio = require("cheerio");
+const { tempDir } = require("./test-temp");
 
 const BUILD = path.join(__dirname, "build.js");
 const REPO = path.join(__dirname, "..", "..");
@@ -167,7 +168,7 @@ let dist;
 function built() {
   if (process.env.PHOTO_REUSE_DIST) return process.env.PHOTO_REUSE_DIST;
   if (!dist) {
-    dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-photo-reuse-"));
+    dist = tempDir("zyflow-photo-reuse-");
     execFileSync(process.execPath, [BUILD], {
       env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "true", TOWNS_DRAFTS: "", SITE_INDEX: "true" },
       stdio: "pipe",
@@ -185,7 +186,7 @@ if (require.main === module && process.argv[2] === "--report") {
   const assert = require("node:assert/strict");
 
   test("the owner and card rules read a card's link and ignore chrome", () => {
-    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-photo-reuse-unit-"));
+    const tmp = tempDir("zyflow-photo-reuse-unit-");
     const page = (file, en, body) => {
       fs.mkdirSync(path.dirname(path.join(tmp, file)), { recursive: true });
       fs.writeFileSync(
