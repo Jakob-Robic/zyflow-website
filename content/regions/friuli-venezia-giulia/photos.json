@@ -1,0 +1,13 @@
+{
+  "_note": "The region's own photo (one photo, one page; Jakob, 2026-12-01): its hero and its region card. Chosen by hand on Wikimedia Commons, 2560 px.",
+  "hero": {
+    "src": "./assets/images/regions/friuli-venezia-giulia/hero.jpg",
+    "author": "Carsten Steger",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Palmanova_(view_from_the_northwest).jpg",
+    "caption": "Palmanova from the air",
+    "caption_sl": "Palmanova iz zraka",
+    "caption_de": "Palmanova aus der Luft"
+  }
+}

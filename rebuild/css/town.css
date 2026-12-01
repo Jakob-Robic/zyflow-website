@@ -963,6 +963,11 @@
   grid-column: span 2;
   grid-row: span 2;
 }
+.region-mosaic__link {
+  display: block;
+  height: 100%;
+  color: inherit;
+}
 .region-mosaic__cell picture,
 .region-mosaic__cell img {
   display: block;

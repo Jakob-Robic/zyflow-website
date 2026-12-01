@@ -3,13 +3,13 @@
   "cover": {
     "kind": "photo",
     "src": "./assets/images/signed-routes/jakobova-pot/cover.jpg",
-    "author": "Mariposa.que.vuela",
-    "licence": "CC BY-SA 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:El_Castillo_de_Predjama.JPG",
-    "caption": "Predjama Castle",
-    "caption_sl": "Predjamski grad",
-    "chosen": "by hand: sight 0ad5998c"
+    "author": "Julian Nyča",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kostanjevica_na_Krki.JPG",
+    "caption": "The Krka at Kostanjevica na Krki",
+    "caption_sl": "Krka v Kostanjevici na Krki",
+    "chosen": "by hand: File:Kostanjevica_na_Krki.JPG (2026-12-01, one photo, one page: the old cover was a town page's sight photo)"
   },
   "sights": {
     "cdc56d81": {

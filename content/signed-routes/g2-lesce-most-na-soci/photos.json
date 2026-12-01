@@ -3,12 +3,12 @@
   "cover": {
     "kind": "photo",
     "src": "./assets/images/signed-routes/g2-lesce-most-na-soci/cover.jpg",
-    "author": "James Southorn",
-    "licence": "CC BY 2.0",
-    "licence_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Assumption,_Slovenia.jpg",
-    "caption": "Bled Island",
-    "caption_sl": "Blejski otok",
-    "chosen": "by hand: sight cea54bf5"
+    "author": "Johann Jaritz",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sorica_Oberkrain_Slowenien_20092009_40.jpg",
+    "caption": "Sorica among its meadows",
+    "caption_sl": "Sorica med travniki",
+    "chosen": "by hand: File:Sorica_Oberkrain_Slowenien_20092009_40.jpg (2026-12-01, one photo, one page: the old cover was a town page's sight photo)"
   }
 }

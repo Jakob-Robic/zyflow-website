@@ -3,13 +3,13 @@
   "cover": {
     "kind": "photo",
     "src": "./assets/images/signed-routes/jakobova-pot-gorenjska/cover.jpg",
-    "author": "Henrik søvang",
-    "licence": "CC BY 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:4260_Bled,_Slovenia_-_panoramio.jpg",
-    "caption": "Bled Castle on its rock above the lake",
-    "caption_sl": "Blejski grad",
-    "chosen": "by hand: sight ef3d606f"
+    "author": "Bernd Thaller from Graz, Austria",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cappuchin_Bridge_(30706076020).jpg",
+    "caption": "The Capuchin Bridge over the Sora in Škofja Loka",
+    "caption_sl": "Kapucinski most čez Soro v Škofji Loki",
+    "chosen": "by hand: File:Cappuchin_Bridge_(30706076020).jpg (2026-12-01, one photo, one page: the old cover was a town page's sight photo)"
   },
   "sights": {
     "55bf323e": null

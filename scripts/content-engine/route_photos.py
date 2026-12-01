@@ -17,8 +17,9 @@ Writes content/signed-routes/<slug>/photos.json, which export_route.py never tou
            Generic names ("Spomenik NOB") are never matched by title.
 --covers   for every route without a cover: a sight photo near the line (wide, not a
            memorial, not a museum), then any other sight photo (no memorials, no museums),
-           then a map of the line. Never a town page's own photos: the route's card shows on
-           that town page, which must not repeat its hero (test-towns.js).
+           then a map of the line. Never a town page's own photos, and never a sight photo a
+           town page shows: one photo, one page (Jakob, 2026-12-01; test-photo-reuse.js).
+           A cover must also not be another route's cover.
            A cover already in photos.json is kept; pass --force to choose again.
 --sight    replace a sight's photo with a Commons file (also a weak encyclopedia photo), or
            drop it with "none" (the info card is better than a blurry photo).
@@ -258,12 +259,39 @@ def fill_sights(slugs):
 # ---------------------------------------------------------------- covers
 
 
-def route_sights(slug, data, photos):
+def taken_sources(slug):
+    """Photos another page already owns (one photo, one page): every town page's photos and sight
+    photos, and every other route's cover. Keyed by source (the Commons page), else src."""
+    taken = set()
+    key = lambda image: image.get("source") or image.get("src")
+    for town in sorted(os.listdir(TOWNS_DIR)):
+        folder = os.path.join(TOWNS_DIR, town)
+        chosen = load_json(os.path.join(folder, "photos.json"), {})
+        for image in chosen.get("photos", []):
+            taken.add(key(image))
+        sights = {k: v for k, v in chosen.get("sights", {}).items() if k != "_note"}
+        for sight in load_json(os.path.join(folder, "data.json"), {}).get("sights", []):
+            hit = next((k for k in sights if sight.get("id", "").startswith(k)), None)
+            image = sights[hit] if hit else sight.get("image")
+            if image:
+                taken.add(key(image))
+    for other in routes([]):
+        if other != slug:
+            cover = load_json(os.path.join(ROUTES_DIR, other, "photos.json"), {}).get("cover") or {}
+            if cover.get("kind") == "photo":
+                taken.add(key(cover))
+    return taken
+
+
+def route_sights(slug, data, photos, skip_taken=False):
     extra = photos.get("sights", {})
+    taken = taken_sources(slug) if skip_taken else set()
     out = []
     for sight in data["sights"]:
         key = sight["id"][:8]
         image = extra[key] if key in extra else sight.get("image")  # a chosen photo wins; null drops one
+        if image and (image.get("source") or image.get("src")) in taken:
+            continue
         if image and os.path.exists(os.path.join(REBUILD, image["src"][2:])):
             out.append((sight, image))
     return out
@@ -285,7 +313,7 @@ def cover_from_image(slug, image, caption, caption_sl, how):
 
 
 def auto_cover(slug, data, photos):
-    sights = route_sights(slug, data, photos)
+    sights = route_sights(slug, data, photos, skip_taken=True)
 
     # Museum photos are often of the rooms inside: never an automatic cover.
     sights = [(s, i) for s, i in sights if s["kind"] != "Museum"]
