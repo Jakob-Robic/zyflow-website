@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/kranjska-gora/hero.jpg",
@@ -7,7 +7,53 @@
       "licence": "CC BY-SA 3.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Krnica.jpg",
-      "caption": "The Krnica valley near Kranjska Gora, with Škrlatica in the clouds."
+      "caption": "The Krnica valley near Kranjska Gora, with Škrlatica in the clouds.",
+      "caption_sl": "Dolina Krnica pri Kranjski Gori, Škrlatica v oblakih."
+    },
+    {
+      "author": "Tiia Monto",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kranjska_Gora8.jpg",
+      "width": 1920,
+      "original": [
+        4032,
+        3024
+      ],
+      "src": "./assets/images/towns/kranjska-gora/photo-1.jpg",
+      "file": "Kranjska Gora8.jpg",
+      "caption": "Kranjska Gora in spring, from the hillside above the village.",
+      "caption_sl": "Kranjska Gora spomladi, s pobočja nad vasjo."
+    },
+    {
+      "author": "Tiia Monto",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gozd_Martuljek_-_view_to_Julian_Alps3.jpg",
+      "width": 1920,
+      "original": [
+        5218,
+        2634
+      ],
+      "src": "./assets/images/towns/kranjska-gora/photo-2.jpg",
+      "file": "Gozd Martuljek - view to Julian Alps3.jpg",
+      "caption": "Meadows at Gozd Martuljek below the Julian Alps.",
+      "caption_sl": "Travniki v Gozdu Martuljku pod Julijskimi Alpami."
+    },
+    {
+      "author": "User:Cfp",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_2.jpg",
+      "width": 1920,
+      "original": [
+        2304,
+        1728
+      ],
+      "src": "./assets/images/towns/kranjska-gora/photo-3.jpg",
+      "file": "Kranjska Gora 2.jpg",
+      "caption": "Kranjska Gora and the upper Sava valley from Vitranc.",
+      "caption_sl": "Kranjska Gora in zgornja Savska dolina z Vitranca."
     }
   ],
   "hero": "./assets/images/towns/kranjska-gora/hero.jpg",

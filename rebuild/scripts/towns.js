@@ -1696,18 +1696,36 @@ function signedRouteLink(route, t, lang, town) {
   return href ? { href, label: t.viewRoute, name: `${t.viewRoute}: ${route.code || spokenName(route.name)}` } : null;
 }
 
-/** A town photo between sections, with its caption and credit (the route page's figure). */
-function photoFigure(town, index, t) {
-  const photo = (town.bodyPhotos || town.photos || [])[index];
-  if (!photo) return "";
+/** A photo with its caption (the route page's figure); credits are on the photo credits page. */
+function figureHtml(photo) {
+  if (!photo || !photo.src) return "";
   return `      <figure class="tour-article__figure town-figure">
         <img src="${esc(photo.src)}" alt="${esc(photo.caption)}" loading="lazy" decoding="async" />
         ${photo.caption ? `<figcaption class="town-figure__caption">${esc(photo.caption)}</figcaption>` : ""}
       </figure>`;
 }
 
+/** A town photo between sections, with its caption and credit (the route page's figure). */
+function photoFigure(town, index, t) {
+  return figureHtml((town.bodyPhotos || town.photos || [])[index]);
+}
+
+/**
+ * The photo under the intro, so the space beside the "In <town>" card is never empty (Jakob,
+ * 2026-11-30): the town's first body photo; a town without one borrows the photo of its
+ * best-known sight, which the sights rail then shows as a plain card (moved, never shown twice).
+ * A town with neither keeps the slot empty.
+ */
+function introPhoto(town) {
+  const own = (town.bodyPhotos || [])[0];
+  if (own) return { photo: own, sightId: null };
+  const sight = (town.sights || []).find((entry) => entry.image && entry.image.src);
+  return sight ? { photo: { ...sight.image, caption: sight.name }, sightId: sight.id } : { photo: null, sightId: null };
+}
+
 function renderBody(town, t, lang) {
   const written = (town.text && town.text[lang]) || {};
+  const intro = introPhoto(town);
   // "Routes from here": our routes that start in or ride through the town, as route cards
   // linking /tours/<route> (routes-places.js). They used to be cards in the signed-routes rail.
   const routesHere = places().renderRoutesFromHere(town, lang, cardSection, lang === "sl" ? loc(town) : "");
@@ -1800,7 +1818,7 @@ function renderBody(town, t, lang) {
     renderPlaces(town, t, "food", t.foodTitle, t.foodLead(town), town.counts.food, t.moreFood, written.food, written),
     photoFigure(town, 2, t),
     renderPractical(town, t, written.practical),
-    renderSights(town, t, written.sights),
+    renderSights(town, t, written.sights, intro.sightId),
     renderNearby(town, t, lang),
   ].filter(Boolean);
 
@@ -1808,7 +1826,7 @@ function renderBody(town, t, lang) {
   <div class="container tour-body__layout">
     <div class="town-main">
       <p class="town-intro__text">${esc(written.intro || t.intro(town))}</p>
-${photoFigure(town, 0, t)}
+${figureHtml(intro.photo)}
     </div>
 
     <aside class="tour-aside">
@@ -1879,10 +1897,11 @@ function renderPractical(town, t, written) {
   });
 }
 
-function renderSights(town, t, written) {
+function renderSights(town, t, written, movedId = null) {
   if (!town.sights.length) return "";
+  // A sight whose photo sits under the intro keeps its card here, without the photo.
   const cards = town.sights.map((sight) =>
-    sight.image
+    sight.image && sight.id !== movedId
       ? sightCard(sight, town, t)
       : placeCard({ name: sight.name, kind: sight.kind, pin: sight.pin, near: sight.near, aboutShort: sight.about }, t)
   );
@@ -2116,4 +2135,6 @@ module.exports = {
   townSitemapDate,
   townStructuredNodes,
   townLlmsLines,
+  // The photo figure under the intro and between sections (route pages use it too).
+  figureHtml,
 };

@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/izola/hero.jpg",
@@ -7,7 +7,53 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_Izola_2021.jpg",
-      "caption": "View of Izola with St Maurus's Church and the bay."
+      "caption": "View of Izola with St Maurus's Church and the bay.",
+      "caption_sl": "Pogled na Izolo s cerkvijo sv. Mavra in zalivom."
+    },
+    {
+      "author": "Iva Balk",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:The-town-of-izola-2672408.jpg",
+      "width": 1920,
+      "original": [
+        5317,
+        3539
+      ],
+      "src": "./assets/images/towns/izola/photo-1.jpg",
+      "file": "The-town-of-izola-2672408.jpg",
+      "caption": "Izola on its point in the blue bay, in summer.",
+      "caption_sl": "Izola na rtu v modrem zalivu, poleti."
+    },
+    {
+      "author": "Jakub Hałun",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Izola,_Slovenia,_20240502_1342_7646.jpg",
+      "width": 1920,
+      "original": [
+        5764,
+        3836
+      ],
+      "src": "./assets/images/towns/izola/photo-2.jpg",
+      "file": "Izola, Slovenia, 20240502 1342 7646.jpg",
+      "caption": "Fishing boats in the town harbour, below the church of St Mary.",
+      "caption_sl": "Ribiške barke v mestnem pristanu pod cerkvijo sv. Marije."
+    },
+    {
+      "author": "Grega Pirc",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Izola,_Slovenia_-_panoramio.jpg",
+      "width": 1920,
+      "original": [
+        5951,
+        3775
+      ],
+      "src": "./assets/images/towns/izola/photo-3.jpg",
+      "file": "Izola, Slovenia - panoramio.jpg",
+      "caption": "Wooden boats moored in the harbour of Izola.",
+      "caption_sl": "Lesene barke privezane v izolskem pristanišču."
     }
   ],
   "hero": "./assets/images/towns/izola/hero.jpg",

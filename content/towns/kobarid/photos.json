@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/kobarid/hero.jpg",
@@ -7,7 +7,53 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_Kobarid_01.jpg",
-      "caption": "Kobarid in the Soča valley below Mount Krn, with morning mist."
+      "caption": "Kobarid in the Soča valley below Mount Krn, with morning mist.",
+      "caption_sl": "Kobarid v dolini Soče pod Krnom, v jutranji meglici."
+    },
+    {
+      "author": "aiva.",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dre%C5%BEnica_Landscape_(40855717890).jpg",
+      "width": 1920,
+      "original": [
+        4132,
+        3124
+      ],
+      "src": "./assets/images/towns/kobarid/photo-1.jpg",
+      "file": "Drežnica Landscape (40855717890).jpg",
+      "caption": "Meadows around Drežnica, below the Krn mountains.",
+      "caption_sl": "Travniki okoli Drežnice pod Krnskim pogorjem."
+    },
+    {
+      "author": "Krzysztof Golik",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Soca_river_in_Kobarid_(15).jpg",
+      "width": 1920,
+      "original": [
+        7075,
+        4207
+      ],
+      "src": "./assets/images/towns/kobarid/photo-2.jpg",
+      "file": "Soca river in Kobarid (15).jpg",
+      "caption": "The Soča in its rocky bed near Kobarid.",
+      "caption_sl": "Soča v skalni strugi pri Kobaridu."
+    },
+    {
+      "author": "Dguendel",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kobarid,_view_from_the_church_St.Anton_to_village.jpg",
+      "width": 1920,
+      "original": [
+        2551,
+        1701
+      ],
+      "src": "./assets/images/towns/kobarid/photo-3.jpg",
+      "file": "Kobarid, view from the church St.Anton to village.jpg",
+      "caption": "Kobarid from the church of St Anthony, in spring.",
+      "caption_sl": "Kobarid od cerkve sv. Antona, spomladi."
     }
   ],
   "hero": "./assets/images/towns/kobarid/hero.jpg",

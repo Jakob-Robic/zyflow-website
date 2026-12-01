@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/brda/hero.jpg",
@@ -7,7 +7,53 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:%C5%A0martno_v_Brdih_z_JZ.jpg",
-      "caption": "Šmartno on its hilltop among the vineyards of Goriška Brda, seen from Veliko."
+      "caption": "Šmartno on its hilltop among the vineyards of Goriška Brda, seen from Veliko.",
+      "caption_sl": "Šmartno na griču med briškimi vinogradi, pogled z Velikega."
+    },
+    {
+      "author": "Lars Plougmann",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_south-west_from_%C5%A0martno_(55515998931).jpg",
+      "width": 1920,
+      "original": [
+        4080,
+        2943
+      ],
+      "src": "./assets/images/towns/brda/photo-1.jpg",
+      "file": "View south-west from Šmartno (55515998931).jpg",
+      "caption": "Vineyard hills south-west of Šmartno, with the sea on the horizon.",
+      "caption_sl": "Vinorodni griči jugozahodno od Šmartnega, na obzorju morje."
+    },
+    {
+      "author": "Lan G.",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gonja%C4%8De_s_stolpa.jpg",
+      "width": 1920,
+      "original": [
+        5238,
+        3492
+      ],
+      "src": "./assets/images/towns/brda/photo-2.jpg",
+      "file": "Gonjače s stolpa.jpg",
+      "caption": "Gonjače among the vineyards, from the view tower.",
+      "caption_sl": "Gonjače med vinogradi, z razglednega stolpa."
+    },
+    {
+      "author": "Bojan Marušič",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vinogradi,_Drnovk.jpg",
+      "width": 1920,
+      "original": [
+        4080,
+        3056
+      ],
+      "src": "./assets/images/towns/brda/photo-3.jpg",
+      "file": "Vinogradi, Drnovk.jpg",
+      "caption": "Vineyards at Drnovk in autumn.",
+      "caption_sl": "Vinogradi v Drnovku jeseni."
     }
   ],
   "hero": "./assets/images/towns/brda/hero.jpg",

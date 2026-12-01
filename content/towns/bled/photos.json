@@ -1,5 +1,5 @@
 {
- "_note": "The town's large photos, chosen by a person from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+ "_note": "The town's large photos, chosen by a person from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "src": "./assets/images/towns/bled/photo-1.jpg",
@@ -7,7 +7,8 @@
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Blejsko_jezero_(Lake_Bled_in_autumn).jpg",
-   "caption": "Lake Bled with the island, looking west towards the Julian Alps."
+   "caption": "Lake Bled with the island, looking west towards the Julian Alps.",
+   "caption_sl": "Blejsko jezero z otokom, pogled proti zahodu na Julijske Alpe."
   },
   {
    "src": "./assets/images/towns/bled/photo-2.jpg",
@@ -15,7 +16,8 @@
    "licence": "CC BY 4.0",
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bled_Lake_and_Bled_Castle,_Slovenia,_20240504_1109_8446.jpg",
-   "caption": "Rowing boats on the lake below Bled Castle."
+   "caption": "Rowing boats on the lake below Bled Castle.",
+   "caption_sl": "Čolni na jezeru pod Blejskim gradom."
   },
   {
    "src": "./assets/images/towns/bled/photo-3.jpg",
@@ -23,7 +25,23 @@
    "licence": "CC BY 4.0",
    "licence_url": "https://creativecommons.org/licenses/by/4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Bled_Lake,_Slovenia,_20240504_0851_8264.jpg",
-   "caption": "Bled Castle on its rock, with the parish church at the shore."
+   "caption": "Bled Castle on its rock, with the parish church at the shore.",
+   "caption_sl": "Blejski grad na skali, ob obali župnijska cerkev."
+  },
+  {
+   "author": "Ramón from Llanera, España",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lago_Bled_002_(6805715275).jpg",
+   "width": 1920,
+   "original": [
+    5184,
+    3456
+   ],
+   "src": "./assets/images/towns/bled/photo-4.jpg",
+   "file": "Lago Bled 002 (6805715275).jpg",
+   "caption": "Bled and its lake seen from the castle.",
+   "caption_sl": "Bled in jezero z gradu."
   }
  ],
  "sights": {

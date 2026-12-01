@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/tolmin/hero.jpg",
@@ -7,7 +7,53 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Most_na_So%C4%8Di.jpg",
-      "caption": "Most na Soči with the lake and the Tolmin mountains behind."
+      "caption": "Most na Soči with the lake and the Tolmin mountains behind.",
+      "caption_sl": "Most na Soči z jezerom in tolminskimi gorami v ozadju."
+    },
+    {
+      "author": "Naturpuur",
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:So%C4%8Da_Tal_mit_Blick_nach_Tolmin,_Slowenien.jpg",
+      "width": 1920,
+      "original": [
+        2016,
+        1140
+      ],
+      "src": "./assets/images/towns/tolmin/photo-1.jpg",
+      "file": "Soča Tal mit Blick nach Tolmin, Slowenien.jpg",
+      "caption": "The Soča valley looking towards Tolmin, in late summer.",
+      "caption_sl": "Dolina Soče s pogledom proti Tolminu, pozno poleti."
+    },
+    {
+      "author": "Vlada Republike Slovenije",
+      "licence": "Public domain",
+      "licence_url": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Pogled_na_So%C4%8Do_iz_Kozlovega_roba.jpg",
+      "width": 1920,
+      "original": [
+        4500,
+        3000
+      ],
+      "src": "./assets/images/towns/tolmin/photo-2.jpg",
+      "file": "Pogled na Sočo iz Kozlovega roba.jpg",
+      "caption": "The Soča below Kozlov rob, the castle hill above Tolmin.",
+      "caption_sl": "Soča pod Kozlovim robom nad Tolminom."
+    },
+    {
+      "author": "Sl-Ziga",
+      "licence": "Public domain",
+      "licence_url": null,
+      "source": "https://commons.wikimedia.org/wiki/File:MostNaSoci-ladja1.jpg",
+      "width": 1920,
+      "original": [
+        2592,
+        1944
+      ],
+      "src": "./assets/images/towns/tolmin/photo-3.jpg",
+      "file": "MostNaSoci-ladja1.jpg",
+      "caption": "A tourist boat on the emerald lake of the Soča at Most na Soči.",
+      "caption_sl": "Turistična ladja na smaragdnem jezeru Soče pri Mostu na Soči."
     }
   ],
   "hero": "./assets/images/towns/tolmin/hero.jpg",

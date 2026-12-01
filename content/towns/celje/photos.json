@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/celje/hero.jpg",
@@ -7,7 +7,53 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:View_from_Celje_Castle_05.jpg",
-      "caption": "The Savinja river curving past Celje, seen from Celje Castle."
+      "caption": "The Savinja river curving past Celje, seen from Celje Castle.",
+      "caption_sl": "Savinja v loku mimo Celja, pogled s Celjskega gradu."
+    },
+    {
+      "author": "Scotch Mist",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Slovenia_2026_999_Celje_-_Upper_Castle_View.jpg",
+      "width": 1920,
+      "original": [
+        4099,
+        2735
+      ],
+      "src": "./assets/images/towns/celje/photo-1.jpg",
+      "file": "Slovenia 2026 999 Celje - Upper Castle View.jpg",
+      "caption": "The Savinja and the old town of Celje from the Old Castle.",
+      "caption_sl": "Savinja in staro mestno jedro Celja s Starega gradu."
+    },
+    {
+      "author": "Krzysztof Golik",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Glavni_trg_in_Celje_(2).jpg",
+      "width": 1920,
+      "original": [
+        4917,
+        3056
+      ],
+      "src": "./assets/images/towns/celje/photo-2.jpg",
+      "file": "Glavni trg in Celje (2).jpg",
+      "caption": "Glavni trg, the main square of Celje.",
+      "caption_sl": "Glavni trg v Celju."
+    },
+    {
+      "author": "Bostjan Vodopivc",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:CELJE_(STANETOVA_ULICA)_-_panoramio.jpg",
+      "width": 1920,
+      "original": [
+        4928,
+        3264
+      ],
+      "src": "./assets/images/towns/celje/photo-3.jpg",
+      "file": "CELJE (STANETOVA ULICA) - panoramio.jpg",
+      "caption": "Stanetova ulica, a car-free street in the centre of Celje.",
+      "caption_sl": "Stanetova ulica, ulica brez avtomobilov v središču Celja."
     }
   ],
   "hero": "./assets/images/towns/celje/hero.jpg",

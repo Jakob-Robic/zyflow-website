@@ -1,5 +1,5 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q875805, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q875805, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "src": "./assets/images/towns/poertschach/photo-1.jpg",
@@ -16,6 +16,38 @@
     4256,
     2832
    ]
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Halbinsel_Naturpark_im_Landschaftsschutzgebiet_NW-Ansicht_04042021_0708.jpg",
+   "width": 1920,
+   "original": [
+    7360,
+    4912
+   ],
+   "src": "./assets/images/towns/poertschach/photo-2.jpg",
+   "file": "Pörtschach Halbinsel Naturpark im Landschaftsschutzgebiet NW-Ansicht 04042021 0708.jpg",
+   "caption": "The nature park on the peninsula promenade in Pörtschach, in spring.",
+   "caption_de": "Der Naturpark an der Halbinselpromenade in Pörtschach im Frühling.",
+   "caption_sl": "Naravni park ob sprehajališču na polotoku v Pörtschachu, spomladi."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Johannaweg_5_Villa_W%C3%B6rth_S%C3%BCd-Ansicht_25062017_9858.jpg",
+   "width": 1920,
+   "original": [
+    6275,
+    4661
+   ],
+   "src": "./assets/images/towns/poertschach/photo-3.jpg",
+   "file": "Pörtschach Johannaweg 5 Villa Wörth Süd-Ansicht 25062017 9858.jpg",
+   "caption": "Villa Wörth, a villa from 1891 on Johannaweg, in summer.",
+   "caption_de": "Die Villa Wörth von 1891 am Johannaweg im Sommer.",
+   "caption_sl": "Vila Wörth iz leta 1891 na Johannawegu, poleti."
   }
  ]
 }

@@ -498,6 +498,59 @@ function townPage(town, lang) {
 
 const townPhoto = (town, lang) => (townPage(town, lang) || {}).heroPhoto || null;
 
+/** A town photo's caption in this language ("" when that language has none). */
+const captionIn = (photo, lang) => (lang === "en" ? photo.caption : photo[`caption_${lang}`]) || "";
+
+/**
+ * The photo under the intro (Jakob, 2026-11-30: "always place an image here"): a photo of a town
+ * on the route, from that town page's photos between sections (route pages show the towns' hero photos only),
+ * captioned in every language the route page has, never the route's cover or one of its sight
+ * photos. Routes take turns: a photo already under another route's intro goes to the back.
+ * A route without one borrows its first sight photo, which the sights rail then shows as a plain
+ * card; a route with neither keeps the slot empty. Returns { photo, sightId } per route slug.
+ */
+let introPicks = null;
+function routeIntroPhoto(route) {
+  if (!introPicks) {
+    introPicks = new Map();
+    const taken = new Set();
+    for (const entry of ROUTES) {
+      const langs = routeLangs(entry);
+      if (!langs.length) continue;
+      const shown = new Set([entry.cover && entry.cover.source, ...(entry.sights || []).map((sight) => sight.image && sight.image.source)].filter(Boolean));
+      const candidates = [];
+      for (const stop of entry.towns || []) {
+        const page = towns.TOWNS.find((town) => (town.area_code || town.slug) === stop.area_code && langs.every((lang) => towns.townLangs(town).includes(lang)));
+        // The town's photos between sections first: its intro photo already opens its own page.
+        const body = (page && page.bodyPhotos) || [];
+        for (const photo of [...body.slice(1), ...body.slice(0, 1)]) {
+          if (!shown.has(photo.source) && langs.every((lang) => captionIn(photo, lang))) candidates.push(photo);
+        }
+      }
+      const pick = candidates.find((photo) => !taken.has(photo.src)) || candidates[0];
+      if (pick) {
+        taken.add(pick.src);
+        introPicks.set(entry.slug, { photo: pick, sightId: null });
+        continue;
+      }
+      const sight = (entry.sights || []).find((x) => x.image && x.image.src);
+      introPicks.set(entry.slug, sight ? { photo: sight.image, sightId: sight.id } : { photo: null, sightId: null });
+    }
+  }
+  return introPicks.get(route.slug) || { photo: null, sightId: null };
+}
+
+/** The intro photo with its caption in this language (a borrowed sight photo is captioned with the sight's name). */
+function introPhotoIn(route, lang) {
+  const { photo, sightId } = routeIntroPhoto(route);
+  if (!photo) return null;
+  if (sightId) {
+    const sight = route.sights.find((x) => x.id === sightId);
+    return { ...photo, caption: (sight && sight.name) || "" };
+  }
+  return { ...photo, caption: captionIn(photo, lang) };
+}
+
 /** A town on the route: links to its town page where one is published in this language. */
 function townCard(town, route, t, lang) {
   const page = townPage(town, lang);
@@ -622,8 +675,10 @@ function renderBody(route, t, lang, written) {
     total > shown
       ? `\n        <p class="town-more--cards"><a class="link link--arrow" href="{{appStoreUrl}}" data-app-modal-open>${esc(t.more(total - shown, what))}</a></p>`
       : "";
+  const intro = introPhotoIn(route, lang);
+  const { sightId: movedId } = routeIntroPhoto(route);
   const sights = route.sights.map((sight) =>
-    sight.image
+    sight.image && !(movedId && sight.id === movedId)
       ? sightCard(
           {
             ...sight,
@@ -666,6 +721,7 @@ function renderBody(route, t, lang, written) {
   <div class="container tour-body__layout">
     <div class="town-main">
       <p class="town-intro__text">${esc(written.intro || t.intro(route))}</p>
+${towns.figureHtml(intro)}
     </div>
 
     <aside class="tour-aside">
@@ -890,6 +946,7 @@ module.exports = {
   signedRouteHref,
   signedRouteLlmsLines,
   routeCover,
+  introPhotoIn,
   signedRouteOgSources,
   localRoute,
   // Shared with routes-places.js (the /tours list and the route ↔ town links).

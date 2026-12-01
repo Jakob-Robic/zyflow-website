@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/ptuj/hero.jpg",
@@ -7,7 +7,53 @@
       "licence": "CC BY 2.0",
       "licence_url": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ptuj_Castle_and_Drava_river.jpg",
-      "caption": "Ptuj Castle and the old town above the Drava river."
+      "caption": "Ptuj Castle and the old town above the Drava river.",
+      "caption_sl": "Ptujski grad in staro mestno jedro nad Dravo."
+    },
+    {
+      "author": "Petar Milošević",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ptujski_grad_z_Dravo_in_mostovi_(2024).jpg",
+      "width": 1920,
+      "original": [
+        4764,
+        3013
+      ],
+      "src": "./assets/images/towns/ptuj/photo-1.jpg",
+      "file": "Ptujski grad z Dravo in mostovi (2024).jpg",
+      "caption": "The Drava and its bridges at Ptuj, seen from the castle hill.",
+      "caption_sl": "Drava in mostovi na Ptuju z grajskega griča."
+    },
+    {
+      "author": "Ljuba brank",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:16_Minoritski_samostan-cerkev_(2).JPG",
+      "width": 1920,
+      "original": [
+        4000,
+        3000
+      ],
+      "src": "./assets/images/towns/ptuj/photo-2.jpg",
+      "file": "16 Minoritski samostan-cerkev (2).JPG",
+      "caption": "Ptuj above the Drava, with the castle on the hill.",
+      "caption_sl": "Ptuj nad Dravo, na griču grad."
+    },
+    {
+      "author": "Daniel Thornton",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ptuj_(8632300636).jpg",
+      "width": 1920,
+      "original": [
+        4000,
+        3000
+      ],
+      "src": "./assets/images/towns/ptuj/photo-3.jpg",
+      "file": "Ptuj (8632300636).jpg",
+      "caption": "The town tower and the rooftops of Ptuj in autumn.",
+      "caption_sl": "Mestni stolp in strehe Ptuja jeseni."
     }
   ],
   "hero": "./assets/images/towns/ptuj/hero.jpg",

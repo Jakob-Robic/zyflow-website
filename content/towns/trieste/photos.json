@@ -1,5 +1,5 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q546, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q546, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "src": "./assets/images/towns/trieste/photo-1.jpg",
@@ -16,6 +16,54 @@
     5834,
     3895
    ]
+  },
+  {
+   "author": "Michael Newman",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Grand_Canal,_Trieste_(IT)_-_panoramio.jpg",
+   "width": 1920,
+   "original": [
+    4203,
+    2743
+   ],
+   "src": "./assets/images/towns/trieste/photo-3.jpg",
+   "file": "The Grand Canal, Trieste (IT) - panoramio.jpg",
+   "caption": "The Canal Grande in the centre of Trieste.",
+   "caption_de": "Der Canal Grande im Zentrum von Triest.",
+   "caption_sl": "Canal Grande v središču Trsta."
+  },
+  {
+   "author": "Welleschik",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Triest_Port2.JPG",
+   "width": 1920,
+   "original": [
+    4224,
+    2376
+   ],
+   "src": "./assets/images/towns/trieste/photo-4.jpg",
+   "file": "Triest Port2.JPG",
+   "caption": "The waterfront and harbour of Trieste on a clear spring day.",
+   "caption_de": "Die Uferpromenade und der Hafen von Triest an einem klaren Frühlingstag.",
+   "caption_sl": "Obala in pristanišče v Trstu na jasen spomladanski dan."
+  },
+  {
+   "author": "JensKunstfreund",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blick_auf_die_Molo_Audace_von_Triest_01.jpg",
+   "width": 1920,
+   "original": [
+    3990,
+    2515
+   ],
+   "src": "./assets/images/towns/trieste/photo-2.jpg",
+   "file": "Blick auf die Molo Audace von Triest 01.jpg",
+   "caption": "The Molo Audace and the harbour of Trieste from the Scala Santa.",
+   "caption_de": "Der Molo Audace und der Hafen von Triest von der Scala Santa aus.",
+   "caption_sl": "Pomol Molo Audace in tržaško pristanišče s Scala Santa."
   }
  ]
 }

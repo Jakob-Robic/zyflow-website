@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/cerklje-na-gorenjskem/hero.jpg",
@@ -7,7 +7,53 @@
       "licence": "CC BY 4.0",
       "licence_url": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:%C4%8Ce%C5%A1njevek_Cerklje_na_Gorenjskem_Slovenia.jpg",
-      "caption": "Češnjevek with its church and snow-capped Kamnik Alps, Municipality of Cerklje na Gorenjskem."
+      "caption": "Češnjevek with its church and snow-capped Kamnik Alps, Municipality of Cerklje na Gorenjskem.",
+      "caption_sl": "Češnjevek s cerkvijo in zasneženimi Kamniškimi Alpami, občina Cerklje na Gorenjskem."
+    },
+    {
+      "author": "Tiia Monto",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dvorje.jpg",
+      "width": 1920,
+      "original": [
+        5456,
+        3632
+      ],
+      "src": "./assets/images/towns/cerklje-na-gorenjskem/photo-1.jpg",
+      "file": "Dvorje.jpg",
+      "caption": "A field road at Dvorje, below the Kamnik Alps foothills.",
+      "caption_sl": "Poljska pot pri Dvorjah, pod predgorjem Kamniških Alp."
+    },
+    {
+      "author": "Tiia Monto",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Trata_pri_Velesovem.jpg",
+      "width": 1920,
+      "original": [
+        5456,
+        3424
+      ],
+      "src": "./assets/images/towns/cerklje-na-gorenjskem/photo-2.jpg",
+      "file": "Trata pri Velesovem.jpg",
+      "caption": "Trata pri Velesovem in the fields, with the mountains behind.",
+      "caption_sl": "Trata pri Velesovem med polji, v ozadju gore."
+    },
+    {
+      "author": "Tiia Monto",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spodnji_Brnik.jpg",
+      "width": 1920,
+      "original": [
+        5287,
+        3181
+      ],
+      "src": "./assets/images/towns/cerklje-na-gorenjskem/photo-3.jpg",
+      "file": "Spodnji Brnik.jpg",
+      "caption": "The church of Spodnji Brnik across open fields.",
+      "caption_sl": "Cerkev v Spodnjem Brniku čez odprta polja."
     }
   ],
   "hero": "./assets/images/towns/cerklje-na-gorenjskem/hero.jpg",

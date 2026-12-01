@@ -1,5 +1,5 @@
 {
- "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "author": "Johann Jaritz",
@@ -16,6 +16,54 @@
    "caption": "The Drava in Villach, looking west.",
    "caption_de": "Die Drau in Villach, Blick nach Westen.",
    "caption_sl": "Drava v Beljaku, pogled proti zahodu."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Villach_Innenstadt_Draupromenade_O-Ansicht_18082021_1189.jpg",
+   "width": 1920,
+   "original": [
+    7360,
+    4912
+   ],
+   "src": "./assets/images/towns/villach/photo-2.jpg",
+   "file": "Villach Innenstadt Draupromenade O-Ansicht 18082021 1189.jpg",
+   "caption": "Cafés on the Draupromenade by the river in summer.",
+   "caption_de": "Cafés an der Draupromenade im Sommer.",
+   "caption_sl": "Kavarne ob Dravi na sprehajališču Draupromenade poleti."
+  },
+  {
+   "author": "C.Stadler/Bwag",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Villach_-_Panoramaansicht_(b).JPG",
+   "width": 1920,
+   "original": [
+    6500,
+    3656
+   ],
+   "src": "./assets/images/towns/villach/photo-3.jpg",
+   "file": "Villach - Panoramaansicht (b).JPG",
+   "caption": "A wide view over Villach and its valley.",
+   "caption_de": "Weiter Blick über Villach und sein Tal.",
+   "caption_sl": "Širok pogled na Beljak in njegovo dolino."
+  },
+  {
+   "author": "Johann Jaritz",
+   "licence": "CC BY-SA 3.0 at",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Villach_Burgruine_Landskron_Blick_auf_Landskron_20042016_1712.jpg",
+   "width": 1920,
+   "original": [
+    7360,
+    4912
+   ],
+   "src": "./assets/images/towns/villach/photo-4.jpg",
+   "file": "Villach Burgruine Landskron Blick auf Landskron 20042016 1712.jpg",
+   "caption": "Landskron and its fields below the castle ruin.",
+   "caption_de": "Landskron und seine Felder unterhalb der Burgruine.",
+   "caption_sl": "Landskron in polja pod razvalinami gradu."
   }
  ]
 }

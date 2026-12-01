@@ -1,5 +1,5 @@
 {
- "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "author": "Diego Delso",
@@ -16,6 +16,54 @@
    "caption": "The Roman arena in Pula.",
    "caption_de": "Die römische Arena in Pula.",
    "caption_sl": "Rimska arena v Pulju."
+  },
+  {
+   "author": "Orlovic",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Pula_panorama_(1).JPG",
+   "width": 1920,
+   "original": [
+    2592,
+    1944
+   ],
+   "src": "./assets/images/towns/pula/photo-2.jpg",
+   "file": "Pula panorama (1).JPG",
+   "caption": "Rooftops of Pula, with the arena in the distance.",
+   "caption_de": "Die Dächer von Pula, in der Ferne die Arena.",
+   "caption_sl": "Strehe Pulja, v daljavi arena."
+  },
+  {
+   "author": "lienyuan lee",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ACI_Marina_Pula_-_panoramio.jpg",
+   "width": 1920,
+   "original": [
+    4402,
+    3302
+   ],
+   "src": "./assets/images/towns/pula/photo-4.jpg",
+   "file": "ACI Marina Pula - panoramio.jpg",
+   "caption": "Sailing boats in the ACI marina in Pula.",
+   "caption_de": "Segelboote in der ACI-Marina in Pula.",
+   "caption_sl": "Jadrnice v marini ACI v Pulju."
+  },
+  {
+   "author": "Orlovic",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Stoja_peninsula_with_Medulin.jpg",
+   "width": 1920,
+   "original": [
+    2515,
+    1845
+   ],
+   "src": "./assets/images/towns/pula/photo-3.jpg",
+   "file": "Stoja peninsula with Medulin.jpg",
+   "caption": "The coastline at Stoja in Pula.",
+   "caption_de": "Die Küste bei Stoja in Pula.",
+   "caption_sl": "Obala pri Stoji v Pulju."
   }
  ]
 }

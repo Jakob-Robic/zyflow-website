@@ -158,6 +158,8 @@ test("card photos on published town and route pages are big enough to stay crisp
   };
   for (const town of towns.TOWNS.filter((entry) => towns.townLangs(entry).length)) {
     add(town.heroPhoto, `${town.slug} hero`);
+    // The photos under the intro and between sections (figures as wide as a card or wider).
+    for (const photo of town.bodyPhotos || []) add(photo, `${town.slug}: ${photo.caption}`);
     for (const sight of town.sights || []) add(sight.image, `${town.slug}: ${sight.name}`);
   }
   for (const route of signed.ROUTES.filter((entry) => signed.routeLangs(entry).length)) {
@@ -174,3 +176,6 @@ test("card photos on published town and route pages are big enough to stay crisp
   }
   assert.deepEqual(weak, [], "replace, upscale from Commons (upgrade_photos.py) or drop these");
 });
+
+// The photo under the intro on town and route pages (tests kept in their own file).
+require("./test-intro-photos");
