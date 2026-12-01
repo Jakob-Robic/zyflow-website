@@ -11,6 +11,7 @@
 const fs = require("fs");
 const path = require("path");
 const towns = require("./towns");
+const { facilitiesLine, amenityFeature } = require("./stay-facilities");
 
 const { fitTitle, placeNames, esc, cap, listAnd, listAndSl, slPl, shortHours, usefulDesc, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, TOWN_LANGS } = towns.parts;
 
@@ -583,6 +584,7 @@ function placeCard(place, t, written) {
     name: place.name.split(" - ")[0],
     detail: t.placeDetail(place.town, place.km, dist(place.m, t.lang)),
     hours: shortHours(place.hours, t),
+    facilities: facilitiesLine(place.id, t.lang),
     desc: usefulDesc(aboutPlace(place, written, "")),
     lon: place.lon,
     lat: place.lat,
@@ -841,7 +843,10 @@ function signedRouteStructuredNodes(page, origin) {
         itemListElement: route.towns.map((town, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "City", name: town.name } })),
       },
     },
-    list("stays", (written.stays && written.stays.title) || t.staysTitle, route.stays.map(stop((p) => ({ Hotel: "Hotel", Guesthouse: "BedAndBreakfast", Hostel: "Hostel", Campsite: "Campground" })[p.kind] || "LodgingBusiness"))),
+    list("stays", (written.stays && written.stays.title) || t.staysTitle, route.stays.map((p) => ({
+      ...stop((x) => ({ Hotel: "Hotel", Guesthouse: "BedAndBreakfast", Hostel: "Hostel", Campsite: "Campground" })[x.kind] || "LodgingBusiness")(p),
+      ...amenityFeature(p.id, lang),
+    }))),
     list("food", (written.food && written.food.title) || t.foodTitle, route.food.map(stop((p) => (p.kind === "Café" ? "CafeOrCoffeeShop" : "Restaurant")))),
     list("sights", (written.sights && written.sights.title) || t.sightsTitle, route.sights.map((sight) => ({
       "@type": "TouristAttraction",
