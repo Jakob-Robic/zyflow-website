@@ -585,7 +585,7 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
       );
       assert.ok(match, `${id} lastmod missing`);
       assert.ok(match[1] >= recorded[id], `${id}: ${match[1]} older than recorded ${recorded[id]}`);
-      if (match[1] === boundary) assert.equal(match[1], recorded[id], `${id} took the boundary date`);
+      if (match[1] === boundary) assert.equal(match[1], recorded[id], `${id} took the boundary date: its recorded content date is stale. Run \`npm run dates:update\` in a full clone and commit rebuild/content-dates.json and rebuild/content-slices.json.`);
     }
   } else {
     // A full clone: the page's own files from git, or its locale copy's recorded date
