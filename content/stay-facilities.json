@@ -1,0 +1,826 @@
+{
+ "_note": "Bike facilities a stay's own website names (verdict yes only), from poi_website_facilities in production. Refresh: see rebuild/scripts/stay-facilities.js.",
+ "checked": "2026-11-30",
+ "places": {
+  "000d59df-8e1e-4269-beca-b52722cdb208": [
+   "drying_room"
+  ],
+  "00553e5b-d045-4ee7-a4d1-9c3c5cfcb8d5": [
+   "ebike_charging",
+   "secure_storage"
+  ],
+  "01cd715c-d458-4819-838b-ee953b32198e": [
+   "ebike_charging",
+   "secure_storage"
+  ],
+  "01edb2a0-88d2-413e-9bdf-7bb7d871aec8": [
+   "bike_rental"
+  ],
+  "02f91df6-55e6-4316-a9fa-f203c26e24e8": [
+   "bike_rental"
+  ],
+  "05d7ccff-d8c0-4541-afa5-bebc06e98b9f": [
+   "bike_wash",
+   "secure_storage"
+  ],
+  "0845e446-975b-432e-90c8-5c14504a0c48": [
+   "secure_storage"
+  ],
+  "09cce56e-45a4-4779-be12-ffdcc24fc755": [
+   "bike_rental"
+  ],
+  "0a19c2a1-297b-4596-aa09-783ba24e35ff": [
+   "bike_rental"
+  ],
+  "0aa0fe43-7f6a-44f2-b619-0e8578aaf8fc": [
+   "bike_rental"
+  ],
+  "12072a30-eb18-4867-bef1-9d4d15e834ce": [
+   "bike_rental"
+  ],
+  "12227efb-a329-4610-a710-15c7cb990c57": [
+   "bike_rental"
+  ],
+  "12240f21-9465-4bb8-b1c6-4d294d40539b": [
+   "secure_storage"
+  ],
+  "177143d8-a259-4935-b1a4-8a4112aef6f2": [
+   "bike_rental"
+  ],
+  "1a5f3007-111d-4c1f-872d-91b2842a5884": [
+   "bike_rental"
+  ],
+  "1ab632c1-f9b4-429b-8bc0-5edad82641ef": [
+   "bike_rental"
+  ],
+  "1bd575ef-7a0f-4484-8884-e86d8a176ea7": [
+   "secure_storage"
+  ],
+  "1cdf0e0a-1dbd-4c9b-b169-6fd6f5405873": [
+   "bike_rental"
+  ],
+  "1d88c8c4-e6f2-471b-910d-f4d0f48813b6": [
+   "bike_rental"
+  ],
+  "1e770bde-b56a-4be3-8672-ae0c2560dc96": [
+   "bike_rental"
+  ],
+  "1fb5e03d-b73b-488c-93d5-d3946a252069": [
+   "bike_rental"
+  ],
+  "253cc29d-6a2e-4331-90b0-14e572a1371d": [
+   "ebike_charging",
+   "secure_storage"
+  ],
+  "257edb23-6492-4e86-b28a-b144127d385f": [
+   "bike_rental"
+  ],
+  "260f9b51-6575-4ed9-b5fa-13def19e137c": [
+   "bike_friendly",
+   "bike_rental",
+   "bike_wash",
+   "ebike_charging",
+   "secure_storage"
+  ],
+  "270c0779-f626-4122-9e75-b44463443275": [
+   "secure_storage"
+  ],
+  "28459462-2178-46af-9693-7434a729b7aa": [
+   "drying_room"
+  ],
+  "28b0f7b7-f355-47c3-b565-74d022f3f32f": [
+   "bike_rental"
+  ],
+  "2996c0db-6923-4346-b8a2-dbd64b10a512": [
+   "bike_rental"
+  ],
+  "29fa8e68-308f-4762-832b-6cd3aa27282a": [
+   "bike_friendly",
+   "secure_storage"
+  ],
+  "2a5d55de-8db2-43f2-bb33-d74de6988fe5": [
+   "bike_rental"
+  ],
+  "2a80fb75-b2ba-4f5f-8777-9215ede7f65d": [
+   "bike_rental"
+  ],
+  "2ae131c3-3609-4105-9aad-378b0b974257": [
+   "bike_friendly",
+   "bike_rental",
+   "secure_storage"
+  ],
+  "2bde8deb-dc9e-4451-b021-b6c039d0c9b2": [
+   "secure_storage"
+  ],
+  "2c03171b-fe74-41ac-b2ba-18e362a10cd0": [
+   "bike_rental"
+  ],
+  "2c3e8197-6655-4e48-9e70-707ffbf0f404": [
+   "bike_rental"
+  ],
+  "2c648f40-1d2a-4ba1-b7fe-35ff58806718": [
+   "bike_rental"
+  ],
+  "2c7a06c6-31dc-476d-b783-835fe7c8385f": [
+   "bike_rental"
+  ],
+  "2e98067a-fef1-45fd-8770-a32f96061fa1": [
+   "bike_rental"
+  ],
+  "30288a2a-09a5-494a-8b3d-3fae8829ebf2": [
+   "bike_rental"
+  ],
+  "308366f6-731b-4cca-b397-d6e167080926": [
+   "bike_rental"
+  ],
+  "31736b3b-0f74-4176-976a-1379ce3efe6e": [
+   "bike_rental"
+  ],
+  "33f2fbe6-6420-439c-a5c0-87ebcefbfb6b": [
+   "secure_storage"
+  ],
+  "3422c485-629c-47e7-9de7-b347d17d673f": [
+   "bike_rental"
+  ],
+  "34fdbe3f-c621-454b-94b3-bd526b85d574": [
+   "secure_storage"
+  ],
+  "3505e0db-bab3-4608-be7e-b97272f99124": [
+   "bike_rental"
+  ],
+  "35353e8e-9e60-4c5b-b9de-287be2dbc8aa": [
+   "bike_rental"
+  ],
+  "35ee17e7-704c-4c4b-b391-032aded3b0d8": [
+   "bike_rental"
+  ],
+  "37da5f47-7cc0-4237-adb8-baf3347893c9": [
+   "bike_rental"
+  ],
+  "3a7c47f7-5e18-4c82-b157-b53cd5515afd": [
+   "bike_rental",
+   "ebike_charging"
+  ],
+  "3a84a55e-d971-4304-9899-ed4cedee0bb5": [
+   "drying_room"
+  ],
+  "3ad5c4c9-ff9f-4197-a508-00a878f45eb8": [
+   "bike_rental",
+   "secure_storage"
+  ],
+  "3aef37e2-f4a4-4f97-90b4-7fdc1d92ffc2": [
+   "bike_rental"
+  ],
+  "3b6f3b7e-f66c-456a-9d3b-506216148cfd": [
+   "secure_storage"
+  ],
+  "3bf6e8dc-8c47-4cc3-804a-eff23752d31a": [
+   "bike_rental"
+  ],
+  "3e4ef50a-c2da-4975-84c7-b3527713c262": [
+   "bike_rental"
+  ],
+  "3ed1a056-e606-4d3d-9f5a-810f7a4449f4": [
+   "secure_storage"
+  ],
+  "3fd8bbf5-3462-4a4c-a901-cec9405de85e": [
+   "bike_rental"
+  ],
+  "4072d7d0-5628-46e4-9819-10ac92dfa053": [
+   "bike_friendly",
+   "bike_wash"
+  ],
+  "40a98c9c-6c42-4b9b-8806-c2eef85533c3": [
+   "secure_storage"
+  ],
+  "41e569cd-c920-4192-ae62-dc6dfbd94f90": [
+   "bike_rental"
+  ],
+  "42383b3f-c757-44fc-8af9-2cd3c7a92154": [
+   "bike_rental"
+  ],
+  "42b5242d-1bc4-41ef-b164-5ff1dc67f5cf": [
+   "bike_rental"
+  ],
+  "43611546-0ed0-42ce-bf6d-ef7eab8be17d": [
+   "drying_room"
+  ],
+  "439e453a-99ba-42ce-989d-bc3acaf88065": [
+   "bike_friendly",
+   "bike_rental",
+   "secure_storage"
+  ],
+  "45556e90-85be-49e8-aff5-81a073e594cc": [
+   "bike_rental"
+  ],
+  "45ebdc26-0d56-4a0b-ac20-2c1c5c0638f6": [
+   "bike_rental"
+  ],
+  "46db634c-b3f8-4925-9a4d-1244c08a803d": [
+   "bike_rental"
+  ],
+  "4744f5d2-cdba-4808-8510-c2c8918a6902": [
+   "bike_rental"
+  ],
+  "488edad3-2208-4645-97cb-006b107e2930": [
+   "bike_rental"
+  ],
+  "489c18f4-3a95-4a38-81ad-d2795680b9f5": [
+   "bike_rental"
+  ],
+  "4b8637d2-0217-4ef9-997c-0269937c8dde": [
+   "bike_rental"
+  ],
+  "4c0b7012-693e-4e58-8015-0c2c96c16155": [
+   "secure_storage"
+  ],
+  "50547792-ff69-45eb-bbe1-ea4d6ecc9927": [
+   "bike_rental"
+  ],
+  "50d9d215-eb3b-4001-981b-22c3048baf40": [
+   "bike_friendly",
+   "secure_storage"
+  ],
+  "522f7ec6-7641-49a4-a1b7-dc24ddbb5b2b": [
+   "bike_rental",
+   "bike_wash"
+  ],
+  "53dee979-8487-4793-8a26-d312e66f78fd": [
+   "bike_rental"
+  ],
+  "547c4c41-a6c1-4b4b-94a1-f15f0ce0ee53": [
+   "bike_rental"
+  ],
+  "551a8fea-65ac-40cc-85d2-e805fe150dea": [
+   "secure_storage"
+  ],
+  "55caec83-ba0f-43e2-bb2e-88b60cd72636": [
+   "bike_friendly",
+   "bike_rental",
+   "bike_wash",
+   "secure_storage"
+  ],
+  "56066131-514c-4964-b120-a5af648e1ea6": [
+   "bike_rental"
+  ],
+  "56d0af49-ecc9-4200-aee4-990b9b528d0f": [
+   "bike_rental"
+  ],
+  "591e6d57-23dd-47a9-b443-64f7b0224d31": [
+   "bike_friendly",
+   "bike_rental",
+   "bike_repair",
+   "bike_wash",
+   "secure_storage"
+  ],
+  "59feb12e-74eb-46c3-b500-214f5e43dde8": [
+   "bike_rental"
+  ],
+  "5a98b48a-d560-4d39-850d-4730cf3f3e7c": [
+   "secure_storage"
+  ],
+  "5b066758-f298-4fee-adb1-70866f7522c2": [
+   "bike_rental",
+   "bike_repair"
+  ],
+  "5b4eca4b-b26c-4b3f-a732-1600114b70c4": [
+   "bike_rental"
+  ],
+  "5bab05a8-4a7f-4042-953d-9d671bff4e94": [
+   "bike_rental"
+  ],
+  "5bbd07b7-06ca-484e-aa63-ee6176c6493f": [
+   "bike_rental"
+  ],
+  "5c9db010-0160-4183-b0e9-2ffdc7ee053f": [
+   "bike_rental"
+  ],
+  "5ddcc287-d4b6-4a4c-be63-3065d1ab4dd3": [
+   "bike_friendly",
+   "bike_repair"
+  ],
+  "5ef6a7d5-c898-4908-8da8-d469f355b725": [
+   "secure_storage"
+  ],
+  "5f13436f-adcb-4ffc-b3d1-2549d73d0716": [
+   "bike_rental"
+  ],
+  "60ee5643-ea5a-4776-a731-75052c6d155f": [
+   "bike_rental"
+  ],
+  "622a0417-e9f0-4845-bcc4-a8918f245074": [
+   "bike_friendly",
+   "bike_rental",
+   "bike_wash",
+   "ebike_charging",
+   "secure_storage"
+  ],
+  "63571954-d30a-4f66-825e-c86280d8dd82": [
+   "bike_rental"
+  ],
+  "63e08940-9b90-4a03-b8bd-efa2d459a195": [
+   "bike_rental"
+  ],
+  "64ee4ee6-2325-40ba-8d13-10b36948d136": [
+   "secure_storage"
+  ],
+  "685ebaa1-23c6-484a-9ab7-6023baa09e6b": [
+   "bike_rental"
+  ],
+  "68b4fc47-14f6-4c45-a1d3-3cb441f2c67e": [
+   "secure_storage"
+  ],
+  "6a1bc16a-8d52-4083-8aa6-e7987c9fa947": [
+   "bike_rental"
+  ],
+  "6b1c4514-85a4-4ea1-8daa-93128cd2c918": [
+   "bike_rental"
+  ],
+  "6bc06ec1-41ea-4211-95a8-46b633b50ef6": [
+   "bike_rental"
+  ],
+  "6d4be8f4-ceab-476c-a8f8-1ff27e1504cc": [
+   "bike_rental"
+  ],
+  "6dc67725-88bb-4e35-b7f5-cc43cc010fef": [
+   "bike_rental"
+  ],
+  "6ee5773c-07bd-45c9-9c8c-c716d1b28de1": [
+   "bike_rental"
+  ],
+  "6eef38a1-c158-44a0-ae3f-fbf4911be304": [
+   "bike_rental"
+  ],
+  "70b8f29d-4f60-49e8-a5ac-a8867774ec66": [
+   "bike_rental"
+  ],
+  "715440c3-c08d-4016-ba97-2de5ede608ee": [
+   "bike_friendly",
+   "bike_rental",
+   "bike_repair",
+   "secure_storage"
+  ],
+  "723ed8c4-3adf-4811-8e2c-e9cf7a7e531c": [
+   "bike_rental",
+   "secure_storage"
+  ],
+  "7542210b-4d9e-43a6-be42-05b578487514": [
+   "secure_storage"
+  ],
+  "766a9f30-077a-41d7-ab14-5186a442f939": [
+   "bike_rental"
+  ],
+  "76c9627f-b0ef-4be9-b5b2-80ce992d4d7c": [
+   "bike_rental"
+  ],
+  "77183f4b-c4ba-4b89-9e0e-87224ae1337b": [
+   "secure_storage"
+  ],
+  "77423684-c101-431a-8bb1-31ed5f19b460": [
+   "bike_wash"
+  ],
+  "7a525d60-83ff-419f-9f27-276cd65ab750": [
+   "bike_rental"
+  ],
+  "7cae04da-dbe3-456c-8cdd-854957d2b9ea": [
+   "bike_rental"
+  ],
+  "7e67b897-59cc-467c-8bd0-575d0db1298b": [
+   "bike_rental"
+  ],
+  "800f814a-a8d1-4d8c-ae7b-a51883414d81": [
+   "secure_storage"
+  ],
+  "82745710-8024-4f23-a117-b4d8bd570978": [
+   "bike_rental"
+  ],
+  "82d3183b-3d30-4053-8214-910801aa1432": [
+   "bike_rental"
+  ],
+  "833334ef-afad-4dfb-bcda-79707d083fa0": [
+   "secure_storage"
+  ],
+  "8367eb4d-23f0-4914-9e2a-43631dc3b053": [
+   "bike_rental",
+   "secure_storage"
+  ],
+  "83efa24b-fd56-4c31-a2bc-2d832603ddea": [
+   "bike_rental"
+  ],
+  "8452122c-2090-42af-ba57-59e94d8f4466": [
+   "bike_rental"
+  ],
+  "8559a2e8-bfff-4d14-9110-7e59cd8eac23": [
+   "bike_rental"
+  ],
+  "858e373b-d105-40e6-b0a9-ec1535d2cd99": [
+   "bike_rental",
+   "secure_storage"
+  ],
+  "865fecc2-94f6-423a-8502-a911c3e46493": [
+   "bike_friendly"
+  ],
+  "877631a4-2fee-4908-b029-1cda24ce37e5": [
+   "bike_friendly"
+  ],
+  "8784ecff-dd94-4d30-a54c-c7288c7f29b2": [
+   "bike_rental"
+  ],
+  "881f66f8-125d-4a8a-b6a2-52ead6067ebf": [
+   "drying_room"
+  ],
+  "88921990-c793-4d58-9bfb-22fe6564e341": [
+   "bike_rental"
+  ],
+  "88a37d4c-3459-4344-9d7f-a3afc0962cd4": [
+   "bike_rental"
+  ],
+  "88f4d20e-bb6a-413d-a16b-f1b98b28d796": [
+   "bike_rental"
+  ],
+  "891e869e-efb8-40b4-a042-960f627fa8ee": [
+   "bike_rental"
+  ],
+  "8a01a8a5-036e-4a71-9eb6-addef7ef7900": [
+   "bike_friendly"
+  ],
+  "8a3dd7e6-4f38-4a10-8276-f9462db117e1": [
+   "bike_rental"
+  ],
+  "8babd05d-ac24-421d-8552-a1129a6adaef": [
+   "bike_rental",
+   "drying_room",
+   "ebike_charging",
+   "secure_storage"
+  ],
+  "8bdb5cf1-ecbf-4552-9a88-40b16b3b81bd": [
+   "bike_friendly",
+   "secure_storage"
+  ],
+  "8c0df9a6-9e38-4071-a30a-3394c480b8de": [
+   "bike_rental"
+  ],
+  "8e5f1964-e3f6-4edc-9f7c-f81979576235": [
+   "bike_friendly",
+   "bike_rental",
+   "bike_repair",
+   "secure_storage"
+  ],
+  "8f0c1813-41d5-4134-8668-acf0a2f42b73": [
+   "bike_rental"
+  ],
+  "9040bf5c-3f6d-484e-b874-0e17f88e4dc0": [
+   "secure_storage"
+  ],
+  "907852c2-7905-4841-98a2-7cdfcd178b41": [
+   "bike_rental"
+  ],
+  "935ee7c6-5a63-4e5a-964c-41b73346ce91": [
+   "bike_rental",
+   "secure_storage"
+  ],
+  "94bbc64f-c63c-45cd-af4f-09342409a7e3": [
+   "bike_rental"
+  ],
+  "957e6fa8-2035-4c62-9f72-3eec0d6ee655": [
+   "bike_friendly",
+   "bike_rental"
+  ],
+  "967f18b0-e2f1-45e4-9c3b-68ec3bf10a00": [
+   "bike_rental"
+  ],
+  "968b2151-047e-44f9-b295-841013800c57": [
+   "bike_rental"
+  ],
+  "96941530-0d77-40b2-b48b-074c34e3475b": [
+   "bike_rental"
+  ],
+  "96af04ce-20e7-4c42-88f6-bb051dd86d51": [
+   "bike_rental",
+   "secure_storage"
+  ],
+  "9835c045-1e56-4879-8df7-fffcee0d1b93": [
+   "bike_rental"
+  ],
+  "983f6f7c-bcb4-4b9e-8765-7a75221136f7": [
+   "bike_rental"
+  ],
+  "9892b1cc-3a5a-45de-bb83-22f08a46edd3": [
+   "secure_storage"
+  ],
+  "999a589e-c2f0-4528-99d7-1f4cb5ded7d9": [
+   "bike_friendly",
+   "bike_repair",
+   "secure_storage"
+  ],
+  "99b1bc11-c673-40cd-99e9-486d9b62fad4": [
+   "bike_rental",
+   "bike_wash"
+  ],
+  "99c1c6f5-3510-45b3-9790-39e5407c67ae": [
+   "bike_rental",
+   "drying_room"
+  ],
+  "99fa8eee-a9b3-4bb5-91fb-e09c4df6fd64": [
+   "bike_rental"
+  ],
+  "9b15dbef-8e8c-497f-9e2e-7d16dccef20d": [
+   "bike_rental"
+  ],
+  "9b6922ab-c005-4e9c-a821-ebdc6906f09a": [
+   "bike_rental"
+  ],
+  "9c2aa579-e66d-4005-94ee-583db83189ce": [
+   "bike_rental"
+  ],
+  "9ca0f441-874d-43fe-ac18-744314937914": [
+   "bike_rental"
+  ],
+  "9de5838b-d196-441a-b22c-3bb198d828cc": [
+   "bike_rental"
+  ],
+  "9e5e91c8-5ef9-454e-a2be-ceceb3d598e3": [
+   "bike_friendly",
+   "secure_storage"
+  ],
+  "a0754b9a-4a35-4a24-88ae-518b6b9da454": [
+   "bike_friendly",
+   "bike_rental",
+   "secure_storage"
+  ],
+  "a1d813c1-0b92-41c7-a7cc-934c5f0c62dd": [
+   "bike_rental"
+  ],
+  "a2bb133c-471a-4202-b833-b255b2c945f6": [
+   "bike_repair",
+   "secure_storage"
+  ],
+  "a46a1b4e-14ab-41d5-9c0e-fcfd7fbdbc5e": [
+   "secure_storage"
+  ],
+  "a5473baa-a118-481c-8ac9-616375cfd145": [
+   "bike_rental"
+  ],
+  "a738b865-131d-4e59-a101-4bf8375ce0a2": [
+   "bike_rental"
+  ],
+  "a8f97038-1955-4c52-b125-ba12cd4acfcc": [
+   "bike_rental"
+  ],
+  "a931f733-1080-40fe-b0de-3fe2fb2fe979": [
+   "bike_rental"
+  ],
+  "ab1d4387-4965-48c8-a144-2f9a8822cdb7": [
+   "bike_rental"
+  ],
+  "abd0f6f0-3f21-4726-860e-a3653449a1b6": [
+   "bike_rental"
+  ],
+  "ae98e362-1df5-406b-b99d-c9ca878db4ed": [
+   "bike_rental"
+  ],
+  "af3dfca1-bc74-41f1-95c8-a75bbf2be2d4": [
+   "bike_friendly",
+   "bike_rental",
+   "bike_wash",
+   "secure_storage"
+  ],
+  "b1944ad0-55db-44e0-867d-2fb229481418": [
+   "secure_storage"
+  ],
+  "b1fb5708-a190-4a43-a93b-3685f0d3579e": [
+   "bike_rental"
+  ],
+  "b2f37c63-ddaa-49ff-a0b3-8b65dd632a32": [
+   "bike_rental"
+  ],
+  "b519684d-da58-4b42-8008-5313c921dc6e": [
+   "bike_rental"
+  ],
+  "b6752041-6ae4-483c-8f06-35ce750f1bc5": [
+   "bike_rental"
+  ],
+  "b695b145-1260-4b82-8ae6-73dcd0e350aa": [
+   "bike_rental"
+  ],
+  "b7fd5aee-8b06-4aba-8b1f-2e4eadf34e6e": [
+   "secure_storage"
+  ],
+  "bb211275-2d13-4c78-948f-e01e087fa032": [
+   "bike_rental",
+   "secure_storage"
+  ],
+  "bc3e3746-1e69-4217-8bca-a027533277e3": [
+   "bike_rental"
+  ],
+  "bd6da406-6bb8-4f3a-8c38-1b2f2cbdc85c": [
+   "bike_rental"
+  ],
+  "bdfd8f48-ceba-462d-a2dd-198b8051835d": [
+   "bike_rental"
+  ],
+  "be2be954-9f38-4056-92dd-1ff026aef1c9": [
+   "bike_rental"
+  ],
+  "be8c0528-aec8-4709-a1cb-6145141ac62a": [
+   "bike_rental"
+  ],
+  "bed28d8c-68b5-420c-8367-69fc0a729b23": [
+   "bike_rental",
+   "drying_room",
+   "secure_storage"
+  ],
+  "c0d38bc6-435d-4ccc-87c9-044fd925943a": [
+   "bike_friendly",
+   "bike_rental",
+   "bike_wash",
+   "secure_storage"
+  ],
+  "c26f47a8-86c2-4827-8c41-5ef890e19729": [
+   "bike_rental"
+  ],
+  "c5bd4a94-1275-4471-8fe7-6bb78fc972c6": [
+   "bike_rental"
+  ],
+  "c86eb5c2-9425-49e0-95e3-5ac664eff2c4": [
+   "bike_rental"
+  ],
+  "c8f729c5-ae9a-4538-bb79-1de4fdcf3ef1": [
+   "drying_room",
+   "secure_storage"
+  ],
+  "c90cf89d-46df-4caf-99b8-9df21f601519": [
+   "bike_rental"
+  ],
+  "ca613ca1-69a1-43f2-a140-501836367426": [
+   "secure_storage"
+  ],
+  "ca6cb31d-9393-4484-b223-3676a5cd5008": [
+   "secure_storage"
+  ],
+  "cbcea37f-3efe-4971-b844-a1d9e8eec6f8": [
+   "bike_rental"
+  ],
+  "cc01fbc3-8e8a-40ba-a3a3-3f65f3f28da1": [
+   "bike_friendly",
+   "bike_rental",
+   "bike_wash",
+   "drying_room",
+   "secure_storage"
+  ],
+  "cd84b03b-23dc-4042-87ad-57973ad00258": [
+   "drying_room"
+  ],
+  "ce42479d-d65c-44c4-8c2c-c1b4fb143b36": [
+   "bike_rental"
+  ],
+  "d1db943a-b602-4db6-aca5-f2c0b469ceb3": [
+   "bike_rental"
+  ],
+  "d35c2f12-44ae-403d-9afa-2546e3610948": [
+   "secure_storage"
+  ],
+  "d3692e12-135e-40f3-97d8-d085811a9ddb": [
+   "bike_wash",
+   "secure_storage"
+  ],
+  "d4025767-0fcf-4a66-bdeb-16efb911c71a": [
+   "bike_friendly",
+   "bike_rental",
+   "bike_wash",
+   "drying_room",
+   "secure_storage"
+  ],
+  "d40269db-a2a4-4c34-9641-bda59912fcd0": [
+   "bike_rental",
+   "secure_storage"
+  ],
+  "d50f7c71-b7b3-46ac-a61a-3ef0c4b3c900": [
+   "bike_rental"
+  ],
+  "d52e18bc-d848-41f1-9c13-cbf7ad987941": [
+   "bike_rental"
+  ],
+  "d82d661f-f437-44c0-a2bf-3d4a3fc5dc50": [
+   "bike_rental"
+  ],
+  "d8e7a7f1-e33f-4e44-b195-77e632356b29": [
+   "bike_rental"
+  ],
+  "dc8133a0-c4d5-4577-a38f-28b862bcb8e0": [
+   "bike_rental"
+  ],
+  "dce6390b-9079-40c8-8af9-dd139a799f9e": [
+   "bike_rental",
+   "bike_repair",
+   "ebike_charging",
+   "secure_storage"
+  ],
+  "dcfc953e-8c1e-413e-ab7e-e0cda6098069": [
+   "bike_rental"
+  ],
+  "ddda3897-cf13-419f-acaa-c4643f477622": [
+   "bike_friendly",
+   "secure_storage"
+  ],
+  "e0c27a18-8be7-435f-89e5-773213082d95": [
+   "secure_storage"
+  ],
+  "e10e1c7d-f6ad-4062-82c4-fae6ea7901cd": [
+   "secure_storage"
+  ],
+  "e202bbbc-f371-4691-b2e1-9396863ccbef": [
+   "secure_storage"
+  ],
+  "e53e56b1-890f-4185-8d26-040ce4eb0da1": [
+   "secure_storage"
+  ],
+  "e55077d0-6765-4639-8296-65634da247c8": [
+   "bike_rental"
+  ],
+  "e5cf7ce7-d93f-448b-b85a-94db64ad39de": [
+   "bike_rental",
+   "drying_room",
+   "secure_storage"
+  ],
+  "e72981cf-21c0-4ac2-9133-f58889bd4252": [
+   "bike_rental"
+  ],
+  "e744d09b-01ae-403f-bfdd-f1eb3efa61f0": [
+   "bike_rental"
+  ],
+  "e8170886-a253-42c3-bfa2-9f444677dfe6": [
+   "secure_storage"
+  ],
+  "ea091769-d11f-4905-a644-9542551653fa": [
+   "bike_rental"
+  ],
+  "ea37d415-2e82-4b54-9468-b502c36d6e5f": [
+   "bike_rental"
+  ],
+  "ebaed152-815c-484a-87ba-91bb0241cc98": [
+   "bike_rental"
+  ],
+  "ecf21ddd-ccfa-4be7-8982-f580f5c25ba0": [
+   "secure_storage"
+  ],
+  "ed8b5cae-a9ff-41fd-b243-dd4603b720ef": [
+   "secure_storage"
+  ],
+  "ee7fd5f2-00a6-4a7c-8001-14be39f137f6": [
+   "bike_rental"
+  ],
+  "f02d94ed-237a-4c7d-bfb3-caa5094e11ab": [
+   "bike_friendly",
+   "bike_rental",
+   "drying_room",
+   "ebike_charging",
+   "secure_storage"
+  ],
+  "f2bd6625-c3e7-4e48-9e8e-36311ed32943": [
+   "bike_friendly",
+   "bike_rental"
+  ],
+  "f2e2e5a6-a7fb-49d7-991e-83c57d72ad43": [
+   "bike_rental"
+  ],
+  "f30c7841-f4bd-4442-b884-ed3d9adba69f": [
+   "secure_storage"
+  ],
+  "f3eb3103-8c57-4021-ac6b-aa24be0bf9d9": [
+   "secure_storage"
+  ],
+  "f4d0c768-7acf-4987-9718-04dc0280084f": [
+   "bike_rental"
+  ],
+  "f5175215-4082-418d-bf87-ac0132fa8424": [
+   "bike_rental",
+   "secure_storage"
+  ],
+  "f53e95bb-1fb3-483d-88fe-9126c4b543dc": [
+   "drying_room",
+   "ebike_charging",
+   "secure_storage"
+  ],
+  "f700268a-5433-4faa-9e67-6796ed64f436": [
+   "bike_rental"
+  ],
+  "f822e292-b9b5-4de6-b093-dab167f1b5ad": [
+   "bike_rental"
+  ],
+  "f88a6ef1-ad2b-40aa-9116-033de2528387": [
+   "bike_friendly",
+   "bike_repair"
+  ],
+  "f8c46538-ffcd-4bdf-9e55-2824a2cd1152": [
+   "bike_friendly",
+   "bike_rental"
+  ],
+  "fb0eea05-6328-46b8-b9c5-612772a22e19": [
+   "bike_rental"
+  ],
+  "ffb9f658-32a4-443e-84d6-ae1c9d5a22a3": [
+   "bike_rental"
+  ]
+ }
+}

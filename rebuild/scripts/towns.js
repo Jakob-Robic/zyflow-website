@@ -8,6 +8,7 @@
  * (TOWNS_PUBLIC in pages.js).
  */
 const fs = require("fs");
+const { facilitiesLine, amenityFeature } = require("./stay-facilities");
 const path = require("path");
 
 const REPO_ROOT = path.join(__dirname, "..", "..");
@@ -1214,6 +1215,7 @@ function townStructuredNodes(page, origin) {
       name: place.name,
       ...(place.site ? { url: place.site.url } : {}),
       ...(aboutPlace(place, town, written, "") ? { description: aboutPlace(place, town, written, "") } : {}),
+      ...amenityFeature(place.id, lang),
       geo: geo(place),
       address,
     }))),
@@ -1306,7 +1308,7 @@ function placeRow(place, t) {
  * The route card without its photo: a lead mark (map pin or route colour),
  * name, a line of facts, a short description, and a foot with one figure and a link.
  */
-function infoCard({ pin, color, name, facts = [], detail = "", hours = "", desc, value = "", unit = "", link, lon, lat, image }) {
+function infoCard({ pin, color, name, facts = [], detail = "", hours = "", facilities = "", desc, value = "", unit = "", link, lon, lat, image }) {
   const meta = facts
     .filter(Boolean)
     .map(
@@ -1347,6 +1349,7 @@ function infoCard({ pin, color, name, facts = [], detail = "", hours = "", desc,
               ${meta ? `<div class="tour-card__meta town-place__meta">${meta}</div>` : ""}
               ${detail ? `<p class="town-place__detail">${esc(detail)}</p>` : ""}
               ${hours ? `<p class="town-place__hours">${esc(hours)}</p>` : ""}
+              ${facilities ? `<p class="town-place__hours town-place__facilities">${esc(facilities)}</p>` : ""}
             </div>
           </div>
           ${desc ? `<p class="tour-card__desc town-place__desc">${esc(desc)}</p>` : ""}
@@ -1475,6 +1478,8 @@ function placeCard(place, t) {
     name: String(place.name || "").split(/\s+[–—-]\s+/)[0],
     detail,
     hours: shortHours(place.hours, t),
+    // Bike facilities the stay's own website names, in the same quiet line as hours (stays only).
+    facilities: facilitiesLine(place.id, t.lang),
     desc: usefulDesc(place.about || (place.aboutShort ? `${cap(place.aboutShort)}.` : "")),
     lon: place.lon,
     lat: place.lat,
