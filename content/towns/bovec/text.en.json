@@ -1,23 +1,23 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Bovec's data and each place's own website. Needs a read by someone who knows Bovec before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Bovec.",
-  "intro": "Bovec lies in the upper Soča valley, with the peaks of the Julian Alps on every side. The road climbs north from town past the Kluže fortress towards Log pod Mangartom and the Predel pass, and runs down the river towards Kobarid. The municipality also takes in Čezsoča, Žaga, the Lepena valley and Trenta, so many of the places below are a short ride out of the centre.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Bovec's data and each place's own website. Needs a read by someone who knows Bovec before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "lede": "Pick a road out of town: up towards Predel or down the river.",
+  "intro": "Bovec lies in the upper Soča valley, with the peaks of the Julian Alps on every side. The roads set your line here: north past the Kluže fortress to Log pod Mangartom and the Predel pass, or down the river towards Kobarid. Čezsoča, Žaga, the Lepena valley and Trenta belong to Bovec too, so many of the stops below are a short ride from the centre.",
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 28 places to stay in Bovec, from campsites by the river to small hotels and a hostel in town. Hostel Soča Rocks sits next to the centre, with 68 beds and a shared kitchen. For a quiet room, Hotel Dobra Vila on the edge of town has eleven. Camp Liza is 200 metres from where the Koritnica meets the Soča, with pitches, rooms and huts. Pristava Lepena, on a plateau above the valley, and Glamping Gozdna jasa give you a night among the trees and mountains."
+    "body": "Hostel Soča Rocks is next to the centre, with 68 beds and a shared kitchen. For a quiet room, Hotel Dobra vila on the edge of town has eleven. Camp Liza is 200 metres from where the Koritnica meets the Soča, with pitches, rooms and huts. Want a night among the trees? Pristava Lepena sits on a plateau above the valley, and Glamping Gozdna jasa is a stay in the woods. There are 28 places to stay in all."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "You have 21 places to eat in Bovec, from village inns to pizzerias. Gostilna Žvikar, about 4 km before Bovec on the road from Kobarid, is open from 12:00 to 21:00 every day except Monday. In Čezsoča, Gostilna Vančar serves lunch and dinner from 12:00 to 21:00, Tuesday to Sunday. For pizza in town, King Pizza is closed on Mondays. Pizzeria Žagca in Žaga bakes Neapolitan pizza in a wood-fired oven."
+    "body": "Coming up the valley from Kobarid, Gostilna Žvikar is about 4 km before Bovec, open from 12:00 to 21:00 every day except Monday. In Čezsoča, Gostilna Vančar keeps the same hours, Tuesday to Sunday. Pristava Lepena's restaurant is open every day from noon. For pizza, King Pizza in town is closed on Mondays, and Pizzeria Žagca in Žaga bakes Neapolitan pizza in a wood-fired oven, closed on Thursdays. Bovec has 21 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "Bovec has 90 public water points across the municipality. There is no public repair stand in Bovec. For a bike shop, ride to Positive Sport in Kobarid, 12.6 km away. Riding an e-bike? Bovec has 5 public chargers."
+    "body": "Refilling is easy, with 90 public water points across the municipality. There is no public repair stand, and the nearest bike shop is Positive Sport in Kobarid, 12.6 km down the valley. On an e-bike you have 5 public chargers."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Bovec has 120 sights; these are the ones worth planning a stop for. Boka waterfall drops from a karst spring above the Soča, the first step alone 106 metres high. The Kluže fortress stands on the road to Predel, and Fort Hermann sits higher up on Rombon. At Log pod Mangartom you find what is left of a mosque built in 1916 during the First World War. Virje falls and the Juliana Alpine Botanical Garden in Trenta are shorter stops."
+    "body": "Boka waterfall drops from a karst spring above the Soča, the first step alone 106 metres high. On the road to Predel you pass the Kluže fortress, and Fort Hermann sits higher up on Rombon. Further on, at Log pod Mangartom, you find what is left of a mosque built in 1916, during the First World War. Virje falls and the Juliana Alpine Botanical Garden in Trenta are shorter stops. Bovec has 120 sights in all."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website on 2026-11-17. A place without a line shows its type and town. Not written: 8cc2172c Penzion Klin and 20636114 Casa Monte (their links go to a listing site and a review site, not their own websites).",

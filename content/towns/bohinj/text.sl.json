@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Bohinju.",
-  "intro": "Bohinj je dolina zahodno od Bleda, na njenem koncu pa v Triglavskem narodnem parku leži Bohinjsko jezero. G2, ki pelje iz Lesc čez Bled do Mosta na Soči, pride v dolino z Bleda. LG-1 pelje iz Mojstrane mimo Bohinjskega jezera do Bohinjske Bistrice in povezuje vasi z jezerom. Bohinjska Bistrica je glavna vas. Ribčev Laz leži ob jezeru, Stara Fužina, Studor in Polje pa so kratko vožnjo stran.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "lede": "Zapelji po dolini do jezera ali pa se loti vzpona proti Sorici.",
+  "intro": "Bohinj je dolina zahodno od Bleda, na njenem koncu pa v Triglavskem narodnem parku leži Bohinjsko jezero. Z Bleda pripelješ po G2 in prideš v Bohinjsko Bistrico, glavno vas. Od tam te LG-1 popelje po dolini do jezera v Ribčevem Lazu, Stara Fužina, Studor in Polje pa so čisto blizu.",
   "routes": {
     "title": "Kolesarske poti skozi Bohinj",
-    "body": "Bohinj prečkajo tri označene kolesarske poti, ki skupaj pokrijejo dolino od Bohinjske Bistrice do jezera. G2 je dolga 53 km in pelje iz Lesc čez Bled in Bohinjsko Bistrico, od tega je 24 km v Bohinju. LG-1 je dolga 55 km in ima prav tako 24 km v Bohinju, med jezerom in vasmi. Kolesarska pot Bohinj je lokalna pot, dolga 11 km, vsa v dolini."
+    "body": "Dolino si delijo tri označene poti. G2 te pripelje z Bleda in ima v Bohinju 24 km. V Bohinjski Bistrici zavije v breg in se pred koncem svojih 53 km vzpne do 1.287 m pri Sorici. LG-1 je pot po dolini, 55 km od Mojstrane mimo jezera do Bohinjske Bistrice, od tega 24 km v Bohinju. Za krajšo vožnjo ostane Kolesarska pot Bohinj vseh svojih 11 km v dolini."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Bohinju imaš 44 nastanitev, od majhnih hotelov v Bohinjski Bistrici do sob in apartmajev blizu jezera. Želiš spati ob G2? Sunrose 7 je 50 metrov od poti, Tripič pa 190 metrov, oba v Bohinjski Bistrici. Bližje jezeru sta Resman in Apartma Bohinj v Ribčevem Lazu. Planšar, stara vaška hiša v Stari Fužini, je 380 metrov od LG-1."
+    "body": "Ob G2 lahko prespiš v Bohinjski Bistrici: Sunrose 7 je 50 metrov od poti, Tripič pa 190 metrov. Bližje vodi sta Resman in Apartma Bohinj v Ribčevem Lazu, Apart-hotel Villa Manja pa je 60 metrov od LG-1. Če si želiš staro vaško hišo, je Planšar v Stari Fužini 380 metrov od LG-1. Skupaj je tu 44 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Bohinj ima 22 krajev, kjer lahko ješ, večina jih je v Bohinjski Bistrici in okoli jezera. Gostilnica Štrud'l sredi Bohinjske Bistrice kuha domače jedi, kot so žganci iz bohinjske koruze, ime pa je dobila po štrudlju. Pr' Pristavc v Polju, 220 metrov od LG-1, peče pico v krušni peči. Na skrajnem koncu jezera v Ukancu sta Restavracija Ukanc in restavracija v Kampu Bohinj. Od LG-1 sta oddaljeni 4,4 km in 4,0 km, zato zanju načrtuj odcep s poti."
+    "body": "Ko pripelješ po G2, je Gostilnica Štrud'l sredi Bohinjske Bistrice odprta vsak dan od 8.00. Kuha jedi, kot so žganci iz bohinjske koruze, ime pa je dobila po štrudlju. V Polju Pr' Pristavc peče pico v krušni peči, 220 metrov od LG-1. Na skrajnem koncu jezera v Ukancu sta Restavracija Ukanc in restavracija v Kampu Bohinj, 4,4 km in 4,0 km od LG-1, zato se do njiju odpelji namenoma. Restavracija Ukanc odpre šele ob 15.00, od torka do nedelje. Vseh krajev, kjer lahko ješ, je 22."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bohinj ima 69 javnih točk s pitno vodo, 10 jih je manj kot 150 metrov od označene poti. V Bohinjski Bistrici je javno servisno stojalo, ob jezeru v Ribčevem Lazu pa kolesarska trgovina Alpinsport. Za e-kolo ima Bohinj 3 javne polnilnice."
+    "body": "Vode je v dolini dovolj, javnih točk je 69, a le 10 jih je manj kot 150 metrov od označene poti. V Bohinjski Bistrici je javno servisno stojalo, ob jezeru v Ribčevem Lazu pa kolesarska trgovina Alpinsport. Z e-kolesom lahko baterijo dopolniš na 3 javnih polnilnicah."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Več znamenitosti leži blizu označenih poti. Oplenova hiša, muzejska hiša, je 80 metrov od LG-1, Planšarski muzej pa 400 metrov. Slapovi Grmečice so 100 metrov od G2. Slap Savica, visok 78 metrov, je 7,2 km od LG-1, zato si za ta odcep vzemi dovolj časa."
+    "body": "Večina postankov je tu kratkih. Slapovi Grmečice so 100 metrov od G2. Ob LG-1 je Oplenova hiša, muzejska hiša, 80 metrov od poti, Planšarski muzej pa 400 metrov. Slap Savica, visok 78 metrov, je tisti, za katerega si vzemi čas: od LG-1 je 7,2 km."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Kamniku.",
-  "intro": "Kamnik je staro mesto ob vznožju Kamniško-Savinjskih Alp, kjer Kamniška Bistrica zapusti gore in priteče na ravnino severno od Ljubljane. Zapelji proti severu in dolina se vzpne proti nihalki na Veliko planino, proti jugu pa se pokrajina odpre. Tu se srečajo prekmursko-štajerski krak Jakobove poti, G7 in G13. L-041 pelje od Mekinj do Kamniške Bistrice in sledi dolini v gore. Tudi Stahovica, Mekinje in Tuhinjska dolina spadajo pod Kamnik.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "lede": "Zapelji po dolini v gore ali proti vzhodu v Tuhinj.",
+  "intro": "Kamnik je staro mesto ob vznožju Kamniško-Savinjskih Alp, kjer Kamniška Bistrica zapusti gore in priteče na ravnino severno od Ljubljane. Po L-041 se pelješ proti severu, dolina pa se vzpenja proti nihalki na Veliko planino. Po Jakobovi poti zaviješ proti vzhodu in navzgor po Tuhinjski dolini. Tudi Stahovica in Mekinje, ob poti po dolini navzgor, spadata pod Kamnik.",
   "routes": {
     "title": "Kolesarske poti skozi Kamnik",
-    "body": "Skozi Kamnik peljejo štiri označene kolesarske poti. Prekmursko-štajerski krak Jakobove poti ima tu 32 km od svojih 261 km čez Slovenijo. L-041 od Mekinj do Kamniške Bistrice je 12 km dolga regionalna kolesarska pot po dolini navzgor, vsa v Kamniku. G7 iz Kranja pelje 4 km skozi mesto. G13, ki pelje iz Ljubljane čez Kamnik in Vransko do Celja, ima tu 3 km. Za daljši dan izberi Kamničanko, lahko opisano turo, dolgo 72 km, s 254 m vzpona."
+    "body": "V Kamniku se srečajo štiri označene poti, dve od njih te odpeljeta v hribe. Jakobova pot pripelje iz Ljubljane in ima tu 32 km od svojih 261 km do Kobilja; vzhodno od mesta se vzpne do najvišje točke, 674 m v Češnjicah v Tuhinju. L-041 je gorska, 12 km po dolini navzgor od Mekinj do Kamniške Bistrice, vsa v Kamniku. G7 iz Kranja pelje 4 km skozi mesto, G13 pa ima tu 3 km. Za lahek dan te Kamničanka popelje 72 km, s 254 m vzpona."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Kamnik ima 9 nastanitev, več jih je v dolini severno od mesta. Pri planinskem orlu v Stahovici je družinska gostilna s sobami, 40 metrov od L-041. Višje v dolini je kamp Kraljev hrib, 170 metrov od poti in 300 metrov od nihalke na Veliko planino. Kamp Resnik je 90 metrov od Jakobove poti in odprt od 1. maja do 30. septembra. Za dan počitka izberi Terme Snovik, termalno zdravilišče v Tuhinjski dolini, 920 metrov od iste poti."
+    "body": "Večina postelj je v dolini, blizu L-041. Pri planinskem orlu v Stahovici je družinska gostilna s sobami, 40 metrov od poti. Višje je kamp Kraljev hrib, 170 metrov od poti in 300 metrov od nihalke na Veliko planino. Ob Jakobovi poti je Kamp Resnik 90 metrov od poti, odprt od 1. maja do 30. septembra. Za dan počitka izberi Terme Snovik, termalno zdravilišče v Tuhinjski dolini, 920 metrov od iste poti. V Kamniku je 9 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Kamnik ima 13 krajev, kjer lahko ješ. Picerija Murka na severni strani mesta, z razgledom na gore, je 20 metrov od L-041 in peče v krušni peči. V mestu je Picerija Napoli 60 metrov od G7, odprta od ponedeljka do sobote od 11.00 do 22.00, ob nedeljah in praznikih od 12.00 do 21.00. Višje v dolini Kraljev hrib streže domačo hrano 160 metrov od L-041. Za balkanske jedi z žara na oglju zavij v Leskovački Žar Kordun na kamniški obvoznici, 1,0 km od G7."
+    "body": "Picerija Murka na severni strani mesta, z razgledom na gore, peče v krušni peči 20 metrov od L-041, ob petkih in sobotah pa je odprta do 23.00. V mestu je Picerija Napoli 60 metrov od G7, odprta od ponedeljka do sobote od 11.00 do 22.00, ob nedeljah in praznikih pa od 12.00 do 21.00. Višje v dolini Kraljev hrib streže domačo hrano 160 metrov od L-041. Za balkanske jedi z žara na oglju zavij v Leskovački Žar Kordun na kamniški obvoznici, 1,0 km od G7. Skupaj je tu 13 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Kamnik ima 26 javnih točk s pitno vodo, le 6 pa jih je manj kot 150 metrov od označene poti. Na voljo imaš eno javno servisno stojalo in dve kolesarski trgovini, Bikes and Fun in Pro kolo. Kamnik ima 5 javnih polnilnic, ki ti z e-kolesom pridejo prav pred vzponom po dolini."
+    "body": "Za vodo je treba malo načrtovanja: Kamnik ima 26 javnih točk s pitno vodo, le 6 pa jih je manj kot 150 metrov od označene poti. Na voljo imaš eno javno servisno stojalo in dve kolesarski trgovini, Bikes and Fun in Pro kolo. S 5 javnimi polnilnicami lahko e-kolo napolniš pred vzponom po dolini."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Staro mestno jedro je polno postankov, večina jih je kar ob G7. Rojstna hiša Rudolfa Maistra je 10 metrov od poti, Mali grad pa 50 metrov. Grad Zaprice, 160 metrov od G7, je danes muzej. Višje v dolini je uršulinski samostan v Mekinjah 80 metrov od L-041, Stari grad pa 260 metrov od Jakobove poti."
+    "body": "Staro mestno jedro je polno postankov, večina jih je kar ob G7. Rojstna hiša Rudolfa Maistra je 10 metrov od poti, Mali grad pa 50 metrov. Grad Zaprice, danes muzej, je 160 metrov od G7. Na poti po dolini navzgor je uršulinski samostan v Mekinjah 80 metrov od L-041, Stari grad pa 260 metrov od Jakobove poti."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

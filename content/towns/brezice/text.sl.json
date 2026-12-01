@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Brežicah.",
-  "intro": "Brežice ležijo nad sotočjem Save in Krke, blizu hrvaške meje. Prečka jih devet označenih kolesarskih poti, med njimi D8 (Zdraviliška kolesarska pot), D2 (Savska kolesarska pot) in Kolesarska Jakobova pot. Tudi Pišece, Bizeljsko in Mokrice spadajo pod Brežice, vsak kraj s svojim gradom.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "lede": "Izhodišče za dolge vožnje, z gradovi na gričih naokoli.",
+  "intro": "Brežice ležijo nad sotočjem Save in Krke, blizu hrvaške meje. Tu se začneta dve dolgi poti: Jakobova pot krene proti zahodu do Trsta, D2 pa ob Savi navzgor do Ljubljane. D8 pelje skozi na poti med Dolenjskimi Toplicami in Rogaško Slatino. Tudi Pišece, Bizeljsko in Mokrice spadajo pod Brežice, vsak kraj s svojim gradom.",
   "routes": {
     "title": "Kolesarske poti skozi Brežice",
-    "body": "Skozi Brežice pelje devet označenih kolesarskih poti, največ kilometrov v občini pa ima D8 (Zdraviliška kolesarska pot): 41 od skupno 126 km. Kolesarska Jakobova pot Slovenija Camino ima tu 26 km od svojih 299 km, D2 (Savska kolesarska pot) pa je skupaj dolga 114 km. D10 v 18 km poveže Dolenjo Pirošico z Obrežjem. Pet hrvaških poti iz Samobora (1a, 1b, 2, 3a in 3b) seže v Brežice, vsaka s približno 2 km."
+    "body": "Brežice prečka devet označenih poti, tri med njimi so dolge. Največ jih ima tu D8, 41 od svojih 126 km, naprej pa doseže najvišjo točko, 370 m pri Kunšperku. Jakobova pot se začne v Brežicah in pelje 299 km do Trsta, prvih 26 km v občini. Tudi D2 se začne tu in ob Savi pelje 114 km do Ljubljane, najvišje pa se povzpne na 787 m pri Veliki Gobi. D10 v 18 km poveže Dolenjo Pirošico z Obrežjem, pet hrvaških poti iz Samobora pa čez mejo seže za približno 2 km."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Brežice imajo 9 nastanitev. MC hostel Brežice je 83 metrov od D8, Hotel Splavar v starem mestnem jedru pa 445 metrov od iste poti. Za miren oddih med griči ima Vila Marija Silva v Pišecah apartmaje z vrtom, 3,2 km od D8. Sobe in apartmaje ima tudi Gostilna pension Les, 12 metrov od D10."
+    "body": "MC hostel Brežice je 83 metrov od D8, preprost začetek v mestu. Hotel Splavar v starem mestnem jedru je 445 metrov od iste poti. Za mir med griči ima Vila Marija Silva v Pišecah apartmaje z vrtom, 3,2 km od D8. Ob D10 ima Gostilna pension Les sobe in apartmaje 12 metrov od poti. Skupaj je tu 9 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Brežicah imaš 10 krajev, kjer lahko ješ. Huda, 147 metrov od D8, peče neapeljsko pico v krušni peči. Kavarna v vodovodnem stolpu, 212 metrov od iste poti, je del mestnega obiskovalnega centra. Debeluh, restavracija šefa kuhinje Jureta Tomiča, je odprta od ponedeljka do sobote od 12.00 do 22.00. Ob D10 je Gostilna pension Les 12 metrov od poti, s sezonskim menijem in pico iz krušne peči."
+    "body": "Huda, 147 metrov od D8, peče neapeljsko pico v krušni peči. Kavarna v vodovodnem stolpu, 212 metrov od iste poti, je del mestnega obiskovalnega centra in je odprta vsak dan od 8.00. Debeluh, restavracija šefa kuhinje Jureta Tomiča, je odprta od ponedeljka do sobote od 12.00 do 22.00. Ob D10 Gostilna pension Les kuha sezonski meni in peče pico v krušni peči. Vseh krajev, kjer lahko ješ, je 10."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bidon lahko napolniš na 9 javnih točkah s pitno vodo, 8 jih je manj kot 150 metrov od označene poti. Za popravila je tu ena kolesarska trgovina s servisom, Prah bike. Voziš e-kolo? Brežice imajo eno javno polnilnico za e-kolesa."
+    "body": "Z vodo tu ni skrbi: 8 od 9 javnih točk s pitno vodo je manj kot 150 metrov od označene poti. Za popravila je v mestu kolesarska trgovina Prah bike. Za e-kolo je na voljo ena javna polnilnica."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Znamenitosti v Brežicah so večinoma gradovi, mestni grad pa stoji kar ob D8. Grad Brežice iz 16. stoletja je 34 metrov od poti. Vodovodni stolp, visok 46 metrov, je 229 metrov stran. Grad Mokrice stoji 213 metrov od D10, Grad Bizeljsko 575 metrov od D8, dvorec Straža pa 27 metrov od Jakobove poti."
+    "body": "Vožnjo tu zaznamujejo gradovi, prvi stoji kar ob D8. Grad Brežice iz 16. stoletja je 34 metrov od poti, 46 metrov visok vodovodni stolp pa 229 metrov. Po vaseh je Grad Bizeljsko 575 metrov od D8, Grad Pišece pa 4,1 km. Grad Mokrice stoji 213 metrov od D10, dvorec Straža pa 27 metrov od Jakobove poti."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

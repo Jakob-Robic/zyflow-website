@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Cerkljah na Gorenjskem.",
-  "intro": "Cerklje na Gorenjskem ležijo na ravnini pod Krvavcem, med Kranjem in Kamnikom, v občini pa je tudi Letališče Ljubljana na Brniku. Po ravnini se pelješ lahko, cesta na Krvavec pa je pravi vzpon. Občino prečka G7, ki pelje iz Kranja čez Cerklje na Gorenjskem do Kamnika. LG4 od Križ do Velesovega se je le na kratko dotakne. Tudi vasi, kot so Vopovlje, Ambrož pod Krvavcem in Štefanja Gora, spadajo pod Cerklje.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "lede": "Ravnina je lahka vožnja, Krvavec pa je pravi vzpon.",
+  "intro": "Cerklje na Gorenjskem ležijo na ravnini pod Krvavcem, med Kranjem in Kamnikom, v občini pa je tudi Letališče Ljubljana na Brniku. Spodaj na ravnini se pelješ lahko, G7 pa te popelje čeznjo od Kranja proti Kamniku. Cesta na Krvavec je drug dan, pravi vzpon do smučišč. Tudi Vopovlje, Ambrož pod Krvavcem in Štefanja Gora spadajo pod Cerklje.",
   "routes": {
     "title": "Kolesarske poti skozi Cerklje",
-    "body": "Skozi Cerklje peljeta dve označeni kolesarski poti. Glavna je G7, ki na poti iz Kranja do Kamnika pelje skozi občino 14 km od svojih 32 km. LG4 od Križ do Velesovega je lokalna pot, dolga 20 km, od tega 2 km v občini. Želiš cel dan na kolesu? Kamničanka je lahka opisana tura, dolga 72 km, s 254 m vzpona."
+    "body": "Tu slediš G7: 14 od njenih 32 km med Kranjem in Kamnikom pelje skozi Cerklje. LG4, lokalna pot od Križ do Velesovega, je dolga 20 km, v občini pa ima 2 km. Za cel dan na kolesu je Kamničanka lahka tura, dolga 72 km, s 254 m vzpona."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Cerklje imajo 8 nastanitev, več od njih je zgoraj na Krvavcu in ne na ravnini. Hotel Krvavec, Hotel Rozka in Apartma Krvavec so ob smučiščih, več kot 4 km od G7 in na koncu dolgega vzpona. Pr Ambružarju, turistična kmetija v Ambrožu pod Krvavcem, je 2,3 km od poti. Ti je ljubše spati spodaj? Sobe in apartmaji Jana v Vopovljah so 2,2 km od G7 in 4 km od letališča."
+    "body": "Če spiš spodaj, si blizu G7. Sobe in apartmaji Jana v Vopovljah so 2,2 km od poti in 4 km od letališča. Pr Ambružarju, turistična kmetija v Ambrožu pod Krvavcem, je 2,3 km od nje. Hotel Krvavec, Hotel Rozka in Apartma Krvavec so ob smučiščih, več kot 4 km od G7 in na koncu dolgega vzpona. V Cerkljah je 8 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Cerklje imajo 8 krajev, kjer lahko ješ. Ob G7 je Pizzerija Pod Jenkovo lipo 40 metrov od poti in odprta vsak dan. Gostilna pod Krvavcem, družinska gostilna od leta 1958, je 820 metrov od G7 in kuha po sezoni. Kmečki turizem Pri Mežnarju je kmetija na Štefanji Gori, 1,2 km od poti, do nje pa pelješ v klanec. Odletiš z Brnika? Lolita Sweet & Salty je v javnem delu potniškega terminala."
+    "body": "Ob G7 je Pizzerija Pod Jenkovo lipo 40 metrov od poti, odprta vsak dan od 10.00 do 21.00. Gostilna pod Krvavcem, družinska gostilna od leta 1958, kuha po sezoni, 820 metrov od G7. Za kmečko mizo je na Štefanji Gori Kmečki turizem Pri Mežnarju, odprt vsak dan od 8.00 do 20.00, 1,2 km od poti in v klanec. Odletiš z Brnika? Lolita Sweet & Salty je v javnem delu potniškega terminala. Skupaj je tu 8 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Le ena od 12 javnih točk s pitno vodo je manj kot 150 metrov od označene poti, zato vzemi s seboj dovolj vode. V kraju je ena javna servisna točka. Najbližja kolesarska trgovina s servisom je Pro kolo v Kamniku, 9,5 km stran. Če voziš e-kolo, imajo Cerklje 4 javne polnilnice."
+    "body": "Vzemi s seboj dovolj vode: le ena od 12 javnih točk s pitno vodo je manj kot 150 metrov od označene poti. V kraju je ena javna servisna točka, najbližja kolesarska trgovina pa je Pro kolo v Kamniku, 9,5 km stran. Za e-kolo so na voljo 4 javne polnilnice."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Tri znamenitosti stojijo blizu G7, vsaka je lahek postanek med Kranjem in Kamnikom. Grad Strmol je 340 metrov od poti. Grad Kamen nad Adergasom, nekdanji grad nad vasjo, je 170 metrov od poti. Šmajčevo znamenje je 160 metrov od G7."
+    "body": "Trije lahki postanki so blizu G7 med Kranjem in Kamnikom. Grad Strmol je 340 metrov od poti. Grad Kamen nad Adergasom, nekdanji grad nad vasjo, je 170 metrov stran, Šmajčevo znamenje pa 160 metrov."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

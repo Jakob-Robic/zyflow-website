@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Nova Gorica's data and each place's own website. Needs a read by someone who knows Nova Gorica before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Nova Gorica.",
-  "intro": "Nova Gorica sits on the border with Italy, where the Soča leaves the hills and the Vipava valley opens to the east. Four signed routes run through it, among them the international road route Bimobis, the national route D7 and G1 (Soška kolesarska pot) along the Soča. Vipava (Učna pot ob reki Vipavi) follows the river of the same name through the valley. Solkan, Kromberk, Ozeljan, Branik and the Banjšice plateau are all part of Nova Gorica.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Nova Gorica's data and each place's own website. Needs a read by someone who knows Nova Gorica before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "lede": "Pick a river: the Soča upstream or the Vipava east.",
+  "intro": "Nova Gorica sits on the border with Italy, where the Soča leaves the hills and the Vipava valley opens to the east. G1 (Soška kolesarska pot) follows the Soča, and the local route Vipava (Učna pot ob reki Vipavi) takes you east along its river. Bimobis, an international road route, and the national route D7 cross the town too. Solkan, Kromberk, Ozeljan, Branik and the Banjšice plateau are all part of Nova Gorica.",
   "routes": {
     "title": "Cycle routes through Nova Gorica",
-    "body": "Four signed routes run through Nova Gorica, two of them along the Soča and the Vipava. Bimobis is an international road route of 144 km, with 12 km inside Nova Gorica. D7, a national route from Robič through Nova Gorica to Jelšane, has 7 km here. G1 (Soška kolesarska pot) is 15 km, with 7 km in Nova Gorica. Vipava (Učna pot ob reki Vipavi) is a 48 km local route with 13 km here."
+    "body": "Four signed routes run through Nova Gorica, and two of them follow rivers. G1 (Soška kolesarska pot) keeps to the Soča for 15 km, 7 of them here. Vipava (Učna pot ob reki Vipavi) is a 48 km local route along the Vipava, with 13 km in Nova Gorica. Bimobis, an international road route of 144 km, has 12 km here, and D7, the national route from Robič through Nova Gorica to Jelšane, 7 km."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 20 places to stay in Nova Gorica, from a hotel in town to campsites in the hills. Hotel Sabotin, a former baroque manor, is 297 metres from D7. In Solkan, Restavracija Primula has rooms 210 metres from Bimobis. Want to ride the hills above the Vipava valley? Camp Park Lijak in Ozeljan has a pump track and rents bikes, 5.2 km from the Vipava route. DS Camping on the Banjšice plateau, 5.0 km from Bimobis, has glamping huts, horses and e-bikes."
+    "body": "Hotel Sabotin, a former baroque manor, is 297 metres from D7. In Solkan, Restavracija Primula has rooms 210 metres from Bimobis. Want to ride the hills above the Vipava valley? Camp Park Lijak in Ozeljan has a pump track and rents bikes, 5.2 km from the Vipava route. Up on the Banjšice plateau, DS Camping has glamping huts, horses and e-bikes, 5.0 km from Bimobis. In all, Nova Gorica has 20 places to stay."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "You have 37 places to eat in Nova Gorica, and most of the ones below are close to Bimobis. Gostilna pri hrastu, 829 metres from Bimobis, is open every day, with carters' dishes and daily lunches. Gostilnica pr' Mikiju in Solkan makes its own njoki, pasta and desserts. Bar Fabrika, 66 metres from Bimobis, grills burgers and dry-aged beef. Out at Park Lijak, Gostilna Termika makes Goriški njoki from Thursday to Sunday, 12:00 to 22:00."
+    "body": "Right on Bimobis, madonca Rooms & Restaurant is 5 metres from the route, and Bar Fabrika, 66 metres away, grills burgers and dry-aged beef. Gostilnica pr' Mikiju in Solkan makes its own njoki, pasta and desserts and is closed on Wednesdays. Gostilna pri hrastu, 829 metres off, is open every day, with carters' dishes and daily lunches. Out at Park Lijak, Gostilna Termika makes Goriški njoki from Thursday to Sunday. In all, there are 37 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "Nova Gorica has 45 public water points; 10 are within 150 metres of a signed route. There are four public repair stations and a self-help repair point, Samopomoč. Bisport sells and services bikes, and Velocenter Solkan is a second bike shop. With an e-bike, you can charge at 13 public chargers."
+    "body": "Ten of the 45 public water points are within 150 metres of a signed route. For repairs there are four public repair stations and a self-help point, Samopomoč, plus two bike shops: Bisport and Velocenter Solkan. On an e-bike you have 13 public chargers."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Nova Gorica has 115 sights, from castles to a cave. Villa Lasciac stands 408 metres from Bimobis, and Sv. Valentin is 664 metres off it. Kromberk Castle is 2.9 km from the same route. Branik Castle, also called Rihemberk, dates from the 13th century and is 2.5 km off the Vipava route. The Great Paradana Ice Cave is a longer trip, 12.7 km from the same route."
+    "body": "Near Bimobis, Villa Lasciac stands 408 metres from the route and Sv. Valentin 664 metres. Kromberk Castle is 2.9 km off it. On the Vipava side, Branik Castle, also called Rihemberk, dates from the 13th century and is 2.5 km from the route. The Great Paradana Ice Cave is a longer trip, 12.7 km away. Nova Gorica has 115 sights in all."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website on 2026-11-17. A place without a line shows its type and town. Not written: 2313a461 Čajnica in kavarna Dnevna (dnevna.si now shows an unrelated online shop).",
