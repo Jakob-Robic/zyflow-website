@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- rebuild-head -->
+  </head>
+  <body class="page-business page-business-pricing" data-nav="business" data-biz-page="pricing">
+    <!-- include:components/announcement.html -->
+    <!-- include:components/nav.html -->
+    <main>
+      <!-- HEAD (Linear pricing: a plain title, the billing switch, then the plan columns). Each plan: who it is for,
+           the price, three limits, one button. Everything else is in the comparison below. -->
+      <section class="section biz-price-head">
+        <div class="container">
+          <nav class="crumbs crumbs--hero" aria-label="Breadcrumb" data-i18n-attr="aria-label:businessPricing.head.crumbsAria"><ol class="crumbs__list"><li class="crumbs__item"><a href="./business.html" data-i18n="businessPricing.head.link">For businesses</a></li><li class="crumbs__item"><span class="motif" aria-hidden="true"></span><span aria-current="page" data-i18n="businessPricing.head.label">Pricing</span></li></ol></nav>
+          <div class="biz-price-head__row">
+            <div>
+              <h1 class="biz-price-head__title" data-i18n="businessPricing.head.title">Pricing</h1>
+              <p class="biz-price-head__lede" data-i18n="businessPricing.head.lede">The listing is free for every place. The bike map for your website is for stays.</p>
+            </div>
+            <div class="biz-switch" role="group" aria-label="Billing period" data-bill-switch data-i18n-attr="aria-label:businessPricing.head.bizSwitchAria">
+              <button class="biz-switch__opt is-on" type="button" data-bill="yearly" aria-pressed="true" data-i18n="businessPricing.head.opt">Yearly</button><button class="biz-switch__opt" type="button" data-bill="monthly" aria-pressed="false" data-i18n="businessPricing.head.opt2">Monthly</button>
+            </div>
+          </div>
+          <div class="biz-plans">
+            <article class="biz-plan biz-plan--free">
+              <p class="biz-plan__for" data-i18n="businessPricing.head.for">Every place</p>
+              <h2 class="biz-plan__name" data-i18n="businessPricing.head.name">Listing</h2>
+              <p class="biz-plan__price"><b data-i18n="businessPricing.head.label2">€0</b><span data-i18n="businessPricing.head.label3">free, for good</span></p>
+              <ul class="biz-plan__rows biz-plan__rows--ticks"><li data-i18n="businessPricing.head.item">On the Zyflow map</li><li data-i18n="businessPricing.head.item2">Photos, hours, contact</li><li data-i18n="businessPricing.head.item3">Bike details</li><li data-i18n="businessPricing.head.item4">Any number of places</li></ul>
+              <a class="btn btn--secondary btn--block" href="https://app.zyflow.eu/request" data-i18n="businessPricing.head.link2">List your place</a>
+            </article>
+            <article class="biz-plan">
+              <p class="biz-plan__for" data-i18n="businessPricing.head.for2">Guesthouses</p>
+              <h2 class="biz-plan__name" data-i18n="businessPricing.head.name2">Start</h2>
+              <p class="biz-plan__price"><b data-price data-yearly="€19" data-monthly="€38" data-i18n-attr="data-yearly:businessPricing.head.labelYearly;data-monthly:businessPricing.head.labelMonthly" data-i18n="businessPricing.head.label4">€19</b><span data-unit data-yearly="a month, billed yearly" data-monthly="a month, billed monthly" data-i18n-attr="data-yearly:businessPricing.head.labelYearly2;data-monthly:businessPricing.head.labelMonthly2" data-i18n="businessPricing.head.label5">a month, billed yearly</span></p>
+              <ul class="biz-plan__rows"><li><span data-i18n="businessPricing.head.label6">Rides</span><b>1</b></li><li><span data-i18n="businessPricing.head.label7">Languages</span><b>2</b></li><li><span data-i18n="businessPricing.head.label8">QR codes for rooms</span><b>3</b></li></ul>
+              <a class="btn btn--secondary btn--block" href="https://app.zyflow.eu/request" data-i18n="businessPricing.head.link3">Try 14 days</a>
+            </article>
+            <article class="biz-plan biz-plan--accent">
+              <p class="biz-plan__for" data-i18n="businessPricing.head.for3">Hotels</p>
+              <h2 class="biz-plan__name" data-i18n="businessPricing.head.name3">Plus</h2>
+              <p class="biz-plan__price"><b data-price data-yearly="€29" data-monthly="€58" data-i18n-attr="data-yearly:businessPricing.head.labelYearly3;data-monthly:businessPricing.head.labelMonthly3" data-i18n="businessPricing.head.label9">€29</b><span data-unit data-yearly="a month, billed yearly" data-monthly="a month, billed monthly" data-i18n-attr="data-yearly:businessPricing.head.labelYearly2;data-monthly:businessPricing.head.labelMonthly2" data-i18n="businessPricing.head.label5">a month, billed yearly</span></p>
+              <ul class="biz-plan__rows"><li><span data-i18n="businessPricing.head.label6">Rides</span><b>5</b></li><li><span data-i18n="businessPricing.head.label7">Languages</span><b>4</b></li><li><span data-i18n="businessPricing.head.label8">QR codes for rooms</span><b>15</b></li></ul>
+              <!-- [check] left out until the business terms are settled: "First 20: €228 a year, for as long as you stay" (monthly view: "First 20 price: with yearly billing only") -->
+              <a class="btn btn--primary btn--block" href="https://app.zyflow.eu/request" data-i18n="businessPricing.head.link3">Try 14 days</a>
+            </article>
+            <article class="biz-plan">
+              <p class="biz-plan__for" data-i18n="businessPricing.head.for4">Resorts</p>
+              <h2 class="biz-plan__name" data-i18n="businessPricing.head.name4">Pro</h2>
+              <p class="biz-plan__price"><b data-price data-yearly="€59" data-monthly="€118" data-i18n-attr="data-yearly:businessPricing.head.labelYearly4;data-monthly:businessPricing.head.labelMonthly4" data-i18n="businessPricing.head.label10">€59</b><span data-unit data-yearly="a month, billed yearly" data-monthly="a month, billed monthly" data-i18n-attr="data-yearly:businessPricing.head.labelYearly2;data-monthly:businessPricing.head.labelMonthly2" data-i18n="businessPricing.head.label5">a month, billed yearly</span></p>
+              <ul class="biz-plan__rows"><li><span data-i18n="businessPricing.head.label6">Rides</span><b data-i18n="businessPricing.head.label11">Unlimited</b></li><li><span data-i18n="businessPricing.head.label7">Languages</span><b data-i18n="businessPricing.head.label12">All 11</b></li><li><span data-i18n="businessPricing.head.label8">QR codes for rooms</span><b data-i18n="businessPricing.head.label11">Unlimited</b></li></ul>
+              <a class="btn btn--secondary btn--block" href="https://app.zyflow.eu/request" data-i18n="businessPricing.head.link3">Try 14 days</a>
+            </article>
+          </div>
+          <p class="biz-terms"><span data-i18n="businessPricing.head.label13">EUR, plus VAT</span><span data-i18n="businessPricing.head.label14">14-day trial, once per place, with a card</span><span data-i18n="businessPricing.head.label15">Cancel any time</span></p>
+        </div>
+      </section>
+
+      <!-- WHICH PLAN FITS ME: three example businesses side by side, one line each, the plan as the answer. -->
+      <section class="tour-more section bc-fit">
+        <div class="container">
+          <div class="tour-more__head"><h2 class="tour-more__title" data-i18n="businessPricing.fit.title">Which plan fits me?</h2><!-- [check] left out until settled: "You can change plan later." --></div>
+          <ol class="biz-fit">
+            <li><h3 data-i18n="businessPricing.fit.heading">A family guesthouse</h3><p data-i18n="businessPricing.fit.text">One good loop from the door and a card at reception.</p><p class="biz-fit__plan" data-i18n-html="businessPricing.fit.plan"><span class="bc-fit__arrow" aria-hidden="true"></span>Start</p></li>
+            <li><h3 data-i18n="businessPricing.fit.heading2">A hotel with bike guests</h3><p data-i18n="businessPricing.fit.text2">Short, long and family rides. Codes in the rooms.</p><p class="biz-fit__plan" data-i18n-html="businessPricing.fit.plan2"><span class="bc-fit__arrow" aria-hidden="true"></span>Plus</p></li>
+            <li><h3 data-i18n="businessPricing.fit.heading3">A resort or a group</h3><p data-i18n="businessPricing.fit.text3">Many rides, every language, your own address.</p><p class="biz-fit__plan" data-i18n-html="businessPricing.fit.plan3"><span class="bc-fit__arrow" aria-hidden="true"></span>Pro</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- include:sections/business-scenes/pricing-widgets.html -->
+
+      <!-- FULL COMPARISON, grouped by topic. The Plus column carries a quiet sand ground, like the dark Plus card above. -->
+      <section class="tour-more section biz-compare">
+        <div class="container">
+          <div class="tour-more__head"><h2 class="tour-more__title" data-i18n="businessPricing.compare.title">Everything included</h2></div>
+          <div class="biz-compare__scroll">
+            <table class="biz-compare__table">
+              <colgroup><col /><col /><col /><col class="biz-compare__plus" /><col /></colgroup>
+              <thead><tr><th scope="col"><span class="visually-hidden" data-i18n="businessPricing.compare.label">Feature</span></th><th scope="col" data-i18n-html="businessPricing.compare.head">Listing<small>€0</small></th><th scope="col"><span data-i18n="businessPricing.compare.head2">Start</span><small data-price data-yearly="€19" data-monthly="€38" data-i18n-attr="data-yearly:businessPricing.compare.noteYearly;data-monthly:businessPricing.compare.noteMonthly" data-i18n="businessPricing.compare.note">€19</small></th><th scope="col"><span data-i18n="businessPricing.compare.head3">Plus</span><small data-price data-yearly="€29" data-monthly="€58" data-i18n-attr="data-yearly:businessPricing.compare.noteYearly2;data-monthly:businessPricing.compare.noteMonthly2" data-i18n="businessPricing.compare.note2">€29</small></th><th scope="col"><span data-i18n="businessPricing.compare.head4">Pro</span><small data-price data-yearly="€59" data-monthly="€118" data-i18n-attr="data-yearly:businessPricing.compare.noteYearly3;data-monthly:businessPricing.compare.noteMonthly3" data-i18n="businessPricing.compare.note3">€59</small></th></tr></thead>
+              <tbody>
+              <tr class="biz-compare__group"><th scope="rowgroup" colspan="5" data-i18n="businessPricing.compare.head5">Your listing</th></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head6">On the Zyflow map</th><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head7">Photos, hours, contact</th><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head8">Bike details</th><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td></tr>
+              <tr class="biz-compare__group"><th scope="rowgroup" colspan="5" data-i18n="businessPricing.compare.head9">Your map</th></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head10">Rides</th><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td>1</td><td>5</td><td data-i18n="businessPricing.compare.cell">Unlimited</td></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head11">Places on the map</th><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td data-i18n="businessPricing.compare.cell">Unlimited</td><td data-i18n="businessPricing.compare.cell">Unlimited</td><td data-i18n="businessPricing.compare.cell">Unlimited</td></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head12">4 widgets, map page, reception QR</th><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td></tr>
+              <tr class="biz-compare__group"><th scope="rowgroup" colspan="5" data-i18n="businessPricing.compare.head13">Languages and look</th></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head14">Languages</th><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td>2</td><td>4</td><td data-i18n="businessPricing.compare.cell2">All 11</td></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head15">Looks</th><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td>1</td><td>1</td><td data-i18n="businessPricing.compare.cell3">Several</td></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head16">Zyflow credit</th><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td data-i18n="businessPricing.compare.cell4">Logo</td><td data-i18n="businessPricing.compare.cell5">Text</td><td data-i18n="businessPricing.compare.cell6">Can hide</td></tr>
+              <tr class="biz-compare__group"><th scope="rowgroup" colspan="5" data-i18n="businessPricing.compare.head17">Your guests</th></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head18">QR codes for rooms or spots</th><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td>3</td><td>15</td><td data-i18n="businessPricing.compare.cell">Unlimited</td></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head19">Guest statistics</th><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td data-i18n="businessPricing.compare.cell7">Monthly totals</td><td data-i18n="businessPricing.compare.cell8">Full</td><td data-i18n="businessPricing.compare.cell8">Full</td></tr>
+              <tr class="biz-compare__group"><th scope="rowgroup" colspan="5" data-i18n="businessPricing.compare.head20">Extras</th></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head21">Own domain</th><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td></tr>
+              <tr><th scope="row" data-i18n="businessPricing.compare.head22">Setup call</th><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td><span class="biz-no" aria-label="No" data-i18n-attr="aria-label:businessPricing.compare.bizNoAria"></span></td><td data-i18n="businessPricing.compare.cell9">First 20</td><td><span class="biz-yes" aria-label="Yes" data-i18n-attr="aria-label:businessPricing.compare.bizYesAria"></span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRIAL AND CANCELLING: two plain statements side by side on one sand panel (no big numbers, no torn band).
+           The full wording is in the billing questions below. -->
+      <section class="tour-more section biz-rules">
+        <div class="container">
+          <div class="biz-rules__panel">
+            <div>
+              <p class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessPricing.rules.bizEyebrow">Trial</p>
+              <h2 class="biz-rules__title" data-i18n="businessPricing.rules.title">14 days to try it</h2>
+              <!-- [check] left out until the business terms are settled: "Once per place, with a card. You’re charged after the trial unless you cancel." -->
+            </div>
+            <div>
+              <p class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessPricing.rules.bizEyebrow2">Cancelling</p>
+              <h2 class="biz-rules__title" data-i18n="businessPricing.rules.title2">Cancel any time</h2>
+              <!-- [check] left out until the business terms are settled: "The map stops at the end of the period you paid for. After 60 days we delete your map setup, and we warn you before that. Your free listing stays." -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BILLING QUESTIONS, next to the prices: answers as on the Questions page. -->
+      <section class="faq section" data-section="businessPricing.faq">
+        <div class="faq__inner">
+          <h2 class="faq__title" data-i18n="businessPricing.faq.title">billing questions</h2>
+          <div class="faq__list">
+        <!-- [check] left out until settled (trial terms): Can I try it first? Yes: 14 days, once per place, with a card. You’re charged after the trial unless you cancel. -->
+        <div class="faq__item is-open"><button class="faq__q" type="button" aria-expanded="true"><span data-i18n="businessPricing.faq.items.0.q">Yearly or monthly?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessPricing.faq.items.0.a">Both. Monthly billing costs double: €38, €58 and €118 a month.</p></div></div>
+        <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessPricing.faq.items.1.q">How do I pay?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessPricing.faq.items.1.a">By card. Groups pay by invoice.</p></div></div>
+        <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessPricing.faq.items.2.q">VAT and invoices?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessPricing.faq.items.2.a">Invoices come from HERKO d.o.o., Slovenia. Prices are in EUR, plus VAT.</p><!-- [check] reverse charge with an EU VAT ID: not stated here until settled --></div></div>
+        <!-- [check] left out until settled (cancelling and 60-day deletion): How do I cancel, and what happens to my map? Cancel any time in the portal. The map stops at the end of the period you paid for; your widgets hide and QR codes show a paused page. After 60 days we delete your map setup, and we warn you before that. Your free listing stays. -->
+        <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessPricing.faq.items.3.q">Is the listing really free?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessPricing.faq.items.3.a">Yes. Your listing on the Zyflow map is free for every place, with or without a plan.</p></div></div>
+          </div>
+          <p class="faq__foot"><span data-i18n="businessPricing.faq.label">More?</span> <a class="link link--arrow" href="./business/faq.html" data-i18n="businessPricing.faq.link">All questions</a></p>
+        </div>
+      </section>
+
+      <!-- EVERYONE ELSE: two doors. -->
+      <section class="tour-more section biz-others">
+        <div class="container">
+          <div class="biz-others__grid">
+            <a class="biz-others__door" href="./business/destinations.html"><span class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessPricing.others.bizEyebrow">Tourism boards, destinations and groups</span><span class="biz-others__title" data-i18n="businessPricing.others.title">One offer for all properties</span><span class="link link--arrow" data-i18n="businessPricing.others.label">Talk to us</span></a>
+            <a class="biz-others__door" href="./business/places.html"><span class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessPricing.others.bizEyebrow2">Cafés, restaurants and bike shops</span><span class="biz-others__title" data-i18n="businessPricing.others.title2">Free</span><span class="link link--arrow" data-i18n="businessPricing.others.label2">List your place</span></a>
+          </div>
+          <p class="biz-others__legal" data-i18n="businessPricing.others.legal">Invoices from HERKO d.o.o., Slovenia.</p>
+        </div>
+      </section>
+    </main>
+    <!-- include:components/footer.html -->
+    <script src="./js/home.js" defer></script>
+    <script src="./js/business-scenes.js" defer></script>
+  </body>
+</html>
