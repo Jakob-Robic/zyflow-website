@@ -2941,7 +2941,7 @@
       "label6": "Ture",
       "label7": "Jeziki",
       "label8": "QR kode za sobe",
-      "link3": "Preizkusi 14 dni",
+      "link3": "Preizkusi 14 dni brezplačno",
       "for3": "Hoteli",
       "name3": "Plus",
       "labelYearly3": "29 €",
@@ -2955,8 +2955,10 @@
       "label11": "Neomejeno",
       "label12": "Vseh 11",
       "label13": "EUR + DDV",
-      "label14": "14-dnevni preizkus, enkrat na nastanitev, s kartico",
-      "label15": "Prekličeš kadar koli"
+      "label14": "14 dni brezplačno, enkrat na nastanitev. Potrebuješ kartico; če prekličeš pred 15. dnem, ne plačaš nič.",
+      "label15": "Prekličeš kadar koli",
+      "launchYearly": "Prvih 20 nastanitev: Plus za 19 € na mesec ob letnem plačilu, dokler ostaneš.",
+      "launchMonthly": "Prvih 20 nastanitev: 19 € na mesec, samo ob letnem plačilu."
     },
     "fit": {
       "title": "Kateri paket je zame?",
@@ -3020,7 +3022,8 @@
       "bizEyebrow": "Preizkus",
       "title": "14 dni za preizkus",
       "bizEyebrow2": "Preklic",
-      "title2": "Prekličeš kadar koli"
+      "title2": "Prekličeš kadar koli",
+      "text": "Enkrat na nastanitev. Potrebuješ kartico; če prekličeš pred 15. dnem, ne plačaš nič."
     },
     "faq": {
       "title": "vprašanja o plačilu",
@@ -3043,7 +3046,11 @@
         }
       ],
       "label": "Še kaj?",
-      "link": "Vsa vprašanja"
+      "link": "Vsa vprašanja",
+      "trial": {
+        "q": "Lahko najprej preizkusim?",
+        "a": "Da: 14 dni brezplačno, enkrat na nastanitev. Potrebuješ kartico; če prekličeš pred 15. dnem, ne plačaš nič."
+      }
     },
     "others": {
       "bizEyebrow": "Turistične organizacije, destinacije in skupine",
@@ -3260,7 +3267,7 @@
         },
         {
           "q": "Lahko preizkusim?",
-          "a": "Da: 14 dni, enkrat na nastanitev."
+          "a": "Da: 14 dni brezplačno, enkrat na nastanitev."
         },
         {
           "q": "Kateri paket je zame?",

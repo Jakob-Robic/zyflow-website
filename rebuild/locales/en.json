@@ -2941,7 +2941,7 @@
       "label6": "Rides",
       "label7": "Languages",
       "label8": "QR codes for rooms",
-      "link3": "Try 14 days",
+      "link3": "Try it free for 14 days",
       "for3": "Hotels",
       "name3": "Plus",
       "labelYearly3": "€29",
@@ -2955,8 +2955,10 @@
       "label11": "Unlimited",
       "label12": "All 11",
       "label13": "EUR, plus VAT",
-      "label14": "14-day trial, once per place, with a card",
-      "label15": "Cancel any time"
+      "label14": "14 days free, once per place. Card needed; nothing is charged if you cancel before day 15.",
+      "label15": "Cancel any time",
+      "launchYearly": "First 20 places: Plus for €19 a month, billed yearly, as long as you stay.",
+      "launchMonthly": "First 20 places: €19 a month with yearly billing only."
     },
     "fit": {
       "title": "Which plan fits me?",
@@ -3020,7 +3022,8 @@
       "bizEyebrow": "Trial",
       "title": "14 days to try it",
       "bizEyebrow2": "Cancelling",
-      "title2": "Cancel any time"
+      "title2": "Cancel any time",
+      "text": "Once per place. Card needed; nothing is charged if you cancel before day 15."
     },
     "faq": {
       "title": "billing questions",
@@ -3043,7 +3046,11 @@
         }
       ],
       "label": "More?",
-      "link": "All questions"
+      "link": "All questions",
+      "trial": {
+        "q": "Can I try it first?",
+        "a": "Yes: 14 days free, once per place. Card needed; nothing is charged if you cancel before day 15."
+      }
     },
     "others": {
       "bizEyebrow": "Tourism boards, destinations and groups",
@@ -3260,7 +3267,7 @@
         },
         {
           "q": "Can I try it?",
-          "a": "Yes: 14 days, once per place."
+          "a": "Yes: 14 days free, once per place."
         },
         {
           "q": "Which plan fits me?",
