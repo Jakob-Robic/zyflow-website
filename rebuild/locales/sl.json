@@ -215,6 +215,10 @@
       "business-destinations": {
         "title": "Za turistične organizacije in mreže poti | Zyflow",
         "description": "Kolesarske poti objavi enkrat. Pokaži jih na svoji strani, na straneh partnerjev in v aplikaciji Zyflow."
+      },
+      "business-faq": {
+        "title": "Pogosta vprašanja podjetij | Zyflow",
+        "description": "Kratki odgovori za nastanitve, kavarne, kolesarske trgovine in turistične organizacije: vpis, kolesarski zemljevid za spletno stran, pravno in podpora."
       }
     }
   },
@@ -2875,6 +2879,150 @@
     "again": {
       "quote": "Postavimo tvoje poti na zemljevid",
       "body": "Povej nam o svoji regiji in vrnemo se z načrtom za tvojo mrežo."
+    }
+  },
+  "businessFaq": {
+    "faq": {
+      "crumbsAria": "Drobtinice",
+      "link": "Za podjetja",
+      "label": "Pogosta vprašanja",
+      "title": "Pogosta vprašanja",
+      "label2": "Išči med vprašanji",
+      "inputPlaceholder": "Išči med vprašanji",
+      "label3": "Zyflow je kolesarska aplikacija za enodnevne in večdnevne ture",
+      "label4": "8 držav",
+      "label5": "11 jezikov",
+      "indexAria": "Teme",
+      "bizEyebrow": "Teme",
+      "link2": "Prvi koraki",
+      "link3": "Tvoj vpis",
+      "link4": "Kolesarski zemljevid za tvojo spletno stran",
+      "link6": "Pravno in podpora",
+      "link7": "Turistične organizacije",
+      "gtitle": "Prvi koraki",
+      "items": [
+        {
+          "q": "Kaj je Zyflow in kdo ga uporablja?",
+          "a": "Kolesarska aplikacija za iOS in Android. Kolesarji in e-kolesarji v njej načrtujejo enodnevne in večdnevne ture: najprej pot, potem postanki. Pokriva 8 držav."
+        },
+        {
+          "q": "Katere države pokrivate?",
+          "a": "Slovenijo, Hrvaško, Avstrijo, Italijo, Nemčijo, Švico, Madžarsko in Češko."
+        },
+        {
+          "q": "Moje podjetje je zunaj teh držav. Se lahko pridružim?",
+          "a": "Še ne. Kolesarji tam še vedno vidijo podjetja iz odprtih zemljevidnih podatkov, vpis za podjetja pa odpiramo državo za državo. <a class=\"link\" href=\"./contact.html#message\">Povej nam, kje si</a>, in ti sporočimo med prvimi."
+        },
+        {
+          "q": "Kako kolesarji najdejo moje podjetje?",
+          "a": "Na tri načine: z iskanjem, ob poti, ki so jo izbrali, in s filtri, kot so polnjenje, servis in kolesarjem prijazno."
+        },
+        {
+          "q": "Je moje podjetje že na Zyflowu?",
+          "a": "Verjetno. Večina podjetij pride iz odprtih zemljevidnih podatkov. Ko dodajaš svoje podjetje, ga poišči in prevzemi."
+        },
+        {
+          "q": "Kako dolgo traja potrditev?",
+          "a": "Preden so tvoji odgovori objavljeni, preverimo, da je podjetje tvoje."
+        },
+        {
+          "q": "Lahko z enim računom upravljam več podjetij?",
+          "a": "Da. Na strani Ekipa v portalu lahko povabiš tudi svojo ekipo."
+        },
+        {
+          "q": "Katera podjetja se lahko pridružijo?",
+          "a": "Vsako podjetje, kjer so kolesarji dobrodošli: nastanitve, kavarne, restavracije, kolesarske trgovine, izposojevalnice, polnilnice."
+        },
+        {
+          "q": "Kaj pomeni kolesarjem prijazen?",
+          "a": "Pomaga vse od naštetega: prostor, kjer kolo parkiraš ali zakleneš, varna shramba, polnjenje, tlačilka ali orodje."
+        },
+        {
+          "q": "Kako spremenim svoje podatke?",
+          "a": "Prijavi se v partnerski portal. Spremembe oznake na zemljevidu ali vrste podjetja urejamo mi."
+        },
+        {
+          "q": "Podatki o mojem podjetju so napačni.",
+          "a": "Prevzemi podjetje in jih popravi ali nam piši na support@zyflow.eu."
+        },
+        {
+          "q": "Kaj izpolnim?",
+          "a": "Trije kratki koraki: ime, fotografija, kontakt in odpiralni čas; osnove za kolesarje; nato cene, več fotografij in opis v več jezikih."
+        },
+        {
+          "q": "Lahko kolesarji dodajo poročila in fotografije?",
+          "a": "Da. Kolesarji potrdijo, da kraj še obstaja in deluje, ter lahko dodajo opombe in fotografije. Poročila so prikazana brez imen."
+        },
+        {
+          "q": "Ali potrebujem spletno stran?",
+          "a": "Ne. Dobiš tudi lastno stran in QR kode."
+        },
+        {
+          "q": "S katerimi urejevalniki spletnih strani deluje?",
+          "a": "Z vsakim, ki omogoča dodajanje bloka HTML: WordPress, Wix, Squarespace in drugi. Kodo lahko iz portala pošlješ svojemu spletnemu oblikovalcu."
+        },
+        {
+          "q": "Ali gradnik potrebuje obvestilo o piškotkih?",
+          "a": "Ne. Gradnik ne nastavlja piškotkov in na napravah tvojih obiskovalcev ne shranjuje ničesar. <a class=\"link\" href=\"./legal-pages/business-privacy.html\">Besedilo za tvojo politiko zasebnosti</a>."
+        },
+        {
+          "q": "Kateri jeziki?",
+          "a": "Do 11: angleščina, slovenščina, nemščina, italijanščina, hrvaščina, madžarščina, češčina, francoščina, nizozemščina, portugalščina in kitajščina."
+        },
+        {
+          "q": "Od kod so podatki na zemljevidu?",
+          "a": "Iz odprtih zemljevidnih podatkov (OpenStreetMap) in od naših partnerjev; ekipa Zyflow jih preverja in dopolnjuje."
+        },
+        {
+          "q": "Kaj vidi gost, ko skenira QR kodo?",
+          "a": "Stran s tvojim zemljevidom, v brskalniku: tvoje ture, kraje v tvoji bližini in prenos GPX za vsako turo. Brez nameščanja aplikacije."
+        },
+        {
+          "q": "Kaj pokaže statistika gostov?",
+          "a": "Samo seštevke: kolikokrat je bil tvoj zemljevid odprt, katere ture in postanke so gostje odprli ter prenose GPX, po jeziku, napravi in državi. Brez osebnih podatkov."
+        },
+        {
+          "q": "Kdo stoji za Zyflowom?",
+          "a": "HERKO d.o.o., Slovenija."
+        },
+        {
+          "q": "Kje so pogoji in pogodba o obdelavi podatkov?",
+          "a": "Tukaj: <a class=\"link\" href=\"./legal-pages/terms.html\">pogoji</a>, <a class=\"link\" href=\"./legal-pages/business-privacy.html\">zasebnost za podjetja</a> in <a class=\"link\" href=\"./legal-pages/business-dpa.html\">pogodba o obdelavi podatkov</a>."
+        },
+        {
+          "q": "Kako hitro odgovorite?",
+          "a": "Piši na support@zyflow.eu. Preberemo vsako sporočilo."
+        },
+        {
+          "q": "Lahko svoje poti vdelamo na strani partnerjev?",
+          "a": "Da. Vsak gradnik lahko stoji na kateri koli spletni strani."
+        },
+        {
+          "q": "Kaj pa licence in navedba vira?",
+          "a": "Vsak zemljevid navaja OpenStreetMap, od koder so osnovni zemljevidni podatki. Povej nam, kaj zahtevajo tvoji podatki, in to uredimo skupaj."
+        },
+        {
+          "q": "Pripravite ponudbo?",
+          "a": "Da, za destinacije in skupine. <a class=\"link\" href=\"./business/destinations.html\">Piši nam</a>."
+        },
+        {
+          "q": "Koliko stane na nastanitev?",
+          "a": "Cene na nastanitev ni. Destinacije dobijo eno ponudbo za vse svoje nastanitve, po dogovoru."
+        },
+        {
+          "q": "Čigave so naše poti?",
+          "a": "Tvoje. Obdržiš vse pravice do poti, fotografij in besedil, ki jih dodaš, in jih lahko kadar koli odstraniš."
+        },
+        {
+          "q": "Lahko uvozimo GPX ali KML?",
+          "a": "Da. Uvozi GPX ali KML ali poti nariši na zemljevidu. Dolžino, vzpon, podlago in čas vožnje izračunamo mi."
+        }
+      ],
+      "gtitle2": "Tvoj vpis",
+      "gtitle3": "Kolesarski zemljevid za tvojo spletno stran",
+      "gtitle5": "Pravno in podpora",
+      "gtitle6": "Turistične organizacije",
+      "none": "Nobeno vprašanje se ne ujema. <a class=\"link link--arrow\" href=\"./contact.html#message\">Vprašaj nas</a>"
     }
   }
 }
