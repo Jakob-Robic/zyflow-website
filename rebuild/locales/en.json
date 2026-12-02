@@ -211,6 +211,10 @@
       "business-places": {
         "title": "For cafés, restaurants and bike shops | Zyflow",
         "description": "Riders choose their coffee, lunch and repair stops in Zyflow before they set off. List your café, restaurant or bike shop on the cycling map for free."
+      },
+      "business-destinations": {
+        "title": "For tourism boards and route networks | Zyflow",
+        "description": "Publish your cycling routes once. Show them on your website, on your partners’ websites and in the Zyflow app."
       }
     }
   },
@@ -2643,6 +2647,234 @@
       "label": "Still have questions?",
       "link": "All questions",
       "link2": "Talk to us"
+    }
+  },
+  "businessDestinations": {
+    "hero": {
+      "crumbsAria": "Breadcrumb",
+      "link": "For businesses",
+      "label": "Destinations",
+      "bizEyebrow": "Zyflow for tourism boards and route networks",
+      "title": "Your route network, on every partner’s website",
+      "lede": "Publish your cycling routes once. Show them on your site, at your partners’ sites and in the Zyflow app."
+    },
+    "form": {
+      "title": "Talk to us",
+      "label": "Organisation",
+      "label2": "Region",
+      "label3": "Routes",
+      "label4": "Properties",
+      "label5": "Email",
+      "button": "Talk to us"
+    },
+    "network": {
+      "title": "One network, one map",
+      "eyebrow": "Example: a network of Gorenjska routes",
+      "title2": "6 routes",
+      "label": "166 km",
+      "label2": "Start: Tržič",
+      "name": "Planine pod Košuto",
+      "meta": "39.7 km · +1,740 m",
+      "name2": "Tržič – Jezersko",
+      "meta2": "28.1 km · +1,299 m",
+      "name3": "Dobrča",
+      "meta3": "26.9 km · +1,070 m",
+      "name4": "Prelaz Ljubelj",
+      "meta4": "26 km · +900 m",
+      "name5": "Udin boršt",
+      "meta5": "25.3 km · +286 m",
+      "name6": "Rožnovenska pot",
+      "meta6": "20.1 km · +369 m",
+      "mapAria": "Map of six cycling routes around Tržič, each in its own colour"
+    },
+    "riders": {
+      "bcEyebrow": "For riders",
+      "title": "Planned on a laptop,<br />ridden with a phone",
+      "lede": "Riders open any of your routes in the web planner and in the Zyflow app. They save it, change it or send it to their bike computer.",
+      "mapAria": "Map of the 20.1 km route Rožnovenska pot around Tržič",
+      "layerAria": "The web planner’s route panel: Rožnovenska pot, 20.1 km, 1 h 20 min",
+      "label": "Featured routes",
+      "label2": "Planned route",
+      "label3": "20.1 km",
+      "label4": "1 h 20 min",
+      "label5": "Rožnovenska pot",
+      "label6": "Original route",
+      "mono": "· 20 km",
+      "label7": "End",
+      "label8": "Add waypoint",
+      "label9": "Swap",
+      "layerAria2": "The planner’s buttons: Save, Send to device, Draw, Follow roads, Free",
+      "label10": "Save",
+      "label11": "Send to device",
+      "label12": "Draw",
+      "label13": "Follow roads",
+      "label14": "Free",
+      "layerAria3": "Route summary",
+      "term": "Distance",
+      "label15": "20.1",
+      "label16": "km",
+      "term2": "Time",
+      "label17": "h",
+      "label18": "min",
+      "term3": "Ascent",
+      "label19": "m",
+      "term4": "Descent",
+      "term5": "Difficulty",
+      "label20": "Moderate",
+      "shotAlt": "The list of routes in the Zyflow app"
+    },
+    "sites": {
+      "title": "On your site and<br />your partners’",
+      "lede": "Your own website shows the whole network. A partner’s shows the route that starts at its door, with a GPX download and one tap into Zyflow.",
+      "winAria": "A tourism board’s website with the Zyflow network widget: six cycling routes on one map, each in its own colour, and the list of routes with their length and climb under it",
+      "url": "yourregion.example/cycling",
+      "label": "your region",
+      "label2": "See & do",
+      "label3": "Stay",
+      "isOn": "Cycling",
+      "label4": "Events",
+      "znH2": "Cycling in your region",
+      "znBy": "By <b>your region</b>",
+      "znNm": "Planine pod Košuto",
+      "label5": "39.7 km",
+      "label6": "1,740 m",
+      "znNm2": "Tržič – Jezersko",
+      "label7": "28.1 km",
+      "label8": "1,299 m",
+      "znNm3": "Dobrča",
+      "label9": "26.9 km",
+      "label10": "1,070 m",
+      "znNm4": "Prelaz Ljubelj",
+      "label11": "26 km",
+      "label12": "900 m",
+      "znNm5": "Udin boršt",
+      "label13": "25.3 km",
+      "label14": "286 m",
+      "znNm6": "Rožnovenska pot",
+      "label15": "20.1 km",
+      "label16": "369 m",
+      "label17": "Your website",
+      "label18": "The whole network on one map",
+      "winAria2": "A guesthouse’s website with the Zyflow route widget: the route Udin boršt, 25.3 km, 286 m of climbing, 2 h 03 min, on a map with its elevation profile, an Open in Zyflow button and a Download GPX link",
+      "url2": "yourguesthouse.example/rides",
+      "label19": "your guesthouse",
+      "label20": "Rooms",
+      "isOn2": "Rides",
+      "label21": "Contact",
+      "znH22": "Udin boršt",
+      "item": "25.3 km",
+      "item2": "286 m",
+      "item3": "2 h 03 min",
+      "label22": "550 m",
+      "label23": "400 m",
+      "label24": "0 km",
+      "end": "25.3 km",
+      "znBtn": "Open in Zyflow",
+      "znGpx": "Download GPX",
+      "znCredit": "Powered by",
+      "label25": "A partner’s website",
+      "label26": "One route, from their door"
+    },
+    "get": {
+      "bcPortalAria": "The Zyflow partner portal for a network: six routes on one map, 166 km and 5,664 m of climbing in total, and the list of routes with their length, climb, riding time and elevation profile",
+      "label": "Cycling in your region",
+      "nav": "Home",
+      "nav2": "Team",
+      "state": "Live",
+      "label2": "Network settings",
+      "term": "Routes",
+      "value": "166 km",
+      "term2": "Total length",
+      "value2": "5,664 m",
+      "term3": "Total climb",
+      "eyebrow": "Your routes <b>6</b>",
+      "label3": "New route",
+      "label4": "Planine pod Košuto",
+      "mono": "39.7 km · ↑ 1,740 m · 5 h 23 min",
+      "label5": "Hard · 1 stop",
+      "label6": "Tržič – Jezersko",
+      "mono2": "28.1 km · ↑ 1,299 m · 3 h 55 min",
+      "label7": "Hard · no stops",
+      "label8": "Dobrča",
+      "mono3": "26.9 km · ↑ 1,070 m · 3 h 28 min",
+      "bcEyebrow": "The partner portal",
+      "title": "What you get",
+      "heading": "Routes",
+      "text": "Draw them or import GPX and KML.",
+      "heading2": "Your look",
+      "text2": "Name, logo and colour.",
+      "heading3": "GPX download",
+      "text3": "For riders, in every widget.",
+      "heading4": "In the app",
+      "text4": "Under your network’s name."
+    },
+    "journey": {
+      "title": "From first call to live",
+      "bizEyebrow": "Who it’s for",
+      "item": "Tourism boards and information centres",
+      "item2": "Cycling clubs",
+      "item3": "Route authors",
+      "item4": "Destinations with many properties",
+      "bizEyebrow2": "Stop 1",
+      "heading": "A short call",
+      "text": "Your region, your routes, your partners.",
+      "bizEyebrow3": "Stop 2",
+      "heading2": "Routes in",
+      "text2": "We set up your network with you and add the routes and places you already have.",
+      "bizEyebrow4": "Stop 3",
+      "heading3": "Your look",
+      "text3": "Name, logo and colour, on every widget.",
+      "bizEyebrow5": "Stop 4",
+      "heading4": "Live",
+      "text4": "On your site, your partners’ sites and in the Zyflow app."
+    },
+    "area": {
+      "photoAlt": "Wooden chalets on a green mountain slope",
+      "bizEyebrow": "For the properties in your area",
+      "title": "Your network,<br />on their maps",
+      "body": "Hotels, guesthouses and campsites in your area can show your routes on their own bike maps, next to their own rides.",
+      "label": "One offer",
+      "label2": "for all properties, on request",
+      "link": "What stays get"
+    },
+    "faq": {
+      "title": "questions destinations ask",
+      "items": [
+        {
+          "q": "What does it cost per property?",
+          "a": "There is no price per property. Destinations get one offer for all their properties, on request."
+        },
+        {
+          "q": "Who owns our routes?",
+          "a": "You do. You keep all rights to the routes, photos and texts you add, and you can remove them at any time."
+        },
+        {
+          "q": "Can we import GPX or KML?",
+          "a": "Yes. Import GPX or KML, or draw routes on the map. Length, climb, surface and riding time are worked out for you."
+        },
+        {
+          "q": "Can we embed our routes on partner sites?",
+          "a": "Yes. Every widget can go on any website."
+        },
+        {
+          "q": "What about licences and attribution?",
+          "a": "Every map credits OpenStreetMap, where the base map data comes from. Tell us what your own data needs and we’ll set it up with you."
+        },
+        {
+          "q": "Which languages?",
+          "a": "Up to 11: English, Slovenian, German, Italian, Croatian, Hungarian, Czech, French, Dutch, Portuguese and Chinese."
+        }
+      ],
+      "label": "More?",
+      "link": "All questions"
+    },
+    "open": {
+      "title": "Open data",
+      "body": "We work with open data and local partners to keep places and routes accurate. If you publish cycling data, we’d like to connect it."
+    },
+    "again": {
+      "quote": "Let’s put your routes on the map",
+      "body": "Tell us about your region and we’ll come back with a plan for your network."
     }
   }
 }

@@ -147,6 +147,13 @@ const PAGES = [
     indexable: true,
   },
   {
+    id: "business-destinations",
+    file: "business-destinations.html",
+    out: "business/destinations.html",
+    path: "/business/destinations",
+    indexable: true,
+  },
+  {
     id: "press",
     file: "press.html",
     out: "press.html",

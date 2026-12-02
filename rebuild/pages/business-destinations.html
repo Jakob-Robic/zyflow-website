@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- rebuild-head -->
+  </head>
+  <body class="page-business page-business-destinations" data-nav="business" data-biz-page="destinations">
+    <!-- include:components/announcement.html -->
+    <!-- include:components/nav.html -->
+    <main>
+      <!-- HERO (Booking.com partner: pitch left, form right). The green contour panel carries it. -->
+      <section class="section biz-pitch">
+        <div class="container">
+          <nav class="crumbs crumbs--hero" aria-label="Breadcrumb" data-i18n-attr="aria-label:businessDestinations.hero.crumbsAria"><ol class="crumbs__list"><li class="crumbs__item"><a href="./business.html" data-i18n="businessDestinations.hero.link">For businesses</a></li><li class="crumbs__item"><span class="motif" aria-hidden="true"></span><span aria-current="page" data-i18n="businessDestinations.hero.label">Destinations</span></li></ol></nav>
+          <div class="biz-pitch__panel">
+            <div class="biz-pitch__bg" aria-hidden="true"><img src="./assets/images/home/map-contours-featured.svg" alt="" /></div>
+            <div class="biz-pitch__copy">
+              <h1 class="biz-eyebrow" data-i18n="businessDestinations.hero.bizEyebrow">Zyflow for tourism boards and route networks</h1>
+              <p class="biz-pitch__title" data-i18n="businessDestinations.hero.title">Your route network, on every partner’s website</p>
+              <p class="biz-pitch__lede" data-i18n="businessDestinations.hero.lede">Publish your cycling routes once. Show them on your site, at your partners’ sites and in the Zyflow app.</p>
+            </div>
+            <form class="biz-form" action="#" method="post" data-talk-form>
+              <p class="biz-form__title" data-i18n="businessDestinations.form.title">Talk to us</p>
+              <label class="field"><span class="field__label" data-i18n="businessDestinations.form.label">Organisation</span><input class="input" type="text" name="organisation" autocomplete="organization" maxlength="120" required /></label>
+              <label class="field"><span class="field__label" data-i18n="businessDestinations.form.label2">Region</span><input class="input" type="text" name="region" maxlength="120" /></label>
+              <div class="biz-form__row">
+                <label class="field"><span class="field__label" data-i18n="businessDestinations.form.label3">Routes</span><input class="input" type="number" name="routes" min="0" inputmode="numeric" /></label>
+                <label class="field"><span class="field__label" data-i18n="businessDestinations.form.label4">Properties</span><input class="input" type="number" name="properties" min="0" inputmode="numeric" /></label>
+              </div>
+              <label class="field"><span class="field__label" data-i18n="businessDestinations.form.label5">Email</span><input class="input" type="email" name="email" autocomplete="email" required /></label>
+              <div class="visually-hidden" aria-hidden="true"><label><span data-i18n="contact.form.honeypot">Company website</span><input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+              <div class="js-turnstile" hidden></div>
+              <div class="form-copy" hidden>
+                <span data-form-msg="success" data-i18n="contact.form.success">Thanks — we got your message.</span>
+                <span data-form-msg="error" data-i18n="contact.form.error">Something went wrong. Please try again.</span>
+                <span data-form-msg="validation" data-i18n="contact.form.errorValidation">Please check your details and try again.</span>
+                <span data-form-msg="rateLimit" data-i18n="contact.form.errorRateLimit">Too many attempts. Please wait a few minutes.</span>
+                <span data-form-msg="verify" data-i18n="contact.form.errorVerify">Please complete the verification and try again.</span>
+              </div>
+              <button class="btn btn--primary btn--block" type="submit" data-i18n="businessDestinations.form.button">Talk to us</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- AN EXAMPLE NETWORK: six real featured routes on one map, each in its own colour from the portal ride palette, in the Map + list layout. No partner name or logo. -->
+      <section class="tour-more section biz-net">
+        <div class="container">
+          <div class="tour-more__head"><h2 class="tour-more__title" data-i18n="businessDestinations.network.title">One network, one map</h2></div>
+          <div class="biz-ml">
+            <div class="biz-ml__list">
+              <p class="biz-ml__eyebrow" data-i18n="businessDestinations.network.eyebrow">Example: a network of Gorenjska routes</p>
+              <div class="biz-ml__ride">
+                <h3 class="biz-ml__title" data-i18n="businessDestinations.network.title2">6 routes</h3>
+                <p class="biz-ml__data"><span data-i18n="businessDestinations.network.label">166 km</span><span data-i18n="businessDestinations.network.label2">Start: Tržič</span></p>
+              </div>
+              <ul class="biz-net__list">
+                <li><span class="biz-net__swatch" style="background:#2563EB" aria-hidden="true"></span><span class="biz-net__name" data-i18n="businessDestinations.network.name">Planine pod Košuto</span><span class="biz-net__meta" data-i18n="businessDestinations.network.meta">39.7 km · +1,740 m</span></li>
+                <li><span class="biz-net__swatch" style="background:#E8590C" aria-hidden="true"></span><span class="biz-net__name" data-i18n="businessDestinations.network.name2">Tržič – Jezersko</span><span class="biz-net__meta" data-i18n="businessDestinations.network.meta2">28.1 km · +1,299 m</span></li>
+                <li><span class="biz-net__swatch" style="background:#7C3AED" aria-hidden="true"></span><span class="biz-net__name" data-i18n="businessDestinations.network.name3">Dobrča</span><span class="biz-net__meta" data-i18n="businessDestinations.network.meta3">26.9 km · +1,070 m</span></li>
+                <li><span class="biz-net__swatch" style="background:#0F9D58" aria-hidden="true"></span><span class="biz-net__name" data-i18n="businessDestinations.network.name4">Prelaz Ljubelj</span><span class="biz-net__meta" data-i18n="businessDestinations.network.meta4">26 km · +900 m</span></li>
+                <li><span class="biz-net__swatch" style="background:#D6336C" aria-hidden="true"></span><span class="biz-net__name" data-i18n="businessDestinations.network.name5">Udin boršt</span><span class="biz-net__meta" data-i18n="businessDestinations.network.meta5">25.3 km · +286 m</span></li>
+                <li><span class="biz-net__swatch" style="background:#0891B2" aria-hidden="true"></span><span class="biz-net__name" data-i18n="businessDestinations.network.name6">Rožnovenska pot</span><span class="biz-net__meta" data-i18n="businessDestinations.network.meta6">20.1 km · +369 m</span></li>
+              </ul>
+            </div>
+            <div class="biz-ridemap">
+              <div class="biz-ridemap__map" data-business-network-map role="img" aria-label="Map of six cycling routes around Tržič, each in its own colour" data-i18n-attr="aria-label:businessDestinations.network.mapAria"></div>
+              <script type="application/json" data-business-network-json><!-- include:sections/business-scenes/network-data.json --></script>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHERE RIDERS OPEN IT: the product pulled apart over a live map. The map is the map kit drawing Rožnovenska pot
+           (the route's own GPX); on it, as separate layers, the web planner's route panel, its action pills and drawing
+           toolbar, its stats strip (rebuilt in HTML from planner origin/main: same labels, type, icons and colours) and the
+           app's Paths screen on a phone. One set of figures everywhere: 20.1 km, 369 m. -->
+      <section class="tour-more section bc-found bc-riders">
+        <div class="container">
+          <div class="bc-found__head">
+            <div>
+              <p class="bc-eyebrow" data-i18n="businessDestinations.riders.bcEyebrow">For riders</p>
+              <h2 class="tour-more__title" data-i18n-html="businessDestinations.riders.title">Planned on a laptop,<br />ridden with a phone</h2>
+            </div>
+            <p class="bc-found__lede" data-i18n="businessDestinations.riders.lede">Riders open any of your routes in the web planner and in the Zyflow app. They save it, change it or send it to their bike computer.</p>
+          </div>
+          <div class="bc-scene" data-scene>
+            <div class="bc-scene__map" data-scene-map role="img" aria-label="Map of the 20.1 km route Rožnovenska pot around Tržič" data-i18n-attr="aria-label:businessDestinations.riders.mapAria"></div>
+            <script type="application/json" data-scene-json><!-- include:sections/business-scenes/scene-route.json --></script>
+
+            <div class="bc-scene__layer bc-scene__panel bc-ui" data-depth="0.5" aria-label="The web planner’s route panel: Rožnovenska pot, 20.1 km, 1 h 20 min" data-i18n-attr="aria-label:businessDestinations.riders.layerAria">
+              <div class="bc-ui__card bc-ui__routepanel">
+                <p class="bc-ui__back"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessDestinations.riders.label">Featured routes</span></p>
+                <div class="bc-ui__head">
+                  <p class="bc-ui__title"><svg class="bc-ui__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.5 21a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM18.5 21a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM5.5 17.5 9 10h6l3.5 7.5M9 10 7 7h3M15 10l-1.5-4h2.5M12 17.5 9 10M12 17.5l3-7.5M12 17.5H5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessDestinations.riders.label2">Planned route</span></p>
+                  <p class="bc-ui__meta"><span data-i18n="businessDestinations.riders.label3">20.1 km</span><span data-i18n="businessDestinations.riders.label4">1 h 20 min</span></p>
+                </div>
+                <p class="bc-ui__field"><span class="bc-ui__origin" aria-hidden="true"><i></i></span><span data-i18n="businessDestinations.riders.label5">Rožnovenska pot</span></p>
+                <p class="bc-ui__leg"><span class="bc-ui__chip"><svg class="bc-ui__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 6V12L16 14M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><b data-i18n="businessDestinations.riders.label6">Original route</b><span class="bc-ui__mono" data-i18n="businessDestinations.riders.mono">· 20 km</span><svg class="bc-ui__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></p>
+                <p class="bc-ui__field"><span class="bc-ui__end" aria-hidden="true"><svg class="bc-ui__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 15C4 15 5 14 8 14C11 14 13 16 16 16C19 16 20 15 20 15V3C20 3 19 4 16 4C13 4 11 2 8 2C5 2 4 3 4 3L4 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-i18n="businessDestinations.riders.label7">End</span></p>
+                <p class="bc-ui__row"><span class="bc-ui__btn"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessDestinations.riders.label8">Add waypoint</span></span><span class="bc-ui__ghost"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 17H4M4 17L8 13M4 17L8 21M4 7H20M20 7L16 3M20 7L16 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessDestinations.riders.label9">Swap</span></span></p>
+              </div>
+            </div>
+
+            <div class="bc-scene__layer bc-scene__tools bc-ui" data-depth="-0.6" aria-label="The planner’s buttons: Save, Send to device, Draw, Follow roads, Free" data-i18n-attr="aria-label:businessDestinations.riders.layerAria2">
+              <p class="bc-ui__actions"><span class="bc-ui__pill bc-ui__pill--primary"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 7.8C5 6.11984 5 5.27976 5.32698 4.63803C5.6146 4.07354 6.07354 3.6146 6.63803 3.32698C7.27976 3 8.11984 3 9.8 3H14.2C15.8802 3 16.7202 3 17.362 3.32698C17.9265 3.6146 18.3854 4.07354 18.673 4.63803C19 5.27976 19 6.11984 19 7.8V21L12 17L5 21V7.8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessDestinations.riders.label10">Save</span></span><span class="bc-ui__pill"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 15V16.2C21 17.8802 21 18.7202 20.673 19.362C20.3854 19.9265 19.9265 20.3854 19.362 20.673C18.7202 21 17.8802 21 16.2 21H7.8C6.11984 21 5.27976 21 4.63803 20.673C4.07354 20.3854 3.6146 19.9265 3.32698 19.362C3 18.7202 3 17.8802 3 16.2V15M7 10L12 15L17 10M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessDestinations.riders.label11">Send to device</span></span></p>
+              <p class="bc-ui__toolbar"><span class="bc-ui__tool"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 10L14 6M2.49997 21.5L5.88434 21.124C6.29783 21.078 6.50457 21.055 6.69782 20.9925C6.86926 20.937 7.03242 20.8586 7.18286 20.7594C7.35242 20.6475 7.49951 20.5005 7.7937 20.2063L21 7C22.1046 5.89543 22.1046 4.10457 21 3C19.8954 1.89543 18.1046 1.89543 17 3L3.7937 16.2063C3.49952 16.5005 3.35242 16.6475 3.24061 16.8171C3.1414 16.9676 3.06298 17.1307 3.00748 17.3022C2.94493 17.4954 2.92195 17.7021 2.87601 18.1156L2.49997 21.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessDestinations.riders.label12">Draw</span></span><i class="bc-ui__sep" aria-hidden="true"></i><span class="bc-ui__tool is-on"><svg class="bc-ui__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11.5 5H11.9344C14.9816 5 16.5053 5 17.0836 5.54729C17.5836 6.02037 17.8051 6.71728 17.6702 7.39221C17.514 8.17302 16.2701 9.05285 13.7823 10.8125L9.71772 13.6875C7.2299 15.4471 5.98599 16.327 5.82984 17.1078C5.69486 17.7827 5.91642 18.4796 6.41636 18.9527C6.99474 19.5 8.51836 19.5 11.5656 19.5H12.5M8 5C8 6.65685 6.65685 8 5 8C3.34315 8 2 6.65685 2 5C2 3.34315 3.34315 2 5 2C6.65685 2 8 3.34315 8 5ZM22 19C22 20.6569 20.6569 22 19 22C17.3431 22 16 20.6569 16 19C16 17.3431 17.3431 16 19 16C20.6569 16 22 17.3431 22 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessDestinations.riders.label13">Follow roads</span></span><span class="bc-ui__tool"><svg class="bc-ui__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 10L14 6M2.49997 21.5L5.88434 21.124C6.29783 21.078 6.50457 21.055 6.69782 20.9925C6.86926 20.937 7.03242 20.8586 7.18286 20.7594C7.35242 20.6475 7.49951 20.5005 7.7937 20.2063L21 7C22.1046 5.89543 22.1046 4.10457 21 3C19.8954 1.89543 18.1046 1.89543 17 3L3.7937 16.2063C3.49952 16.5005 3.35242 16.6475 3.24061 16.8171C3.1414 16.9676 3.06298 17.1307 3.00748 17.3022C2.94493 17.4954 2.92195 17.7021 2.87601 18.1156L2.49997 21.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessDestinations.riders.label14">Free</span></span></p>
+            </div>
+
+            <dl class="bc-scene__layer bc-scene__stats bc-ui bc-ui__card" data-depth="0.9" aria-label="Route summary" data-i18n-attr="aria-label:businessDestinations.riders.layerAria3">
+              <div><dt data-i18n="businessDestinations.riders.term">Distance</dt><dd><b data-i18n="businessDestinations.riders.label15">20.1</b><span data-i18n="businessDestinations.riders.label16">km</span></dd></div>
+              <div><dt data-i18n="businessDestinations.riders.term2">Time</dt><dd><b>1</b><span data-i18n="businessDestinations.riders.label17">h</span><b class="bc-ui__gap">20</b><span data-i18n="businessDestinations.riders.label18">min</span></dd></div>
+              <div><dt data-i18n="businessDestinations.riders.term3">Ascent</dt><dd><b>369</b><span data-i18n="businessDestinations.riders.label19">m</span></dd></div>
+              <div><dt data-i18n="businessDestinations.riders.term4">Descent</dt><dd><b>369</b><span data-i18n="businessDestinations.riders.label19">m</span></dd></div>
+              <div><dt data-i18n="businessDestinations.riders.term5">Difficulty</dt><dd><b data-i18n="businessDestinations.riders.label20">Moderate</b><span class="bc-ui__meter" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i></i></span></dd></div>
+            </dl>
+
+            <div class="bc-scene__layer bc-scene__phone" data-depth="-1">
+              <div class="phone phone--banner phone--shot bc-phone"><div class="phone__bezel"><div class="phone__screen phone-ui phone-ui--shot"><img class="phone-ui__shot" src="./assets/images/business/dest-app-paths.jpg" alt="The list of routes in the Zyflow app" width="780" height="1695" loading="lazy" data-i18n-attr="alt:businessDestinations.riders.shotAlt" /></div></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ON ANY WEBSITE: two browser windows of the same height. Left, the network's own website with the whole-network
+           widget (Map + list: header, one map with the six routes in their own colours, the list of routes). Right, a
+           partner's website with the one-route widget (Route card: name, numbers, map, elevation profile, Open in Zyflow,
+           Download GPX, credit). Both widgets are HTML rebuilds of the embed's network widgets (embed origin/main,
+           NetworkWidgets.tsx and the .zn-* styles: same labels, type and colours), drawn a little smaller than life, with
+           live maps from the map kit and the network data already on this page. The host sites are plain demo pages. -->
+      <section class="tour-more section bc-sites">
+        <div class="container">
+          <div class="bc-found__head">
+            <h2 class="tour-more__title" data-i18n-html="businessDestinations.sites.title">On your site and<br />your partners’</h2>
+            <p class="bc-found__lede" data-i18n="businessDestinations.sites.lede">Your own website shows the whole network. A partner’s shows the route that starts at its door, with a GPX download and one tap into Zyflow.</p>
+          </div>
+          <div class="bc-sites__grid" data-sites>
+            <figure class="bc-sites__site bc-sites__site--own">
+              <div class="biz-browser bc-sites__win" role="img" aria-label="A tourism board’s website with the Zyflow network widget: six cycling routes on one map, each in its own colour, and the list of routes with their length and climb under it" data-i18n-attr="aria-label:businessDestinations.sites.winAria">
+                <div class="biz-browser__bar" aria-hidden="true"><span class="biz-browser__dots"><i></i><i></i><i></i></span><span class="biz-browser__url" data-i18n="businessDestinations.sites.url">yourregion.example/cycling</span></div>
+                <div class="bc-sites__page" aria-hidden="true">
+                  <p class="bc-sites__nav"><b><i class="bc-sites__mark"></i><span data-i18n="businessDestinations.sites.label">your region</span></b><span data-i18n="businessDestinations.sites.label2">See &amp; do</span><span data-i18n="businessDestinations.sites.label3">Stay</span><span class="is-on" data-i18n="businessDestinations.sites.isOn">Cycling</span><span data-i18n="businessDestinations.sites.label4">Events</span></p>
+                  <div class="bc-sites__embed">
+                    <div class="bc-zn bc-zn--net">
+                      <div class="zn-nh">
+                        <p class="zn-h2" data-i18n="businessDestinations.sites.znH2">Cycling in your region</p>
+                        <p class="zn-by" data-i18n-html="businessDestinations.sites.znBy">By <b>your region</b></p>
+                      </div>
+                      <div class="zn-map zn-map--net">
+                        <div class="zn-map__canvas" data-sites-map="network"></div>
+                        <span class="zn-ctl"><i></i><i></i></span>
+                      </div>
+                      <ul class="zn-list">
+                        <li><span class="zn-dot" style="background:#2563EB"></span><span class="zn-nm" data-i18n="businessDestinations.sites.znNm">Planine pod Košuto</span><span class="zn-nums"><span data-i18n="businessDestinations.sites.label5">39.7 km</span><span><i>↑</i><span data-i18n="businessDestinations.sites.label6">1,740 m</span></span></span></li>
+                        <li><span class="zn-dot" style="background:#E8590C"></span><span class="zn-nm" data-i18n="businessDestinations.sites.znNm2">Tržič – Jezersko</span><span class="zn-nums"><span data-i18n="businessDestinations.sites.label7">28.1 km</span><span><i>↑</i><span data-i18n="businessDestinations.sites.label8">1,299 m</span></span></span></li>
+                        <li><span class="zn-dot" style="background:#7C3AED"></span><span class="zn-nm" data-i18n="businessDestinations.sites.znNm3">Dobrča</span><span class="zn-nums"><span data-i18n="businessDestinations.sites.label9">26.9 km</span><span><i>↑</i><span data-i18n="businessDestinations.sites.label10">1,070 m</span></span></span></li>
+                        <li><span class="zn-dot" style="background:#0F9D58"></span><span class="zn-nm" data-i18n="businessDestinations.sites.znNm4">Prelaz Ljubelj</span><span class="zn-nums"><span data-i18n="businessDestinations.sites.label11">26 km</span><span><i>↑</i><span data-i18n="businessDestinations.sites.label12">900 m</span></span></span></li>
+                        <li><span class="zn-dot" style="background:#D6336C"></span><span class="zn-nm" data-i18n="businessDestinations.sites.znNm5">Udin boršt</span><span class="zn-nums"><span data-i18n="businessDestinations.sites.label13">25.3 km</span><span><i>↑</i><span data-i18n="businessDestinations.sites.label14">286 m</span></span></span></li>
+                        <li><span class="zn-dot" style="background:#0891B2"></span><span class="zn-nm" data-i18n="businessDestinations.sites.znNm6">Rožnovenska pot</span><span class="zn-nums"><span data-i18n="businessDestinations.sites.label15">20.1 km</span><span><i>↑</i><span data-i18n="businessDestinations.sites.label16">369 m</span></span></span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <figcaption class="bc-sites__cap"><b data-i18n="businessDestinations.sites.label17">Your website</b><span data-i18n="businessDestinations.sites.label18">The whole network on one map</span></figcaption>
+            </figure>
+
+            <figure class="bc-sites__site bc-sites__site--partner">
+              <div class="biz-browser bc-sites__win" role="img" aria-label="A guesthouse’s website with the Zyflow route widget: the route Udin boršt, 25.3 km, 286 m of climbing, 2 h 03 min, on a map with its elevation profile, an Open in Zyflow button and a Download GPX link" data-i18n-attr="aria-label:businessDestinations.sites.winAria2">
+                <div class="biz-browser__bar" aria-hidden="true"><span class="biz-browser__dots"><i></i><i></i><i></i></span><span class="biz-browser__url" data-i18n="businessDestinations.sites.url2">yourguesthouse.example/rides</span></div>
+                <div class="bc-sites__page" aria-hidden="true">
+                  <p class="bc-sites__nav"><b><i class="bc-sites__mark bc-sites__mark--sq"></i><span data-i18n="businessDestinations.sites.label19">your guesthouse</span></b><span data-i18n="businessDestinations.sites.label20">Rooms</span><span class="is-on" data-i18n="businessDestinations.sites.isOn2">Rides</span><span data-i18n="businessDestinations.sites.label21">Contact</span></p>
+                  <div class="bc-sites__embed">
+                    <div class="bc-zn bc-zn--one">
+                      <div class="zn-head">
+                        <p class="zn-h2" data-i18n="businessDestinations.sites.znH22">Udin boršt</p>
+                        <ul class="zn-stats"><li data-i18n="businessDestinations.sites.item">25.3 km</li><li><i>↑</i><span data-i18n="businessDestinations.sites.item2">286 m</span></li><li><i>↓</i><span data-i18n="businessDestinations.sites.item2">286 m</span></li><li data-i18n="businessDestinations.sites.item3">2 h 03 min</li></ul>
+                      </div>
+                      <div class="zn-map zn-map--one">
+                        <div class="zn-map__canvas" data-sites-map="route" data-sites-route="k51-udin-borst"></div>
+                        <span class="zn-ctl"><i></i><i></i></span>
+                      </div>
+                      <div class="zn-prof">
+                        <div class="zn-py"><span data-i18n="businessDestinations.sites.label22">550 m</span><span data-i18n="businessDestinations.sites.label23">400 m</span></div>
+                        <div class="zn-pc"><svg viewBox="0 0 1000 100" preserveAspectRatio="none"><path d="M0.0 25.1L4.2 25.1L12.5 20.7L20.8 17.4L29.2 13.1L37.5 12.7L45.8 8.1L54.2 2.8L62.5 3.7L70.8 5.9L79.2 11.8L87.5 18.2L95.8 20.4L104.2 22.1L112.5 29.8L120.8 30.3L129.2 30.8L137.5 31.0L145.8 31.6L154.2 31.9L162.5 32.1L170.8 32.5L179.2 32.7L187.5 32.8L195.8 33.0L204.2 33.2L212.5 33.5L220.8 33.7L229.2 37.6L237.5 46.9L245.8 50.6L254.2 53.5L262.5 52.2L270.8 55.9L279.2 60.1L287.5 57.8L295.8 57.1L304.2 61.3L312.5 64.6L320.8 65.4L329.2 67.3L337.5 68.7L345.8 70.5L354.2 72.5L362.5 74.3L370.8 77.2L379.2 78.7L387.5 80.2L395.8 78.5L404.2 79.1L412.5 81.6L420.8 84.0L429.2 77.9L437.5 42.4L445.8 43.2L454.2 43.7L462.5 44.1L470.8 44.5L479.2 44.9L487.5 45.2L495.8 45.4L504.2 45.6L512.5 46.0L520.8 46.4L529.2 46.9L537.5 47.3L545.8 47.6L554.2 48.0L570.8 48.2L587.5 48.4L595.8 48.7L604.2 48.8L612.5 49.0L620.8 49.1L629.2 49.4L637.5 77.3L645.8 79.9L654.2 80.2L662.5 80.3L670.8 80.2L679.2 78.4L687.5 74.9L695.8 73.6L704.2 70.7L712.5 68.1L720.8 64.4L729.2 61.4L737.5 58.1L745.8 55.1L754.2 56.3L762.5 61.6L770.8 55.2L779.2 45.5L787.5 38.8L795.8 34.4L804.2 29.1L812.5 20.9L820.8 21.8L829.2 30.2L837.5 38.2L845.8 40.4L854.2 39.6L862.5 37.0L870.8 34.4L879.2 32.2L887.5 28.0L895.8 21.9L904.2 19.7L912.5 17.9L920.8 12.0L929.2 6.4L937.5 3.5L945.8 2.8L954.2 8.0L962.5 12.8L970.8 12.7L979.2 17.1L987.5 20.8L995.8 24.4L1000.0 25.1L1000 100L0 100Z" fill="#D6336C" fill-opacity="0.14" /><path d="M0.0 25.1L4.2 25.1L12.5 20.7L20.8 17.4L29.2 13.1L37.5 12.7L45.8 8.1L54.2 2.8L62.5 3.7L70.8 5.9L79.2 11.8L87.5 18.2L95.8 20.4L104.2 22.1L112.5 29.8L120.8 30.3L129.2 30.8L137.5 31.0L145.8 31.6L154.2 31.9L162.5 32.1L170.8 32.5L179.2 32.7L187.5 32.8L195.8 33.0L204.2 33.2L212.5 33.5L220.8 33.7L229.2 37.6L237.5 46.9L245.8 50.6L254.2 53.5L262.5 52.2L270.8 55.9L279.2 60.1L287.5 57.8L295.8 57.1L304.2 61.3L312.5 64.6L320.8 65.4L329.2 67.3L337.5 68.7L345.8 70.5L354.2 72.5L362.5 74.3L370.8 77.2L379.2 78.7L387.5 80.2L395.8 78.5L404.2 79.1L412.5 81.6L420.8 84.0L429.2 77.9L437.5 42.4L445.8 43.2L454.2 43.7L462.5 44.1L470.8 44.5L479.2 44.9L487.5 45.2L495.8 45.4L504.2 45.6L512.5 46.0L520.8 46.4L529.2 46.9L537.5 47.3L545.8 47.6L554.2 48.0L570.8 48.2L587.5 48.4L595.8 48.7L604.2 48.8L612.5 49.0L620.8 49.1L629.2 49.4L637.5 77.3L645.8 79.9L654.2 80.2L662.5 80.3L670.8 80.2L679.2 78.4L687.5 74.9L695.8 73.6L704.2 70.7L712.5 68.1L720.8 64.4L729.2 61.4L737.5 58.1L745.8 55.1L754.2 56.3L762.5 61.6L770.8 55.2L779.2 45.5L787.5 38.8L795.8 34.4L804.2 29.1L812.5 20.9L820.8 21.8L829.2 30.2L837.5 38.2L845.8 40.4L854.2 39.6L862.5 37.0L870.8 34.4L879.2 32.2L887.5 28.0L895.8 21.9L904.2 19.7L912.5 17.9L920.8 12.0L929.2 6.4L937.5 3.5L945.8 2.8L954.2 8.0L962.5 12.8L970.8 12.7L979.2 17.1L987.5 20.8L995.8 24.4L1000.0 25.1" fill="none" stroke="#D6336C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" /></svg></div>
+                        <div class="zn-px"><span style="left:0" data-i18n="businessDestinations.sites.label24">0 km</span><span class="zn-px__mid" style="left:39.53%">10</span><span class="zn-px__mid" style="left:79.05%">20</span><span class="zn-px__end" data-i18n="businessDestinations.sites.end">25.3 km</span></div>
+                      </div>
+                      <p class="zn-foot"><span class="zn-btn" data-i18n="businessDestinations.sites.znBtn">Open in Zyflow</span><span class="zn-gpx" data-i18n="businessDestinations.sites.znGpx">Download GPX</span><span class="zn-credit"><span data-i18n="businessDestinations.sites.znCredit">Powered by</span><img src="/assets/design-system/logos/zyflow-wordmark.svg" alt="" width="54" height="17" loading="lazy" /></span></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <figcaption class="bc-sites__cap"><b data-i18n="businessDestinations.sites.label25">A partner’s website</b><span data-i18n="businessDestinations.sites.label26">One route, from their door</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHAT YOU GET: the partner portal (app.zyflow.eu) pulled apart over a live map, a sibling of the planner scene above.
+           The map is the map kit drawing the demo network's six routes in their own colours (the data already on this page);
+           on it, as separate layers, the portal's top bar, the network card and the "Your routes" list, rebuilt in HTML from
+           admin origin/main (PublisherHome, PortalHeader: same labels, type, icons and colours). No account name or email.
+           Beside it four short points with icons from the design-system sprite. -->
+      <section class="tour-more section bc-get">
+        <div class="container">
+          <div class="bc-get__grid">
+            <div class="bc-get__scene">
+              <div class="bc-portal" data-portal role="img" aria-label="The Zyflow partner portal for a network: six routes on one map, 166 km and 5,664 m of climbing in total, and the list of routes with their length, climb, riding time and elevation profile" data-i18n-attr="aria-label:businessDestinations.get.bcPortalAria">
+                <div class="bc-portal__map" data-portal-map></div>
+
+                <div class="bc-portal__layer bc-portal__bar bc-ui" data-depth="0.4">
+                  <img class="bc-portal__logo" src="/assets/design-system/logos/zyflow-wordmark.svg" alt="" width="77" height="24" loading="lazy" />
+                  <i class="bc-portal__rule"></i>
+                  <span class="bc-portal__switch"><span data-i18n="businessDestinations.get.label">Cycling in your region</span><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                  <span class="bc-portal__nav is-on" data-i18n="businessDestinations.get.nav">Home</span>
+                  <span class="bc-portal__nav" data-i18n="businessDestinations.get.nav2">Team</span>
+                </div>
+
+                <div class="bc-portal__layer bc-portal__net bc-ui" data-depth="-0.6">
+                  <p class="bc-portal__name"><b data-i18n="businessDestinations.get.label">Cycling in your region</b><span class="bc-portal__state"><i></i><span data-i18n="businessDestinations.get.state">Live</span></span></p>
+                  <p><span class="bc-portal__btn"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.7273 14.7273C18.6063 15.0015 18.5702 15.3056 18.6236 15.6005C18.6771 15.8954 18.8177 16.1676 19.0273 16.3818L19.0818 16.4364C19.2509 16.6052 19.385 16.8057 19.4765 17.0265C19.568 17.2472 19.6151 17.4838 19.6151 17.7227C19.6151 17.9617 19.568 18.1983 19.4765 18.419C19.385 18.6397 19.2509 18.8402 19.0818 19.0091C18.913 19.1781 18.7124 19.3122 18.4917 19.4037C18.271 19.4952 18.0344 19.5423 17.7955 19.5423C17.5565 19.5423 17.3199 19.4952 17.0992 19.4037C16.8785 19.3122 16.678 19.1781 16.5091 19.0091L16.4545 18.9545C16.2403 18.745 15.9682 18.6044 15.6733 18.5509C15.3784 18.4974 15.0742 18.5335 14.8 18.6545C14.5311 18.7698 14.3018 18.9611 14.1403 19.205C13.9788 19.4489 13.8921 19.7347 13.8909 20.0273V20.1818C13.8909 20.664 13.6994 21.1265 13.3584 21.4675C13.0174 21.8084 12.5549 22 12.0727 22C11.5905 22 11.1281 21.8084 10.7871 21.4675C10.4461 21.1265 10.2545 20.664 10.2545 20.1818V20.1C10.2475 19.7991 10.1501 19.5073 9.97501 19.2625C9.79991 19.0176 9.55521 18.8312 9.27273 18.7273C8.99853 18.6063 8.69437 18.5702 8.39947 18.6236C8.10456 18.6771 7.83244 18.8177 7.61818 19.0273L7.56364 19.0818C7.39478 19.2509 7.19425 19.385 6.97353 19.4765C6.7528 19.568 6.51621 19.6151 6.27727 19.6151C6.03834 19.6151 5.80174 19.568 5.58102 19.4765C5.36029 19.385 5.15977 19.2509 4.99091 19.0818C4.82186 18.913 4.68775 18.7124 4.59626 18.4917C4.50476 18.271 4.45766 18.0344 4.45766 17.7955C4.45766 17.5565 4.50476 17.3199 4.59626 17.0992C4.68775 16.8785 4.82186 16.678 4.99091 16.5091L5.04545 16.4545C5.25503 16.2403 5.39562 15.9682 5.4491 15.6733C5.50257 15.3784 5.46647 15.0742 5.34545 14.8C5.23022 14.5311 5.03887 14.3018 4.79497 14.1403C4.55107 13.9788 4.26526 13.8921 3.97273 13.8909H3.81818C3.33597 13.8909 2.87351 13.6994 2.53253 13.3584C2.19156 13.0174 2 12.5549 2 12.0727C2 11.5905 2.19156 11.1281 2.53253 10.7871C2.87351 10.4461 3.33597 10.2545 3.81818 10.2545H3.9C4.2009 10.2475 4.49273 10.1501 4.73754 9.97501C4.98236 9.79991 5.16883 9.55521 5.27273 9.27273C5.39374 8.99853 5.42984 8.69437 5.37637 8.39947C5.3229 8.10456 5.18231 7.83244 4.97273 7.61818L4.91818 7.56364C4.74913 7.39478 4.61503 7.19425 4.52353 6.97353C4.43203 6.7528 4.38493 6.51621 4.38493 6.27727C4.38493 6.03834 4.43203 5.80174 4.52353 5.58102C4.61503 5.36029 4.74913 5.15977 4.91818 4.99091C5.08704 4.82186 5.28757 4.68775 5.50829 4.59626C5.72901 4.50476 5.96561 4.45766 6.20455 4.45766C6.44348 4.45766 6.68008 4.50476 6.9008 4.59626C7.12152 4.68775 7.32205 4.82186 7.49091 4.99091L7.54545 5.04545C7.75971 5.25503 8.03183 5.39562 8.32674 5.4491C8.62164 5.50257 8.9258 5.46647 9.2 5.34545H9.27273C9.54161 5.23022 9.77093 5.03887 9.93245 4.79497C10.094 4.55107 10.1807 4.26526 10.1818 3.97273V3.81818C10.1818 3.33597 10.3734 2.87351 10.7144 2.53253C11.0553 2.19156 11.5178 2 12 2C12.4822 2 12.9447 2.19156 13.2856 2.53253C13.6266 2.87351 13.8182 3.33597 13.8182 3.81818V3.9C13.8193 4.19253 13.906 4.47834 14.0676 4.72224C14.2291 4.96614 14.4584 5.15749 14.7273 5.27273C15.0015 5.39374 15.3056 5.42984 15.6005 5.37637C15.8954 5.3229 16.1676 5.18231 16.3818 4.97273L16.4364 4.91818C16.6052 4.74913 16.8057 4.61503 17.0265 4.52353C17.2472 4.43203 17.4838 4.38493 17.7227 4.38493C17.9617 4.38493 18.1983 4.43203 18.419 4.52353C18.6397 4.61503 18.8402 4.74913 19.0091 4.91818C19.1781 5.08704 19.3122 5.28757 19.4037 5.50829C19.4952 5.72901 19.5423 5.96561 19.5423 6.20455C19.5423 6.44348 19.4952 6.68008 19.4037 6.9008C19.3122 7.12152 19.1781 7.32205 19.0091 7.49091L18.9545 7.54545C18.745 7.75971 18.6044 8.03183 18.5509 8.32674C18.4974 8.62164 18.5335 8.9258 18.6545 9.2V9.27273C18.7698 9.54161 18.9611 9.77093 19.205 9.93245C19.4489 10.094 19.7347 10.1807 20.0273 10.1818H20.1818C20.664 10.1818 21.1265 10.3734 21.4675 10.7144C21.8084 11.0553 22 11.5178 22 12C22 12.4822 21.8084 12.9447 21.4675 13.2856C21.1265 13.6266 20.664 13.8182 20.1818 13.8182H20.1C19.8075 13.8193 19.5217 13.906 19.2778 14.0676C19.0339 14.2291 18.8425 14.4584 18.7273 14.7273Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessDestinations.get.label2">Network settings</span></span></p>
+                  <dl class="bc-portal__nums">
+                    <div><dd>6</dd><dt data-i18n="businessDestinations.get.term">Routes</dt></div>
+                    <div><dd data-i18n="businessDestinations.get.value">166 km</dd><dt data-i18n="businessDestinations.get.term2">Total length</dt></div>
+                    <div><dd data-i18n="businessDestinations.get.value2">5,664 m</dd><dt data-i18n="businessDestinations.get.term3">Total climb</dt></div>
+                  </dl>
+                </div>
+
+                <div class="bc-portal__layer bc-portal__routes bc-ui" data-depth="0.8">
+                  <p class="bc-portal__head"><span class="bc-portal__eyebrow" data-i18n-html="businessDestinations.get.eyebrow">Your routes <b>6</b></span><span class="bc-portal__new"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessDestinations.get.label3">New route</span></span></p>
+                  <ul class="bc-portal__list">
+                  <li><i class="bc-portal__mark" style="background:#2563EB"></i><span class="bc-portal__text"><b data-i18n="businessDestinations.get.label4">Planine pod Košuto</b><span class="bc-ui__mono"><span data-i18n="businessDestinations.get.mono">39.7 km · ↑ 1,740 m · 5 h 23 min</span><i> · </i><span data-i18n="businessDestinations.get.label5">Hard · 1 stop</span></span></span><svg class="bc-portal__spark" viewBox="0 0 120 32" preserveAspectRatio="none" width="120" height="32" aria-hidden="true"><path class="bc-portal__sparkArea" d="M0.0,29.0L2.0,28.0L4.1,27.3L6.1,25.6L8.1,24.5L10.2,23.7L12.2,22.9L14.2,23.2L16.3,22.8L18.3,22.3L20.3,21.5L22.4,20.9L24.4,20.5L26.4,19.6L28.5,18.7L30.5,17.0L32.5,16.5L34.6,16.2L36.6,15.9L38.6,15.2L40.7,12.7L42.7,12.0L44.7,12.5L46.8,12.3L48.8,11.1L50.8,10.1L52.9,9.0L54.9,7.3L56.9,5.1L59.0,5.0L61.0,5.3L63.1,6.9L65.1,7.0L67.1,6.6L69.2,7.2L71.2,8.4L73.2,10.1L75.3,10.5L77.3,10.5L79.3,10.8L81.4,11.2L83.4,11.5L85.4,11.7L87.5,12.2L89.5,13.1L91.5,14.9L93.6,16.0L95.6,16.6L97.6,18.0L99.7,18.6L101.7,19.7L103.7,22.3L105.8,23.1L107.8,23.8L109.8,24.4L111.9,25.6L113.9,27.3L115.9,28.1L118.0,28.9L120.0,29.0L120,32L0,32Z"/><path class="bc-portal__sparkLine" d="M0.0,29.0L2.0,28.0L4.1,27.3L6.1,25.6L8.1,24.5L10.2,23.7L12.2,22.9L14.2,23.2L16.3,22.8L18.3,22.3L20.3,21.5L22.4,20.9L24.4,20.5L26.4,19.6L28.5,18.7L30.5,17.0L32.5,16.5L34.6,16.2L36.6,15.9L38.6,15.2L40.7,12.7L42.7,12.0L44.7,12.5L46.8,12.3L48.8,11.1L50.8,10.1L52.9,9.0L54.9,7.3L56.9,5.1L59.0,5.0L61.0,5.3L63.1,6.9L65.1,7.0L67.1,6.6L69.2,7.2L71.2,8.4L73.2,10.1L75.3,10.5L77.3,10.5L79.3,10.8L81.4,11.2L83.4,11.5L85.4,11.7L87.5,12.2L89.5,13.1L91.5,14.9L93.6,16.0L95.6,16.6L97.6,18.0L99.7,18.6L101.7,19.7L103.7,22.3L105.8,23.1L107.8,23.8L109.8,24.4L111.9,25.6L113.9,27.3L115.9,28.1L118.0,28.9L120.0,29.0" fill="none" vector-effect="non-scaling-stroke"/></svg><span class="bc-portal__go"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M12 19L19 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
+                  <li><i class="bc-portal__mark" style="background:#E8590C"></i><span class="bc-portal__text"><b data-i18n="businessDestinations.get.label6">Tržič – Jezersko</b><span class="bc-ui__mono"><span data-i18n="businessDestinations.get.mono2">28.1 km · ↑ 1,299 m · 3 h 55 min</span><i> · </i><span data-i18n="businessDestinations.get.label7">Hard · no stops</span></span></span><svg class="bc-portal__spark" viewBox="0 0 120 32" preserveAspectRatio="none" width="120" height="32" aria-hidden="true"><path class="bc-portal__sparkArea" d="M0.0,29.0L2.1,28.1L4.1,27.7L6.2,27.0L8.3,25.7L10.3,24.6L12.4,24.0L14.5,23.7L16.6,23.4L18.6,23.1L20.7,22.8L22.8,22.6L24.8,21.7L26.9,20.1L29.0,19.4L31.0,17.6L33.1,16.3L35.2,15.6L37.2,15.1L39.3,15.0L41.4,14.4L43.4,13.5L45.5,12.7L47.6,12.0L49.7,11.2L51.7,10.5L53.8,9.4L55.9,8.7L57.9,7.6L60.0,6.9L62.1,6.7L64.1,6.6L66.2,6.3L68.3,5.4L70.3,5.6L72.4,5.2L74.5,5.0L76.6,5.5L78.6,7.1L80.7,7.6L82.8,8.2L84.8,8.8L86.9,9.4L89.0,10.0L91.0,10.5L93.1,11.1L95.2,11.7L97.2,12.3L99.3,12.9L101.4,13.4L103.4,14.0L105.5,14.6L107.6,15.2L109.7,15.8L111.7,16.3L113.8,16.9L115.9,17.5L117.9,18.1L120.0,18.3L120,32L0,32Z"/><path class="bc-portal__sparkLine" d="M0.0,29.0L2.1,28.1L4.1,27.7L6.2,27.0L8.3,25.7L10.3,24.6L12.4,24.0L14.5,23.7L16.6,23.4L18.6,23.1L20.7,22.8L22.8,22.6L24.8,21.7L26.9,20.1L29.0,19.4L31.0,17.6L33.1,16.3L35.2,15.6L37.2,15.1L39.3,15.0L41.4,14.4L43.4,13.5L45.5,12.7L47.6,12.0L49.7,11.2L51.7,10.5L53.8,9.4L55.9,8.7L57.9,7.6L60.0,6.9L62.1,6.7L64.1,6.6L66.2,6.3L68.3,5.4L70.3,5.6L72.4,5.2L74.5,5.0L76.6,5.5L78.6,7.1L80.7,7.6L82.8,8.2L84.8,8.8L86.9,9.4L89.0,10.0L91.0,10.5L93.1,11.1L95.2,11.7L97.2,12.3L99.3,12.9L101.4,13.4L103.4,14.0L105.5,14.6L107.6,15.2L109.7,15.8L111.7,16.3L113.8,16.9L115.9,17.5L117.9,18.1L120.0,18.3" fill="none" vector-effect="non-scaling-stroke"/></svg><span class="bc-portal__go"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M12 19L19 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
+                  <li><i class="bc-portal__mark" style="background:#7C3AED"></i><span class="bc-portal__text"><b data-i18n="businessDestinations.get.label8">Dobrča</b><span class="bc-ui__mono"><span data-i18n="businessDestinations.get.mono3">26.9 km · ↑ 1,070 m · 3 h 28 min</span><i> · </i><span data-i18n="businessDestinations.get.label5">Hard · 1 stop</span></span></span><svg class="bc-portal__spark" viewBox="0 0 120 32" preserveAspectRatio="none" width="120" height="32" aria-hidden="true"><path class="bc-portal__sparkArea" d="M0.0,28.0L2.0,27.8L4.0,27.6L6.0,26.3L8.0,24.5L10.0,24.8L12.0,24.8L14.0,25.6L16.0,25.0L18.0,23.3L20.0,22.1L22.0,21.4L24.0,20.1L26.0,17.7L28.0,17.0L30.0,15.2L32.0,13.7L34.0,12.1L36.0,10.8L38.0,9.5L40.0,7.1L42.0,5.4L44.0,5.0L46.0,5.7L48.0,6.8L50.0,7.9L52.0,9.1L54.0,10.4L56.0,11.7L58.0,14.2L60.0,15.4L62.0,17.5L64.0,18.8L66.0,20.4L68.0,21.8L70.0,23.4L72.0,24.4L74.0,25.6L76.0,26.8L78.0,27.7L80.0,28.3L82.0,28.7L84.0,29.0L86.0,28.7L88.0,28.6L90.0,15.5L92.0,15.4L94.0,15.0L96.0,15.5L98.0,17.2L100.0,18.3L102.0,19.9L104.0,22.1L106.0,23.7L108.0,25.0L110.0,26.3L112.0,27.7L114.0,28.5L116.0,28.7L118.0,28.7L120.0,28.6L120,32L0,32Z"/><path class="bc-portal__sparkLine" d="M0.0,28.0L2.0,27.8L4.0,27.6L6.0,26.3L8.0,24.5L10.0,24.8L12.0,24.8L14.0,25.6L16.0,25.0L18.0,23.3L20.0,22.1L22.0,21.4L24.0,20.1L26.0,17.7L28.0,17.0L30.0,15.2L32.0,13.7L34.0,12.1L36.0,10.8L38.0,9.5L40.0,7.1L42.0,5.4L44.0,5.0L46.0,5.7L48.0,6.8L50.0,7.9L52.0,9.1L54.0,10.4L56.0,11.7L58.0,14.2L60.0,15.4L62.0,17.5L64.0,18.8L66.0,20.4L68.0,21.8L70.0,23.4L72.0,24.4L74.0,25.6L76.0,26.8L78.0,27.7L80.0,28.3L82.0,28.7L84.0,29.0L86.0,28.7L88.0,28.6L90.0,15.5L92.0,15.4L94.0,15.0L96.0,15.5L98.0,17.2L100.0,18.3L102.0,19.9L104.0,22.1L106.0,23.7L108.0,25.0L110.0,26.3L112.0,27.7L114.0,28.5L116.0,28.7L118.0,28.7L120.0,28.6" fill="none" vector-effect="non-scaling-stroke"/></svg><span class="bc-portal__go"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19M12 19L19 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="bc-get__copy">
+              <p class="bc-eyebrow" data-i18n="businessDestinations.get.bcEyebrow">The partner portal</p>
+              <h2 class="tour-more__title" data-i18n="businessDestinations.get.title">What you get</h2>
+              <ul class="bc-get__points">
+                <li><svg class="bc-get__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11.5 5H11.9344C14.9816 5 16.5053 5 17.0836 5.54729C17.5836 6.02037 17.8051 6.71728 17.6702 7.39221C17.514 8.17302 16.2701 9.05285 13.7823 10.8125L9.71772 13.6875C7.2299 15.4471 5.98599 16.327 5.82984 17.1078C5.69486 17.7827 5.91642 18.4796 6.41636 18.9527C6.99474 19.5 8.51836 19.5 11.5656 19.5H12.5M8 5C8 6.65685 6.65685 8 5 8C3.34315 8 2 6.65685 2 5C2 3.34315 3.34315 2 5 2C6.65685 2 8 3.34315 8 5ZM22 19C22 20.6569 20.6569 22 19 22C17.3431 22 16 20.6569 16 19C16 17.3431 17.3431 16 19 16C20.6569 16 22 17.3431 22 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3 data-i18n="businessDestinations.get.heading">Routes</h3><p data-i18n="businessDestinations.get.text">Draw them or import GPX and KML.</p></div></li>
+                <li><svg class="bc-get__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 21V14M5 10V3M12 21V12M12 8V3M19 21V16M19 12V3M2 14H8M9 8H15M16 16H22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3 data-i18n="businessDestinations.get.heading2">Your look</h3><p data-i18n="businessDestinations.get.text2">Name, logo and colour.</p></div></li>
+                <li><svg class="bc-get__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 15V16.2C21 17.8802 21 18.7202 20.673 19.362C20.3854 19.9265 19.9265 20.3854 19.362 20.673C18.7202 21 17.8802 21 16.2 21H7.8C6.11984 21 5.27976 21 4.63803 20.673C4.07354 20.3854 3.6146 19.9265 3.32698 19.362C3 18.7202 3 17.8802 3 16.2V15M7 10L12 15L17 10M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3 data-i18n="businessDestinations.get.heading3">GPX download</h3><p data-i18n="businessDestinations.get.text3">For riders, in every widget.</p></div></li>
+                <li><svg class="bc-get__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.03685 21.3253C4.45216 21.5826 4.15982 21.7112 3.98042 21.6547C3.8249 21.6057 3.70303 21.484 3.65387 21.3285C3.59717 21.1492 3.72545 20.8567 3.98203 20.2717L11.2634 3.6702C11.495 3.14212 11.6108 2.87808 11.7727 2.79727C11.9133 2.72708 12.0787 2.72708 12.2193 2.79727C12.3812 2.87808 12.497 3.14212 12.7287 3.6702L20.01 20.2717C20.2666 20.8567 20.3949 21.1492 20.3382 21.3285C20.289 21.484 20.1671 21.6057 20.0116 21.6547C19.8322 21.7112 19.5399 21.5826 18.9552 21.3253L12.3182 18.405C12.1995 18.3528 12.1402 18.3267 12.0785 18.3164C12.0239 18.3072 11.9681 18.3072 11.9135 18.3164C11.8519 18.3267 11.7925 18.3528 11.6738 18.405L5.03685 21.3253Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><h3 data-i18n="businessDestinations.get.heading4">In the app</h3><p data-i18n="businessDestinations.get.text4">Under your network’s name.</p></div></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FROM FIRST CALL TO LIVE: four stops on one line, on the torn sand band. One four-column grid:
+           the title on columns 1–2, who it is for as a small list on columns 3–4, a stop per column under them. -->
+      <section class="biz-band section bc-journey">
+        <div class="section-divider section-divider--into-offset" aria-hidden="true"><span class="section-divider__layer section-divider__layer--1"></span><span class="section-divider__layer section-divider__layer--2"></span><span class="section-divider__layer section-divider__layer--3"></span></div>
+        <div class="container">
+          <div class="bc-journey__inner">
+            <div class="bc-journey__head">
+              <h2 class="biz-band__title" data-i18n="businessDestinations.journey.title">From first call to live</h2>
+              <div class="bc-journey__who">
+                <p class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessDestinations.journey.bizEyebrow">Who it’s for</p>
+                <ul class="bc-journey__whoList">
+                  <li data-i18n="businessDestinations.journey.item">Tourism boards and information centres</li>
+                  <li data-i18n="businessDestinations.journey.item2">Cycling clubs</li>
+                  <li data-i18n="businessDestinations.journey.item3">Route authors</li>
+                  <li data-i18n="businessDestinations.journey.item4">Destinations with many properties</li>
+                </ul>
+              </div>
+            </div>
+            <ol class="bc-journey__line">
+              <li><span class="bc-journey__dot" aria-hidden="true"></span><p class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessDestinations.journey.bizEyebrow2">Stop 1</p><h3 data-i18n="businessDestinations.journey.heading">A short call</h3><p data-i18n="businessDestinations.journey.text">Your region, your routes, your partners.</p></li>
+              <li><span class="bc-journey__dot" aria-hidden="true"></span><p class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessDestinations.journey.bizEyebrow3">Stop 2</p><h3 data-i18n="businessDestinations.journey.heading2">Routes in</h3><p data-i18n="businessDestinations.journey.text2">We set up your network with you and add the routes and places you already have.</p></li>
+              <li><span class="bc-journey__dot" aria-hidden="true"></span><p class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessDestinations.journey.bizEyebrow4">Stop 3</p><h3 data-i18n="businessDestinations.journey.heading3">Your look</h3><p data-i18n="businessDestinations.journey.text3">Name, logo and colour, on every widget.</p></li>
+              <li><span class="bc-journey__dot bc-journey__dot--end" aria-hidden="true"></span><p class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessDestinations.journey.bizEyebrow5">Stop 4</p><h3 data-i18n="businessDestinations.journey.heading4">Live</h3><p data-i18n="businessDestinations.journey.text4">On your site, your partners’ sites and in the Zyflow app.</p></li>
+            </ol>
+          </div>
+        </div>
+        <div class="section-divider section-divider--into-base" aria-hidden="true"><span class="section-divider__layer section-divider__layer--1"></span><span class="section-divider__layer section-divider__layer--2"></span><span class="section-divider__layer section-divider__layer--3"></span></div>
+      </section>
+
+      <!-- WHAT THE PROPERTIES IN YOUR AREA GET: one photo of the properties, no inset (the widgets are shown once, above). -->
+      <section class="tour-more section bc-area">
+        <div class="container">
+          <div class="bc-area__grid">
+            <figure class="bc-area__pic">
+              <img class="bc-area__photo" src="./assets/images/business/dest-chalets.jpg" alt="Wooden chalets on a green mountain slope" loading="lazy" data-i18n-attr="alt:businessDestinations.area.photoAlt" />
+            </figure>
+            <div class="bc-area__copy">
+              <p class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessDestinations.area.bizEyebrow">For the properties in your area</p>
+              <h2 class="tour-more__title" data-i18n-html="businessDestinations.area.title">Your network,<br />on their maps</h2>
+              <p class="bc-area__body" data-i18n="businessDestinations.area.body">Hotels, guesthouses and campsites in your area can show your routes on their own bike maps, next to their own rides.</p>
+              <p class="bc-area__offer"><b data-i18n="businessDestinations.area.label">One offer</b><span data-i18n="businessDestinations.area.label2">for all properties, on request</span></p>
+              <a class="link link--arrow" href="./business/stays.html" data-i18n="businessDestinations.area.link">What stays get</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- QUESTIONS DESTINATIONS ASK. Unsettled points are left out and kept as [check] comments. -->
+      <section class="faq section" data-section="businessDestinations.faq">
+        <div class="faq__inner">
+          <h2 class="faq__title" data-i18n="businessDestinations.faq.title">questions destinations ask</h2>
+          <div class="faq__list">
+        <div class="faq__item is-open"><button class="faq__q" type="button" aria-expanded="true"><span data-i18n="businessDestinations.faq.items.0.q">What does it cost per property?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessDestinations.faq.items.0.a">There is no price per property. Destinations get one offer for all their properties, on request.</p></div></div>
+        <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessDestinations.faq.items.1.q">Who owns our routes?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessDestinations.faq.items.1.a">You do. You keep all rights to the routes, photos and texts you add, and you can remove them at any time.</p><!-- [check] "we don't sell your data" for route data: not stated here until settled --></div></div>
+        <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessDestinations.faq.items.2.q">Can we import GPX or KML?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessDestinations.faq.items.2.a">Yes. Import GPX or KML, or draw routes on the map. Length, climb, surface and riding time are worked out for you.</p></div></div>
+        <!-- [check] left out until settled (area exclusivity not decided): Is our area exclusive to us? [check] not decided Ask us on the call. -->
+        <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessDestinations.faq.items.3.q">Can we embed our routes on partner sites?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessDestinations.faq.items.3.a">Yes. Every widget can go on any website.</p></div></div>
+        <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessDestinations.faq.items.4.q">What about licences and attribution?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessDestinations.faq.items.4.a">Every map credits OpenStreetMap, where the base map data comes from. Tell us what your own data needs and we’ll set it up with you.</p></div></div>
+        <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessDestinations.faq.items.5.q">Which languages?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessDestinations.faq.items.5.a">Up to 11: English, Slovenian, German, Italian, Croatian, Hungarian, Czech, French, Dutch, Portuguese and Chinese.</p></div></div>
+          </div>
+          <p class="faq__foot"><span data-i18n="businessDestinations.faq.label">More?</span> <a class="link link--arrow" href="./business/faq.html" data-i18n="businessDestinations.faq.link">All questions</a></p>
+        </div>
+      </section>
+
+      <!-- OPEN DATA: a short paragraph and the partner strip the home page already shows. -->
+      <section class="tour-more section biz-open">
+        <div class="container">
+          <div class="biz-open__grid">
+            <h2 class="tour-more__title" data-i18n="businessDestinations.open.title">Open data</h2>
+            <p class="biz-open__body" data-i18n="businessDestinations.open.body">We work with open data and local partners to keep places and routes accurate. If you publish cycling data, we’d like to connect it.</p>
+          </div>
+        </div>
+      </section>
+      <!-- include:sections/home/trust.html -->
+
+      <!-- THE FORM AGAIN (Booking repeats its form at the end). -->
+      <section class="tour-quote section biz-again">
+        <div class="section-divider section-divider--into-offset section-divider--flip" aria-hidden="true"><span class="section-divider__layer section-divider__layer--1"></span><span class="section-divider__layer section-divider__layer--2"></span><span class="section-divider__layer section-divider__layer--3"></span></div>
+        <div class="container">
+          <div class="biz-again__grid">
+            <div>
+              <p class="tour-quote__quote" data-i18n="businessDestinations.again.quote">Let’s put your routes on the map</p>
+              <p class="tour-quote__body" data-i18n="businessDestinations.again.body">Tell us about your region and we’ll come back with a plan for your network.</p>
+            </div>
+            <form class="biz-form" action="#" method="post" data-talk-form>
+              <p class="biz-form__title" data-i18n="businessDestinations.form.title">Talk to us</p>
+              <label class="field"><span class="field__label" data-i18n="businessDestinations.form.label">Organisation</span><input class="input" type="text" name="organisation" autocomplete="organization" maxlength="120" required /></label>
+              <label class="field"><span class="field__label" data-i18n="businessDestinations.form.label2">Region</span><input class="input" type="text" name="region" maxlength="120" /></label>
+              <div class="biz-form__row">
+                <label class="field"><span class="field__label" data-i18n="businessDestinations.form.label3">Routes</span><input class="input" type="number" name="routes" min="0" inputmode="numeric" /></label>
+                <label class="field"><span class="field__label" data-i18n="businessDestinations.form.label4">Properties</span><input class="input" type="number" name="properties" min="0" inputmode="numeric" /></label>
+              </div>
+              <label class="field"><span class="field__label" data-i18n="businessDestinations.form.label5">Email</span><input class="input" type="email" name="email" autocomplete="email" required /></label>
+              <div class="visually-hidden" aria-hidden="true"><label><span data-i18n="contact.form.honeypot">Company website</span><input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+              <div class="js-turnstile" hidden></div>
+              <div class="form-copy" hidden>
+                <span data-form-msg="success" data-i18n="contact.form.success">Thanks — we got your message.</span>
+                <span data-form-msg="error" data-i18n="contact.form.error">Something went wrong. Please try again.</span>
+                <span data-form-msg="validation" data-i18n="contact.form.errorValidation">Please check your details and try again.</span>
+                <span data-form-msg="rateLimit" data-i18n="contact.form.errorRateLimit">Too many attempts. Please wait a few minutes.</span>
+                <span data-form-msg="verify" data-i18n="contact.form.errorVerify">Please complete the verification and try again.</span>
+              </div>
+              <button class="btn btn--primary btn--block" type="submit" data-i18n="businessDestinations.form.button">Talk to us</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- include:components/footer.html -->
+    <script src="./js/home.js" defer></script>
+    <script src="./js/business-scenes.js" defer></script>
+  </body>
+</html>

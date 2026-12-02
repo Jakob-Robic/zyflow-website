@@ -211,6 +211,10 @@
       "business-places": {
         "title": "Za kavarne, restavracije in kolesarske trgovine | Zyflow",
         "description": "Kolesarji postanke za kavo, kosilo in servis izberejo v Zyflowu, še preden se odpravijo na pot. Svoj lokal brezplačno vpiši na kolesarski zemljevid."
+      },
+      "business-destinations": {
+        "title": "Za turistične organizacije in mreže poti | Zyflow",
+        "description": "Kolesarske poti objavi enkrat. Pokaži jih na svoji strani, na straneh partnerjev in v aplikaciji Zyflow."
       }
     }
   },
@@ -2643,6 +2647,234 @@
       "label": "Imaš še vprašanja?",
       "link": "Vsa vprašanja",
       "link2": "Piši nam"
+    }
+  },
+  "businessDestinations": {
+    "hero": {
+      "crumbsAria": "Drobtinice",
+      "link": "Za podjetja",
+      "label": "Destinacije",
+      "bizEyebrow": "Zyflow za turistične organizacije in mreže poti",
+      "title": "Tvoja mreža poti na spletni strani vsakega partnerja",
+      "lede": "Kolesarske poti objavi enkrat. Pokaži jih na svoji strani, na straneh partnerjev in v aplikaciji Zyflow."
+    },
+    "form": {
+      "title": "Piši nam",
+      "label": "Organizacija",
+      "label2": "Regija",
+      "label3": "Število poti",
+      "label4": "Število nastanitev",
+      "label5": "E-pošta",
+      "button": "Piši nam"
+    },
+    "network": {
+      "title": "Ena mreža, en zemljevid",
+      "eyebrow": "Primer: mreža gorenjskih poti",
+      "title2": "6 poti",
+      "label": "166 km",
+      "label2": "Start: Tržič",
+      "name": "Planine pod Košuto",
+      "meta": "39,7 km · +1.740 m",
+      "name2": "Tržič – Jezersko",
+      "meta2": "28,1 km · +1.299 m",
+      "name3": "Dobrča",
+      "meta3": "26,9 km · +1.070 m",
+      "name4": "Prelaz Ljubelj",
+      "meta4": "26 km · +900 m",
+      "name5": "Udin boršt",
+      "meta5": "25,3 km · +286 m",
+      "name6": "Rožnovenska pot",
+      "meta6": "20,1 km · +369 m",
+      "mapAria": "Zemljevid šestih kolesarskih poti okoli Tržiča, vsaka v svoji barvi"
+    },
+    "riders": {
+      "bcEyebrow": "Za kolesarje",
+      "title": "Načrtovano na računalniku,<br />prevoženo s telefonom",
+      "lede": "Kolesarji vsako tvojo pot odprejo v spletnem načrtovalniku in v aplikaciji Zyflow. Shranijo jo, spremenijo ali pošljejo na kolesarski računalnik.",
+      "mapAria": "Zemljevid 20,1 km dolge poti Rožnovenska pot okoli Tržiča",
+      "layerAria": "Okno poti v spletnem načrtovalniku: Rožnovenska pot, 20,1 km, 1 h 20 min",
+      "label": "Izpostavljene poti",
+      "label2": "Načrtovana pot",
+      "label3": "20,1 km",
+      "label4": "1 h 20 min",
+      "label5": "Rožnovenska pot",
+      "label6": "Izvirna pot",
+      "mono": "· 20 km",
+      "label7": "Cilj",
+      "label8": "Dodaj postanek",
+      "label9": "Zamenjaj",
+      "layerAria2": "Gumbi načrtovalnika: Shrani, Pošlji na napravo, Riši, Po cestah, Prosto",
+      "label10": "Shrani",
+      "label11": "Pošlji na napravo",
+      "label12": "Riši",
+      "label13": "Po cestah",
+      "label14": "Prosto",
+      "layerAria3": "Povzetek poti",
+      "term": "Razdalja",
+      "label15": "20,1",
+      "label16": "km",
+      "term2": "Čas",
+      "label17": "h",
+      "label18": "min",
+      "term3": "Vzpon",
+      "label19": "m",
+      "term4": "Spust",
+      "term5": "Težavnost",
+      "label20": "Srednja",
+      "shotAlt": "Seznam poti v aplikaciji Zyflow"
+    },
+    "sites": {
+      "title": "Na tvoji strani<br />in pri partnerjih",
+      "lede": "Tvoja spletna stran pokaže celo mrežo. Partnerjeva pokaže pot, ki se začne pred njegovimi vrati, s prenosom GPX in enim dotikom do Zyflowa.",
+      "winAria": "Spletna stran turistične organizacije z gradnikom mreže Zyflow: šest kolesarskih poti na enem zemljevidu, vsaka v svoji barvi, pod njim seznam poti z dolžino in vzponom",
+      "url": "tvojaregija.example/kolesarjenje",
+      "label": "tvoja regija",
+      "label2": "Doživetja",
+      "label3": "Nastanitve",
+      "isOn": "Kolesarjenje",
+      "label4": "Dogodki",
+      "znH2": "Kolesarjenje v tvoji regiji",
+      "znBy": "Pripravlja <b>tvoja regija</b>",
+      "znNm": "Planine pod Košuto",
+      "label5": "39,7 km",
+      "label6": "1.740 m",
+      "znNm2": "Tržič – Jezersko",
+      "label7": "28,1 km",
+      "label8": "1.299 m",
+      "znNm3": "Dobrča",
+      "label9": "26,9 km",
+      "label10": "1.070 m",
+      "znNm4": "Prelaz Ljubelj",
+      "label11": "26 km",
+      "label12": "900 m",
+      "znNm5": "Udin boršt",
+      "label13": "25,3 km",
+      "label14": "286 m",
+      "znNm6": "Rožnovenska pot",
+      "label15": "20,1 km",
+      "label16": "369 m",
+      "label17": "Tvoja spletna stran",
+      "label18": "Cela mreža na enem zemljevidu",
+      "winAria2": "Spletna stran gostišča z gradnikom Kartica ture: pot Udin boršt, 25,3 km, 286 m vzpona, 2 h 03 min, na zemljevidu z višinskim profilom, gumbom Odpri v Zyflow in povezavo Prenesi GPX",
+      "url2": "tvojegostisce.example/ture",
+      "label19": "tvoje gostišče",
+      "label20": "Sobe",
+      "isOn2": "Ture",
+      "label21": "Kontakt",
+      "znH22": "Udin boršt",
+      "item": "25,3 km",
+      "item2": "286 m",
+      "item3": "2 h 03 min",
+      "label22": "550 m",
+      "label23": "400 m",
+      "label24": "0 km",
+      "end": "25,3 km",
+      "znBtn": "Odpri v Zyflow",
+      "znGpx": "Prenesi GPX",
+      "znCredit": "Omogoča",
+      "label25": "Partnerjeva spletna stran",
+      "label26": "Ena pot, od njihovih vrat"
+    },
+    "get": {
+      "bcPortalAria": "Partnerski portal Zyflow za mrežo: šest poti na enem zemljevidu, skupaj 166 km in 5.664 m vzpona, ter seznam poti z dolžino, vzponom, časom vožnje in višinskim profilom",
+      "label": "Kolesarjenje v tvoji regiji",
+      "nav": "Domov",
+      "nav2": "Ekipa",
+      "state": "Objavljeno",
+      "label2": "Nastavitve omrežja",
+      "term": "tur",
+      "value": "166 km",
+      "term2": "Skupna dolžina",
+      "value2": "5.664 m",
+      "term3": "Skupni vzpon",
+      "eyebrow": "Vaše ture <b>6</b>",
+      "label3": "Nova tura",
+      "label4": "Planine pod Košuto",
+      "mono": "39,7 km · ↑ 1.740 m · 5 h 23 min",
+      "label5": "Zahtevna · 1 postanek",
+      "label6": "Tržič – Jezersko",
+      "mono2": "28,1 km · ↑ 1.299 m · 3 h 55 min",
+      "label7": "Zahtevna · brez postankov",
+      "label8": "Dobrča",
+      "mono3": "26,9 km · ↑ 1.070 m · 3 h 28 min",
+      "bcEyebrow": "Partnerski portal",
+      "title": "Kaj dobiš",
+      "heading": "Poti",
+      "text": "Nariši jih ali uvozi GPX in KML.",
+      "heading2": "Tvoj videz",
+      "text2": "Ime, logotip in barva.",
+      "heading3": "Prenos GPX",
+      "text3": "Za kolesarje, v vsakem gradniku.",
+      "heading4": "V aplikaciji",
+      "text4": "Pod imenom tvoje mreže."
+    },
+    "journey": {
+      "title": "Od prvega klica do objave",
+      "bizEyebrow": "Za koga je",
+      "item": "Turistične organizacije in informacijski centri",
+      "item2": "Kolesarski klubi",
+      "item3": "Avtorji poti",
+      "item4": "Destinacije z veliko nastanitvami",
+      "bizEyebrow2": "Postanek 1",
+      "heading": "Kratek klic",
+      "text": "Tvoja regija, tvoje poti, tvoji partnerji.",
+      "bizEyebrow3": "Postanek 2",
+      "heading2": "Vnos poti",
+      "text2": "Skupaj s tabo postavimo mrežo ter dodamo poti in postanke, ki jih že imaš.",
+      "bizEyebrow4": "Postanek 3",
+      "heading3": "Tvoj videz",
+      "text3": "Ime, logotip in barva na vsakem gradniku.",
+      "bizEyebrow5": "Postanek 4",
+      "heading4": "Objavljeno",
+      "text4": "Na tvoji strani, na straneh partnerjev in v aplikaciji Zyflow."
+    },
+    "area": {
+      "photoAlt": "Lesene brunarice na zelenem gorskem pobočju",
+      "bizEyebrow": "Za nastanitve na tvojem območju",
+      "title": "Tvoja mreža<br />na njihovih zemljevidih",
+      "body": "Hoteli, gostišča in kampi na tvojem območju lahko tvoje poti pokažejo na svojih kolesarskih zemljevidih, ob svojih turah.",
+      "label": "Ena ponudba",
+      "label2": "za vse nastanitve, po dogovoru",
+      "link": "Kaj dobijo nastanitve"
+    },
+    "faq": {
+      "title": "vprašanja destinacij",
+      "items": [
+        {
+          "q": "Koliko stane na nastanitev?",
+          "a": "Cene na nastanitev ni. Destinacije dobijo eno ponudbo za vse svoje nastanitve, po dogovoru."
+        },
+        {
+          "q": "Čigave so naše poti?",
+          "a": "Tvoje. Obdržiš vse pravice do poti, fotografij in besedil, ki jih dodaš, in jih lahko kadar koli odstraniš."
+        },
+        {
+          "q": "Lahko uvozimo GPX ali KML?",
+          "a": "Da. Uvozi GPX ali KML ali poti nariši na zemljevidu. Dolžino, vzpon, podlago in čas vožnje izračunamo mi."
+        },
+        {
+          "q": "Lahko svoje poti vdelamo na strani partnerjev?",
+          "a": "Da. Vsak gradnik lahko stoji na kateri koli spletni strani."
+        },
+        {
+          "q": "Kaj pa licence in navedba vira?",
+          "a": "Vsak zemljevid navaja OpenStreetMap, od koder so osnovni zemljevidni podatki. Povej nam, kaj zahtevajo tvoji podatki, in to uredimo skupaj."
+        },
+        {
+          "q": "Kateri jeziki?",
+          "a": "Do 11: angleščina, slovenščina, nemščina, italijanščina, hrvaščina, madžarščina, češčina, francoščina, nizozemščina, portugalščina in kitajščina."
+        }
+      ],
+      "label": "Še kaj?",
+      "link": "Vsa vprašanja"
+    },
+    "open": {
+      "title": "Odprti podatki",
+      "body": "Z odprtimi podatki in lokalnimi partnerji skrbimo, da so kraji in poti točni. Če objavljaš kolesarske podatke, bi jih radi povezali."
+    },
+    "again": {
+      "quote": "Postavimo tvoje poti na zemljevid",
+      "body": "Povej nam o svoji regiji in vrnemo se z načrtom za tvojo mrežo."
     }
   }
 }
