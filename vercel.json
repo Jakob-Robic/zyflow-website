@@ -1,7 +1,8 @@
 {
   "git": {
     "deploymentEnabled": {
-      "dependabot/**": false
+      "**": false,
+      "main": true
     }
   },
   "buildCommand": "npm run build:rebuild:prod",
