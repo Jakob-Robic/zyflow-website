@@ -3,12 +3,12 @@
   "cover": {
     "kind": "photo",
     "src": "./assets/images/signed-routes/parenzana/cover.jpg",
-    "author": "Earnest B",
-    "licence": "CC BY-SA 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Koper-St,-Pr%C3%A4torenpalast-(280711).jpg",
-    "caption": "Praetorian Palace, Koper",
-    "caption_sl": "Pretorska palača",
-    "chosen": "by hand: sight 7f00e46d"
+    "author": "Petar Milošević",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parenzana_trail_in_Se%C4%8Dovlje_(D-8),_Slovenia.jpg",
+    "caption": "The Parenzana trail at Sečovlje",
+    "caption_sl": "Parenzana pri Sečovljah",
+    "chosen": "by hand: File:Parenzana_trail_in_Sečovlje_(D-8),_Slovenia.jpg (2026-12-01, one photo, one page: the old cover was a town page's sight photo)"
   }
 }

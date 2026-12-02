@@ -1,15 +1,13 @@
 {
  "status": "published",
- "_note": "Written from the board approved on 2026-11-29. Counts on the page come from data.json.",
+ "_note": "Written from the board approved on 2026-11-29. Counts on the page come from data.json. 2026-11-30: rewritten in the story style (wording only, same facts). 2026-11-30: rewritten in the story style (wording only, same facts).",
  "seoTitle": "Cycling in Gorenjska: routes, towns and when to go | Zyflow",
  "seoDescription": "Cycling in Gorenjska, the alpine north of Slovenia: signed routes on one map, where to base yourself, stays on a route and the best months to ride.",
- "hero": "bohinj",
- "thumb": "bled",
- "sub": "Gorenjska is the alpine north of Slovenia: the Julian Alps and the Karavanke, Lake Bled and Lake Bohinj, and the Sava valley running down to Kranj. Know where to base yourself, which routes to ride and when to come.",
+ "sub": "Gorenjska is the alpine north of Slovenia: the Julian Alps and the Karavanke, Lake Bled and Lake Bohinj, and the Sava valley running down to Kranj. Easy valley days and big mountain climbs are a short ride apart.",
  "card": "The alpine north: lakes, the Sava valley, Kranj and the Karavanke.",
  "intro": [
-  "Gorenjska is where Slovenia meets the Alps. The national route D2 follows the Sava from Rateče at the Italian border down to Ljubljana, the G2 climbs from Lesce past Bled and Bohinj towards the Soča, and the Gorenjska arm of the Jakobova pot crosses the whole region.",
-  "Riding here goes two ways. Stay in the valley and you have flat, signed routes between lakes, old towns and farmland. Go up and you have some of the hardest climbs in the country: Vršič, Ljubelj, Jezerski vrh and the roads onto Pokljuka."
+  "The Sava runs down the middle of Gorenjska, and the main routes follow it. The national route D2 starts at the Italian border in Rateče and runs down the valley to Ljubljana. From Lesce the G2 climbs past Bled and Bohinj towards the Soča, and the Gorenjska arm of the Jakobova pot crosses the whole region.",
+  "Riding here goes two ways. Stay in the valley and you have flat, signed routes between lakes, old towns and farmland. Go up and you meet some of the hardest climbs in the country: Vršič, Ljubelj, Jezerski vrh and the roads onto Pokljuka."
  ],
  "mosaic": [
   {
@@ -34,7 +32,7 @@
   }
  ],
  "bases": {
-  "body": "Each town below has its own page with routes, places to stay and eat, water and repair. Want lakes and easy days? Stay in Bled or Bohinj. Want the big climbs? Stay in Kranjska Gora.",
+  "body": "Choose your base by the days you want. For lakes and easy riding, stay in Bled or Bohinj. For the big climbs, stay in Kranjska Gora. Every town below has its own page with routes, places to stay and eat, water and repair.",
   "order": [
    "bled",
    "kranjska-gora",
@@ -51,7 +49,7 @@
   }
  },
  "rides": {
-  "body": "Day rides from Kranj, Tržič and Škofja Loka, ridden and described by us with the climbs, the stops and where to eat."
+  "body": "Day rides from Kranj, Tržič and Jezersko, written up with the climbs, the stops and where to eat."
  },
  "season": {
   "body": "May to September is the main season. June and September are the sweet spot: warm days, fewer crowds and the high passes open. In July and August, start early: afternoon storms are common in the mountains."

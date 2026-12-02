@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Buje.",
-  "intro": "Buje lies at 222 m above sea level. Eight signed cycle routes pass through Buje, among them Parenzana (PRZ) and EuroVelo 9 in Istria. You can choose from 14 places to stay and 18 places to eat that we could confirm, and refill at 12 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Where EuroVelo 9 starts, with the Parenzana close by.",
+  "intro": "Buje lies at 222 m above sea level, where several long routes cross. EuroVelo 9 starts here on its 125 km to Pula, and the Parenzana runs through for 19 km on its way to Poreč. Around town, two loops of 31 and 40 km take you out and back.",
   "routes": {
     "title": "Cycle routes through Buje",
-    "body": "Eight signed routes pass through Buje, so you can follow the signs out of town instead of planning your own line. Parenzana (PRZ) runs for 19 of its 118 km through the municipality. EuroVelo 9 in Istria runs for 12 of its 125 km through the municipality. EuroVelo 8 in Croatia runs for 4 of its 1,124 km through the municipality. Four more are local routes around Buje. Two of them are marked for mountain bikes."
+    "body": "EuroVelo 9 is the long one: 125 km to Pula with about 1,040 m of climbing, its high point 436 m near Pazin. The Parenzana gives you 19 km of old railway line here. For a day near town, the Vilinska staza is a 40 km loop with about 390 m of climbing, and the Staza momjanskog muškata a 31 km mountain bike loop with about 380 m that passes Momjan Castle. The route of a Giro d'Italia stage heads 51 km to Poreč. Eight signed routes cross Buje."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 14 confirmed places to stay in Buje. Casa romantica LA PARENZANA is 10 metres from Idyll of the Istrian inland (14). Camping Kanegra FKK is 130 metres from Idyll of the Istrian inland (14)."
+    "body": "Casa romantica LA PARENZANA is 12 metres from the Idyll of the Istrian inland route, and Camping Kanegra FKK about 130 metres from it. Konoba Pjero is about 1.2 km off the Momjan loop. We could confirm 14 places to stay in Buje."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Buje has 18 confirmed places to eat. Sergio is 160 metres from Parenzana."
+    "body": "Restaurant Stari Kaštel is about 180 metres from EuroVelo 9, with regional food, open from 12:00 every day except Tuesday. On the Parenzana, Sergio is about 160 metres off. San Servolo, a steak house, is about 1.1 km from the Momjan loop. Buje has 18 places to eat that we could confirm."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 12 public water points, and 7 of them are within 150 metres of a signed route. There is no public repair point in town. For a bike shop, ride to Ritoša in Izola, 12 km away. Riding an e-bike? Buje has two public chargers marked for bikes."
+    "body": "Buje has 12 public water points, and seven are within 150 metres of a signed route. There is no public repair point in town, so carry what you need; the nearest bike shop is Ritoša in Izola, 12 km away. On an e-bike, two public chargers are marked for bikes."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "One sight is worth getting off the bike for. Momjan Castle is 100 metres from Staza momjanskog muškata (09)."
+    "body": "Stop at Momjan Castle, about 100 metres from the Momjan loop."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

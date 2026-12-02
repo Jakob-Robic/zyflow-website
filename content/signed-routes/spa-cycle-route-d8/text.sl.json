@@ -1,28 +1,29 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. Ends named Dolenjske Toplice and Rogaška Slatina (data ends: Gorenje Gradišče, Topole). Place lines written from data only: 2d53c38f, 506a961d.",
+  "card": "Ob Krki in Sotli, od enega zdravilišča do drugega.",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. Ends named Dolenjske Toplice and Rogaška Slatina (data ends: Gorenje Gradišče, Topole). Place lines written from data only: 2d53c38f, 506a961d. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "title": "D8: od Dolenjskih Toplic do Rogaške Slatine",
-  "lede": "126 km ob Krki in Sotli, od enega zdraviliškega kraja do drugega.",
-  "intro": "D8 je Zdraviliška kolesarska pot. Ta stran zajema njen glavni del: 126 km od Dolenjskih Toplic po dolini Krke navzdol mimo Novega mesta, Kostanjevice na Krki in Brežic, nato proti severu ob Sotli do Podčetrtka in Rogaške Slatine. Za to dolžino je lahka, s približno 520 metri vzpona in najvišjo točko 370 m pri Kunšperku na 93. kilometru. Del D8 med Ptujem in Poljčanami ima svojo stran.",
+  "lede": "126 km od enega zdravilišča do drugega: po dolini Krke navzdol, nato ob Sotli proti severu do Rogaške Slatine.",
+  "intro": "D8 je Zdraviliška kolesarska pot, ta stran pa opisuje njen glavni del. Iz Dolenjskih Toplic odpelješ na 185 m in se po dolini Krke spuščaš mimo Novega mesta in Kostanjevice na Krki do Brežic. Tam pot zavije proti severu ob Sotli in na 93. kilometru doseže najvišjo točko, 370 m pri Kunšperku. Od tam nadaljuješ mimo Podčetrtka do Rogaške Slatine, po 126 km in le okoli 520 metrih vzpona. Del D8 od Ptuja do Poljčan ima svojo stran.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Pelješ skozi 11 občin in mimo štirih zdraviliških krajev: Dolenjskih Toplic na začetku, Šmarjeških Toplic na 25. kilometru, Podčetrtka na 101. kilometru in Rogaške Slatine na koncu. Novo mesto ima 16 km poti, od 9. kilometra naprej. Brežice imajo daleč najdaljši del, 39 km. Zadnjih 10 km je v občini Rogaška Slatina."
+    "body": "Pot zaznamujejo štirje zdraviliški kraji: Dolenjske Toplice na začetku, Šmarješke Toplice na 25. kilometru, Podčetrtek na 101. kilometru in Rogaška Slatina na cilju. Vmes ima Novo mesto od 9. kilometra 16 km, Brežice pa daleč najdaljši del, 39 km. Rogaška Slatina, 11. občina na poti, ima zadnjih 10 km."
   },
   "stays": {
     "title": "Kje prespati ob D8",
-    "body": "Ob poti je 26 nastanitev. Na začetku sta kamp ob zdravilišču v Dolenjskih Toplicah in naturistični kamp ob Krki. Grad Otočec na 23. kilometru je hotel v gradu na otoku sredi reke. V Kostanjevici na Krki je penzion Vila Castanea 15 metrov od poti na 46. kilometru, MC hostel Brežice pa je na 64. kilometru."
+    "body": "Na začetku lahko kampiraš ob zdravilišču v Dolenjskih Toplicah ali v naturističnem kampu ob Krki. Grad Otočec na 23. kilometru je hotel v gradu na otoku sredi reke. V Kostanjevici na Krki je penzion Vila Castanea 15 metrov od poti na 46. kilometru, MC hostel Brežice pa je na 64. kilometru. Ob poti je skupaj 26 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ob poti je 15 krajev, kjer lahko ješ. Okoli Novega mesta se ustaviš Pod Smrekco (8. kilometer), v Gostišču Loka ob Krki (14. kilometer, 16 metrov od poti) ali v Bistroju Marof (15. kilometer). Gostilna Pohak na 57. kilometru je 15 metrov od poti, Huda pa v starem jedru Brežic na 64. kilometru peče neapeljske pice. Na koncu poti v Rogaški Slatini goste od leta 1935 sprejema Restavracija Bohor."
+    "body": "Okoli Novega mesta se lahko ustaviš Pod Smrekco na 8. kilometru, v Gostišču Loka ob Krki na 14. kilometru, 16 metrov od poti, ali v Bistroju Marof na 15. kilometru. Gostilna Pohak na 57. kilometru je 15 metrov od poti, v starem jedru Brežic pa na 64. kilometru Huda peče neapeljske pice. Na cilju v Rogaški Slatini goste od leta 1935 sprejema Restavracija Bohor. Ob poti je skupaj 15 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Vode je na tej poti malo: do 150 metrov od poti je 10 javnih točk, 4 v Brežicah, 2 v Bistrici ob Sotli in po ena v Novem mestu, Krškem, Podčetrtku in Rogaški Slatini. V Dolenjskih Toplicah in Straži jih ni, zato začni s polnimi bidoni. Javnih servisnih stojal ni, sta pa dve kolesarski trgovini: JB Center v Novem mestu na 16. kilometru in Prah bike v Brežicah na 64. kilometru. Edina polnilnica za e-kolesa je prav tako v Brežicah na 64. kilometru, 242 metrov od poti. Od tam je do konca še 62 km, zato baterijo napolni do vrha."
+    "body": "Začni s polnimi bidoni: v Dolenjskih Toplicah in Straži ni javne pitne vode, na vsej poti pa je do 150 metrov od nje le 10 točk. Brežice imajo 4, Bistrica ob Sotli 2, Novo mesto, Krško, Podčetrtek in Rogaška Slatina pa po eno. Javnih servisnih stojal ni, le dve kolesarski trgovini: JB Center v Novem mestu na 16. kilometru in Prah bike v Brežicah na 64. kilometru. Edina polnilnica za e-kolesa je prav tako v Brežicah na 64. kilometru, 242 metrov od poti in 62 km pred ciljem, zato odpelji s polno baterijo."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Šest postankov, po vrsti, kot prideš do njih. Grad Graben je v Novem mestu na 17. kilometru. Grad Otočec na 23. kilometru stoji na otoku sredi Krke, 108 metrov od poti. Grad Brežice je 38 metrov od poti na 64. kilometru, mestni vodovodni stolp pa 229 metrov. Grad Bizeljsko je na 92. kilometru, Grad Podčetrtek pa na 112. kilometru."
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Grad Graben je v Novem mestu na 17. kilometru. Grad Otočec na 23. kilometru stoji na otoku sredi Krke, 108 metrov od poti. V Brežicah je grad 38 metrov od poti na 64. kilometru, mestni vodovodni stolp pa 229 metrov. Nato prideta grad Bizeljsko na 92. kilometru in grad Podčetrtek na 112. kilometru."
   },
   "from": "Dolenjske Toplice",
   "to": "Rogaška Slatina",

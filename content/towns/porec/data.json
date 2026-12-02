@@ -2066,10 +2066,22 @@
     "en": "Parenzana",
     "sl": "Parenzana"
    },
-   "from": "Farnei",
-   "to": "Grad Poreč",
+   "from": "Muggia",
+   "to": "Poreč",
    "climb_m": 770,
-   "page": "parenzana"
+   "page": "parenzana",
+   "ends": {
+    "en": {
+     "from": "Muggia",
+     "to": "Poreč"
+    },
+    "sl": {
+     "from": "Milje",
+     "to": "Poreč",
+     "from_gen": "Milj",
+     "to_gen": "Poreča"
+    }
+   }
   },
   {
    "id": "osm-2258961",
@@ -2698,14 +2710,28 @@
    "ref": "142",
    "from": "Poreč",
    "to": "Poreč",
-   "climb_m": 220
+   "climb_m": 220,
+   "ends": {
+    "en": {
+     "from": "Poreč",
+     "to": "Poreč"
+    },
+    "de": {
+     "from": "Poreč",
+     "to": "Poreč"
+    },
+    "sl": {
+     "from": "Poreč",
+     "to": "Poreč"
+    }
+   }
   },
   {
    "id": "osm-8975277",
    "osm_id": 8975277,
    "color": "#0F9D58",
    "code": "281",
-   "name": "98 KM FOR 98 VIEWS",
+   "name": "98 km for 98 views",
    "level": "Regional route",
    "kind": "bicycle",
    "length_km": 96,
@@ -2887,7 +2913,21 @@
    "ref": "281",
    "from": "Karojba",
    "to": "Motovun",
-   "climb_m": 1100
+   "climb_m": 1100,
+   "ends": {
+    "en": {
+     "from": "Karojba",
+     "to": "Buzet"
+    },
+    "de": {
+     "from": "Karojba",
+     "to": "Buzet"
+    },
+    "sl": {
+     "from": "Karojba",
+     "to": "Buzet"
+    }
+   }
   },
   {
    "id": "osm-2710475",
@@ -2995,7 +3035,21 @@
    "ref": null,
    "from": "Buje",
    "to": "Poreč",
-   "climb_m": 230
+   "climb_m": 230,
+   "ends": {
+    "en": {
+     "from": "Buje",
+     "to": "Poreč"
+    },
+    "de": {
+     "from": "Buje",
+     "to": "Poreč"
+    },
+    "sl": {
+     "from": "Buje",
+     "to": "Poreč"
+    }
+   }
   }
  ],
  "featured": [],

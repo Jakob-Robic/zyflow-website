@@ -1063,7 +1063,23 @@
    "from": "Gorizia",
    "to": "Sacile",
    "climb_m": 560,
-   "page": "fvg3-ciclovia-pedemontana"
+   "page": "fvg3-ciclovia-pedemontana",
+   "ends": {
+    "en": {
+     "from": "Gorizia",
+     "to": "Sacile"
+    },
+    "de": {
+     "from": "Görz",
+     "to": "Sacile"
+    },
+    "sl": {
+     "from": "Gorica",
+     "to": "Sacile",
+     "from_gen": "Gorice",
+     "to_gen": "kraja Sacile"
+    }
+   }
   },
   {
    "id": "osm-13921837",
@@ -1735,7 +1751,21 @@
    "ref": null,
    "from": "Caneva",
    "to": "Vito d'Asio",
-   "climb_m": 1600
+   "climb_m": 1600,
+   "ends": {
+    "en": {
+     "from": "Caneva",
+     "to": "Vito d'Asio"
+    },
+    "de": {
+     "from": "Caneva",
+     "to": "Vito d'Asio"
+    },
+    "sl": {
+     "from": "Caneva",
+     "to": "Vito d'Asio"
+    }
+   }
   },
   {
    "id": "osm-2386840",
@@ -2144,7 +2174,21 @@
    "ref": "IPP",
    "from": "Cordignano",
    "to": "Pinzano al Tagliamento",
-   "climb_m": 390
+   "climb_m": 390,
+   "ends": {
+    "en": {
+     "from": "Cordignano",
+     "to": "Pinzano al Tagliamento"
+    },
+    "de": {
+     "from": "Cordignano",
+     "to": "Pinzano al Tagliamento"
+    },
+    "sl": {
+     "from": "Cordignano",
+     "to": "Pinzano al Tagliamento"
+    }
+   }
   }
  ],
  "featured": [],

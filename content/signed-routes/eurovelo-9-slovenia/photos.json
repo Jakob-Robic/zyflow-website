@@ -3,13 +3,13 @@
   "cover": {
     "kind": "photo",
     "src": "./assets/images/signed-routes/eurovelo-9-slovenia/cover.jpg",
-    "author": "Carlos Delgado",
-    "licence": "CC BY-SA 3.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grad_Maribor_-_01.jpg",
-    "caption": "Maribor Castle",
-    "caption_sl": "Grad Maribor",
-    "chosen": "by hand: sight 419dde37"
+    "author": "Shabicht",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Makole1.jpg",
+    "caption": "Makole in the Dravinja valley",
+    "caption_sl": "Makole v dolini Dravinje",
+    "chosen": "by hand: File:Makole1.jpg (2026-12-01, one photo, one page: the old cover was a town page's sight photo)"
   },
   "sights": {
     "8df9b7f3": {

@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Bekštanju.",
-  "intro": "Bekštanj leži ob Baškem jezeru, na 662 m nadmorske višine. V Bekštanju je 6 označenih kolesarskih poti, med njimi Rosentalweg (R1C) in Radendorfer Radweg (R3E). Izbiraš lahko med 36 preverjenimi nastanitvami in 16 lokali, bidon pa napolniš na 17 javnih točkah s pitno vodo.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Pelji po poti Rosentalweg in se ustavi pri razvalinah gradu.",
+  "intro": "Bekštanj leži ob Baškem jezeru, na 662 m nadmorske višine. Rosentalweg pelje tu 13 km na poti iz Beljaka do kraja St. Jakob im Rosental, zato večino vožnje opraviš po njej. Z zahoda pride Radendorfer Radweg iz Podkloštra. Ostale poti so označeni krogi, večinoma za gorska kolesa.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Bekštanju vodi 6 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 18 km poti Rosentalweg (R1C) jih skozi občino vodi 13. Od 12 km poti Radendorfer Radweg (R3E) jih skozi občino vodi 6. Poleg teh so še 4 lokalne poti. 3 od njih so označene za gorsko kolo."
+    "body": "Za lahek dan sledi poti Rosentalweg: 18 km iz Beljaka s približno 100 m vzpona. Radendorfer Radweg je 12 km dolga povezava iz Podkloštra s približno 70 m vzpona. Označeni krogi zahtevajo več. Kopeinrunde ima 15 km in približno 220 m vzpona, MTB Tour 3 pa se povzpne približno 670 m na samo 9 km. Skozi Bekštanj vodi 6 označenih poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Bekštanju imaš 36 preverjenih nastanitev. Hotel Restaurant Baumgartnerhof je 40 metrov od poti Transfer. Strandcamping Gruber je 150 metrov od poti Rosentalweg (R1C)."
+    "body": "Ob poti Rosentalweg lahko kampiraš: Strandcamping Gruber je približno 150 metrov od nje, Anderwald pa približno 190 metrov. Pension Wochinz je približno 230 metrov od iste poti. Hotel Restaurant Baumgartnerhof je 40 metrov od poti Transfer, priročen za kroge. V Bekštanju smo preverili 36 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Bekštanju je 16 preverjenih lokalov, kjer lahko ješ. Mykonos ima odprto vsak dan od 12.00 do 24.00. Burgschenke ima odprto od torka do nedelje, od 10.00 do 21.00. Kirchenwirt je 20 metrov od poti Rosentalweg (R1C)."
+    "body": "Trije postanki so kar ob poti Rosentalweg. Kirchenwirt je 20 metrov stran, z regionalnimi jedmi in mizami zunaj. Mykonos, 30 metrov od poti, ima odprto vsak dan od 12.00 do polnoči. Guiseppe's Pizzeria od torka do četrtka odpre ob 17.00, od petka do nedelje pa že opoldne. Burgschenke na Burgareni Finkenstein od torka do nedelje, od 10.00 do 21.00, kuha regionalne jedi. V Bekštanju smo preverili 16 lokalov, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bidon lahko napolniš na 17 javnih točkah s pitno vodo, od tega 5 točk leži manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 3. Voziš e-kolo? V Bekštanju ni javne polnilnice za kolesa. Najbližja je Wifi Villach Charging Station (Villach), 7,2 km stran."
+    "body": "V Bekštanju je 17 javnih točk s pitno vodo, pet od njih je manj kot 150 metrov od označene poti. Tu sta dve javni servisni postaji, kolesarska trgovina pa je GS E-Bike GmbH. Javne polnilnice za kolesa ni; najbližja je v Beljaku, 7,2 km stran."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Ena znamenitost je vredna, da stopiš s kolesa. Burgruine Altfinkenstein je 430 metrov od poti Transfer."
+    "body": "Razvaline gradu Bekštanj so približno 430 metrov od poti Transfer in so vredne kratkega ovinka."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

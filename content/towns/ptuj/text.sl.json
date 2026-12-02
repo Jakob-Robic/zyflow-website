@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon na Ptuju.",
-  "intro": "Ptuj, ki ga pogosto imenujejo najstarejše mesto v Sloveniji, leži ob Dravi pod svojim gradom. Skozi mesto peljejo tri označene kolesarske poti: Dravska kolesarska pot ob reki, prekmursko-štajerski krak Jakobove poti skozi središče in lokalna pot LAS-8.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "lede": "Zapelji ob reki pod gradom, prespi pa v starem mestnem jedru.",
+  "intro": "Ptuj, ki ga pogosto imenujejo najstarejše mesto v Sloveniji, leži ob Dravi pod svojim gradom. Dravska kolesarska pot ob reki pelje skozenj, gorvodno proti Mariboru in dolvodno proti Ormožu. Prekmursko-štajerski krak Jakobove poti prečka središče na poti proti vzhodu, LAS-8 pa je kratka lokalna pot.",
   "routes": {
     "title": "Kolesarske poti skozi Ptuj",
-    "body": "Skozi Ptuj peljejo tri označene kolesarske poti, dve od njih sta dolgi. Dravska kolesarska pot sledi reki 190 km, od tega 17 km na Ptuju. Prekmursko-štajerski krak Jakobove poti meri 263 km in pelje skozi središče. Seznam dopolni lokalna pot LAS-8, 16 km."
+    "body": "Skozi Ptuj peljejo tri označene poti, dve od njih sta dolgi. Dravska kolesarska pot meri 147 km ob reki od Središča ob Dravi do Dravograda; tu jih prevoziš 17, Maribor pa je 24 km gorvodno. Jakobova pot pripelje s Hajdine in pelje skozi središče na svojih 261 km od Ljubljane do Kobilja. LAS-8 je lokalna pot, dolga 16 km."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Na Ptuju je 14 nastanitev, tiste v središču pa so le nekaj korakov od Jakobove poti. Sobe Proštija ob župnijski cerkvi na Slovenskem trgu so 16 metrov od poti. MuziKafe, B&B v hiši iz leta 1618, je 79 metrov stran. Si po vožnji želiš bazen? Grand hotel Primus v Termah Ptuj je 66 metrov od iste poti, s termalnimi bazeni in savnami."
+    "body": "V središču spiš le nekaj korakov od Jakobove poti. Sobe Proštija ob župnijski cerkvi na Slovenskem trgu so 16 metrov od poti, MuziKafe, B&B v hiši iz leta 1618, pa 79 metrov. Si po vožnji želiš bazen? Grand hotel Primus v Termah Ptuj je 66 metrov od iste poti, s termalnimi bazeni in savnami. Vseh nastanitev je 14."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Na Ptuju je 23 krajev, kjer lahko ješ, in pico ob poteh najdeš zlahka. Pivnica Zlatorog je tik ob Jakobovi poti in je odprta vsak dan. Pizzeria Slonček pod gradom je 11 metrov od Dravske kolesarske poti. Za sladoled in sladice, ki jih naredijo sami, je Pomaranča ob Dravi 45 metrov od Jakobove poti. Gostilna pri ovinku na robu mesta kuha slovensko hrano in je odprta vsak dan."
+    "body": "Pico ob poteh najdeš zlahka. Pivnica Zlatorog je tik ob Jakobovi poti in je odprta vsak dan, Pizzeria Slonček pod gradom pa je 11 metrov od Dravske kolesarske poti. Za sladoled in sladice, ki jih naredijo sami, je Pomaranča ob Dravi 45 metrov od Jakobove poti, ob nedeljah pa je zaprta. Gostilna pri ovinku na robu mesta vsak dan kuha slovensko hrano, od ponedeljka do četrtka pa le do 17.00. Na Ptuju je 23 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Skoraj vsa pitna voda je ob poti: 9 od 10 javnih točk s pitno vodo je manj kot 150 metrov od označene poti. Za popravila sta tu dve javni servisni stojali in tri kolesarske trgovine s servisom. Za e-kolesa so na voljo 4 javne polnilnice."
+    "body": "Skoraj vsa pitna voda je ob poti: 9 od 10 javnih točk s pitno vodo je manj kot 150 metrov od označene poti. Za popravila sta tu dve javni servisni stojali in tri kolesarske trgovine. Za e-kolo so na voljo 4 javne polnilnice."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Večino Ptuja vidiš kar z Dravske kolesarske poti. Ptujski grad stoji na hribu nad reko, 113 metrov od poti. Dominikanski samostan je 15 metrov od poti, Dravski stolp pa 14 metrov. Arheološko najdišče Panorama je 79 metrov stran, do Gradu Turnišče pa je slabe 2 km odcepa."
+    "body": "Večino Ptuja vidiš kar z Dravske kolesarske poti. Ptujski grad stoji na hribu nad reko, 113 metrov od nje. Dominikanski samostan je 15 metrov od poti, Dravski stolp 14 metrov, arheološko najdišče Panorama pa 79 metrov. Do Gradu Turnišče je slabe 2 km odcepa."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

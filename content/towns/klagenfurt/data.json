@@ -1637,7 +1637,21 @@
    "ref": "R7A",
    "from": "Klagenfurt am Wörthersee",
    "to": "Mühlen",
-   "climb_m": 520
+   "climb_m": 520,
+   "ends": {
+    "en": {
+     "from": "Klagenfurt",
+     "to": "Mühlen"
+    },
+    "de": {
+     "from": "Klagenfurt",
+     "to": "Mühlen"
+    },
+    "sl": {
+     "from": "Celovec",
+     "to": "Mühlen"
+    }
+   }
   },
   {
    "id": "osm-1607000",
@@ -1890,7 +1904,21 @@
    "ref": "R7",
    "from": "Friesach",
    "to": "Klagenfurt am Wörthersee",
-   "climb_m": 40
+   "climb_m": 40,
+   "ends": {
+    "en": {
+     "from": "Friesach",
+     "to": "Klagenfurt"
+    },
+    "de": {
+     "from": "Friesach",
+     "to": "Klagenfurt"
+    },
+    "sl": {
+     "from": "Friesach",
+     "to": "Celovec"
+    }
+   }
   },
   {
    "id": "osm-1165340",
@@ -2091,7 +2119,21 @@
    "ref": "R2",
    "from": "Villach",
    "to": "Klagenfurt am Wörthersee",
-   "climb_m": 120
+   "climb_m": 120,
+   "ends": {
+    "en": {
+     "from": "Villach",
+     "to": "Klagenfurt"
+    },
+    "de": {
+     "from": "Villach",
+     "to": "Klagenfurt"
+    },
+    "sl": {
+     "from": "Beljak",
+     "to": "Celovec"
+    }
+   }
   },
   {
    "id": "osm-1694591",
@@ -2252,7 +2294,21 @@
    "ref": "R4",
    "from": "Wernberg",
    "to": "Klagenfurt am Wörthersee",
-   "climb_m": 30
+   "climb_m": 30,
+   "ends": {
+    "en": {
+     "from": "Wernberg",
+     "to": "Klagenfurt"
+    },
+    "de": {
+     "from": "Wernberg",
+     "to": "Klagenfurt"
+    },
+    "sl": {
+     "from": "Wernberg",
+     "to": "Celovec"
+    }
+   }
   },
   {
    "id": "osm-306282",
@@ -2417,7 +2473,21 @@
    "ref": "R4A",
    "from": "Velden am Wörther See",
    "to": "Klagenfurt am Wörthersee",
-   "climb_m": 120
+   "climb_m": 120,
+   "ends": {
+    "en": {
+     "from": "Velden am Wörther See",
+     "to": "Klagenfurt"
+    },
+    "de": {
+     "from": "Velden am Wörther See",
+     "to": "Klagenfurt"
+    },
+    "sl": {
+     "from": "Vrba",
+     "to": "Celovec"
+    }
+   }
   },
   {
    "id": "osm-2975789",
@@ -2738,7 +2808,21 @@
    "ref": "R6",
    "from": "Klagenfurt am Wörthersee",
    "to": "Völkermarkt",
-   "climb_m": 40
+   "climb_m": 40,
+   "ends": {
+    "en": {
+     "from": "Klagenfurt",
+     "to": "Völkermarkt"
+    },
+    "de": {
+     "from": "Klagenfurt",
+     "to": "Völkermarkt"
+    },
+    "sl": {
+     "from": "Celovec",
+     "to": "Völkermarkt"
+    }
+   }
   },
   {
    "id": "osm-3038517",
@@ -2895,7 +2979,21 @@
    "ref": "R7G",
    "from": "Klagenfurt am Wörthersee",
    "to": "Ferlach",
-   "climb_m": 220
+   "climb_m": 220,
+   "ends": {
+    "en": {
+     "from": "Klagenfurt",
+     "to": "Ferlach"
+    },
+    "de": {
+     "from": "Klagenfurt",
+     "to": "Ferlach"
+    },
+    "sl": {
+     "from": "Celovec",
+     "to": "Ferlach"
+    }
+   }
   },
   {
    "id": "osm-15453688",
@@ -3000,7 +3098,21 @@
    "ref": "R4D",
    "from": "Velden am Wörther See",
    "to": "Klagenfurt am Wörthersee",
-   "climb_m": 30
+   "climb_m": 30,
+   "ends": {
+    "en": {
+     "from": "Velden am Wörther See",
+     "to": "Klagenfurt"
+    },
+    "de": {
+     "from": "Velden am Wörther See",
+     "to": "Klagenfurt"
+    },
+    "sl": {
+     "from": "Vrba",
+     "to": "Celovec"
+    }
+   }
   },
   {
    "id": "osm-6594446",
@@ -3461,7 +3573,21 @@
    "ref": "MaSaal",
    "from": "Klagenfurt am Wörthersee",
    "to": "Klagenfurt am Wörthersee",
-   "climb_m": 70
+   "climb_m": 70,
+   "ends": {
+    "en": {
+     "from": "Klagenfurt",
+     "to": "Klagenfurt am Wörthersee"
+    },
+    "de": {
+     "from": "Klagenfurt",
+     "to": "Klagenfurt am Wörthersee"
+    },
+    "sl": {
+     "from": "Celovec",
+     "to": "Klagenfurt am Wörthersee"
+    }
+   }
   },
   {
    "id": "osm-2993185",
@@ -3686,7 +3812,21 @@
    "ref": "R7F",
    "from": "Magdalensberg",
    "to": "Klagenfurt am Wörthersee",
-   "climb_m": 10
+   "climb_m": 10,
+   "ends": {
+    "en": {
+     "from": "Magdalensberg",
+     "to": "Klagenfurt"
+    },
+    "de": {
+     "from": "Magdalensberg",
+     "to": "Klagenfurt"
+    },
+    "sl": {
+     "from": "Magdalensberg",
+     "to": "Celovec"
+    }
+   }
   },
   {
    "id": "osm-11070263",
@@ -3819,7 +3959,21 @@
    "ref": "KÖTT",
    "from": "Klagenfurt am Wörthersee",
    "to": "Köttmannsdorf",
-   "climb_m": 80
+   "climb_m": 80,
+   "ends": {
+    "en": {
+     "from": "Klagenfurt",
+     "to": "Köttmannsdorf"
+    },
+    "de": {
+     "from": "Klagenfurt",
+     "to": "Köttmannsdorf"
+    },
+    "sl": {
+     "from": "Celovec",
+     "to": "Köttmannsdorf"
+    }
+   }
   },
   {
    "id": "osm-16235666",
@@ -4008,7 +4162,21 @@
    "ref": null,
    "from": "Klagenfurt am Wörthersee",
    "to": "Magdalensberg",
-   "climb_m": 610
+   "climb_m": 610,
+   "ends": {
+    "en": {
+     "from": "Klagenfurt",
+     "to": "Magdalensberg"
+    },
+    "de": {
+     "from": "Klagenfurt",
+     "to": "Magdalensberg"
+    },
+    "sl": {
+     "from": "Celovec",
+     "to": "Magdalensberg"
+    }
+   }
   }
  ],
  "featured": [],

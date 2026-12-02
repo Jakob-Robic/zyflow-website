@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Bohinj's data and the places' own websites. Needs a local read by someone who knows Bohinj before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Bohinj.",
-  "intro": "Bohinj is the valley west of Bled, with Lake Bohinj at its head inside Triglav National Park. G2, which runs from Lesce through Bled to Most na Soči, comes up the valley from Bled. LG-1 runs from Mojstrana by way of Bohinjsko Jezero to Bohinjska Bistrica, linking the villages with the lake. Bohinjska Bistrica is the main village. Ribčev Laz sits at the lake, and Stara Fužina, Studor and Polje are a short ride away.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Bohinj's data and the places' own websites. Needs a local read by someone who knows Bohinj before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "lede": "Ride up the valley to the lake, or take on the climb to Sorica.",
+  "intro": "Bohinj is the valley west of Bled, with Lake Bohinj at its head inside Triglav National Park. You ride in on G2 from Bled and reach Bohinjska Bistrica, the main village. From there LG-1 carries you up the valley to the lake at Ribčev Laz, with Stara Fužina, Studor and Polje close by.",
   "routes": {
     "title": "Cycle routes through Bohinj",
-    "body": "Three signed routes cross Bohinj, and together they cover the valley from Bohinjska Bistrica to the lake. G2 runs 53 km from Lesce through Bled and Bohinjska Bistrica, and 24 km of it are in Bohinj. LG-1 is 55 km long, also with 24 km in Bohinj, between the lake and the villages. The Kolesarska pot Bohinj is a local route of 11 km, all of it inside the valley."
+    "body": "Three signed routes share the valley. G2 brings you in from Bled and runs 24 km through Bohinj. At Bohinjska Bistrica it turns uphill and climbs to 1,287 m near Sorica before the end of its 53 km. LG-1 is the valley route, 55 km from Mojstrana by the lake to Bohinjska Bistrica, with 24 km in Bohinj. For a short ride, the Kolesarska pot Bohinj stays inside the valley for all of its 11 km."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 44 places to stay in Bohinj, from small hotels in Bohinjska Bistrica to rooms and apartments near the lake. Want to be on G2? Sunrose 7 is 50 metres from the route and Tripič 190 metres, both in Bohinjska Bistrica. Closer to the water, Resman and Apartma Bohinj are in Ribčev Laz. Planšar, an old village house in Stara Fužina, is 380 metres from LG-1."
+    "body": "On G2 you can sleep in Bohinjska Bistrica: Sunrose 7 is 50 metres from the route and Tripič 190 metres. Nearer the water, Resman and Apartma Bohinj are in Ribčev Laz, and Apart-hotel Villa Manja is 60 metres from LG-1. For an old village house, Planšar in Stara Fužina is 380 metres from LG-1. In all, Bohinj has 44 places to stay."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Bohinj has 22 places to eat, most of them in Bohinjska Bistrica and around the lake. Gostilnica Štrud'l in the middle of Bohinjska Bistrica cooks local dishes such as žganci from Bohinj corn, and takes its name from its strudel. Pr' Pristavc in Polje, 220 metres from LG-1, bakes pizza in a bread oven. At the far end of the lake in Ukanc are Restavracija Ukanc and the restaurant at Camp Bohinj. They are 4.4 km and 4.0 km off LG-1, so plan them as a detour."
+    "body": "Coming in on G2, Gostilnica Štrud'l in the middle of Bohinjska Bistrica is open every day from 8:00. It cooks dishes such as žganci from Bohinj corn, and takes its name from its strudel. In Polje, Pr' Pristavc bakes pizza in a bread oven, 220 metres from LG-1. At the far end of the lake in Ukanc, Restavracija Ukanc and the restaurant at Camp Bohinj are 4.4 km and 4.0 km off LG-1, so ride out to them on purpose. Restavracija Ukanc opens only from 15:00, Tuesday to Sunday. In all, there are 22 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "Bohinj has 69 public water points, and 10 of them are within 150 metres of a signed route. There is a public repair stand in Bohinjska Bistrica and a bike shop, Alpinsport, in Ribčev Laz by the lake. Bohinj has 3 public chargers for an e-bike top-up."
+    "body": "Water is everywhere in the valley, with 69 public points, though only 10 are within 150 metres of a signed route. There is a public repair stand in Bohinjska Bistrica and a bike shop, Alpinsport, by the lake in Ribčev Laz. On an e-bike you can top up at 3 public chargers."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Several sights sit close to the signed routes. Oplen House, a house museum, is 80 metres from LG-1, and the Alpine Dairy Farming Museum is 400 metres away. The Grmečica waterfalls are 100 metres from G2. Savica Falls, a waterfall 78 metres high, is 7.2 km from LG-1, so leave time for the detour."
+    "body": "Most stops here are short ones. The Grmečica waterfalls are 100 metres from G2. On LG-1, Oplen House, a house museum, is 80 metres from the route, and the Alpine Dairy Farming Museum 400 metres. Savica Falls, 78 metres high, is the one to plan for: it is 7.2 km from LG-1."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. A place without a line shows its type and town.",

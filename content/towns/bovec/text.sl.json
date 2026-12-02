@@ -1,23 +1,23 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Bovcu.",
-  "intro": "Bovec leži v zgornji Soški dolini, z vseh strani obdan z vrhovi Julijskih Alp. Cesta se iz kraja vzpenja proti severu, mimo trdnjave Kluže do Loga pod Mangartom in prelaza Predel, ob reki pa se spušča proti Kobaridu. V občino spadajo tudi Čezsoča, Žaga, dolina Lepene in Trenta, zato je veliko spodaj naštetih krajev le kratko vožnjo od središča.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "lede": "Izberi cesto iz kraja: gor proti Predelu ali dol ob reki.",
+  "intro": "Bovec leži v zgornji Soški dolini, z vseh strani obdan z vrhovi Julijskih Alp. Smer ti tu določajo ceste: proti severu mimo trdnjave Kluže do Loga pod Mangartom in prelaza Predel ali ob reki navzdol proti Kobaridu. Tudi Čezsoča, Žaga, dolina Lepene in Trenta spadajo pod Bovec, zato je veliko spodaj naštetih postankov le kratko vožnjo od središča.",
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Bovcu imaš 28 nastanitev, od kampov ob reki do majhnih hotelov in hostla v kraju. Hostel Soča Rocks je tik ob središču, z 68 posteljami in skupno kuhinjo. Za mir izberi hotel Dobra vila na robu kraja, ki ima enajst sob. Camp Liza je 200 metrov od sotočja Koritnice in Soče, s prostori za šotore, sobami in hiškami. Pristava Lepena na planoti nad dolino in Glamping gozdna jasa ti ponudita noč med drevesi in gorami."
+    "body": "Hostel Soča Rocks je tik ob središču, z 68 posteljami in skupno kuhinjo. Za mir izberi hotel Dobra vila na robu kraja, ki ima enajst sob. Camp Liza je 200 metrov od sotočja Koritnice in Soče, s prostori za šotore, sobami in hiškami. Si želiš noč med drevesi? Pristava Lepena stoji na planoti nad dolino, Glamping gozdna jasa pa je v gozdu. Vseh nastanitev je 28."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Bovcu imaš 21 krajev, kjer lahko ješ, od vaških gostiln do picerij. Gostilna Žvikar, približno 4 km pred Bovcem na cesti iz Kobarida, je odprta od 12.00 do 21.00 vsak dan razen ponedeljka. V Čezsoči Gostilna Vančar streže kosila in večerje od 12.00 do 21.00, od torka do nedelje. Za pico v kraju zavij v picerijo King Pizza, ki je ob ponedeljkih zaprta. Pizzeria Žagca v Žagi peče neapeljsko pico v krušni peči na drva."
+    "body": "Ko se iz Kobarida pelješ po dolini navzgor, je Gostilna Žvikar približno 4 km pred Bovcem, odprta od 12.00 do 21.00 vsak dan razen ponedeljka. V Čezsoči ima Gostilna Vančar enak čas, od torka do nedelje. Restavracija Pristave Lepena je odprta vsak dan od poldneva. Za pico je v kraju King Pizza, ob ponedeljkih zaprta, Pizzeria Žagca v Žagi pa peče neapeljsko pico v krušni peči na drva in je zaprta ob četrtkih. V Bovcu je 21 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bovec ima po vsej občini 90 javnih točk s pitno vodo. Javnega servisnega stojala v Bovcu ni. Najbližja kolesarska trgovina s servisom je Positive Sport v Kobaridu, 12,6 km stran. Voziš e-kolo? Bovec ima 5 javnih polnilnic za e-kolesa."
+    "body": "Vodo natočiš brez težav, saj je po občini 90 javnih točk s pitno vodo. Javnega servisnega stojala ni, najbližja kolesarska trgovina pa je Positive Sport v Kobaridu, 12,6 km niže po dolini. Za e-kolo je na voljo 5 javnih polnilnic."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Bovec ima 120 znamenitosti, tu so tiste, za katere se splača načrtovati postanek. Slap Boka pada iz kraškega izvira nad Sočo, že prvi skok je visok 106 metrov. Trdnjava Kluže stoji ob cesti proti Predelu, Hermanova utrdba pa višje na Rombonu. V Logu pod Mangartom najdeš ostanke džamije, zgrajene leta 1916 med prvo svetovno vojno. Slap Virje in Alpski botanični vrt Juliana v Trenti sta krajša postanka."
+    "body": "Slap Boka pada iz kraškega izvira nad Sočo, že prvi skok je visok 106 metrov. Na cesti proti Predelu pelješ mimo trdnjave Kluže, Hermanova utrdba pa stoji višje na Rombonu. Naprej v Logu pod Mangartom najdeš ostanke džamije, zgrajene leta 1916, med prvo svetovno vojno. Slap Virje in Alpski botanični vrt Juliana v Trenti sta krajša postanka. Bovec ima skupaj 120 znamenitosti."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Rovinju.",
-  "intro": "Rovinj leži ob Jadranskem morju. V Rovinju so 4 označene kolesarske poti, med njimi EuroVelo 8 na Hrvaškem. Izbiraš lahko med 44 preverjenimi nastanitvami in 123 lokali, bidon pa napolniš na 12 javnih točkah s pitno vodo.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Ob obali ali v notranjost do Kanfanarja in nazaj.",
+  "intro": "Rovinj leži ob Jadranskem morju in EuroVelo 8 pelje skozenj 26 km. V notranjosti mesto s Kanfanarjem povezujeta dve poti, zato lahko greš ven po eni in se vrneš po drugi. Kratek raven krog pa ostane blizu mesta.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Rovinju vodijo 4 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 1.124 km poti EuroVelo 8 na Hrvaškem jih skozi občino vodi 26. Poleg teh so še 3 lokalne poti."
+    "body": "Naredi krog. Do Kanfanarja zapelji po stezi Štrika Ferata, 23 km s približno 270 m vzpona, nazaj pa po poti A postcard from Rovinj, 27 km s približno 120 m vzpona. Stories from a Woodman's Cottage je 7 km dolg krog skoraj brez vzpona. Skozi Rovinj vodijo 4 označene poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Rovinju imaš 44 preverjenih nastanitev. CUVI appartments je 10 metrov od poti EuroVelo 8 na Hrvaškem. Ulika je 40 metrov od poti EuroVelo 8 na Hrvaškem."
+    "body": "Ob poti EuroVelo 8 so CUVI appartments le približno 10 metrov stran, kamp Ulika pa približno 40 metrov. Villa Mattossi je približno 180 metrov stran. Casa Garzotto Boutique Hotel in Angelo D'Oro sta približno 500 in 540 metrov od poti. V Rovinju smo preverili 44 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Rovinju je 123 preverjenih lokalov, kjer lahko ješ. Trattoria Tugurio ima odprto vsak dan od 11.00 do 23.00. Da Piero ima odprto vsak dan od 11.00 do 24.00. Konoba Mofardin je 10 metrov od poti EuroVelo 8 na Hrvaškem."
+    "body": "Konoba Mofardin je kar ob poti EuroVelo 8, 9 metrov stran, in vsak dan kuha regionalne jedi in morske sadeže, opoldne in od 17.00. Na poti nazaj iz Kanfanarja je Lookness približno 240 metrov od poti, odprt vsak dan od 9.00 do 23.00. Malo dlje je Da Piero, odprt vsak dan od 11.00 do polnoči, z mizami zunaj, in Trattoria Tugurio, odprta od 11.00 do 23.00. Skupaj smo preverili 123 lokalov, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bidon lahko napolniš na 12 javnih točkah s pitno vodo, od tega 3 točke ležijo manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 2. Voziš e-kolo? V Rovinju ni javne polnilnice za kolesa. Najbližja je Valamar Charging Station (Poreč), 16 km stran."
+    "body": "Vodo je tu težje najti: v Rovinju je 12 javnih točk s pitno vodo, le tri pa so manj kot 150 metrov od označene poti. Tu je ena javna servisna postaja, kolesarska trgovina pa je Bike Planet. Javne polnilnice za kolesa ni; najbližja je v Poreču, približno 16 km stran, zato se na pot odpravi s polno baterijo."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Balbijev luk je 420 metrov od poti EuroVelo 8 na Hrvaškem. Grad Rovinj je 440 metrov od poti EuroVelo 8 na Hrvaškem. Ecomuseo della Batana je 540 metrov od poti EuroVelo 8 na Hrvaškem."
+    "body": "Balbijev lok je približno 420 metrov od poti EuroVelo 8, Palazzo Comunale, mestna hiša, pa približno 440 metrov. Malo dlje, približno 540 metrov od poti, je Ekomuzej Batana, prvi ekomuzej na Hrvaškem."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

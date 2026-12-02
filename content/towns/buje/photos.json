@@ -1,5 +1,5 @@
 {
- "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "author": "Wolfgang Sauber",
@@ -16,6 +16,54 @@
    "caption": "The old town of Buje from the pentagonal tower.",
    "caption_de": "Die Altstadt von Buje vom fünfeckigen Turm aus.",
    "caption_sl": "Staro mestno jedro Buj s peterokotnega stolpa."
+  },
+  {
+   "author": "Dguendel",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Buje,_general_view.jpg",
+   "width": 1920,
+   "original": [
+    2551,
+    1701
+   ],
+   "src": "./assets/images/towns/buje/photo-2.jpg",
+   "file": "Buje, general view.jpg",
+   "caption": "Buje on its hill above the olive groves.",
+   "caption_de": "Buje auf seinem Hügel über den Olivenhainen.",
+   "caption_sl": "Buje na griču nad oljčniki."
+  },
+  {
+   "author": "Szeder László",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:HR-IS-Buje08.jpg",
+   "width": 1920,
+   "original": [
+    2272,
+    1704
+   ],
+   "src": "./assets/images/towns/buje/photo-3.jpg",
+   "file": "HR-IS-Buje08.jpg",
+   "caption": "Buje seen from the east, from the road to Triban.",
+   "caption_de": "Buje von Osten, von der Straße nach Triban.",
+   "caption_sl": "Buje z vzhoda, s ceste proti Tribanu."
+  },
+  {
+   "author": "Szeder László",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:HR-IS-Buje62.jpg",
+   "width": 1920,
+   "original": [
+    2272,
+    1704
+   ],
+   "src": "./assets/images/towns/buje/photo-4.jpg",
+   "file": "HR-IS-Buje62.jpg",
+   "caption": "Green Istrian hills west of Buje, towards the sea.",
+   "caption_de": "Grüne istrische Hügel westlich von Buje, zum Meer hin.",
+   "caption_sl": "Zeleni istrski griči zahodno od Buj, proti morju."
   }
  ]
 }

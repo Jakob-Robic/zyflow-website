@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/ajdovscina/hero.jpg",
@@ -7,7 +7,38 @@
       "licence": "CC BY 4.0",
       "licence_url": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Cesta_Ajdov%C5%A1%C4%8Dina_3.jpg",
-      "caption": "Cesta village in the Vipava Valley below the Čaven ridge, Municipality of Ajdovščina."
+      "caption": "Cesta village in the Vipava Valley below the Čaven ridge, Municipality of Ajdovščina.",
+      "caption_sl": "Vas Cesta v Vipavski dolini pod Čavnom, občina Ajdovščina."
+    },
+    {
+      "author": "Ajznponar",
+      "licence": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Ajdovscina_from_Otliski_maj.jpg",
+      "width": 1920,
+      "original": [
+        4608,
+        2592
+      ],
+      "src": "./assets/images/towns/ajdovscina/photo-1.jpg",
+      "file": "View of Ajdovscina from Otliski maj.jpg",
+      "caption": "Ajdovščina and the Vipava Valley from Otliški maj.",
+      "caption_sl": "Ajdovščina in Vipavska dolina z Otliškega maja."
+    },
+    {
+      "author": "Stan Dalone",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ajdov%C5%A1%C4%8Dina_(2595692383).jpg",
+      "width": 1920,
+      "original": [
+        4000,
+        3000
+      ],
+      "src": "./assets/images/towns/ajdovscina/photo-2.jpg",
+      "file": "Ajdovščina (2595692383).jpg",
+      "caption": "Fields in the Vipava Valley near Ajdovščina.",
+      "caption_sl": "Polja v Vipavski dolini pri Ajdovščini."
     }
   ],
   "hero": "./assets/images/towns/ajdovscina/hero.jpg",

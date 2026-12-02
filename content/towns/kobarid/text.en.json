@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Kobarid's data and each place's own website. Needs a read by someone who knows Kobarid before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Kobarid.",
-  "intro": "Kobarid sits in the Soča valley between Bovec and Tolmin, a small town remembered for the battles fought here in the First World War. Two signed routes cross it: the international road route Bimobis and SI-C (SICAI Ciclo) for mountain bikes. To the west the municipality reaches into the Breginjski kot along the Nadiža river, where Robidišče is the westernmost village in Slovenia. Idrsko, a short ride south-east of the centre, also belongs to Kobarid.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Kobarid's data and each place's own website. Needs a read by someone who knows Kobarid before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "lede": "Road or trail, with the town's history right beside the route.",
+  "intro": "Kobarid sits in the Soča valley between Bovec and Tolmin, a small town remembered for the battles fought here in the First World War. Bimobis, an international road route, brings you through the centre past the museum and the Napoleon bridge, while SI-C (SICAI Ciclo) takes mountain bikes off the road. To the west the municipality reaches into the Breginjski kot along the Nadiža, where Robidišče is the westernmost village in Slovenia.",
   "routes": {
     "title": "Cycle routes through Kobarid",
-    "body": "Two signed routes cross Kobarid, one on road and one on trail. Bimobis is the long one: an international road route of 144 km, 16 km of it inside Kobarid, passing the museum and the Napoleon bridge in town. SI-C (SICAI Ciclo) is a 62 km mountain-bike route, with 15 km in Kobarid."
+    "body": "Two signed routes cross Kobarid, one on road and one on trail. Bimobis is an international road route of 144 km, and its 16 km here take you past the museum and the Napoleon bridge in town. SI-C (SICAI Ciclo) is for mountain bikes, 62 km in all, with 15 km in Kobarid."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 26 places to stay in Kobarid, and several sit right on Bimobis. Hostel Kobarid is 7 metres from the route, in a building from 1880 with bike storage and a shared kitchen. Apartmaji Mašera, 40 metres from Bimobis, rents out e-bikes. Gostišče Jazbec in Idrsko has a garage for bikes, a drying room and tools for small repairs. For camping, Eko Kamp Koren is 342 metres from Bimobis, and Kamp Lebanc lies by the Nadiža in the Breginjski kot."
+    "body": "Sleep on Bimobis and you are in the middle of things. Hostel Kobarid is 7 metres from the route, in a building from 1880 with bike storage and a shared kitchen. Apartmaji Mašera, 40 metres away, rents out e-bikes. In Idrsko, Gostišče Jazbec has a garage for bikes, a drying room and tools for small repairs. Riding SI-C? Nebesa Chalets is 60 metres from it. For camping, Eko Kamp Koren is 340 metres from Bimobis, and Kamp Lebanc lies by the Nadiža in the Breginjski kot. In all, Kobarid has 26 places to stay."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "You have 11 places to eat in Kobarid, and the two best known are close to Bimobis. Hiša Polonka is 13 metres from Bimobis in the centre: open Monday, Thursday and Friday from 17:00 to 22:00, and at weekends from 12:00. Hiša Franko, 747 metres off the same route, is Ana Roš's restaurant with three Michelin stars, in a country house dating from 1861. For a simpler meal, Gostišče Jazbec in Idrsko cooks Primorska dishes and finishes with Kobarid štruklji."
+    "body": "The two best known kitchens are both close to Bimobis. Hiša Polonka is 13 metres from the route in the centre, open Monday, Thursday and Friday from 17:00 to 22:00 and at weekends from 12:00. Hiša Franko, 750 metres off the route, is Ana Roš's restaurant with three Michelin stars, in a country house from 1861. For a simpler meal, Gostišče Jazbec in Idrsko cooks Primorska dishes and finishes with Kobarid štruklji. In all, there are 11 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "Water is plentiful: 62 public water points, 13 of them within 150 metres of a signed route. There are two public repair stations, and Positive Sport is a bike shop in the municipality. Kobarid has 5 public chargers, so an e-bike can top up between climbs."
+    "body": "Water is plentiful, with 62 public points, 13 of them within 150 metres of a signed route. There are two public repair stations, and Positive Sport is the bike shop. On an e-bike you have 5 public chargers to top up between climbs."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Of Kobarid's 69 sights, the main ones sit right beside Bimobis. The Napoleon bridge over the Soča is 3 metres from the route, and the Kobarid Museum is 16 metres away. The Caporetto war memorial, the Italian charnel house that holds the remains of 7,014 Italian soldiers from the Isonzo battles, is 143 metres off the route. Kozjak falls is 1.6 km off Bimobis. In the Breginjski kot, the Napoleon bridge over the Nadiža is 3.9 km from Bimobis."
+    "body": "Kobarid's history sits right beside Bimobis. The Napoleon bridge over the Soča is 3 metres from the route, and the Kobarid Museum 16 metres. The Caporetto war memorial, the Italian charnel house that holds the remains of 7,014 soldiers from the Isonzo battles, is 143 metres off. Kozjak falls is 1.6 km from the route, and out in the Breginjski kot the Napoleon bridge over the Nadiža is 3.9 km away."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website on 2026-11-17. A place without a line shows its type and town. Not written: 0c0cd235 Eco Kmetija Robidisce (its link goes to a news article on siol.net, not its own website).",

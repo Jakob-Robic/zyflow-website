@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/nova-gorica/hero.jpg",
@@ -7,7 +7,53 @@
       "licence": "CC BY 2.0",
       "licence_url": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Slovenia_IMG_7846_(21642476339).jpg",
-      "caption": "The Solkan bridge over the Soča, Nova Gorica."
+      "caption": "The Solkan bridge over the Soča, Nova Gorica.",
+      "caption_sl": "Solkanski most čez Sočo, Nova Gorica."
+    },
+    {
+      "author": "Gugganij",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cycle_path_Nova_Gorica_Slovenian-Italian_border_2023.jpg",
+      "width": 1920,
+      "original": [
+        4032,
+        2268
+      ],
+      "src": "./assets/images/towns/nova-gorica/photo-1.jpg",
+      "file": "Cycle path Nova Gorica Slovenian-Italian border 2023.jpg",
+      "caption": "The cycle path along the Slovenian-Italian border in Nova Gorica; the red line marks the border.",
+      "caption_sl": "Kolesarska pot ob slovensko-italijanski meji v Novi Gorici; rdeča črta označuje mejo."
+    },
+    {
+      "author": "Eleassar",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nova_Gorica.jpg",
+      "width": 1920,
+      "original": [
+        3648,
+        2434
+      ],
+      "src": "./assets/images/towns/nova-gorica/photo-2.jpg",
+      "file": "Nova Gorica.jpg",
+      "caption": "Nova Gorica and the plain towards the sea, from Sveta Gora.",
+      "caption_sl": "Nova Gorica in ravnina proti morju, s Svete Gore."
+    },
+    {
+      "author": "Johann Jaritz",
+      "licence": "CC BY-SA 3.0 at",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Nova_Gorica_0720069_71.jpg",
+      "width": 1920,
+      "original": [
+        4256,
+        2832
+      ],
+      "src": "./assets/images/towns/nova-gorica/photo-3.jpg",
+      "file": "Nova Gorica 0720069 71.jpg",
+      "caption": "The road bridge over the Soča at Solkan, with Nova Gorica behind.",
+      "caption_sl": "Cestni most čez Sočo v Solkanu, v ozadju Nova Gorica."
     }
   ],
   "hero": "./assets/images/towns/nova-gorica/hero.jpg",

@@ -97,11 +97,16 @@ const TEXT = {
   en: {
     crumbLabel: "Breadcrumb",
     routesHereTitle: "Routes from here",
-    routesHereLead: (town) => `Routes with their own page on Zyflow that start in ${town.name} or ride through it.`,
+    routesHereLead: (town) =>
+      towns.parts.variant(`${town.slug}:routes-here`, [
+        `Rides that start in ${town.name} or pass through, each written up on its own page.`,
+        `Pick a ride from ${town.name}: these routes start here or pass through, each with its own page.`,
+        `These routes start in ${town.name} or come through on the way, each on its own page.`,
+      ]),
     starts: "Starts here",
     passes: "Rides through",
     townsTitle: "Towns on this route",
-    townsLead: "Where the route starts, and the towns it rides through that have their own page.",
+    townsLead: "Where the ride starts, and the towns on the way that have their own page.",
     viewTown: "View town",
     signedPrice: (r) => `${r.km} km`,
     signedUnit: (r) => (r.climb ? ` · ${Number(r.climb).toLocaleString("en-GB")} m` : ""),
@@ -112,11 +117,16 @@ const TEXT = {
   sl: {
     crumbLabel: "Drobtinice",
     routesHereTitle: "Poti od tod",
-    routesHereLead: (town, where) => `Poti z lastno stranjo na Zyflowu, ki se začnejo ${where || `v kraju ${town.name}`} ali peljejo skozi.`,
+    routesHereLead: (town, where) =>
+      towns.parts.variant(`${town.slug}:routes-here`, [
+        `Poti, ki se začnejo ${where || `v kraju ${town.name}`} ali peljejo skozi, vsaka opisana na svoji strani.`,
+        `Izberi vožnjo: te poti se začnejo ${where || `v kraju ${town.name}`} ali peljejo skozi, vsaka ima svojo stran.`,
+        `Te poti se začnejo ${where || `v kraju ${town.name}`} ali vodijo skozi kraj, vsaka z lastno stranjo.`,
+      ]),
     starts: "Začetek tukaj",
     passes: "Pelje skozi",
     townsTitle: "Kraji na tej poti",
-    townsLead: "Kje se pot začne in skozi katere kraje z lastno stranjo pelje.",
+    townsLead: "Kje se vožnja začne in skozi katere kraje z lastno stranjo pelješ.",
     viewTown: "Poglej kraj",
     signedPrice: (r) => `${r.km} km`,
     signedUnit: (r) => (r.climb ? ` · ${Number(r.climb).toLocaleString("sl-SI")} m` : ""),
@@ -473,7 +483,10 @@ const fileHref = (p) => `.${p}.html`;
 
 function placeCrumb(kind, id, lang) {
   if (!id) return null;
-  // A country outside Slovenia links its town hub once that is built (towns.countryHubPath).
+  // A country outside Slovenia links its town hub once that is built (towns.countryHubPath);
+  // a region links its built region page (/cycling/gorenjska, /cycling/austria/carinthia) by the same slug.
+  const region = kind === "region" ? require("./regions").regionPageBySlug(id, lang) : null;
+  if (region) return region;
   const pagePath = (PLACE_PAGES[id] && PLACE_PAGES[id][lang]) || (kind === "country" ? towns.countryHubPath(id, lang) : "");
   return { name: placeLabel(kind, id, lang), path: pagePath || "" };
 }
@@ -500,6 +513,8 @@ function townCrumbs(town, lang) {
     placeCrumb("country", where.country, lang),
     // The statistical region's own page once it is built (Gorenjska), else the tourist region label.
     require("./regions").regionPageFor(town.region, lang) || placeCrumb("region", where.region, lang),
+    // A riding area with its own page that lists the town (Julian Alps for Bovec), between region and town.
+    require("./regions").areaPageForTown(town, lang),
     { name: town.name, path: towns.townPath(town, lang), current: true },
   ].filter(Boolean);
 }
@@ -590,7 +605,7 @@ function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = ""
   const t = text(lang);
   // No dash in page text (brand rule): "D2: Rateče → Ljubljana", the ends in the page's language.
   const ends = entry.ends ? entry.ends(lang) : { from: entry.from, to: entry.to };
-  const title = entry.code ? `${entry.code}: ${ends.from} → ${ends.to}` : entry.name;
+  const title = entry.code ? `${entry.code}: ${ends.from} → ${ends.to}` : towns.spokenName(ends.name || entry.name);
   const where = [placeLabel("region", entry.region, lang), placeLabel("country", entry.country, lang)].filter(Boolean).join(", ");
   // The route's cover (photo or map of the line) in the card's media slot, as on the featured loops.
   const media = entry.cover
@@ -609,7 +624,7 @@ function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = ""
             <h3 class="tour-card__name">${esc(title)}</h3>
             <div class="tour-card__meta"><span>${esc(`${entry.km} km`)}</span><span class="motif" aria-hidden="true"></span><span>${esc(t.signedKindLabel)}</span></div>
           </div>
-          <p class="tour-card__desc">${esc(ends.card || ends.name || entry.name)}</p>
+          <p class="tour-card__desc">${esc(ends.card || towns.spokenName(ends.name || entry.name))}</p>
           <div class="tour-card__foot">
             <p class="tour-card__price"><span>${esc(t.signedPrice(entry))}</span><span>${esc(t.signedUnit(entry))}</span></p>
             <a class="tour-card__cta" href="${href}"><span>${esc(t.viewRoute)}</span> <img src="./assets/images/icons/arrow-right-sm.svg" alt="" aria-hidden="true" /></a>

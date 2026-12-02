@@ -1,0 +1,13 @@
+{
+  "_note": "The country's own photo (one photo, one page; Jakob, 2026-12-01): its hub's hero and its card on the main hub. Chosen by hand on Wikimedia Commons, 2560 px.",
+  "hero": {
+    "src": "./assets/images/countries/austria/hero.jpg",
+    "author": "Giorgio Galeotti",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Drauradweg_-_Spittal_an_der_Drau,_Carinthia,_Austria_-_July_3,_2025_02.jpg",
+    "caption": "The Drau Cycle Path near Spittal an der Drau",
+    "caption_sl": "Dravska kolesarska pot pri Špitalu ob Dravi",
+    "caption_de": "Der Drauradweg bei Spittal an der Drau"
+  }
+}

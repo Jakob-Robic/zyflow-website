@@ -3,12 +3,12 @@
   "cover": {
     "kind": "photo",
     "src": "./assets/images/signed-routes/drava-cycle-route/cover.jpg",
-    "author": "Mstegar",
-    "licence": "CC BY-SA 4.0",
-    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:A_magical_morning_at_Ptuj_Castle.jpg",
-    "caption": "Ptuj Castle above the Drava",
-    "caption_sl": "Ptujski grad",
-    "chosen": "by hand: sight 82a1678a"
+    "author": "Jernej Furman from Maribor, Slovenia",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Drava_Valley_(42013786195).jpg",
+    "caption": "The Drava valley at Radlje ob Dravi",
+    "caption_sl": "Dravska dolina pri Radljah ob Dravi",
+    "chosen": "by hand: File:Drava_Valley_(42013786195).jpg (2026-12-01, one photo, one page: the old cover was a town page's sight photo)"
   }
 }

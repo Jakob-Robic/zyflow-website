@@ -11,8 +11,9 @@
 const fs = require("fs");
 const path = require("path");
 const towns = require("./towns");
+const { facilitiesLine, amenityFeature } = require("./stay-facilities");
 
-const { esc, cap, listAnd, listAndSl, slPl, shortHours, usefulDesc, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, TOWN_LANGS } = towns.parts;
+const { variant, fitDescription, slInPlaces, fitTitle, placeNames, esc, cap, listAnd, listAndSl, slPl, shortHours, usefulDesc, numberWord, longDate, shortDate, infoCard, cardSection, sightCard, TOWN_LANGS } = towns.parts;
 
 const REPO_ROOT = path.join(__dirname, "..", "..");
 const ROUTES_DIR = process.env.SIGNED_ROUTES_CONTENT || path.join(REPO_ROOT, "content/signed-routes");
@@ -20,7 +21,8 @@ const ROUTE_BASE = { en: "/tours", sl: "/sl/tours", de: "/de/tours" };
 const ROUTE_BLUE = "#2F6FD6"; // the map kit's route colour: one route, so the brand's own blue
 
 const km = (n) => `${n} km`;
-const metres = (n, lang = "en") => `${Number(n).toLocaleString({ sl: "sl-SI", de: "de-DE" }[lang] || "en-GB")} m`;
+// Slovenian groups thousands as the written text does ("1.287 m"), not "1287 m".
+const metres = (n, lang = "en") => `${new Intl.NumberFormat({ sl: "sl-SI", de: "de-DE" }[lang] || "en-GB", lang === "sl" ? { useGrouping: "always" } : {}).format(Number(n))} m`;
 const dist = (m, lang = "en") =>
   m >= 1000 ? `${(m / 1000).toFixed(1).replace(".", lang === "en" ? "." : ",")} km` : `${Math.max(10, Math.round(m / 10) * 10)} m`;
 const listAndDe = (items) => (items.length > 1 ? `${items.slice(0, -1).join(", ")} und ${items[items.length - 1]}` : items[0] || "");
@@ -37,9 +39,19 @@ function perTown(items) {
   }
   return [...out.entries()];
 }
-const perTownEn = (items) => listAnd(perTown(items).map(([town, n]) => (town ? `${n} in ${town}` : `${n} outside Slovenia`)));
-const perTownSl = (items) => perTown(items).map(([town, n]) => `${town || "zunaj Slovenije"} ${n}`).join(", ");
 const plural = (n, noun) => `${n} ${noun}${n === 1 ? "" : "s"}`;
+/** The towns of a list in ride order, each once; places abroad without a town are left out. */
+const townsOf = (items) => perTown(items).map(([town]) => town).filter(Boolean);
+/** "Ptuj (kilometre 45 and 46) and Maribor (kilometre 73)": where along the route, per town. */
+function kmByTown(items, lang) {
+  return perTown(items).map(([town]) => {
+    const kms = items.filter((s) => (s.town || "") === town).map((s) => s.km).sort((a, b) => a - b);
+    const list = lang === "sl" ? listAndSl(kms.map((k) => `${k}.`)) : listAnd(kms.map(String));
+    const where = lang === "sl" ? `${list} km` : `kilometre ${list}`;
+    const name = town || (lang === "sl" ? "zunaj Slovenije" : "outside Slovenia");
+    return `${name} (${where})`;
+  });
+}
 // Up to this many places a card names each one; above it, the card counts them per town (like the water card).
 const NAME_UP_TO = 4;
 
@@ -49,9 +61,20 @@ const TEXT = {
     home: "Home",
     crumb: "Routes",
     crumbHref: "./tours.html",
-    seoTitle: (r) => `${r.code && !r.named ? `${r.code} cycle route` : r.short}: ${r.from} to ${r.to}, ${r.km} km | Zyflow`,
+    seoTitle: (r) =>
+      fitTitle([
+        `${r.code && !r.named ? `${r.code} cycle route` : r.short}: ${r.from} to ${r.to}, ${r.km} km`,
+        `${r.code && !r.named ? `${r.code} cycle route` : r.short}: ${r.from} to ${r.to}`,
+        `${r.code || r.short}: ${r.from} to ${r.to}, ${r.km} km`,
+        `${r.code || r.short}: ${r.from} to ${r.to}`,
+      ]),
     seoDescription: (r) =>
-      `${r.short} by bike, ${r.from} to ${r.to}: ${r.km} km, about ${metres(r.climb_m)} of climbing. Where to stay, eat, refill water and fix your bike on the way.`,
+      fitDescription(`${r.slug}:seo`, [
+        `${r.short} by bike, ${r.from} to ${r.to}: ${r.km} km and about ${metres(r.climb_m)} of climbing, with places to stay, eat, refill and fix your bike on the way.`,
+        `${r.short} by bike, ${r.from} to ${r.to}: ${r.km} km and about ${metres(r.climb_m)} of climbing. Where to sleep, eat, refill and fix your bike on the way.`,
+        `${r.short}: ${r.km} km from ${r.from} to ${r.to}, about ${metres(r.climb_m)} of climbing, and where to stop for a bed, a meal or water.`,
+        `${r.short}, ${r.from} to ${r.to}: ${r.km} km and the stops on the way.`,
+      ]),
     title: (r) => `${r.code ? `${r.code} ` : ""}<br />${r.from} to ${r.to}`,
     lede: (r) => `${r.km} km from ${r.from} to ${r.to}, with about ${metres(r.climb_m)} of climbing.`,
     intro: (r) =>
@@ -73,7 +96,8 @@ const TEXT = {
     asideNote: "Ride it with the stops on your map in the app.",
     townsTitle: "Towns along the route",
     townFacts: (t) => [`Kilometre ${t.at_km}`, `${t.km_inside} km of the route`],
-    townDesc: (t, r) => `${t.km_inside} km of ${r.code || "the route"} run through ${t.name}.`,
+    // A town without its own page: the card's facts say where and how far; no filler line.
+    townDesc: () => "",
     viewTown: "View town",
     ofRoute: (r) => ` · of ${r.code || "the route"}`,
     atKm: (town, k) => (town ? `${town}, kilometre ${k}` : `Kilometre ${k}`),
@@ -96,49 +120,45 @@ const TEXT = {
     repairTitle: "Bike repair",
     chargeTitle: "E-bike charging",
     onRoute: " · along the route",
-    water: (r) =>
-      `${r.counts.water} public water points lie within 150 m of the route: ${listAnd(
-        Object.entries(r.water_by_town)
-          .filter(([, n]) => n)
-          .map(([town, n]) => `${n} in ${town}`)
-      )}.`,
+    water: (r) => {
+      const where = Object.entries(r.water_by_town).filter(([, n]) => n).map(([town]) => town);
+      if (!r.counts.water || !where.length) return "There is no public water point within 150 m of the route, so carry what you need.";
+      return variant(`${r.slug}:water`, [
+        `You can refill in ${listAnd(where)}: ${r.counts.water === 1 ? "one public water point lies" : `${r.counts.water} public water points lie`} within 150 m of the route.`,
+        `${r.counts.water === 1 ? "One public water point lies" : `${r.counts.water} public water points lie`} within 150 m of the route, in ${listAnd(where)}.`,
+      ]);
+    },
     repair: (r) => {
       const items = r.service.filter((s) => s.type !== "charging_station");
-      if (!items.length) return "There is no public repair point near the route.";
-      if (items.length > NAME_UP_TO) {
-        const shops = items.filter((s) => s.type === "bicycle_shop").length;
-        const stands = items.length - shops;
-        const kinds = listAnd([shops ? plural(shops, "bike shop") : "", stands ? plural(stands, "public repair stand") : ""].filter(Boolean));
-        return `${cap(kinds)} lie near the route: ${perTownEn(items)}.`;
-      }
-      return `${listAnd(
-        items.map((s) => `${s.type === "bicycle_shop" ? `${s.name} (bike shop)` : "a public repair stand"} ${s.town ? `in ${s.town}` : "outside Slovenia"} at kilometre ${s.km}`)
-      )}.`.replace(/^./, (c) => c.toUpperCase());
+      if (!items.length) return "There is no public repair point near the route, so carry what you need to fix a flat.";
+      const shops = items.filter((s) => s.type === "bicycle_shop").length;
+      const kinds = shops === items.length ? "bike shops" : shops ? "bike shops and public repair stands" : "public repair stands";
+      if (items.length > NAME_UP_TO) return `For repairs, there are ${kinds} near the route in ${listAnd(townsOf(items))}.`;
+      const one = (s) => `${s.type === "bicycle_shop" ? `the bike shop ${s.name}` : "a public repair stand"} (${s.town || "outside Slovenia"}, kilometre ${s.km})`;
+      return `For repairs: ${listAnd(items.map(one))}.`;
     },
     charge: (r) => {
       const items = r.service.filter((s) => s.type === "charging_station");
       if (!items.length) return "There is no public e-bike charger near the route, so leave with a full battery.";
-      if (items.length > NAME_UP_TO) {
-        return `${plural(items.length, "public e-bike charger")} lie near the route: ${perTownEn(items)}.`;
-      }
-      return `${listAnd(items.map((s) => `${s.name} ${s.town ? `in ${s.town}` : "outside Slovenia"} at kilometre ${s.km}, ${dist(s.m)} off the route`))}.`;
+      if (items.length > NAME_UP_TO) return `On an e-bike, you can charge near the route in ${listAnd(townsOf(items))}.`;
+      return `On an e-bike, you can charge near the route in ${listAnd(kmByTown(items, "en"))}.`;
     },
     faqTitle: "Common questions",
     faq: (r) => [
       {
         q: `How long is ${r.code || "the route"} and how much climbing is there?`,
-        a: `${r.km} km from ${r.from} to ${r.to}, with about ${metres(r.climb_m)} of climbing and ${metres(r.descent_m)} of descent.`,
+        a: `${r.km} km from ${r.from} to ${r.to}. You climb about ${metres(r.climb_m)} and come down about ${metres(r.descent_m)} on the way.`,
       },
       {
         q: `Where is the highest point of ${r.code || "the route"}?`,
-        a: `${metres(r.high_m)} above sea level, near kilometre ${r.high_at_km}${r.high_place ? ` by ${r.high_place}` : ""}.`,
+        a: `The top is at ${metres(r.high_m)}, near kilometre ${r.high_at_km}${r.high_place ? ` by ${r.high_place}` : ""}.`,
       },
       {
         q: `Which towns does ${r.code || "the route"} pass through?`,
-        a: `${listAnd(r.towns.map((t) => `${t.name} (${t.km_inside} km)`))}.`,
+        a: r.towns.length === 1 ? `${r.towns[0].name}.` : `In ride order: ${listAnd(r.towns.map((t) => t.name))}.`,
       },
       { q: `Where can I refill water on ${r.code || "the route"}?`, a: TEXT.en.water(r) },
-      { q: `Is there bike repair or e-bike charging on ${r.code || "the route"}?`, a: `Repair: ${TEXT.en.repair(r)} Charging: ${TEXT.en.charge(r)}` },
+      { q: `Is there bike repair or e-bike charging on ${r.code || "the route"}?`, a: `${TEXT.en.repair(r)} ${TEXT.en.charge(r)}` },
     ],
     photo: "Photo",
     hoursSite: "Hours on their website",
@@ -148,9 +168,20 @@ const TEXT = {
     home: "Domov",
     crumb: "Poti",
     crumbHref: "./sl/tours.html",
-    seoTitle: (r) => `${r.code && !r.named ? `Kolesarska pot ${r.code}` : r.short} ${slSpan(r)}, ${r.km} km | Zyflow`,
+    seoTitle: (r) =>
+      fitTitle([
+        `${r.code && !r.named ? `Kolesarska pot ${r.code}` : r.short} ${slSpan(r)}, ${r.km} km`,
+        `${r.code && !r.named ? `Kolesarska pot ${r.code}` : r.short} ${slSpan(r)}`,
+        `${r.code || r.short}: ${slSpan(r)}, ${r.km} km`,
+        `${r.code || r.short}: ${slSpan(r)}`,
+      ]),
     seoDescription: (r) =>
-      `${r.short} s kolesom, ${slSpan(r)}: ${r.km} km, približno ${metres(r.climb_m, "sl")} vzpona. Kje prespati, jesti, napolniti bidon in popraviti kolo.`,
+      fitDescription(`${r.slug}:seo`, [
+        `${r.short} s kolesom, ${slSpan(r)}: ${r.km} km in približno ${metres(r.climb_m, "sl")} vzpona. Kje ob poti prespati, jesti, natočiti vodo in popraviti kolo.`,
+        `${r.short}, ${slSpan(r)}: ${r.km} km in približno ${metres(r.climb_m, "sl")} vzpona, s prenočišči, hrano, vodo in servisom ob poti.`,
+        `${r.short} ${slSpan(r)}: ${r.km} km, približno ${metres(r.climb_m, "sl")} vzpona in postanki, kjer prespiš, poješ ali natočiš vodo.`,
+        `${r.short}, ${slSpan(r)}: ${r.km} km in postanki ob poti.`,
+      ]),
     title: (r) => `${r.code ? `${r.code} ` : ""}<br />${cap(slSpan(r))}`,
     lede: (r) => `${r.km} km ${slSpan(r)}, s približno ${metres(r.climb_m, "sl")} vzpona.`,
     intro: (r) =>
@@ -164,7 +195,7 @@ const TEXT = {
     asideItems: (r) => [
       slPl(r.counts.towns, ["kraj", "kraja", "kraji", "krajev"]),
       slPl(r.counts.stays, ["nastanitev", "nastanitvi", "nastanitve", "nastanitev"]),
-      `${r.counts.food} lokalov`,
+      slPl(r.counts.food, ["lokal", "lokala", "lokali", "lokalov"]),
       slPl(r.counts.water, ["točka s pitno vodo", "točki s pitno vodo", "točke s pitno vodo", "točk s pitno vodo"]),
       slPl(r.counts.repair, ["servisna točka", "servisni točki", "servisne točke", "servisnih točk"]),
       r.counts.chargers ? slPl(r.counts.chargers, ["polnilnica za e-kolesa", "polnilnici za e-kolesa", "polnilnice za e-kolesa", "polnilnic za e-kolesa"]) : "Brez polnilnice za e-kolesa",
@@ -172,7 +203,7 @@ const TEXT = {
     asideNote: "Prevozi jo s postanki na zemljevidu v aplikaciji.",
     townsTitle: "Kraji ob poti",
     townFacts: (t) => [`${t.at_km}. kilometer`, `${t.km_inside} km poti`],
-    townDesc: (t, r) => `Skozi občino ${t.name} vodi ${t.km_inside} km poti ${r.code || ""}`.trim() + ".",
+    townDesc: () => "",
     viewTown: "Poglej kraj",
     ofRoute: (r) => ` · poti ${r.code || ""}`.trimEnd(),
     atKm: (town, k) => (town ? `${town}, ${k}. km` : `${k}. km`),
@@ -194,37 +225,29 @@ const TEXT = {
     repairTitle: "Kolesarski servis",
     chargeTitle: "Polnjenje e-koles",
     onRoute: " · ob poti",
-    water: (r) =>
-      `${cap(slPl(r.counts.water, ["točka", "točki", "točke", "točk"]))} s pitno vodo je do 150 m od poti: ${listAndSl(
-        Object.entries(r.water_by_town)
-          .filter(([, n]) => n)
-          .map(([town, n]) => `${town} ${n}`)
-      )}.`,
+    water: (r) => {
+      const where = Object.entries(r.water_by_town).filter(([, n]) => n).map(([town]) => town);
+      if (!r.counts.water || !where.length) return "Do 150 m od poti ni javne točke s pitno vodo, zato vzemi dovolj s seboj.";
+      const points = `${towns.parts.slJe(r.counts.water)} ${slPl(r.counts.water, ["javna točka s pitno vodo", "javni točki s pitno vodo", "javne točke s pitno vodo", "javnih točk s pitno vodo"])}`;
+      return variant(`${r.slug}:water`, [
+        `Bidon napolniš ${slInPlaces(where)}: do 150 m od poti ${points}.`,
+        `Do 150 m od poti ${points}, ${slInPlaces(where)}.`,
+      ]);
+    },
     repair: (r) => {
       const items = r.service.filter((s) => s.type !== "charging_station");
-      if (!items.length) return "Ob poti ni javne servisne točke.";
-      if (items.length > NAME_UP_TO) {
-        const shops = items.filter((s) => s.type === "bicycle_shop").length;
-        const stands = items.length - shops;
-        const kinds = listAndSl(
-          [
-            shops ? slPl(shops, ["kolesarska trgovina s servisom", "kolesarski trgovini s servisom", "kolesarske trgovine s servisom", "kolesarskih trgovin s servisom"]) : "",
-            stands ? slPl(stands, ["javno servisno stojalo", "javni servisni stojali", "javna servisna stojala", "javnih servisnih stojal"]) : "",
-          ].filter(Boolean)
-        );
-        return `Ob poti: ${kinds} (${perTownSl(items)}).`;
-      }
-      return `${listAndSl(
-        items.map((s) => `${s.type === "bicycle_shop" ? `${s.name} (trgovina s servisom)` : "javno servisno stojalo"}, ${s.town || "zunaj Slovenije"}, ${s.km}. km`)
-      )}.`.replace(/^./, (c) => c.toUpperCase());
+      if (!items.length) return "Ob poti ni javne servisne točke, zato vzemi s seboj, kar potrebuješ za predrto gumo.";
+      const shops = items.filter((s) => s.type === "bicycle_shop").length;
+      const kinds = shops === items.length ? "kolesarske trgovine s servisom" : shops ? "kolesarske trgovine s servisom in javna servisna stojala" : "javna servisna stojala";
+      if (items.length > NAME_UP_TO) return `Za popravilo so ob poti ${kinds} ${slInPlaces(townsOf(items))}.`;
+      const one = (s) => `${s.type === "bicycle_shop" ? `kolesarska trgovina ${s.name}` : "javno servisno stojalo"} (${s.town || "zunaj Slovenije"}, ${s.km}. km)`;
+      return `Za popravilo: ${listAndSl(items.map(one))}.`;
     },
     charge: (r) => {
       const items = r.service.filter((s) => s.type === "charging_station");
       if (!items.length) return "Ob poti ni javne polnilnice za e-kolesa, zato se odpravi s polno baterijo.";
-      if (items.length > NAME_UP_TO) {
-        return `Ob poti: ${slPl(items.length, ["javna polnilnica za e-kolesa", "javni polnilnici za e-kolesa", "javne polnilnice za e-kolesa", "javnih polnilnic za e-kolesa"])} (${perTownSl(items)}).`;
-      }
-      return `${listAndSl(items.map((s) => `${s.name}, ${s.town || "zunaj Slovenije"}, ${s.km}. km, ${dist(s.m, "sl")} od poti`))}.`;
+      if (items.length > NAME_UP_TO) return `E-kolo lahko napolniš ob poti ${slInPlaces(townsOf(items))}.`;
+      return `E-kolo lahko napolniš ob poti: ${listAndSl(kmByTown(items, "sl"))}.`;
     },
     faqTitle: "Pogosta vprašanja",
     faq: (r) => {
@@ -232,15 +255,15 @@ const TEXT = {
       return [
         {
           q: `Kako dolga je ${name} in koliko je vzpona?`,
-          a: `${r.km} km ${slSpan(r)}, približno ${metres(r.climb_m, "sl")} vzpona in ${metres(r.descent_m, "sl")} spusta.`,
+          a: `${r.km} km ${slSpan(r)}. Med vožnjo se vzpneš za približno ${metres(r.climb_m, "sl")} in spustiš za približno ${metres(r.descent_m, "sl")}.`,
         },
         {
           q: `Kje je najvišja točka?`,
-          a: `${metres(r.high_m, "sl")} nadmorske višine, pri ${r.high_at_km}. kilometru${r.high_place ? ` (${r.high_place})` : ""}.`,
+          a: `Vrh je na ${metres(r.high_m, "sl")}, pri ${r.high_at_km}. kilometru${r.high_place ? ` (${r.high_place})` : ""}.`,
         },
-        { q: `Skozi katere kraje vodi ${name}?`, a: `${listAndSl(r.towns.map((t) => `${t.name} (${t.km_inside} km)`))}.` },
+        { q: `Skozi katere kraje vodi ${name}?`, a: r.towns.length === 1 ? `${r.towns[0].name}.` : `Po vrsti: ${listAndSl(r.towns.map((t) => t.name))}.` },
         { q: `Kje lahko ob poti napolnim bidon?`, a: TEXT.sl.water(r) },
-        { q: `Je ob poti kolesarski servis ali polnilnica za e-kolesa?`, a: `Servis: ${TEXT.sl.repair(r)} Polnjenje: ${TEXT.sl.charge(r)}` },
+        { q: `Je ob poti kolesarski servis ali polnilnica za e-kolesa?`, a: `${TEXT.sl.repair(r)} ${TEXT.sl.charge(r)}` },
       ];
     },
     photo: "Fotografija",
@@ -251,7 +274,12 @@ const TEXT = {
     home: "Start",
     crumb: "Routen",
     crumbHref: "./tours.html",
-    seoTitle: (r) => `${r.code && !r.named ? `Radroute ${r.code}` : r.short}: ${r.from} nach ${r.to}, ${r.km} km | Zyflow`,
+    seoTitle: (r) =>
+      fitTitle([
+        `${r.code && !r.named ? `Radroute ${r.code}` : r.short}: ${r.from} nach ${r.to}, ${r.km} km`,
+        `${r.code && !r.named ? `Radroute ${r.code}` : r.short}: ${r.from} nach ${r.to}`,
+        `${r.code || r.short}: ${r.from} nach ${r.to}`,
+      ]),
     seoDescription: (r) =>
       `${r.short} mit dem Rad, von ${r.from} nach ${r.to}: ${r.km} km, etwa ${metres(r.climb_m, "de")} Anstieg. Wo du unterwegs schläfst, isst, Wasser auffüllst und dein Rad reparierst.`,
     title: (r) => `${r.code ? `${r.code} ` : ""}<br />${r.from} nach ${r.to}`,
@@ -339,24 +367,41 @@ function localRoute(route, lang) {
   const label = (v) => labels[v] || v;
   const place = (p) => ({ ...p, kind: label(p.kind) });
   const written = route.text[lang] || {};
+  // Place names in this language through the one name map (Pula → Pulj, Villach → Beljak): stop
+  // lists, kilometres per town, place rows and the water count all show the same name as the title.
+  const name = (n) => (n ? placeNames.placeName(n, lang) : n);
+  const from = written.from || name(route.from);
+  const to = written.to || name(route.to);
+  const gen = (n) => (lang === "sl" ? placeNames.slGenitive(n) || undefined : undefined);
   return {
     ...route,
-    from: written.from || route.from,
-    to: written.to || route.to,
-    from_gen: written.from_gen,
+    from,
+    to,
+    from_gen: written.from_gen || gen(from),
     short: written.name || route.code || route.official_name,
     named: Boolean(written.name),
-    to_gen: written.to_gen,
+    to_gen: written.to_gen || gen(to),
+    high_place: name(route.high_place),
+    service: (route.service || []).map((x) => ({ ...x, town: name(x.town) })),
+    water_by_town: Object.fromEntries(
+      Object.entries(route.water_by_town || {}).reduce((acc, [town, n]) => {
+        const key = name(town);
+        const hit = acc.find(([k]) => k === key);
+        if (hit) hit[1] += n;
+        else acc.push([key, n]);
+        return acc;
+      }, [])
+    ),
     level: label(route.level),
     country: (route.country_names && route.country_names[lang]) || (lang === "sl" ? "Slovenija" : route.country),
     // Towns outside Slovenia take their page name in this language (Trst, Triest).
     towns: (route.towns || []).map((town) => {
       const page = towns.TOWNS.find((entry) => (entry.area_code || entry.slug) === town.area_code);
-      return page && page.names ? { ...town, name: page.names[lang] || town.name } : town;
+      return page && page.names ? { ...town, name: page.names[lang] || town.name } : { ...town, name: name(town.name) };
     }),
-    stays: route.stays.map(place),
-    food: route.food.map(place),
-    sights: route.sights.map((x) => ({ ...place(x), name: (x.names && x.names[lang]) || x.local_name || x.name, about: null })),
+    stays: route.stays.map((x) => ({ ...place(x), town: name(x.town) })),
+    food: route.food.map((x) => ({ ...place(x), town: name(x.town) })),
+    sights: route.sights.map((x) => ({ ...place(x), town: name(x.town), name: (x.names && x.names[lang]) || x.local_name || x.name, about: null })),
   };
 }
 
@@ -369,6 +414,14 @@ function loadRoutes(dir = ROUTES_DIR) {
     .filter((file) => fs.existsSync(file))
     .map((file) => {
       const route = JSON.parse(fs.readFileSync(file, "utf8"));
+      // Place names written all in capitals read in normal case ("PIZZERIA&GRILL KRAPEK" → "Pizzeria&Grill Krapek").
+      // Town names without a spaced dash ("Hoče - Slivnica" → "Hoče-Slivnica").
+      const town = placeNames.tidyTownName;
+      for (const key of ["stays", "food", "sights", "service"]) {
+        if (Array.isArray(route[key])) route[key] = route[key].map((p) => (p && p.name ? { ...p, name: placeNames.tidyPlaceName(p.name), ...(p.local_name ? { local_name: placeNames.tidyPlaceName(p.local_name) } : {}), ...(p.names ? { names: Object.fromEntries(Object.entries(p.names).map(([l, v]) => [l, placeNames.tidyPlaceName(v)])) } : {}), town: town(p.town) } : p));
+      }
+      route.towns = (route.towns || []).map((t) => ({ ...t, name: town(t.name) }));
+      route.water_by_town = Object.fromEntries(Object.entries(route.water_by_town || {}).map(([k, n]) => [town(k), n]));
       // photos.json (route_photos.py or a person; never written by the export): the cover,
       // and photos for sights whose encyclopedia entry has none, keyed by the start of the id.
       const photosFile = path.join(path.dirname(file), "photos.json");
@@ -456,6 +509,70 @@ function townPage(town, lang) {
 
 const townPhoto = (town, lang) => (townPage(town, lang) || {}).heroPhoto || null;
 
+/**
+ * One photo, one page (Jakob, 2026-11-30, confirmed 2026-12-01: "Yes, give each route its own
+ * photo"). A sight photo belongs to exactly one page:
+ *   1. a published town page that lists the sight (the town page shows every sight it lists);
+ *   2. else the route whose cover it is;
+ *   3. else the route that passes nearest to the sight (ties: slug order).
+ * A route page shows only the sight photos it owns; any other sight is a plain card. Town photos
+ * appear on a route page only as town cards, which link to the town page that owns them.
+ * Checked on the built site by test-photo-reuse.js.
+ */
+const photoKey = (image) => (image && (image.source || image.src)) || "";
+let sightOwners = null;
+function sightPhotoOwner(image) {
+  if (!sightOwners) {
+    sightOwners = new Map();
+    for (const town of towns.TOWNS) {
+      if (!towns.townLangs(town).length) continue;
+      for (const sight of town.sights || []) if (sight.image && sight.image.src && !sightOwners.has(photoKey(sight.image))) sightOwners.set(photoKey(sight.image), `town:${town.slug}`);
+    }
+    const published = ROUTES.filter((route) => routeLangs(route).length);
+    for (const route of published) {
+      const cover = routeCover(route);
+      if (cover && cover.kind !== "map" && !sightOwners.has(photoKey(cover))) sightOwners.set(photoKey(cover), `route:${route.slug}`);
+    }
+    const claims = published
+      .flatMap((route) => (route.sights || []).filter((sight) => sight.image && sight.image.src).map((sight) => ({ slug: route.slug, m: Number(sight.m) || 0, key: photoKey(sight.image) })))
+      .sort((a, b) => a.m - b.m || a.slug.localeCompare(b.slug));
+    for (const claim of claims) if (!sightOwners.has(claim.key)) sightOwners.set(claim.key, `route:${claim.slug}`);
+  }
+  return sightOwners.get(photoKey(image)) || null;
+}
+
+/** True when this route page shows the sight with its photo (it owns the photo). */
+const ownsSightPhoto = (route, sight) => Boolean(sight && sight.image && sight.image.src) && sightPhotoOwner(sight.image) === `route:${route.slug}`;
+
+/** A photo's caption in this language ("" when that language has none). */
+const captionIn = (photo, lang) => (lang === "en" ? photo.caption : photo[`caption_${lang}`]) || "";
+
+/**
+ * The photo under the intro (Jakob, 2026-11-30: "always place an image here"), always the route's
+ * own: its cover photo (shown nowhere else as content; route cards elsewhere link here), else the
+ * first sight photo it owns. The sight whose photo moved up is a plain card in the sights rail,
+ * so the page never shows one photo twice. A route with neither keeps the slot empty.
+ * Returns { photo, sightId }.
+ */
+function routeIntroPhoto(route) {
+  const cover = routeCover(route);
+  if (cover && cover.kind !== "map") {
+    const same = (route.sights || []).find((sight) => sight.image && photoKey(sight.image) === photoKey(cover));
+    return { photo: cover, sightId: same ? same.id : null };
+  }
+  const sight = (route.sights || []).find((x) => ownsSightPhoto(route, x));
+  return sight ? { photo: sight.image, sightId: sight.id } : { photo: null, sightId: null };
+}
+
+/** The intro photo with its caption in this language (a sight photo is captioned with the sight's name). */
+function introPhotoIn(route, lang) {
+  const { photo, sightId } = routeIntroPhoto(route);
+  if (!photo) return null;
+  const sight = sightId ? route.sights.find((x) => x.id === sightId) : null;
+  const sightName = sight ? (lang !== "en" && ((sight.names && sight.names[lang]) || sight.local_name)) || sight.name : "";
+  return { ...photo, caption: captionIn(photo, lang) || sightName || "" };
+}
+
 /** A town on the route: links to its town page where one is published in this language. */
 function townCard(town, route, t, lang) {
   const page = townPage(town, lang);
@@ -488,6 +605,7 @@ function placeCard(place, t, written) {
     name: place.name.split(" - ")[0],
     detail: t.placeDetail(place.town, place.km, dist(place.m, t.lang)),
     hours: shortHours(place.hours, t),
+    facilities: facilitiesLine(place.id, t.lang),
     desc: usefulDesc(aboutPlace(place, written, "")),
     lon: place.lon,
     lat: place.lat,
@@ -580,8 +698,10 @@ function renderBody(route, t, lang, written) {
     total > shown
       ? `\n        <p class="town-more--cards"><a class="link link--arrow" href="{{appStoreUrl}}" data-app-modal-open>${esc(t.more(total - shown, what))}</a></p>`
       : "";
+  const intro = introPhotoIn(route, lang);
+  const { sightId: movedId } = routeIntroPhoto(route);
   const sights = route.sights.map((sight) =>
-    sight.image
+    ownsSightPhoto(route, sight) && !(movedId && sight.id === movedId)
       ? sightCard(
           {
             ...sight,
@@ -612,9 +732,10 @@ function renderBody(route, t, lang, written) {
       title: t.practicalTitle,
       written: written.practical,
       cards: [
-        infoCard({ pin: "water_point", name: t.waterTitle, desc: t.water(route), value: String(route.counts.water), unit: t.onRoute }),
-        infoCard({ pin: "bicycle_repair", name: t.repairTitle, desc: t.repair(route), value: String(route.counts.repair), unit: t.onRoute }),
-        infoCard({ pin: "charging_station", name: t.chargeTitle, desc: t.charge(route), value: String(route.counts.chargers), unit: t.onRoute }),
+        // With a written paragraph above, the cards keep their figure: the sentences are the questions' answers below.
+        infoCard({ pin: "water_point", name: t.waterTitle, desc: written.practical ? "" : t.water(route), value: String(route.counts.water), unit: t.onRoute }),
+        infoCard({ pin: "bicycle_repair", name: t.repairTitle, desc: written.practical ? "" : t.repair(route), value: String(route.counts.repair), unit: t.onRoute }),
+        infoCard({ pin: "charging_station", name: t.chargeTitle, desc: written.practical ? "" : t.charge(route), value: String(route.counts.chargers), unit: t.onRoute }),
       ],
     }),
     sights.length ? cardSection({ id: "sights", title: t.sightsTitle, cards: sights, rail: sights.length > 3, written: written.sights }) : "",
@@ -624,6 +745,7 @@ function renderBody(route, t, lang, written) {
   <div class="container tour-body__layout">
     <div class="town-main">
       <p class="town-intro__text">${esc(written.intro || t.intro(route))}</p>
+${towns.figureHtml(intro)}
     </div>
 
     <aside class="tour-aside">
@@ -743,7 +865,10 @@ function signedRouteStructuredNodes(page, origin) {
         itemListElement: route.towns.map((town, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "City", name: town.name } })),
       },
     },
-    list("stays", (written.stays && written.stays.title) || t.staysTitle, route.stays.map(stop((p) => ({ Hotel: "Hotel", Guesthouse: "BedAndBreakfast", Hostel: "Hostel", Campsite: "Campground" })[p.kind] || "LodgingBusiness"))),
+    list("stays", (written.stays && written.stays.title) || t.staysTitle, route.stays.map((p) => ({
+      ...stop((x) => ({ Hotel: "Hotel", Guesthouse: "BedAndBreakfast", Hostel: "Hostel", Campsite: "Campground" })[x.kind] || "LodgingBusiness")(p),
+      ...amenityFeature(p.id, lang),
+    }))),
     list("food", (written.food && written.food.title) || t.foodTitle, route.food.map(stop((p) => (p.kind === "Café" ? "CafeOrCoffeeShop" : "Restaurant")))),
     list("sights", (written.sights && written.sights.title) || t.sightsTitle, route.sights.map((sight) => ({
       "@type": "TouristAttraction",
@@ -813,6 +938,23 @@ function routePageForRecords(ids, lang) {
   return linked ? pages.find((r) => r.slug === linked.slug) || null : null;
 }
 
+/**
+ * One length per route: a route record that has a page (its own records, or a link in
+ * _eu_registry.json) is as long as the page says, whether or not the page is published yet.
+ */
+function publishedPageForRecords(ids) {
+  // Only pages that are published (in English): an unwritten page's line can still be a fragment
+  // (tier 3), and a draft must not change what a live card says.
+  const pages = ROUTES.filter((r) => r.text && r.text.en && r.text.en.status === "published");
+  const own = pages.find((r) => (r.records || []).some((id) => ids.includes(id)));
+  return own || ids.map((id) => EU_LINKS[String(id).replace(/^osm-/, "")]).filter(Boolean).map((l) => pages.find((r) => r.slug === l.slug)).find(Boolean) || null;
+}
+
+function pageLengthForRecords(ids) {
+  const page = publishedPageForRecords(ids);
+  return page && Number(page.km) ? Number(page.km) : null;
+}
+
 function signedRouteLlmsLines(origin) {
   return signedRoutePages()
     .filter((page) => page.townLang === "en")
@@ -831,9 +973,14 @@ module.exports = {
   signedRouteHref,
   signedRouteLlmsLines,
   routeCover,
+  introPhotoIn,
+  ownsSightPhoto,
   signedRouteOgSources,
+  localRoute,
   // Shared with routes-places.js (the /tours list and the route ↔ town links).
   routeLangs,
   routePath,
   routePageForRecords,
+  pageLengthForRecords,
+  publishedPageForRecords,
 };

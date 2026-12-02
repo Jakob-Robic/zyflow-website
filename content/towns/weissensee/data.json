@@ -1020,7 +1020,21 @@
    "ref": "Kärnten Seen-Schleife",
    "from": "Greifenburg",
    "to": "Weißensee",
-   "climb_m": 350
+   "climb_m": 350,
+   "ends": {
+    "en": {
+     "from": "Greifenburg",
+     "to": "Weissensee"
+    },
+    "de": {
+     "from": "Greifenburg",
+     "to": "Weißensee"
+    },
+    "sl": {
+     "from": "Greifenburg",
+     "to": "Weißensee"
+    }
+   }
   },
   {
    "id": "osm-4863710",
@@ -1828,7 +1842,21 @@
    "ref": "W10",
    "from": "Weißensee",
    "to": "Weißensee",
-   "climb_m": 630
+   "climb_m": 630,
+   "ends": {
+    "en": {
+     "from": "Weissensee",
+     "to": "Weißensee"
+    },
+    "de": {
+     "from": "Weißensee",
+     "to": "Weißensee"
+    },
+    "sl": {
+     "from": "Weißensee",
+     "to": "Weißensee"
+    }
+   }
   },
   {
    "id": "osm-9963242",
@@ -2317,7 +2345,21 @@
    "ref": "W5",
    "from": "Weißensee",
    "to": "Weißensee",
-   "climb_m": 390
+   "climb_m": 390,
+   "ends": {
+    "en": {
+     "from": "Weissensee",
+     "to": "Weissensee"
+    },
+    "de": {
+     "from": "Weißensee",
+     "to": "Weißensee"
+    },
+    "sl": {
+     "from": "Weißensee",
+     "to": "Weißensee"
+    }
+   }
   },
   {
    "id": "osm-9963201",
@@ -2618,7 +2660,21 @@
    "ref": "W8",
    "from": "Weißensee",
    "to": "Stockenboi",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Weissensee",
+     "to": "Stockenboi"
+    },
+    "de": {
+     "from": "Weißensee",
+     "to": "Stockenboi"
+    },
+    "sl": {
+     "from": "Weißensee",
+     "to": "Stockenboi"
+    }
+   }
   },
   {
    "id": "osm-9993164",
@@ -2847,7 +2903,21 @@
    "ref": "W12",
    "from": "Weißensee",
    "to": "Weißensee",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Weissensee",
+     "to": "Weissensee"
+    },
+    "de": {
+     "from": "Weißensee",
+     "to": "Weißensee"
+    },
+    "sl": {
+     "from": "Weißensee",
+     "to": "Weißensee"
+    }
+   }
   }
  ],
  "featured": [],

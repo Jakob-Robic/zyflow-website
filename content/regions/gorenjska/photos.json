@@ -1,0 +1,12 @@
+{
+  "_note": "The region's own photo (one photo, one page; Jakob, 2026-12-01): its hero and its region card. Chosen by hand on Wikimedia Commons, 2560 px.",
+  "hero": {
+    "src": "./assets/images/regions/gorenjska/hero.jpg",
+    "author": "Dreamy Pixel",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jamnik_church_2015.jpg",
+    "caption": "The church at Jamnik above the Gorenjska plain",
+    "caption_sl": "Cerkev na Jamniku nad Gorenjsko ravnino"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/postojna/hero.jpg",
@@ -7,7 +7,53 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Nanos_in_spring.jpg",
-      "caption": "A gravel road through meadows towards the Nanos plateau near Razdrto, Municipality of Postojna."
+      "caption": "A gravel road through meadows towards the Nanos plateau near Razdrto, Municipality of Postojna.",
+      "caption_sl": "Makadamska cesta med travniki proti Nanosu pri Razdrtem, občina Postojna."
+    },
+    {
+      "author": "Tiia Monto",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Postojna_view6.jpg",
+      "width": 1920,
+      "original": [
+        4032,
+        3024
+      ],
+      "src": "./assets/images/towns/postojna/photo-1.jpg",
+      "file": "Postojna view6.jpg",
+      "caption": "Postojna in spring, from a hill above the town.",
+      "caption_sl": "Postojna spomladi, s hriba nad mestom."
+    },
+    {
+      "author": "Tiia Monto",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Postojna_view7.jpg",
+      "width": 1920,
+      "original": [
+        4032,
+        3024
+      ],
+      "src": "./assets/images/towns/postojna/photo-3.jpg",
+      "file": "Postojna view7.jpg",
+      "caption": "Rooftops in the centre of Postojna.",
+      "caption_sl": "Strehe v središču Postojne."
+    },
+    {
+      "author": "Tiia Monto",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Postojna_view.jpg",
+      "width": 1920,
+      "original": [
+        4032,
+        3024
+      ],
+      "src": "./assets/images/towns/postojna/photo-2.jpg",
+      "file": "Postojna view.jpg",
+      "caption": "Postojna and the wooded hills around it, in spring.",
+      "caption_sl": "Postojna in gozdnati griči okoli nje, spomladi."
     }
   ],
   "hero": "./assets/images/towns/postojna/hero.jpg",

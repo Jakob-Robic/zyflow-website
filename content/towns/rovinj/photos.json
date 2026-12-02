@@ -1,5 +1,5 @@
 {
- "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo.",
+ "_note": "2026-11-30: chosen by hand on Wikimedia Commons for a crisp hero (original at least 2,500 px wide, landscape), replacing the Wikidata image that was too small or portrait. Caption written from the file title and the photo. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "author": "Isiwal",
@@ -16,6 +16,54 @@
    "caption": "The old town and the church of St. Euphemia, from Valdibora.",
    "caption_de": "Die Altstadt mit der Kirche der hl. Euphemia, von Valdibora aus.",
    "caption_sl": "Staro mesto s cerkvijo sv. Evfemije, pogled z Valdibore."
+  },
+  {
+   "author": "Aquamunda",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2025_Blick_auf_Rovinj_(2).jpg",
+   "width": 1920,
+   "original": [
+    5932,
+    3143
+   ],
+   "src": "./assets/images/towns/rovinj/photo-2.jpg",
+   "file": "2025 Blick auf Rovinj (2).jpg",
+   "caption": "Colourful houses on the harbour of Rovinj in summer.",
+   "caption_de": "Bunte Häuser am Hafen von Rovinj im Sommer.",
+   "caption_sl": "Pisane hiše ob pristanišču v Rovinju poleti."
+  },
+  {
+   "author": "Mateusz Kamiński from Gdańsk, Poland",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boats_in_Rovinj_(43682081675).jpg",
+   "width": 1920,
+   "original": [
+    4288,
+    2848
+   ],
+   "src": "./assets/images/towns/rovinj/photo-3.jpg",
+   "file": "Boats in Rovinj (43682081675).jpg",
+   "caption": "Boats in Rovinj harbour below the old town.",
+   "caption_de": "Boote im Hafen von Rovinj unterhalb der Altstadt.",
+   "caption_sl": "Čolni v rovinjskem pristanišču pod starim mestnim jedrom."
+  },
+  {
+   "author": "Mateusz Kamiński from Gdańsk, Poland",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beach_(44541333012).jpg",
+   "width": 1920,
+   "original": [
+    4028,
+    2675
+   ],
+   "src": "./assets/images/towns/rovinj/photo-4.jpg",
+   "file": "Beach (44541333012).jpg",
+   "caption": "Rocks and pines at Kuvi beach, south of Rovinj.",
+   "caption_de": "Felsen und Pinien am Strand Kuvi südlich von Rovinj.",
+   "caption_sl": "Skale in bori na plaži Kuvi južno od Rovinja."
   }
  ]
 }

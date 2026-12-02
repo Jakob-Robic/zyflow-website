@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Brda's data and each place's own website. Needs a read by someone who knows Brda before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Brda.",
-  "intro": "Brda is a region of vineyard hills on the border with Italy, between Nova Gorica and Kanal ob Soči. Two signed routes cross it: the international road route Bimobis and the local route La valle dello Judrio. Dobrovo, Medana, Šmartno and Podsabotin are among the villages you pass.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Brda's data and each place's own website. Needs a read by someone who knows Brda before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "lede": "Ride Bimobis through the hills and eat where the wine is made.",
+  "intro": "Brda is a region of vineyard hills on the border with Italy, between Nova Gorica and Kanal ob Soči. Bimobis, an international road route, carries you through the middle, past Dobrovo and Medana. Šmartno and Podsabotin are among the villages on the way, and the local route La valle dello Judrio crosses a short stretch.",
   "routes": {
     "title": "Cycle routes through Brda",
-    "body": "Two signed routes pass through Brda, and Bimobis carries you through the middle. It is an international road route of 144 km, with 25 km inside Brda, passing Dobrovo and Medana. La valle dello Judrio is a local route of 24 km, 4 km of it in Brda."
+    "body": "Two signed routes cross Brda, and Bimobis does most of the work. It is an international road route of 144 km, and you ride 25 km of it here, through Dobrovo and Medana. La valle dello Judrio is a local route of 24 km, with 4 km in Brda."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "Brda has 8 places to stay, and the four below are on wine estates, a farm and a castle. B&B Bužinel is 12 metres from Bimobis, with a restaurant and its own wine under the same name. Alma Vista, 32 metres from the route, is a villa for up to six with a private pool, part of the Edi Simčič wine estate. Hotel Gredič, 780 metres from Bimobis, has its rooms inside the walls of a castle. Turistična kmetija Breg stands on a hill above the Idrija river, 146 metres from La valle dello Judrio."
+    "body": "The beds here sit on wine estates, on a farm and inside a castle. B&B Bužinel is 12 metres from Bimobis, with a restaurant and its own wine under the same name. Alma Vista, 32 metres from the route, is a villa for up to six with a private pool, part of the Edi Simčič wine estate. At Hotel Gredič you sleep inside the walls of a castle, 780 metres off Bimobis. Turistična kmetija Breg stands on a hill above the Idrija river, 146 metres from La valle dello Judrio. Brda has 8 places to stay."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "You have 10 places to eat in Brda, and three of them sit within 25 metres of Bimobis. In Medana, Ošterija Klinec cooks seasonal home food with organic wine from its own cellar. It opens Friday to Monday, so check the hours before you set off. Vino Modana, also in Medana, is mostly a fish kitchen, known for its mussels. Bužinel is 24 metres from the route. At the entrance to Brda in Podsabotin, Turistična kmetija Štanfel has a place to charge and store e-bikes."
+    "body": "Three kitchens sit within 25 metres of Bimobis. In Medana, Ošterija Klinec cooks seasonal home food with organic wine from its own cellar, but only from Friday to Monday. Vino Modana, also in Medana, is mostly a fish kitchen, known for its mussels. Bužinel is the third, right by the route. Where you enter Brda at Podsabotin, Turistična kmetija Štanfel has a place to charge and store e-bikes. You have 10 places to eat in all."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 11 public water points, and 6 of them are within 150 metres of a signed route. There is no public repair stand in Brda. The nearest bike shop is Cicli Buz, 8.4 km away. Riding an e-bike? Brda has one public charger, so plan your stops."
+    "body": "Six of Brda's 11 public water points are within 150 metres of a signed route, so you can refill as you go. There is no public repair stand, and the nearest bike shop is Cicli Buz, 8.4 km away. Brda has one public charger, so on an e-bike plan where you top up."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Brda has 13 sights, and Dobrovo Castle is the one right on your way. It stands 21 metres from Bimobis, in the village of the same name."
+    "body": "The stop right on your way is Dobrovo Castle, 21 metres from Bimobis in the village of the same name. Brda has 13 sights in all."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website on 2026-11-17. A place without a line shows its type and town. Not written: fb5908fb San Martin (its website now shows a travel agency with e-bike rental and rooms, not a hotel, restaurant or wine bar).",

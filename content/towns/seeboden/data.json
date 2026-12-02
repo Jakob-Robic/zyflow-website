@@ -1153,7 +1153,21 @@
    "ref": "R9",
    "from": "Gmünd in Kärnten",
    "to": "Spittal an der Drau",
-   "climb_m": 50
+   "climb_m": 50,
+   "ends": {
+    "en": {
+     "from": "Gmünd in Kärnten",
+     "to": "Spittal an der Drau"
+    },
+    "de": {
+     "from": "Gmünd in Kärnten",
+     "to": "Spittal an der Drau"
+    },
+    "sl": {
+     "from": "Gmünd in Kärnten",
+     "to": "Špital ob Dravi"
+    }
+   }
   },
   {
    "id": "osm-28605",
@@ -1398,7 +1412,21 @@
    "ref": "R2B",
    "from": "Seeboden am Millstätter See",
    "to": "Seeboden am Millstätter See",
-   "climb_m": 70
+   "climb_m": 70,
+   "ends": {
+    "en": {
+     "from": "Seeboden am Millstätter See",
+     "to": "Spittal an der Drau"
+    },
+    "de": {
+     "from": "Seeboden am Millstätter See",
+     "to": "Spittal an der Drau"
+    },
+    "sl": {
+     "from": "Seeboden",
+     "to": "Špital ob Dravi"
+    }
+   }
   }
  ],
  "featured": [],

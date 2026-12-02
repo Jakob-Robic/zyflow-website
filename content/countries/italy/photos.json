@@ -1,0 +1,13 @@
+{
+  "_note": "The country's own photo (one photo, one page; Jakob, 2026-12-01): its hub's hero and its card on the main hub. Chosen by hand on Wikimedia Commons, 2560 px.",
+  "hero": {
+    "src": "./assets/images/countries/italy/hero.jpg",
+    "author": "Marco Del Torchio 95",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Socchieve_and_the_Tagliamento_valley_seen_from_the_bell_tower_of_the_Pieve_di_Castoia.jpg",
+    "caption": "Socchieve and the Tagliamento valley in Carnia",
+    "caption_sl": "Socchieve in dolina Tilmenta v Karniji",
+    "caption_de": "Socchieve und das Tagliamento-Tal in Karnien"
+  }
+}

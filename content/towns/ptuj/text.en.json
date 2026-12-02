@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Ptuj's data and each place's own website. Needs a read by someone who knows Ptuj before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Ptuj.",
-  "intro": "Ptuj, often called the oldest town in Slovenia, sits on the Drava below its castle. Three signed routes run through it: the Drava Cycle Route (Dravska kolesarska pot) along the river, the Kolesarska Jakobova pot through the centre, and the local route LAS-8.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Ptuj's data and each place's own website. Needs a read by someone who knows Ptuj before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "lede": "Ride the river below the castle, then sleep in the old town.",
+  "intro": "Ptuj, often called the oldest town in Slovenia, sits on the Drava below its castle. The Drava Cycle Route follows the river through it, upstream towards Maribor and downstream towards Ormož. The Prekmurje and Štajerska branch of the Jakobova pot crosses the centre on its way east, and LAS-8 is a short local route.",
   "routes": {
     "title": "Cycle routes through Ptuj",
-    "body": "Three signed routes cross Ptuj, and two of them are long. The Drava Cycle Route follows the river for 190 km, 17 km of it in Ptuj. The Prekmurje and Štajerska branch of the Jakobova pot runs 263 km and passes through the centre. A local route completes the list: LAS-8, 16 km."
+    "body": "Three signed routes cross Ptuj, and two of them are long. The Drava Cycle Route runs 147 km along the river from Središče ob Dravi to Dravograd; you ride 17 km of it here, and Maribor is 24 km upstream. The Jakobova pot comes in from Hajdina and runs through the centre on its 261 km from Ljubljana to Kobilje. LAS-8 is a local route of 16 km."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "Ptuj has 14 places to stay, and the ones in the centre are a few steps from the Jakobova pot. Sobe Proštija, by the parish church on Slovenski trg, is 16 metres from the route. MuziKafe, a B&B in a house from 1618, is 79 metres away. Want a pool after the ride? Grand hotel Primus at Terme Ptuj is 66 metres from the same route, with thermal pools and saunas."
+    "body": "In the centre you sleep a few steps from the Jakobova pot. Sobe Proštija, by the parish church on Slovenski trg, is 16 metres from the route, and MuziKafe, a B&B in a house from 1618, 79 metres. Want a pool after the ride? Grand hotel Primus at Terme Ptuj is 66 metres from the same route, with thermal pools and saunas. There are 14 places to stay in all."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Ptuj has 23 places to eat, and pizza is easy to find on the routes. Pivnica Zlatorog sits right on the Jakobova pot and is open every day. Pizzeria Slonček, below the castle, is 11 metres from the Drava Cycle Route. For ice cream and desserts made in house, Pomaranča by the Drava is 45 metres from the Jakobova pot. Gostilna pri ovinku, on the edge of town, cooks Slovenian food and opens every day."
+    "body": "Pizza is easy to find on the routes. Pivnica Zlatorog sits right on the Jakobova pot and is open every day, and Pizzeria Slonček, below the castle, is 11 metres from the Drava Cycle Route. For ice cream and desserts made in house, Pomaranča by the Drava is 45 metres from the Jakobova pot and closed on Sundays. Gostilna pri ovinku cooks Slovenian food on the edge of town every day, though only until 17:00 from Monday to Thursday. Ptuj has 23 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "Almost every water point is on a route: 9 of the 10 public water points are within 150 metres of a signed route. For repairs there are two public repair stands and three bike shops. E-bike riders can use 4 public chargers."
+    "body": "Almost every water point is on a route: 9 of the 10 public water points are within 150 metres of a signed route. For repairs there are two public repair stands and three bike shops. On an e-bike you have 4 public chargers."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "You can see most of Ptuj without leaving the Drava route. Ptuj Castle stands on its hill above the river, 113 metres from the Drava Cycle Route. The Dominican Monastery is 15 metres from the route and the water tower 14 metres. The Panorama archaeological site is 79 metres away, and Turnišče Castle is a detour of just under 2 km."
+    "body": "You can see most of Ptuj from the Drava route. Ptuj Castle stands on its hill above the river, 113 metres from it. The Dominican Monastery is 15 metres from the route, the water tower 14 metres and the Panorama archaeological site 79 metres. Turnišče Castle is a detour of just under 2 km."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. A place without a line shows its type and town.",

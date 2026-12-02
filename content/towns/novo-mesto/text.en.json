@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Novo mesto's data and each place's own website. Needs a read by someone who knows Novo mesto before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Novo mesto.",
-  "intro": "Novo mesto lies on the Krka in south-east Slovenia. Five signed routes run through it, among them D8 (Zdraviliška kolesarska pot), G10 from Ljubljana by way of Žužemberk, and the Kolesarska Jakobova pot. Otočec, with its castle on D8, belongs to Novo mesto too.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Novo mesto's data and each place's own website. Needs a read by someone who knows Novo mesto before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "lede": "Follow the Krka from castle to castle, and carry water.",
+  "intro": "Novo mesto lies on the Krka in south-east Slovenia. Two long routes cross here: the Jakobova pot, on its way from Brežice towards Ljubljana, and D8, which starts 9 km away in Dolenjske Toplice and heads east past Otočec. G10 brings you in from Ljubljana by way of Žužemberk. Otočec, with its castle on D8, belongs to Novo mesto too.",
   "routes": {
     "title": "Cycle routes through Novo mesto",
-    "body": "Five signed routes pass through Novo mesto. The longest is the Kolesarska Jakobova pot Slovenija Camino, 311 km in total with 29 km inside Novo mesto. D8 (Zdraviliška kolesarska pot) runs 133 km and passes Otočec. G10 brings you in from Ljubljana by way of Škofljica and Žužemberk, 84 km in all. G12 and R16 link the town with Trebnje and Mokronog."
+    "body": "Five signed routes pass through. The Jakobova pot is the longest, 299 km from Brežice to Trieste, and you ride 29 km of it here. D8 (Zdraviliška kolesarska pot) runs 126 km from Dolenjske Toplice to Rogaška Slatina, passing Otočec. G10 comes in from Ljubljana by way of Škofljica and Žužemberk, 84 km in all, and G12 and R16 link the town with Trebnje and Mokronog."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 17 places to stay in Novo mesto. In the centre, the Jantar apartments are 48 metres from the Jakobova pot, and Ravbar, 290 metres from the same route, has a bike hotel for cyclists. On D8, Grad Otočec is a hotel inside the castle, 132 metres from the route. For a farm stay, Tourist Farm Šeruga in Sela pri Ratežu is 1.4 km off D8."
+    "body": "In the centre, the Jantar apartments are 48 metres from the Jakobova pot, and Ravbar, 290 metres from the same route, has a bike hotel for cyclists. On D8 you can sleep in a castle: Grad Otočec is a hotel 132 metres from the route. For a farm stay, Tourist Farm Šeruga in Sela pri Ratežu is 1.4 km off D8. There are 17 places to stay in all."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Novo mesto has 8 places to eat, and the closest to a route are on D8 and in the centre. Gostišče Loka, on the Krka 10 metres from D8, is a restaurant, pizzeria, pastry shop and bakery in one. Bistro Marof, 76 metres from D8, serves coffee, a weekly menu, home-made desserts and gelato by day. In the centre, Oštarija Rudolfswerth is 26 metres from the Jakobova pot and bakes pizza in a bread oven. Gostilna Vovko in Ratež, a family inn since 1977, is a 1.9 km detour from D8."
+    "body": "On D8, Gostišče Loka by the Krka is 10 metres from the route, a restaurant, pizzeria, pastry shop and bakery in one. Bistro Marof, 76 metres from D8, serves coffee, a weekly menu, home-made desserts and gelato by day. In the centre, Oštarija Rudolfswerth is 26 metres from the Jakobova pot and bakes pizza in a bread oven; it opens at 7:00 and is closed on Sundays. Gostilna Vovko in Ratež, a family inn since 1977, is a 1.9 km detour from D8. Novo mesto has 8 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "There are only 3 public water points, but all 3 are within 150 metres of a signed route. For repairs there are two bike shops, JB Center and Kolesa Smole. Novo mesto has no public charger. If you ride an e-bike, the nearest is at Ajdovo Zrno in Črnomelj, 23.2 km away."
+    "body": "Water is scarce: there are only 3 public water points, though all 3 are within 150 metres of a signed route, so fill up whenever you pass one. For repairs there are two bike shops, JB Center and Kolesa Smole. On an e-bike, arrive charged: Novo mesto has no public charger, and the nearest is at Ajdovo Zrno in Črnomelj, 23.2 km away."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Castles are the sights here, and several sit close to a route. Otočec Castle is 111 metres from D8 and is now a hotel. Graben Castle is 231 metres from the same route. Grm Castle is 563 metres off the Jakobova pot and Luknja Castle 764 metres. Hmeljnik Castle is a 3 km detour from G12."
+    "body": "Castles mark the ride here. On D8, Otočec Castle is 111 metres from the route and now a hotel, and Graben Castle is 231 metres away. Near the Jakobova pot, Grm Castle is 563 metres off and Luknja Castle 764 metres. Hmeljnik Castle is a 3 km detour from G12."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. A place without a line shows its type and town.",

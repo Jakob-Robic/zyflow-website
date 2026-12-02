@@ -1917,7 +1917,21 @@
    "ref": "241",
    "from": "Bale",
    "to": "Bale",
-   "climb_m": 650
+   "climb_m": 650,
+   "ends": {
+    "en": {
+     "from": "Bale",
+     "to": "Bale"
+    },
+    "de": {
+     "from": "Bale",
+     "to": "Bale"
+    },
+    "sl": {
+     "from": "Bale",
+     "to": "Bale"
+    }
+   }
   },
   {
    "id": "osm-2258970",
@@ -2417,7 +2431,21 @@
    "ref": "171",
    "from": "Funtana",
    "to": "Funtana",
-   "climb_m": 110
+   "climb_m": 110,
+   "ends": {
+    "en": {
+     "from": "Funtana",
+     "to": "Vrsar"
+    },
+    "de": {
+     "from": "Funtana",
+     "to": "Vrsar"
+    },
+    "sl": {
+     "from": "Funtana",
+     "to": "Vrsar"
+    }
+   }
   }
  ],
  "featured": [],

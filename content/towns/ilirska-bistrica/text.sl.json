@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Ilirski Bistrici.",
-  "intro": "Ilirska Bistrica leži v dolini Reke, pod snežniškimi gozdovi in griči Brkinov. Je mirno izhodišče sredi dolge občine, ki sega od Hrušice in Podgrada na jugozahodu do snežniških gozdov na severovzhodu. Prečka jo ena označena kolesarska pot: pot 10 (Medvedova dežela), označena pot za gorska kolesa skozi te gozdove.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "lede": "Zapusti dolino in se zapelji v snežniški gozd.",
+  "intro": "Ilirska Bistrica leži v dolini Reke, pod snežniškimi gozdovi in griči Brkinov. Kraj je mirno izhodišče, vožnja pa te čaka zgoraj v gozdu, kjer severovzhodni del občine prečka pot 10 (Medvedova dežela), označena pot za gorska kolesa. Občina je dolga, sega od Hrušice in Podgrada na jugozahodu do snežniških gozdov.",
   "routes": {
     "title": "Kolesarska pot skozi Ilirsko Bistrico",
-    "body": "Ilirsko Bistrico prečka ena označena kolesarska pot: pot 10 (Medvedova dežela), označena pot za gorska kolesa, dolga 117 km, od tega 30 km v občini. Pelje skozi gozdove na severovzhodu, mimo Gostišča Mašun, ki je 78 metrov od poti. Sam kraj je od nje precej oddaljen, zato vožnjo do gozda načrtuj pred odhodom."
+    "body": "Ilirsko Bistrico prečka ena označena pot, zanjo pa potrebuješ gorsko kolo. Pot 10 (Medvedova dežela) je dolga 117 km, od tega 30 km skozi gozdove na severovzhodu. Kraj je od nje precej oddaljen, zato vožnjo do gozda načrtuj pred odhodom. Gostišče Mašun, 78 metrov od poti, je dober postanek na poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Ilirska Bistrica ima 11 nastanitev, razporejenih po dolini in vaseh. Pension Patrik v Hrušici je družinski penzion s parkiriščem za avtodome in kavarno, 21,9 km od poti 10. Bližje kraju je Domačija Bubec v Brcah, 4 km od Ilirske Bistrice in 14,6 km od poti."
+    "body": "Ilirska Bistrica ima 11 nastanitev, razporejenih po dolini in vaseh. Najbližje kraju je Domačija Bubec v Brcah, 4 km od Ilirske Bistrice in 14,6 km od poti 10. Dlje proti jugozahodu, v Hrušici, je Pension Patrik, družinski penzion s parkiriščem za avtodome in kavarno, 21,9 km od poti."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ilirska Bistrica ima 8 krajev, kjer lahko ješ. Ob poti 10 stoji Gostišče Mašun, sredi snežniškega gozda in 78 metrov od poti. Blizu kraja Domačija Bubec peče na žaru sveže postrvi iz lastne ribogojnice, odprta pa je v petek zvečer ter ves dan v soboto in nedeljo."
+    "body": "Zunaj v gozdu je Gostišče Mašun postanek ob poti 10, z divjačino na jedilniku, odprto od torka do nedelje od 9.00 do 21.00. Blizu kraja Domačija Bubec peče na žaru sveže postrvi iz lastne ribogojnice, odprta pa je v petek zvečer ter ves dan v soboto in nedeljo. Vseh krajev, kjer lahko ješ, je 8."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Javnih točk s pitno vodo je 13, a nobena ni manj kot 150 metrov od označene poti, zato vzemi s seboj dovolj vode za gozd. Javnega servisnega stojala ni, sta pa v kraju dve kolesarski trgovini: Kolesar Bf, športna trgovina in servis, ter Velocenter Ilirska Bistrica. E-kolo lahko napolniš na 5 javnih polnilnicah."
+    "body": "Nobena od 13 javnih točk s pitno vodo ni manj kot 150 metrov od označene poti, zato vzemi s seboj dovolj vode za gozd. V kraju ni javnega servisnega stojala, sta pa dve kolesarski trgovini: Kolesar Bf in Velocenter Ilirska Bistrica. E-kolo lahko napolniš na 5 javnih polnilnicah."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Ilirska Bistrica ima 51 znamenitosti, večina jih je stran od označene poti. Grad Prem stoji nad vasjo Prem, 14,3 km od poti 10. Slap Sušec blizu kraja je 11,2 km od poti. Vsak je dober cilj za samostojen izlet iz Ilirske Bistrice."
+    "body": "Ilirska Bistrica ima 51 znamenitosti, večina jih je stran od gozdne poti. Grad Prem stoji nad vasjo Prem, 14,3 km od poti 10. Slap Sušec blizu kraja je od nje 11,2 km. Vsak je dober cilj za samostojen izlet iz kraja."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

@@ -1,28 +1,29 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Ends named Dolenjske Toplice and Rogaška Slatina (data ends: Gorenje Gradišče, Topole). Place lines written from data only: 2d53c38f (MC hostel Brežice: site shows only its name), 506a961d (Graben Castle: no website or Wikipedia entry).",
+  "card": "Along the Krka and the Sotla, from one spa town to another.",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Ends named Dolenjske Toplice and Rogaška Slatina (data ends: Gorenje Gradišče, Topole). Place lines written from data only: 2d53c38f (MC hostel Brežice: site shows only its name), 506a961d (Graben Castle: no website or Wikipedia entry). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "title": "D8: Dolenjske Toplice to Rogaška Slatina",
-  "lede": "126 km along the Krka and the Sotla, from one spa town to another.",
-  "intro": "D8 is Slovenia's spa cycle route, the Zdraviliška kolesarska pot. This page covers its main stretch: 126 km from Dolenjske Toplice down the Krka valley past Novo mesto, Kostanjevica na Krki and Brežice, then north along the Sotla to Podčetrtek and Rogaška Slatina. It is easy going for its length, with about 520 metres of climbing in all and a highest point of 370 m by Kunšperk at kilometre 93. The Ptuj to Poljčane part of D8 has its own page.",
+  "lede": "126 km from one spa town to another: down the Krka valley, then north along the Sotla to Rogaška Slatina.",
+  "intro": "D8 is Slovenia's spa cycle route, the Zdraviliška kolesarska pot, and this page covers its main stretch. You set off from Dolenjske Toplice at 185 m and ride down the Krka valley past Novo mesto and Kostanjevica na Krki to Brežice. There the route turns north along the Sotla and reaches its high point, 370 m by Kunšperk, at kilometre 93. From there you continue past Podčetrtek to Rogaška Slatina, 126 km and only about 520 metres of climbing from the start. The Ptuj to Poljčane part of D8 has its own page.",
   "towns": {
     "title": "Towns along the route",
-    "body": "You ride through 11 municipalities and past four spa towns: Dolenjske Toplice at the start, Šmarješke Toplice at kilometre 25, Podčetrtek at kilometre 101 and Rogaška Slatina at the end. Novo mesto has 16 km of the route, from kilometre 9. Brežice has by far the longest stretch, 39 km. The last 10 km belong to Rogaška Slatina."
+    "body": "Four spa towns mark the way: Dolenjske Toplice at the start, Šmarješke Toplice at kilometre 25, Podčetrtek at kilometre 101 and Rogaška Slatina at the end. In between, Novo mesto has 16 km from kilometre 9, and Brežice has by far the longest stretch, 39 km. Rogaška Slatina, the 11th municipality on the route, has the last 10 km."
   },
   "stays": {
     "title": "Where to stay along D8",
-    "body": "26 places to stay lie near the route. At the start there is a campsite at the spa in Dolenjske Toplice and a naturist campsite on the Krka. Grad Otočec, at kilometre 23, is a castle hotel on an island in the river. In Kostanjevica na Krki, the Vila Castanea B&B is 15 metres from the route at kilometre 46, and MC hostel Brežice is at kilometre 64."
+    "body": "At the start you can camp at the spa in Dolenjske Toplice or at a naturist campsite on the Krka. Grad Otočec, at kilometre 23, is a castle hotel on an island in the river. In Kostanjevica na Krki, Vila Castanea B&B is 15 metres from the route at kilometre 46, and MC hostel Brežice is at kilometre 64. In all, 26 places to stay lie near the route."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "15 places to eat lie near the route. Around Novo mesto you can stop at Pod Smrekco (kilometre 8), Gostišče Loka by the Krka (kilometre 14, 16 metres off) or Bistro Marof (kilometre 15). Gostilna Pohak at kilometre 57 is 15 metres from the route, and Huda bakes Neapolitan pizza in Brežice's old town at kilometre 64. At the end, Restavracija Bohor in Rogaška Slatina has fed guests since 1935."
+    "body": "Around Novo mesto you can stop at Pod Smrekco at kilometre 8, Gostišče Loka by the Krka at kilometre 14, 16 metres off, or Bistro Marof at kilometre 15. Gostilna Pohak at kilometre 57 is 15 metres from the route, and in Brežice's old town Huda bakes Neapolitan pizza at kilometre 64. At the end, Restavracija Bohor in Rogaška Slatina has fed guests since 1935. In all, 15 places to eat lie near the route."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "Water is thin on this route: 10 public water points within 150 metres, 4 in Brežice, 2 in Bistrica ob Sotli and 1 each in Novo mesto, Krško, Podčetrtek and Rogaška Slatina. There are none in Dolenjske Toplice or Straža, so start with full bottles. There are no public repair stands, only two bike shops: JB Center in Novo mesto at kilometre 16 and Prah bike in Brežice at kilometre 64. The one e-bike charger is also in Brežice at kilometre 64, 242 metres off. From there it is 62 km to the end, so leave with a full battery."
+    "body": "Start with full bottles: there is no public water in Dolenjske Toplice or Straža, and only 10 points within 150 metres of the whole route. Brežice has 4, Bistrica ob Sotli 2, and Novo mesto, Krško, Podčetrtek and Rogaška Slatina 1 each. There are no public repair stands, only two bike shops: JB Center in Novo mesto at kilometre 16 and Prah bike in Brežice at kilometre 64. The one e-bike charger is also in Brežice at kilometre 64, 242 metres off and 62 km before the end, so leave with a full battery."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Six stops, in the order you reach them. Graben Castle is in Novo mesto at kilometre 17. Otočec Castle, at kilometre 23, stands on an island in the Krka, 108 metres off. Brežice Castle is 38 metres from the route at kilometre 64, and the town's water tower is 229 metres off. Bizeljsko Castle comes at kilometre 92 and Podčetrtek Castle at kilometre 112."
+    "body": "Six stops, in the order you reach them. Graben Castle is in Novo mesto at kilometre 17. Otočec Castle, at kilometre 23, stands on an island in the Krka, 108 metres off. In Brežice, the castle is 38 metres from the route at kilometre 64 and the water tower 229 metres off. Then come Bizeljsko Castle at kilometre 92 and Podčetrtek Castle at kilometre 112."
   },
   "from": "Dolenjske Toplice",
   "to": "Rogaška Slatina",

@@ -1,20 +1,14 @@
 {
- "_note": "Photos for this route page, chosen by a person (2026-11-30, wave 1). cover: the route's cover on route cards and its share image, a Commons photo fetched at 1920 px through scripts/content-engine/eu/photos.py (passes the card rule). The export job never writes or deletes this file.",
- "cover": {
-  "kind": "photo",
-  "src": "./assets/images/signed-routes/fvg2-ciclovia-del-mare-adriatico/cover.jpg",
-  "author": "Michał Bulsa",
-  "licence": "CC BY-SA 4.0",
-  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Castello_di_Miramare_(Trieste)_(7).jpg",
-  "width": 1920,
-  "original": [
-   4608,
-   3456
-  ],
-  "caption": "Miramare Castle on the coast at Trieste.",
-  "caption_de": "Schloss Miramare an der Küste bei Triest.",
-  "caption_sl": "Grad Miramar na obali pri Trstu.",
-  "chosen": "by hand: sight 1bb7958c, a landmark on the route and not the hero of a town it passes"
- }
+  "_note": "Photos for this route page, chosen by a person (2026-11-30, wave 1). cover: the route's cover on route cards and its share image, a Commons photo fetched at 1920 px through scripts/content-engine/eu/photos.py (passes the card rule). The export job never writes or deletes this file.",
+  "cover": {
+    "kind": "photo",
+    "src": "./assets/images/signed-routes/fvg2-ciclovia-del-mare-adriatico/cover.jpg",
+    "author": "ThePhotografer",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Basilica_Patriarcale_(Aquileia)_-_Exterior.jpg",
+    "caption": "The basilica of Aquileia",
+    "caption_sl": "Bazilika v Ogleju",
+    "chosen": "by hand: File:Basilica_Patriarcale_(Aquileia)_-_Exterior.jpg (2026-12-01, one photo, one page: the old cover was a town page's sight photo)"
+  }
 }

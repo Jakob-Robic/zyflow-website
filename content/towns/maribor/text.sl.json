@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Mariboru.",
-  "intro": "Maribor leži ob Dravi pod Pohorjem, zato lahko kolesariš ob reki ali se zapelješ v hribe. Skozi mesto pelje devet označenih kolesarskih poti, med njimi EuroVelo 9 (od Baltika do Jadrana), Dravska kolesarska pot in STKP (Slovenska turnokolesarska pot). Na samem Pohorju so označene poti za gorska kolesa, kot sta Pohorje Flow Line in Okoli pohorskih smučišč.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "lede": "Reka skozi mesto, Pohorje pa tik nad njim.",
+  "intro": "Maribor leži ob Dravi pod Pohorjem, zato izbiraš med reko in hribi. Dravska kolesarska pot te pripelje s Ptuja in mesto zapusti gorvodno proti Rušam, EuroVelo 9 (od Baltika do Jadrana) pa prečka mesto na poti od Šentilja do Celja. Na samem Pohorju so označene poti za gorska kolesa, kot sta Pohorje Flow Line in Okoli pohorskih smučišč.",
   "routes": {
     "title": "Kolesarske poti skozi Maribor",
-    "body": "Skozi Maribor pelje devet označenih kolesarskih poti, zato se po označeni poti lahko pelješ ob reki ali v hribe. Dravska kolesarska pot meri 190 km ob Dravi, od tega 29 km v Mariboru. EuroVelo 9 (od Baltika do Jadrana) prečka mesto na 128 km dolgem odseku. Državna kolesarska pot D1 doda 15 km, STKP, 276 km dolga pot za gorska kolesa, pa 19 km. Na Pohorju sta za gorska kolesa označeni Pohorje Flow Line (7 km) in Okoli pohorskih smučišč (23 km). Severno od mesta je Kungoška kolesarska pot, 52 km dolga cestna pot."
+    "body": "Skozi Maribor pelje devet označenih poti. Dravska kolesarska pot meri 147 km ob reki od Središča ob Dravi do Dravograda, od tega 29 km tu; za Mariborom se vzpne do najvišje točke, 564 m pri Lovrencu na Pohorju. EuroVelo 9 (od Baltika do Jadrana) prečka mesto na svojih 121 km med Šentiljem in Celjem. D1 doda 15 km, STKP, 276 km dolga pot za gorska kolesa, pa 19 km. Na Pohorju sta za gorska kolesa označeni Pohorje Flow Line (7 km) in Okoli pohorskih smučišč (23 km). Severno od mesta je Kungoška kolesarska pot, 52 km dolga cestna pot."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Mariboru imaš 37 nastanitev, od hostla ob reki do hotelov na Pohorju. Hostel Pekarna na desnem bregu Drave blizu starega mestnega jedra je 386 metrov od Dravske kolesarske poti in rad sprejme kolesarje. Voziš gorsko kolo? Gozdna Villa Mari je 22 metrov od STKP ob vznožju Pohorja. Hotel Bellevue Pohorje stoji na vrhu kabinske žičnice, 50 metrov od poti Pohorje Flow Line. Mlada lipa, B&B na Pohorju, ima varno shrambo za kolesa."
+    "body": "Ob reki je Hostel Pekarna, na desnem bregu Drave blizu starega mestnega jedra, 386 metrov od Dravske kolesarske poti, in rad sprejme kolesarje. Voziš gorsko kolo? Gozdna Villa Mari je 22 metrov od STKP ob vznožju Pohorja. Hotel Bellevue Pohorje stoji na vrhu kabinske žičnice, 50 metrov od poti Pohorje Flow Line, Mlada lipa, B&B na Pohorju, pa ima varno shrambo za kolesa. Vseh nastanitev je 37."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Mariboru je 130 krajev, kjer lahko ješ, in več jih je kratko vožnjo od Drave. Fudo na Poštni ulici, 147 metrov od Dravske kolesarske poti, kuha iz lokalnih ekoloških sestavin in je ob nedeljah zaprt. Sedem (7), restavracija mariborske šole za gostinstvo in turizem, je 61 metrov od EuroVelo 9 in ponuja degustacijski meni. Za vietnamsko hrano je Ngon 131 metrov od Dravske kolesarske poti. Cantante Tabor na Taboru streže kubanske jedi in koktajle."
+    "body": "Blizu reke Fudo na Poštni ulici kuha iz lokalnih ekoloških sestavin, 147 metrov od Dravske kolesarske poti, ob nedeljah pa je zaprt. Ngon, 131 metrov od iste poti, streže vietnamsko hrano. Sedem (7), restavracija mariborske šole za gostinstvo in turizem, je 61 metrov od EuroVelo 9 in ponuja degustacijski meni; od ponedeljka do srede zapre ob 17.00. Cantante Tabor na Taboru streže kubanske jedi in koktajle pozno v noč. V Mariboru je 130 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "V Mariboru je 29 javnih točk s pitno vodo, a le 6 jih je manj kot 150 metrov od označene poti, zato napolni bidon, kadar le lahko. Za popravila imaš 16 možnosti: eno javno servisno stojalo in 15 kolesarskih trgovin s servisom. Voziš e-kolo? Maribor ima 5 javnih polnilnic."
+    "body": "Bidon napolni, kadar le lahko: le 6 od 29 javnih točk s pitno vodo v Mariboru je manj kot 150 metrov od označene poti. S popravili ni težav, saj je tu eno javno servisno stojalo in 15 kolesarskih trgovin s servisom. Za e-kolo je na voljo 5 javnih polnilnic."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Večina mariborskih znamenitosti je ob reki, le nekaj metrov od Dravske kolesarske poti. Vodni stolp, obrambni stolp iz leta 1555, je 19 metrov od poti, Stara trta pa 20 metrov. Nekdanja sinagoga, danes muzej, je 29 metrov od iste poti, Kužno znamenje pa 126 metrov. Mariborski grad je 203 metre od EuroVelo 9."
+    "body": "Večina znamenitosti je ob reki, le nekaj metrov od Dravske kolesarske poti, zato se ob vožnji skozi mesto pelješ mimo vseh. Vodni stolp, obrambni stolp iz leta 1555, je 19 metrov od poti, Stara trta pa 20 metrov. Nekdanja sinagoga, danes muzej, je 29 metrov stran, Kužno znamenje pa 126 metrov. Ob EuroVelo 9 je Mariborski grad 203 metre od poti, Dvorec Betnava pa 185 metrov."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

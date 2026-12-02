@@ -22,7 +22,7 @@
 
 **Responsible for content:** Jakob Robič, address as above
 
-**Websites:** [zyflow.eu](http://zyflow.eu), [app.zyflow.eu](http://app.zyflow.eu), [navigate.zyflow.eu](http://navigate.zyflow.eu)
+**Websites:** [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu), [navigate.zyflow.eu](https://navigate.zyflow.eu)
 
 **Contact point for authorities and users (EU Digital Services Act, Art. 11 and 12):** [legal@zyflow.eu](mailto:legal@zyflow.eu); languages: English, Slovenian
 

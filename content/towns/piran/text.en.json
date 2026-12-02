@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Piran's data and the places' own websites. Needs a read by someone who knows Piran before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Piran.",
-  "intro": "Piran covers the south-western tip of the Slovenian coast. It takes in the walled old town on its point, Portorož and Lucija along the bay, Strunjan to the north and the salt pans at Sečovlje. Parenzana and EuroVelo 8 pass through, with the national routes D1, from Koper to Sečovlje, and D 6. Seven of the eight K loops of the Enjoy the Hinterland guide that pass through start in Piran's own villages: Lucija, Seča, Padna and Sveti Peter.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Piran's data and the places' own websites. Needs a read by someone who knows Piran before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "lede": "Ride the last of the Slovenian coast, then climb inland.",
+  "intro": "Piran covers the south-western tip of the Slovenian coast: the walled old town on its point, Portorož and Lucija along the bay, Strunjan to the north and the salt pans at Sečovlje. Parenzana and EuroVelo 8 run along the coast, and here Parenzana rides its last Slovenian kilometres before it heads on to Poreč. Inland, seven of the K loops of the Enjoy the Hinterland guide start in Piran's own villages: Lucija, Seča, Padna and Sveti Peter.",
   "routes": {
     "title": "Cycle routes through Piran",
-    "body": "Twelve signed routes cross Piran: two international routes, two national ones and eight local loops. Parenzana (119 km in total) and EuroVelo 8 follow the coast, and D1 runs 30 km between Koper and Sečovlje. On a road bike, take K13 (The challenge of Istria), an 80 km loop from Lucija, or K8 (Through the hinterland of Izola), 50 km from Izola. For a trekking bike, K12 (From Portorož for a coffee to Izola) is 27 km from Lucija. K14 (Over the slopes of Korte) is 15 km from Seča. K10, K11 and K15 are for mountain bikes."
+    "body": "Twelve signed routes cross Piran: two international, two national and eight local loops. Parenzana, 118 km in all, and EuroVelo 8 follow the coast, and D1 runs 30 km between Koper and Sečovlje. On a road bike, K13 (The challenge of Istria) is an 80 km loop from Lucija, and K8 (Through the hinterland of Izola) a 50 km one from Izola. On a trekking bike, K12 (From Portorož for a coffee to Izola) is 27 km from Lucija, and K14 (Over the slopes of Korte) 15 km from Seča. K10, K11 and K15 are for mountain bikes."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "Piran has 62 places to stay, from hostels in the old town to beach hotels and campsites. Barbara, a beach hotel in Fiesa, is 24 metres from K12, and Grand Hotel Portorož is 62 metres from K13 on the promenade. Want to sleep inside the walls? Hostel Piran and Miracolo di Mare are both within about 100 metres of K12. For a tent, Avtokamp Strunjan is 58 metres from K13."
+    "body": "Sleep by the sea and the loops start close by. Barbara, a beach hotel in Fiesa, is 24 metres from K12, and Grand Hotel Portorož is on the promenade, 62 metres from K13. Want to sleep inside the walls? Hostel Piran and Miracolo di Mare are both within about 100 metres of K12. For a tent, Avtokamp Strunjan is 58 metres from K13. Piran has 62 places to stay."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Piran has 68 places to eat, many of them in the old town along K12. PiranArt on the waterfront, 133 metres from the route, makes its own pasta, bread and gelato. Porta Marciana cooks Italian food 53 metres from K12. Riding K13 inland? Gostilna Na burji is 8 metres from it. In Portorož, Pizzeria Santalucia is open every day from 11:00 to 22:00, 243 metres from K10."
+    "body": "In the old town, food sits along K12. PiranArt on the waterfront, 133 metres from the route, makes its own pasta, bread and gelato and is open around the clock. Porta Marciana cooks Italian food 53 metres from K12 and is closed on Mondays. Riding K13 inland? Gostilna Na burji is 8 metres from it, open on Monday, Thursday and Friday evenings and from noon at weekends. In Portorož, Pizzeria Santalucia is open every day from 11:00 to 22:00, 243 metres from K10. You have 68 places to eat in all."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "Of Piran's 23 public water points, 16 are within 150 metres of a signed route. There are three public repair stands, and two bike shops: Bike Art in Portorož and Luna Šport in Piran. Piran has 6 public chargers if your e-bike needs a top-up."
+    "body": "Sixteen of Piran's 23 public water points are within 150 metres of a signed route. There are three public repair stands and two bike shops, Bike Art in Portorož and Luna Šport in Piran. If your e-bike needs a top-up, Piran has 6 public chargers."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Piran has 39 sights, and most of the old town is within a few minutes' walk of K12. The Sergej Mašera Maritime Museum, in the Gabrielli Palace, is 7 metres from the route. The Venetian House stands 8 metres away. Climb to the Walls of Piran, 108 metres off K12, for the view over the town. On the way, you pass old town gates such as the Dolfin Gate and the First Rašpor Gate."
+    "body": "Most of the old town is a few minutes' walk from K12. The Sergej Mašera Maritime Museum, in the Gabrielli Palace, is 7 metres from the route, and the Venetian House 8 metres. Climb to the Walls of Piran, 108 metres off K12, for the view over the town, and you pass old gates such as the Dolfin Gate and the First Rašpor Gate on the way. Piran has 39 sights in all."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website on 2026-11-17. A place without a line shows its type and town.",

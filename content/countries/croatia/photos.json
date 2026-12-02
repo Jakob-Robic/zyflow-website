@@ -1,0 +1,13 @@
+{
+  "_note": "The country's own photo (one photo, one page; Jakob, 2026-12-01): its hub's hero and its card on the main hub. Chosen by hand on Wikimedia Commons, 2560 px.",
+  "hero": {
+    "src": "./assets/images/countries/croatia/hero.jpg",
+    "author": "Jernej Furman from Slovenia",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antique_city_Motovun_Croatia_Istria._Picturesque_panorama_age-old_village_at_hill_with_pink_cloud_and_sunny_light_and_authentic_home_with_red_tegular_roof_and_green_vineyard_garden_(52829706953).jpg",
+    "caption": "The hill town of Motovun in inland Istria",
+    "caption_sl": "Motovun na griču v notranjosti Istre",
+    "caption_de": "Das Bergstädtchen Motovun im Inneren Istriens"
+  }
+}

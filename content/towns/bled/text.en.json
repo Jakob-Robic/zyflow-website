@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-16 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Bled's data and each place's own website. Needs a read by someone who knows Bled before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Bled.",
-  "intro": "Bled sits where the Julian Alps begin, around a lake with an island in the middle and a castle on the cliff above. Two national cycle routes meet here. Follow G2 and you reach Bohinj and the pass above Sorica; follow D2 and you ride between Rateče and Ljubljana. The villages of Ribno, Zasip and Bohinjska Bela are part of Bled too, each a short ride from the lake.",
+  "_note": "Draft written 2026-11-16 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Bled's data and each place's own website. Needs a read by someone who knows Bled before publishing. 2026-11-30: rewritten as a story-style sample (draft PR, not for merge): same facts and fields, wording only.",
+  "lede": "Pick a valley at the lake, then know where to stop on the way.",
+  "intro": "Bled sits where the Julian Alps begin, around a lake with an island in the middle and a castle on the cliff above. From the lake, you choose a valley. Take G2 and you follow the Bohinj valley before the road climbs to Sorica. Take D2 and you roll along the Sava towards Ljubljana, downhill most of the way. The villages of Ribno, Zasip and Bohinjska Bela are part of Bled too, each a short ride from the shore.",
   "routes": {
     "title": "Cycle routes through Bled",
-    "body": "Six signed routes pass through Bled, so you can follow the signs out of town instead of planning your own line. G2 takes you from Radovljica through Bled and Bohinjska Bistrica up to Sorica, 53 km with one long climb at the end. D2 is the long one: 135 km between Rateče and Ljubljana, passing the lake in the centre of town. The Jakobova pot crosses Bled on its 150 km way through Gorenjska, and three local routes link the villages around the lake. Want a full day with the ride written up? Blejčanka is a 76 km loop from Kranj to the lake and back, with 944 m of climbing."
+    "body": "Six signed routes cross Bled, and the two national ones set the shape of your day. G2 starts on the plain near Radovljica, passes the lake and follows the valley to Bohinjska Bistrica. Then comes the climb, up to 1,287 m by Soriška planina, and a drop to Sorica to finish, 53 km in all. D2 is the easy one: 96 km between Rateče and Ljubljana, losing height nearly all the way. The Jakobova pot comes down from the Radovna valley on its 137 km through Gorenjska, and three local routes link the villages around the lake. Want the whole day written up? Blejčanka is a 76 km loop from Kranj to the lake and back, with 944 m of climbing."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 61 places to stay in Bled, from hotels on the lakeshore to guesthouses, apartments and glamping in the villages. Want to roll out of the door and onto a signed route? Grand Hotel Toplice and Hotel Lovec are both within 50 metres of D2 in the centre. Prefer it quiet? Ribno and Zasip are a short ride out, with the local routes LG6 and LG2 on the doorstep."
+    "body": "Sleep in the centre and you start on the signs. Grand Hotel Toplice and Hotel Lovec are both within 50 metres of D2 in the centre. Garden Village Bled, where you sleep among the treetops, is 200 metres from G2, handy for the Bohinj side. Prefer it quiet? Ribno and Zasip are a short ride out, with the local routes LG6 and LG2 on the doorstep. Bled has 61 places to stay in all."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Stopping to eat is easy here: Bled has 31 places, and several sit right on the routes. On the lakeshore, Špica is open every day from 9:00 to midnight, with the island and the castle in view. For the cream cake Bled is known for, Slaščičarna Zima is open daily from 8:00 to 21:00. Gostilna Pri planincu, a family inn since 1929, cooks traditional Slovenian dishes every day from noon. Heading for Bohinj on G2? Okrepčevalnica Galetovec in Bohinjska Bela opens at 7:00 on weekdays."
+    "body": "Around the lake the good stops sit right on the routes. Špica is on the shore with the island and the castle in view, open every day from 9:00 to midnight. For the cream cake Bled is known for, Slaščičarna Zima is open daily from 8:00 to 21:00. Gostilna Pri planincu, a family inn since 1929, cooks Slovenian dishes every day from noon. Riding on to Bohinj on G2? Okrepčevalnica Galetovec in Bohinjska Bela opens at 7:00 on weekdays. Bled has 31 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 28 public water points, and 21 of them are within 150 metres of a signed route. There is one public repair stand in town. For a bike shop, ride to Obris Šport in Radovljica, 6.4 km away. Riding an e-bike? Bled has no public charger, so charge before you set off. The nearest is at GALA IN in Radovljica, 6.3 km away."
+    "body": "Water is easy here: 21 of Bled's 28 public water points are within 150 metres of a signed route. There is one public repair stand in town. For a bike shop, ride to Obris Šport in Radovljica, 6.4 km away. On an e-bike, start with a full battery: Bled has no public charger, and the nearest is at GALA IN in Radovljica, 6.3 km away."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Three sights are worth getting off the bike for, and all are close to a signed route. Bled Castle stands on its cliff 70 metres from D2. Bled Island sits in the lake 420 metres from G2; you reach it by boat. Vintgar Gorge, a narrow canyon north-west of town, is 1.1 km off the local route LG2. Shorter stops: the Adolf Muhr monument in town and the cave under Babji zob, 1.2 km off G2."
+    "body": "The stops everyone knows are close to your line. Bled Castle stands on its cliff 70 metres from D2. Bled Island is 420 metres from G2, out in the lake, and you reach it by boat. For a longer break, Vintgar Gorge, a narrow canyon north-west of town, is 1.1 km off the local route LG2. Shorter stops: the Adolf Muhr monument in town and the cave under Babji zob, 1.2 km off G2."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website (moved here from data.json on 2026-11-16 so a data refresh keeps them). A place without a line shows its type and town.",

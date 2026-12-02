@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Trieste.",
-  "intro": "Trieste lies at 2 m above sea level. Six signed cycle routes pass through Trieste, among them EuroVelo 8 stage 8 in Italy and Aida. You can choose from 69 places to stay and 347 places to eat that we could confirm, and refill at 249 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Flat along the water, or up onto the Karst.",
+  "intro": "Trieste lies at 2 m above sea level, right on the sea, and the coast routes run straight through. Coming from Muggia, you are only 7 km into the Ciclovia del Mare Adriatico when you reach town, with the long coast to Lignano Sabbiadoro still ahead. EuroVelo 8 passes through too, on its way to Muggia. For a harder day, the Ciclovia Variante del Carso climbs out of town towards Duino.",
   "routes": {
     "title": "Cycle routes through Trieste",
-    "body": "Six signed routes pass through Trieste, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 stage 8 in Italy runs for 25 of its 156 km through the municipality. Aida runs for 14 of its 942 km through the municipality. Kolesarska Jakobova pot Slovenija Camino runs for 11 of its 299 km through the municipality. One more is a local route around Trieste."
+    "body": "Along the coast, the riding is flat. The Ciclovia del Mare Adriatico runs 155 km from Muggia to Lignano Sabbiadoro with about 170 m of climbing, and its highest point is only 89 m, near Duino. EuroVelo 8 covers 156 km between San Michele al Tagliamento and Muggia. The Ciclovia Variante del Carso is the version with a climb: 43 km and about 350 m up. Six signed routes cross Trieste, among them the Kolesarska Jakobova pot and Aida, 942 km in all."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 69 confirmed places to stay in Trieste. DoubleTree by Hilton Trieste is 40 metres from Kolesarska Jakobova pot Slovenija Camino. Dependance Center Hotel is 50 metres from Ciclovia Variante del Carso (FVG2b)."
+    "body": "The DoubleTree by Hilton Trieste is 35 metres from the Jakobova pot. On the Karst route, the Dependance Center Hotel is about 50 metres off and Le Lavandere about 110 metres. To camp, Campeggio Obelisco is about 120 metres from the Jakobova pot. Trieste has 69 places to stay that we could confirm."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Trieste has 347 confirmed places to eat. Eppinger Caffè is 30 metres from Kolesarska Jakobova pot Slovenija Camino."
+    "body": "For coffee, Eppinger Caffè is about 30 metres from the Jakobova pot, open Monday to Saturday from 7:30 to 21:00, with ice cream and tables outside. Caffè degli Specchi, about 130 metres from EuroVelo 8, opens at 8:00 every day. For a meal on EuroVelo 8, Rossopomodoro has pizza and seafood 40 metres off, and Roadhouse, 45 metres off, is a steak house. Buffet L'Approdo, about 190 metres from the Jakobova pot, cooks regional food on weekdays from 9:00 to 20:00. We could confirm 347 places to eat in Trieste."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 249 public water points, and 75 of them are within 150 metres of a signed route. There are 11 repair points and bike shops in town. Riding an e-bike? Trieste has two public chargers marked for bikes."
+    "body": "Trieste has 249 public water points, and 75 of them are within 150 metres of a signed route. There are three public repair stations and eight bike shops. On an e-bike, two public chargers are marked for bikes."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Three sights are worth getting off the bike for. Miramare Castle is 400 metres from EuroVelo 8 stage 8 in Italy. Risiera di San Sabba is 570 metres from EuroVelo 8 stage 8 in Italy. Roman Theatre of Trieste is 110 metres from Kolesarska Jakobova pot Slovenija Camino."
+    "body": "EuroVelo 8 takes you past the Vittoria lighthouse, 90 metres off, and Miramare Castle, about 400 metres off. In the old town, the Roman Theatre is about 110 metres from the Jakobova pot, and the Arco di Riccardo, a Roman gate probably from the 1st century AD, about 230 metres."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

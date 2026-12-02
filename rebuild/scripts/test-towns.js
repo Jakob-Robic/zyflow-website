@@ -101,6 +101,26 @@ test("drafts are never indexed", () => {
   assert.match(out, /draft/i);
 });
 
+test("town texts give a route the same length as its card and its published page", () => {
+  const signed = require("./signed-routes");
+  for (const { slug, data } of towns) {
+    for (const lang of ["en", "sl"]) {
+      const file = path.join(TOWNS_DIR, slug, `text.${lang}.json`);
+      if (!fs.existsSync(file)) continue;
+      const text = JSON.parse(fs.readFileSync(file, "utf8"));
+      const words = [text.intro, ...["routes", "stays", "food", "practical", "sights"].map((k) => text[k] && text[k].body)].filter(Boolean).join(" ");
+      for (const route of data.routes) {
+        const page = signed.pageLengthForRecords([String(route.id)]);
+        if (!page || page === route.length_km) continue;
+        const key = route.code || route.name;
+        for (const sentence of words.split(/(?<=[.?!])\s/).filter((x) => x.includes(key))) {
+          assert.doesNotMatch(sentence, new RegExp(`\\b${route.length_km} km`), `${slug} ${lang}: ${key} is ${page} km on its page, the text says ${route.length_km}`);
+        }
+      }
+    }
+  }
+});
+
 test("every town page builds whole (preview with drafts)", async (t) => {
   const dist = buildDist({ TOWNS_PUBLIC: "true", TOWNS_DRAFTS: "true" });
   const hub = read(dist, "cycling.html");
@@ -144,8 +164,25 @@ test("every town page builds whole (preview with drafts)", async (t) => {
         assert.ok(Number(m[2]) >= 15, `a ${m[2]} km ${m[1].toLowerCase()} route in the route list`);
       }
       const more = Number((rail.match(/(\d+) more signed routes? in the app/) || [0, 0])[1]);
+      assert.doesNotMatch(rail, /with its own signs|z lastnimi oznakami|mit eigener Beschilderung/, "no filler line on route cards");
       const shortLocal = data.routes.filter((r) => r.length_km < 15 && !["International route", "National route"].includes(r.level));
       assert.ok(more >= shortLocal.length, `the ${shortLocal.length} short local routes are counted in the more link (says ${more})`);
+
+      // Route cards: the big figure is the route's own length, the stretch in town a small note
+      // (Jakob, 2026-11-30); never "12 km · in Poreč" as the figure.
+      for (const card of rail.match(/<article class="tour-card town-place"[\s\S]*?<\/article>/g) || []) {
+        const value = Number(((card.match(/tour-card__price">([\d,]+) km/) || [])[1] || "").replace(/,/g, ""));
+        const inside = Number((card.match(/(\d+) km in /) || [])[1]);
+        assert.ok(value && inside && value >= inside, `card figure is the route length (${value}), not the ${inside} km in town`);
+        assert.doesNotMatch(card, /tour-card__price">[^<]*<span> · in /, "no km-in-town as the card figure");
+        const name = ((card.match(/tour-card__name">([^<]+)</) || [])[1] || "").replace(/^[A-Z0-9 /.-]+ · /, "");
+        const words = name.match(/[A-Za-zÀ-ž]{2,}/g) || [];
+        assert.ok(words.length <= 3 || words.some((w) => w !== w.toUpperCase()), `all-caps route name: ${name}`);
+        assert.doesNotMatch(card, /\b(?:From|to) (?:Grad|Općina|Opcina|Comune di|Občina|Gemeinde|Marktgemeinde|Stadt) /, "administrative prefix in a route end");
+      }
+      for (const card of (rail.match(/<article class="tour-card town-place"[\s\S]*?<\/article>/g) || []).filter((c) => /Parenzana/.test(c) && /From /.test(c))) {
+        assert.match(card, /From Muggia to Poreč/, "Parenzana reads Muggia to Poreč, as on its page");
+      }
 
       // The map is on the page exactly once.
       assert.equal((html.match(/data-tour-map/g) || []).length, 1, "one map");

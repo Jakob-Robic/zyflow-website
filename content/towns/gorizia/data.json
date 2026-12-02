@@ -853,7 +853,21 @@
    "ref": "2. Gorizia - Gradisca d'Isonzo",
    "from": "Gradisca d'Isonzo",
    "to": "Gorizia",
-   "climb_m": 70
+   "climb_m": 70,
+   "ends": {
+    "en": {
+     "from": "Gradisca d'Isonzo",
+     "to": "Gorizia"
+    },
+    "de": {
+     "from": "Gradisca d'Isonzo",
+     "to": "Görz"
+    },
+    "sl": {
+     "from": "Gradisca d'Isonzo",
+     "to": "Gorica"
+    }
+   }
   },
   {
    "id": "osm-12632034",
@@ -1169,7 +1183,21 @@
    "ref": "1. Gorizia - Cormons/Collio",
    "from": "Gorizia",
    "to": "Cormons",
-   "climb_m": 80
+   "climb_m": 80,
+   "ends": {
+    "en": {
+     "from": "Gorizia",
+     "to": "Cormons"
+    },
+    "de": {
+     "from": "Görz",
+     "to": "Cormons"
+    },
+    "sl": {
+     "from": "Gorica",
+     "to": "Cormons"
+    }
+   }
   },
   {
    "id": "osm-2371598",
@@ -1436,7 +1464,23 @@
    "from": "Gorizia",
    "to": "Sacile",
    "climb_m": 560,
-   "page": "fvg3-ciclovia-pedemontana"
+   "page": "fvg3-ciclovia-pedemontana",
+   "ends": {
+    "en": {
+     "from": "Gorizia",
+     "to": "Sacile"
+    },
+    "de": {
+     "from": "Görz",
+     "to": "Sacile"
+    },
+    "sl": {
+     "from": "Gorica",
+     "to": "Sacile",
+     "from_gen": "Gorice",
+     "to_gen": "kraja Sacile"
+    }
+   }
   },
   {
    "id": "osm-3588154",
@@ -2181,7 +2225,21 @@
    "ref": null,
    "from": "Gorizia",
    "to": "Gorizia",
-   "climb_m": 270
+   "climb_m": 270,
+   "ends": {
+    "en": {
+     "from": "Gorizia",
+     "to": "Gorizia"
+    },
+    "de": {
+     "from": "Görz",
+     "to": "Gorizia"
+    },
+    "sl": {
+     "from": "Gorica",
+     "to": "Gorizia"
+    }
+   }
   },
   {
    "id": "osm-12452115",
@@ -2938,7 +2996,21 @@
    "ref": null,
    "from": "Gorizia",
    "to": "Gorizia",
-   "climb_m": 340
+   "climb_m": 340,
+   "ends": {
+    "en": {
+     "from": "Gorizia",
+     "to": "Gorizia"
+    },
+    "de": {
+     "from": "Görz",
+     "to": "Gorizia"
+    },
+    "sl": {
+     "from": "Gorica",
+     "to": "Gorizia"
+    }
+   }
   }
  ],
  "featured": [],

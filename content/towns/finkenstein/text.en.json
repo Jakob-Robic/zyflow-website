@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Finkenstein am Faaker See.",
-  "intro": "Finkenstein lies on the Faaker See, at 662 m above sea level. Six signed cycle routes pass through Finkenstein am Faaker See, among them Rosentalweg (R1C) and Radendorfer Radweg (R3E). You can choose from 36 places to stay and 16 places to eat that we could confirm, and refill at 17 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Ride the Rosentalweg, then stop at the castle ruin.",
+  "intro": "Finkenstein lies on the Faaker See, at 662 m above sea level. The Rosentalweg runs through it for 13 km on its way from Villach to St. Jakob im Rosental, so most of your riding here follows that line. From the west, the Radendorfer Radweg comes in from Arnoldstein. The other routes are marked loops, most of them for mountain bikes.",
   "routes": {
     "title": "Cycle routes here",
-    "body": "Six signed routes pass through Finkenstein am Faaker See, so you can follow the signs out of town instead of planning your own line. Rosentalweg (R1C) runs for 13 of its 18 km through the municipality. Radendorfer Radweg (R3E) runs for 6 of its 12 km through the municipality. Four more are local routes around Finkenstein am Faaker See. Three of them are marked for mountain bikes."
+    "body": "For an easy day, follow the Rosentalweg: 18 km from Villach with about 100 m of climbing. The Radendorfer Radweg is a 12 km link from Arnoldstein with about 70 m. The marked loops ask more. The Kopeinrunde is 15 km with about 220 m of climbing, and MTB Tour 3 climbs about 670 m in only 9 km. Six signed routes cross Finkenstein."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 36 confirmed places to stay in Finkenstein am Faaker See. Hotel Restaurant Baumgartnerhof is 40 metres from Transfer. Strandcamping Gruber is 150 metres from Rosentalweg (R1C)."
+    "body": "On the Rosentalweg you can camp: Strandcamping Gruber is about 150 metres from it and Anderwald about 190 metres. Pension Wochinz is about 230 metres off the same route. Hotel Restaurant Baumgartnerhof is 40 metres from the Transfer route, handy for the loops. Finkenstein has 36 places to stay that we could confirm."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Finkenstein am Faaker See has 16 confirmed places to eat. Mykonos is open every day from 12:00 to 24:00. Burgschenke is open Tuesday to Sunday, 10:00 to 21:00. Kirchenwirt is 20 metres from Rosentalweg (R1C)."
+    "body": "Three stops sit right on the Rosentalweg. The Kirchenwirt is 20 metres off, with regional food and tables outside. Mykonos, 30 metres off, is open every day from 12:00 to midnight. Guiseppe's Pizzeria opens at 17:00 from Tuesday to Thursday and at noon from Friday to Sunday. The Burgschenke at the Burgarena Finkenstein cooks regional food from Tuesday to Sunday, 10:00 to 21:00. We could confirm 16 places to eat in Finkenstein."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 17 public water points, and 5 of them are within 150 metres of a signed route. There are 3 repair points and bike shops in town. Riding an e-bike? Finkenstein am Faaker See has no public charger marked for bikes. The nearest is Wifi Villach Charging Station in Villach, 7.2 km away."
+    "body": "Finkenstein has 17 public water points, and five are within 150 metres of a signed route. There are two public repair stations, and GS E-Bike GmbH is the bike shop in town. There is no public charger marked for bikes; the nearest is in Villach, 7.2 km away."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "One sight is worth getting off the bike for. Burgruine Finkenstein is 430 metres from Transfer."
+    "body": "The ruins of Burg Finkenstein are about 430 metres from the Transfer route, worth the short detour."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

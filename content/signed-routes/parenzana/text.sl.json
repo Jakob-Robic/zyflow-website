@@ -1,29 +1,30 @@
 {
   "name": "Parenzana",
   "status": "published",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. Start named Milje (Muggia) because the data's start, Farnei, is taken to be part of Muggia: please check. Place lines written from data only: a716ec0a, 24764372, 7619a62b.",
+  "card": "Po stari železniški progi od Milj ob slovenski obali in čez Istro do Poreča.",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. Start named Milje (Muggia) because the data's start, Farnei, is taken to be part of Muggia: please check. Place lines written from data only: a716ec0a, 24764372, 7619a62b. 2026-11-30: preoblikovano kot vzorec v slogu zgodbe (osnutek PR, ne za združitev): ista dejstva in polja, le besedilo.",
   "title": "Parenzana: od Milj do Poreča",
-  "lede": "118 km po stari železniški progi, od italijanske meje ob slovenski obali in čez Istro do Poreča.",
-  "intro": "Parenzana sledi ozkotirni železnici, ki je med letoma 1902 in 1935 vozila med Trstom in Porečem. Ta stran se začne na italijanski meji pri Miljah, pelje ob slovenski obali skozi Koper, Izolo in Portorož ter čez hrvaško Istro do Poreča, 118 km dlje. Proga je bila speljana položno, a skupaj se nabere približno 770 metrov vzpona: od morja na obali do 309 m pri Grožnjanu na 62. kilometru. Podatki o krajih zajemajo le slovenski del. V Italiji in na Hrvaškem še vedno vidiš nastanitve, vodo, servis in znamenitosti, le brez krajev.",
+  "lede": "118 km po stari železniški progi: najprej obala, nato počasen vzpon v Istro in spust do Poreča.",
+  "intro": "Parenzana sledi ozkotirni železnici, ki je med letoma 1902 in 1935 vozila med Trstom in Porečem, zato so vzponi ves čas položni. Začneš ob morju na italijanski meji pri Miljah, po 4 km pa si v Sloveniji. Naslednjih 35 km te pelje skozi Koper, Izolo in Portorož do Sečoveljskih solin in na Hrvaško. Od tam proga zavije v Istro in se počasi vzpenja do najvišje točke, 309 m pri Grožnjanu na 62. kilometru. Od tam izgubljaš višino do Poreča, kjer si po 118 km in skupaj približno 770 metrih vzpona spet ob morju. Kartice krajev zajemajo slovenski del; v Italiji in na Hrvaškem še vedno vidiš nastanitve, vodo, servis in znamenitosti.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Tri slovenske občine si delijo 35 km poti. Prvi je Koper, s 15 km od 4. kilometra. Sledi Izola z 8 km od 18. kilometra, nato Piran z 12 km od 26. kilometra, mimo Strunjana, Portoroža in solin. Od tam naprej je pot vse do Poreča na Hrvaškem."
+    "body": "Pot prečka tri slovenske občine, eno za drugo, skupaj 35 km. Prvi je Koper, s 15 km od 4. kilometra. Sledi Izola z 8 km od 18. kilometra. Piran ima zadnjih 12 km od 26. kilometra, mimo Strunjana, Portoroža in solin. Od tam naprej kolesariš po Hrvaškem vse do Poreča."
   },
   "stays": {
     "title": "Kje prespati ob Parenzani",
-    "body": "Ob poti je 20 nastanitev. Turistična kmetija Mlin pri Kopru je 56 metrov od poti na 9. kilometru. V Strunjanu, na 27. kilometru, sta kamp v krajinskem parku in Hotel Oleander nad solinami. V Portorožu, na 28. in 29. kilometru, izbiraš med Hotelom Palace s petimi zvezdicami in apartmaji Ananina."
+    "body": "Turistična kmetija Mlin, kmetija med vinogradi pri Kopru, je 56 metrov od poti na 9. kilometru. V Strunjanu, okoli 27. kilometra, lahko kampiraš v krajinskem parku ali prespiš v Hotelu Oleander ob solinah. Kilometer ali dva naprej, v Portorožu, izbiraš med Hotelom Palace s petimi zvezdicami in apartmaji Ananina. Ob poti je skupaj 20 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ob poti je 33 krajev, kjer lahko ješ. Gostišče Trattoria Turk na 9. kilometru odpre opoldne, ob četrtkih je zaprto. V Kopru je Snack Bar 1964 na 17. kilometru 53 metrov od poti in vsak dan odprt do polnoči. V Izoli so okoli 21. kilometra trije predlogi, od pice iz krušne peči do rib. V Portorožu se na 28. kilometru ustaviš v kavarni Cacao na kavo, sladoled ali torto."
+    "body": "Gostišče Trattoria Turk na 9. kilometru odpre opoldne, ob četrtkih je zaprto. V Kopru je Snack Bar 1964 na 17. kilometru 53 metrov od poti in vsak dan odprt do polnoči. Okoli 21. kilometra ti Izola ponudi tri predloge, od pice iz krušne peči do rib. V Portorožu se na 28. kilometru ustavi v kavarni Cacao na kavo, sladoled ali torto. Ob poti je skupaj 33 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Do 150 metrov od poti je 24 javnih točk s pitno vodo: 8 v Kopru, 4 v Izoli, 6 v Piranu in še 6 zunaj Slovenije. Javna servisna stojala so tik ob poti na 5. in 6. kilometru v Kopru, na 30. v Piranu in na 34. pri Sečoveljskih solinah, naprej pa še na 60., 97., 116. in 118. kilometru. Kolesarske trgovine najlaže najdeš v Kopru in Izoli; Bike Art v Piranu je 36 metrov od poti na 29. kilometru, Bike & gift shop Parenzana pa stoji ob poti na 96. kilometru. Voziš e-kolo? Šest polnilnic je označenih za kolesa: dve blizu začetka na 1. kilometru, tri v Kopru na 5., 13. in 16. kilometru ter ena na Hrvaškem na 56. kilometru."
+    "body": "Na slovenskem delu z vodo ni skrbi: v Kopru, Izoli in Piranu je do 150 metrov od poti 18 javnih točk s pitno vodo, naprej pa še 6. Javna servisna stojala so tik ob poti na 5. in 6. kilometru v Kopru, na 30. v Piranu in na 34. pri Sečoveljskih solinah, nato pa še na 60., 97., 116. in 118. kilometru. Kolesarske trgovine najlaže najdeš v Kopru in Izoli; Bike Art v Piranu je 36 metrov od poti na 29. kilometru, Bike & gift shop Parenzana pa stoji ob poti na 96. kilometru. Z e-kolesom imaš šest polnilnic, označenih za kolesa: dve blizu začetka, tri v Kopru na 5., 13. in 16. kilometru, zadnjo pa na Hrvaškem na 56. kilometru, 6 km pred najvišjo točko pri Grožnjanu."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Šest postankov, po vrsti, kot prideš do njih. V Kopru, približno kilometer od poti na 16. kilometru, si na starem glavnem trgu stojita nasproti Pretorska palača in Loža, v bližnji palači Belgramoni Tacco pa je pokrajinski muzej. Ostanki rimskega pristanišča Haliaetum so pri Izoli na 23. kilometru. Muzej solinarstva v Sečoveljskih solinah je 752 metrov od poti na 40. kilometru. Globoko v Istri je jama Baredine 451 metrov od poti na 110. kilometru."
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Na 16. kilometru, približno kilometer od poti, si na starem glavnem trgu v Kopru stojita nasproti Pretorska palača in Loža, v bližnji palači Belgramoni Tacco pa je pokrajinski muzej. Pri Izoli so na 23. kilometru ostanki rimskega pristanišča Haliaetum. Na 40. kilometru, ob meji, je Muzej solinarstva v Sečoveljskih solinah 752 metrov od poti. Zadnji je globoko v Istri: jama Baredine, 451 metrov od poti na 110. kilometru, 8 km pred Porečem."
   },
   "from": "Milje",
   "to": "Poreč",

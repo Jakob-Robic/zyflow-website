@@ -1,5 +1,5 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q6596, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q6596, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "src": "./assets/images/towns/gorizia/photo-1.jpg",
@@ -16,6 +16,54 @@
     3868,
     2590
    ]
+  },
+  {
+   "author": "Krzysztof Golik",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St_Ignatius_church_from_Castle_of_Gorizia.jpg",
+   "width": 1920,
+   "original": [
+    5532,
+    3557
+   ],
+   "src": "./assets/images/towns/gorizia/photo-2.jpg",
+   "file": "St Ignatius church from Castle of Gorizia.jpg",
+   "caption": "The church of Sant'Ignazio seen from Gorizia Castle.",
+   "caption_de": "Die Kirche Sant'Ignazio, von der Burg Görz aus gesehen.",
+   "caption_sl": "Cerkev sv. Ignacija z goriškega gradu."
+  },
+  {
+   "author": "Viator slovenicus",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gorizia-Gorica.JPG",
+   "width": 1920,
+   "original": [
+    2816,
+    2112
+   ],
+   "src": "./assets/images/towns/gorizia/photo-3.jpg",
+   "file": "Gorizia-Gorica.JPG",
+   "caption": "The red rooftops of Gorizia from above.",
+   "caption_de": "Die roten Dächer von Görz von oben.",
+   "caption_sl": "Rdeče strehe Gorice od zgoraj."
+  },
+  {
+   "author": "Luca3",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Panorama_Gorizia.JPG",
+   "width": 1920,
+   "original": [
+    2256,
+    1496
+   ],
+   "src": "./assets/images/towns/gorizia/photo-4.jpg",
+   "file": "Panorama Gorizia.JPG",
+   "caption": "Gorizia from the castle hill in spring.",
+   "caption_de": "Görz vom Burgberg aus im Frühling.",
+   "caption_sl": "Gorica z grajskega griča spomladi."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/radovljica/hero.jpg",
@@ -7,7 +7,38 @@
       "licence": "CC BY-SA 4.0",
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Radovljica_Gradi%C5%A1ka_pot_SW-Blick_auf_Save_und_Julische_Alpen_10042017_7434.jpg",
-      "caption": "The Sava valley and the Julian Alps from the Gradiška path in Radovljica."
+      "caption": "The Sava valley and the Julian Alps from the Gradiška path in Radovljica.",
+      "caption_sl": "Dolina Save in Julijske Alpe z Gradiške poti v Radovljici."
+    },
+    {
+      "author": "Hladnikm",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Panorama_Radovljice.jpg",
+      "width": 1920,
+      "original": [
+        3648,
+        2736
+      ],
+      "src": "./assets/images/towns/radovljica/photo-1.jpg",
+      "file": "Panorama Radovljice.jpg",
+      "caption": "Radovljica on its terrace above the Sava valley, on a summer evening.",
+      "caption_sl": "Radovljica na terasi nad dolino Save, na poletni večer."
+    },
+    {
+      "author": "Julien Maury",
+      "licence": "Public domain",
+      "licence_url": null,
+      "source": "https://commons.wikimedia.org/wiki/File:DSCF7597_(53371287004).jpg",
+      "width": 1920,
+      "original": [
+        6000,
+        3376
+      ],
+      "src": "./assets/images/towns/radovljica/photo-2.jpg",
+      "file": "DSCF7597 (53371287004).jpg",
+      "caption": "A painted house on Linhartov trg in the old town of Radovljica.",
+      "caption_sl": "Poslikana hiša na Linhartovem trgu v starem mestnem jedru Radovljice."
     }
   ],
   "hero": "./assets/images/towns/radovljica/hero.jpg",

@@ -1,5 +1,5 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q662080, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q662080, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "src": "./assets/images/towns/finkenstein/photo-1.jpg",
@@ -16,6 +16,54 @@
     3872,
     2592
    ]
+  },
+  {
+   "author": "Herzi Pinki",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mittagskogel-Kepa,_Aichwaldsee.jpg",
+   "width": 1920,
+   "original": [
+    3008,
+    2000
+   ],
+   "src": "./assets/images/towns/finkenstein/photo-2.jpg",
+   "file": "Mittagskogel-Kepa, Aichwaldsee.jpg",
+   "caption": "Aichwaldsee below the Mittagskogel in summer.",
+   "caption_de": "Der Aichwaldsee unter dem Mittagskogel im Sommer.",
+   "caption_sl": "Jezero Aichwaldsee pod Kepo poleti."
+  },
+  {
+   "author": "Niki.L",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Egg_am_Faaker_See.jpg",
+   "width": 1920,
+   "original": [
+    4608,
+    3456
+   ],
+   "src": "./assets/images/towns/finkenstein/photo-3.jpg",
+   "file": "Egg am Faaker See.jpg",
+   "caption": "Egg on the shore of the Faaker See.",
+   "caption_de": "Egg am Ufer des Faaker Sees.",
+   "caption_sl": "Egg ob Baškem jezeru."
+  },
+  {
+   "author": "Niki.L",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Faak_am_See_Ortschaft.jpg",
+   "width": 1920,
+   "original": [
+    4608,
+    3456
+   ],
+   "src": "./assets/images/towns/finkenstein/photo-4.jpg",
+   "file": "Faak am See Ortschaft.jpg",
+   "caption": "Faak am See and its fields, seen from Altfinkenstein castle.",
+   "caption_de": "Faak am See und seine Felder, von der Burg Altfinkenstein aus.",
+   "caption_sl": "Faak am See in polja, pogled z gradu Altfinkenstein."
   }
  ]
 }

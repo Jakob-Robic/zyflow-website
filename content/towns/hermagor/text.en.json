@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Hermagor.",
-  "intro": "The municipality is named after the town and the Pressegger See, and Hermagor lies at 602 m above sea level. Seven signed cycle routes pass through Hermagor, among them Gailtal Radweg R3 and Presseggersee Radweg (R3A). You can choose from 47 places to stay and 32 places to eat that we could confirm, and refill at 33 public water points.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Flat along the valley, or over 1,000 m up to the alms.",
+  "intro": "Hermagor lies at 602 m above sea level, and the municipality is named after the town and the Pressegger See. The Gailtal Radweg reaches it 21 km after its start in Kötschach-Mauthen and keeps running gently down the valley towards Villach. The lake has a loop of its own, and from town, mountain bike routes climb to the alms and even over to Italy.",
   "routes": {
     "title": "Cycle routes through Hermagor",
-    "body": "Seven signed routes pass through Hermagor, so you can follow the signs out of town instead of planning your own line. Gailtal Radweg R3 runs for 23 of its 85 km through the municipality. Presseggersee Radweg (R3A) runs for 13 of its 14 km through the municipality. Weissensee-Radweg (R3B) runs for 5 of its 13 km through the municipality. Four more are local routes around Hermagor. Three of them are marked for mountain bikes."
+    "body": "The Gailtal Radweg is the backbone: 85 km from Kötschach-Mauthen to Villach, with only about 50 m of climbing as it follows the valley down. The Presseggersee Radweg is a 14 km loop with about 30 m. The Weissensee-Radweg comes in from Gitschtal, 13 km and nearly flat. The climbs are on the mountain bike routes: the Poludniger Alm tour and HP3 each have about 1,090 m, and HP3 takes you 29 km to Pontebba in Italy. Seven signed routes cross Hermagor."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 47 confirmed places to stay in Hermagor. Gasthof Durnthaler is 10 metres from Gailtal Radweg R3. Booknassfeld is 70 metres from Gailtal Radweg R3."
+    "body": "Gasthof Durnthaler sits right on the Gailtal Radweg, a few metres from it, and the Booknassfeld apartments are about 70 metres off. By the lake, Lake & Mountain Resort Pressegger See is about 110 metres from the Presseggersee Radweg. Familienhotel Ramsi is about 350 metres from the valley route. We could confirm 47 places to stay in Hermagor."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Hermagor has 32 confirmed places to eat. Bärenwirt is 10 metres from Weissensee-Radweg (R3B)."
+    "body": "On the Weissensee-Radweg, the Bärenwirt is a few metres off with regional food, and Pizzeria Vinissimo is about 30 metres away, open on weekdays from 10:00 to 22:00 and on Sundays until 21:00. Near the valley route, Zum Alois has tables outside, about 330 metres off. Off the Madritsche tour, the Schlanitzeralm hut serves regional food about 1.3 km from the route. Hermagor has 32 places to eat that we could confirm."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "You can refill a bottle at 33 public water points, and 9 of them are within 150 metres of a signed route. There are 3 repair points and bike shops in town. Riding an e-bike? Hermagor has one public charger marked for bikes."
+    "body": "Hermagor has 33 public water points, and nine are within 150 metres of a signed route. There are two public repair stations, and Bikeparadies Härle is the bike shop. On an e-bike, one public charger is marked for bikes."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Three sights are worth getting off the bike for. Burgruine Khünburg is 1.2 km from Presseggersee Radweg (R3A). Golz is 900 metres from Radniger Alm (HP4). Schloss Möderndorf is 280 metres from Gailtal Radweg R3."
+    "body": "Schloss Möderndorf, about 280 metres from the Gailtal Radweg, is the easiest stop. On the Weissensee-Radweg, the ruins of Priessenegg castle are about 520 metres off, and from the Presseggersee Radweg the ruins of Burg Khünburg are about 1.2 km away. On the Radniger Alm tour, the Golz viewpoint is about 900 metres off the route."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

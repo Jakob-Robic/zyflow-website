@@ -92,7 +92,10 @@ function render(html, outRel) {
 
 function tourCover(slug) {
   const dir = path.join(ROOT, "assets/images/tours", slug);
-  const file = fs.existsSync(dir) && fs.readdirSync(dir).find((f) => /^cover\.(jpe?g|webp|png)$/i.test(f));
+  // og-cover.* is a share picture of its own where the page's cover does not suit a link preview
+  // (K53's only photo is a group portrait: its og-cover is the route line, from route-map-cover.js).
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir) : [];
+  const file = files.find((f) => /^og-cover\.(jpe?g|webp|png)$/i.test(f)) || files.find((f) => /^cover\.(jpe?g|webp|png)$/i.test(f));
   return file ? path.join(dir, file) : null;
 }
 

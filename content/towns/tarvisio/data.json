@@ -1510,7 +1510,23 @@
    "from": "Salzburg",
    "to": "Grado",
    "climb_m": 1470,
-   "page": "alpe-adria-radweg"
+   "page": "alpe-adria-radweg",
+   "ends": {
+    "en": {
+     "from": "Salzburg",
+     "to": "Grado"
+    },
+    "de": {
+     "from": "Salzburg",
+     "to": "Grado"
+    },
+    "sl": {
+     "from": "Salzburg",
+     "to": "Gradež",
+     "from_gen": "Salzburga",
+     "to_gen": "Gradeža"
+    }
+   }
   },
   {
    "id": "osm-16811911",
@@ -1790,7 +1806,21 @@
    "ref": null,
    "from": "Tarvisio",
    "to": null,
-   "climb_m": 690
+   "climb_m": 690,
+   "ends": {
+    "en": {
+     "from": "Tarvisio",
+     "to": "Tarvisio"
+    },
+    "de": {
+     "from": "Tarvis",
+     "to": "Tarvis"
+    },
+    "sl": {
+     "from": "Trbiž",
+     "to": "Trbiž"
+    }
+   }
   },
   {
    "id": "osm-195670",
@@ -2143,7 +2173,21 @@
    "ref": "FVG 1",
    "from": "Tarvisio",
    "to": "Grado",
-   "climb_m": 230
+   "climb_m": 230,
+   "ends": {
+    "en": {
+     "from": "Tarvisio",
+     "to": "Grado"
+    },
+    "de": {
+     "from": "Tarvis",
+     "to": "Grado"
+    },
+    "sl": {
+     "from": "Trbiž",
+     "to": "Gradež"
+    }
+   }
   },
   {
    "id": "osm-195678",
@@ -2296,7 +2340,21 @@
    "ref": "FVG1a",
    "from": null,
    "to": "Tarvisio",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Tarvisio",
+     "to": "Tarvisio"
+    },
+    "de": {
+     "from": "Tarvis",
+     "to": "Tarvis"
+    },
+    "sl": {
+     "from": "Trbiž",
+     "to": "Trbiž"
+    }
+   }
   }
  ],
  "featured": [],

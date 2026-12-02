@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
-  "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Pulju.",
-  "intro": "Pulj leži na 30 m nadmorske višine. V Pulju so 4 označene kolesarske poti, med njimi EuroVelo 8 na Hrvaškem in EuroVelo 9 v Istri. Izbiraš lahko med 25 preverjenimi nastanitvami in 97 lokali, bidon pa napolniš na 11 javnih točkah s pitno vodo.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "lede": "Konec EuroVela 9, z rimsko areno ob poti.",
+  "intro": "Pulj leži na 30 m nadmorske višine, na južnem koncu poti EuroVelo 9 v Istri. Če prideš po njej iz Buj, imaš za sabo 125 km in približno 1.040 m vzpona, čez najvišjo točko 436 m pri Pazinu. Skozi mesto pelje tudi EuroVelo 8, arena pa je le približno 150 metrov od te poti.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Pulju vodijo 4 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 1.124 km poti EuroVelo 8 na Hrvaškem jih skozi občino vodi 11. Od 125 km poti EuroVelo 9 v Istri jih skozi občino vodi 4. Poleg teh sta še 2 lokalni poti."
+    "body": "V mestu voziš po poti EuroVelo 8, ki skozi Pulj pelje 11 km. EuroVelo 9 tu prevozi svoje zadnje 4 km. Za lahko vožnjo je Great Brijun 13 km dolga lokalna pot, skoraj ravna. A three thousand year history pelje 38 km od Bal do Vodnjana, od tega 3 km po občini Pulj. Skozi Pulj vodijo 4 označene poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Pulju imaš 25 preverjenih nastanitev. Crazy House Hostel je 20 metrov od poti EuroVelo 8 na Hrvaškem."
+    "body": "Crazy House Hostel je 25 metrov od poti EuroVelo 8, Monte Zaro, še eno mladinsko prenočišče, pa približno 480 metrov. Hoteli, ki jih navajamo, so dlje: Park Plaza Verudela je približno 1,4 km od poti, Hotel Park Plaza Arena Pula pa približno 1,6 km. Za kampiranje je Fratarski približno 1,9 km stran. V Pulju smo preverili 25 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Pulju je 97 preverjenih lokalov, kjer lahko ješ. Bonaca Restaurant & Lounge Bar ima odprto vsak dan od 10.00 do 23.00. Furia Restaurant ima odprto vsak dan od 09.00 do 18.00. Bistro Plaža je 10 metrov od poti Great Brijun (314)."
+    "body": "Ob poti EuroVelo 8 je Bistro & Pizzeria Papillon približno 100 metrov stran, ob ponedeljkih zaprt. Pizzeria Jupiter, približno 150 metrov od poti, ima pico in hrvaške jedi ter mize zunaj. Restaurant Oaza odpre ob 9.00 od ponedeljka do sobote, Furia Restaurant pa vsak dan od 9.00 do 18.00 kuha ribe. Bistro Plaža stoji kar ob poti Great Brijun in ima odprto vsak dan od 10.00 do 18.30. Skupaj smo preverili 97 lokalov, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Bidon lahko napolniš na 11 javnih točkah s pitno vodo, od tega 3 točke ležijo manj kot 150 metrov od označene poti. V kraju so servisne točke in kolesarske trgovine, skupaj 3. Voziš e-kolo? V Pulju je 1 javna polnilnica za kolesa."
+    "body": "V Pulju je 11 javnih točk s pitno vodo, le tri pa so manj kot 150 metrov od označene poti, zato napolni bidon, ko lahko. Javne servisne postaje ni, so pa tri kolesarske trgovine: Bike Planet, Enduro bikes&stuff in TurboSport. Z e-kolesom lahko polniš na eni javni polnilnici, označeni za kolesa."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Puljska arena je 150 metrov od poti EuroVelo 8 na Hrvaškem. Dvojna vrata je 230 metrov od poti EuroVelo 8 na Hrvaškem. Arheološki muzej Istre je 270 metrov od poti EuroVelo 8 na Hrvaškem."
+    "body": "Rimski Pulj je kar ob poti EuroVelo 8. Puljska arena, rimski amfiteater, je približno 150 metrov stran, Dvojna vrata (Porta Gemina), mestna vrata iz 2. stoletja, pa približno 230 metrov. Blizu sta tudi dva muzeja: Zgodovinski in pomorski muzej Istre približno 230 metrov od poti in Arheološki muzej Istre približno 270 metrov."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

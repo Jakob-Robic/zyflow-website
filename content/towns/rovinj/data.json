@@ -2844,14 +2844,28 @@
    "ref": null,
    "from": "Rovinj",
    "to": "Kanfanar",
-   "climb_m": 270
+   "climb_m": 270,
+   "ends": {
+    "en": {
+     "from": "Rovinj",
+     "to": "Kanfanar"
+    },
+    "de": {
+     "from": "Rovinj",
+     "to": "Kanfanar"
+    },
+    "sl": {
+     "from": "Rovinj",
+     "to": "Kanfanar"
+    }
+   }
   },
   {
    "id": "osm-8870342",
    "osm_id": 8870342,
    "color": "#7C3AED",
-   "code": null,
-   "name": "212 A POSTCARD FROM ROVINJ",
+   "code": "212",
+   "name": "A postcard from Rovinj",
    "level": "Marked route",
    "kind": "bicycle",
    "length_km": 27,
@@ -3033,7 +3047,21 @@
    "ref": null,
    "from": "Kanfanar",
    "to": "Rovinj",
-   "climb_m": 120
+   "climb_m": 120,
+   "ends": {
+    "en": {
+     "from": "Kanfanar",
+     "to": "Rovinj"
+    },
+    "de": {
+     "from": "Kanfanar",
+     "to": "Rovinj"
+    },
+    "sl": {
+     "from": "Kanfanar",
+     "to": "Rovinj"
+    }
+   }
   },
   {
    "id": "osm-8881768",
@@ -3266,7 +3294,21 @@
    "ref": "221",
    "from": "Rovinj",
    "to": "Rovinj",
-   "climb_m": 0
+   "climb_m": 0,
+   "ends": {
+    "en": {
+     "from": "Rovinj",
+     "to": "Rovinj"
+    },
+    "de": {
+     "from": "Rovinj",
+     "to": "Rovinj"
+    },
+    "sl": {
+     "from": "Rovinj",
+     "to": "Rovinj"
+    }
+   }
   }
  ],
  "featured": [],
@@ -3331,7 +3373,7 @@
     "label": "villa-mara.net"
    },
    "near": {
-    "route": "212 A POSTCARD FROM ROVINJ",
+    "route": "212",
     "m": 390
    }
   },
@@ -3401,7 +3443,7 @@
     "label": "tugurio.hr"
    },
    "near": {
-    "route": "212 A POSTCARD FROM ROVINJ",
+    "route": "212",
     "m": 773
    },
    "hours": "Mo–Su 11:00–23:00",
@@ -3442,7 +3484,7 @@
     "label": "tripadvisor.com"
    },
    "near": {
-    "route": "212 A POSTCARD FROM ROVINJ",
+    "route": "212",
     "m": 235
    },
    "hours": "Mo–Su 09:00–23:00",

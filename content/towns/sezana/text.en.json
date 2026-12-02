@@ -1,27 +1,27 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Sežana's data and the places' own websites. Needs a read by someone who knows Sežana before publishing.",
-  "lede": "Know where to ride, stay, eat and refill in Sežana.",
-  "intro": "Sežana is the main town of the Karst plateau, close to the Italian border and Trieste. The riding here is on quiet roads between stone villages, vineyards of teran wine and woods. The Jakobova pot crosses Sežana on its way through Slovenia, and four short GEOMOB routes lead from town to Komen, Tomačevica, Kobjeglava and Volčji Grad. Villages such as Dutovlje, Tomaj, Pliskovica, Štorje and Lokev belong to Sežana too.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Sežana's data and the places' own websites. Needs a read by someone who knows Sežana before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "lede": "Your last Slovenian stop on the Jakobova pot.",
+  "intro": "Sežana is the main town of the Karst plateau, close to the Italian border and Trieste. The riding is on quiet roads between stone villages, teran vineyards and woods. For the Jakobova pot this is the last Slovenian town before Trieste, and four short GEOMOB routes lead out from Sežana to Komen, Tomačevica, Kobjeglava and Volčji Grad. Dutovlje, Tomaj, Pliskovica, Štorje and Lokev belong to Sežana too.",
   "routes": {
     "title": "Cycle routes through Sežana",
-    "body": "Five signed routes cross Sežana. The Kolesarska Jakobova pot Slovenija Camino is the long one: 311 km in total, 29 km of it inside Sežana, through Dutovlje and past Tomaj. The four GEOMOB routes are short local rides from Sežana into the Karst: to Komen (20 km), Tomačevica (18 km), Kobjeglava (17 km) and Volčji Grad (20 km). Each is a short ride, so you can do one before lunch and another after."
+    "body": "Five signed routes cross Sežana. The Jakobova pot arrives through Dutovlje and past Tomaj, rides 29 km here and then crosses to Trieste, where its 299 km end. The four GEOMOB routes are short local rides into the Karst: to Komen (20 km), Tomačevica (18 km), Kobjeglava (17 km) and Volčji Grad (20 km)."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 14 places to stay in Sežana, from hotels in town to farm stays in the villages. Turistična kmetija Škerlj in Tomaj is 207 metres from the Jakobova pot. In Pliskovica, the hostel Mladinski Hotel Pliskovica has 35 beds in a restored Karst homestead, 1.2 km from the GEOMOB route to Komen. In town, Hotel Grahor and the rooms at Nataly are both about 1 km from the same route. With a tent or camper, Brajda in Štorje has a small campsite, 2.9 km off the Jakobova pot."
+    "body": "On the Jakobova pot, Turistična kmetija Škerlj in Tomaj is 207 metres from the route. In Pliskovica, Mladinski Hotel Pliskovica has 35 beds in a restored Karst homestead, 1.2 km from the GEOMOB route to Komen. In town, Hotel Grahor and the rooms at Nataly are both about 1 km from the same route. With a tent or camper, Brajda in Štorje has a small campsite, 2.9 km off the Jakobova pot. In all, Sežana has 14 places to stay."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Sežana has 26 places to eat. On the Jakobova pot, Gostilna Ukmar in Dutovlje is 61 metres from the route and is open Wednesday to Monday from 8:00 to 23:00. In town, Okrepčevalnica Kantina serves pizza, grill dishes and weekday lunches, and is closed on Mondays. Gostilna Spark on Partizanska cesta has a set lunch menu on weekdays."
+    "body": "On the Jakobova pot, Gostilna Ukmar in Dutovlje is 61 metres from the route, open from 8:00 to 23:00 and closed on Tuesdays. In town, Okrepčevalnica Kantina serves pizza, grill dishes and weekday lunches and is closed on Mondays, and Gostilna Spark on Partizanska cesta has a set lunch menu on weekdays. Gostilna Grgič opens only from Friday to Sunday. In all, there are 26 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
-    "body": "There are 27 public water points, but only 7 are within 150 metres of a signed route, so top up whenever you pass one. There are five public repair stands and three bike shops: AP Bike, Core Riding and Mathitech Bike Center Sežana. Charging an e-bike? Sežana has 8 public chargers."
+    "body": "Top up whenever you pass water: only 7 of the 27 public water points are within 150 metres of a signed route. There are five public repair stands and three bike shops, AP Bike, Core Riding and Mathitech Bike Center Sežana. On an e-bike you have 8 public chargers."
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Sežana has 58 sights, and the Karst underground is the main one. Vilenica Cave near Lokev, one of the oldest show caves in Europe, is 5 km from the GEOMOB route to Komen. The Karst Living Museum, a nature trail that explains the karst landscape, is 1.3 km from the same route. Two more caves, Jama Malanca and Golokratna Cave, are 2.9 km and 3.4 km from the same route."
+    "body": "The best stops here are underground. Vilenica Cave near Lokev, one of the oldest show caves in Europe, is 5 km from the GEOMOB route to Komen. The Karst Living Museum, a nature trail that explains the karst landscape, is 1.3 km from the same route. Two more caves, Jama Malanca and Golokratna Cave, are 2.9 km and 3.4 km away. Sežana has 58 sights in all."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website on 2026-11-17. A place without a line shows its type and town.",

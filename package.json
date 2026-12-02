@@ -19,7 +19,7 @@
     "blog:preview": "node rebuild/scripts/preview-blog.js",
     "blog:pull": "node rebuild/scripts/pull-post-assets.js",
     "guides:preview": "node rebuild/scripts/preview-guides.js",
-    "test:rebuild": "node --test rebuild/scripts/test-ai-structured-data.js rebuild/scripts/test-attribution.js rebuild/scripts/test-asset-versioning.js rebuild/scripts/test-page-meta.js rebuild/scripts/test-app-store-links.js rebuild/scripts/test-image-delivery.js rebuild/scripts/test-publication.js rebuild/scripts/test-blog.js rebuild/scripts/test-guides.js rebuild/scripts/test-towns.js rebuild/scripts/test-signed-routes.js rebuild/scripts/test-regions.js rebuild/scripts/test-eu-pages.js rebuild/scripts/test-routes-places.js rebuild/scripts/test-open-app.js",
+    "test:rebuild": "node --test rebuild/scripts/test-ai-structured-data.js rebuild/scripts/test-attribution.js rebuild/scripts/test-asset-versioning.js rebuild/scripts/test-page-meta.js rebuild/scripts/test-content-dates.js rebuild/scripts/test-app-store-links.js rebuild/scripts/test-image-delivery.js rebuild/scripts/test-publication.js rebuild/scripts/test-blog.js rebuild/scripts/test-guides.js rebuild/scripts/test-towns.js rebuild/scripts/test-stay-facilities.js rebuild/scripts/test-signed-routes.js rebuild/scripts/test-regions.js rebuild/scripts/test-eu-pages.js rebuild/scripts/test-routes-places.js rebuild/scripts/test-open-app.js rebuild/scripts/test-seo-audit.js rebuild/scripts/test-photo-reuse.js",
     "test:api": "node --test --test-concurrency=1 api/_lib/*.test.js",
     "serve:headers": "node rebuild/scripts/serve-headers.js"
   },

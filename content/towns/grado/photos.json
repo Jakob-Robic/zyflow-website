@@ -1,5 +1,5 @@
 {
- "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q53130, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file.",
+ "_note": "Draft 2026-11-30: the image Wikidata gives for the municipality (Q53130, P18), with author and licence from Wikimedia Commons. Captions written by a person after looking at the photo. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
  "photos": [
   {
    "src": "./assets/images/towns/grado/photo-1.jpg",
@@ -16,6 +16,54 @@
     5400,
     3500
    ]
+  },
+  {
+   "author": "F.giusto",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Casoni-laguna-grado-agosto-2008.jpg",
+   "width": 1920,
+   "original": [
+    2304,
+    1728
+   ],
+   "src": "./assets/images/towns/grado/photo-2.jpg",
+   "file": "Casoni-laguna-grado-agosto-2008.jpg",
+   "caption": "Fishermen's huts on the Grado lagoon in summer.",
+   "caption_de": "Fischerhütten in der Lagune von Grado im Sommer.",
+   "caption_sl": "Ribiške koče v gradeški laguni poleti."
+  },
+  {
+   "author": "Alecobbe",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Banco_d%27Orio_Grado.jpg",
+   "width": 1920,
+   "original": [
+    2304,
+    1728
+   ],
+   "src": "./assets/images/towns/grado/photo-3.jpg",
+   "file": "Banco d'Orio Grado.jpg",
+   "caption": "The Banco d'Orio sandbank between the lagoon and the sea, with Grado behind.",
+   "caption_de": "Die Sandbank Banco d'Orio zwischen Lagune und Meer, dahinter Grado.",
+   "caption_sl": "Peščina Banco d'Orio med laguno in morjem, v ozadju Gradež."
+  },
+  {
+   "author": "Stephen Colebourne",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grado,_Italy_-_Sep_2011_-_04.jpg",
+   "width": 1920,
+   "original": [
+    4000,
+    2248
+   ],
+   "src": "./assets/images/towns/grado/photo-4.jpg",
+   "file": "Grado, Italy - Sep 2011 - 04.jpg",
+   "caption": "The beach at Grado in September.",
+   "caption_de": "Der Strand von Grado im September.",
+   "caption_sl": "Plaža v Gradežu septembra."
   }
  ]
 }

@@ -1,38 +1,40 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-27 next to text.en.json (updated the same day to the refreshed route data). Needs a read by a native speaker before publishing. Start named Radovljica (data: Spodnji Otok), end Sorica (data: Zgornja Sorica). Place lines are the Slovenian version of the 2026-11-16 lines, written then from the places' own websites. Not rechecked now: b67c9194 (site is a Facebook page).",
+  "card": "Mimo Blejskega jezera in skozi Bohinj, nato čez Soriško planino do Sorice.",
+  "_note": "Drafted 2026-11-27 next to text.en.json (updated the same day to the refreshed route data). Needs a read by a native speaker before publishing. Start named Radovljica (data: Spodnji Otok), end Sorica (data: Zgornja Sorica). Place lines are the Slovenian version of the 2026-11-16 lines, written then from the places' own websites. Not rechecked now: b67c9194 (site is a Facebook page). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "title": "G2: od Radovljice do Sorice",
-  "lede": "53 km od savske ravnine pri Radovljici mimo Blejskega jezera in skozi Bohinj, nato čez Soriško planino do Sorice.",
-  "intro": "G2 je ena od slovenskih državnih kolesarskih poti, od Lesc mimo Bleda in Bohinjske Bistrice do Podbrda in Mosta na Soči. Ta stran opisuje 53 km, ki so doslej vrisani, od Spodnjega Otoka pri Radovljici do Zgornje Sorice. Začneš na 488 m, pelješ mimo Blejskega jezera in po dolini do Bohinjske Bistrice na 36. kilometru. Potem pride vzpon: najvišja točka, 1287 m pri Soriški planini, je na 48. kilometru, končaš pa nižje, v Sorici na 943 m. Vzpona je skupaj približno 1020 m.",
+  "lede": "53 km mimo Blejskega jezera in skozi Bohinj, nato dolg vzpon čez Soriško planino do Sorice.",
+  "intro": "G2 je ena od državnih kolesarskih poti, od Lesc mimo Bleda in Bohinjske Bistrice do Podbrda in Mosta na Soči; ta stran opisuje 53 km, ki so zdaj vrisani. Začneš na 488 m pri Radovljici, pelješ mimo Blejskega jezera in po bohinjski dolini do Bohinjske Bistrice na 36. kilometru. Tam se začne zares. V naslednjih 12 km se povzpneš do najvišje točke, 1.287 m pri Soriški planini na 48. kilometru, nato pa se spustiš do cilja v Sorici na 943 m. Skupaj je vzpona približno 1.020 m.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Pelješ se skozi štiri občine. Radovljica ima prvih 8 km, njeno staro mestno jedro je na tretjem kilometru. Bled ima naslednjih 16, skupaj z jezerom. Bohinj sledi na 24. kilometru s še 24 km, zadnjih 6 km, čez vrh od 48. kilometra naprej, pa je v občini Železniki."
+    "body": "Radovljica ima prvih 8 km, s starim mestnim jedrom na 3. kilometru. Bled ima naslednjih 16, skupaj z jezerom. Na 24. kilometru prideš v Bohinj, ki te drži še 24 km, z vzponom vred. Zadnjih 6 km, čez vrh od 48. kilometra naprej, je v občini Železniki."
   },
   "stays": {
     "title": "Kje prespati ob G2",
-    "body": "Ob poti je 46 nastanitev. 1A Adventure Hostel v Lescah je na 5. kilometru. Pri Bledu sta Penzion Zaka na 13. kilometru in Gostilna Batišt na 20. kilometru tik ob poti. V Bohinjski Bistrici na 36. kilometru sta Sunrose 7 in Hotel Tripič zadnji postelji pred vzponom. Gostišče Lajnar na Soriški planini na 48. kilometru je tisto blizu vrha."
+    "body": "V Lescah je 1A Adventure Hostel na 5. kilometru. Okoli Bleda sta Penzion Zaka na 13. kilometru in Gostilna Batišt na 20. kilometru tik ob poti. V Bohinjski Bistrici, na 36. kilometru, sta Sunrose 7 in Hotel Tripič zadnji prenočišči pred vzponom, Gostišče Lajnar na Soriški planini na 48. kilometru pa je tisto blizu vrha. Ob poti je skupaj 46 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ob poti je 24 krajev, kjer lahko ješ, večina v Radovljici in na Bledu. V starem jedru Radovljice na 3. kilometru sta Gostilna Lectar in Pizzeria Matiček odprti vsak dan od poldneva do 22.00, čajnica v knjižnici pa je 22 metrov od poti. Restavracija Starkl je na Bledu na 15. kilometru, Okrepčevalnica Galetovec pa na 18. kilometru. Na vrhu vzpona je Gostišče Lajnar na 48. kilometru odprto vsak dan."
+    "body": "Pred vzponom se dobro najej: večina od 24 krajev ob poti je v Radovljici in na Bledu. V starem jedru Radovljice, na 3. kilometru, sta Gostilna Lectar in Pizzeria Matiček odprti vsak dan od poldneva do 22.00, čajna soba v knjižnici pa je 22 metrov od poti. Na Bledu sta Restavracija Starkl na 15. kilometru in Okrepčevalnica Galetovec na 18. kilometru. Na vrhu je Gostišče Lajnar na 48. kilometru odprto vsak dan."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Mimo te pelje 25 javnih točk s pitno vodo: 5 v Radovljici, 10 na Bledu, 6 v Bohinju in 4 na drugi strani vrha v občini Železniki. Javni servisni stojali sta na Bledu na 10. kilometru in v Bohinju na 36. kilometru, kolesarska trgovina Obris Šport pa je v Radovljici na 6. kilometru. Voziš e-kolo? Ob poti ni nobene polnilnice, zato se odpravi s polno baterijo: vzpon pride za Bohinjsko Bistrico."
+    "body": "Z vodo ni skrbi: ob poti je 25 javnih točk s pitno vodo, 5 v Radovljici, 10 na Bledu, 6 v Bohinju in 4 na drugi strani vrha, v občini Železniki. Za popravila je v Radovljici na 6. kilometru kolesarska trgovina Obris Šport, javni stojali pa sta na Bledu na 10. kilometru in v Bohinju na 36. kilometru. Z e-kolesom začni s polno baterijo: ob poti ni nobene polnilnice, vzpon pa pride na koncu."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Šest postankov, po vrsti, kot prideš do njih. Čebelarski muzej je na radovljiškem Linhartovem trgu na 3. kilometru. Blejski grad in Blejski otok prideta na 11. in 14. kilometru, 549 in 412 metrov od poti. Jama pod Babjim zobom je 1,2 km od ceste na 22. kilometru. V bohinjski dolini so slapovi Grmečice 107 metrov od ceste na 31. kilometru, Muzej Tomaža Godca pa je v Bohinjski Bistrici na 36. kilometru."
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Čebelarski muzej je na starem trgu v Radovljici na 3. kilometru. Blejski grad in Blejski otok prideta na 11. in 14. kilometru, 549 in 412 metrov od poti. Jama pod Babjim zobom je 1,2 km od ceste na 22. kilometru. Globlje v bohinjski dolini so slapovi Grmečice 107 metrov od ceste na 31. kilometru, Muzej Tomaža Godca v Bohinjski Bistrici na 36. kilometru pa je zadnji postanek pred vzponom."
   },
   "from": "Radovljica",
   "to": "Sorica",
   "from_gen": "Radovljice",
   "to_gen": "Sorice",
   "places": {
+    "48438957": "Slapovi 107 metrov od poti v bohinjski dolini.",
+    "68421611": "Sobe nad gostilno v hiši iz leta 1900, ko je tod stekla železnica med Dunajem in Trstom.",
     "_note": "Ena ali dve povedi na kraj, slovenska različica vrstic iz text.en.json.",
     "488edad3": "Hostel v Lescah z izposojo opreme in organiziranimi aktivnostmi.",
     "ab1d4387": "Penzion z lastno restavracijo v Zaki, na zahodnem koncu Blejskega jezera.",
-    "68421611": "Sobe nad gostilno v hiši iz leta 1900, ko je tod stekla železnica med Dunajem in Trstom.",
     "843686bd": "Butični hotel samo za odrasle z 18 sobami v hiši iz leta 1890, pet minut od Bohinjskega jezera.",
     "63e08940": "Hotel z lastno restavracijo in picerijo v Bohinjski Bistrici.",
     "947cc732": "Gostišče na Soriški planini, tik pod vrhom vzpona.",
@@ -46,7 +48,6 @@
     "ef3d606f": "Srednjeveški grad na pečini nad Blejskim jezerom.",
     "cea54bf5": "Otok sredi Blejskega jezera s cerkvijo. Nanj prideš s čolnom.",
     "75e40f68": "Jama pod skalo Babji zob, nad dolinsko cesto.",
-    "48438957": "Slapovi 107 metrov od poti v bohinjski dolini.",
     "e95017fc": "Muzej v Bohinjski Bistrici, 513 metrov od poti."
   }
 }

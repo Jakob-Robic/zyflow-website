@@ -1,29 +1,30 @@
 {
   "name": "Jakobova pot, gorenjski krak",
   "status": "published",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 7fea44f7 (elpatron.si serves only a large PDF that could not be read). da7c45d3: site gives no location; town is from data. ed83bcee: line reused from the Bled town page.",
+  "card": "Jakobova pot skozi Gorenjsko, od italijanske meje mimo Bleda do Ljubljane.",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 7fea44f7 (elpatron.si serves only a large PDF that could not be read). da7c45d3: site gives no location; town is from data. ed83bcee: line reused from the Bled town page. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "title": "Jakobova pot: od Žabnic do Ljubljane",
-  "lede": "137 km po Jakobovi poti čez Gorenjsko, od italijanske meje mimo Bleda do Ljubljane.",
-  "intro": "Jakobova pot je slovenski del romarskih poti v Santiago de Compostela, to pa je njena kolesarska pot čez Gorenjsko. Začneš na 802 m v Žabnicah na italijanski strani meje in se pelješ do Kranjske Gore. Od tam pot zavije v dolino Radovne do najvišje točke, 865 m pri Zgornji Radovni okoli 38. kilometra, nato pa se spusti mimo Bleda, Radovljice, Kranja in Škofje Loke do Ljubljane na 285 m. Na 137 km se povzpneš za približno 740 m. V Ljubljani se sreča z drugima dvema krakoma: z glavno potjo od Sežane čez Ljubljano in Novo mesto do Brežic ter s krakom iz Prekmurja čez Štajersko.",
+  "lede": "137 km po Jakobovi poti skozi Gorenjsko, od italijanske meje mimo Bleda in navzdol do Ljubljane.",
+  "intro": "Jakobova pot je slovenski del Camina, romarskih poti v Santiago de Compostela, to pa je njena kolesarska veja skozi Gorenjsko. Začneš na 802 m v Žabnicah, na italijanski strani meje, in pripelješ v Kranjsko Goro. Od tam pot zavije v dolino Radovne do najvišje točke, 865 m v Zgornji Radovni okoli 38. kilometra. Nato izgubljaš višino mimo Bleda, Radovljice, Kranja in Škofje Loke, vse do Ljubljane na 285 m. Na 137 km se povzpneš za približno 740 m in spustiš za približno 1.240 m. V Ljubljani se veja sreča z drugima dvema: z glavno vejo od Sežane skozi Ljubljano in Novo mesto do Brežic ter z vejo iz Prekmurja čez Štajersko.",
   "towns": {
     "title": "Kraji ob poti",
-    "body": "Za mejo se pelješ skozi devet občin. Kranjska Gora ima 26 km, najdaljši del. Okoli 41. kilometra sledi Gorje, okoli 55. Bled. Radovljica ima 23 km, nato prideta Naklo in Kranj, Škofja Loka okoli 107. kilometra, za konec pa Medvode in Ljubljana."
+    "body": "Za mejo ima Kranjska Gora 26 km, najdaljši del poti. Okoli 41. kilometra sledi Gorje, okoli 55. pa Bled. Radovljica ima 23 km, nato prideta Naklo in Kranj, okoli 107. kilometra Škofja Loka, na koncu pa še Medvode in Ljubljana: skupaj devet občin."
   },
   "stays": {
     "title": "Kje prespati na poti",
-    "body": "Ob poti je 132 nastanitev. V gorah je Ramada Resort v Kranjski Gori 63 metrov od poti na 21. kilometru, Kamp Špik v Gozdu Martuljku pa na 26. kilometru. Penzion Kaps na Bledu je 189 metrov od poti na 59. kilometru. Pred mestom je Turistična kmetija Pri Marku pri Škofji Loki na 108. kilometru. V Ljubljani sta Grand Hotel Union in City Hotel oba na 136. kilometru."
+    "body": "V gorah je Ramada Resort v Kranjski Gori 63 metrov od poti na 21. kilometru, Kamp Špik v Gozdu Martuljku pa na 26. kilometru. Penzion Kaps na Bledu je 189 metrov od poti na 59. kilometru. Pred mestom pride Turistična kmetija Pri Marku pri Škofji Loki na 108. kilometru, v Ljubljani pa sta Grand Hotel Union in City Hotel oba na 136. kilometru. Ob poti je skupaj 132 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ob poti je 144 krajev, kjer lahko ješ. Okrepčevalnica Lačni Kekec v Kranjski Gori na 21. kilometru je ob sredah zaprta. Na Bledu na 58. kilometru Gostilna Pri planincu kuha vsak dan od poldneva. Gostilna Kašča v Škofji Loki na 112. kilometru je odprta ob delavnikih od 11.00 do 22.00. V Ljubljani je Tokyo Piknik 40 metrov od poti in odprt vsak dan do polnoči, El Patrón na 137. kilometru pa ob nedeljah zapre ob 15.00."
+    "body": "Okrepčevalnica Lačni Kekec v Kranjski Gori na 21. kilometru je ob sredah zaprta. Kosilo na Bledu je preprosto: Gostilna Pri planincu na 58. kilometru kuha vsak dan od poldneva. Gostilna Kašča v Škofji Loki na 112. kilometru je odprta ob delavnikih od 11.00 do 22.00. V Ljubljani je Tokyo Piknik 40 metrov od poti in odprt vsak dan do polnoči, El Patrón na 137. kilometru pa ob nedeljah zapre ob 15.00. Ob poti je skupaj 144 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
-    "body": "Mimo te pelje 51 javnih točk s pitno vodo: 16 v Ljubljani, 8 v Kranjski Gori in po 7 na Bledu in v Radovljici. Naklo in Kranj nimata nobene, zato bidon napolni v Radovljici. Javna servisna stojala so v prvem delu na 5., 15., 21., 25. in 34. kilometru, več jih je še v Kranju, na 111. kilometru v Škofji Loki in v Ljubljani. Kolesarske trgovine so na 3. kilometru, na 21. kilometru v Kranjski Gori, na 100. kilometru v Kranju in v Ljubljani od 129. kilometra naprej. Voziš e-kolo? Baterijo napolni blizu začetka na 4. kilometru ali v Kranjski Gori na 34. kilometru: naslednja polnilnica je šele v Ljubljani na 130. kilometru."
+    "body": "Gorski del je dobro opremljen. Javna servisna stojala so na 5., 15., 21., 25. in 34. kilometru, Kranjska Gora pa ima 8 javnih točk s pitno vodo. Bled in Radovljica jih imata po 7, Naklo in Kranj pa nobene, zato natoči v Radovljici; Ljubljana jih ima na cilju 16, skupaj 51. Več servisnih stojal je še v Kranju, na 111. kilometru v Škofji Loki in v Ljubljani. Kolesarske trgovine so na 3. kilometru, na 21. kilometru v Kranjski Gori, na 100. kilometru v Kranju in v Ljubljani od 129. kilometra. Z e-kolesom polni blizu začetka na 4. kilometru ali v Kranjski Gori na 34. kilometru: naslednja polnilnica je šele v Ljubljani na 130. kilometru."
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Šest postankov, po vrsti, kot prideš do njih. Ruševine gradu Weissenfels na italijanski strani meje so 940 metrov od poti na 10. kilometru. Slovenski planinski muzej v Mojstrani je 311 metrov od poti na 36. kilometru. Blejski grad je 81 metrov stran na 58. kilometru. Na 72. kilometru pride grad Podvin, na 100. pa grad Khislstein v Kranju. Ljubljanski grad je 174 metrov od cilja."
+    "body": "Šest postankov, po vrsti, kot prideš do njih. Ruševine gradu Weissenfels na italijanski strani meje so 940 metrov od poti na 10. kilometru. Slovenski planinski muzej v Mojstrani je 311 metrov od poti na 36. kilometru, tik pred najvišjo točko. Blejski grad je le 81 metrov stran na 58. kilometru. Na 72. kilometru pride grad Podvin, na 100. grad Khislstein v Kranju, Ljubljanski grad pa je 174 metrov od cilja."
   },
   "from": "Žabnice",
   "to": "Ljubljana",

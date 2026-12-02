@@ -1257,7 +1257,21 @@
    "ref": "R2B",
    "from": "Seeboden am Millstätter See",
    "to": "Seeboden am Millstätter See",
-   "climb_m": 70
+   "climb_m": 70,
+   "ends": {
+    "en": {
+     "from": "Seeboden am Millstätter See",
+     "to": "Spittal an der Drau"
+    },
+    "de": {
+     "from": "Seeboden am Millstätter See",
+     "to": "Spittal an der Drau"
+    },
+    "sl": {
+     "from": "Seeboden",
+     "to": "Špital ob Dravi"
+    }
+   }
   },
   {
    "id": "osm-12495265",
@@ -2086,7 +2100,21 @@
    "ref": "49",
    "from": "Millstatt am See",
    "to": "Millstatt am See",
-   "climb_m": 1510
+   "climb_m": 1510,
+   "ends": {
+    "en": {
+     "from": "Millstatt am See",
+     "to": "Radenthein"
+    },
+    "de": {
+     "from": "Millstatt am See",
+     "to": "Radenthein"
+    },
+    "sl": {
+     "from": "Millstatt",
+     "to": "Radenthein"
+    }
+   }
   },
   {
    "id": "osm-4651481",
@@ -2799,7 +2827,21 @@
    "ref": "14",
    "from": "Bad Kleinkirchheim",
    "to": "Bad Kleinkirchheim",
-   "climb_m": 470
+   "climb_m": 470,
+   "ends": {
+    "en": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    },
+    "de": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    },
+    "sl": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    }
+   }
   },
   {
    "id": "osm-4651553",
@@ -3440,7 +3482,21 @@
    "ref": "nock23",
    "from": "Ferndorf",
    "to": "Ferndorf",
-   "climb_m": 540
+   "climb_m": 540,
+   "ends": {
+    "en": {
+     "from": "Ferndorf",
+     "to": "Ferndorf"
+    },
+    "de": {
+     "from": "Ferndorf",
+     "to": "Ferndorf"
+    },
+    "sl": {
+     "from": "Ferndorf",
+     "to": "Ferndorf"
+    }
+   }
   },
   {
    "id": "osm-9819575",
@@ -3827,7 +3883,21 @@
    "ref": "08",
    "from": "Bad Kleinkirchheim",
    "to": "Bad Kleinkirchheim",
-   "climb_m": 890
+   "climb_m": 890,
+   "ends": {
+    "en": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    },
+    "de": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    },
+    "sl": {
+     "from": "Bad Kleinkirchheim",
+     "to": "Radenthein"
+    }
+   }
   },
   {
    "id": "osm-9849218",
@@ -3972,7 +4042,21 @@
    "ref": "20",
    "from": "Radenthein",
    "to": "Feld am See",
-   "climb_m": 460
+   "climb_m": 460,
+   "ends": {
+    "en": {
+     "from": "Radenthein",
+     "to": "Feld am See"
+    },
+    "de": {
+     "from": "Radenthein",
+     "to": "Feld am See"
+    },
+    "sl": {
+     "from": "Radenthein",
+     "to": "Feld am See"
+    }
+   }
   },
   {
    "id": "osm-16336851",
@@ -4213,7 +4297,21 @@
    "ref": "T25",
    "from": "Radenthein",
    "to": "Ferndorf",
-   "climb_m": 550
+   "climb_m": 550,
+   "ends": {
+    "en": {
+     "from": "Radenthein",
+     "to": "Ferndorf"
+    },
+    "de": {
+     "from": "Radenthein",
+     "to": "Ferndorf"
+    },
+    "sl": {
+     "from": "Radenthein",
+     "to": "Ferndorf"
+    }
+   }
   }
  ],
  "featured": [],

@@ -1,5 +1,5 @@
 {
-  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file.",
+  "_note": "The town's large photos, chosen from Wikimedia Commons, with captions and credits. The export job never writes or deletes this file. 2026-11-30: photos after the hero chosen by hand on Wikimedia Commons for the photo under the intro and between sections (card size, 1920 px).",
   "photos": [
     {
       "src": "./assets/images/towns/ljubljana/hero.jpg",
@@ -7,7 +7,53 @@
       "licence": "CC BY 4.0",
       "licence_url": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Gallusovo_nabrezje_in_Ljubljana_(2).jpg",
-      "caption": "Gallus embankment on the Ljubljanica with Ljubljana Castle above."
+      "caption": "Gallus embankment on the Ljubljanica with Ljubljana Castle above.",
+      "caption_sl": "Gallusovo nabrežje ob Ljubljanici, nad njim Ljubljanski grad."
+    },
+    {
+      "author": "Sieglinde Hankele",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2021-07-28_Ljubljana-0881.jpg",
+      "width": 1920,
+      "original": [
+        6000,
+        4000
+      ],
+      "src": "./assets/images/towns/ljubljana/photo-1.jpg",
+      "file": "2021-07-28 Ljubljana-0881.jpg",
+      "caption": "The old town of Ljubljana below the castle hill in summer.",
+      "caption_sl": "Staro mestno jedro Ljubljane pod grajskim gričem poleti."
+    },
+    {
+      "author": "Sieglinde Hankele",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2021-07-27_Ljubljana-0734.jpg",
+      "width": 1920,
+      "original": [
+        6000,
+        4000
+      ],
+      "src": "./assets/images/towns/ljubljana/photo-2.jpg",
+      "file": "2021-07-27 Ljubljana-0734.jpg",
+      "caption": "Houses along the Ljubljanica, with the castle above.",
+      "caption_sl": "Hiše ob Ljubljanici, nad njimi grad."
+    },
+    {
+      "author": "Petar Milošević",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Grad_Fu%C5%BEine_(Fu%C5%BEine_Castle,_Ljubljana).jpg",
+      "width": 1920,
+      "original": [
+        5280,
+        3812
+      ],
+      "src": "./assets/images/towns/ljubljana/photo-3.jpg",
+      "file": "Grad Fužine (Fužine Castle, Ljubljana).jpg",
+      "caption": "Fužine Castle and the weir on the Ljubljanica.",
+      "caption_sl": "Grad Fužine in jez na Ljubljanici."
     }
   ],
   "hero": "./assets/images/towns/ljubljana/hero.jpg",
