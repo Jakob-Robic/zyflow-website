@@ -31,10 +31,6 @@
       "themeDark": "Dunkler Modus",
       "themeLight": "Heller Modus",
       "biz": {
-        "overview": {
-          "title": "Übersicht",
-          "line": "Zyflow für Unternehmen"
-        },
         "stays": {
           "title": "Unterkünfte",
           "line": "Hotels, Hostels, Campingplätze"
