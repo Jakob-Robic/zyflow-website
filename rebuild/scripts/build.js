@@ -1194,6 +1194,7 @@ const BUSINESS_FAQ_SECTIONS = {
   "business-stays": "businessStays.faq",
   "business-places": "businessPlaces.faq",
   "business-destinations": "businessDestinations.faq",
+  "business-pricing": "businessPricing.faq",
   "business-faq": "businessFaq.faq",
 };
 
@@ -1671,6 +1672,7 @@ const SECTION_KEYS = {
   "business-stays": ["businessStays", "business.final"],
   "business-places": ["businessPlaces", "business.final"],
   "business-destinations": ["businessDestinations"],
+  "business-pricing": ["businessPricing"],
   "business-faq": ["businessFaq", "business.final"],
   press: ["press"],
   legal: ["legal"],

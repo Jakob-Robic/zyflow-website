@@ -216,6 +216,10 @@
         "title": "Za turistične organizacije in mreže poti | Zyflow",
         "description": "Kolesarske poti objavi enkrat. Pokaži jih na svoji strani, na straneh partnerjev in v aplikaciji Zyflow."
       },
+      "business-pricing": {
+        "title": "Cenik za podjetja | Zyflow",
+        "description": "Vpis je brezplačen za vsako podjetje. Kolesarski zemljevid za spletno stran nastanitve je od 19 € na mesec ob letnem plačilu."
+      },
       "business-faq": {
         "title": "Pogosta vprašanja podjetij | Zyflow",
         "description": "Kratki odgovori za nastanitve, kavarne, kolesarske trgovine in turistične organizacije: vpis, kolesarski zemljevid za spletno stran, pravno in podpora."
@@ -257,6 +261,10 @@
         "destinations": {
           "title": "Destinacije",
           "line": "Mreže poti in gradniki"
+        },
+        "pricing": {
+          "title": "Cenik",
+          "line": "Paketi in brezplačen vpis"
         },
         "faq": {
           "title": "Pogosta vprašanja",
@@ -2899,6 +2907,210 @@
       "body": "Povej nam o svoji regiji in vrnemo se z načrtom za tvojo mrežo."
     }
   },
+  "businessPricing": {
+    "head": {
+      "crumbsAria": "Drobtinice",
+      "link": "Za podjetja",
+      "label": "Cenik",
+      "title": "Cenik",
+      "lede": "Vpis je brezplačen za vsako podjetje. Kolesarski zemljevid za tvojo spletno stran je za nastanitve.",
+      "bizSwitchAria": "Obračunsko obdobje",
+      "opt": "Letno",
+      "opt2": "Mesečno",
+      "for": "Vsako podjetje",
+      "name": "Vpis",
+      "label2": "0 €",
+      "label3": "brezplačno, za vedno",
+      "item": "Na zemljevidu Zyflow",
+      "item2": "Fotografije, odpiralni čas, kontakt",
+      "item3": "Podatki za kolesarje",
+      "item4": "Poljubno število krajev",
+      "link2": "Dodaj svoje podjetje",
+      "for2": "Gostišča",
+      "name2": "Start",
+      "labelYearly": "19 €",
+      "labelMonthly": "38 €",
+      "label4": "19 €",
+      "labelYearly2": "na mesec ob letnem plačilu",
+      "labelMonthly2": "na mesec, plačilo mesečno",
+      "label5": "na mesec ob letnem plačilu",
+      "label6": "Ture",
+      "label7": "Jeziki",
+      "label8": "QR kode za sobe",
+      "link3": "Preizkusi 14 dni brezplačno",
+      "for3": "Hoteli",
+      "name3": "Plus",
+      "labelYearly3": "29 €",
+      "labelMonthly3": "58 €",
+      "label9": "29 €",
+      "for4": "Letovišča",
+      "name4": "Pro",
+      "labelYearly4": "59 €",
+      "labelMonthly4": "118 €",
+      "label10": "59 €",
+      "label11": "Neomejeno",
+      "label12": "Vseh 11",
+      "label13": "EUR + DDV",
+      "label14": "14 dni brezplačno, enkrat na nastanitev. Potrebuješ kartico; če prekličeš pred 15. dnem, ne plačaš nič.",
+      "label15": "Prekličeš kadar koli",
+      "launchYearly": "Prvih 20 nastanitev: Plus za 19 € na mesec ob letnem plačilu, dokler ostaneš.",
+      "launchMonthly": "Prvih 20 nastanitev: 19 € na mesec, samo ob letnem plačilu."
+    },
+    "fit": {
+      "title": "Kateri paket je zame?",
+      "heading": "Družinsko gostišče",
+      "text": "Ena dobra krožna tura od vrat in kartica na recepciji.",
+      "plan": "<span class=\"bc-fit__arrow\" aria-hidden=\"true\"></span>Start",
+      "heading2": "Hotel s kolesarskimi gosti",
+      "text2": "Kratke, dolge in družinske ture. Kode v sobah.",
+      "plan2": "<span class=\"bc-fit__arrow\" aria-hidden=\"true\"></span>Plus",
+      "heading3": "Letovišče ali skupina",
+      "text3": "Veliko tur, vsi jeziki, lasten spletni naslov.",
+      "plan3": "<span class=\"bc-fit__arrow\" aria-hidden=\"true\"></span>Pro"
+    },
+    "compare": {
+      "title": "Vse, kar je vključeno",
+      "label": "Funkcija",
+      "head": "Vpis<small>0 €</small>",
+      "head2": "Start",
+      "noteYearly": "19 €",
+      "noteMonthly": "38 €",
+      "note": "19 €",
+      "head3": "Plus",
+      "noteYearly2": "29 €",
+      "noteMonthly2": "58 €",
+      "note2": "29 €",
+      "head4": "Pro",
+      "noteYearly3": "59 €",
+      "noteMonthly3": "118 €",
+      "note3": "59 €",
+      "head5": "Tvoj vpis",
+      "head6": "Na zemljevidu Zyflow",
+      "bizYesAria": "Vključeno",
+      "head7": "Fotografije, odpiralni čas, kontakt",
+      "head8": "Podatki za kolesarje",
+      "head9": "Tvoj zemljevid",
+      "head10": "Ture",
+      "bizNoAria": "Ni vključeno",
+      "cell": "Neomejeno",
+      "head11": "Kraji na zemljevidu",
+      "head12": "4 gradniki, stran z zemljevidom, QR koda za recepcijo",
+      "head13": "Jeziki in videz",
+      "head14": "Jeziki",
+      "cell2": "Vseh 11",
+      "head15": "Videzi",
+      "cell3": "Več",
+      "head16": "Oznaka Zyflow",
+      "cell4": "Logotip",
+      "cell5": "Besedilo",
+      "cell6": "Lahko skriješ",
+      "head17": "Tvoji gostje",
+      "head18": "QR kode za sobe ali druga mesta",
+      "head19": "Statistika gostov",
+      "cell7": "Mesečni seštevki",
+      "cell8": "Polna",
+      "head20": "Dodatki",
+      "head21": "Lastna domena",
+      "head22": "Klic za nastavitev",
+      "cell9": "Prvih 20"
+    },
+    "rules": {
+      "bizEyebrow": "Preizkus",
+      "title": "14 dni za preizkus",
+      "bizEyebrow2": "Preklic",
+      "title2": "Prekličeš kadar koli",
+      "text": "Enkrat na nastanitev. Potrebuješ kartico; če prekličeš pred 15. dnem, ne plačaš nič."
+    },
+    "faq": {
+      "title": "vprašanja o plačilu",
+      "items": [
+        {
+          "q": "Letno ali mesečno?",
+          "a": "Oboje. Mesečno plačilo stane dvojno: 38 €, 58 € in 118 € na mesec."
+        },
+        {
+          "q": "Kako plačam?",
+          "a": "S kartico. Skupine plačajo po računu."
+        },
+        {
+          "q": "DDV in računi?",
+          "a": "Račune izda HERKO d.o.o., Slovenija. Cene so v EUR + DDV."
+        },
+        {
+          "q": "Je vpis res brezplačen?",
+          "a": "Da. Vpis na zemljevid Zyflow je brezplačen za vsako podjetje, s paketom ali brez."
+        }
+      ],
+      "label": "Še kaj?",
+      "link": "Vsa vprašanja",
+      "trial": {
+        "q": "Lahko najprej preizkusim?",
+        "a": "Da: 14 dni brezplačno, enkrat na nastanitev. Potrebuješ kartico; če prekličeš pred 15. dnem, ne plačaš nič."
+      }
+    },
+    "others": {
+      "bizEyebrow": "Turistične organizacije, destinacije in skupine",
+      "title": "Ena ponudba za vse nastanitve",
+      "label": "Piši nam",
+      "bizEyebrow2": "Kavarne, restavracije in kolesarske trgovine",
+      "title2": "Brezplačno",
+      "label2": "Dodaj svoje podjetje",
+      "legal": "Račune izda HERKO d.o.o., Slovenija."
+    },
+    "widgets": {
+      "title": "V vsakem paketu",
+      "item": "<span class=\"bc-mark bc-mark--inline\" aria-hidden=\"true\">1</span>Zemljevid s seznamom",
+      "item2": "<span class=\"bc-mark bc-mark--inline\" aria-hidden=\"true\">2</span>Vrtiljak krajev",
+      "item3": "<span class=\"bc-mark bc-mark--inline\" aria-hidden=\"true\">3</span>Kartica ture",
+      "item4": "<span class=\"bc-mark bc-mark--inline\" aria-hidden=\"true\">4</span>Cela stran",
+      "mapAria": "Zemljevid ture Kriva jelka, 24-kilometrske krožne ture od gostišča, s kavarno, restavracijo in kolesarsko trgovino ob poti",
+      "layerAria": "Gradnik Zemljevid s seznamom: ture od tvojega gostišča kot seznam, Kriva jelka, Dom pod Storžičem in Pot treh zvonov, vsaka z dolžino, vzponom in časom vožnje",
+      "bpwH": "Tvoje gostišče s kolesom",
+      "label": "Ture",
+      "label2": "Kraji",
+      "label3": "Kriva jelka",
+      "label4": "24 km",
+      "label5": "↑ 386 m",
+      "label6": "2 h 15",
+      "i": "pribl.",
+      "label7": "Dom pod Storžičem",
+      "label8": "18,1 km",
+      "label9": "↑ 280 m",
+      "label10": "1 h 30",
+      "label11": "Pot treh zvonov",
+      "label12": "10 km",
+      "label13": "↑ 144 m",
+      "label14": "45 min",
+      "layerAria2": "Gradnik Kartica ture: Kriva jelka, 24 km, 386 m vzpona, 2 h 15 v mirnem tempu, 3 postanki, višinski profil, gumb Odpri v Zyflow in prenos GPX",
+      "bpwRidetitle": "Kriva jelka",
+      "value": "24 km",
+      "term": "razdalja",
+      "value2": "386 m",
+      "term2": "vzpon",
+      "value3": "2 h 15",
+      "term3": "v mirnem tempu",
+      "term4": "postanki",
+      "y": "545 m",
+      "y2": "416 m",
+      "bpwBtn": "Odpri v Zyflow",
+      "bpwBtn2": "GPX",
+      "bpwCredit": "Omogoča",
+      "layerAria3": "Gradnik Vrtiljak krajev: Naši najljubši kraji kot kartice, kavarna, restavracija in kolesarska trgovina z razdaljo od gostišča",
+      "label15": "tvoja kavarna",
+      "label16": "Kavarna · 4,9 km od nas",
+      "label17": "tvoja restavracija",
+      "label18": "Gostilna · 7,7 km od nas",
+      "label19": "tvoja kolesarska trgovina",
+      "label20": "Kolesarska trgovina · 4,1 km od nas",
+      "screenAria": "Cela stran na telefonu: kolesarska stran tvojega gostišča, Tvoje gostišče s kolesom, z gumboma Poglej ture in Odpri v Zyflow",
+      "i2": "tg",
+      "label21": "tvoje gostišče",
+      "h1": "Tvoje gostišče s kolesom",
+      "isPaper": "Poglej ture",
+      "label22": "Odpri v Zyflow",
+      "h2": "Ture"
+    }
+  },
   "businessFaq": {
     "faq": {
       "crumbsAria": "Drobtinice",
@@ -2985,7 +3197,7 @@
         },
         {
           "q": "Kateri jeziki?",
-          "a": "Do 11: angleščina, slovenščina, nemščina, italijanščina, hrvaščina, madžarščina, češčina, francoščina, nizozemščina, portugalščina in kitajščina."
+          "a": "Do 11: angleščina, slovenščina, nemščina, italijanščina, hrvaščina, madžarščina, češčina, francoščina, nizozemščina, portugalščina in kitajščina. Start ima 2, Plus 4, Pro vseh 11."
         },
         {
           "q": "Od kod so podatki na zemljevidu?",
@@ -3041,6 +3253,35 @@
       "gtitle5": "Pravno in podpora",
       "gtitle6": "Turistične organizacije",
       "none": "Nobeno vprašanje se ne ujema. <a class=\"link link--arrow\" href=\"./contact.html#message\">Vprašaj nas</a>"
+    },
+    "money": {
+      "title": "Denar",
+      "items": [
+        {
+          "q": "Koliko stane?",
+          "a": "Vpis je brezplačen. Kolesarski zemljevid je od 19 € na mesec ob letnem plačilu. <a class=\"link\" href=\"./business/pricing.html\">Poglej cenik</a>."
+        },
+        {
+          "q": "Lahko preizkusim?",
+          "a": "Da: 14 dni brezplačno, enkrat na nastanitev."
+        },
+        {
+          "q": "Kateri paket je zame?",
+          "a": "Gostišče z eno dobro krožno turo: Start. Hotel z več turami in kodami v sobah: Plus. Letovišče ali skupina: Pro. <a class=\"link\" href=\"./business/pricing.html\">Poglej cenik</a>."
+        },
+        {
+          "q": "Letno ali mesečno?",
+          "a": "Oboje. Mesečno plačilo stane dvojno."
+        },
+        {
+          "q": "Kako plačam?",
+          "a": "S kartico. Skupine plačajo po računu."
+        },
+        {
+          "q": "DDV in računi?",
+          "a": "Račune izda HERKO d.o.o., Slovenija. Cene so v EUR + DDV."
+        }
+      ]
     }
   }
 }

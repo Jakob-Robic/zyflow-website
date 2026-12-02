@@ -216,6 +216,10 @@
         "title": "For tourism boards and route networks | Zyflow",
         "description": "Publish your cycling routes once. Show them on your website, on your partners’ websites and in the Zyflow app."
       },
+      "business-pricing": {
+        "title": "Pricing for businesses | Zyflow",
+        "description": "The listing is free for every place. The bike map for a stay’s own website starts at €19 a month, billed yearly."
+      },
       "business-faq": {
         "title": "Questions from businesses | Zyflow",
         "description": "Short answers for stays, cafés, bike shops and tourism boards: listing your place, the bike map for your website, legal and support."
@@ -257,6 +261,10 @@
         "destinations": {
           "title": "Destinations",
           "line": "Route networks and widgets"
+        },
+        "pricing": {
+          "title": "Pricing",
+          "line": "Plans and the free listing"
         },
         "faq": {
           "title": "FAQ",
@@ -2899,6 +2907,210 @@
       "body": "Tell us about your region and we’ll come back with a plan for your network."
     }
   },
+  "businessPricing": {
+    "head": {
+      "crumbsAria": "Breadcrumb",
+      "link": "For businesses",
+      "label": "Pricing",
+      "title": "Pricing",
+      "lede": "The listing is free for every place. The bike map for your website is for stays.",
+      "bizSwitchAria": "Billing period",
+      "opt": "Yearly",
+      "opt2": "Monthly",
+      "for": "Every place",
+      "name": "Listing",
+      "label2": "€0",
+      "label3": "free, for good",
+      "item": "On the Zyflow map",
+      "item2": "Photos, hours, contact",
+      "item3": "Bike details",
+      "item4": "Any number of places",
+      "link2": "List your place",
+      "for2": "Guesthouses",
+      "name2": "Start",
+      "labelYearly": "€19",
+      "labelMonthly": "€38",
+      "label4": "€19",
+      "labelYearly2": "a month, billed yearly",
+      "labelMonthly2": "a month, billed monthly",
+      "label5": "a month, billed yearly",
+      "label6": "Rides",
+      "label7": "Languages",
+      "label8": "QR codes for rooms",
+      "link3": "Try it free for 14 days",
+      "for3": "Hotels",
+      "name3": "Plus",
+      "labelYearly3": "€29",
+      "labelMonthly3": "€58",
+      "label9": "€29",
+      "for4": "Resorts",
+      "name4": "Pro",
+      "labelYearly4": "€59",
+      "labelMonthly4": "€118",
+      "label10": "€59",
+      "label11": "Unlimited",
+      "label12": "All 11",
+      "label13": "EUR, plus VAT",
+      "label14": "14 days free, once per place. Card needed; nothing is charged if you cancel before day 15.",
+      "label15": "Cancel any time",
+      "launchYearly": "First 20 places: Plus for €19 a month, billed yearly, as long as you stay.",
+      "launchMonthly": "First 20 places: €19 a month with yearly billing only."
+    },
+    "fit": {
+      "title": "Which plan fits me?",
+      "heading": "A family guesthouse",
+      "text": "One good loop from the door and a card at reception.",
+      "plan": "<span class=\"bc-fit__arrow\" aria-hidden=\"true\"></span>Start",
+      "heading2": "A hotel with bike guests",
+      "text2": "Short, long and family rides. Codes in the rooms.",
+      "plan2": "<span class=\"bc-fit__arrow\" aria-hidden=\"true\"></span>Plus",
+      "heading3": "A resort or a group",
+      "text3": "Many rides, every language, your own address.",
+      "plan3": "<span class=\"bc-fit__arrow\" aria-hidden=\"true\"></span>Pro"
+    },
+    "compare": {
+      "title": "Everything included",
+      "label": "Feature",
+      "head": "Listing<small>€0</small>",
+      "head2": "Start",
+      "noteYearly": "€19",
+      "noteMonthly": "€38",
+      "note": "€19",
+      "head3": "Plus",
+      "noteYearly2": "€29",
+      "noteMonthly2": "€58",
+      "note2": "€29",
+      "head4": "Pro",
+      "noteYearly3": "€59",
+      "noteMonthly3": "€118",
+      "note3": "€59",
+      "head5": "Your listing",
+      "head6": "On the Zyflow map",
+      "bizYesAria": "Yes",
+      "head7": "Photos, hours, contact",
+      "head8": "Bike details",
+      "head9": "Your map",
+      "head10": "Rides",
+      "bizNoAria": "No",
+      "cell": "Unlimited",
+      "head11": "Places on the map",
+      "head12": "4 widgets, map page, reception QR",
+      "head13": "Languages and look",
+      "head14": "Languages",
+      "cell2": "All 11",
+      "head15": "Looks",
+      "cell3": "Several",
+      "head16": "Zyflow credit",
+      "cell4": "Logo",
+      "cell5": "Text",
+      "cell6": "Can hide",
+      "head17": "Your guests",
+      "head18": "QR codes for rooms or spots",
+      "head19": "Guest statistics",
+      "cell7": "Monthly totals",
+      "cell8": "Full",
+      "head20": "Extras",
+      "head21": "Own domain",
+      "head22": "Setup call",
+      "cell9": "First 20"
+    },
+    "rules": {
+      "bizEyebrow": "Trial",
+      "title": "14 days to try it",
+      "bizEyebrow2": "Cancelling",
+      "title2": "Cancel any time",
+      "text": "Once per place. Card needed; nothing is charged if you cancel before day 15."
+    },
+    "faq": {
+      "title": "billing questions",
+      "items": [
+        {
+          "q": "Yearly or monthly?",
+          "a": "Both. Monthly billing costs double: €38, €58 and €118 a month."
+        },
+        {
+          "q": "How do I pay?",
+          "a": "By card. Groups pay by invoice."
+        },
+        {
+          "q": "VAT and invoices?",
+          "a": "Invoices come from HERKO d.o.o., Slovenia. Prices are in EUR, plus VAT."
+        },
+        {
+          "q": "Is the listing really free?",
+          "a": "Yes. Your listing on the Zyflow map is free for every place, with or without a plan."
+        }
+      ],
+      "label": "More?",
+      "link": "All questions",
+      "trial": {
+        "q": "Can I try it first?",
+        "a": "Yes: 14 days free, once per place. Card needed; nothing is charged if you cancel before day 15."
+      }
+    },
+    "others": {
+      "bizEyebrow": "Tourism boards, destinations and groups",
+      "title": "One offer for all properties",
+      "label": "Talk to us",
+      "bizEyebrow2": "Cafés, restaurants and bike shops",
+      "title2": "Free",
+      "label2": "List your place",
+      "legal": "Invoices from HERKO d.o.o., Slovenia."
+    },
+    "widgets": {
+      "title": "On every plan",
+      "item": "<span class=\"bc-mark bc-mark--inline\" aria-hidden=\"true\">1</span>Map + list",
+      "item2": "<span class=\"bc-mark bc-mark--inline\" aria-hidden=\"true\">2</span>Place carousel",
+      "item3": "<span class=\"bc-mark bc-mark--inline\" aria-hidden=\"true\">3</span>Route card",
+      "item4": "<span class=\"bc-mark bc-mark--inline\" aria-hidden=\"true\">4</span>Full page",
+      "mapAria": "Map of Kriva jelka, a 24 km loop from a guesthouse, with a café, a restaurant and a bike shop along it",
+      "layerAria": "The Map + list widget: the rides from your guesthouse as a list, Kriva jelka, Dom pod Storžičem and Pot treh zvonov, each with its length, climb and riding time",
+      "bpwH": "Ride from your guesthouse",
+      "label": "Rides",
+      "label2": "Places",
+      "label3": "Kriva jelka",
+      "label4": "24 km",
+      "label5": "↑ 386 m",
+      "label6": "2 h 15",
+      "i": "about",
+      "label7": "Dom pod Storžičem",
+      "label8": "18.1 km",
+      "label9": "↑ 280 m",
+      "label10": "1 h 30",
+      "label11": "Pot treh zvonov",
+      "label12": "10 km",
+      "label13": "↑ 144 m",
+      "label14": "45 min",
+      "layerAria2": "The Route card widget: Kriva jelka, 24 km, 386 m of climbing, 2 h 15 at an easy pace, 3 stops, its elevation profile, an Open in Zyflow button and a GPX download",
+      "bpwRidetitle": "Kriva jelka",
+      "value": "24 km",
+      "term": "distance",
+      "value2": "386 m",
+      "term2": "climbing",
+      "value3": "2 h 15",
+      "term3": "easy pace",
+      "term4": "stops",
+      "y": "545 m",
+      "y2": "416 m",
+      "bpwBtn": "Open in Zyflow",
+      "bpwBtn2": "GPX",
+      "bpwCredit": "Powered by",
+      "layerAria3": "The Place carousel widget: Our favourite places as cards, a café, a restaurant and a bike shop with their distance from the guesthouse",
+      "label15": "your café",
+      "label16": "Café · 4.9 km from here",
+      "label17": "your restaurant",
+      "label18": "Restaurant · 7.7 km from here",
+      "label19": "your bike shop",
+      "label20": "Bike shop · 4.1 km from here",
+      "screenAria": "The Full page on a phone: your guesthouse’s own bike page, Ride from your guesthouse, with See the rides and Open in Zyflow buttons",
+      "i2": "yg",
+      "label21": "your guesthouse",
+      "h1": "Ride from your guesthouse",
+      "isPaper": "See the rides",
+      "label22": "Open in Zyflow",
+      "h2": "The rides"
+    }
+  },
   "businessFaq": {
     "faq": {
       "crumbsAria": "Breadcrumb",
@@ -2985,7 +3197,7 @@
         },
         {
           "q": "Which languages?",
-          "a": "Up to 11: English, Slovenian, German, Italian, Croatian, Hungarian, Czech, French, Dutch, Portuguese and Chinese."
+          "a": "Up to 11: English, Slovenian, German, Italian, Croatian, Hungarian, Czech, French, Dutch, Portuguese and Chinese. Start has 2, Plus has 4, Pro has all 11."
         },
         {
           "q": "Where does the map data come from?",
@@ -3041,6 +3253,35 @@
       "gtitle5": "Legal and support",
       "gtitle6": "Tourism boards",
       "none": "No question matches. <a class=\"link link--arrow\" href=\"./contact.html#message\">Ask us</a>"
+    },
+    "money": {
+      "title": "Money",
+      "items": [
+        {
+          "q": "What does it cost?",
+          "a": "The listing is free. Bike maps start at €19 a month, billed yearly. <a class=\"link\" href=\"./business/pricing.html\">See pricing</a>."
+        },
+        {
+          "q": "Can I try it?",
+          "a": "Yes: 14 days free, once per place."
+        },
+        {
+          "q": "Which plan fits me?",
+          "a": "A guesthouse with one good loop: Start. A hotel with several rides and room codes: Plus. A resort or a group: Pro. <a class=\"link\" href=\"./business/pricing.html\">See pricing</a>."
+        },
+        {
+          "q": "Yearly or monthly?",
+          "a": "Both. Monthly billing costs double."
+        },
+        {
+          "q": "How do I pay?",
+          "a": "By card. Groups pay by invoice."
+        },
+        {
+          "q": "VAT and invoices?",
+          "a": "Invoices come from HERKO d.o.o., Slovenia. Prices are in EUR, plus VAT."
+        }
+      ]
     }
   }
 }
