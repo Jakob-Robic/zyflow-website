@@ -29,7 +29,29 @@
       "menu": "Menü",
       "menuClose": "Menü schließen",
       "themeDark": "Dunkler Modus",
-      "themeLight": "Heller Modus"
+      "themeLight": "Heller Modus",
+      "biz": {
+        "overview": {
+          "title": "Übersicht",
+          "line": "Zyflow für Unternehmen"
+        },
+        "stays": {
+          "title": "Unterkünfte",
+          "line": "Hotels, Hostels, Campingplätze"
+        },
+        "places": {
+          "title": "Cafés & Läden",
+          "line": "Ihr Ort auf der Karte"
+        },
+        "destinations": {
+          "title": "Destinationen",
+          "line": "Routennetze und Widgets"
+        },
+        "faq": {
+          "title": "FAQ",
+          "line": "Kurze Antworten"
+        }
+      }
     },
     "footer": {
       "links": {

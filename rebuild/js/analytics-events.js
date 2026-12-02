@@ -355,6 +355,71 @@
     return "error";
   }
 
+  /**
+   * Posts a message to /api/contact and shows the result under the form: used by the contact
+   * form and by the "Talk to us" forms on /business/destinations.
+   */
+  function sendContactMessage(form, fields, topic) {
+    var btn = form.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+
+    waitForTurnstileToken(form)
+      .then(function (token) {
+        return fetch("/api/contact", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name: fields.name,
+            subject: fields.subject,
+            email: fields.email,
+            message: fields.message,
+            website: honeypotValue(form),
+            turnstileToken: token,
+          }),
+        });
+      })
+      .then(function (r) {
+        return r.json().then(function (data) {
+          return { ok: r.ok && data && data.success, status: r.status, data: data };
+        });
+      })
+      .then(function (result) {
+        if (result.ok) {
+          pushContactSubmit({ topic: topic });
+          setFormStatus(form, formMessage(form, "success", "Thanks — we got your message."), false);
+          form.reset();
+          resetTurnstile(form);
+          return;
+        }
+        var err = (result.data && result.data.error) || "Failed";
+        throw { status: result.status, error: err };
+      })
+      .catch(function (err) {
+        if (isLocalHost() && !(err && err.status)) {
+          pushContactSubmit({ topic: topic });
+          setFormStatus(
+            form,
+            "Local preview: event tracked (API unavailable).",
+            false
+          );
+          return;
+        }
+        var key = formErrorKey(err && err.status, err && err.error);
+        var fallback =
+          key === "rateLimit"
+            ? "Too many attempts. Please wait a few minutes."
+            : key === "verify"
+              ? "Please complete the verification and try again."
+              : key === "validation"
+                ? "Please check your details and try again."
+                : "Something went wrong. Please try again.";
+        setFormStatus(form, formMessage(form, key, fallback), true);
+      })
+      .finally(function () {
+        if (btn) btn.disabled = false;
+      });
+  }
+
   function initContactForm() {
     var form = document.querySelector("form.contact-form__form");
     if (!form || form.dataset.analyticsBound === "1") return;
@@ -373,66 +438,54 @@
       var phone = (form.querySelector("#contact-phone") || {}).value || "";
       var topic = (form.querySelector("#contact-topic") || {}).value || "";
       var message = (form.querySelector("#contact-message") || {}).value || "";
-      var name = (first + " " + last).trim();
-      var subject = topic || "(no subject)";
-      var btn = form.querySelector('button[type="submit"]');
-      if (btn) btn.disabled = true;
+      sendContactMessage(
+        form,
+        {
+          name: (first + " " + last).trim(),
+          subject: topic || "(no subject)",
+          email: email.trim(),
+          message: message.trim() + (phone ? "\n\nPhone: " + phone.trim() : ""),
+        },
+        topic
+      );
+    });
+  }
 
-      waitForTurnstileToken(form)
-        .then(function (token) {
-          return fetch("/api/contact", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({
-              name: name,
-              subject: subject,
-              email: email.trim(),
-              message: message.trim() + (phone ? "\n\nPhone: " + phone.trim() : ""),
-              website: honeypotValue(form),
-              turnstileToken: token,
-            }),
-          });
-        })
-        .then(function (r) {
-          return r.json().then(function (data) {
-            return { ok: r.ok && data && data.success, status: r.status, data: data };
-          });
-        })
-        .then(function (result) {
-          if (result.ok) {
-            pushContactSubmit({ topic: topic });
-            setFormStatus(form, formMessage(form, "success", "Thanks — we got your message."), false);
-            form.reset();
-            resetTurnstile(form);
-            return;
-          }
-          var err = (result.data && result.data.error) || "Failed";
-          throw { status: result.status, error: err };
-        })
-        .catch(function (err) {
-          if (isLocalHost() && !(err && err.status)) {
-            pushContactSubmit({ topic: topic });
-            setFormStatus(
-              form,
-              "Local preview: event tracked (API unavailable).",
-              false
-            );
-            return;
-          }
-          var key = formErrorKey(err && err.status, err && err.error);
-          var fallback =
-            key === "rateLimit"
-              ? "Too many attempts. Please wait a few minutes."
-              : key === "verify"
-                ? "Please complete the verification and try again."
-                : key === "validation"
-                  ? "Please check your details and try again."
-                  : "Something went wrong. Please try again.";
-          setFormStatus(form, formMessage(form, key, fallback), true);
-        })
-        .finally(function () {
-          if (btn) btn.disabled = false;
-        });
+  /**
+   * "Talk to us" on /business/destinations: organisation, region, number of routes and
+   * properties, email. Goes to the same inbox as the contact form, as one message.
+   */
+  function initBusinessTalkForms() {
+    document.querySelectorAll("form[data-talk-form]").forEach(function (form) {
+      if (form.dataset.analyticsBound === "1") return;
+      form.dataset.analyticsBound = "1";
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+        var value = function (name) {
+          var input = form.querySelector('[name="' + name + '"]');
+          return input ? String(input.value || "").trim() : "";
+        };
+        var lines = ["Organisation: " + value("organisation")];
+        if (value("region")) lines.push("Region: " + value("region"));
+        if (value("routes")) lines.push("Routes: " + value("routes"));
+        if (value("properties")) lines.push("Properties: " + value("properties"));
+        lines.push("Page: " + location.pathname);
+        sendContactMessage(
+          form,
+          {
+            name: value("organisation"),
+            subject: "Destinations: talk to us",
+            email: value("email"),
+            message: lines.join("\n"),
+          },
+          "destinations"
+        );
+      });
     });
   }
 
@@ -508,6 +561,7 @@
   function bootForms() {
     document.querySelectorAll("form").forEach(armTurnstileOnInteraction);
     initContactForm();
+    initBusinessTalkForms();
     initNewsletterForm();
   }
 

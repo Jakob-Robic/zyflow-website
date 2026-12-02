@@ -1,0 +1,362 @@
+/**
+ * For businesses: the hub (/business) and the stays page (/business/stays).
+ * Every piece is one of the site's own devices: torn paper, polaroids, the
+ * phone frame, the map-green contour panel, the map kit's map, Tanker figures.
+ * Sections: rebuild/sections/business and rebuild/sections/business-stays.
+ */
+
+/* Shared: mono data label */
+.biz-split__eyebrow,
+.biz-cover__eyebrow,
+.biz-ml__eyebrow,
+.biz-ml__data,
+.biz-ml__meta,
+.biz-meta,
+.biz-widgets__name,
+.biz-faq-group {
+  font-family: var(--font-badge);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: var(--type-small);
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* Hub hero: the photo fills the height the copy sets */
+.page-business .tour-hero__media { position: relative; }
+.page-business .tour-hero__media picture { display: contents; }
+.page-business .tour-hero__media img { position: absolute; inset: 0; }
+
+/* —— Hub · Live in 8 countries: the coverage map is the section ——
+   Full-bleed, the page sand is the sea, so the map has no frame; torn paper
+   closes it above, and below it tears straight into the steps band. Our eight in the site's map olive with
+   page-coloured borders, the neighbours as faint land, mono codes, one orange
+   dot where Zyflow started. Colours are tokens, so the dark theme keeps its contrast.
+
+   The map is pinned to the copy, not to the viewport: --u is the drawn height of the
+   map (1000 map units), and Portugal's coast (x 700) sits 22rem into the container,
+   right after the 20rem copy column. So the copy is always on open sea. --u shrinks
+   on narrower screens so Hungary's eastern edge (x 1747) stays inside the container. */
+.biz-cover {
+  --biz-map-live: var(--color-surface-map);
+  --biz-map-land: var(--color-surface-2);
+  --biz-map-line: var(--color-border-default);
+  --biz-map-code: var(--color-text-on-map);
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+}
+html[data-theme="dark"] .biz-cover { --biz-map-live: var(--color-surface-contrast); --biz-map-code: var(--color-text-on-contrast); --biz-map-line: var(--color-surface-4); }
+.biz-cover .container { position: relative; z-index: 0; container-type: inline-size; }
+.biz-cover__stage {
+  --u: min(clamp(660px, 50vw, 900px), (100cqw - 22rem) / 1.047);
+  position: relative;
+  /* a little taller than the map when it is small, so the torn edge below clears Sicily */
+  height: max(var(--u), 0.905 * var(--u) + 76px);
+  display: flex;
+  align-items: center;
+}
+/* Clipped west of x 650: the far side of the Atlantic and the Azores would land under the copy */
+.biz-cover__map { position: absolute; z-index: -1; top: 0; left: calc(22rem - 0.7 * var(--u)); width: calc(2.6 * var(--u)); height: var(--u); pointer-events: none; clip-path: inset(0 0 0 25%); }
+.biz-map__svg { display: block; width: 100%; height: 100%; }
+.biz-map__land { fill: var(--biz-map-land); stroke: var(--biz-map-line); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; fill-rule: evenodd; }
+.biz-map__live path { fill: var(--biz-map-live); stroke: var(--color-surface-1); stroke-width: 1.25; vector-effect: non-scaling-stroke; stroke-linejoin: round; fill-rule: evenodd; }
+.biz-map__codes text {
+  font-family: var(--font-badge);
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  fill: var(--biz-map-code);
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+.biz-map__codes .biz-map__si { text-anchor: start; }
+.biz-map__dot { fill: var(--color-brand-accent-1); }
+.biz-cover__edge { position: absolute; left: 0; right: 0; background: transparent; color: var(--color-surface-1); height: 56px; z-index: 1; }
+.biz-cover__edge--top .section-divider__layer--1, .biz-cover__edge--top .section-divider__layer--2 { display: none; }
+.biz-cover__edge--top { top: -1px; transform: scaleY(-1); }
+/* The lower edge is torn in the colour of the steps band that follows, so the map runs straight into it */
+.biz-cover__edge--bottom { bottom: -1px; height: 72px; color: var(--color-surface-offset); }
+.biz-cover__copy { max-width: 20rem; }
+.biz-cover__claim { margin: var(--space-gap-5) 0 var(--space-gap-7); }
+/* Outside the eight: one quiet note. Under the button by default. */
+.biz-cover__note { margin-top: var(--space-gap-8); display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-gap-2); }
+.biz-cover__note p { margin: 0; }
+.biz-cover__note .link { margin-top: var(--space-gap-2); }
+@container (min-width: 1200px) {
+  /* Room east of the eight: the note lies on Poland (x 1660), its lower edge above Hungary (y 345) */
+  .biz-cover__note { position: absolute; left: calc(22rem + 0.96 * var(--u)); top: calc(0.345 * var(--u)); transform: translateY(-100%); width: 14rem; margin: 0; padding: var(--space-gap-5); border-radius: var(--radius-md); background: var(--color-surface-1); }
+}
+
+/* —— Steps band: the home page's "why" band (title + polaroid, list), with
+   Tanker figures where the icons were. Own classes so the phone swipe row
+   that home.js builds for .why does not apply: steps stay visible together. */
+.biz-band { padding: 0; background: var(--color-surface-offset); }
+.biz-band .section-divider { margin: 0; }
+.biz-band .container { padding-block: var(--section-pad-md); }
+.biz-band__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--grid-gutter);
+  min-width: 0;
+}
+.biz-band__left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-gap-8);
+  min-width: 0;
+}
+.biz-band__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: var(--type-h2);
+  line-height: var(--leading-h2);
+  margin: 0;
+}
+.biz-band__polaroid { width: fit-content; transform: rotate(-3deg); }
+.biz-band__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-gap-8);
+  min-width: 0;
+}
+.biz-step { display: flex; gap: var(--space-gap-8); align-items: flex-start; }
+.biz-step__num {
+  width: 48px;
+  flex-shrink: 0;
+  font-family: var(--font-heading);
+  font-size: var(--type-h1);
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  margin-top: -0.08em;
+}
+.biz-step .step-label { text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: var(--space-gap-2); }
+.biz-step__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: var(--type-h3);
+  line-height: var(--leading-h3);
+  margin: 0 0 var(--space-gap-4);
+}
+.biz-step__body { margin: 0; max-width: 26rem; }
+
+/* —— Stays · hero: the home page's photo hero, with the product on the photo —— */
+.biz-hero .hero__frame { height: 680px; }
+.biz-hero .hero__content { max-width: 600px; padding: var(--space-gap-7) var(--space-gap-8); height: 100%; justify-content: center; }
+.biz-hero__crumbs { position: absolute; top: var(--space-gap-7); left: var(--space-gap-8); margin: 0; color: #fff; }
+.biz-hero .biz-hero__crumbs a, .biz-hero .biz-hero__crumbs span:not(.motif) { color: #fff; opacity: 1; }
+.biz-hero .biz-hero__crumbs a { opacity: 0.8; }
+.biz-hero__crumbs .motif { background: #fff; }
+.biz-hero .hero__title { font-size: var(--type-h1); line-height: var(--leading-h1); }
+.biz-hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-gap-4) var(--space-gap-6); }
+.biz-hero__micro { margin: 0; display: flex; align-items: center; gap: var(--space-gap-3); color: #fff; font-size: var(--type-small); }
+.biz-hero__micro .motif { background: currentColor; }
+.biz-hero__scene { position: absolute; right: var(--space-gap-11); bottom: 0; z-index: 1; }
+.biz-hero__phone.phone--banner { position: relative; left: auto; top: auto; width: 280px; transform: rotate(4deg); margin-bottom: -120px; }
+.biz-hero__polaroid { position: absolute; width: max-content; right: 250px; bottom: 72px; transform: rotate(-5deg); z-index: 3; }
+
+/* —— Stays · a guest's day: five beats in a row, each one real picture —— */
+.biz-day__strip {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--grid-gutter);
+  align-items: start;
+}
+.biz-day__strip li:nth-child(even) { margin-top: var(--space-gap-9); }
+.biz-day__time {
+  font-family: var(--font-heading);
+  font-size: var(--type-h3);
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  margin: 0 0 var(--space-gap-4);
+}
+.biz-day__pic { aspect-ratio: 4 / 5; border-radius: var(--radius-md); overflow: hidden; background: var(--color-surface-2); }
+.biz-day__pic picture { display: contents; }
+.biz-day__pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.biz-day__cap { margin: var(--space-gap-4) 0 0; }
+
+/* —— Stays · rides from your door: the Map + list widget, from real data ——
+   A list on sand (the ride, then the places around the hotel) beside the map
+   kit's map with the app's place pins. One frame, no rules inside. */
+.biz-meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-gap-3) var(--space-gap-4); margin: 0 0 0.5em; }
+.biz-ml { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); border-radius: var(--radius-md); overflow: hidden; background: var(--color-surface-2); min-height: 640px; }
+.biz-ml__list { padding: var(--space-gap-8) var(--space-gap-7); display: flex; flex-direction: column; min-width: 0; }
+.biz-ml__eyebrow { color: var(--color-text-muted-on-sand); }
+.biz-ml__ride { margin: var(--space-gap-4) 0 var(--space-gap-8); }
+.biz-ml__title { font-family: var(--font-heading); font-weight: 400; font-synthesis: none; font-size: var(--type-h2); line-height: var(--leading-h2); margin: 0 0 var(--space-gap-3); }
+.biz-ml__data { display: flex; flex-wrap: wrap; gap: var(--space-gap-2) var(--space-gap-5); margin: 0; }
+.biz-ml__places { list-style: none; margin: var(--space-gap-5) 0 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-gap-5); }
+.biz-ml__places li { display: grid; grid-template-columns: 28px 1fr; column-gap: var(--space-gap-4); align-items: center; }
+.biz-ml__places img { grid-row: span 2; width: 28px; height: 28px; }
+.biz-ml__name { font-weight: 600; line-height: 1.3; }
+.biz-ml__meta { color: var(--color-text-muted-on-sand); }
+.biz-ridemap { position: relative; min-height: 420px; background: var(--color-surface-3); }
+.biz-ridemap__map { position: absolute; inset: 0; }
+.biz-ridemap__map.maplibregl-map { position: absolute; inset: 0; width: 100%; height: 100%; font: inherit; }
+.biz-ridemap__map .maplibregl-ctrl-attrib { font-size: 10px; }
+/* The kit's .zy-map-poi is position: relative; markers must stay absolute or they stack in the flow */
+.biz-ridemap .maplibregl-marker { position: absolute; }
+/* The start marker is the guest's door; the label sits under the pin so the town name stays readable */
+.biz-ridemap__hotel {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 8px);
+  translate: -50% 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #18181b;
+  color: #fff;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+/* —— Stays · two parts: one split band. Sand paper for the free listing, map
+   green for the bike map, torn above and below, the app on the seam. —— */
+.biz-split { position: relative; padding: 0; overflow: hidden; }
+.biz-split__bg { position: absolute; inset: 0; background: var(--color-surface-2); }
+.biz-split__bg::after { content: ""; position: absolute; inset: 0 0 0 50%; background: var(--color-surface-map); }
+.biz-split__contours { z-index: 1; }
+.biz-split__contours { position: absolute; top: 0; bottom: 0; left: 50%; right: 0; overflow: hidden; mix-blend-mode: overlay; opacity: 0.85; }
+.biz-split__contours img { position: absolute; left: 50%; top: 50%; width: 180%; height: auto; min-height: 180%; max-width: none; transform: translate(-50%, -50%); object-fit: cover; }
+.biz-split__edge { position: absolute; left: 0; right: 0; background: transparent; color: var(--color-surface-1); z-index: 1; }
+.biz-split__edge .section-divider__layer--1, .biz-split__edge .section-divider__layer--2 { display: none; }
+.biz-split__edge--top { top: -1px; transform: scaleY(-1); }
+.biz-split__edge--bottom { bottom: -1px; }
+.biz-split .container { position: relative; z-index: 2; }
+.biz-split__grid { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.biz-split__half { display: flex; flex-direction: column; align-items: flex-start; padding: calc(var(--section-pad-md) + 56px) 0; padding-right: 200px; min-height: 760px; }
+.biz-split__half--map { padding-right: 0; padding-left: 200px; color: var(--color-text-on-map); }
+.biz-split__eyebrow { color: var(--color-text-muted-on-sand); margin-bottom: var(--space-gap-3); }
+.biz-split__half--map .biz-split__eyebrow { color: inherit; opacity: 0.85; }
+.biz-split__title { font-family: var(--font-heading); font-weight: 400; font-synthesis: none; font-size: var(--type-h1); line-height: var(--leading-h1); margin: 0 0 var(--space-gap-7); }
+.biz-split__list { list-style: none; margin: 0 0 var(--space-gap-8); padding: 0; display: flex; flex-direction: column; gap: var(--space-gap-4); font-size: var(--type-lead); line-height: var(--leading-lead); }
+.biz-split__foot { margin-top: auto; display: flex; align-items: center; gap: var(--space-gap-6); flex-wrap: wrap; }
+.biz-split__price { font-family: var(--font-heading); font-size: var(--type-h3); line-height: var(--leading-h3); margin: 0; }
+.biz-split__phone { position: absolute; left: 50%; top: 50%; translate: -50% -50%; z-index: 3; }
+.biz-split__phone .phone--banner { position: relative; left: auto; top: auto; width: 250px; transform: rotate(-3deg); }
+
+/* —— Stays · set up: type only, one big Tanker figure per step —— */
+.biz-setup__steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-gap-8) var(--grid-gutter); }
+.biz-setup__num {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: clamp(6rem, 3rem + 9vw, 11rem);
+  line-height: 0.95;
+  color: var(--color-brand-primary);
+  margin-bottom: var(--space-gap-5);
+}
+.biz-setup__steps h3 { font-family: var(--font-heading); font-weight: 400; font-synthesis: none; font-size: var(--type-h3); line-height: var(--leading-h3); margin: 0 0 var(--space-gap-3); }
+.biz-setup__steps p { margin: 0; max-width: 20rem; }
+
+/* —— FAQ grouped by topic: a mono label per group, no tab control, no rules —— */
+.page-business .faq__title { margin-bottom: var(--space-gap-9); }
+.biz-faq-group { color: var(--color-text-body-muted); }
+.faq__list + .biz-faq-group { margin-top: var(--space-gap-9); }
+/* The questions never wait for the scroll reveal (a group could stay empty in a capture) */
+.page-business .faq__item.reveal { opacity: 1; transform: none; }
+
+/* —— Stays · the four widget types: real screenshots in a row, the type name under each —— */
+.biz-widgets { padding-top: var(--space-gap-10); }
+.biz-widgets__row { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--grid-gutter); }
+.biz-widgets__item { margin: 0; }
+.biz-widgets__item img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-md); border: 1px solid var(--color-border-default); }
+.biz-widgets__name { margin-top: var(--space-gap-4); }
+
+@media (max-width: 1100px) {
+  .biz-hero__scene { right: var(--space-gap-8); }
+  .biz-hero__phone.phone--banner { width: 230px; }
+  .biz-hero__polaroid { right: 200px; }
+  .biz-hero__polaroid.polaroid img { width: 150px; height: 150px; }
+  .biz-split__half { padding-right: 150px; }
+  .biz-split__half--map { padding-right: 0; padding-left: 150px; }
+  .biz-split__phone .phone--banner { width: 200px; }
+}
+
+@media (max-width: 900px) {
+  .biz-widgets__row { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-gap-7); }
+  .biz-band__inner { grid-template-columns: 1fr; gap: var(--space-gap-9); }
+  .biz-band__left { flex-direction: row; align-items: flex-end; }
+  .biz-hero .hero__frame { height: auto; }
+  .biz-hero .hero__content { position: relative; height: auto; max-width: none; padding: var(--space-gap-11) var(--space-gap-6) var(--space-gap-8); }
+  .biz-hero__crumbs { top: var(--space-gap-6); left: var(--space-gap-6); }
+  .biz-hero__scene { position: relative; right: auto; height: 300px; display: flex; justify-content: center; }
+  .biz-hero__phone.phone--banner { margin-bottom: 0; }
+  .biz-hero__polaroid { right: auto; left: 8%; bottom: 40px; }
+  /* A guest's day becomes a swipe row */
+  .biz-day__strip { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: var(--space-gap-4); scrollbar-width: none; }
+  .biz-day__strip::-webkit-scrollbar { display: none; }
+  .biz-day__strip li { flex: 0 0 min(64vw, 280px); scroll-snap-align: start; }
+  .biz-day__strip li:nth-child(even) { margin-top: 0; }
+  .biz-ml { grid-template-columns: 1fr; }
+  .biz-ridemap { min-height: 460px; order: -1; }
+  /* The split band stacks: sand above, green below, each bleeding to the screen edges */
+  .biz-split__bg { display: none; }
+  .biz-split__edge { z-index: 3; }
+  .biz-split__grid { grid-template-columns: 1fr; }
+  .biz-split__half, .biz-split__half--map { padding: var(--space-gap-11) 0 var(--space-gap-10); min-height: 0; background: var(--color-surface-2); box-shadow: 0 0 0 100vmax var(--color-surface-2); clip-path: inset(0 -100vmax); }
+  .biz-split__half--map { padding: var(--space-gap-10) 0 var(--space-gap-11); background: var(--color-surface-map); box-shadow: 0 0 0 100vmax var(--color-surface-map); }
+  .biz-split__phone { display: none; }
+  .biz-setup__steps { grid-template-columns: 1fr; }
+  .biz-setup__steps li { display: grid; grid-template-columns: 5.5rem 1fr; column-gap: var(--space-gap-5); align-items: start; }
+  .biz-setup__num { grid-row: span 2; font-size: 6rem; margin: 0; }
+  .biz-setup__steps h3 { margin-top: var(--space-gap-4); }
+}
+
+/* Hub coverage map, 1000px and down: the copy stacks on the page sand (the map's sea),
+   the map runs on below it, full-bleed and cropped to the eight. */
+@media (max-width: 1000px) {
+  .biz-cover { padding-top: var(--space-gap-8); }
+  .biz-cover__stage { height: auto; flex-direction: column; align-items: stretch; }
+  .biz-cover__copy { order: 1; max-width: none; }
+  .biz-cover__claim { max-width: 20rem; }
+  .biz-cover__map { order: 2; position: relative; z-index: auto; left: auto; width: 100vw; margin: var(--space-gap-7) 0 0 calc(50% - 50vw); height: 600px; overflow: hidden; clip-path: none; }
+  .biz-cover .biz-map__svg { position: absolute; top: -4%; left: 50%; height: 100%; width: auto; max-width: none; aspect-ratio: 2.6 / 1; transform: translateX(-58.4%); }
+  /* the upper tear moves down to the map's top edge (the map is the last 600px of the section) */
+  .biz-cover__edge--top { top: auto; bottom: 545px; }
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  /* Tablet: the note sits beside the claim, level with the button */
+  .biz-cover__copy { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--grid-gutter); justify-items: start; }
+  .biz-cover__copy > * { grid-column: 1; }
+  .biz-cover__copy > .biz-cover__note { grid-column: 2; grid-row: 1 / span 3; align-self: end; margin: 0; }
+}
+
+@media (max-width: 720px) {
+  /* Phone: one column, the title on one line, bigger codes on the map */
+  .biz-cover__copy br { display: none; }
+  .biz-map__codes text { font-size: 27px; }
+  .biz-map__codes .biz-map__si { letter-spacing: 0; }
+  .biz-band__left { flex-direction: column; align-items: flex-start; }
+  .biz-band__polaroid { display: none; }
+  .biz-step { gap: var(--space-gap-5); }
+  .biz-step__num { width: 36px; }
+  .biz-hero .hero__content { padding-inline: var(--space-gap-5); }
+  .biz-hero__crumbs { left: var(--space-gap-5); }
+  .biz-hero__scene { height: 250px; }
+  .biz-hero__phone.phone--banner { width: 190px; }
+  .biz-hero__polaroid.polaroid { padding: 4px 4px 22px; }
+  .biz-hero__polaroid.polaroid img { width: 104px; height: 104px; }
+  .biz-ridemap { min-height: 380px; }
+  .biz-ml__list { padding: var(--space-gap-7) var(--space-gap-5); }
+  .biz-split__foot .btn { width: 100%; justify-content: center; }
+}
+
+
+/* Phones: the mono facts line wraps as a short list, without the arrows (one would end a line) */
+@media (max-width: 600px) {
+  .biz-meta { flex-wrap: wrap; gap: 4px 16px; }
+  .biz-meta .motif { display: none; }
+}

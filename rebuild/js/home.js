@@ -125,6 +125,44 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
 })();
 
 /**
+ * "For businesses" dropdown: opens on hover or keyboard focus (first tap on touch screens),
+ * closes on leave, Escape or a tap elsewhere. Marks the current business page from body[data-biz-page].
+ */
+(function initBizDropdown() {
+  const page = document.body.getAttribute("data-biz-page");
+  if (page) {
+    document.querySelectorAll("[data-biz-link]").forEach((a) => {
+      const on = a.getAttribute("data-biz-link") === page;
+      a.classList.toggle("is-active", on);
+      if (on) a.setAttribute("aria-current", "page");
+    });
+  }
+  const wrap = document.querySelector("[data-biz-dd]");
+  if (!wrap) return;
+  const trigger = wrap.querySelector(".biz-dd__trigger");
+  let t;
+  const set = (open) => {
+    clearTimeout(t);
+    wrap.classList.toggle("is-open", open);
+    trigger.setAttribute("aria-expanded", open ? "true" : "false");
+  };
+  wrap.addEventListener("mouseenter", () => set(true));
+  wrap.addEventListener("mouseleave", () => { t = setTimeout(() => set(false), 120); });
+  wrap.addEventListener("focusin", () => set(true));
+  wrap.addEventListener("focusout", (e) => { if (!wrap.contains(e.relatedTarget)) set(false); });
+  trigger.addEventListener("click", (e) => {
+    if (window.matchMedia("(hover: none)").matches && !wrap.classList.contains("is-open")) {
+      e.preventDefault();
+      set(true);
+    }
+  });
+  document.addEventListener("click", (e) => { if (!wrap.contains(e.target)) set(false); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && wrap.classList.contains("is-open")) { set(false); trigger.focus(); }
+  });
+})();
+
+/**
  * Mobile nav panel — hamburger toggle, focus trap, Escape / outside close.
  */
 (function initNavMenu() {
@@ -609,6 +647,43 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
       window.addEventListener("resize", sync, { passive: true });
       sync();
     });
+  });
+})();
+
+/**
+ * Pin scroller on the Businesses Hub ("What riders look for"): the row of map pins drifts slowly
+ * and loops. The row is copied once so translateX(-50%) lands seamlessly; the copy is aria-hidden,
+ * so the list is read once. Reduced motion: no copy, a still wrapped grid (css/business-content.css).
+ *   data-pin-marquee-speed="110"   seconds per loop
+ */
+(function initPinMarquee() {
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  document.querySelectorAll("[data-pin-marquee]").forEach((root) => {
+    const track = root.querySelector("[data-pin-marquee-track]");
+    if (!track || track.children.length === 0) return;
+    const originals = Array.from(track.children);
+    const speed = Number(root.getAttribute("data-pin-marquee-speed") || 110);
+    root.style.setProperty("--pick-speed", `${Math.max(40, speed)}s`);
+
+    function apply() {
+      track.querySelectorAll("[data-pin-marquee-copy]").forEach((copy) => copy.remove());
+      if (reducedMotion.matches) {
+        root.dataset.mode = "static";
+        return;
+      }
+      originals.forEach((item) => {
+        const copy = item.cloneNode(true);
+        copy.setAttribute("aria-hidden", "true");
+        copy.setAttribute("data-pin-marquee-copy", "");
+        copy.querySelectorAll("img").forEach((img) => img.removeAttribute("loading"));
+        track.appendChild(copy);
+      });
+      root.scrollLeft = 0;
+      root.dataset.mode = "marquee";
+    }
+
+    apply();
+    if (reducedMotion.addEventListener) reducedMotion.addEventListener("change", apply);
   });
 })();
 

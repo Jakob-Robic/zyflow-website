@@ -1,0 +1,20 @@
+<!-- Set up in three steps, over one real map (Jakob, 30 Nov 2026: "a real map in the background", no drawings).
+     The map is the Kamnik – Snovik loop, a real 34 km ride on real roads (setup-map-data.json beside this
+     file, inlined below), drawn by js/business-map.js with the site's map kit: the stay pin at the ride's
+     start, a café pin in Kamnik's old town. It is a still backdrop (no zoom, no drag, the page scrolls over it).
+     The three steps sit on one sand band so no text lies on map detail. Without WebGL, or if the map fails,
+     the map area folds away and the steps stay on sand. No shadows of our own here. -->
+<section class="section bc-setup" data-section="businessStays.setup">
+  <div class="container">
+    <h2 class="tour-more__title bc-setup__title" data-i18n="businessStays.setup.title">Set up in an afternoon</h2>
+    <div class="bc-setup__panel">
+      <div class="bc-setup__map" data-business-map="backdrop" role="img" aria-label="Map of Kamnik with a loop ride to Snovik starting at a stay" data-i18n-attr="aria-label:businessStays.setup.mapLabel"></div>
+      <script type="application/json" data-business-map-json><!-- include:sections/business-stays/setup-map-data.json --></script>
+      <ol class="bc-setup__steps">
+        <li class="bc-setup__text"><span class="bc-setup__num" aria-hidden="true">01</span><h3 data-i18n="businessStays.setup.steps.0.title">Claim your place</h3><p data-i18n="businessStays.setup.steps.0.body">Find it on the map and make it yours.</p></li>
+        <li class="bc-setup__text"><span class="bc-setup__num" aria-hidden="true">02</span><h3 data-i18n="businessStays.setup.steps.1.title">Add your rides</h3><p data-i18n="businessStays.setup.steps.1.body">Draw them on the map or import a GPX file.</p></li>
+        <li class="bc-setup__text"><span class="bc-setup__num" aria-hidden="true">03</span><h3 data-i18n="businessStays.setup.steps.2.title">Put it on your site</h3><p data-i18n="businessStays.setup.steps.2.body">Paste one code, or send it to your web designer.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
