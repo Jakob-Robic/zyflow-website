@@ -1,0 +1,98 @@
+<!-- How riders find a café or shop: a layered scene, a sibling of the Destinations planner scene (.bc-scene). A still,
+     live map (map kit + MapLibre) of a planned ride, the Kamnik – Snovik loop (the embed's 34 km sample ride, the same
+     data as sections/business-stays/setup-map-data.json), with demo cafés, bike shops and chargers along it as the
+     planner's own pins and "your café" selected. Over it, as separate layers rebuilt in HTML from the web planner
+     (web-planner origin/main 07eaca1: KomootHeader + PlaceSearchInput, MapControls, POIDetailPanel, DiscoverNearby;
+     same labels, type, icons and colours): the header's search field, the Map content button with its Map layers
+     panel, the place panel with Add stop, and "Best places to stop". The phone is a real capture of the app's search
+     (dev build on the local test stack, demo names). Three numbered marks tie the layers to the captions under the
+     scene. Demo names only, no totals. Used on this page only. -->
+<section class="tour-more section bc-found">
+  <div class="container">
+    <div class="bc-found__head">
+      <div>
+        <p class="bc-eyebrow" data-i18n="businessPlaces.found.bcEyebrow">How riders find you</p>
+        <h2 class="tour-more__title" data-i18n-html="businessPlaces.found.title">Three ways riders<br />find your place</h2>
+      </div>
+      <p class="bc-found__lede" data-i18n="businessPlaces.found.lede">Cyclists and e-bike riders plan day rides and tours in Zyflow, on a laptop and on the phone. First the route, then the stops.</p>
+    </div>
+    <div class="bc-scene bpl-scene" data-scene="places">
+      <div class="bc-scene__map bpl-scene__map" data-places-map role="img" aria-label="Map of a planned 34 km loop from Kamnik, with cafés, bike shops and charging points along it and your café selected" data-i18n-attr="aria-label:businessPlaces.found.mapAria"></div>
+      <script type="application/json" data-places-route><!-- include:sections/business-stays/setup-map-data.json --></script>
+      <script type="application/json" data-places-pins><!-- include:sections/business-places/found-pins.json --></script>
+
+      <div class="bc-scene__layer bpl-search" data-depth="-0.5" aria-label="The web planner’s search field with “coffee” typed in" data-i18n-attr="aria-label:businessPlaces.found.layerAria">
+        <img class="bpl-search__logo" src="/assets/design-system/logos/zyflow-wordmark-on-dark.svg" alt="" width="184" height="57" loading="lazy" />
+        <span class="bpl-search__field"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 21L16.65 16.65M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessPlaces.found.label">coffee</span><i aria-hidden="true"></i></span>
+        <span class="bc-mark bpl-mark" aria-hidden="true">1</span>
+      </div>
+
+      <div class="bc-scene__layer bpl-place bc-ui" data-depth="0.5" aria-label="The planner’s place panel for your café, with an Add stop button" data-i18n-attr="aria-label:businessPlaces.found.layerAria2">
+        <span class="bc-mark bpl-mark" aria-hidden="true">2</span>
+        <div class="bpl-card">
+                <div class="bpl-card__hero"><img src="./assets/images/business/places-cafe-photo.jpg" alt="" width="668" height="500" loading="lazy" /><span class="bpl-card__close"><svg class="bc-ui__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+                <div class="bpl-card__body">
+                <p class="bpl-card__name" data-i18n="businessPlaces.found.name">your café</p>
+                <p class="bpl-card__tags"><span class="bpl-card__tag"><span style="color:#78350F"><svg class="bc-ui__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8ZM6 2v2M10 2v2M14 2v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-i18n="businessPlaces.found.tag">Café</span></span><span class="bpl-card__tag bpl-card__tag--ok"><svg class="bc-ui__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M11.302 21.6147C11.5234 21.7439 11.6341 21.8085 11.7903 21.842C11.9116 21.868 12.0884 21.868 12.2097 21.842C12.3659 21.8085 12.4766 21.7439 12.698 21.6147C14.646 20.4783 20 16.9083 20 11.9999V7.21747C20 6.41796 20 6.0182 19.8692 5.67457C19.7537 5.37101 19.566 5.10015 19.3223 4.8854C19.0465 4.64231 18.6722 4.50195 17.9236 4.22122L12.5618 2.21054C12.3539 2.13258 12.25 2.0936 12.143 2.07815C12.0482 2.06444 11.9518 2.06444 11.857 2.07815C11.75 2.0936 11.6461 2.13258 11.4382 2.21054L6.0764 4.22122C5.3278 4.50195 4.9535 4.64231 4.67766 4.8854C4.43398 5.10015 4.24627 5.37101 4.13076 5.67457C4 6.0182 4 6.41796 4 7.21747V11.9999C4 16.9083 9.35396 20.4783 11.302 21.6147Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessPlaces.found.tag2">Verified</span></span></p>
+                <p class="bpl-card__where"><svg class="bc-ui__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13ZM12 22C16 18 20 14.4183 20 10C20 5.58172 16.4183 2 12 2C7.58172 2 4 5.58172 4 10C4 14.4183 8 18 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessPlaces.found.label2">Old town square</span></p>
+                <p class="bpl-card__label" data-i18n="businessPlaces.found.label3">Description</p>
+                <p class="bpl-card__text" data-i18n="businessPlaces.found.text">Coffee, cake and a bike rack by the terrace.</p>
+                <p class="bpl-card__actions"><span class="bpl-card__btn bpl-card__btn--primary"><svg class="bc-ui__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessPlaces.found.label4">Add stop</span></span></p>
+                </div>
+              </div>
+      </div>
+
+      <div class="bc-scene__layer bpl-best bc-ui" data-depth="1" aria-label="The planner’s list Best places to stop, with your café first" data-i18n-attr="aria-label:businessPlaces.found.layerAria3">
+        <p class="bpl-best__head"><svg class="bc-ui__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 13L7.28446 14.5689C7.54995 15.0999 7.68269 15.3654 7.86003 15.5954C8.01739 15.7996 8.20041 15.9826 8.40455 16.14C8.63462 16.3173 8.9001 16.4501 9.43108 16.7155L11 17.5L9.43108 18.2845C8.9001 18.5499 8.63462 18.6827 8.40455 18.86C8.20041 19.0174 8.01739 19.2004 7.86003 19.4046C7.68269 19.6346 7.54995 19.9001 7.28446 20.4311L6.5 22L5.71554 20.4311C5.45005 19.9001 5.31731 19.6346 5.13997 19.4046C4.98261 19.2004 4.79959 19.0174 4.59545 18.86C4.36538 18.6827 4.0999 18.5499 3.56892 18.2845L2 17.5L3.56892 16.7155C4.0999 16.4501 4.36538 16.3173 4.59545 16.14C4.79959 15.9826 4.98261 15.7996 5.13997 15.5954C5.31731 15.3654 5.45005 15.0999 5.71554 14.5689L6.5 13Z M15 2L16.1786 5.06442C16.4606 5.79765 16.6016 6.16426 16.8209 6.47264C17.0153 6.74595 17.254 6.98475 17.5274 7.17909C17.8357 7.39836 18.2024 7.53937 18.9356 7.82138L22 9L18.9356 10.1786C18.2024 10.4606 17.8357 10.6016 17.5274 10.8209C17.254 11.0153 17.0153 11.254 16.8209 11.5274C16.6016 11.8357 16.4606 12.2024 16.1786 12.9356L15 16L13.8214 12.9356C13.5394 12.2024 13.3984 11.8357 13.1791 11.5274C12.9847 11.254 12.746 11.0153 12.4726 10.8209C12.1643 10.6016 11.7976 10.4606 11.0644 10.1786L8 9L11.0644 7.82138C11.7976 7.53937 12.1643 7.39836 12.4726 7.17909C12.746 6.98475 12.9847 6.74595 13.1791 6.47264C13.3984 6.16426 13.5394 5.79765 13.8214 5.06442L15 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><b data-i18n="businessPlaces.found.label5">Best places to stop</b></p>
+        <ul class="bpl-best__list">
+          <li><span class="bpl-best__thumb"><img src="./assets/images/business/places-cafe-photo.jpg" alt="" width="668" height="500" loading="lazy" /></span><span class="bpl-best__text"><b data-i18n="businessPlaces.found.label6">your café</b><span data-i18n="businessPlaces.found.label7">Café · 6.7 km along route</span></span></li>
+          <li><span class="bpl-best__thumb" style="background:#1A56A0"><svg class="bc-ui__icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.5 21a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM18.5 21a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM5.5 17.5 9 10h6l3.5 7.5M9 10 7 7h3M15 10l-1.5-4h2.5M12 17.5 9 10M12 17.5l3-7.5M12 17.5H5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="bpl-best__text"><b data-i18n="businessPlaces.found.label8">your bike shop</b><span data-i18n="businessPlaces.found.label9">Bike shop · 10.7 km along route</span></span></li>
+          <li><span class="bpl-best__thumb" style="background:#78350F"><svg class="bc-ui__icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8ZM6 2v2M10 2v2M14 2v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="bpl-best__text"><b data-i18n="businessPlaces.found.label10">Riverside café</b><span data-i18n="businessPlaces.found.label11">Café · 12.7 km along route</span></span></li>
+        </ul>
+      </div>
+
+      <div class="bc-scene__layer bpl-filter bc-ui" data-depth="0.8" aria-label="The planner’s Map content button and its Map layers panel: bike-friendly only, charging and services, coffee" data-i18n-attr="aria-label:businessPlaces.found.layerAria4">
+        <p class="bpl-filter__pill"><svg class="bc-ui__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2 12.0001L11.6422 16.8212C11.7734 16.8868 11.839 16.9196 11.9078 16.9325C11.9687 16.9439 12.0313 16.9439 12.0922 16.9325C12.161 16.9196 12.2266 16.8868 12.3578 16.8212L22 12.0001M2 17.0001L11.6422 21.8212C11.7734 21.8868 11.839 21.9196 11.9078 21.9325C11.9687 21.9439 12.0313 21.9439 12.0922 21.9325C12.161 21.9196 12.2266 21.8868 12.3578 21.8212L22 17.0001M2 7.00006L11.6422 2.17895C11.7734 2.11336 11.839 2.08056 11.9078 2.06766C11.9687 2.05622 12.0313 2.05622 12.0922 2.06766C12.161 2.08056 12.2266 2.11336 12.3578 2.17895L22 7.00006L12.3578 11.8212C12.2266 11.8868 12.161 11.9196 12.0922 11.9325C12.0313 11.9439 11.9687 11.9439 11.9078 11.9325C11.839 11.9196 11.7734 11.8868 11.6422 11.8212L2 7.00006Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="businessPlaces.found.label12">Map content</span><b>2</b></p>
+        <div class="bpl-filter__panel">
+          <span class="bc-mark bpl-mark" aria-hidden="true">3</span>
+          <p class="bpl-filter__title" data-i18n="businessPlaces.found.title2">Map layers</p>
+          <ul class="bpl-filter__solo"><li><span class="bpl-filter__ico" style="color:#355F2A"><svg class="bc-ui__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.5 21a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM18.5 21a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM5.5 17.5 9 10h6l3.5 7.5M9 10 7 7h3M15 10l-1.5-4h2.5M12 17.5 9 10M12 17.5l3-7.5M12 17.5H5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-i18n="businessPlaces.found.label13">Bike-friendly only</span><i class="bpl-filter__box is-on"><svg class="bc-ui__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></li></ul>
+          <p class="bpl-filter__group" data-i18n="businessPlaces.found.group">Utility</p>
+          <ul class="bpl-filter__rows"><li><span class="bpl-filter__ico" style="color:#355F2A"><svg class="bc-ui__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2L4.09344 12.6879C3.74463 13.1064 3.57023 13.3157 3.56756 13.4925C3.56524 13.6461 3.63372 13.7923 3.75324 13.8889C3.89073 14 4.16316 14 4.70802 14H12L11 22L19.9065 11.3121C20.2553 10.8936 20.4297 10.6843 20.4324 10.5075C20.4347 10.3539 20.3663 10.2077 20.2467 10.1111C20.1092 10 19.8368 10 19.292 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-i18n="businessPlaces.found.label14">Charging &amp; services</span><i class="bpl-filter__box is-on"><svg class="bc-ui__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></li></ul>
+          <p class="bpl-filter__group" data-i18n="businessPlaces.found.group2">Food &amp; stay</p>
+          <ul class="bpl-filter__rows"><li><span class="bpl-filter__ico" style="color:#78350F"><svg class="bc-ui__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 8h1a4 4 0 0 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8ZM6 2v2M10 2v2M14 2v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-i18n="businessPlaces.found.label15">Coffee</span><i class="bpl-filter__box is-on"><svg class="bc-ui__icon" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></li></ul>
+        </div>
+      </div>
+
+      <div class="bc-scene__layer bpl-phone" data-depth="-1">
+        <div class="phone phone--banner phone--shot bc-phone"><div class="phone__bezel"><div class="phone__screen phone-ui phone-ui--shot"><img class="phone-ui__shot" src="./assets/images/business/places-app-search.jpg" alt="Search in the Zyflow app for coffee: your café first, then other cafés nearby with their distance" width="780" height="1696" loading="lazy" data-i18n-attr="alt:businessPlaces.found.shotAlt" /></div></div></div>
+      </div>
+    </div>
+    <ol class="bc-found__ways">
+      <li class="bc-way">
+        <span class="bc-mark bc-mark--inline" aria-hidden="true">1</span>
+        <div class="bc-way__copy">
+          <p class="bc-eyebrow" data-i18n="businessPlaces.found.bcEyebrow2">Search</p>
+          <h3 class="bc-way__title" data-i18n="businessPlaces.found.title3">By name or by need</h3>
+          <p data-i18n="businessPlaces.found.text2">“Coffee”, “bike repair”, or your name.</p>
+        </div>
+      </li>
+      <li class="bc-way">
+        <span class="bc-mark bc-mark--inline" aria-hidden="true">2</span>
+        <div class="bc-way__copy">
+          <p class="bc-eyebrow" data-i18n="businessPlaces.found.bcEyebrow3">Along a route</p>
+          <h3 class="bc-way__title" data-i18n="businessPlaces.found.title4">Places along this ride</h3>
+          <p data-i18n="businessPlaces.found.text3">Riders see the stops on the route they picked, and add yours with one click.</p>
+        </div>
+      </li>
+      <li class="bc-way">
+        <span class="bc-mark bc-mark--inline" aria-hidden="true">3</span>
+        <div class="bc-way__copy">
+          <p class="bc-eyebrow" data-i18n="businessPlaces.found.bcEyebrow4">Filters</p>
+          <h3 class="bc-way__title" data-i18n="businessPlaces.found.title5">Charging, repair, bike-friendly</h3>
+          <p data-i18n="businessPlaces.found.text4">Riders switch on what they need. Your bike details put you in the result.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>

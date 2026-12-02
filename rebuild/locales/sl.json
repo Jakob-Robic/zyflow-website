@@ -207,6 +207,10 @@
       "proto-business-faq": {
         "title": "Zyflow za podjetja: vprašanja",
         "description": "Odgovori za nastanitve, kavarne, kolesarske trgovine in turistične organizacije o vpisu, kolesarskem zemljevidu, plačilu in podpori."
+      },
+      "business-places": {
+        "title": "Za kavarne, restavracije in kolesarske trgovine | Zyflow",
+        "description": "Kolesarji postanke za kavo, kosilo in servis izberejo v Zyflowu, še preden se odpravijo na pot. Svoj lokal brezplačno vpiši na kolesarski zemljevid."
       }
     }
   },
@@ -2493,5 +2497,152 @@
     "accessed": "dostopano {date}",
     "related": "Sorodni vodniki",
     "fixtureNote": "Testni vodnik za predogled postavitve strani. Nikoli ni objavljen."
+  },
+  "businessPlaces": {
+    "hero": {
+      "crumbsAria": "Drobtinice",
+      "link": "Za podjetja",
+      "label": "Kavarne in trgovine",
+      "h1": "Zyflow za kavarne, restavracije in kolesarske trgovine",
+      "title": "Bodi postanek, okrog katerega<br />kolesarji načrtujejo turo",
+      "sub": "Kolesarji postanke za kavo, kosilo in servis izberejo v Zyflowu, še preden se odpravijo na pot. Pokaži jim, da so kolesa dobrodošla.",
+      "link2": "Dodaj svoje podjetje",
+      "label2": "Brezplačno",
+      "label3": "Trije kratki koraki"
+    },
+    "found": {
+      "bcEyebrow": "Kako te kolesarji najdejo",
+      "title": "Trije načini, kako kolesarji<br />najdejo tvoj lokal",
+      "lede": "Kolesarji in e-kolesarji v Zyflowu načrtujejo enodnevne in večdnevne ture, na računalniku in na telefonu. Najprej pot, potem postanki.",
+      "mapAria": "Zemljevid načrtovane 34-kilometrske krožne ture iz Kamnika s kavarnami, kolesarskimi trgovinami in polnilnicami ob poti; izbrana je tvoja kavarna",
+      "layerAria": "Iskalno polje spletnega načrtovalnika z vpisano besedo »kava«",
+      "label": "kava",
+      "layerAria2": "Okno lokala v načrtovalniku za tvojo kavarno z gumbom Dodaj postanek",
+      "name": "tvoja kavarna",
+      "tag": "Kavarna",
+      "tag2": "Preverjeno",
+      "label2": "Stari trg",
+      "label3": "Opis",
+      "text": "Kava, torta in stojalo za kolesa ob terasi.",
+      "label4": "Dodaj postanek",
+      "layerAria3": "Seznam Najboljši kraji za postanek v načrtovalniku, tvoja kavarna je prva",
+      "label5": "Najboljši kraji za postanek",
+      "label6": "tvoja kavarna",
+      "label7": "Kavarna · 6,7 km ob poti",
+      "label8": "tvoja kolesarska trgovina",
+      "label9": "Kolesarska trgovina · 10,7 km ob poti",
+      "label10": "Kavarna ob reki",
+      "label11": "Kavarna · 12,7 km ob poti",
+      "layerAria4": "Gumb Vsebina zemljevida v načrtovalniku in okno Plasti zemljevida: samo kolesarjem prijazno, polnjenje in storitve, kava",
+      "label12": "Vsebina zemljevida",
+      "title2": "Plasti zemljevida",
+      "label13": "Samo kolesarjem prijazno",
+      "group": "Storitve",
+      "label14": "Polnjenje in storitve",
+      "group2": "Hrana in nastanitev",
+      "label15": "Kava",
+      "shotAlt": "Iskanje »kava« v aplikaciji Zyflow: tvoja kavarna je prva, sledijo druge kavarne v bližini z razdaljo",
+      "bcEyebrow2": "Iskanje",
+      "title3": "Po imenu ali po potrebi",
+      "text2": "»Kava«, »servis koles« ali tvoje ime.",
+      "bcEyebrow3": "Ob poti",
+      "title4": "Kraji ob tej turi",
+      "text3": "Kolesarji vidijo postanke ob poti, ki so jo izbrali, in tvojega dodajo z enim klikom.",
+      "bcEyebrow4": "Filtri",
+      "title5": "Polnjenje, servis, kolesarjem prijazno",
+      "text4": "Kolesarji vklopijo, kar potrebujejo. S podatki za kolesarje si med zadetki."
+    },
+    "stamps": {
+      "bcEyebrow": "Po postanku",
+      "title": "Kolesarji zbirajo<br />tvoj žig",
+      "body": "Kolesar, ki se ustavi pri tebi, zbere žig tvojega lokala. Kolesarji tudi potrdijo, da lokal še obstaja.",
+      "imageAlt": "Stran lokala v aplikaciji Zyflow sprašuje: Je še tukaj? Še ni potrjeno. Potrdi.",
+      "shotAlt": "Žig kavarne med kolesarjevimi žigi v aplikaciji Zyflow: srebro, trije obiski, ima ga devet kolesarjev"
+    },
+    "steps": {
+      "title": "Tvoj vpis v<br />treh kratkih korakih",
+      "label": "Brezplačno",
+      "label2": "Urejaš kadar koli",
+      "bplFormAria": "Partnerski portal Zyflow na koraku Osnove za kolesarje za tvojo kavarno: tlačilka in osnovno orodje za vsakega kolesarja, popravilo koles še brez odgovora, in predogled, kako kavarno vidijo kolesarji",
+      "step": "Osnove za kolesarje · Korak 4 od 4",
+      "title2": "Tlačilka, orodje in popravila",
+      "lead": "Pomoč pri predrti gumi ali zrahljanem vijaku.",
+      "label3": "Tlačilka",
+      "label4": "· Da, pri nas",
+      "u": "Spremeni",
+      "q": "Kdo ga lahko uporablja<small>Izberite eno</small>",
+      "opt": "Samo naši gostje",
+      "opt2": "Vsak kolesar",
+      "label5": "Osnovno orodje",
+      "label6": "Popravilo koles",
+      "means": "Nekdo, ki popravlja kolesa: vi ali kolesarski servis, kamor napotite kolesarje.",
+      "opt3": "Da, pri nas",
+      "opt4": "Poznamo servis",
+      "opt5": "Ne",
+      "name": "tvoja kavarna",
+      "tag": "Kavarna",
+      "tag2": "Preverjeno",
+      "label7": "Stari trg",
+      "label8": "Podrobnosti",
+      "label9": "parkirišče za kolesa",
+      "label10": "polnjenje e-koles",
+      "label11": "tlačilka za kolo",
+      "label12": "Opis",
+      "text": "Kava, torta in stojalo za kolesa ob terasi.",
+      "label13": "Navigiraj sem",
+      "stepLabel": "3 min",
+      "title3": "Pojavi se na zemljevidu",
+      "body": "Ime, fotografija, kontakt in odpiralni čas.",
+      "title4": "Osnove za kolesarje",
+      "body2": "Kje so kolesa spravljena, polnjenje, voda, tlačilka in orodje.",
+      "stepLabel2": "5 min",
+      "title5": "Podrobnosti, ki prepričajo",
+      "body3": "Cene, več fotografij, več jezikov.",
+      "link": "Dodaj svoje podjetje",
+      "note": "Objavljen, ko preverimo, da je podjetje tvoje."
+    },
+    "stays": {
+      "bcEyebrow": "Tudi na spletnih straneh hotelov",
+      "title": "Na turah nastanitev<br />v tvoji bližini",
+      "body": "Hoteli ob svoje ture dodajo postanke. Popoln vpis ima več možnosti, da ga izberejo.",
+      "link": "Za nastanitve",
+      "url": "tvojegostisce.example/kolesarjenje",
+      "wideAlt": "Vrstica »Naši najljubši kraji« na spletni strani gostišča: tvoja kavarna je prva, sledita razglednik in kolesarska trgovina",
+      "narrowAlt": "Vrstica »Naši najljubši kraji« na spletni strani gostišča, tvoja kavarna je prva kartica"
+    },
+    "faq": {
+      "title": "vprašanja kavarn in trgovin",
+      "bizFaqGroup": "Vpis",
+      "items": [
+        {
+          "q": "Je res brezplačno?",
+          "a": "Da. Vpis na zemljevid Zyflow je brezplačen za vsako podjetje."
+        },
+        {
+          "q": "Je moje podjetje že na Zyflowu?",
+          "a": "Verjetno. Večina podjetij pride iz odprtih zemljevidnih podatkov. Ko dodajaš svoje podjetje, ga poišči in prevzemi."
+        },
+        {
+          "q": "Kaj pomeni kolesarjem prijazen?",
+          "a": "Pomaga vse od naštetega: prostor, kjer kolo parkiraš ali zakleneš, varna shramba, polnjenje, tlačilka ali orodje."
+        },
+        {
+          "q": "Kako spremenim svoje podatke?",
+          "a": "Prijavi se v partnerski portal. Spremembe oznake na zemljevidu ali vrste podjetja urejamo mi."
+        },
+        {
+          "q": "Podatki o mojem podjetju so napačni.",
+          "a": "Prevzemi podjetje in jih popravi ali nam piši na support@zyflow.eu."
+        },
+        {
+          "q": "Lahko z enim računom upravljam več podjetij?",
+          "a": "Da. Na strani Ekipa v portalu lahko povabiš tudi svojo ekipo."
+        }
+      ],
+      "bizFaqGroup2": "Tvoji podatki",
+      "label": "Imaš še vprašanja?",
+      "link": "Vsa vprašanja",
+      "link2": "Piši nam"
+    }
   }
 }

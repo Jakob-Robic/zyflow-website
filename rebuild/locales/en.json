@@ -207,6 +207,10 @@
       "proto-business-faq": {
         "title": "Zyflow for businesses: questions",
         "description": "Answers for stays, cafés, bike shops and tourism boards about listings, the bike map for your website, money and support."
+      },
+      "business-places": {
+        "title": "For cafés, restaurants and bike shops | Zyflow",
+        "description": "Riders choose their coffee, lunch and repair stops in Zyflow before they set off. List your café, restaurant or bike shop on the cycling map for free."
       }
     }
   },
@@ -2493,5 +2497,152 @@
     "accessed": "accessed {date}",
     "related": "Related guides",
     "fixtureNote": "Test guide for previewing the page layout. It is never published."
+  },
+  "businessPlaces": {
+    "hero": {
+      "crumbsAria": "Breadcrumb",
+      "link": "For businesses",
+      "label": "Cafés & shops",
+      "h1": "Zyflow for cafés, restaurants and bike shops",
+      "title": "Be the stop riders<br />plan around",
+      "sub": "Riders choose their coffee, lunch and repair stops in Zyflow before they set off. Show them bikes are welcome.",
+      "link2": "List your place",
+      "label2": "Free",
+      "label3": "Three short steps"
+    },
+    "found": {
+      "bcEyebrow": "How riders find you",
+      "title": "Three ways riders<br />find your place",
+      "lede": "Cyclists and e-bike riders plan day rides and tours in Zyflow, on a laptop and on the phone. First the route, then the stops.",
+      "mapAria": "Map of a planned 34 km loop from Kamnik, with cafés, bike shops and charging points along it and your café selected",
+      "layerAria": "The web planner’s search field with “coffee” typed in",
+      "label": "coffee",
+      "layerAria2": "The planner’s place panel for your café, with an Add stop button",
+      "name": "your café",
+      "tag": "Café",
+      "tag2": "Verified",
+      "label2": "Old town square",
+      "label3": "Description",
+      "text": "Coffee, cake and a bike rack by the terrace.",
+      "label4": "Add stop",
+      "layerAria3": "The planner’s list Best places to stop, with your café first",
+      "label5": "Best places to stop",
+      "label6": "your café",
+      "label7": "Café · 6.7 km along route",
+      "label8": "your bike shop",
+      "label9": "Bike shop · 10.7 km along route",
+      "label10": "Riverside café",
+      "label11": "Café · 12.7 km along route",
+      "layerAria4": "The planner’s Map content button and its Map layers panel: bike-friendly only, charging and services, coffee",
+      "label12": "Map content",
+      "title2": "Map layers",
+      "label13": "Bike-friendly only",
+      "group": "Utility",
+      "label14": "Charging & services",
+      "group2": "Food & stay",
+      "label15": "Coffee",
+      "shotAlt": "Search in the Zyflow app for coffee: your café first, then other cafés nearby with their distance",
+      "bcEyebrow2": "Search",
+      "title3": "By name or by need",
+      "text2": "“Coffee”, “bike repair”, or your name.",
+      "bcEyebrow3": "Along a route",
+      "title4": "Places along this ride",
+      "text3": "Riders see the stops on the route they picked, and add yours with one click.",
+      "bcEyebrow4": "Filters",
+      "title5": "Charging, repair, bike-friendly",
+      "text4": "Riders switch on what they need. Your bike details put you in the result."
+    },
+    "stamps": {
+      "bcEyebrow": "After the stop",
+      "title": "Riders collect<br />your stamp",
+      "body": "A rider who stops at your place collects its stamp. Riders also confirm that a place is still there.",
+      "imageAlt": "The place page in the Zyflow app asks: Is it still here? Not confirmed yet. Confirm.",
+      "shotAlt": "A café’s stamp in a rider’s stamp book in the Zyflow app: silver, three visits, nine riders have it"
+    },
+    "steps": {
+      "title": "Your listing in<br />three short steps",
+      "label": "Free",
+      "label2": "Edit any time",
+      "bplFormAria": "The Zyflow partner portal on the Bike basics step for your café: pump and basic tools for any rider, bike repair still to answer, and a preview of how riders see the café",
+      "step": "Bike basics · Step 4 of 4",
+      "title2": "Pump, tools and repair",
+      "lead": "Help with a flat tyre or a loose bolt.",
+      "label3": "Pump",
+      "label4": "· Yes, here",
+      "u": "Change",
+      "q": "Who can use it<small>Pick one</small>",
+      "opt": "Our guests only",
+      "opt2": "Any rider",
+      "label5": "Basic tools",
+      "label6": "Bike repair",
+      "means": "Someone who fixes bikes: you, or a bike shop you send riders to.",
+      "opt3": "Yes, here",
+      "opt4": "We know a shop",
+      "opt5": "No",
+      "name": "your café",
+      "tag": "Café",
+      "tag2": "Verified",
+      "label7": "Old town square",
+      "label8": "Details",
+      "label9": "bike parking",
+      "label10": "ebike charging",
+      "label11": "bike pump",
+      "label12": "Description",
+      "text": "Coffee, cake and a bike rack by the terrace.",
+      "label13": "Navigate here",
+      "stepLabel": "3 min",
+      "title3": "Get listed",
+      "body": "Name, photo, contact and opening hours.",
+      "title4": "Bike basics",
+      "body2": "Where bikes stay, charging, water, pump and tools.",
+      "stepLabel2": "5 min",
+      "title5": "Details that sell",
+      "body3": "Prices, more photos, more languages.",
+      "link": "List your place",
+      "note": "Live once we check the place is yours."
+    },
+    "stays": {
+      "bcEyebrow": "On hotel websites too",
+      "title": "On the rides of <br />stays near you",
+      "body": "Hotels add places along their rides. A complete listing is more likely to be picked.",
+      "link": "For stays",
+      "url": "yourguesthouse.example/cycling",
+      "wideAlt": "A guesthouse’s “Our favourite places” row on its website: your café first, then a viewpoint and a bike shop",
+      "narrowAlt": "A guesthouse’s “Our favourite places” row on its website, with your café as the first card"
+    },
+    "faq": {
+      "title": "questions cafés and shops ask",
+      "bizFaqGroup": "Getting listed",
+      "items": [
+        {
+          "q": "Is it really free?",
+          "a": "Yes. Your listing on the Zyflow map is free for every place."
+        },
+        {
+          "q": "Is my place already on Zyflow?",
+          "a": "Probably. Most places come from open map data. Search for it when you list your place, then claim it."
+        },
+        {
+          "q": "What counts as bike-friendly?",
+          "a": "Any of these helps: somewhere to park or lock a bike, secure storage, charging, a pump or tools."
+        },
+        {
+          "q": "How do I change my details?",
+          "a": "Sign in to the partner portal. Changes to the map pin or place type go through us."
+        },
+        {
+          "q": "My place’s details are wrong.",
+          "a": "Claim the place and fix them, or tell us at support@zyflow.eu."
+        },
+        {
+          "q": "Can one account manage several places?",
+          "a": "Yes. You can also invite your team from the portal’s Team page."
+        }
+      ],
+      "bizFaqGroup2": "Your details",
+      "label": "Still have questions?",
+      "link": "All questions",
+      "link2": "Talk to us"
+    }
   }
 }
