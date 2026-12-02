@@ -7,6 +7,7 @@ const { execFileSync } = require("child_process");
 const YAML = require("yaml");
 const sharp = require("sharp");
 const { authorVisible, imageSources, loadBlog, getCatalog } = require("./blog");
+const { tempDir } = require("./test-temp");
 
 const ROOT = path.join(__dirname, "..", "..");
 const HERO = path.join(ROOT, "rebuild/scripts/fixtures/hero.jpg");
@@ -56,7 +57,7 @@ function writeTree(dir, files) {
 }
 
 function catalogFrom(files) {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-blog-"));
+  const dir = tempDir("zyflow-blog-");
   writeTree(dir, files);
   return loadBlog(dir, { today: "2026-10-21" });
 }
@@ -98,7 +99,7 @@ test("the taxonomy maps the neighbours and keeps ids unique", () => {
   }
   assert.ok(taxonomy.tags.every((tag) => ["stops", "riding", "planning"].includes(tag.group) && tag.use), "every tag has a group and a use");
 
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-blog-"));
+  const dir = tempDir("zyflow-blog-");
   writeTree(dir, one(basePost()));
   const file = path.join(dir, "_taxonomy.yml");
   fs.writeFileSync(file, fs.readFileSync(file, "utf8").replace("id: trzic,", "id: bled,"));
@@ -310,7 +311,7 @@ test("a published parent must be higher in the chain, and cycles fail", () => {
 });
 
 test("published fixture renders posts, JSON-LD, RSS, filters, and sitemap dates", async () => {
-  const content = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-blog-content-"));
+  const content = tempDir("zyflow-blog-content-");
   const en = basePost({
     translationKey: "sample-ride",
     dateUpdated: "2026-10-02",
@@ -351,7 +352,7 @@ test("published fixture renders posts, JSON-LD, RSS, filters, and sitemap dates"
     ]),
   };
   writeTree(content, files);
-  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-blog-dist-"));
+  const dist = tempDir("zyflow-blog-dist-");
   try {
     try {
       execFileSync(process.execPath, [BUILD], {
@@ -536,8 +537,8 @@ test("safe link schemes stay, and attack payloads name the file", () => {
 });
 
 test("a hidden journal hub does not list published posts", () => {
-  const content = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-blog-hidden-"));
-  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-blog-hidden-dist-"));
+  const content = tempDir("zyflow-blog-hidden-");
+  const dist = tempDir("zyflow-blog-hidden-dist-");
   const en = basePost({
     translationKey: "published-probe",
     slug: "published-probe",
@@ -591,7 +592,7 @@ test("a hidden journal hub does not list published posts", () => {
 });
 
 test("author photo src uses the images/ path rule", () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-blog-author-"));
+  const dir = tempDir("zyflow-blog-author-");
   writeTree(dir, one(basePost({ status: "draft", facts: undefined, sources: undefined })));
   const file = path.join(dir, "_authors", "jakob-robic.yml");
   const author = YAML.parse(fs.readFileSync(file, "utf8"));

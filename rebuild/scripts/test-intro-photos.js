@@ -16,6 +16,7 @@ const BUILD = path.join(__dirname, "build.js");
 const towns = require("./towns");
 const signed = require("./signed-routes");
 const { ROUTES: DESCRIBED } = require("./routes");
+const { tempDir } = require("./test-temp");
 
 /**
  * Pages allowed to keep the slot empty, with the reason. A town with no photo of its own and no
@@ -32,7 +33,7 @@ const NO_PHOTO = new Map(
 let dist;
 function built() {
   if (!dist) {
-    dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-intro-photos-"));
+    dist = tempDir("zyflow-intro-photos-");
     execFileSync(process.execPath, [BUILD], {
       env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "true", TOWNS_DRAFTS: "", SITE_INDEX: "true" },
       stdio: "pipe",

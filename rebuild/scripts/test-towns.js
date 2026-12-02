@@ -9,13 +9,10 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const { execFileSync, spawnSync } = require("child_process");
+const { tempDir } = require("./test-temp");
 
 const BUILD = path.join(__dirname, "build.js");
 const TOWNS_DIR = path.join(__dirname, "..", "..", "content", "towns");
-
-function tempDir(prefix) {
-  return fs.mkdtempSync(path.join(os.tmpdir(), prefix));
-}
 
 function buildDist(env) {
   const dist = tempDir("zyflow-towns-dist-");

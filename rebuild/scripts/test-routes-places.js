@@ -11,6 +11,7 @@ const { execFileSync } = require("child_process");
 
 const places = require("./routes-places");
 const filter = require("../js/tours-filter.js");
+const { tempDir } = require("./test-temp");
 
 const BUILD = path.join(__dirname, "build.js");
 
@@ -233,7 +234,7 @@ test("town region is the taxonomy's tourist region", () => {
 /* ---------- the built /tours list ---------- */
 
 test("/tours: every route in the HTML, paging after the page size, canonical stays /tours", () => {
-  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-routes-places-"));
+  const dist = tempDir("zyflow-routes-places-");
   execFileSync(process.execPath, [BUILD], {
     env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOURS_PAGE_SIZE: "8", SITE_INDEX: "true", TOWNS_DRAFTS: "" },
     stdio: "pipe",

@@ -13,6 +13,7 @@ const {
   CONTENT_DATES_FILE,
 } = require("./build");
 const { gitDatedPages } = require("./content-dates");
+const { tempDir } = require("./test-temp");
 
 const messages = {
   en: JSON.parse(fs.readFileSync(path.join(__dirname, "..", "locales", "en.json"), "utf8")),
@@ -101,7 +102,7 @@ test("shallow builds take the recorded date, or a newer real git date, never the
 });
 
 test("gitContentInfo flags a file whose last commit is the shallow boundary", () => {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-dates-"));
+  const root = tempDir("zyflow-dates-");
   const repo = path.join(root, "repo");
   const shallow = path.join(root, "shallow");
   const git = (cwd, args, env = {}) =>
