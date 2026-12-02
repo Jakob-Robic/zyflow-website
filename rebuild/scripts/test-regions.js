@@ -8,6 +8,7 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const { execFileSync } = require("child_process");
+const { tempDir } = require("./test-temp");
 
 const BUILD = path.join(__dirname, "build.js");
 const ROOT = path.join(__dirname, "..", "..");
@@ -81,7 +82,7 @@ test("meta descriptions of region pages stay within 160 characters", () => {
 });
 
 test("draft region pages are not built for the live site", () => {
-  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-regions-dist-"));
+  const dist = tempDir("zyflow-regions-dist-");
   execFileSync(process.execPath, [BUILD], {
     env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_DRAFTS: "", SITE_INDEX: "" },
     stdio: "pipe",

@@ -250,10 +250,6 @@
       "themeDark": "Dark mode",
       "themeLight": "Light mode",
       "biz": {
-        "overview": {
-          "title": "Overview",
-          "line": "Zyflow for businesses"
-        },
         "stays": {
           "title": "Stays",
           "line": "Hotels, hostels, campsites"

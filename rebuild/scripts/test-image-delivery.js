@@ -6,6 +6,7 @@ const path = require("path");
 const sharp = require("sharp");
 const { simplifyContourSvg, pickWidths, optimizeImages } = require("./optimize-images");
 const { bundleCss } = require("./bundle-css");
+const { tempDir } = require("./test-temp");
 
 test("contour simplification keeps the drawing and drops stair-step points", () => {
   const d = "M0 0V1V2V3V4L10 4H20V0Z";
@@ -53,7 +54,7 @@ test("a failed Turnstile script load drops the cached promise so the next try ca
 });
 
 test("bundleCss inlines imports and rebases font urls", () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-css-"));
+  const dir = tempDir("zyflow-css-");
   try {
     fs.mkdirSync(path.join(dir, "css"), { recursive: true });
     fs.mkdirSync(path.join(dir, "assets", "fonts"), { recursive: true });
@@ -76,7 +77,7 @@ test("bundleCss inlines imports and rebases font urls", () => {
 });
 
 test("optimizeImages emits an AVIF picture and a smaller contour svg", async () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-img-"));
+  const dir = tempDir("zyflow-img-");
   try {
     const imgDir = path.join(dir, "assets", "images", "home");
     fs.mkdirSync(imgDir, { recursive: true });

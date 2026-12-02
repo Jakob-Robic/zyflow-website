@@ -12,14 +12,11 @@ const { execFileSync, spawnSync } = require("child_process");
 const YAML = require("yaml");
 const { loadGuides, countWords, FIXTURE_DIR } = require("./guides");
 const { missingI18nKeys } = require("./build");
+const { tempDir } = require("./test-temp");
 
 const BUILD = path.join(__dirname, "build.js");
 const TODAY = "2026-11-07";
 const ORIGIN = "https://www.zyflow.eu";
-
-function tempDir(prefix) {
-  return fs.mkdtempSync(path.join(os.tmpdir(), prefix));
-}
 
 function writeGuide(dir, key, lang, front, body = "") {
   const folder = path.join(dir, key);

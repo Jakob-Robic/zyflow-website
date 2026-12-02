@@ -3,6 +3,7 @@ const assert = require("node:assert/strict");
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
+const { tempDir } = require("./test-temp");
 const {
   APP_STORE_URL,
   appStoreUrlForLocale,
@@ -10,7 +11,7 @@ const {
 } = require("./store-links");
 
 function withTree(files, fn) {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-store-links-"));
+  const dir = tempDir("zyflow-store-links-");
   try {
     for (const [rel, body] of Object.entries(files)) {
       const full = path.join(dir, rel);
