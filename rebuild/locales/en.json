@@ -191,6 +191,22 @@
       "business-stays": {
         "title": "For stays: a cycling guide for your guests | Zyflow",
         "description": "Give your guests rides from your door, coffee stops and bike repair nearby. The listing in the Zyflow app is free; a bike map for your website opens soon."
+      },
+      "proto-business-places": {
+        "title": "Zyflow for cafés, restaurants and bike shops",
+        "description": "A free listing for your café, restaurant or bike shop on the Zyflow cycling map: bike parking, charging, repairs, photos and hours."
+      },
+      "proto-business-destinations": {
+        "title": "Zyflow for tourism boards and route networks",
+        "description": "Publish your cycling routes once and show them on your site, on partner websites and in the Zyflow app. Talk to us about your network."
+      },
+      "proto-business-pricing": {
+        "title": "Zyflow for businesses: pricing",
+        "description": "The listing on the Zyflow map is free for every place. Bike maps for stays start at €19 a month, billed yearly."
+      },
+      "proto-business-faq": {
+        "title": "Zyflow for businesses: questions",
+        "description": "Answers for stays, cafés, bike shops and tourism boards about listings, the bike map for your website, money and support."
       }
     }
   },
@@ -1100,23 +1116,22 @@
           "price": "On request",
           "unit": "",
           "cta": "Talk to us",
-          "alt": "Mountain biker overlooking a valley at sunset"
+          "alt": "Wooden signposts beside a gravel path through an alpine meadow"
         }
       ]
     },
     "where": {
-      "eyebrow": "Already on the map?",
       "titleHtml": "Live in <br>8 countries",
-      "names": "Slovenia, Croatia, Austria, Italy, Germany, Switzerland, Hungary and Czechia.",
-      "claim": "Your place is probably on Zyflow already. Find it and claim it, so you decide what riders see.",
+      "claim": "Your place is probably on Zyflow already. Claim it and decide what riders see.",
       "cta": "Find my place",
       "else": "Somewhere else?",
       "elseLink": "Tell us where you are",
-      "mapLabel": "Map of Europe with the eight countries where Zyflow is live: Slovenia, Croatia, Austria, Italy, Germany, Switzerland, Hungary and Czechia"
+      "mapLabel": "Map of Europe with the eight countries where Zyflow is live: Slovenia, Croatia, Austria, Italy, Germany, Switzerland, Hungary and Czechia",
+      "outsideBody": "We’ll tell you when we open there."
     },
     "steps": {
       "titleHtml": "Free listing<br>in 3 steps",
-      "polaroidAlt": "A café’s place card in the Zyflow app",
+      "polaroidAlt": "Hands fitting a part to a bike frame in a workshop",
       "items": [
         {
           "label": "3 min",
@@ -1153,10 +1168,19 @@
         {
           "q": "Who is behind Zyflow?",
           "a": "HERKO d.o.o., Slovenia."
+        },
+        {
+          "q": "My place is outside your eight countries. Can I join?",
+          "a": "Not yet. Riders there still see places from open map data, but listings for businesses open country by country. Tell us where you are and we’ll tell you first."
+        },
+        {
+          "q": "How do riders find my place?",
+          "a": "Three ways: by search, on the route they picked, and with filters such as charging, repair and bike-friendly."
         }
       ],
       "footnote": "Not sure if you fit?",
-      "footLink": "Ask us"
+      "footLink": "Ask us",
+      "allLink": "All questions"
     },
     "final": {
       "title": "ready when you are",
@@ -1164,7 +1188,112 @@
       "cta": "List your place",
       "ctaSecondary": "Talk to us first"
     },
-    "signin": "Already a partner? Sign in"
+    "signin": "Already a partner? Sign in",
+    "found": {
+      "eyebrow": "What is Zyflow?",
+      "titleHtml": "The app riders<br>plan their day in",
+      "lede": "Cyclists and e-bike riders plan day rides and tours in Zyflow: on a laptop at home, on the phone on the road. First the route, then the stops. This is how they find a place like yours.",
+      "mapAlt": "Map of Ločanka, a signed loop from Kranj to Škofja Loka, with stays, cafés, a bike shop and charging points along it",
+      "ways": [
+        {
+          "label": "Search",
+          "title": "By name or by need",
+          "body": "“Coffee”, “bike repair”, or your name.",
+          "alt": "The Zyflow web planner in a browser: “bike” typed in the search field, with a bike shop, a repair stand and a bike hotel as hits"
+        },
+        {
+          "label": "Along a route",
+          "title": "Places along this ride",
+          "body": "Riders see the stops on the route they picked. Yours, if it passes your door.",
+          "alt": "A place’s own website with the Zyflow widget: the stops along the Ločanka route, a café, a bike shop and a guesthouse, and an Open in Zyflow button"
+        },
+        {
+          "label": "Filters",
+          "title": "Charging, repair, bike-friendly",
+          "body": "Riders switch on what they need. Your bike details put you in the result.",
+          "alt": "The filters in the Zyflow app on a phone: bike-friendly only, charging, bike shops and repair, water points, stays, coffee"
+        }
+      ],
+      "url": "navigate.zyflow.eu",
+      "label": "bike",
+      "label2": "your bike shop",
+      "label3": "POI · Bike shop",
+      "label4": "your bike repair stand",
+      "label5": "POI · Self-service repair station",
+      "label6": "your bike hotel",
+      "label7": "POI · Stay",
+      "label8": "Map",
+      "label9": "Discover",
+      "label10": "Saved",
+      "url2": "yourplace.example/cycling",
+      "title": "Ločanka",
+      "sub": "Stops along the way",
+      "label11": "your café",
+      "label12": "Café · 11.8 km along the route",
+      "label13": "Bike shop · 24.6 km along the route",
+      "label14": "your guesthouse",
+      "label15": "Stay · 31 km along the route",
+      "label16": "Open in Zyflow",
+      "credit": "Powered by",
+      "label17": "Search places",
+      "label18": "Filters",
+      "label19": "Done",
+      "label20": "My range",
+      "label21": "60 km",
+      "label22": "Bike-friendly only",
+      "group": "Utility",
+      "bhChip": "Charging",
+      "bhChip2": "Bike shops & repair",
+      "bhChip3": "Water points",
+      "group2": "Food & stay",
+      "bhChip4": "Stay",
+      "bhChip5": "Coffee",
+      "bhChip6": "Restaurants",
+      "group3": "Discovery",
+      "bhChip7": "Artwork",
+      "bhChip8": "Swimming",
+      "bhChip9": "Caves",
+      "bhChip10": "Museums",
+      "bhChip11": "Picnic",
+      "bhChip12": "Waterfalls",
+      "bhChip13": "Shelters",
+      "bhChip14": "Mountain huts",
+      "bhChip15": "Springs",
+      "bhChip16": "Viewpoints",
+      "bhChip17": "Attractions",
+      "bhChip18": "Historic"
+    },
+    "pick": {
+      "eyebrow": "What riders look for",
+      "titleHtml": "Riders choose the stop <br>before they set&nbsp;off",
+      "body": "Every kind of stop has its own pin. These are the places riders look for on the map.",
+      "link": "See what a listing shows",
+      "items": [
+        "Accommodation",
+        "Mountain hut",
+        "Café",
+        "Restaurant",
+        "Food",
+        "Bike shop",
+        "Repair station",
+        "Bike parking",
+        "Charging",
+        "Water point",
+        "Spring",
+        "Shelter",
+        "Rest spot",
+        "Picnic spot",
+        "Viewpoint",
+        "Attraction",
+        "Museum",
+        "Historic site",
+        "Waterfall",
+        "Gorge",
+        "Cave",
+        "Swimming area",
+        "Artwork"
+      ]
+    }
   },
   "businessStays": {
     "hero": {
@@ -1185,11 +1314,11 @@
         },
         {
           "cap": "Rides out from your door",
-          "alt": "Two riders on a gravel road in an alpine valley"
+          "alt": "Two riders on a quiet mountain road, seen from behind"
         },
         {
           "cap": "Stops for coffee where bikes are welcome",
-          "alt": "Cyclist laughing over an espresso at a café table"
+          "alt": "E-bikes parked by the terrace of an alpine inn"
         },
         {
           "cap": "Finds bike repair along the way",
@@ -1270,6 +1399,7 @@
     },
     "setup": {
       "title": "Set up in an afternoon",
+      "mapLabel": "Map of Kamnik with a loop ride to Snovik starting at a stay",
       "steps": [
         {
           "title": "Claim your place",
@@ -1334,6 +1464,27 @@
       ],
       "footnote": "Still have questions?",
       "footLink": "Talk to us"
+    },
+    "qr": {
+      "eyebrow": "What your guest sees",
+      "titleHtml": "One scan.<br>Your rides open.",
+      "body": "The code opens your map page in the guest’s browser. No app to install. One tap takes a ride into Zyflow for navigation.",
+      "facts": [
+        "Reception, rooms, tables",
+        "In the guest’s language",
+        "GPX for every ride"
+      ],
+      "cardAlt": "Printed reception card with a QR code and the words Ride from here",
+      "phoneAlt": "A stay’s map page on a phone: Ride from your guesthouse, with the number of rides and stops"
+    },
+    "stats": {
+      "title": "See what your guests ride",
+      "lead": "Map views, opened rides and GPX downloads. By website, QR code, language and country.",
+      "privacy": "Totals only. No cookies, no personal data.",
+      "sample": "Partner portal · sample numbers",
+      "mainAlt": "The Stats tab in the Zyflow partner portal: views, opens in Zyflow, app opens and installs for the last 30 days, with a daily chart",
+      "routesAlt": "The Routes table in the Stats tab: opens, GPX downloads and app opens for each ride",
+      "whereAlt": "The Where guests saw it table in the Stats tab: views and opens for your website, QR codes and the hosted page"
     }
   },
   "press": {

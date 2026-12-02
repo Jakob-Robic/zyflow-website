@@ -191,6 +191,22 @@
       "business-stays": {
         "title": "Za nastanitve: kolesarski vodnik za tvoje goste | Zyflow",
         "description": "Ture od tvojih vrat, postanki za kavo in servis v bližini za tvoje goste. Vpis v Zyflow je brezplačen, kolesarski zemljevid za tvojo stran prihaja kmalu."
+      },
+      "proto-business-places": {
+        "title": "Zyflow za kavarne, restavracije in kolesarske trgovine",
+        "description": "Brezplačen vpis kavarne, restavracije ali kolesarske trgovine na kolesarski zemljevid Zyflow: parkirišče za kolesa, polnjenje, servis in odpiralni čas."
+      },
+      "proto-business-destinations": {
+        "title": "Zyflow za turistične organizacije in mreže poti",
+        "description": "Svoje kolesarske poti objavi enkrat in jih pokaži na svoji strani, pri partnerjih in v aplikaciji Zyflow."
+      },
+      "proto-business-pricing": {
+        "title": "Zyflow za podjetja: cenik",
+        "description": "Vpis na zemljevid Zyflow je brezplačen za vsak kraj. Kolesarski zemljevid za nastanitve je na voljo od 19 € na mesec pri letnem plačilu."
+      },
+      "proto-business-faq": {
+        "title": "Zyflow za podjetja: vprašanja",
+        "description": "Odgovori za nastanitve, kavarne, kolesarske trgovine in turistične organizacije o vpisu, kolesarskem zemljevidu, plačilu in podpori."
       }
     }
   },
@@ -1057,10 +1073,10 @@
       "crumb1": "Za podjetja",
       "titleHtml": "Zyflow za podjetja",
       "brandHtml": "Bodi tam, kjer kolesarji<br>načrtujejo svoj dan",
-      "lede": "Kolesarji postanke izberejo v Zyflowu, še preden se odpravijo na pot. Svoj kraj brezplačno postavi na zemljevid, gostom pa ponudi kolesarski vodnik na svoji spletni strani.",
+      "lede": "Kolesarji postanke izberejo v Zyflowu, še preden se odpravijo na pot. Svoje podjetje brezplačno postavi na zemljevid, gostom pa ponudi kolesarski vodnik na svoji spletni strani.",
       "price": "Brezplačno",
-      "unit": " · vpis za vsak kraj",
-      "cta": "Dodaj svoj kraj",
+      "unit": " · vpis za vsako podjetje",
+      "cta": "Dodaj svoje podjetje",
       "photoAlt": "Nasmejan kolesar ob espressu za mizo pred kavarno, cestna kolesa na stojalu pred kolesarsko trgovino"
     },
     "who": {
@@ -1087,7 +1103,7 @@
           "body": "Brezplačen vpis s parkiriščem za kolesa, polnjenjem in servisom, na turah, ki vodijo mimo tvojih vrat.",
           "price": "Brezplačno",
           "unit": "",
-          "cta": "Dodaj svoj kraj",
+          "cta": "Dodaj svoje podjetje",
           "alt": "Kolesarja pred kavarno"
         },
         {
@@ -1100,23 +1116,22 @@
           "price": "Po dogovoru",
           "unit": "",
           "cta": "Piši nam",
-          "alt": "Gorski kolesar z razgledom na dolino ob sončnem zahodu"
+          "alt": "Leseni smerokazi ob makadamski poti čez alpski travnik"
         }
       ]
     },
     "where": {
-      "eyebrow": "Si že na zemljevidu?",
       "titleHtml": "Na voljo <br>v 8 državah",
-      "names": "Slovenija, Hrvaška, Avstrija, Italija, Nemčija, Švica, Madžarska in Češka.",
-      "claim": "Tvoj kraj je verjetno že na Zyflowu. Poišči ga in prevzemi, da sam odločaš, kaj kolesarji vidijo.",
-      "cta": "Poišči moj kraj",
+      "claim": "Tvoje podjetje je verjetno že na Zyflowu. Prevzemi ga in odloči, kaj kolesarji vidijo.",
+      "cta": "Poišči moje podjetje",
       "else": "Si kje drugje?",
       "elseLink": "Povej nam, kje si",
-      "mapLabel": "Zemljevid Evrope z osmimi državami, kjer je Zyflow na voljo: Slovenija, Hrvaška, Avstrija, Italija, Nemčija, Švica, Madžarska in Češka"
+      "mapLabel": "Zemljevid Evrope z osmimi državami, kjer je Zyflow na voljo: Slovenija, Hrvaška, Avstrija, Italija, Nemčija, Švica, Madžarska in Češka",
+      "outsideBody": "Povemo ti, ko odpremo tudi tam."
     },
     "steps": {
       "titleHtml": "Brezplačen vpis<br>v 3 korakih",
-      "polaroidAlt": "Kartica kavarne v aplikaciji Zyflow",
+      "polaroidAlt": "Roke pri popravilu kolesa v delavnici",
       "items": [
         {
           "label": "3 min",
@@ -1140,31 +1155,145 @@
       "items": [
         {
           "q": "Kaj je brezplačno in kaj plačljivo?",
-          "a": "Vpis na zemljevid Zyflow je brezplačen za vsak kraj. Nastanitve lahko dodajo kolesarski zemljevid za svojo spletno stran; ta je plačljiv in prihaja kmalu."
+          "a": "Vpis na zemljevid Zyflow je brezplačen za vsako podjetje. Nastanitve lahko dodajo kolesarski zemljevid za svojo spletno stran; ta je plačljiv in prihaja kmalu."
         },
         {
-          "q": "Je moj kraj že na Zyflowu?",
-          "a": "Verjetno. Večina krajev pride iz odprtih zemljevidnih podatkov. Ko dodajaš svoj kraj, ga poišči in prevzemi."
+          "q": "Je moje podjetje že na Zyflowu?",
+          "a": "Verjetno. Večina podjetij pride iz odprtih zemljevidnih podatkov. Ko dodajaš svoje podjetje, ga poišči in prevzemi."
         },
         {
-          "q": "Lahko z enim računom upravljam več krajev?",
+          "q": "Lahko z enim računom upravljam več podjetij?",
           "a": "Da."
         },
         {
           "q": "Kdo stoji za Zyflowom?",
           "a": "HERKO d.o.o., Slovenija."
+        },
+        {
+          "q": "Moje podjetje je zunaj vaših osmih držav. Se lahko pridružim?",
+          "a": "Še ne. Kolesarji tam še vedno vidijo podjetja iz odprtih zemljevidnih podatkov, vpis za podjetja pa odpiramo državo za državo. Povej nam, kje si, in ti sporočimo med prvimi."
+        },
+        {
+          "q": "Kako kolesarji najdejo moje podjetje?",
+          "a": "Na tri načine: z iskanjem, ob poti, ki so jo izbrali, in s filtri, kot so polnjenje, servis in kolesarjem prijazno."
         }
       ],
       "footnote": "Nisi prepričan, ali spadaš sem?",
-      "footLink": "Vprašaj nas"
+      "footLink": "Vprašaj nas",
+      "allLink": "Vsa vprašanja"
     },
     "final": {
       "title": "pripravljeni, ko si ti",
-      "body": "Povej nam o svojem kraju in pokazali ga bomo kolesarjem, ki se že odpravljajo mimo.",
-      "cta": "Dodaj svoj kraj",
+      "body": "Povej nam o svojem podjetju in pokazali ga bomo kolesarjem, ki se že odpravljajo mimo.",
+      "cta": "Dodaj svoje podjetje",
       "ctaSecondary": "Najprej se pogovorimo"
     },
-    "signin": "Že sodeluješ z nami? Prijava"
+    "signin": "Že sodeluješ z nami? Prijava",
+    "found": {
+      "eyebrow": "Kaj je Zyflow?",
+      "titleHtml": "Aplikacija, v kateri kolesarji<br>načrtujejo svoj dan",
+      "lede": "Kolesarji in e-kolesarji v Zyflowu načrtujejo enodnevne in večdnevne ture: doma na računalniku, na poti na telefonu. Najprej pot, potem postanki. Tako najdejo tudi kraj, kot je tvoj.",
+      "mapAlt": "Zemljevid Ločanke, označene krožne poti od Kranja do Škofje Loke, z nastanitvami, kavarnami, kolesarsko trgovino in polnilnicami ob poti",
+      "ways": [
+        {
+          "label": "Iskanje",
+          "title": "Po imenu ali po potrebi",
+          "body": "»Kava«, »servis koles« ali tvoje ime.",
+          "alt": "Spletni načrtovalnik Zyflow v brskalniku: v iskalnem polju piše »koles«, zadetki so kolesarska trgovina, servisna postaja in kolesarski hotel"
+        },
+        {
+          "label": "Ob poti",
+          "title": "Kraji ob tej turi",
+          "body": "Kolesarji vidijo postanke ob poti, ki so jo izbrali. Tudi tvojega, če pelje mimo tvojih vrat.",
+          "alt": "Spletna stran podjetja z gradnikom Zyflow: postanki ob poti Ločanka, kavarna, kolesarska trgovina in gostišče, ter gumb Odpri v Zyflow"
+        },
+        {
+          "label": "Filtri",
+          "title": "Polnjenje, servis, kolesarjem prijazno",
+          "body": "Kolesarji vklopijo, kar potrebujejo. S podatki za kolesarje si med zadetki.",
+          "alt": "Filtri v aplikaciji Zyflow na telefonu: samo kolesarjem prijazno, polnjenje, kolesarske trgovine in servisi, vodni viri, nastanitve, kava"
+        }
+      ],
+      "url": "navigate.zyflow.eu",
+      "label": "koles",
+      "label2": "tvoja kolesarska trgovina",
+      "label3": "Točka · Kolesarska trgovina",
+      "label4": "tvoja servisna postaja",
+      "label5": "Točka · Samopostrežna servisna postaja",
+      "label6": "tvoj kolesarski hotel",
+      "label7": "Točka · Nastanitev",
+      "label8": "Zemljevid",
+      "label9": "Odkrij",
+      "label10": "Shranjeno",
+      "url2": "tvojepodjetje.example/kolesarjenje",
+      "title": "Ločanka",
+      "sub": "Postanki na poti",
+      "label11": "tvoja kavarna",
+      "label12": "Kavarna · 11,8 km ob turi",
+      "label13": "Kolesarska trgovina · 24,6 km ob turi",
+      "label14": "tvoje gostišče",
+      "label15": "Nastanitev · 31 km ob turi",
+      "label16": "Odpri v Zyflow",
+      "credit": "Omogoča",
+      "label17": "Išči kraje",
+      "label18": "Filtri",
+      "label19": "Končano",
+      "label20": "Moj doseg",
+      "label21": "60 km",
+      "label22": "Samo kolesarsko prijazno",
+      "group": "Storitve",
+      "bhChip": "Polnjenje",
+      "bhChip2": "Kolesarske trgovine in servisi",
+      "bhChip3": "Vodni viri",
+      "group2": "Hrana in nastanitev",
+      "bhChip4": "Nastanitev",
+      "bhChip5": "Kava",
+      "bhChip6": "Restavracije",
+      "group3": "Odkrivanje",
+      "bhChip7": "Umetnine",
+      "bhChip8": "Kopanje",
+      "bhChip9": "Jame",
+      "bhChip10": "Muzeji",
+      "bhChip11": "Piknik",
+      "bhChip12": "Slapovi",
+      "bhChip13": "Zavetišča",
+      "bhChip14": "Planinske koče",
+      "bhChip15": "Viri",
+      "bhChip16": "Razgledi",
+      "bhChip17": "Znamenitosti",
+      "bhChip18": "Zgodovina"
+    },
+    "pick": {
+      "eyebrow": "Kaj kolesarji iščejo",
+      "titleHtml": "Kolesarji postanek izberejo, <br>preden se&nbsp;odpeljejo",
+      "body": "Vsaka vrsta postanka ima svojo oznako. To so kraji, ki jih kolesarji iščejo na zemljevidu.",
+      "link": "Poglej, kaj pokaže vpis",
+      "items": [
+        "Nastanitev",
+        "Planinska koča",
+        "Kavarna",
+        "Restavracija",
+        "Hrana",
+        "Kolesarska trgovina",
+        "Servisna postaja",
+        "Parkirišče za kolesa",
+        "Polnjenje",
+        "Točka z vodo",
+        "Izvir",
+        "Zavetišče",
+        "Počivališče",
+        "Prostor za piknik",
+        "Razglednik",
+        "Znamenitost",
+        "Muzej",
+        "Zgodovinsko mesto",
+        "Slap",
+        "Soteska",
+        "Jama",
+        "Kopanje",
+        "Umetnina"
+      ]
+    }
   },
   "businessStays": {
     "hero": {
@@ -1172,7 +1301,7 @@
       "h1": "Zyflow za hotele, hostle in kampe",
       "titleHtml": "Kolesarski vodnik<br>za tvoje goste",
       "sub": "Ture od tvojih vrat, postanki za kavo in servis za kolesa ob poti. Na tvoji spletni strani, na recepciji in v aplikaciji Zyflow.",
-      "cta": "Dodaj svoj kraj",
+      "cta": "Dodaj svoje podjetje",
       "micro0": "Brezplačen vpis",
       "micro1": "Kolesarski zemljevid kmalu"
     },
@@ -1185,11 +1314,11 @@
         },
         {
           "cap": "Odpelje se izpred tvojih vrat",
-          "alt": "Kolesarja na makadamski cesti v alpski dolini"
+          "alt": "Kolesarja na mirni gorski cesti, od zadaj"
         },
         {
           "cap": "Na kavi, kjer so kolesa dobrodošla",
-          "alt": "Nasmejan kolesar ob espressu za mizo pred kavarno"
+          "alt": "E-kolesa ob terasi alpske gostilne"
         },
         {
           "cap": "Ob poti najde servis za kolo",
@@ -1234,7 +1363,7 @@
           "Najdejo te kolesarji, ki iščejo varno mesto za kolo"
         ],
         "price": "Brezplačno",
-        "cta": "Dodaj svoj kraj"
+        "cta": "Dodaj svoje podjetje"
       },
       "map": {
         "eyebrow": "Na tvoji spletni strani",
@@ -1270,9 +1399,10 @@
     },
     "setup": {
       "title": "Pripravljeno v enem popoldnevu",
+      "mapLabel": "Zemljevid Kamnika s krožno turo do Snovika, ki se začne pri nastanitvi",
       "steps": [
         {
-          "title": "Prevzemi svoj kraj",
+          "title": "Prevzemi svoje podjetje",
           "body": "Poišči ga na zemljevidu in ga prevzemi."
         },
         {
@@ -1296,8 +1426,8 @@
               "a": "Ne. Tvoj zemljevid ima tudi lastno stran in QR kode."
             },
             {
-              "q": "Je moj kraj že na Zyflowu?",
-              "a": "Verjetno. Večina krajev pride iz odprtih zemljevidnih podatkov. Ko dodajaš svoj kraj, ga poišči in prevzemi."
+              "q": "Je moje podjetje že na Zyflowu?",
+              "a": "Verjetno. Večina podjetij pride iz odprtih zemljevidnih podatkov. Ko dodajaš svoje podjetje, ga poišči in prevzemi."
             },
             {
               "q": "Katere države pokrivate?",
@@ -1334,6 +1464,27 @@
       ],
       "footnote": "Imaš še vprašanja?",
       "footLink": "Piši nam"
+    },
+    "qr": {
+      "eyebrow": "Kaj vidi tvoj gost",
+      "titleHtml": "En sken.<br>Tvoje ture se odprejo.",
+      "body": "Koda odpre stran s tvojim zemljevidom v gostovem brskalniku. Brez nameščanja aplikacije. En dotik in tura je v Zyflowu, pripravljena za navigacijo.",
+      "facts": [
+        "Recepcija, sobe, mize",
+        "V jeziku gosta",
+        "GPX za vsako turo"
+      ],
+      "cardAlt": "Natisnjena kartica za recepcijo s QR kodo in napisom Ride from here",
+      "phoneAlt": "Stran z zemljevidom nastanitve na telefonu: Tvoje gostišče s kolesom, s številom tur in postankov"
+    },
+    "stats": {
+      "title": "Poglej, kaj vozijo tvoji gostje",
+      "lead": "Ogledi zemljevida, odprte ture in prenosi GPX. Po spletni strani, QR kodi, jeziku in državi.",
+      "privacy": "Samo seštevki. Brez piškotkov, brez osebnih podatkov.",
+      "sample": "Partnerski portal · vzorčne številke",
+      "mainAlt": "Zavihek Statistika v partnerskem portalu Zyflow: ogledi, odpiranja v Zyflowu, odpiranja aplikacije in namestitve v zadnjih 30 dneh z dnevnim grafom",
+      "routesAlt": "Tabela Poti v zavihku Statistika: odpiranja, prenosi GPX in odpiranja v aplikaciji za vsako turo",
+      "whereAlt": "Tabela Kje so ga gostje videli v zavihku Statistika: ogledi in odpiranja za tvojo spletno stran, QR kode in lastno stran"
     }
   },
   "press": {

@@ -1,0 +1,47 @@
+<!-- The dark contour panel that breaks up the sand sections: what riders look for in a stop.
+     One statement, then a slow scroller of every kind of place the app shows cyclists, each with
+     the app's own map pin: stays and food, bike services, rest stops, sights and nature.
+     js/home.js (initPinMarquee) copies the row once for a seamless loop; the copy is aria-hidden.
+     Reduced motion: a still, wrapped grid. No counts of places anywhere (they invite scrapers). -->
+<section class="section bc-pick" data-section="business.pick">
+  <div class="container">
+    <div class="bc-pick__panel">
+      <div class="bc-pick__bg" aria-hidden="true"><img src="./assets/images/home/map-contours-featured.svg" alt="" /></div>
+      <div class="bc-pick__say">
+        <p class="bc-eyebrow" data-i18n="business.pick.eyebrow">What riders look for</p>
+        <h2 class="bc-pick__title" data-i18n-html="business.pick.titleHtml">Riders choose the stop <br />before they set&nbsp;off</h2>
+      </div>
+      <div class="bc-pick__do">
+        <p data-i18n="business.pick.body">Every kind of stop has its own pin. These are the places riders look for on the map.</p>
+        <a class="link link--arrow" href="./business/places.html" data-i18n="business.pick.link">See what a listing shows</a>
+      </div>
+      <div class="bc-pick__scroller" data-pin-marquee>
+        <ul class="bc-pick__list" data-pin-marquee-track>
+          <li><img src="./assets/design-system/map-pins/poi-accommodation@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.0">Accommodation</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-mountain_hut@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.1">Mountain hut</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-cafe@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.2">Café</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-restaurant@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.3">Restaurant</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-food@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.4">Food</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-bicycle_shop@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.5">Bike shop</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-bicycle_repair@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.6">Repair station</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-bicycle_parking@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.7">Bike parking</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-charging_station@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.8">Charging</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-water_point@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.9">Water point</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-spring@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.10">Spring</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-shelter@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.11">Shelter</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-rest_spot@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.12">Rest spot</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-picnic@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.13">Picnic spot</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-viewpoint@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.14">Viewpoint</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-attraction@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.15">Attraction</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-museum@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.16">Museum</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-historic@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.17">Historic site</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-waterfall@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.18">Waterfall</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-gorge@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.19">Gorge</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-cave@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.20">Cave</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-swimming_area@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.21">Swimming area</span></li>
+          <li><img src="./assets/design-system/map-pins/poi-artwork@2x.png" alt="" width="64" height="64" loading="lazy" /><span data-i18n="business.pick.items.22">Artwork</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

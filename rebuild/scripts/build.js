@@ -1188,6 +1188,15 @@ function faqFromSection(html, sectionId) {
   return items;
 }
 
+/** The business pages and the data-section of the questions each one carries (FAQPage structured data). */
+const BUSINESS_FAQ_SECTIONS = {
+  business: "business.faq",
+  "business-stays": "businessStays.faq",
+  "business-places": "businessPlaces.faq",
+  "business-destinations": "businessDestinations.faq",
+  "business-faq": "businessFaq.faq",
+};
+
 function faqPageLd(url, items) {
   if (!items.length) return null;
   return {
@@ -1261,15 +1270,9 @@ function structuredData(page, locale, messages, html = "") {
     graph.push(webPageLd(page, locale, messages, "AboutPage", { about: { "@id": `${SITE_ORIGIN}/#organization` } }));
     return { "@context": "https://schema.org", "@graph": graph };
   }
-  if (page.id === "business") {
+  if (BUSINESS_FAQ_SECTIONS[page.id]) {
     graph.push(webPageLd(page, locale, messages));
-    const faq = faqPageLd(absoluteUrl(page.path, locale), faqFromSection(html, "business.faq"));
-    if (faq) graph.push(faq);
-    return { "@context": "https://schema.org", "@graph": graph };
-  }
-  if (page.id === "business-stays") {
-    graph.push(webPageLd(page, locale, messages));
-    const faq = faqPageLd(absoluteUrl(page.path, locale), faqFromSection(html, "businessStays.faq"));
+    const faq = faqPageLd(absoluteUrl(page.path, locale), faqFromSection(html, BUSINESS_FAQ_SECTIONS[page.id]));
     if (faq) graph.push(faq);
     return { "@context": "https://schema.org", "@graph": graph };
   }
@@ -1659,7 +1662,19 @@ const latest = (...dates) => dates.filter(Boolean).sort().pop() || "";
  * so a locale edit for one page does not date every page (Jakob, 2026-11-30 SEO audit).
  */
 const LOCALE_FILES = ["rebuild/locales/en.json", "rebuild/locales/sl.json"];
-const SECTION_KEYS = { home: ["home", "alts"], about: ["about"], tours: ["tours"], contact: ["contact"], business: ["business"], press: ["press"], legal: ["legal"] };
+const SECTION_KEYS = {
+  home: ["home", "alts"],
+  about: ["about"],
+  tours: ["tours"],
+  contact: ["contact"],
+  business: ["business"],
+  "business-stays": ["businessStays", "business.final"],
+  "business-places": ["businessPlaces", "business.final"],
+  "business-destinations": ["businessDestinations"],
+  "business-faq": ["businessFaq", "business.final"],
+  press: ["press"],
+  legal: ["legal"],
+};
 function pageLocaleKeys(page) {
   const keys = [`meta.pages.${page.id}`];
   if (page.routeSlug) keys.push(`routes.${page.routeSlug}`, "tour");
@@ -1751,6 +1766,7 @@ function pageContentPaths(page) {
     tour: "tour",
     business: "business",
     "business-stays": "business-stays",
+    "business-places": "business-places",
     contact: "contact",
     press: "press",
     blog: "journal",

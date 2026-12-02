@@ -32,8 +32,12 @@
    Full-bleed, the page sand is the sea, so the map has no frame; torn paper
    closes it above, and below it tears straight into the steps band. Our eight in the site's map olive with
    page-coloured borders, the neighbours as faint land, mono codes, one orange
-   dot where Zyflow started. The copy sits over the Atlantic. Colours are
-   tokens, so the dark theme keeps its contrast. */
+   dot where Zyflow started. Colours are tokens, so the dark theme keeps its contrast.
+
+   The map is pinned to the copy, not to the viewport: --u is the drawn height of the
+   map (1000 map units), and Portugal's coast (x 700) sits 22rem into the container,
+   right after the 20rem copy column. So the copy is always on open sea. --u shrinks
+   on narrower screens so Hungary's eastern edge (x 1747) stays inside the container. */
 .biz-cover {
   --biz-map-live: var(--color-surface-map);
   --biz-map-land: var(--color-surface-2);
@@ -41,13 +45,20 @@
   --biz-map-code: var(--color-text-on-map);
   position: relative;
   padding: 0;
-  height: clamp(660px, 50vw, 900px);
-  display: flex;
-  align-items: center;
   overflow: hidden;
 }
 html[data-theme="dark"] .biz-cover { --biz-map-live: var(--color-surface-contrast); --biz-map-code: var(--color-text-on-contrast); --biz-map-line: var(--color-surface-4); }
-.biz-cover__map { position: absolute; inset: 0; pointer-events: none; }
+.biz-cover .container { position: relative; z-index: 0; container-type: inline-size; }
+.biz-cover__stage {
+  --u: min(clamp(660px, 50vw, 900px), (100cqw - 22rem) / 1.047);
+  position: relative;
+  /* a little taller than the map when it is small, so the torn edge below clears Sicily */
+  height: max(var(--u), 0.905 * var(--u) + 76px);
+  display: flex;
+  align-items: center;
+}
+/* Clipped west of x 650: the far side of the Atlantic and the Azores would land under the copy */
+.biz-cover__map { position: absolute; z-index: -1; top: 0; left: calc(22rem - 0.7 * var(--u)); width: calc(2.6 * var(--u)); height: var(--u); pointer-events: none; clip-path: inset(0 0 0 25%); }
 .biz-map__svg { display: block; width: 100%; height: 100%; }
 .biz-map__land { fill: var(--biz-map-land); stroke: var(--biz-map-line); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; fill-rule: evenodd; }
 .biz-map__live path { fill: var(--biz-map-live); stroke: var(--color-surface-1); stroke-width: 1.25; vector-effect: non-scaling-stroke; stroke-linejoin: round; fill-rule: evenodd; }
@@ -66,14 +77,16 @@ html[data-theme="dark"] .biz-cover { --biz-map-live: var(--color-surface-contras
 .biz-cover__edge--top { top: -1px; transform: scaleY(-1); }
 /* The lower edge is torn in the colour of the steps band that follows, so the map runs straight into it */
 .biz-cover__edge--bottom { bottom: -1px; height: 72px; color: var(--color-surface-offset); }
-.biz-cover .container { position: relative; z-index: 2; width: 100%; }
-.biz-cover__copy { max-width: 25rem; }
-.biz-cover__eyebrow { margin: 0 0 var(--space-gap-4); }
-.biz-cover__names { margin: var(--space-gap-5) 0 var(--space-gap-4); font-size: var(--type-lead); line-height: var(--leading-lead); max-width: 22rem; }
-.biz-cover__claim { margin: 0 0 var(--space-gap-7); max-width: 22rem; }
-.biz-cover__actions { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-gap-6); }
-.biz-cover__else { margin: 0; display: flex; flex-wrap: wrap; gap: var(--space-gap-2) var(--space-gap-3); color: var(--color-text-body-muted); }
-.biz-cover__else .link { color: var(--color-text-body); }
+.biz-cover__copy { max-width: 20rem; }
+.biz-cover__claim { margin: var(--space-gap-5) 0 var(--space-gap-7); }
+/* Outside the eight: one quiet note. Under the button by default. */
+.biz-cover__note { margin-top: var(--space-gap-8); display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-gap-2); }
+.biz-cover__note p { margin: 0; }
+.biz-cover__note .link { margin-top: var(--space-gap-2); }
+@container (min-width: 1200px) {
+  /* Room east of the eight: the note lies on Poland (x 1660), its lower edge above Hungary (y 345) */
+  .biz-cover__note { position: absolute; left: calc(22rem + 0.96 * var(--u)); top: calc(0.345 * var(--u)); transform: translateY(-100%); width: 14rem; margin: 0; padding: var(--space-gap-5); border-radius: var(--radius-md); background: var(--color-surface-1); }
+}
 
 /* —— Steps band: the home page's "why" band (title + polaroid, list), with
    Tanker figures where the icons were. Own classes so the phone swipe row
@@ -302,13 +315,28 @@ html[data-theme="dark"] .biz-cover { --biz-map-live: var(--color-surface-contras
   .biz-setup__steps h3 { margin-top: var(--space-gap-4); }
 }
 
-@media (max-width: 720px) {
-  /* Phone: the copy stacks on the page sand (the map's sea), the map runs on below it, cropped to the eight */
-  .biz-cover { height: auto; flex-direction: column; align-items: stretch; padding-top: var(--space-gap-8); }
-  .biz-cover .container { order: 1; }
-  .biz-cover__copy br { display: none; }
-  .biz-cover__map { order: 2; position: relative; inset: auto; height: 600px; margin-top: var(--space-gap-6); overflow: hidden; }
+/* Hub coverage map, 1000px and down: the copy stacks on the page sand (the map's sea),
+   the map runs on below it, full-bleed and cropped to the eight. */
+@media (max-width: 1000px) {
+  .biz-cover { padding-top: var(--space-gap-8); }
+  .biz-cover__stage { height: auto; flex-direction: column; align-items: stretch; }
+  .biz-cover__copy { order: 1; max-width: none; }
+  .biz-cover__claim { max-width: 20rem; }
+  .biz-cover__map { order: 2; position: relative; z-index: auto; left: auto; width: 100vw; margin: var(--space-gap-7) 0 0 calc(50% - 50vw); height: 600px; overflow: hidden; clip-path: none; }
   .biz-cover .biz-map__svg { position: absolute; top: -4%; left: 50%; height: 100%; width: auto; max-width: none; aspect-ratio: 2.6 / 1; transform: translateX(-58.4%); }
+  /* the upper tear moves down to the map's top edge (the map is the last 600px of the section) */
+  .biz-cover__edge--top { top: auto; bottom: 545px; }
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  /* Tablet: the note sits beside the claim, level with the button */
+  .biz-cover__copy { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--grid-gutter); justify-items: start; }
+  .biz-cover__copy > * { grid-column: 1; }
+  .biz-cover__copy > .biz-cover__note { grid-column: 2; grid-row: 1 / span 3; align-self: end; margin: 0; }
+}
+
+@media (max-width: 720px) {
+  /* Phone: one column, the title on one line, bigger codes on the map */
+  .biz-cover__copy br { display: none; }
   .biz-map__codes text { font-size: 27px; }
   .biz-map__codes .biz-map__si { letter-spacing: 0; }
   .biz-band__left { flex-direction: column; align-items: flex-start; }

@@ -94,6 +94,7 @@ function photoKey($, el) {
   const hash = html.match(/\/assets\/images\/opt\/([0-9a-f]+)\//);
   if (hash) return sourceByHash().get(hash[1]) || hash[1];
   const raw = html.match(/src="([^"]+\.(?:jpe?g|png|webp|avif))"/);
+  if (raw && raw[1].includes("/assets/design-system/")) return ""; // the design system's map pins and logos: icons, not photos
   return raw ? raw[1] : "";
 }
 

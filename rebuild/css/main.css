@@ -28,6 +28,8 @@
 @import url("./legal.css");
 @import url("./pages-extra.css");
 @import url("./business.css"); /* /business and /business/stays */
+@import url("./business-scenes.css"); /* /business/places, /destinations, /pricing and /faq */
+@import url("./business-content.css"); /* scenes and sections shared by the six business pages */
 @import url("./styleguide.css");
 @import url("./tablet.css"); /* tablet widths (721–1100 px), 2026-11-19 audit */
 @import url("./phone.css"); /* below 600 px; keep last so it wins over the page stylesheets */

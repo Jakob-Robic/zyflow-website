@@ -88,6 +88,43 @@ const LAYOUT = {
   "tour-hike.jpg": { maxCss: 480, sizes: "(max-width: 720px) 100vw, 400px" },
   "tour-kayak.jpg": { maxCss: 480, sizes: "(max-width: 720px) 100vw, 400px" },
   // Stays page hero (Unsplash, free licence; Jakob 2026-11-30): a full-width photo like hero.jpg.
+  // Stays page: the wide partner-portal statistics shot (8 of 12 columns).
+  // ── Business pages: every content picture is used on exactly ONE of the six business pages and never on the home page
+  //    (Jakob, 2026-11-30). Photos below are Unsplash, Unsplash licence (free, commercial use, no credit needed):
+  //    places-cafe-terrace.jpg  unsplash.com/photos/331Qhh17vCk  Vitalii Kyktov   (Cafés & shops hero)
+  //    hub-signed-route.jpg     unsplash.com/photos/a6jRDjhC4tU  Matthias Schröder (Hub, Destinations card)
+  //    hub-bike-repair.jpg      unsplash.com/photos/d284XSho6gU  Bohdan Kadun     (Hub, steps polaroid; square crop)
+  //    stays-ride-out.jpg       unsplash.com/photos/LKNCYgIuWj0  CLEMENT Ader     (Stays, guest's day 09:15)
+  //    stays-inn-bikes.jpg      unsplash.com/photos/j8KQlAvG6hc  Christian Descho (Stays, guest's day 11:00; crop)
+  //    dest-chalets.jpg         unsplash.com/photos/seBEF7ImjaA  Nicolas Keller   (Destinations, properties in your area)
+  //    Photos that only appear inside the product captures (demo stops on the local test stack), same licence:
+  //    places-stays-row*.jpg    uaFTDI7dngs Oleksii Piekhov (your café), ZlJ6qFInqQE Kay Liedl (viewpoint),
+  //                             v-LAxH7JSzI camera obscura (your bike shop), Nec6pllfaEk Michał Robak (mountain hut, cropped out of view)
+  //    places-cafe-photo.jpg    uaFTDI7dngs Oleksii Piekhov (your café), the same photo on its own, for the place panels
+  //                             rebuilt in HTML on Cafés & shops. (No planner or portal captures any more, on Cafés & shops
+  //                             or Destinations: their parts are HTML over live maps, so no Wikimedia photo strip either.)
+  //    Product pictures are real captures: the web planner (origin/main 07eaca1), the partner portal (admin origin/main
+  //    a0985c9) and the embed app (origin/main) on the local test stack with demo names, and
+  //    Zyflow's own store screenshot (dest-app-paths.jpg from store-assets/raw). The Hub's "What is Zyflow?" has no
+  //    captures any more: the planner, the widget and the app's Filters sheet are HTML over a live map.
+  "places-cafe-terrace.jpg": { maxCss: 1280, sizes: "(min-width: 1320px) 1280px, 100vw", priority: "high" },
+  // Cafés & shops: real captures of the Zyflow app (dev build on the local test stack, demo places, 30 Nov 2026).
+  "places-app-search.jpg": { maxCss: 240, sizes: "(max-width: 900px) 150px, 230px" },
+  // The demo café's photo inside the rebuilt place panels and the "Best places to stop" row (cropped from the stays-row capture).
+  "places-cafe-photo.jpg": { maxCss: 334, sizes: "320px" },
+  "places-app-stamp.jpg": { maxCss: 280, sizes: "(max-width: 1100px) 220px, 270px" },
+  "places-app-confirm.jpg": { maxCss: 300, sizes: "(max-width: 1100px) 230px, 300px" },
+  "places-stays-row.jpg": { maxCss: 700, sizes: "(max-width: 900px) 100vw, 640px" },
+  "places-stays-row-phone.jpg": { maxCss: 340, sizes: "(max-width: 560px) 86vw, 340px" },
+  "hub-signed-route.jpg": { maxCss: 480, sizes: "(max-width: 720px) 100vw, (max-width: 1100px) 50vw, 420px" },
+  "hub-bike-repair.jpg": { maxCss: 320, sizes: "320px" },
+  "stays-ride-out.jpg": { maxCss: 420, sizes: "(max-width: 720px) 70vw, 360px" },
+  "stays-inn-bikes.jpg": { maxCss: 420, sizes: "(max-width: 720px) 70vw, 360px" },
+  "stays-phone-rides.jpg": { maxCss: 280, sizes: "280px" },
+  "stays-phone-map.jpg": { maxCss: 250, sizes: "250px" },
+  "dest-app-paths.jpg": { maxCss: 240, sizes: "(max-width: 560px) 118px, (max-width: 1240px) 190px, 230px" },
+  "dest-chalets.jpg": { maxCss: 740, sizes: "(max-width: 900px) 100vw, 720px" },
+  "portal-stats.jpg": { maxCss: 860, sizes: "(max-width: 900px) 100vw, 820px" },
   "stay-chalet.jpg": {
     maxCss: 1280,
     sizes: "(min-width: 1320px) 1280px, 100vw",
