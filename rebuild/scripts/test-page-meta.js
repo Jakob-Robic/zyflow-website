@@ -6,6 +6,7 @@ const path = require("path");
 const { execFileSync } = require("child_process");
 const { PAGES, pageLocales, SITE_ORIGIN } = require("./pages");
 const { ROUTES } = require("./routes");
+const { tempDir } = require("./test-temp");
 const {
   descriptionIssues,
   collectMetaIssues,
@@ -347,7 +348,7 @@ test("sitemap sources: own files, routes.js and legal-src; locale copy by the pa
 });
 
 test("a shallow clone does not use the boundary commit as lastmod", () => {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-shallow-"));
+  const root = tempDir("zyflow-shallow-");
   const repo = path.join(root, "src");
   const shallow = path.join(root, "shallow");
   fs.mkdirSync(repo);
@@ -398,7 +399,7 @@ test("a shallow clone does not use the boundary commit as lastmod", () => {
 });
 
 test("built tour pages ship their own description, alt text, and 1200×630 image", () => {
-  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-meta-"));
+  const dist = tempDir("zyflow-meta-");
   execFileSync(process.execPath, [path.join(__dirname, "build.js")], {
     env: { ...process.env, REBUILD_DIST: dist },
     stdio: "pipe",

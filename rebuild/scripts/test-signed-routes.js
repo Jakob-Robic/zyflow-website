@@ -9,6 +9,7 @@ const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const { execFileSync } = require("child_process");
+const { tempDir } = require("./test-temp");
 
 const BUILD = path.join(__dirname, "build.js");
 const ROUTES_DIR = path.join(__dirname, "..", "..", "content", "signed-routes");
@@ -79,7 +80,7 @@ test("meta descriptions of route pages stay within 160 characters", () => {
 });
 
 test("draft route pages are not built for the live site", () => {
-  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-routes-dist-"));
+  const dist = tempDir("zyflow-routes-dist-");
   execFileSync(process.execPath, [BUILD], {
     env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_DRAFTS: "", SITE_INDEX: "" },
     stdio: "pipe",

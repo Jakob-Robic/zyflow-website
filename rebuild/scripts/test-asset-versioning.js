@@ -6,6 +6,7 @@ const path = require("path");
 const crypto = require("crypto");
 const { execFileSync } = require("child_process");
 const { versionAssets } = require("./version-assets");
+const { tempDir } = require("./test-temp");
 
 const VERSION = /\?v=[0-9a-f]{10}\b/;
 
@@ -23,7 +24,7 @@ function walkHtml(dir, out = []) {
 }
 
 test("built HTML references /js and /css with a content version", () => {
-  const dist = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-dist-"));
+  const dist = tempDir("zyflow-dist-");
   try {
     execFileSync(process.execPath, [path.join(__dirname, "build.js")], {
       env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "testKey_0123456789" },
@@ -93,7 +94,7 @@ test("built HTML references /js and /css with a content version", () => {
 });
 
 test("a change in an @imported stylesheet changes the importer's version", () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "zyflow-ver-"));
+  const dir = tempDir("zyflow-ver-");
   const setup = (child) => {
     fs.rmSync(dir, { recursive: true, force: true });
     fs.mkdirSync(path.join(dir, "css"), { recursive: true });
