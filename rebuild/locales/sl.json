@@ -244,7 +244,29 @@
       "menu": "Meni",
       "menuClose": "Zapri meni",
       "themeDark": "Temni način",
-      "themeLight": "Svetli način"
+      "themeLight": "Svetli način",
+      "biz": {
+        "overview": {
+          "title": "Pregled",
+          "line": "Zyflow za podjetja"
+        },
+        "stays": {
+          "title": "Nastanitve",
+          "line": "Hoteli, hostli, kampi"
+        },
+        "places": {
+          "title": "Kavarne in trgovine",
+          "line": "Tvoj lokal na zemljevidu"
+        },
+        "destinations": {
+          "title": "Destinacije",
+          "line": "Mreže poti in gradniki"
+        },
+        "faq": {
+          "title": "Pogosta vprašanja",
+          "line": "Kratki odgovori"
+        }
+      }
     },
     "footer": {
       "links": {

@@ -244,7 +244,29 @@
       "menu": "Menu",
       "menuClose": "Close menu",
       "themeDark": "Dark mode",
-      "themeLight": "Light mode"
+      "themeLight": "Light mode",
+      "biz": {
+        "overview": {
+          "title": "Overview",
+          "line": "Zyflow for businesses"
+        },
+        "stays": {
+          "title": "Stays",
+          "line": "Hotels, hostels, campsites"
+        },
+        "places": {
+          "title": "Cafés & shops",
+          "line": "Your place on the map"
+        },
+        "destinations": {
+          "title": "Destinations",
+          "line": "Route networks and widgets"
+        },
+        "faq": {
+          "title": "FAQ",
+          "line": "Short answers"
+        }
+      }
     },
     "footer": {
       "links": {
