@@ -1,19 +1,19 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v kraju Bad Kleinkirchheim.",
-  "intro": "Bad Kleinkirchheim leži na 1087 m nadmorske višine. V kraju Bad Kleinkirchheim so 3 označene kolesarske poti, med njimi Tour um den Kolmnock (08) in Flow Country Trail Bad Kleinkirchheim. Izbiraš lahko med 44 preverjenimi nastanitvami in 16 lokali, bidon pa napolniš na 3 javnih točkah s pitno vodo.",
+  "intro": "Bad Kleinkirchheim leži na 1087 m nadmorske višine. V kraju Bad Kleinkirchheim so 3 označene kolesarske poti, med njimi Tour um den Kolmnock in Flow Country Trail Bad Kleinkirchheim. Izbiraš lahko med 44 preverjenimi nastanitvami in 16 lokali, bidon pa napolniš na 3 javnih točkah s pitno vodo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V kraju Bad Kleinkirchheim vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 24 km poti Tour um den Kolmnock (08) jih skozi občino vodi 13. Od 13 km poti Flow Country Trail Bad Kleinkirchheim jih skozi občino vodi 11. Od 26 km poti Priedröf-Runde (14) jih skozi občino vodi 10. 3 od njih so označene za gorsko kolo."
+    "body": "V kraju Bad Kleinkirchheim vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 24 km poti Tour um den Kolmnock jih skozi občino vodi 13. Od 13 km poti Flow Country Trail Bad Kleinkirchheim jih skozi občino vodi 11. Od 26 km poti Priedröf-Runde jih skozi občino vodi 10. 3 od njih so označene za gorsko kolo."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V kraju Bad Kleinkirchheim imaš 44 preverjenih nastanitev. Aparthotel Alpenlandhof je 80 metrov od poti Priedröf-Runde (14). Rosie Design Chalet je 170 metrov od poti Priedröf-Runde (14)."
+    "body": "V kraju Bad Kleinkirchheim imaš 44 preverjenih nastanitev. Aparthotel Alpenlandhof je 80 metrov od poti Priedröf-Runde. Rosie Design Chalet je 170 metrov od poti Priedröf-Runde."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V kraju Bad Kleinkirchheim je 16 preverjenih lokalov, kjer lahko ješ. Gellius ima odprto vsak dan od 11.00 do 23.00. Zum Sepp ima odprto vsak dan od 09.00 do 21.00. Trattler's Einkehr je 10 metrov od poti Tour um den Kolmnock (08)."
+    "body": "V kraju Bad Kleinkirchheim je 16 preverjenih lokalov, kjer lahko ješ. Gellius ima odprto vsak dan od 11.00 do 23.00. Zum Sepp ima odprto vsak dan od 09.00 do 21.00. Trattler's Einkehr je 10 metrov od poti Tour um den Kolmnock."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Dve znamenitosti sta vredni, da stopiš s kolesa. Sankt Ulrich Kirche je 330 metrov od poti Flow Country Trail Bad Kleinkirchheim. Kirche zu Sankt Oswald je 350 metrov od poti Priedröf-Runde (14)."
+    "body": "Dve znamenitosti sta vredni, da stopiš s kolesa. Sankt Ulrich Kirche je 330 metrov od poti Flow Country Trail Bad Kleinkirchheim. Kirche zu Sankt Oswald je 350 metrov od poti Priedröf-Runde."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

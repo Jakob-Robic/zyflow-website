@@ -1,16 +1,16 @@
 {
   "status": "published",
   "card": "Mimo Blejskega jezera in skozi Bohinj, nato čez Soriško planino do Sorice.",
-  "_note": "Drafted 2026-11-27 next to text.en.json (updated the same day to the refreshed route data). Needs a read by a native speaker before publishing. Start named Radovljica (data: Spodnji Otok), end Sorica (data: Zgornja Sorica). Place lines are the Slovenian version of the 2026-11-16 lines, written then from the places' own websites. Not rechecked now: b67c9194 (site is a Facebook page). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
-  "title": "G2: od Radovljice do Sorice",
+  "_note": "Drafted 2026-11-27 next to text.en.json (updated the same day to the refreshed route data). Needs a read by a native speaker before publishing. Start named Radovljica (data: Spodnji Otok), end Sorica (data: Zgornja Sorica). Place lines are the Slovenian version of the 2026-11-16 lines, written then from the places' own websites. Not rechecked now: b67c9194 (site is a Facebook page). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json). 2026-12-11: route codes replaced by names.",
+  "title": "Bled in Bohinj: od Radovljice do Sorice",
   "lede": "53 km mimo Blejskega jezera in skozi Bohinj, nato dolg vzpon čez Soriško planino do Sorice.",
-  "intro": "G2 je ena od državnih kolesarskih poti, od Lesc mimo Bleda in Bohinjske Bistrice do Podbrda in Mosta na Soči; ta stran opisuje 53 km, ki so zdaj vrisani. Začneš na 488 m pri Radovljici, pelješ mimo Blejskega jezera in po bohinjski dolini do Bohinjske Bistrice na 36. kilometru. Tam se začne zares. V naslednjih 12 km se povzpneš do najvišje točke, 1.287 m pri Soriški planini na 48. kilometru, nato pa se spustiš do cilja v Sorici na 943 m. Skupaj je vzpona približno 1.020 m.",
+  "intro": "To je ena od državnih kolesarskih poti, od Lesc mimo Bleda in Bohinjske Bistrice do Podbrda in Mosta na Soči; ta stran opisuje 53 km, ki so zdaj vrisani. Začneš na 488 m pri Radovljici, pelješ mimo Blejskega jezera in po bohinjski dolini do Bohinjske Bistrice na 36. kilometru. Tam se začne zares. V naslednjih 12 km se povzpneš do najvišje točke, 1.287 m pri Soriški planini na 48. kilometru, nato pa se spustiš do cilja v Sorici na 943 m. Skupaj je vzpona približno 1.020 m.",
   "towns": {
     "title": "Kraji ob poti",
     "body": "Radovljica ima prvih 8 km, s starim mestnim jedrom na 3. kilometru. Bled ima naslednjih 16, skupaj z jezerom. Na 24. kilometru prideš v Bohinj, ki te drži še 24 km, z vzponom vred. Zadnjih 6 km, čez vrh od 48. kilometra naprej, je v občini Železniki."
   },
   "stays": {
-    "title": "Kje prespati ob G2",
+    "title": "Kje prespati ob poti",
     "body": "V Lescah je 1A Adventure Hostel na 5. kilometru. Okoli Bleda sta Penzion Zaka na 13. kilometru in Gostilna Batišt na 20. kilometru tik ob poti. V Bohinjski Bistrici, na 36. kilometru, sta Sunrose 7 in Hotel Tripič zadnji prenočišči pred vzponom, Gostišče Lajnar na Soriški planini na 48. kilometru pa je tisto blizu vrha. Ob poti je skupaj 46 nastanitev."
   },
   "food": {
@@ -49,5 +49,8 @@
     "cea54bf5": "Otok sredi Blejskega jezera s cerkvijo. Nanj prideš s čolnom.",
     "75e40f68": "Jama pod skalo Babji zob, nad dolinsko cesto.",
     "e95017fc": "Muzej v Bohinjski Bistrici, 513 metrov od poti."
-  }
+  },
+  "name": "Kolesarska pot mimo Bleda in Bohinja",
+  "seoTitle": "S kolesom mimo Bleda in Bohinja: od Radovljice do Sorice | Zyflow",
+  "seoDescription": "53 km od Radovljice mimo Blejskega jezera in skozi Bohinj, nato čez Soriško planino do Sorice. Kje prespati, jesti, natočiti vodo in popraviti kolo."
 }

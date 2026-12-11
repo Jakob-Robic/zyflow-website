@@ -1,11 +1,11 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Görz fährst, schläfst, isst und Wasser auffüllst.",
   "intro": "Görz liegt auf 88 m über dem Meer. Fünf beschilderte Radrouten führen durch Görz, darunter Amare in bici n. 2 und Amare in bici n. 1. Du hast die Wahl zwischen 10 geprüften Unterkünften und 59 Lokalen, und an 29 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Görz",
-    "body": "Fünf beschilderte Routen führen durch Görz, also folgst du einfach den Schildern aus dem Ort. Von den 19 km der Route Amare in bici n. 2 verlaufen 11 durch die Gemeinde. Von den 33 km der Route Amare in bici n. 1 verlaufen 10 durch die Gemeinde. Von den 170 km der Route FVG 3 Ciclovia Pedemontana verlaufen 8 durch die Gemeinde. Dazu kommen zwei lokale Routen rund um Görz. Eine davon ist für Mountainbikes ausgeschildert."
+    "body": "Fünf beschilderte Routen führen durch Görz, also folgst du einfach den Schildern aus dem Ort. Von den 19 km der Route Amare in bici n. 2 verlaufen 11 durch die Gemeinde. Von den 33 km der Route Amare in bici n. 1 verlaufen 10 durch die Gemeinde. Von den 170 km der Route Ciclovia Pedemontana verlaufen 8 durch die Gemeinde. Dazu kommen zwei lokale Routen rund um Görz. Eine davon ist für Mountainbikes ausgeschildert."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Was du unterwegs siehst",
-    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Castello di Gorizia liegt 190 Meter von der Route Amare in bici n. 2 entfernt. Palazzo Coronini Cronberg liegt 110 Meter von der Route FVG 3 Ciclovia Pedemontana entfernt. Oslavia War Memorial liegt 100 Meter von der Route Monte Calvario-Podgora e del Collio Goriziano entfernt."
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Castello di Gorizia liegt 190 Meter von der Route Amare in bici n. 2 entfernt. Palazzo Coronini Cronberg liegt 110 Meter von der Route Ciclovia Pedemontana entfernt. Oslavia War Memorial liegt 100 Meter von der Route Monte Calvario-Podgora e del Collio Goriziano entfernt."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

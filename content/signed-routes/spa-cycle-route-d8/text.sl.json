@@ -1,16 +1,16 @@
 {
   "status": "published",
   "card": "Ob Krki in Sotli, od enega zdravilišča do drugega.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. Ends named Dolenjske Toplice and Rogaška Slatina (data ends: Gorenje Gradišče, Topole). Place lines written from data only: 2d53c38f, 506a961d. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
-  "title": "D8: od Dolenjskih Toplic do Rogaške Slatine",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. Ends named Dolenjske Toplice and Rogaška Slatina (data ends: Gorenje Gradišče, Topole). Place lines written from data only: 2d53c38f, 506a961d. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json). 2026-12-11: route codes replaced by names.",
+  "title": "Zdraviliška kolesarska pot do Rogaške Slatine",
   "lede": "126 km od enega zdravilišča do drugega: po dolini Krke navzdol, nato ob Sotli proti severu do Rogaške Slatine.",
-  "intro": "D8 je Zdraviliška kolesarska pot, ta stran pa opisuje njen glavni del. Iz Dolenjskih Toplic odpelješ na 185 m in se po dolini Krke spuščaš mimo Novega mesta in Kostanjevice na Krki do Brežic. Tam pot zavije proti severu ob Sotli in na 93. kilometru doseže najvišjo točko, 370 m pri Kunšperku. Od tam nadaljuješ mimo Podčetrtka do Rogaške Slatine, po 126 km in le okoli 520 metrih vzpona. Del D8 od Ptuja do Poljčan ima svojo stran.",
+  "intro": "Ta stran opisuje glavni del Zdraviliške kolesarske poti. Iz Dolenjskih Toplic odpelješ na 185 m in se po dolini Krke spuščaš mimo Novega mesta in Kostanjevice na Krki do Brežic. Tam pot zavije proti severu ob Sotli in na 93. kilometru doseže najvišjo točko, 370 m pri Kunšperku. Od tam nadaljuješ mimo Podčetrtka do Rogaške Slatine, po 126 km in le okoli 520 metrih vzpona. Del poti od Ptuja do Poljčan ima svojo stran.",
   "towns": {
     "title": "Kraji ob poti",
     "body": "Pot zaznamujejo štirje zdraviliški kraji: Dolenjske Toplice na začetku, Šmarješke Toplice na 25. kilometru, Podčetrtek na 101. kilometru in Rogaška Slatina na cilju. Vmes ima Novo mesto od 9. kilometra 16 km, Brežice pa daleč najdaljši del, 39 km. Rogaška Slatina, 11. občina na poti, ima zadnjih 10 km."
   },
   "stays": {
-    "title": "Kje prespati ob D8",
+    "title": "Kje prespati ob Zdraviliški kolesarski poti",
     "body": "Na začetku lahko kampiraš ob zdravilišču v Dolenjskih Toplicah ali v naturističnem kampu ob Krki. Grad Otočec na 23. kilometru je hotel v gradu na otoku sredi reke. V Kostanjevici na Krki je penzion Vila Castanea 15 metrov od poti na 46. kilometru, MC hostel Brežice pa je na 64. kilometru. Ob poti je skupaj 26 nastanitev."
   },
   "food": {
@@ -49,5 +49,8 @@
     "30e8deb5": "Srednjeveški grad nad Bizeljskim.",
     "149286f2": "Grad na hribu nad Podčetrtkom.",
     "38fa45d0": "Vodovodni stolp v središču Brežic, zgrajen leta 1914, ena od podob mesta."
-  }
+  },
+  "name": "Zdraviliška kolesarska pot",
+  "seoTitle": "Zdraviliška kolesarska pot do Rogaške Slatine, 126 km | Zyflow",
+  "seoDescription": "Zdraviliška kolesarska pot od Dolenjskih Toplic po dolini Krke in ob Sotli do Rogaške Slatine: 126 km. Kje prespati, jesti, natočiti vodo in popraviti kolo."
 }

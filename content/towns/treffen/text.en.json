@@ -1,19 +1,19 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Know where to ride, stay, eat and refill in Treffen am Ossiacher See.",
-  "intro": "Treffen lies at 542 m above sea level, and the municipality reaches the Ossiacher See. Four signed cycle routes pass through Treffen am Ossiacher See, among them Ossiacher See Radweg (R2). You can choose from 9 places to stay and 12 places to eat that we could confirm, and refill at 10 public water points.",
+  "intro": "Treffen lies at 542 m above sea level, and the municipality reaches the Ossiacher See. Four signed cycle routes pass through Treffen am Ossiacher See, among them Ossiacher See Radweg. You can choose from 9 places to stay and 12 places to eat that we could confirm, and refill at 10 public water points.",
   "routes": {
     "title": "Cycle routes here",
-    "body": "Four signed routes pass through Treffen am Ossiacher See, so you can follow the signs out of town instead of planning your own line. Ossiacher See Radweg (R2) runs for 7 of its 47 km through the municipality. Three more are local routes around Treffen am Ossiacher See. One of them is marked for mountain bikes."
+    "body": "Four signed routes pass through Treffen am Ossiacher See, so you can follow the signs out of town instead of planning your own line. Ossiacher See Radweg runs for 7 of its 47 km through the municipality. Three more are local routes around Treffen am Ossiacher See. One of them is marked for mountain bikes."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 9 confirmed places to stay in Treffen am Ossiacher See. Gasthof Lindenhof is 140 metres from Ossiacher See Radweg (R2)."
+    "body": "You have 9 confirmed places to stay in Treffen am Ossiacher See. Gasthof Lindenhof is 140 metres from Ossiacher See Radweg."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Treffen am Ossiacher See has 12 confirmed places to eat. Hotel-Restaurant Kuchlerwirt is open every day from 10:00 to 22:00. Cielo is open every day from 09:00 to 17:00. Westbucht is 90 metres from Ossiacher See Radweg (R2)."
+    "body": "Treffen am Ossiacher See has 12 confirmed places to eat. Hotel-Restaurant Kuchlerwirt is open every day from 10:00 to 22:00. Cielo is open every day from 09:00 to 17:00. Westbucht is 90 metres from Ossiacher See Radweg."
   },
   "practical": {
     "title": "Water, repair and charging",

@@ -1,11 +1,11 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Tarvis fährst, schläfst, isst und Wasser auffüllst.",
   "intro": "Tarvis liegt auf 754 m über dem Meer. Vier beschilderte Radrouten führen durch Tarvis, darunter Alpe Adria Radweg und Kolesarska Jakobova pot: Gorenjska veja. Du hast die Wahl zwischen 20 geprüften Unterkünften und 41 Lokalen, und an 42 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Tarvis",
-    "body": "Vier beschilderte Routen führen durch Tarvis, also folgst du einfach den Schildern aus dem Ort. Von den 381 km der Route Alpe Adria Radweg verlaufen 15 durch die Gemeinde. Von den 137 km der Route Kolesarska Jakobova pot: Gorenjska veja verlaufen 15 durch die Gemeinde. Von den 170 km der Route Ciclovia Alpe Adria (FVG 1) verlaufen 15 durch die Gemeinde."
+    "body": "Vier beschilderte Routen führen durch Tarvis, also folgst du einfach den Schildern aus dem Ort. Von den 381 km der Route Alpe Adria Radweg verlaufen 15 durch die Gemeinde. Von den 137 km der Route Kolesarska Jakobova pot: Gorenjska veja verlaufen 15 durch die Gemeinde. Von den 170 km der Route Ciclovia Alpe Adria verlaufen 15 durch die Gemeinde."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Was du unterwegs siehst",
-    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Schloss Weißenfels liegt 940 Meter von der Route Ciclovia Alpe Adria Diramazione Valico di Fusine (FVG1a) entfernt. Forte del Lago Predil liegt 9,5 km von der Route Alpe Adria Radweg entfernt. Museo Minerario liegt 7,1 km von der Route Alpe Adria Radweg entfernt."
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Schloss Weißenfels liegt 940 Meter von der Route Ciclovia Alpe Adria Diramazione Valico di Fusine entfernt. Forte del Lago Predil liegt 9,5 km von der Route Alpe Adria Radweg entfernt. Museo Minerario liegt 7,1 km von der Route Alpe Adria Radweg entfernt."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

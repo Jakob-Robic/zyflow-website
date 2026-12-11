@@ -1,16 +1,16 @@
 {
   "status": "published",
   "card": "Ob Savi od Brežic proti Ljubljani, z enim velikim vzponom čez Veliko Gobo.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Kilometres run from Nova vas pri Mokricah near Brežice (km 0) to Kamnica in Dol pri Ljubljani, as in data.json. Websites that did not confirm the place, so the line comes from data only: 2d53c38f (site shows only the name), 5cc44477 (Facebook page shows only the name). 65f39cd3: site names no town; Krško is from data. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
-  "title": "D2: od Brežic do Ljubljane",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Kilometres run from Nova vas pri Mokricah near Brežice (km 0) to Kamnica in Dol pri Ljubljani, as in data.json. Websites that did not confirm the place, so the line comes from data only: 2d53c38f (site shows only the name), 5cc44477 (Facebook page shows only the name). 65f39cd3: site names no town; Krško is from data. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json). 2026-12-11: route codes replaced by names.",
+  "title": "Savska kolesarska pot: od Brežic do Ljubljane",
   "lede": "114 km ob Savi navzgor od Brežic proti Ljubljani, vmes pa en velik vzpon čez Veliko Gobo.",
-  "intro": "D2, Savska kolesarska pot, sledi Savi čez Slovenijo, ta stran pa opisuje njeno spodnjo polovico. Začneš nizko, na 151 m v Novi vasi pri Mokricah blizu Brežic, in greš proti toku skozi Krško, Sevnico in Radeče. Za Zagorjem ob Savi pride vzpon: okoli 78. kilometra, v občini Litija, pot doseže 787 m na Veliki Gobi. Nato se spustiš skozi Šmartno pri Litiji in končaš v Kamnici v občini Dol pri Ljubljani, po 114 km in približno 870 m vzpona. Zgornja polovica, 96 km od Rateč do Ljubljane, ima svojo stran.",
+  "intro": "Savska kolesarska pot sledi Savi čez Slovenijo, ta stran pa opisuje njeno spodnjo polovico. Začneš nizko, na 151 m v Novi vasi pri Mokricah blizu Brežic, in greš proti toku skozi Krško, Sevnico in Radeče. Za Zagorjem ob Savi pride vzpon: okoli 78. kilometra, v občini Litija, pot doseže 787 m na Veliki Gobi. Nato se spustiš skozi Šmartno pri Litiji in končaš v Kamnici v občini Dol pri Ljubljani, po 114 km in približno 870 m vzpona. Zgornja polovica, 96 km od Rateč do Ljubljane, ima svojo stran.",
   "towns": {
     "title": "Kraji ob poti",
     "body": "Brežice imajo prvih 17 km. Okoli 17. kilometra sledi Krško, okoli 33. kilometra pa Sevnica s 23 km. Radeče pridejo okoli 56. kilometra, Zagorje ob Savi okoli 66. Litija ima od 69. kilometra najdaljši del poti, 31 km, in z njim vzpon čez Veliko Gobo. Šmartno pri Litiji pride okoli 87. kilometra, zadnjih nekaj kilometrov pa je v občini Dol pri Ljubljani."
   },
   "stays": {
-    "title": "Kje prespati ob D2",
+    "title": "Kje prespati ob Savski kolesarski poti",
     "body": "Prenočišč je na tej poti malo, ob njej le 6, zato noč načrtuj, preden se odpraviš. MC hostel Brežice je na 12. kilometru, čisto na začetku vožnje."
   },
   "food": {
@@ -41,5 +41,8 @@
     "b4f91706": "Grad iz 15. stoletja nad Leskovcem pri Krškem, 1,4 km od poti.",
     "cd961383": "Grad na griču nad Sevnico, z razgledom na Savo.",
     "c8418bde": "Grad v Litiji, 44 metrov od poti."
-  }
+  },
+  "name": "Savska kolesarska pot",
+  "seoTitle": "Savska kolesarska pot od Brežic do Ljubljane, 114 km | Zyflow",
+  "seoDescription": "Savska kolesarska pot od Brežic skozi Krško, Sevnico in Litijo proti Ljubljani: 114 km. Kje prespati, jesti, natočiti vodo in popraviti kolo."
 }

@@ -1,11 +1,11 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten as a story-style sample, approved by Jakob on 2026-11-30: same facts and fields, wording only. Do not regenerate over it.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten as a story-style sample, approved by Jakob on 2026-11-30: same facts and fields, wording only. Do not regenerate over it. 2026-12-11: route codes replaced by names.",
   "lede": "Where three long routes meet: where to ride, stay and stop.",
   "intro": "Villach lies on the Drava, at 501 m above sea level, and three long routes meet here. On the Alpe Adria Radweg you reach town at kilometre 191, about halfway between Salzburg and Grado. The Drauradweg follows the river straight through, and the Gailtal Radweg comes down its valley to end here. That makes Villach a natural stop on a long ride, and a good base for day rides out to the lakes nearby.",
   "routes": {
     "title": "Cycle routes through Villach",
-    "body": "Which way you ride out depends on the day you want. Head south on the Alpe Adria Radweg and you cross into Italy at Tarvisio. Follow the Drauradweg R1 and you stay by the river, 221 km from the Tyrolean border to Lavamünd and mostly downhill. The Gailtal Radweg R3 comes 85 km down the Gail valley from Kötschach-Mauthen and is almost flat. For a lake ride, the Ossiacher See Radweg takes you 47 km to Klagenfurt with about 120 m of climbing. On a mountain bike, the Burg Tour is a 16 km loop with about 290 m of climbing. Eleven signed routes cross Villach in all."
+    "body": "Which way you ride out depends on the day you want. Head south on the Alpe Adria Radweg and you cross into Italy at Tarvisio. Follow the Drauradweg and you stay by the river, 221 km from the Tyrolean border to Lavamünd and mostly downhill. The Gailtal Radweg comes 85 km down the Gail valley from Kötschach-Mauthen and is almost flat. For a lake ride, the Ossiacher See Radweg takes you 47 km to Klagenfurt with about 120 m of climbing. On a mountain bike, the Burg Tour is a 16 km loop with about 290 m of climbing. Eleven signed routes cross Villach in all."
   },
   "stays": {
     "title": "Where to stay with your bike",

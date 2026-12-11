@@ -1,15 +1,15 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v občini Devin Nabrežina.",
   "intro": "Devin Nabrežina leži na 144 m nadmorske višine. V občini Devin Nabrežina je 5 označenih kolesarskih poti, med njimi 8. etapa EuroVela 8 v Italiji in Aida. Izbiraš lahko med 18 preverjenimi nastanitvami in 31 lokali, bidon pa napolniš na 28 javnih točkah s pitno vodo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V občini Devin Nabrežina vodi 5 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 156 km poti 8. etapa EuroVela 8 v Italiji jih skozi občino vodi 10. Od 942 km poti Aida jih skozi občino vodi 10. Od 155 km poti FVG 2 Ciclovia del Mare Adriatico jih skozi občino vodi 10. Poleg teh je še 1 lokalna pot."
+    "body": "V občini Devin Nabrežina vodi 5 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 156 km poti 8. etapa EuroVela 8 v Italiji jih skozi občino vodi 10. Od 942 km poti Aida jih skozi občino vodi 10. Od 155 km poti Ciclovia del Mare Adriatico jih skozi občino vodi 10. Poleg teh je še 1 lokalna pot."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V občini Devin Nabrežina imaš 18 preverjenih nastanitev. Villa Borgo Duino je 160 metrov od poti 8. etapa EuroVela 8 v Italiji. Lupinc je 190 metrov od poti Ciclovia Variante del Carso (FVG2b)."
+    "body": "V občini Devin Nabrežina imaš 18 preverjenih nastanitev. Villa Borgo Duino je 160 metrov od poti 8. etapa EuroVela 8 v Italiji. Lupinc je 190 metrov od poti Ciclovia Variante del Carso."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Grotta del Dio Mithra / Mitrejeva jama je 120 metrov od poti 8. etapa EuroVela 8 v Italiji. Castello Vecchio di Duino / Stari devinski grad je 500 metrov od poti 8. etapa EuroVela 8 v Italiji. Grotta delle Torri di Slivia / Pejca v Lazcu je 580 metrov od poti Ciclovia Variante del Carso (FVG2b)."
+    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Grotta del Dio Mithra / Mitrejeva jama je 120 metrov od poti 8. etapa EuroVela 8 v Italiji. Castello Vecchio di Duino / Stari devinski grad je 500 metrov od poti 8. etapa EuroVela 8 v Italiji. Grotta delle Torri di Slivia / Pejca v Lazcu je 580 metrov od poti Ciclovia Variante del Carso."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

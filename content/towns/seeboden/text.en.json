@@ -1,19 +1,19 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Know where to ride, stay, eat and refill in Seeboden am Millstätter See.",
-  "intro": "Seeboden lies on the Millstätter See, at 618 m above sea level. Two signed cycle routes pass through Seeboden am Millstätter See, among them Lieserweg (R9) and Millstätter See Radweg (R2B). You can choose from 25 places to stay and 10 places to eat that we could confirm, and refill at 8 public water points.",
+  "intro": "Seeboden lies on the Millstätter See, at 618 m above sea level. Two signed cycle routes pass through Seeboden am Millstätter See, among them Lieserweg and Millstätter See Radweg. You can choose from 25 places to stay and 10 places to eat that we could confirm, and refill at 8 public water points.",
   "routes": {
     "title": "Cycle routes here",
-    "body": "Two signed routes pass through Seeboden am Millstätter See, so you can follow the signs out of town instead of planning your own line. Lieserweg (R9) runs for 7 of its 18 km through the municipality. Millstätter See Radweg (R2B) runs for 7 of its 28 km through the municipality."
+    "body": "Two signed routes pass through Seeboden am Millstätter See, so you can follow the signs out of town instead of planning your own line. Lieserweg runs for 7 of its 18 km through the municipality. Millstätter See Radweg runs for 7 of its 28 km through the municipality."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 25 confirmed places to stay in Seeboden am Millstätter See. Seecamping Winkler is 70 metres from Millstätter See Radweg (R2B). Hotel Moserhof is 130 metres from Millstätter See Radweg (R2B)."
+    "body": "You have 25 confirmed places to stay in Seeboden am Millstätter See. Seecamping Winkler is 70 metres from Millstätter See Radweg. Hotel Moserhof is 130 metres from Millstätter See Radweg."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Seeboden am Millstätter See has 10 confirmed places to eat. Bachlwirt is open Friday to Monday, 11:30 to 22:00. Habe d'Ehre! is 50 metres from Millstätter See Radweg (R2B)."
+    "body": "Seeboden am Millstätter See has 10 confirmed places to eat. Bachlwirt is open Friday to Monday, 11:30 to 22:00. Habe d'Ehre! is 50 metres from Millstätter See Radweg."
   },
   "practical": {
     "title": "Water, repair and charging",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Three sights are worth getting off the bike for. Sommeregg Castle is 1.9 km from Millstätter See Radweg (R2B). Bonsai Museum is 1.8 km from Millstätter See Radweg (R2B). 1. Kärntner Fischereimuseum is 10 metres from Millstätter See Radweg (R2B)."
+    "body": "Three sights are worth getting off the bike for. Sommeregg Castle is 1.9 km from Millstätter See Radweg. Bonsai Museum is 1.8 km from Millstätter See Radweg. 1. Kärntner Fischereimuseum is 10 metres from Millstätter See Radweg."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

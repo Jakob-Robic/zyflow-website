@@ -8,6 +8,14 @@
  * Published with the town pages (TOWNS_PUBLIC); each route also needs
  * "status": "published" in its text file, as towns do.
  */
+const { riderName, stripCodes, hasCode } = require("./route-names");
+
+/** How English text names the route: "the Sava Cycle Route", "EuroVelo 9", "the route" for a span of places. */
+function enName(r) {
+  const n = r.short || "";
+  if (!n || / to /.test(n)) return "the route";
+  return /^(?:EuroVelo|Parenzana|Jakobova)/.test(n) ? n : `the ${n}`;
+}
 const fs = require("fs");
 const path = require("path");
 const towns = require("./towns");
@@ -63,10 +71,10 @@ const TEXT = {
     crumbHref: "./tours.html",
     seoTitle: (r) =>
       fitTitle([
-        `${r.code && !r.named ? `${r.code} cycle route` : r.short}: ${r.from} to ${r.to}, ${r.km} km`,
-        `${r.code && !r.named ? `${r.code} cycle route` : r.short}: ${r.from} to ${r.to}`,
-        `${r.code || r.short}: ${r.from} to ${r.to}, ${r.km} km`,
-        `${r.code || r.short}: ${r.from} to ${r.to}`,
+        `${r.short}: ${r.from} to ${r.to}, ${r.km} km`,
+        `${r.short}: ${r.from} to ${r.to}`,
+        `${r.short}, ${r.km} km`,
+        r.short,
       ]),
     seoDescription: (r) =>
       fitDescription(`${r.slug}:seo`, [
@@ -75,16 +83,18 @@ const TEXT = {
         `${r.short}: ${r.km} km from ${r.from} to ${r.to}, about ${metres(r.climb_m)} of climbing, and where to stop for a bed, a meal or water.`,
         `${r.short}, ${r.from} to ${r.to}: ${r.km} km and the stops on the way.`,
       ]),
-    title: (r) => `${r.code ? `${r.code} ` : ""}<br />${r.from} to ${r.to}`,
+    title: (r) => `${r.short}: <br />${r.from} to ${r.to}`,
     lede: (r) => `${r.km} km from ${r.from} to ${r.to}, with about ${metres(r.climb_m)} of climbing.`,
     intro: (r) =>
-      `${r.code || r.official_name} is a ${r.level.toLowerCase()} of ${r.km} km from ${r.from} to ${r.to}. It climbs about ${metres(r.climb_m)} and tops out at ${metres(r.high_m)} near kilometre ${r.high_at_km}.`,
+      `${cap(enName(r))} is a ${r.level.toLowerCase()} of ${r.km} km from ${r.from} to ${r.to}. It climbs about ${metres(r.climb_m)} and tops out at ${metres(r.high_m)} near kilometre ${r.high_at_km}.`,
     heroUnit: (r) => ` · ${metres(r.climb_m)} up`,
     checkedLabel: "Last checked",
+    // The one place the page shows the network code: it is what the signs on the road say.
+    signs: "Code on the signs",
     getApp: "Get the app",
     seeTowns: "See the towns",
     facts: { length: "Length", climb: "Climb", high: "Highest point" },
-    asideTitle: (r) => `On ${r.named ? r.short : r.code || "this route"}:`,
+    asideTitle: (r) => `On ${enName(r)}:`,
     asideItems: (r) => [
       `${r.counts.towns} towns`,
       `${r.counts.stays} places to stay`,
@@ -99,13 +109,13 @@ const TEXT = {
     // A town without its own page: the card's facts say where and how far; no filler line.
     townDesc: () => "",
     viewTown: "View town",
-    ofRoute: (r) => ` · of ${r.code || "the route"}`,
+    ofRoute: () => " · of the route",
     atKm: (town, k) => (town ? `${town}, kilometre ${k}` : `Kilometre ${k}`),
     placeDetail: (town, k, d) => [town, `km ${k}`, `${d} off the route`].filter(Boolean).join(" · "),
     sightLabel: (town, k) => [town, `km ${k}`].filter(Boolean).join(" · "),
     sightMeta: (kind, d) => `${kind} · ${d} off the route`,
     placeFallback: (kind, town) => `${kind} in ${town}.`,
-    mapLabel: (r) => `Map of ${r.code || r.official_name} from ${r.from} to ${r.to}, with stops`,
+    mapLabel: (r) => `Map of ${enName(r)} from ${r.from} to ${r.to}, with stops`,
     staysTitle: "Where to stay",
     foodTitle: "Where to stop and eat",
     practicalTitle: "Water, repair and charging",
@@ -146,19 +156,19 @@ const TEXT = {
     faqTitle: "Common questions",
     faq: (r) => [
       {
-        q: `How long is ${r.code || "the route"} and how much climbing is there?`,
+        q: `How long is ${enName(r)} and how much climbing is there?`,
         a: `${r.km} km from ${r.from} to ${r.to}. You climb about ${metres(r.climb_m)} and come down about ${metres(r.descent_m)} on the way.`,
       },
       {
-        q: `Where is the highest point of ${r.code || "the route"}?`,
+        q: `Where is the highest point of ${enName(r)}?`,
         a: `The top is at ${metres(r.high_m)}, near kilometre ${r.high_at_km}${r.high_place ? ` by ${r.high_place}` : ""}.`,
       },
       {
-        q: `Which towns does ${r.code || "the route"} pass through?`,
+        q: `Which towns does ${enName(r)} pass through?`,
         a: r.towns.length === 1 ? `${r.towns[0].name}.` : `In ride order: ${listAnd(r.towns.map((t) => t.name))}.`,
       },
-      { q: `Where can I refill water on ${r.code || "the route"}?`, a: TEXT.en.water(r) },
-      { q: `Is there bike repair or e-bike charging on ${r.code || "the route"}?`, a: `${TEXT.en.repair(r)} ${TEXT.en.charge(r)}` },
+      { q: `Where can I refill water on ${enName(r)}?`, a: TEXT.en.water(r) },
+      { q: `Is there bike repair or e-bike charging on ${enName(r)}?`, a: `${TEXT.en.repair(r)} ${TEXT.en.charge(r)}` },
     ],
     photo: "Photo",
     hoursSite: "Hours on their website",
@@ -170,10 +180,10 @@ const TEXT = {
     crumbHref: "./sl/tours.html",
     seoTitle: (r) =>
       fitTitle([
-        `${r.code && !r.named ? `Kolesarska pot ${r.code}` : r.short} ${slSpan(r)}, ${r.km} km`,
-        `${r.code && !r.named ? `Kolesarska pot ${r.code}` : r.short} ${slSpan(r)}`,
-        `${r.code || r.short}: ${slSpan(r)}, ${r.km} km`,
-        `${r.code || r.short}: ${slSpan(r)}`,
+        `${cap(r.short)}: ${slSpan(r)}, ${r.km} km`,
+        `${cap(r.short)}: ${slSpan(r)}`,
+        `${cap(r.short)}, ${r.km} km`,
+        cap(r.short),
       ]),
     seoDescription: (r) =>
       fitDescription(`${r.slug}:seo`, [
@@ -182,16 +192,17 @@ const TEXT = {
         `${r.short} ${slSpan(r)}: ${r.km} km, približno ${metres(r.climb_m, "sl")} vzpona in postanki, kjer prespiš, poješ ali natočiš vodo.`,
         `${r.short}, ${slSpan(r)}: ${r.km} km in postanki ob poti.`,
       ]),
-    title: (r) => `${r.code ? `${r.code} ` : ""}<br />${cap(slSpan(r))}`,
+    title: (r) => `${cap(r.short)}: <br />${slSpan(r)}`,
     lede: (r) => `${r.km} km ${slSpan(r)}, s približno ${metres(r.climb_m, "sl")} vzpona.`,
     intro: (r) =>
-      `${r.code || r.official_name} je ${r.level.toLowerCase()} dolžine ${r.km} km, ${slSpan(r)}. Vzpona je približno ${metres(r.climb_m, "sl")}, najvišja točka je ${metres(r.high_m, "sl")} pri ${r.high_at_km}. kilometru.`,
+      `${cap(r.short)} je ${r.level.toLowerCase()} dolžine ${r.km} km, ${slSpan(r)}. Vzpona je približno ${metres(r.climb_m, "sl")}, najvišja točka je ${metres(r.high_m, "sl")} pri ${r.high_at_km}. kilometru.`,
     heroUnit: (r) => ` · ${metres(r.climb_m, "sl")} vzpona`,
     checkedLabel: "Nazadnje preverjeno",
+    signs: "Oznaka na tablah",
     getApp: "Prenesi aplikacijo",
     seeTowns: "Poglej kraje",
     facts: { length: "Dolžina", climb: "Vzpon", high: "Najvišja točka" },
-    asideTitle: (r) => `Ob poti ${r.named ? r.short : r.code || ""}:`.replace(" :", ":"),
+    asideTitle: () => "Ob poti:",
     asideItems: (r) => [
       slPl(r.counts.towns, ["kraj", "kraja", "kraji", "krajev"]),
       slPl(r.counts.stays, ["nastanitev", "nastanitvi", "nastanitve", "nastanitev"]),
@@ -205,13 +216,13 @@ const TEXT = {
     townFacts: (t) => [`${t.at_km}. kilometer`, `${t.km_inside} km poti`],
     townDesc: () => "",
     viewTown: "Poglej kraj",
-    ofRoute: (r) => ` · poti ${r.code || ""}`.trimEnd(),
+    ofRoute: () => " · poti",
     atKm: (town, k) => (town ? `${town}, ${k}. km` : `${k}. km`),
     placeDetail: (town, k, d) => [town, `${k}. km`, `${d} od poti`].filter(Boolean).join(" · "),
     sightLabel: (town, k) => [town, `${k}. km`].filter(Boolean).join(" · "),
     sightMeta: (kind, d) => `${kind} · ${d} od poti`,
     placeFallback: (kind, town) => `${kind}, ${town}.`,
-    mapLabel: (r) => `Zemljevid poti ${r.code || r.official_name} ${slSpan(r)}, s postanki`,
+    mapLabel: (r) => `Zemljevid poti ${slSpan(r)}, s postanki`,
     staysTitle: "Kje prespati",
     foodTitle: "Kje se ustaviti in jesti",
     practicalTitle: "Voda, servis, polnjenje",
@@ -251,7 +262,7 @@ const TEXT = {
     },
     faqTitle: "Pogosta vprašanja",
     faq: (r) => {
-      const name = r.code ? `pot ${r.code}` : "pot";
+      const name = "ta pot";
       return [
         {
           q: `Kako dolga je ${name} in koliko je vzpona?`,
@@ -276,22 +287,23 @@ const TEXT = {
     crumbHref: "./tours.html",
     seoTitle: (r) =>
       fitTitle([
-        `${r.code && !r.named ? `Radroute ${r.code}` : r.short}: ${r.from} nach ${r.to}, ${r.km} km`,
-        `${r.code && !r.named ? `Radroute ${r.code}` : r.short}: ${r.from} nach ${r.to}`,
-        `${r.code || r.short}: ${r.from} nach ${r.to}`,
+        `${r.short}: ${r.from} nach ${r.to}, ${r.km} km`,
+        `${r.short}: ${r.from} nach ${r.to}`,
+        r.short,
       ]),
     seoDescription: (r) =>
       `${r.short} mit dem Rad, von ${r.from} nach ${r.to}: ${r.km} km, etwa ${metres(r.climb_m, "de")} Anstieg. Wo du unterwegs schläfst, isst, Wasser auffüllst und dein Rad reparierst.`,
-    title: (r) => `${r.code ? `${r.code} ` : ""}<br />${r.from} nach ${r.to}`,
+    title: (r) => `${r.short}: <br />${r.from} nach ${r.to}`,
     lede: (r) => `${r.km} km von ${r.from} nach ${r.to}, mit etwa ${metres(r.climb_m, "de")} Anstieg.`,
     intro: (r) =>
-      `${r.code || r.official_name} ist eine ${r.level.replace(/^./, (c) => c.toLowerCase())} mit ${r.km} km von ${r.from} nach ${r.to}. Sie steigt etwa ${metres(r.climb_m, "de")} an; der höchste Punkt liegt auf ${metres(r.high_m, "de")} bei Kilometer ${r.high_at_km}.`,
+      `${r.short} ist eine ${r.level.replace(/^./, (c) => c.toLowerCase())} mit ${r.km} km von ${r.from} nach ${r.to}. Sie steigt etwa ${metres(r.climb_m, "de")} an; der höchste Punkt liegt auf ${metres(r.high_m, "de")} bei Kilometer ${r.high_at_km}.`,
     heroUnit: (r) => ` · ${metres(r.climb_m, "de")} bergauf`,
     checkedLabel: "Zuletzt geprüft",
+    signs: "Nummer auf den Schildern",
     getApp: "App holen",
     seeTowns: "Orte ansehen",
     facts: { length: "Länge", climb: "Anstieg", high: "Höchster Punkt" },
-    asideTitle: (r) => `Auf ${r.named ? r.short : r.code || "dieser Route"}:`,
+    asideTitle: () => "Auf dieser Route:",
     asideItems: (r) => [
       `${r.counts.towns} Orte`,
       `${r.counts.stays} Unterkünfte`,
@@ -303,15 +315,15 @@ const TEXT = {
     asideNote: "Fahr sie mit den Stopps auf deiner Karte in der App.",
     townsTitle: "Orte entlang der Route",
     townFacts: (t) => [`Kilometer ${t.at_km}`, `${t.km_inside} km der Route`],
-    townDesc: (t, r) => `${t.km_inside} km von ${r.code || "der Route"} führen durch ${t.name}.`,
+    townDesc: (t) => `${t.km_inside} km der Route führen durch ${t.name}.`,
     viewTown: "Ort ansehen",
-    ofRoute: (r) => ` · von ${r.code || "der Route"}`,
+    ofRoute: () => " · der Route",
     atKm: (town, k) => (town ? `${town}, Kilometer ${k}` : `Kilometer ${k}`),
     placeDetail: (town, k, d) => [town, `km ${k}`, `${d} abseits der Route`].filter(Boolean).join(" · "),
     sightLabel: (town, k) => [town, `km ${k}`].filter(Boolean).join(" · "),
     sightMeta: (kind, d) => `${kind} · ${d} abseits der Route`,
     placeFallback: (kind, town) => `${kind} in ${town}.`,
-    mapLabel: (r) => `Karte von ${r.code || r.official_name} von ${r.from} nach ${r.to}, mit Stopps`,
+    mapLabel: (r) => `Karte der Route von ${r.from} nach ${r.to}, mit Stopps`,
     staysTitle: "Wo du schläfst",
     foodTitle: "Wo du einkehrst",
     practicalTitle: "Wasser, Reparatur und Laden",
@@ -346,7 +358,7 @@ const TEXT = {
     },
     faqTitle: "Häufige Fragen",
     faq: (r) => {
-      const name = r.code || "die Route";
+      const name = "die Route";
       return [
         { q: `Wie lang ist ${name} und wie viele Höhenmeter hat sie?`, a: `${r.km} km von ${r.from} nach ${r.to}, mit etwa ${metres(r.climb_m, "de")} Anstieg und ${metres(r.descent_m, "de")} Abfahrt.` },
         { q: `Wo ist der höchste Punkt von ${name}?`, a: `${metres(r.high_m, "de")} über dem Meer, bei Kilometer ${r.high_at_km}${r.high_place ? ` bei ${r.high_place}` : ""}.` },
@@ -378,8 +390,9 @@ function localRoute(route, lang) {
     from,
     to,
     from_gen: written.from_gen || gen(from),
-    short: written.name || route.code || route.official_name,
-    named: Boolean(written.name),
+    // The route's name as riders know it, never its network code (Jakob, 2026-12-11).
+    short: (written.name && !hasCode(written.name) && written.name) || riderName(route, lang) || stripCodes(route.official_name) || route.level,
+    named: true,
     to_gen: written.to_gen || gen(to),
     high_place: name(route.high_place),
     service: (route.service || []).map((x) => ({ ...x, town: name(x.town) })),
@@ -446,7 +459,7 @@ function loadRoutes(dir = ROUTES_DIR) {
       // data.json holds the ends as found on the mapped line (village names); a
       // written "from" / "to" in the English text gives the names a rider knows.
       const names = route.text.en || {};
-      return { ...route, from: names.from || route.from, to: names.to || route.to, short: names.name || route.code || route.official_name, named: Boolean(names.name) };
+      return { ...route, from: names.from || route.from, to: names.to || route.to, short: (names.name && !hasCode(names.name) && names.name) || riderName(route, "en") || stripCodes(route.official_name) || route.level, named: true };
     })
     .sort((a, b) => a.slug.localeCompare(b.slug));
 }
@@ -627,7 +640,7 @@ function mapJson(route) {
   }
   return JSON.stringify({
     town: true,
-    routes: [{ color: ROUTE_BLUE, name: route.code || route.official_name, lines: [route.line] }],
+    routes: [{ color: ROUTE_BLUE, name: route.short || route.official_name, lines: [route.line] }],
     pins,
     bounds: route.bounds,
   });
@@ -637,7 +650,7 @@ function mapJson(route) {
 function crumbItems(route, lang) {
   const places = require("./routes-places");
   const entry = places.routeEntries({ townsPublic: true }).find((e) => e.source === "signed" && e.slug === route.slug);
-  return entry ? places.routeCrumbs(entry, lang, route.named ? route.short : route.code || route.official_name) : [];
+  return entry ? places.routeCrumbs(entry, lang, route.short) : [];
 }
 
 function crumbsHtml(route, lang) {
@@ -674,7 +687,7 @@ function renderHero(route, t, lang, written) {
     <div class="tour-meta">
       <div class="tour-meta__box tour-meta__box--accent">
         <p class="tour-meta__value">${esc(route.code || route.from)}</p>
-        <p class="tour-meta__label"><img src="./assets/images/icons/location.svg" alt="" aria-hidden="true" width="18" height="18" /><span>${esc(`${route.level}, ${route.country}`)}</span></p>
+        <p class="tour-meta__label"><img src="./assets/images/icons/location.svg" alt="" aria-hidden="true" width="18" height="18" /><span>${esc(route.code ? t.signs : `${route.level}, ${route.country}`)}</span></p>
       </div>
       <div class="tour-meta__box">
         <p class="tour-meta__value">${esc(km(route.km))}</p>
@@ -960,7 +973,7 @@ function signedRouteLlmsLines(origin) {
     .filter((page) => page.townLang === "en")
     .map((page) => {
       const r = routeBySlug(page.signedRouteSlug);
-      return `- [${r.code ? `${r.code}: ` : ""}${r.from} to ${r.to}](${origin}${page.path}): signed cycle route, ${r.km} km, about ${r.climb_m} m of climbing, through ${listAnd(r.towns.map((t) => t.name))}. Last checked ${r.checked}.`;
+      return `- [${r.short}: ${r.from} to ${r.to}](${origin}${page.path}): signed cycle route, ${r.km} km, about ${r.climb_m} m of climbing, through ${listAnd(r.towns.map((t) => t.name))}. Last checked ${r.checked}.`;
     });
 }
 

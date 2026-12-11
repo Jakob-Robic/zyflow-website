@@ -1,15 +1,15 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Duino Aurisina fährst, schläfst, isst und Wasser auffüllst.",
   "intro": "Duino Aurisina liegt auf 144 m über dem Meer. Fünf beschilderte Radrouten führen durch Duino Aurisina, darunter Etappe 8 der EuroVelo 8 in Italien und Aida. Du hast die Wahl zwischen 18 geprüften Unterkünften und 31 Lokalen, und an 28 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Duino Aurisina",
-    "body": "Fünf beschilderte Routen führen durch Duino Aurisina, also folgst du einfach den Schildern aus dem Ort. Von den 156 km der Route Etappe 8 der EuroVelo 8 in Italien verlaufen 10 durch die Gemeinde. Von den 942 km der Route Aida verlaufen 10 durch die Gemeinde. Von den 155 km der Route FVG 2 Ciclovia del Mare Adriatico verlaufen 10 durch die Gemeinde. Dazu kommt eine lokale Route rund um Duino Aurisina."
+    "body": "Fünf beschilderte Routen führen durch Duino Aurisina, also folgst du einfach den Schildern aus dem Ort. Von den 156 km der Route Etappe 8 der EuroVelo 8 in Italien verlaufen 10 durch die Gemeinde. Von den 942 km der Route Aida verlaufen 10 durch die Gemeinde. Von den 155 km der Route Ciclovia del Mare Adriatico verlaufen 10 durch die Gemeinde. Dazu kommt eine lokale Route rund um Duino Aurisina."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",
-    "body": "In Duino Aurisina hast du 18 geprüfte Unterkünfte. Villa Borgo Duino liegt 160 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt. Lupinc liegt 190 Meter von der Route Ciclovia Variante del Carso (FVG2b) entfernt."
+    "body": "In Duino Aurisina hast du 18 geprüfte Unterkünfte. Villa Borgo Duino liegt 160 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt. Lupinc liegt 190 Meter von der Route Ciclovia Variante del Carso entfernt."
   },
   "food": {
     "title": "Wo du einkehrst",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Was du unterwegs siehst",
-    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Duino Mithraeum liegt 120 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt. Old castle of Duino liegt 500 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt. Grotta delle Torri di Slivia / Pejca v Lazcu liegt 580 Meter von der Route Ciclovia Variante del Carso (FVG2b) entfernt."
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Duino Mithraeum liegt 120 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt. Old castle of Duino liegt 500 Meter von der Route Etappe 8 der EuroVelo 8 in Italien entfernt. Grotta delle Torri di Slivia / Pejca v Lazcu liegt 580 Meter von der Route Ciclovia Variante del Carso entfernt."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

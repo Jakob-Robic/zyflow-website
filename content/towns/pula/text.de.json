@@ -1,6 +1,6 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Pula fährst, schläfst, isst und Wasser auffüllst.",
   "intro": "Pula liegt auf 30 m über dem Meer. Vier beschilderte Radrouten führen durch Pula, darunter EuroVelo 8 in Kroatien und EuroVelo 9 in Istrien. Du hast die Wahl zwischen 25 geprüften Unterkünften und 97 Lokalen, und an 11 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
@@ -13,7 +13,7 @@
   },
   "food": {
     "title": "Wo du einkehrst",
-    "body": "Pula hat 97 geprüfte Lokale. Bonaca Restaurant & Lounge Bar hat täglich von 10:00 bis 23:00 geöffnet. Furia Restaurant hat täglich von 09:00 bis 18:00 geöffnet. Bistro Plaža liegt 10 Meter von der Route Great Brijun (314) entfernt."
+    "body": "Pula hat 97 geprüfte Lokale. Bonaca Restaurant & Lounge Bar hat täglich von 10:00 bis 23:00 geöffnet. Furia Restaurant hat täglich von 09:00 bis 18:00 geöffnet. Bistro Plaža liegt 10 Meter von der Route Great Brijun entfernt."
   },
   "practical": {
     "title": "Wasser, Reparatur und Laden",

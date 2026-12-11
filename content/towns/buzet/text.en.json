@@ -1,15 +1,15 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Know where to ride, stay, eat and refill in Buzet.",
-  "intro": "Buzet lies at 151 m above sea level. Three signed cycle routes pass through Buzet, among them EuroVelo 9 in Istria and Po obroncima Ćićarije (503). You can choose from 9 places to stay and 12 places to eat that we could confirm, and refill at 15 public water points.",
+  "intro": "Buzet lies at 151 m above sea level. Three signed cycle routes pass through Buzet, among them EuroVelo 9 in Istria and Po obroncima Ćićarije. You can choose from 9 places to stay and 12 places to eat that we could confirm, and refill at 15 public water points.",
   "routes": {
     "title": "Cycle routes through Buzet",
-    "body": "Three signed routes pass through Buzet, so you can follow the signs out of town instead of planning your own line. EuroVelo 9 in Istria runs for 19 of its 125 km through the municipality. Po obroncima Ćićarije (503) runs for 12 of its 45 km through the municipality. 98 KM FOR 98 VIEWS (281) runs for 6 of its 96 km through the municipality. One of them is marked for mountain bikes."
+    "body": "Three signed routes pass through Buzet, so you can follow the signs out of town instead of planning your own line. EuroVelo 9 in Istria runs for 19 of its 125 km through the municipality. Po obroncima Ćićarije runs for 12 of its 45 km through the municipality. 98 KM FOR 98 VIEWS runs for 6 of its 96 km through the municipality. One of them is marked for mountain bikes."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "You have 9 confirmed places to stay in Buzet. Roža is 110 metres from Po obroncima Ćićarije (503). Hotel Vela Vrata is 250 metres from EuroVelo 9 in Istria."
+    "body": "You have 9 confirmed places to stay in Buzet. Roža is 110 metres from Po obroncima Ćićarije. Hotel Vela Vrata is 250 metres from EuroVelo 9 in Istria."
   },
   "food": {
     "title": "Where to stop and eat",

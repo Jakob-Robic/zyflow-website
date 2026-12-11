@@ -1,16 +1,16 @@
 {
   "status": "published",
   "card": "Ob Savi od Rateč do Ljubljane, večinoma navzdol.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 4c20b872 (Instagram shows only the name and 'poke bowls, brunch, matcha', no address). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
-  "title": "D2: od Rateč do Ljubljane",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 4c20b872 (Instagram shows only the name and 'poke bowls, brunch, matcha', no address). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json). 2026-12-11: route codes replaced by names.",
+  "title": "Savska kolesarska pot: od Rateč do Ljubljane",
   "lede": "96 km ob Savi od Rateč do Ljubljane, po prvem kilometru skoraj ves čas navzdol.",
-  "intro": "D2 je državna kolesarska pot ob Savi, ta stran pa opisuje njeno zgornjo polovico. Začneš na 850 m v Ratečah ob italijanski meji, po prvem kilometru dosežeš najvišjo točko, 886 m, od tam pa pot večinoma izgublja višino. Prvih 25 km te pelje po zgornji savski dolini skozi Kranjsko Goro, za Jesenicami pa mimo Radovljice, Kranja in Medvod. V Ljubljano pripelješ na 312 m, po 96 km in le okoli 160 m vzpona. Želiš naprej? Spodnja polovica, 114 km med Ljubljano in Brežicami, ima svojo stran.",
+  "intro": "Savska kolesarska pot je državna kolesarska povezava ob Savi, ta stran pa opisuje njeno zgornjo polovico. Začneš na 850 m v Ratečah ob italijanski meji, po prvem kilometru dosežeš najvišjo točko, 886 m, od tam pa pot večinoma izgublja višino. Prvih 25 km te pelje po zgornji savski dolini skozi Kranjsko Goro, za Jesenicami pa mimo Radovljice, Kranja in Medvod. V Ljubljano pripelješ na 312 m, po 96 km in le okoli 160 m vzpona. Želiš naprej? Spodnja polovica, 114 km med Ljubljano in Brežicami, ima svojo stran.",
   "towns": {
     "title": "Kraji ob poti",
     "body": "Kranjska Gora ti da prvih 25 km, najdaljši del poti, po zgornji savski dolini. Okoli 25. kilometra jo zamenjajo Jesenice, okoli 37. in 44. kilometra pa sledita Žirovnica in Radovljica. Med 56. in 72. kilometrom pelješ skozi Naklo, Kranj in Šenčur. Medvode in Ljubljana te pripeljeta do cilja; skupaj je občin devet."
   },
   "stays": {
-    "title": "Kje prespati ob D2",
+    "title": "Kje prespati ob Savski kolesarski poti",
     "body": "Blizu začetka je Ramada Resort v Kranjski Gori 63 metrov od poti na 7. kilometru, hostel Lukn'a v Mojstrani, kjer lahko shraniš kolo, pa 18 metrov od nje na 20. kilometru. Trivrh Outdoor Hotel v Žirovnici pride na 38. kilometru. Bližje mestu se lahko ustaviš v hotelu Bolero v Naklem na 63. kilometru ali v Hotelu Baron v Medvodah na 79. kilometru, na cilju v središču Ljubljane pa te čaka City Hotel. Ob poti je skupaj 76 nastanitev."
   },
   "food": {
@@ -49,5 +49,8 @@
     "3789a578": "Grad na griču nad ljubljanskim starim mestom. Gor greš peš ali z vzpenjačo.",
     "62f51227": "Kmečka hiša iz 18. stoletja v središču Kranjske Gore, danes muzej o življenju premožne kmečke družine, s prostorom, posvečenim pisatelju Josipu Vandotu.",
     "6447580e": "Ostanki poznoantične naselbine tik pod vrhom Ajdne nad Žirovnico, z zgodnjekrščansko cerkvijo. Najdišče je kulturni spomenik državnega pomena."
-  }
+  },
+  "name": "Savska kolesarska pot",
+  "seoTitle": "Savska kolesarska pot od Rateč do Ljubljane, 96 km | Zyflow",
+  "seoDescription": "Savska kolesarska pot od Rateč skozi Kranjsko Goro in Kranj do Ljubljane: 96 km, večinoma navzdol. Kje prespati, jesti, natočiti vodo in popraviti kolo."
 }

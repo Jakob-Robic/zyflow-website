@@ -1,19 +1,19 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Millstatt am See fährst, schläfst, isst und Wasser auffüllst.",
-  "intro": "Millstatt liegt am Millstätter See, auf 611 m Seehöhe. Vier beschilderte Radrouten führen durch Millstatt am See, darunter Millstätter See Radweg (R2B). Du hast die Wahl zwischen 36 geprüften Unterkünften und 15 Lokalen, und an 14 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "intro": "Millstatt liegt am Millstätter See, auf 611 m Seehöhe. Vier beschilderte Radrouten führen durch Millstatt am See, darunter Millstätter See Radweg. Du hast die Wahl zwischen 36 geprüften Unterkünften und 15 Lokalen, und an 14 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Millstatt am See",
-    "body": "Vier beschilderte Routen führen durch Millstatt am See, also folgst du einfach den Schildern aus dem Ort. Von den 28 km der Route Millstätter See Radweg (R2B) verlaufen 8 durch die Gemeinde. Dazu kommen drei lokale Routen rund um Millstatt am See. Drei davon sind für Mountainbikes ausgeschildert."
+    "body": "Vier beschilderte Routen führen durch Millstatt am See, also folgst du einfach den Schildern aus dem Ort. Von den 28 km der Route Millstätter See Radweg verlaufen 8 durch die Gemeinde. Dazu kommen drei lokale Routen rund um Millstatt am See. Drei davon sind für Mountainbikes ausgeschildert."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",
-    "body": "In Millstatt am See hast du 36 geprüfte Unterkünfte. Villa Margarethe liegt 30 Meter von der Route Millstätter See Radweg (R2B) entfernt. Villa Verdin liegt 50 Meter von der Route Millstätter See Radweg (R2B) entfernt."
+    "body": "In Millstatt am See hast du 36 geprüfte Unterkünfte. Villa Margarethe liegt 30 Meter von der Route Millstätter See Radweg entfernt. Villa Verdin liegt 50 Meter von der Route Millstätter See Radweg entfernt."
   },
   "food": {
     "title": "Wo du einkehrst",
-    "body": "Millstatt am See hat 15 geprüfte Lokale. Lindenhof Wirtshaus hat täglich von 11:00 bis 23:00 geöffnet. Due Cuori e un Prosciutto liegt 20 Meter von der Route Millstätter See Radweg (R2B) entfernt."
+    "body": "Millstatt am See hat 15 geprüfte Lokale. Lindenhof Wirtshaus hat täglich von 11:00 bis 23:00 geöffnet. Due Cuori e un Prosciutto liegt 20 Meter von der Route Millstätter See Radweg entfernt."
   },
   "practical": {
     "title": "Wasser, Reparatur und Laden",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Was du unterwegs siehst",
-    "body": "Zwei Sehenswürdigkeiten lohnen einen Halt. Schloss Heroldeck liegt 70 Meter von der Route Millstätter See Radweg (R2B) entfernt. Millstätter Kreuzgang liegt 80 Meter von der Route Millstätter See Radweg (R2B) entfernt."
+    "body": "Zwei Sehenswürdigkeiten lohnen einen Halt. Schloss Heroldeck liegt 70 Meter von der Route Millstätter See Radweg entfernt. Millstätter Kreuzgang liegt 80 Meter von der Route Millstätter See Radweg entfernt."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

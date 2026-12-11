@@ -1,19 +1,19 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo. 2026-12-11: route codes replaced by names.",
   "lede": "Začni pri postaji in se od morja vzpni v hribe.",
   "intro": "Koper je največje mesto na slovenski obali, s starim mestnim jedrom ob morju in zaledjem, ki se dviga proti Kraškemu robu. Ob obali pelješ po Parenzani in EuroVelo 8 (Sredozemska pot). Za mestom te krožne poti K iz vodnika Uživajmo podeželje popeljejo do vasi, kot so Hrastovlje, Gračišče, Zazid in Osp. Štiri od njih se začnejo pri železniški postaji Koper, zato lahko na pot kreneš brez avta.",
   "routes": {
     "title": "Kolesarske poti skozi Koper",
-    "body": "Skozi Koper pelje 17 označenih poti: dve mednarodni, dve državni in 13 lokalnih krožnih poti. Parenzana pripelje iz Milj in že po 4 km doseže Koper, na svoji 118 km dolgi poti do Poreča. EuroVelo 8 si z njo deli obalo, D1 pa v 30 km poveže Koper s Sečovljami. S cestnim kolesom začni pri postaji na K1 (Po deželi refoška), 41 km, ali K9 (Na Socerb po lep razgled), 57 km. K13 (Čez Istro za zahtevne) meri 80 km z izhodiščem v Luciji, K8 (Čez izolsko zaledje) pa 50 km z izhodiščem v Izoli. Druge krožne poti, na primer K3 (Po poti istrskih vasic Kraškega roba) iz Hrastovelj, so za treking ali gorsko kolo."
+    "body": "Skozi Koper pelje 17 označenih poti: dve mednarodni, dve državni in 13 lokalnih krožnih poti. Parenzana pripelje iz Milj in že po 4 km doseže Koper, na svoji 118 km dolgi poti do Poreča. EuroVelo 8 si z njo deli obalo, državna pot pa v 30 km poveže Koper s Sečovljami. S cestnim kolesom začni pri postaji na krogu „Po deželi refoška“, 41 km, ali na krogu „Na Socerb po lep razgled“, 57 km. Pot „Čez Istro za zahtevne“ meri 80 km z izhodiščem v Luciji, krog „Čez izolsko zaledje“ pa 50 km z izhodiščem v Izoli. Druge krožne poti, na primer „Po poti istrskih vasic Kraškega roba“ iz Hrastovelj, so za treking ali gorsko kolo."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Zunaj med griči so nekatere postelje kar ob krožni poti. Casa Oasa je 17 metrov od K13, kamp na Kmetiji Jakomin pa 40 metrov od K3. Želiš začeti v središču? Villa Domus ima postelje v starem mestnem jedru, 517 metrov od K9. Za mirno bivanje na kmetiji izberi Turistično kmetijo Tonin v vasi Puče, 811 metrov od K13. Vseh nastanitev je 23."
+    "body": "Zunaj med griči so nekatere postelje kar ob krožni poti. Casa Oasa je 17 metrov od poti „Čez Istro za zahtevne“, kamp na Kmetiji Jakomin pa 40 metrov od kroga po vaseh Kraškega roba. Želiš začeti v središču? Villa Domus ima postelje v starem mestnem jedru, 517 metrov od kroga na Socerb. Za mirno bivanje na kmetiji izberi Turistično kmetijo Tonin v vasi Puče, 811 metrov od poti „Čez Istro za zahtevne“. Vseh nastanitev je 23."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ob krožnih poteh je Karjola, gostilna 4 metre od K13, ki kuha istrske jedi in je ob ponedeljkih zaprta. Greš po K1? Pivovarna restavracija Emonec, 48 metrov od nje, ima dnevna kosila, jedi z žara in pico, ob ponedeljkih pa je prav tako zaprta. Spodaj na obali je Snack Bar 1964 v Žusterni 50 metrov od Parenzane in med tednom odpre ob 7.00. Gostišče Trattoria Turk, 192 metrov od iste poti, je ob četrtkih zaprto. V Kopru je 60 krajev, kjer lahko ješ."
+    "body": "Ob krožnih poteh je Karjola, gostilna 4 metre od poti „Čez Istro za zahtevne“, ki kuha istrske jedi in je ob ponedeljkih zaprta. Greš na krog „Po deželi refoška“? Pivovarna restavracija Emonec, 48 metrov od nje, ima dnevna kosila, jedi z žara in pico, ob ponedeljkih pa je prav tako zaprta. Spodaj na obali je Snack Bar 1964 v Žusterni 50 metrov od Parenzane in med tednom odpre ob 7.00. Gostišče Trattoria Turk, 192 metrov od iste poti, je ob četrtkih zaprto. V Kopru je 60 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Dan končaj v starem mestnem jedru. Pretorska palača, beneškogotska stavba, in Loža stojita na glavnem trgu, približno 900 metrov od K9. Pokrajinski muzej Koper je v Palači Belgramoni-Tacco, 938 metrov od Parenzane. Zgoraj ob krožnih poteh je Grad Socerb 166 metrov od K9, cerkev Svete Trojice v Hrastovljah, znana po freski mrtvaškega plesa, pa 234 metrov od K3."
+    "body": "Dan končaj v starem mestnem jedru. Pretorska palača, beneškogotska stavba, in Loža stojita na glavnem trgu, približno 900 metrov od kroga na Socerb. Pokrajinski muzej Koper je v Palači Belgramoni-Tacco, 938 metrov od Parenzane. Zgoraj ob krožnih poteh je Grad Socerb 166 metrov od istega kroga, cerkev Svete Trojice v Hrastovljah, znana po freski mrtvaškega plesa, pa 234 metrov od kroga po vaseh Kraškega roba."
   },
   "places": {
     "22706188": "Bar v Žusterni, že več kot 50 let zbirališče domačinov in obiskovalcev, znan po rock glasbi in koncertih.",

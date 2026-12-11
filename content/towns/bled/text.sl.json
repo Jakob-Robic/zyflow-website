@@ -1,19 +1,19 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano kot vzorec v slogu zgodbe (osnutek PR, ne za združitev): ista dejstva in polja, le besedilo.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano kot vzorec v slogu zgodbe (osnutek PR, ne za združitev): ista dejstva in polja, le besedilo. 2026-12-11: route codes replaced by names.",
   "lede": "Ob jezeru izberi dolino, potem pa veš, kje se ustaviti.",
-  "intro": "Bled leži na začetku Julijskih Alp, ob jezeru z otokom na sredini in gradom na pečini nad njim. Ob jezeru izbereš dolino. Po G2 se pelješ po Bohinjski dolini, potem pa se cesta vzpne proti Sorici. Po D2 se ob Savi spuščaš proti Ljubljani, večinoma navzdol. Tudi Ribno, Zasip in Bohinjska Bela spadajo pod Bled, vsaka vas je le kratko vožnjo od obale.",
+  "intro": "Bled leži na začetku Julijskih Alp, ob jezeru z otokom na sredini in gradom na pečini nad njim. Ob jezeru izbereš dolino. Po poti od Lesc do Mosta na Soči se pelješ po Bohinjski dolini, potem pa se cesta vzpne proti Sorici. Po Savski kolesarski poti se ob reki spuščaš proti Ljubljani, večinoma navzdol. Tudi Ribno, Zasip in Bohinjska Bela spadajo pod Bled, vsaka vas je le kratko vožnjo od obale.",
   "routes": {
     "title": "Kolesarske poti skozi Bled",
-    "body": "Skozi Bled pelje šest označenih poti, kakšen bo tvoj dan, pa določita obe državni. G2 se začne na ravnini pri Radovljici, pelje mimo jezera in po dolini do Bohinjske Bistrice. Tam se začne vzpon, do 1.287 m pri Soriški planini, na koncu pa se spustiš v Sorico, skupaj 53 km. D2 je lažja izbira: 96 km med Ratečami in Ljubljano, skoraj ves čas navzdol. Jakobova pot se na svojih 137 km po Gorenjskem spusti iz doline Radovne, tri lokalne poti pa povezujejo vasi okoli jezera. Želiš cel dan z opisano turo? Blejčanka je 76 km dolg krog iz Kranja do jezera in nazaj, s 944 m vzpona."
+    "body": "Skozi Bled pelje šest označenih poti, kakšen bo tvoj dan, pa določita obe državni. Pot od Lesc do Mosta na Soči se začne na ravnini pri Radovljici, pelje mimo jezera in po dolini do Bohinjske Bistrice. Tam se začne vzpon, do 1.287 m pri Soriški planini, nato pa se spustiš v Sorico, skupaj 53 km. Savska kolesarska pot je lažja izbira: 96 km med Ratečami in Ljubljano, skoraj ves čas navzdol. Jakobova pot se na svojih 137 km po Gorenjskem spusti iz doline Radovne, tri lokalne poti pa povezujejo vasi okoli jezera. Želiš cel dan z opisano turo? Blejčanka je 76 km dolg krog iz Kranja do jezera in nazaj, s 944 m vzpona."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Če spiš v središču, začneš kar na označeni poti. Grand Hotel Toplice in Hotel Lovec sta v središču, obe manj kot 50 metrov od D2. Garden Village Bled, kjer spiš med krošnjami, je 200 metrov od G2, pripraven za bohinjsko stran. Ti je ljubši mir? Ribno in Zasip sta kratko vožnjo stran, z lokalnima potema LG6 in LG2 tik pred vrati. Na Bledu je skupaj 61 nastanitev."
+    "body": "Če spiš v središču, začneš kar na označeni poti. Grand Hotel Toplice in Hotel Lovec sta v središču, oba manj kot 50 metrov od Savske kolesarske poti. Garden Village Bled, kjer spiš med krošnjami, je 200 metrov od poti, ki pelje od Lesc do Mosta na Soči, pripraven za bohinjsko stran. Ti je ljubši mir? Ribno in Zasip sta kratko vožnjo stran, z lokalnima potema od Bleda do Podblice in od Most do Krnice tik pred vrati. Na Bledu je skupaj 61 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Okoli jezera so dobri postanki kar ob poteh. Špica je na obali, s pogledom na otok in grad, odprta vsak dan od 9.00 do polnoči. Za kremno rezino, po kateri je Bled znan, zavij v Slaščičarno Zima, odprto vsak dan od 8.00 do 21.00. Gostilna Pri planincu, družinska gostilna od leta 1929, vsak dan od poldneva kuha slovenske jedi. Greš po G2 naprej proti Bohinju? Okrepčevalnica Galetovec v Bohinjski Beli ob delavnikih odpre ob 7.00. Na Bledu je 31 krajev, kjer lahko ješ."
+    "body": "Okoli jezera so dobri postanki kar ob poteh. Špica je na obali, s pogledom na otok in grad, odprta vsak dan od 9.00 do polnoči. Za kremno rezino, po kateri je Bled znan, zavij v Slaščičarno Zima, odprto vsak dan od 8.00 do 21.00. Gostilna Pri planincu, družinska gostilna od leta 1929, vsak dan od poldneva kuha slovenske jedi. Greš naprej proti Bohinju po poti do Mosta na Soči? Okrepčevalnica Galetovec v Bohinjski Beli ob delavnikih odpre ob 7.00. Na Bledu je 31 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
@@ -21,11 +21,11 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Znamenitosti, ki jih pozna vsak, so blizu tvoje poti. Blejski grad stoji na pečini 70 metrov od D2. Blejski otok je 420 metrov od G2, sredi jezera, nanj pa prideš s čolnom. Za daljši postanek je soteska Vintgar, ozek kanjon severozahodno od kraja, 1,1 km od lokalne poti LG2. Za krajše postanke: spomenik Adolfu Muhrju v kraju in Jama pod Babjim zobom, 1,2 km od G2."
+    "body": "Znamenitosti, ki jih pozna vsak, so blizu tvoje poti. Blejski grad stoji na pečini 70 metrov od Savske kolesarske poti. Blejski otok je 420 metrov od poti, ki pelje od Lesc do Mosta na Soči, sredi jezera, nanj pa prideš s čolnom. Za daljši postanek je soteska Vintgar, ozek kanjon severozahodno od kraja, 1,1 km od lokalne poti od Most do Krnice. Za krajše postanke: spomenik Adolfu Muhrju v kraju in Jama pod Babjim zobom, 1,2 km od poti proti Mostu na Soči."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",
-    "c43b9476": "Hotel ob jezeru v središču Bleda, ki ga upravlja Sava Hotels & Resorts. Pot D2 pelje tik mimo vhoda.",
+    "c43b9476": "Hotel ob jezeru v središču Bleda, ki ga upravlja Sava Hotels & Resorts. Savska kolesarska pot pelje tik mimo vhoda.",
     "adfcbcec": "Deset sob v mirnem delu središča Bleda, več z balkonom ali teraso in ena dovolj velika za družino.",
     "a46a1b4e": "Butični hotel v srcu Bleda, na mestu, kjer že več kot sto let stoji penzion. Nekatere sobe gledajo na jezero, v hiši sta tudi restavracija z žarom in pub.",
     "7701fdf9": "Eko resort blizu jezera, kjer spiš med krošnjami, zasnovan za čas na prostem.",

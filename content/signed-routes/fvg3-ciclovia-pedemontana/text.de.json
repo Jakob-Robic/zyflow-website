@@ -1,12 +1,12 @@
 {
   "status": "draft",
-  "_note": "Entwurf vom 2026-11-30 aus data.json der Route. Vor dem Veröffentlichen von jemandem lesen lassen, der die Route kennt, und von einer deutschen Muttersprachlerin. Der Anstieg ist eine Schätzung aus Geländedaten. Sources: Route data (OpenStreetMap relation 2371598). Pedemontana is Italian for at the foot of the mountains.",
-  "name": "FVG 3 Ciclovia Pedemontana",
+  "_note": "Entwurf vom 2026-11-30 aus data.json der Route. Vor dem Veröffentlichen von jemandem lesen lassen, der die Route kennt, und von einer deutschen Muttersprachlerin. Der Anstieg ist eine Schätzung aus Geländedaten. Sources: Route data (OpenStreetMap relation 2371598). Pedemontana is Italian for at the foot of the mountains. 2026-12-11: route codes replaced by names.",
+  "name": "Ciclovia Pedemontana",
   "from": "Görz",
   "to": "Sacile",
-  "title": "FVG 3: Görz nach Sacile",
+  "title": "Ciclovia Pedemontana: Görz nach Sacile",
   "lede": "170 km am Fuß der Berge, von Görz nach Sacile, mit etwa 560 m Anstieg.",
-  "intro": "Die FVG 3, Ciclovia Pedemontana, führt 170 km von Görz über Cormons, Cividale del Friuli, Gemona del Friuli und Maniago nach Aviano und Sacile. Pedemontana heißt am Fuß der Berge, und dort bleibt die Route: etwa 560 m Anstieg, der höchste Punkt liegt auf 335 m bei Montereale Valcellina.",
+  "intro": "Die Ciclovia Pedemontana führt 170 km von Görz über Cormons, Cividale del Friuli, Gemona del Friuli und Maniago nach Aviano und Sacile. Pedemontana heißt am Fuß der Berge, und dort bleibt die Route: etwa 560 m Anstieg, der höchste Punkt liegt auf 335 m bei Montereale Valcellina.",
   "towns": {
     "title": "Orte entlang der Route",
     "body": "33 Gemeinden teilen sich die Route. Povoletto und Aviano haben die längsten Stücke, 12 und 11 km. Pinzano al Tagliamento hat 10, Trasaghis und Maniago je 9."
@@ -30,6 +30,6 @@
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
   },
-  "seoDescription": "FVG 3 mit dem Rad, von Görz nach Sacile: 170 km, etwa 560 m Anstieg. Wo du unterwegs schläfst, isst, Wasser auffüllst und dein Rad reparierst.",
+  "seoDescription": "Ciclovia Pedemontana mit dem Rad, von Görz nach Sacile: 170 km, etwa 560 m Anstieg. Wo du unterwegs schläfst, isst, Wasser auffüllst und dein Rad reparierst.",
   "card": "Am Fuß der Berge von Görz nach Sacile, über Cividale und Gemona."
 }

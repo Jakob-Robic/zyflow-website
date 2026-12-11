@@ -1,19 +1,19 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Kamnik's data and the places' own websites. Needs a local read by someone who knows Kamnik before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Kamnik's data and the places' own websites. Needs a local read by someone who knows Kamnik before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only. 2026-12-11: route codes replaced by names.",
   "lede": "Ride up the valley into the mountains, or east towards Tuhinj.",
-  "intro": "Kamnik is an old town at the foot of the Kamnik and Savinja Alps, where the Kamniška Bistrica leaves the mountains for the plain north of Ljubljana. Ride north on L-041 and the valley climbs towards the Velika planina cable car. Ride east on the Jakobova pot and you head up the Tuhinj valley. Stahovica and Mekinje, on the way up the valley, belong to Kamnik too.",
+  "intro": "Kamnik is an old town at the foot of the Kamnik and Savinja Alps, where the Kamniška Bistrica leaves the mountains for the plain north of Ljubljana. Ride north on the route from Mekinje to Kamniška Bistrica and the valley climbs towards the Velika planina cable car. Ride east on the Jakobova pot and you head up the Tuhinj valley. Stahovica and Mekinje, on the way up the valley, belong to Kamnik too.",
   "routes": {
     "title": "Cycle routes through Kamnik",
-    "body": "Four signed routes meet in Kamnik, and two of them lead out into the hills. The Jakobova pot comes from Ljubljana and runs 32 km here on its 261 km to Kobilje; east of town it climbs to its highest point, 674 m at Češnjice v Tuhinju. L-041 is the mountain one, 12 km up the valley from Mekinje to Kamniška Bistrica, all of it in Kamnik. G7 from Kranj runs 4 km through town, and G13 has 3 km here. For an easy day, Kamničanka takes you 72 km with 254 m of climbing."
+    "body": "Four signed routes meet in Kamnik, and two of them lead out into the hills. The Jakobova pot comes from Ljubljana and runs 32 km here on its 261 km to Kobilje; east of town it climbs to its highest point, 674 m at Češnjice v Tuhinju. The valley route is the mountain one, 12 km up from Mekinje to Kamniška Bistrica, all of it in Kamnik. The route from Kranj runs 4 km through town, and the route from Ljubljana to Celje has 3 km here. For an easy day, Kamničanka takes you 72 km with 254 m of climbing."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "Most beds are up the valley, close to L-041. Pri planinskem orlu in Stahovica is a family inn with rooms, 40 metres from the route. Further up, Kraljev hrib has a campsite 170 metres from it and 300 metres from the Velika planina cable car. On the Jakobova pot, Kamp Resnik is 90 metres from the route, open from 1 May to 30 September. For a rest day, Terme Snovik in the Tuhinj valley is a thermal spa 920 metres from the same route. Kamnik has 9 places to stay."
+    "body": "Most beds are up the valley, close to the valley route to Kamniška Bistrica. Pri planinskem orlu in Stahovica is a family inn with rooms, 40 metres from the route. Further up, Kraljev hrib has a campsite 170 metres from it and 300 metres from the Velika planina cable car. On the Jakobova pot, Kamp Resnik is 90 metres from the route, open from 1 May to 30 September. For a rest day, Terme Snovik in the Tuhinj valley is a thermal spa 920 metres from the same route. Kamnik has 9 places to stay."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Picerija Murka, on the north side of town with a view of the mountains, bakes in a bread oven 20 metres from L-041 and stays open until 23:00 on Friday and Saturday. In town, Picerija Napoli is 60 metres from G7, open Monday to Saturday from 11:00 to 22:00 and on Sundays and holidays from 12:00 to 21:00. Up the valley, Kraljev hrib serves home cooking 160 metres from L-041. For Balkan food grilled over charcoal, Leskovački žar Kordun is on the Kamnik bypass, 1.0 km from G7. You have 13 places to eat in all."
+    "body": "Picerija Murka, on the north side of town with a view of the mountains, bakes in a bread oven 20 metres from the valley route and stays open until 23:00 on Friday and Saturday. In town, Picerija Napoli is 60 metres from the route from Kranj, open Monday to Saturday from 11:00 to 22:00 and on Sundays and holidays from 12:00 to 21:00. Up the valley, Kraljev hrib serves home cooking 160 metres from the valley route. For Balkan food grilled over charcoal, Leskovački žar Kordun is on the Kamnik bypass, 1.0 km from the Kranj route. You have 13 places to eat in all."
   },
   "practical": {
     "title": "Water, repair and charging",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "The old town is full of stops, and most sit right on G7. Rudolf Maister's birth house is 10 metres from the route and the Little Castle 50 metres. Zaprice Mansion, now a museum, is 160 metres from G7. On the way up the valley, the Ursuline monastery at Mekinje is 80 metres from L-041, and the Upper Castle is 260 metres from the Jakobova pot."
+    "body": "The old town is full of stops, and most sit right on the route from Kranj. Rudolf Maister's birth house is 10 metres from the route and the Little Castle 50 metres. Zaprice Mansion, now a museum, is 160 metres from the same route. On the way up the valley, the Ursuline monastery at Mekinje is 80 metres from the valley route, and the Upper Castle is 260 metres from the Jakobova pot."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. A place without a line shows its type and town.",

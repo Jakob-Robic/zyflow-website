@@ -1,19 +1,19 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Klagenfurt fährst, schläfst, isst und Wasser auffüllst.",
-  "intro": "Klagenfurt liegt am Wörthersee, auf 446 m Seehöhe. Zwölf beschilderte Radrouten führen durch Klagenfurt, darunter Görtschitztalweg (R7A) und Friesacherweg (R7). Du hast die Wahl zwischen 36 geprüften Unterkünften und 142 Lokalen, und an 49 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "intro": "Klagenfurt liegt am Wörthersee, auf 446 m Seehöhe. Zwölf beschilderte Radrouten führen durch Klagenfurt, darunter Görtschitztalweg und Friesacherweg. Du hast die Wahl zwischen 36 geprüften Unterkünften und 142 Lokalen, und an 49 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Klagenfurt",
-    "body": "Zwölf beschilderte Routen führen durch Klagenfurt, also folgst du einfach den Schildern aus dem Ort. Von den 64 km der Route Görtschitztalweg (R7A) verlaufen 10 durch die Gemeinde. Von den 54 km der Route Friesacherweg (R7) verlaufen 9 durch die Gemeinde. Von den 47 km der Route Ossiacher See Radweg (R2) verlaufen 8 durch die Gemeinde. Dazu kommen vier lokale Routen rund um Klagenfurt. Eine davon ist für Mountainbikes ausgeschildert."
+    "body": "Zwölf beschilderte Routen führen durch Klagenfurt, also folgst du einfach den Schildern aus dem Ort. Von den 64 km der Route Görtschitztalweg verlaufen 10 durch die Gemeinde. Von den 54 km der Route Friesacherweg verlaufen 9 durch die Gemeinde. Von den 47 km der Route Ossiacher See Radweg verlaufen 8 durch die Gemeinde. Dazu kommen vier lokale Routen rund um Klagenfurt. Eine davon ist für Mountainbikes ausgeschildert."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",
-    "body": "In Klagenfurt hast du 36 geprüfte Unterkünfte. Atrigon Dachhotel liegt 20 Meter von der Route Friesacherweg (R7) entfernt. Campingplatz Klagenfurt am Wörthersee liegt 110 Meter von der Route Wörthersee Radweg (R4) entfernt."
+    "body": "In Klagenfurt hast du 36 geprüfte Unterkünfte. Atrigon Dachhotel liegt 20 Meter von der Route Friesacherweg entfernt. Campingplatz Klagenfurt am Wörthersee liegt 110 Meter von der Route Wörthersee Radweg entfernt."
   },
   "food": {
     "title": "Wo du einkehrst",
-    "body": "Klagenfurt hat 142 geprüfte Lokale. La Bottega hat Montag bis Samstag von 11:30 bis 23:00 geöffnet. Le Burger liegt 40 Meter von der Route Friesacherweg (R7) entfernt."
+    "body": "Klagenfurt hat 142 geprüfte Lokale. La Bottega hat Montag bis Samstag von 11:30 bis 23:00 geöffnet. Le Burger liegt 40 Meter von der Route Friesacherweg entfernt."
   },
   "practical": {
     "title": "Wasser, Reparatur und Laden",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Was du unterwegs siehst",
-    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Museum Moderner Kunst Kärnten liegt 130 Meter von der Route Friesacherweg (R7) entfernt. Dreifaltigkeitssäule liegt 60 Meter von der Route Friesacherweg (R7) entfernt. Eboardmuseum liegt 250 Meter von der Route Friesacherweg (R7) entfernt."
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Museum Moderner Kunst Kärnten liegt 130 Meter von der Route Friesacherweg entfernt. Dreifaltigkeitssäule liegt 60 Meter von der Route Friesacherweg entfernt. Eboardmuseum liegt 250 Meter von der Route Friesacherweg entfernt."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

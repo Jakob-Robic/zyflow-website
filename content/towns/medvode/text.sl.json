@@ -1,19 +1,19 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo. 2026-12-11: route codes replaced by names.",
   "lede": "Zadnji kraj pred Ljubljano, z jezerom malo gorvodno.",
-  "intro": "Medvode ležijo ob sotočju Sore in Save, med Ljubljano in Kranjem, malo gorvodno pa je Zbiljsko jezero. Ko se z Gorenjske pripelješ po D2 ali Jakobovi poti, je to zadnji kraj pred Ljubljano. Ko iz mesta kreneš po prekmursko-štajerskem kraku Jakobove poti, je prvi. Tudi Smlednik, Zbilje, Pirniče in Preska spadajo pod Medvode.",
+  "intro": "Medvode ležijo ob sotočju Sore in Save, med Ljubljano in Kranjem, malo gorvodno pa je Zbiljsko jezero. Ko se z Gorenjske pripelješ po Savski kolesarski poti ali Jakobovi poti, je to zadnji kraj pred Ljubljano. Ko iz mesta kreneš po prekmursko-štajerskem kraku Jakobove poti, je prvi. Tudi Smlednik, Zbilje, Pirniče in Preska spadajo pod Medvode.",
   "routes": {
     "title": "Kolesarske poti skozi Medvode",
-    "body": "Skozi kraj pelje deset označenih poti, največ kilometrov pa ima tu L-039: 20 od svojih 25 km od Podutika čez Topol do Trboj, mimo Zbiljskega jezera. Dolge poti so hitro mimo, gorenjski krak Jakobove poti ima tu 12 km, D2 9 km in G3 6 km. Gorski kolesarji dobijo 16 km STKP. Dve lokalni poti se končata v Medvodah, LG10 iz Križa (26 km) in LG9 iz Polhovega Gradca (18 km). Za cel dan je Ljubljančanka tura, dolga 71 km, s 460 m vzpona."
+    "body": "Skozi kraj pelje deset označenih poti, največ kilometrov pa ima tu pot od Podutika do Trboj: 20 od svojih 25 km, čez Topol in mimo Zbiljskega jezera. Dolge poti so hitro mimo, gorenjski krak Jakobove poti ima tu 12 km, Savska kolesarska pot 9 km in pot od Ljubljane do Želina 6 km. Gorski kolesarji dobijo 16 km STKP. Dve lokalni poti se končata v Medvodah, ena iz Križa (26 km), druga iz Polhovega Gradca (18 km). Za cel dan je Ljubljančanka tura, dolga 71 km, s 460 m vzpona."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Večina postelj je ob jezeru. Hotel Kanu je tik ob njem, 40 metrov od L-039, kamp FKK Smlednik pa je tam, kjer se Sava izliva v jezero, 240 metrov od iste poti. V Smledniku je Hotel Baron 30 metrov od LG10, z 11 sobami, 2 apartmajema in kolesi za najem. V Medvodah je 8 nastanitev."
+    "body": "Večina postelj je ob jezeru. Hotel Kanu je tik ob njem, 40 metrov od poti, ki pelje od Podutika do Trboj, kamp FKK Smlednik pa je tam, kjer se Sava izliva v jezero, 240 metrov od iste poti. V Smledniku je Hotel Baron 30 metrov od lokalne poti iz Križa, z 11 sobami, 2 apartmajema in kolesi za najem. V Medvodah je 8 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Gostilna Mihovec v Zgornjih Pirničah sprejema goste že od leta 1857 in kuha slovensko hrano s sodobnim pridihom, 1,0 km od D2. V Zbiljah je Pizza Sedmica 370 metrov od L-039, ob delavnikih od 10.00 do 15.00 pa ponuja meni za kosilo. Skupaj je tu 8 krajev, kjer lahko ješ."
+    "body": "Gostilna Mihovec v Zgornjih Pirničah sprejema goste že od leta 1857 in kuha slovensko hrano s sodobnim pridihom, 1,0 km od Savske kolesarske poti. V Zbiljah je Pizza Sedmica 370 metrov od poti proti Trbojam, ob delavnikih od 10.00 do 15.00 pa ponuja meni za kosilo. Skupaj je tu 8 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Več znamenitosti je le nekaj metrov od poti. Ob D2 je Spomenik petim padlim talcem 10 metrov stran, Dvorec Lazarini pa 50 metrov. Dvorec Goričane je 40 metrov od gorenjskega kraka Jakobove poti. Stari grad na Smledniškem hribu stoji 430 metrov od prekmursko-štajerskega kraka, rojstna hiša Jakoba Aljaža pa je 490 metrov od D2."
+    "body": "Več znamenitosti je le nekaj metrov od poti. Ob Savski kolesarski poti je Spomenik petim padlim talcem 10 metrov stran, Dvorec Lazarini pa 50 metrov. Dvorec Goričane je 40 metrov od gorenjskega kraka Jakobove poti. Stari grad na Smledniškem hribu stoji 430 metrov od prekmursko-štajerskega kraka, rojstna hiša Jakoba Aljaža pa je 490 metrov od Savske poti."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

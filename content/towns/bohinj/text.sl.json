@@ -1,19 +1,19 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo. 2026-12-11: route codes replaced by names.",
   "lede": "Zapelji po dolini do jezera ali pa se loti vzpona proti Sorici.",
-  "intro": "Bohinj je dolina zahodno od Bleda, na njenem koncu pa v Triglavskem narodnem parku leži Bohinjsko jezero. Z Bleda pripelješ po G2 in prideš v Bohinjsko Bistrico, glavno vas. Od tam te LG-1 popelje po dolini do jezera v Ribčevem Lazu, Stara Fužina, Studor in Polje pa so čisto blizu.",
+  "intro": "Bohinj je dolina zahodno od Bleda, na njenem koncu pa v Triglavskem narodnem parku leži Bohinjsko jezero. Z Bleda pripelješ po poti od Lesc do Mosta na Soči in prideš v Bohinjsko Bistrico, glavno vas. Od tam te pot, ki vodi od Mojstrane do Bohinjske Bistrice, popelje po dolini do jezera v Ribčevem Lazu, Stara Fužina, Studor in Polje pa so čisto blizu.",
   "routes": {
     "title": "Kolesarske poti skozi Bohinj",
-    "body": "Dolino si delijo tri označene poti. G2 te pripelje z Bleda in ima v Bohinju 24 km. V Bohinjski Bistrici zavije v breg in se pred koncem svojih 53 km vzpne do 1.287 m pri Sorici. LG-1 je pot po dolini, 55 km od Mojstrane mimo jezera do Bohinjske Bistrice, od tega 24 km v Bohinju. Za krajšo vožnjo ostane Kolesarska pot Bohinj vseh svojih 11 km v dolini."
+    "body": "Dolino si delijo tri označene poti. Pot od Lesc do Mosta na Soči te pripelje z Bleda in ima v Bohinju 24 km. V Bohinjski Bistrici zavije v breg in se pred koncem svojih 53 km vzpne do 1.287 m pri Sorici. Pot po dolini pelje 55 km od Mojstrane mimo jezera do Bohinjske Bistrice, od tega 24 km v Bohinju. Za krajšo vožnjo ostane Kolesarska pot Bohinj vseh svojih 11 km v dolini."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Ob G2 lahko prespiš v Bohinjski Bistrici: Sunrose 7 je 50 metrov od poti, Tripič pa 190 metrov. Bližje vodi sta Resman in Apartma Bohinj v Ribčevem Lazu, Apart-hotel Villa Manja pa je 60 metrov od LG-1. Če si želiš staro vaško hišo, je Planšar v Stari Fužini 380 metrov od LG-1. Skupaj je tu 44 nastanitev."
+    "body": "Ob poti od Lesc do Mosta na Soči lahko prespiš v Bohinjski Bistrici: Sunrose 7 je 50 metrov od poti, Tripič pa 190 metrov. Bližje vodi sta Resman in Apartma Bohinj v Ribčevem Lazu, Apart-hotel Villa Manja pa je 60 metrov od poti po dolini. Če si želiš staro vaško hišo, je Planšar v Stari Fužini 380 metrov od poti po dolini. Skupaj je tu 44 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ko pripelješ po G2, je Gostilnica Štrud'l sredi Bohinjske Bistrice odprta vsak dan od 8.00. Kuha jedi, kot so žganci iz bohinjske koruze, ime pa je dobila po štrudlju. V Polju Pr' Pristavc peče pico v krušni peči, 220 metrov od LG-1. Na skrajnem koncu jezera v Ukancu sta Restavracija Ukanc in restavracija v Kampu Bohinj, 4,4 km in 4,0 km od LG-1, zato se do njiju odpelji namenoma. Restavracija Ukanc odpre šele ob 15.00, od torka do nedelje. Vseh krajev, kjer lahko ješ, je 22."
+    "body": "Ko pripelješ z Bleda, je Gostilnica Štrud'l sredi Bohinjske Bistrice odprta vsak dan od 8.00. Kuha jedi, kot so žganci iz bohinjske koruze, ime pa je dobila po štrudlju. V Polju Pr' Pristavc peče pico v krušni peči, 220 metrov od poti po dolini. Na skrajnem koncu jezera v Ukancu sta Restavracija Ukanc in restavracija v Kampu Bohinj, 4,4 km in 4,0 km od poti po dolini, zato se do njiju odpelji namenoma. Restavracija Ukanc odpre šele ob 15.00, od torka do nedelje. Vseh krajev, kjer lahko ješ, je 22."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Večina postankov je tu kratkih. Slapovi Grmečice so 100 metrov od G2. Ob LG-1 je Oplenova hiša, muzejska hiša, 80 metrov od poti, Planšarski muzej pa 400 metrov. Slap Savica, visok 78 metrov, je tisti, za katerega si vzemi čas: od LG-1 je 7,2 km."
+    "body": "Večina postankov je tu kratkih. Slapovi Grmečice so 100 metrov od poti proti Mostu na Soči. Ob poti po dolini je Oplenova hiša, muzejska hiša, 80 metrov od poti, Planšarski muzej pa 400 metrov. Slap Savica, visok 78 metrov, je tisti, za katerega si vzemi čas: od poti po dolini je 7,2 km."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

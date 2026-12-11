@@ -1,12 +1,12 @@
 {
  "status": "published",
- "_note": "Written from the board approved on 2026-11-29. Counts on the page come from data.json. 2026-11-30: rewritten in the story style (wording only, same facts). 2026-11-30: rewritten in the story style (wording only, same facts).",
+ "_note": "Written from the board approved on 2026-11-29. Counts on the page come from data.json. 2026-11-30: rewritten in the story style (wording only, same facts). 2026-11-30: rewritten in the story style (wording only, same facts). 2026-12-11: route codes replaced by names.",
  "seoTitle": "Cycling in Gorenjska: routes, towns and when to go | Zyflow",
  "seoDescription": "Cycling in Gorenjska, the alpine north of Slovenia: signed routes on one map, where to base yourself, stays on a route and the best months to ride.",
  "sub": "Gorenjska is the alpine north of Slovenia: the Julian Alps and the Karavanke, Lake Bled and Lake Bohinj, and the Sava valley running down to Kranj. Easy valley days and big mountain climbs are a short ride apart.",
  "card": "The alpine north: lakes, the Sava valley, Kranj and the Karavanke.",
  "intro": [
-  "The Sava runs down the middle of Gorenjska, and the main routes follow it. The national route D2 starts at the Italian border in Rateče and runs down the valley to Ljubljana. From Lesce the G2 climbs past Bled and Bohinj towards the Soča, and the Gorenjska arm of the Jakobova pot crosses the whole region.",
+  "The Sava runs down the middle of Gorenjska, and the main routes follow it. The Sava Cycle Route, a national route, starts at the Italian border in Rateče and runs down the valley to Ljubljana. From Lesce, the route to Most na Soči climbs past Bled and Bohinj towards the Soča, and the Gorenjska arm of the Jakobova pot crosses the whole region.",
   "Riding here goes two ways. Stay in the valley and you have flat, signed routes between lakes, old towns and farmland. Go up and you meet some of the hardest climbs in the country: Vršič, Ljubelj, Jezerski vrh and the roads onto Pokljuka."
  ],
  "mosaic": [
@@ -42,10 +42,10 @@
   ],
   "why": {
    "bled": "The lake, the island and two national routes meeting in town. The easiest base for a first visit.",
-   "kranjska-gora": "At the foot of Vršič, with the D2 starting a few kilometres away in Rateče and Italy and Austria a short ride off.",
-   "bohinj": "A quieter lake inside Triglav National Park, at the end of the G2 and the climb to Sorica.",
+   "kranjska-gora": "At the foot of Vršič, with the Sava Cycle Route starting a few kilometres away in Rateče and Italy and Austria a short ride off.",
+   "bohinj": "A quieter lake inside Triglav National Park, at the end of the route from Lesce and the climb to Sorica.",
    "radovljica": "A medieval old town on a terrace above the Sava, where several signed routes cross. Good for day loops.",
-   "cerklje-na-gorenjskem": "Flat farmland under the Kamnik Alps, next to the airport. Easy riding on G7 and the Jakobova pot."
+   "cerklje-na-gorenjskem": "Flat farmland under the Kamnik Alps, next to the airport. Easy riding on the route from Kranj to Kamnik and the Jakobova pot."
   }
  },
  "rides": {
@@ -62,7 +62,7 @@
     "icon": "navigation",
     "name": "Ljubljana airport",
     "detail": "Brnik, next to Kranj",
-    "desc": "The country's main airport sits in Gorenjska, next to the G7 route. Bike boxes go on the airport shuttle or a taxi."
+    "desc": "The country's main airport sits in Gorenjska, next to the route from Kranj to Kamnik. Bike boxes go on the airport shuttle or a taxi."
    },
    {
     "icon": "route",
@@ -74,7 +74,7 @@
     "icon": "flag",
     "name": "Over the border",
     "detail": "Rateče · Korensko sedlo · Ljubelj · Jezerski vrh",
-    "desc": "From Italy, the D2 starts at the border in Rateče. From Austria, three road passes cross the Karavanke; the motorway tunnel is closed to bikes."
+    "desc": "From Italy, the Sava Cycle Route starts at the border in Rateče. From Austria, three road passes cross the Karavanke; the motorway tunnel is closed to bikes."
    }
   ]
  },
@@ -101,7 +101,7 @@
   },
   {
    "q": "Which long-distance cycle routes cross Gorenjska?",
-   "a": "The D2 from Rateče to Ljubljana, the G2 from Lesce towards Most na Soči, the Gorenjska arm of the Jakobova pot, and the Trans Karavanke mountain bike route along the border."
+   "a": "The Sava Cycle Route from Rateče to Ljubljana, the route from Lesce towards Most na Soči, the Gorenjska arm of the Jakobova pot, and the Trans Karavanke mountain bike route along the border."
   },
   {
    "q": "Can I take my bike on the train in Gorenjska?",

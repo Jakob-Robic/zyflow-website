@@ -1,19 +1,19 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Cerklje na Gorenjskem's data and the places' own websites. Needs a local read by someone who knows Cerklje na Gorenjskem before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Cerklje na Gorenjskem's data and the places' own websites. Needs a local read by someone who knows Cerklje na Gorenjskem before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only. 2026-12-11: route codes replaced by names.",
   "lede": "The plain is easy riding, and Krvavec is the climb.",
-  "intro": "Cerklje na Gorenjskem lies on the plain below Krvavec, between Kranj and Kamnik, with Ljubljana Airport at Brnik inside its borders. Down on the plain the riding is easy, and G7 takes you across it from Kranj towards Kamnik. The road up Krvavec is a different day, a real climb to the ski slopes. Vopovlje, Ambrož pod Krvavcem and Štefanja Gora belong to Cerklje too.",
+  "intro": "Cerklje na Gorenjskem lies on the plain below Krvavec, between Kranj and Kamnik, with Ljubljana Airport at Brnik inside its borders. Down on the plain the riding is easy, and the route from Kranj to Kamnik takes you across it. The road up Krvavec is a different day, a real climb to the ski slopes. Vopovlje, Ambrož pod Krvavcem and Štefanja Gora belong to Cerklje too.",
   "routes": {
     "title": "Cycle routes through Cerklje",
-    "body": "G7 is the route to follow here: 14 km of its 32 km between Kranj and Kamnik cross Cerklje. LG4, a local route from Križe to Velesovo, runs 20 km and has 2 km in the municipality. For a full day out, Kamničanka is an easy 72 km ride with 254 m of climbing."
+    "body": "The Kranj to Kamnik route is the one to follow here: 14 km of its 32 km cross Cerklje. A local route from Križe to Velesovo runs 20 km and has 2 km in the municipality. For a full day out, Kamničanka is an easy 72 km ride with 254 m of climbing."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "Stay low and you stay close to G7. Rooms and apartments Jana in Vopovlje is 2.2 km from the route and 4 km from the airport. Pr Ambružarju, a tourist farm in Ambrož pod Krvavcem, is 2.3 km off it. Hotel Krvavec, Hotel Rozka and Apartma Krvavec sit by the ski slopes, more than 4 km from G7 at the end of a long climb. Cerklje has 8 places to stay."
+    "body": "Stay low and you stay close to the Kranj to Kamnik route. Rooms and apartments Jana in Vopovlje is 2.2 km from the route and 4 km from the airport. Pr Ambružarju, a tourist farm in Ambrož pod Krvavcem, is 2.3 km off it. Hotel Krvavec, Hotel Rozka and Apartma Krvavec sit by the ski slopes, more than 4 km from the route at the end of a long climb. Cerklje has 8 places to stay."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "On G7, Pizzerija Pod Jenkovo lipo is 40 metres from the route and open every day from 10:00 to 21:00. Gostilna pod Krvavcem, a family inn since 1958, cooks with the seasons, 820 metres off G7. For a farm table, Kmečki turizem Pri Mežnarju on Štefanja Gora is open daily from 8:00 to 20:00, 1.2 km from the route and uphill. Flying out? Lolita Sweet & Salty is in the public part of the terminal at Brnik. You have 8 places to eat in all."
+    "body": "On the Kranj to Kamnik route, Pizzerija Pod Jenkovo lipo is 40 metres from the route and open every day from 10:00 to 21:00. Gostilna pod Krvavcem, a family inn since 1958, cooks with the seasons, 820 metres off the route. For a farm table, Kmečki turizem Pri Mežnarju on Štefanja Gora is open daily from 8:00 to 20:00, 1.2 km from the route and uphill. Flying out? Lolita Sweet & Salty is in the public part of the terminal at Brnik. You have 8 places to eat in all."
   },
   "practical": {
     "title": "Water, repair and charging",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Three easy stops sit close to G7 between Kranj and Kamnik. Strmol Castle is 340 metres from the route. Frauenstein Castle, the former castle in Adergas, is 170 metres away, and the Šmajčevo znamenje wayside shrine 160 metres."
+    "body": "Three easy stops sit close to the route between Kranj and Kamnik. Strmol Castle is 340 metres from the route. Frauenstein Castle, the former castle in Adergas, is 170 metres away, and the Šmajčevo znamenje wayside shrine 160 metres."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. A place without a line shows its type and town.",
