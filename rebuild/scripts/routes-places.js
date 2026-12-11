@@ -18,6 +18,23 @@
  * landing pages do not exist yet; breadcrumbs show those levels as plain text until a
  * public page exists (PLACE_PAGES below stays empty until then).
  */
+const { riderName, stripCodes, hasCode } = require("./route-names");
+
+/** True when more than one published route page carries this name in this language. */
+const sharedNames = {};
+function sharedName(name, lang) {
+  if (!sharedNames[lang]) {
+    const counts = new Map();
+    for (const r of require("./signed-routes").ROUTES) {
+      const written = (r.text && r.text[lang]) || {};
+      if (written.status !== "published") continue;
+      const n = (written.name && !hasCode(written.name) && written.name) || riderName(r, lang);
+      counts.set(n, (counts.get(n) || 0) + 1);
+    }
+    sharedNames[lang] = new Set([...counts].filter(([, c]) => c > 1).map(([n]) => n));
+  }
+  return sharedNames[lang].has(name);
+}
 const fs = require("fs");
 const path = require("path");
 const YAML = require("yaml");
@@ -402,7 +419,7 @@ function routeEntries({ townsPublic = townsArePublicDefault() } = {}) {
         ends: (lang) => {
           const written = (route.text && route.text[lang]) || {};
           // card: a one-line description for route cards (text.<lang>.json), else the route's name.
-          return { from: written.from || route.from, to: written.to || route.to, name: written.name || route.official_name, card: written.card };
+          return { from: written.from || route.from, to: written.to || route.to, name: written.name || route.official_name, written: written.name || "", card: written.card };
         },
         climb: route.climb_m,
         country: countryIdOf(route.country || "slovenia"),
@@ -605,7 +622,11 @@ function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = ""
   const t = text(lang);
   // No dash in page text (brand rule): "D2: Rateče → Ljubljana", the ends in the page's language.
   const ends = entry.ends ? entry.ends(lang) : { from: entry.from, to: entry.to };
-  const title = entry.code ? `${entry.code}: ${ends.from} → ${ends.to}` : towns.spokenName(ends.name || entry.name);
+  // The route's name as riders know it, never its network code (Jakob, 2026-12-11).
+  const named = ends.written && !hasCode(ends.written) ? ends.written : riderName({ code: entry.code, name: ends.name || entry.name }, lang);
+  const base = towns.spokenName(named || stripCodes(ends.name || entry.name) || `${ends.from} → ${ends.to}`);
+  // Two pages of one route (both halves of the Sava Cycle Route) tell their cards apart by the ends.
+  const title = sharedName(base, lang) ? `${base}: ${ends.from} → ${ends.to}` : base;
   const where = [placeLabel("region", entry.region, lang), placeLabel("country", entry.country, lang)].filter(Boolean).join(", ");
   // The route's cover (photo or map of the line) in the card's media slot, as on the featured loops.
   const media = entry.cover
@@ -624,7 +645,7 @@ function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = ""
             <h3 class="tour-card__name">${esc(title)}</h3>
             <div class="tour-card__meta"><span>${esc(`${entry.km} km`)}</span><span class="motif" aria-hidden="true"></span><span>${esc(t.signedKindLabel)}</span></div>
           </div>
-          <p class="tour-card__desc">${esc(ends.card || towns.spokenName(ends.name || entry.name))}</p>
+          <p class="tour-card__desc">${esc(ends.card || title)}</p>
           <div class="tour-card__foot">
             <p class="tour-card__price"><span>${esc(t.signedPrice(entry))}</span><span>${esc(t.signedUnit(entry))}</span></p>
             <a class="tour-card__cta" href="${href}"><span>${esc(t.viewRoute)}</span> <img src="./assets/images/icons/arrow-right-sm.svg" alt="" aria-hidden="true" /></a>

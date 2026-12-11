@@ -1,13 +1,13 @@
 {
   "status": "published",
-  "_note": "Osnutek 2026-11-30 iz data.json poti. Pred objavo naj ga prebere nekdo, ki pot pozna, in naravni govorec. Vzpon je ocena iz podatkov o terenu. Sources: Route data (OpenStreetMap relations 10102927, 9733289, 10103325, the three Carinthian parts of the R1). The Tyrol border at the start: the Kärntner Tor entry on Wikidata.",
-  "name": "Dravska kolesarska pot R1",
+  "_note": "Osnutek 2026-11-30 iz data.json poti. Pred objavo naj ga prebere nekdo, ki pot pozna, in naravni govorec. Vzpon je ocena iz podatkov o terenu. Sources: Route data (OpenStreetMap relations 10102927, 9733289, 10103325, the three Carinthian parts of the R1). The Tyrol border at the start: the Kärntner Tor entry on Wikidata. 2026-12-11: route codes replaced by names.",
+  "name": "Drauradweg",
   "from": "Oberdrauburg",
   "to": "Labot",
   "to_gen": "Labota",
-  "title": "R1: od kraja Oberdrauburg do Labota",
+  "title": "Drauradweg: od kraja Oberdrauburg do Labota",
   "lede": "221 km ob Dravi navzdol skozi avstrijsko Koroško, od kraja Oberdrauburg mimo Beljaka in skozi Rož do Labota.",
-  "intro": "R1 je koroški del Dravske kolesarske poti, ki jo pelješ po toku navzdol. Začneš na 632 m v kraju Oberdrauburg ob meji s Tirolsko in slediš reki po Dravski dolini do Špitala ob Dravi. Okoli 92. kilometra pride Beljak. Od tam pot vodi skozi Rož do Borovelj in naprej do Velikovca, nato pa še zadnji del do Labota na 364 m. Več višine izgubiš, kot je pridobiš: na 221 km približno 310 m vzpona in 570 m spusta. Slovenski del Dravske poti ima svojo stran.",
+  "intro": "Ta stran opisuje koroški del Dravske kolesarske poti, ki jo pelješ po toku navzdol. Začneš na 632 m v kraju Oberdrauburg ob meji s Tirolsko in slediš reki po Dravski dolini do Špitala ob Dravi. Okoli 92. kilometra pride Beljak. Od tam pot vodi skozi Rož do Borovelj in naprej do Velikovca, nato pa še zadnji del do Labota na 364 m. Več višine izgubiš, kot je pridobiš: na 221 km približno 310 m vzpona in 570 m spusta. Slovenski del Dravske poti ima svojo stran.",
   "towns": {
     "title": "Kraji ob poti",
     "body": "Špital ob Dravi ima od 57. kilometra 13 km, Beljak od 92. kilometra 14. V Rožu ima Šentjakob v Rožu 14 km, Borovlje 13. Najdaljši del ima Velikovec, 19 km od 171. kilometra. Skupaj pelješ skozi 31 občin."
@@ -32,5 +32,7 @@
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
   },
   "card": "Ob Dravi skozi avstrijsko Koroško, od tirolske meje do Labota, večinoma navzdol.",
-  "from_gen": "kraja Oberdrauburg"
+  "from_gen": "kraja Oberdrauburg",
+  "seoTitle": "Drauradweg od kraja Oberdrauburg do Labota, 221 km | Zyflow",
+  "seoDescription": "Drauradweg, Dravska kolesarska pot na avstrijskem Koroškem: 221 km od kraja Oberdrauburg do Labota. Kje prespati, jesti, natočiti vodo in popraviti kolo."
 }

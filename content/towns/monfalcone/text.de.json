@@ -1,11 +1,11 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Monfalcone fährst, schläfst, isst und Wasser auffüllst.",
   "intro": "Monfalcone liegt auf 7 m über dem Meer. Drei beschilderte Radrouten führen durch Monfalcone, darunter Etappe 8 der EuroVelo 8 in Italien und Aida. Du hast die Wahl zwischen 13 geprüften Unterkünften und 29 Lokalen, und an 6 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Monfalcone",
-    "body": "Drei beschilderte Routen führen durch Monfalcone, also folgst du einfach den Schildern aus dem Ort. Von den 156 km der Route Etappe 8 der EuroVelo 8 in Italien verlaufen 9 durch die Gemeinde. Von den 942 km der Route Aida verlaufen 7 durch die Gemeinde. Von den 155 km der Route FVG 2 Ciclovia del Mare Adriatico verlaufen 9 durch die Gemeinde."
+    "body": "Drei beschilderte Routen führen durch Monfalcone, also folgst du einfach den Schildern aus dem Ort. Von den 156 km der Route Etappe 8 der EuroVelo 8 in Italien verlaufen 9 durch die Gemeinde. Von den 942 km der Route Aida verlaufen 7 durch die Gemeinde. Von den 155 km der Route Ciclovia del Mare Adriatico verlaufen 9 durch die Gemeinde."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",

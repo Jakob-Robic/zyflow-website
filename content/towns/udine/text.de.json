@@ -1,11 +1,11 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Udine fährst, schläfst, isst und Wasser auffüllst.",
   "intro": "Udine liegt auf 113 m über dem Meer. Drei beschilderte Radrouten führen durch Udine, darunter Alpe Adria Radweg und Aida. Du hast die Wahl zwischen 34 geprüften Unterkünften und 176 Lokalen, und an 155 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Udine",
-    "body": "Drei beschilderte Routen führen durch Udine, also folgst du einfach den Schildern aus dem Ort. Von den 381 km der Route Alpe Adria Radweg verlaufen 10 durch die Gemeinde. Von den 942 km der Route Aida verlaufen 8 durch die Gemeinde. Von den 170 km der Route Ciclovia Alpe Adria (FVG 1) verlaufen 10 durch die Gemeinde."
+    "body": "Drei beschilderte Routen führen durch Udine, also folgst du einfach den Schildern aus dem Ort. Von den 381 km der Route Alpe Adria Radweg verlaufen 10 durch die Gemeinde. Von den 942 km der Route Aida verlaufen 8 durch die Gemeinde. Von den 170 km der Route Ciclovia Alpe Adria verlaufen 10 durch die Gemeinde."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",

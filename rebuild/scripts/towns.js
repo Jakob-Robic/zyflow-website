@@ -9,6 +9,7 @@
  */
 const fs = require("fs");
 const { facilitiesLine, amenityFeature } = require("./stay-facilities");
+const { riderName, stripCodes } = require("./route-names");
 const path = require("path");
 
 const REPO_ROOT = path.join(__dirname, "..", "..");
@@ -61,7 +62,7 @@ const TEXT = {
     title: (t) => `${t.name} <br />by bike`,
     seoTitle: (t) => fitTitle([`Cycling in ${t.name}: routes, places to stay and eat`, `Cycling in ${t.name}: routes, stays and food`, `Cycling in ${t.name}`]),
     seoDescription: (t) => {
-      const codes = [...new Set(t.routes.filter((r) => r.code && r.level === "National route").map((r) => r.code))].slice(0, 2);
+      const codes = riderNames(t.routes.filter((r) => r.code && r.level === "National route"), "en", 2).map((name) => (/ to /.test(name) ? `the route from ${name}` : /^EuroVelo/.test(name) ? name : `the ${name}`));
       const date = longDate(t.checked, "en");
       if (!t.counts.routes) {
         return fitDescription(`${t.slug}:seo`, [
@@ -106,10 +107,7 @@ const TEXT = {
       food: "Places to eat",
     },
     intro: (t) => {
-      const named = t.routes
-        .filter((r) => r.code)
-        .slice(0, 2)
-        .map((r) => `${r.level.toLowerCase()} ${r.code}${r.name && r.name !== r.code ? ` (${spokenName(r.name)})` : ""}`);
+      const named = riderNames(t.routes.filter((r) => r.code), "en", 2).map((name) => (/ to /.test(name) ? `the route from ${name}` : /^EuroVelo/.test(name) ? name : `the ${name}`));
       const parts = [
         // With no signed route in the data, say nothing about routes (a gap in the map, not a fact).
         t.counts.routes === 0
@@ -141,13 +139,8 @@ const TEXT = {
     routeLocal: "A local route with its own signs.",
     routeLoop: (r) =>
       `A loop from ${r.start}${{ road: ", for road bikes", trekking: ", for trekking bikes", mtb: ", for mountain bikes" }[r.bike] || ""}.`,
-    routesLead: (t) => {
-      const letters = [...new Set(t.routes.filter((r) => (r.levelKey || r.level) === "Local route" && /^[A-Z]{1,2}[- ]?\d/.test(r.code || "")).map((r) => r.code[0]))];
-      const local = letters.length ? `; codes starting with ${listOr(letters)} are local routes around ${t.name}` : "";
-      // The letter and number codes are Slovenia's national network; elsewhere codes mean other things.
-      if (t.country_code && t.country_code !== "SI") return "Each route has its own colour on the map above.";
-      return `Each route has its own colour on the map above. A letter and a number mark Slovenia's national cycle network${local}.`;
-    },
+    // Route codes are not explained any more: the page names routes, not codes (2026-12-11).
+    routesLead: () => "Each route has its own colour on the map above.",
     routeFromTo: (stops) =>
       stops.length > 2
         ? `From ${stops[0]} to ${stops[stops.length - 1]}, by way of ${listAnd(stops.slice(1, -1))}.`
@@ -168,7 +161,7 @@ const TEXT = {
       ]),
     fromRouteShort: (near) => [
       meters(near.m),
-      near.route.length > 8 ? " · from a signed route" : ` · from route ${near.route}`,
+      " · from a signed route",
     ],
     sightsLead: (t) =>
       variant(`${t.slug}:sights`, [
@@ -257,11 +250,7 @@ const TEXT = {
             {
               q: `Which cycle routes pass through ${t.name}?`,
               a: `${t.counts.routes === 1 ? "One signed route" : `You have ${numberWord(t.counts.routes)} signed routes to choose from`}: ${listAnd([
-                ...t.routes.slice(0, MAX_ROUTES_SHOWN).map((r) => {
-                  const stops = r.name.split(STOPS).map((part) => part.trim());
-                  if (r.code && stops.length > 1) return `${r.code} from ${stops[0]} to ${stops[stops.length - 1]}`;
-                  return r.code && r.name !== r.code && !r.name.startsWith(r.code) ? `${r.code} (${spokenName(r.name)})` : spokenName(r.name);
-                }),
+                ...riderNames(t.routes, "en", MAX_ROUTES_SHOWN),
                 ...(t.routes.length > MAX_ROUTES_SHOWN ? [`${t.routes.length - MAX_ROUTES_SHOWN} more`] : []),
               ])}.`,
             },
@@ -313,7 +302,7 @@ const TEXT = {
     title: (t) => `${t.name} <br />s kolesom`,
     seoTitle: (t) => fitTitle([`Kolesarjenje ${loc(t)}: poti, nastanitve, kje jesti`, `Kolesarjenje ${loc(t)}: poti in nastanitve`, `Kolesarjenje ${loc(t)}`]),
     seoDescription: (t) => {
-      const codes = [...new Set(t.routes.filter((r) => r.code && r.levelKey === "National route").map((r) => r.code))].slice(0, 2);
+      const codes = riderNames(t.routes.filter((r) => r.code && r.levelKey === "National route"), "sl", 2).map((name) => (name.startsWith("od ") ? `pot ${name}` : name));
       const date = longDate(t.checked, "sl");
       if (!t.counts.routes) {
         return fitDescription(`${t.slug}:seo`, [
@@ -322,7 +311,7 @@ const TEXT = {
         ]);
       }
       return fitDescription(`${t.slug}:seo`, [
-        codes.length ? `Kolesarjenje ${loc(t)}: po ${listAndSl(codes)} se odpelješ kar iz kraja, blizu oznak pa najdeš posteljo, hrano, vodo in servis. Preverjeno ${date}.` : "",
+        codes.length ? `Kolesarjenje ${loc(t)}: ${listAndSl(codes)} ${codes.length > 1 ? "vodita" : "vodi"} skozi kraj, blizu oznak pa najdeš posteljo, hrano, vodo in servis. Preverjeno ${date}.` : "",
         `Načrtuj vožnjo ${loc(t)} po označenih poteh, z nastanitvami, hrano, pitno vodo in servisom ob poti. Preverjeno ${date}.`,
         `${cap(loc(t))} s kolesom: označene poti skozi kraj, kje prespati in jesti blizu njih, voda in servis. Preverjeno ${date}.`,
         `Kolesarjenje ${loc(t)}: označene poti, nastanitve, hrana, pitna voda in servis. Preverjeno ${date}.`,
@@ -378,16 +367,11 @@ const TEXT = {
     routeLocal: "Lokalna pot z lastnimi oznakami.",
     routeLoop: (r) =>
       `Krožna pot z izhodiščem ${r.start === "Koper railway station" ? "na železniški postaji Koper" : `v kraju ${r.start}`}${{ road: ", za cestno kolo", trekking: ", za treking kolo", mtb: ", za gorsko kolo" }[r.bike] || ""}.`,
-    routesLead: (t) => {
-      const letters = [...new Set(t.routes.filter((r) => (r.levelKey || r.level) === "Local route" && /^[A-Z]{1,2}[- ]?\d/.test(r.code || "")).map((r) => r.code[0]))];
-      const local = letters.length ? `, oznake, ki se začnejo s ${letters.join(" ali ")}, pa so lokalne poti` : "";
-      if (t.country_code && t.country_code !== "SI") return "Vsaka pot ima na zemljevidu svojo barvo.";
-      return `Vsaka pot ima na zemljevidu svojo barvo. Črka in številka označujeta državno kolesarsko mrežo${local}.`;
-    },
+    routesLead: () => "Vsaka pot ima na zemljevidu svojo barvo.",
     ourRouteNote: "Celodnevna tura z opisanim vzponom, postanki in podlago.",
     routeFromTo: (stops) =>
       `Od ${placeNames.slSpanParts(stops[0], stops[stops.length - 1]).join(" do ")}${stops.length > 2 ? `, mimo krajev ${listAndSl(stops.slice(1, -1))}` : ""}.`,
-    fromRouteShort: (near) => [meters(near.m).replace(".", ","), near.route.length > 8 ? " · od označene poti" : ` · od poti ${near.route}`],
+    fromRouteShort: (near) => [meters(near.m).replace(".", ","), " · od označene poti"],
     routeMeta: (r, t) => [r.level, `skupaj ${r.length_km} km`, `${r.km_inside} km ${loc(t)}`],
     climb: "vzpona",
     moreSightsTitle: "še več za ogled",
@@ -488,11 +472,7 @@ const TEXT = {
             {
               q: `Katere kolesarske poti vodijo skozi kraj ${t.name}?`,
               a: `${t.counts.routes === 1 ? "Ena označena pot" : `Izbiraš lahko med ${slPl(t.counts.routes, ["označeno potjo", "označenima potema", "označenimi potmi", "označenimi potmi"])}`}: ${listAndSl([
-                ...t.routes.slice(0, MAX_ROUTES_SHOWN).map((r) => {
-                  const stops = r.name.split(STOPS).map((part) => part.trim());
-                  if (r.code && stops.length > 1) return `${r.code} (${stops[0]}, ${stops[stops.length - 1]})`;
-                  return r.code && r.name !== r.code && !r.name.startsWith(r.code) ? `${r.code} (${spokenName(r.name)})` : spokenName(r.name);
-                }),
+                ...riderNames(t.routes, "sl", MAX_ROUTES_SHOWN).map(cap),
                 ...(t.routes.length > MAX_ROUTES_SHOWN ? [`še ${t.routes.length - MAX_ROUTES_SHOWN}`] : []),
               ])}.`,
             },
@@ -592,10 +572,7 @@ const TEXT = {
     routeLocal: "Eine lokale Route mit eigener Beschilderung.",
     routeLoop: (r) =>
       `Eine Runde ab ${r.start}${{ road: ", für das Rennrad", trekking: ", für das Trekkingrad", mtb: ", für das Mountainbike" }[r.bike] || ""}.`,
-    routesLead: (t) => {
-      if (t.country_code && t.country_code !== "SI") return "Jede Route hat auf der Karte oben ihre eigene Farbe.";
-      return "Jede Route hat auf der Karte oben ihre eigene Farbe. Ein Buchstabe und eine Zahl kennzeichnen das nationale Radnetz Sloweniens.";
-    },
+    routesLead: () => "Jede Route hat auf der Karte oben ihre eigene Farbe.",
     routeFromTo: (stops) =>
       stops.length > 2
         ? `Von ${stops[0]} nach ${stops[stops.length - 1]}, über ${listAndDe(stops.slice(1, -1))}.`
@@ -603,7 +580,7 @@ const TEXT = {
     ourRouteNote: "Ein ganzer Tag, mit Anstieg, Stopps und Belag beschrieben.",
     staysLead: (t) => `${t.stays.length} der ${t.counts.stays} Unterkünfte in ${t.name}, jede mit eigener Website.`,
     foodLead: (t) => `${t.food.length} der ${t.counts.food} Lokale in ${t.name}, jedes mit eigener Website.`,
-    fromRouteShort: (near) => [deMeters(near.m), near.route.length > 8 ? " · von einer beschilderten Route" : ` · von Route ${near.route}`],
+    fromRouteShort: (near) => [deMeters(near.m), " · von einer beschilderten Route"],
     sightsLead: (t) => `${t.sights.length} von ${t.counts.sights} Sehenswürdigkeiten in ${t.name}, jeweils mit der Entfernung zur nächsten beschilderten Route.`,
     routesNote: "Beschilderte Routen, wie sie in OpenStreetMap erfasst sind. Wir sind sie nicht selbst gefahren; es gelten die Schilder vor Ort.",
     ourRoute: "Von Zyflow beschrieben",
@@ -665,11 +642,7 @@ const TEXT = {
             {
               q: `Welche Radrouten führen durch ${t.name}?`,
               a: `${t.counts.routes === 1 ? "Eine beschilderte Route" : `${t.counts.routes} beschilderte Routen`}: ${listAndDe([
-                ...t.routes.slice(0, MAX_ROUTES_SHOWN).map((r) => {
-                  const stops = r.name.split(STOPS).map((part) => part.trim());
-                  if (r.code && stops.length > 1) return `${r.code} von ${stops[0]} nach ${stops[stops.length - 1]}`;
-                  return r.code && r.name !== r.code && !r.name.startsWith(r.code) ? `${r.code} (${spokenName(r.name)})` : spokenName(r.name);
-                }),
+                ...riderNames(t.routes, "de", MAX_ROUTES_SHOWN),
                 ...(t.routes.length > MAX_ROUTES_SHOWN ? [`${t.routes.length - MAX_ROUTES_SHOWN} weitere`] : []),
               ])}.`,
             },
@@ -946,8 +919,27 @@ function meters(m) {
 }
 
 /** Routes without a code carry long names; the row keeps the first part. */
+/**
+ * Route names as riders know them (route-names.js): no network codes on the page. One name per
+ * route, in the order given; two mapped pieces of one route (both halves of the Sava Cycle Route)
+ * count once. A route with no name beyond its code is left out.
+ */
+function riderNames(routes, lang, limit = Infinity) {
+  const seen = new Set();
+  const out = [];
+  for (const r of routes) {
+    const name = riderName(r, lang);
+    if (!name || seen.has(name)) continue;
+    seen.add(name);
+    out.push(name);
+    if (out.length >= limit) break;
+  }
+  return out;
+}
+
 function shortRoute(name) {
-  return name.length > 28 ? name.split("–")[0].trim() : name;
+  const named = riderName({ name }, "en") || stripCodes(name);
+  return named.length > 28 ? named.split(/ to |–/)[0].trim() : named;
 }
 
 const SL_MONTHS = ["januarja", "februarja", "marca", "aprila", "maja", "junija", "julija", "avgusta", "septembra", "oktobra", "novembra", "decembra"];
@@ -1874,7 +1866,7 @@ function signedRouteLink(route, t, lang, town) {
   // Routes outside Slovenia are matched on their OpenStreetMap relation (osm_id), which also links
   // a town abroad to a Slovenian route page that covers the whole route (Parenzana).
   const href = require("./signed-routes").signedRouteHref(route.code, lang, route.name, town && (town.area_code || town.slug), route.osm_id);
-  return href ? { href, label: t.viewRoute, name: `${t.viewRoute}: ${route.code || spokenName(route.name)}` } : null;
+  return href ? { href, label: t.viewRoute, name: `${t.viewRoute}: ${riderName(route, lang) || spokenName(stripCodes(route.name)) || route.level}` } : null;
 }
 
 /** A photo with its caption (the route page's figure); credits are on the photo credits page. */
@@ -1927,13 +1919,8 @@ function renderBody(town, t, lang) {
     return infoCard({
       color: route.color,
       // A route with a code and a one-part name (K13, "Dragonja valley") shows both.
-      name: coded
-        ? t.cardEnds(route.code, stops[0], stops[stops.length - 1])
-        : !route.code
-          ? spokenName(route.name)
-        : route.code && route.name !== route.code && !route.name.startsWith(route.code)
-          ? `${route.code} · ${spokenName(route.name)}`
-          : route.name,
+      // Named as riders know it (no D2, G7, LG-1 on the page): "Sava Cycle Route", "Od Kranja do Kamnika".
+      name: cap(riderName(route, lang) || spokenName(stripCodes(route.name)) || route.level),
       // The route's own length is the big figure; the stretch in this town is a small note (Jakob,
       // 2026-11-30: riders read "12 km · in Poreč" as a 12 km route).
       facts: [route.level, t.kmIn(Math.min(route.km_inside, routeLength(route)), town)],

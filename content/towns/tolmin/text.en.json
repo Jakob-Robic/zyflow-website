@@ -1,11 +1,11 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Tolmin's data and each place's own website. Needs a read by someone who knows Tolmin before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Tolmin's data and each place's own website. Needs a read by someone who knows Tolmin before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only. 2026-12-11: route codes replaced by names.",
   "lede": "Ride Bimobis along the Soča, and turn off for the gorges.",
-  "intro": "Tolmin lies in the middle of the Soča valley, where the Tolminka meets the Soča. Bimobis, an international road route, carries you through the centre, and the national route D7 crosses on its way from Robič to Jelšane. Most na Soči, where the Soča widens into a lake, belongs to Tolmin, and so do Zatolmin and Modrejce.",
+  "intro": "Tolmin lies in the middle of the Soča valley, where the Tolminka meets the Soča. Bimobis, an international road route, carries you through the centre, and the national route from Robič to Jelšane crosses the town too. Most na Soči, where the Soča widens into a lake, belongs to Tolmin, and so do Zatolmin and Modrejce.",
   "routes": {
     "title": "Cycle routes through Tolmin",
-    "body": "Bimobis does most of the work here. It is an international road route of 144 km, with 20 km inside Tolmin, passing the museum and the hotels in the centre. D7, the national route from Robič through Kobarid and Most na Soči to Jelšane, has 4 km here. Most stops below are a short ride from Bimobis."
+    "body": "Bimobis does most of the work here. It is an international road route of 144 km, with 20 km inside Tolmin, passing the museum and the hotels in the centre. The national route from Robič through Kobarid and Most na Soči to Jelšane has 4 km here. Most stops below are a short ride from Bimobis."
   },
   "stays": {
     "title": "Where to stay with your bike",

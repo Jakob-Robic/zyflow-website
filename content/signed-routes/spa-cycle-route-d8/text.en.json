@@ -1,16 +1,16 @@
 {
   "status": "published",
   "card": "Along the Krka and the Sotla, from one spa town to another.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Ends named Dolenjske Toplice and Rogaška Slatina (data ends: Gorenje Gradišče, Topole). Place lines written from data only: 2d53c38f (MC hostel Brežice: site shows only its name), 506a961d (Graben Castle: no website or Wikipedia entry). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
-  "title": "D8: Dolenjske Toplice to Rogaška Slatina",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Ends named Dolenjske Toplice and Rogaška Slatina (data ends: Gorenje Gradišče, Topole). Place lines written from data only: 2d53c38f (MC hostel Brežice: site shows only its name), 506a961d (Graben Castle: no website or Wikipedia entry). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json). 2026-12-11: route codes replaced by names.",
+  "title": "Spa Cycle Route to Rogaška Slatina",
   "lede": "126 km from one spa town to another: down the Krka valley, then north along the Sotla to Rogaška Slatina.",
-  "intro": "D8 is Slovenia's spa cycle route, the Zdraviliška kolesarska pot, and this page covers its main stretch. You set off from Dolenjske Toplice at 185 m and ride down the Krka valley past Novo mesto and Kostanjevica na Krki to Brežice. There the route turns north along the Sotla and reaches its high point, 370 m by Kunšperk, at kilometre 93. From there you continue past Podčetrtek to Rogaška Slatina, 126 km and only about 520 metres of climbing from the start. The Ptuj to Poljčane part of D8 has its own page.",
+  "intro": "The Spa Cycle Route is Slovenia's spa cycle route, the Zdraviliška kolesarska pot, and this page covers its main stretch. You set off from Dolenjske Toplice at 185 m and ride down the Krka valley past Novo mesto and Kostanjevica na Krki to Brežice. There the route turns north along the Sotla and reaches its high point, 370 m by Kunšperk, at kilometre 93. From there you continue past Podčetrtek to Rogaška Slatina, 126 km and only about 520 metres of climbing from the start. The Ptuj to Poljčane part of the route has its own page.",
   "towns": {
     "title": "Towns along the route",
     "body": "Four spa towns mark the way: Dolenjske Toplice at the start, Šmarješke Toplice at kilometre 25, Podčetrtek at kilometre 101 and Rogaška Slatina at the end. In between, Novo mesto has 16 km from kilometre 9, and Brežice has by far the longest stretch, 39 km. Rogaška Slatina, the 11th municipality on the route, has the last 10 km."
   },
   "stays": {
-    "title": "Where to stay along D8",
+    "title": "Where to stay on the Spa Cycle Route",
     "body": "At the start you can camp at the spa in Dolenjske Toplice or at a naturist campsite on the Krka. Grad Otočec, at kilometre 23, is a castle hotel on an island in the river. In Kostanjevica na Krki, Vila Castanea B&B is 15 metres from the route at kilometre 46, and MC hostel Brežice is at kilometre 64. In all, 26 places to stay lie near the route."
   },
   "food": {
@@ -47,5 +47,8 @@
     "30e8deb5": "A medieval castle above Bizeljsko.",
     "149286f2": "The castle on the hill above Podčetrtek.",
     "38fa45d0": "The water tower in the centre of Brežice, built in 1914 and a landmark of the town."
-  }
+  },
+  "name": "Spa Cycle Route",
+  "seoTitle": "Spa Cycle Route: Dolenjske Toplice to Rogaška Slatina | Zyflow",
+  "seoDescription": "The Spa Cycle Route from Dolenjske Toplice down the Krka valley and along the Sotla to Rogaška Slatina: 126 km. Where to sleep, eat, refill and fix your bike."
 }

@@ -1,11 +1,11 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it. 2026-12-11: route codes replaced by names.",
   "lede": "Flat along the valley, or over 1,000 m up to the alms.",
   "intro": "Hermagor lies at 602 m above sea level, and the municipality is named after the town and the Pressegger See. The Gailtal Radweg reaches it 21 km after its start in Kötschach-Mauthen and keeps running gently down the valley towards Villach. The lake has a loop of its own, and from town, mountain bike routes climb to the alms and even over to Italy.",
   "routes": {
     "title": "Cycle routes through Hermagor",
-    "body": "The Gailtal Radweg is the backbone: 85 km from Kötschach-Mauthen to Villach, with only about 50 m of climbing as it follows the valley down. The Presseggersee Radweg is a 14 km loop with about 30 m. The Weissensee-Radweg comes in from Gitschtal, 13 km and nearly flat. The climbs are on the mountain bike routes: the Poludniger Alm tour and HP3 each have about 1,090 m, and HP3 takes you 29 km to Pontebba in Italy. Seven signed routes cross Hermagor."
+    "body": "The Gailtal Radweg is the backbone: 85 km from Kötschach-Mauthen to Villach, with only about 50 m of climbing as it follows the valley down. The Presseggersee Radweg is a 14 km loop with about 30 m. The Weissensee-Radweg comes in from Gitschtal, 13 km and nearly flat. The climbs are on the mountain bike routes: the Poludniger Alm tour and the route to Pontebba each have about 1,090 m, and the Pontebba route takes you 29 km into Italy. Seven signed routes cross Hermagor."
   },
   "stays": {
     "title": "Where to stay with your bike",

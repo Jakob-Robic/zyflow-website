@@ -1,11 +1,11 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Malborghetto Valbruna fährst, schläfst, isst und Wasser auffüllst.",
-  "intro": "Malborghetto Valbruna liegt auf 721 m über dem Meer. Drei beschilderte Radrouten führen durch Malborghetto Valbruna, darunter Alpe Adria Radweg und Ciclovia Alpe Adria (FVG 1). Du hast die Wahl zwischen 9 geprüften Unterkünften und 12 Lokalen, und an 19 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "intro": "Malborghetto Valbruna liegt auf 721 m über dem Meer. Drei beschilderte Radrouten führen durch Malborghetto Valbruna, darunter Alpe Adria Radweg und Ciclovia Alpe Adria. Du hast die Wahl zwischen 9 geprüften Unterkünften und 12 Lokalen, und an 19 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Malborghetto Valbruna",
-    "body": "Drei beschilderte Routen führen durch Malborghetto Valbruna, also folgst du einfach den Schildern aus dem Ort. Von den 381 km der Route Alpe Adria Radweg verlaufen 10 durch die Gemeinde. Von den 170 km der Route Ciclovia Alpe Adria (FVG 1) verlaufen 10 durch die Gemeinde. Dazu kommt eine lokale Route rund um Malborghetto Valbruna. Eine davon ist für Mountainbikes ausgeschildert."
+    "body": "Drei beschilderte Routen führen durch Malborghetto Valbruna, also folgst du einfach den Schildern aus dem Ort. Von den 381 km der Route Alpe Adria Radweg verlaufen 10 durch die Gemeinde. Von den 170 km der Route Ciclovia Alpe Adria verlaufen 10 durch die Gemeinde. Dazu kommt eine lokale Route rund um Malborghetto Valbruna. Eine davon ist für Mountainbikes ausgeschildert."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",

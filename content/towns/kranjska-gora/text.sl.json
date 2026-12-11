@@ -1,19 +1,19 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
-  "lede": "Začni visoko v dolini in pusti, da te D2 nese navzdol.",
-  "intro": "Kranjska Gora leži na zgornjem koncu Zgornjesavske doline, blizu meje z Avstrijo in Italijo, z Julijskimi Alpami na jugu in Karavankami na severu. Dno doline je položno, vzponi pa se dvigajo na obeh straneh. D2 se začne v Ratečah in pelje po dolini navzdol, gorskim kolesarjem pa sta na voljo STKP (Slovenska turnokolesarska pot) in Trans Karavanke. Tudi Rateče, Podkoren, Gozd Martuljek in Mojstrana spadajo pod Kranjsko Goro.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo. 2026-12-11: route codes replaced by names.",
+  "lede": "Začni visoko v dolini in pusti, da te Savska kolesarska pot nese navzdol.",
+  "intro": "Kranjska Gora leži na zgornjem koncu Zgornjesavske doline, blizu meje z Avstrijo in Italijo, z Julijskimi Alpami na jugu in Karavankami na severu. Dno doline je položno, vzponi pa se dvigajo na obeh straneh. Savska kolesarska pot se začne v Ratečah in pelje po dolini navzdol, gorskim kolesarjem pa sta na voljo STKP (Slovenska turnokolesarska pot) in Trans Karavanke. Tudi Rateče, Podkoren, Gozd Martuljek in Mojstrana spadajo pod Kranjsko Goro.",
   "routes": {
     "title": "Kolesarske poti skozi Kranjsko Goro",
-    "body": "Skozi kraj pelje osem označenih poti, tako za cestna kot za gorska kolesa. D2 se začne v Ratečah na 886 m, svoji najvišji točki, in skoraj ves čas izgublja višino do Ljubljane, 96 km naprej, od tega 27 km po tej dolini. Gorenjski krak Jakobove poti pripelje iz Žabnic in sledi dolini, potem pa se vzpne do svoje najvišje točke, 865 m v Zgornji Radovni, preden se spusti na Bled. Za gorsko kolo je tu 35 km STKP, 42 km od 165 km poti Trans Karavanke in 10 km od 92 km poti SI-C (SICAI Ciclo). Tri lokalne poti, 1 (Rateče), 2 (Jesenice) in LG-1, povezujejo vasi."
+    "body": "Skozi kraj pelje osem označenih poti, tako za cestna kot za gorska kolesa. Savska kolesarska pot se začne v Ratečah na 886 m, svoji najvišji točki, in skoraj ves čas izgublja višino do Ljubljane, 96 km naprej, od tega 27 km po tej dolini. Gorenjski krak Jakobove poti pripelje iz Žabnic in sledi dolini, potem pa se vzpne do svoje najvišje točke, 865 m v Zgornji Radovni, preden se spusti na Bled. Za gorsko kolo je tu 35 km STKP, 42 km od 165 km poti Trans Karavanke in 10 km od 92 km poti SICAI Ciclo. Vasi povezujejo tri lokalne poti: pot Rateče, pot Jesenice in pot od Mojstrane do Bohinjske Bistrice."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Berghi je 20 metrov od STKP, ob kolesarski stezi proti Gozdu Martuljku, in ima zaklenjeno sobo za kolesa. Lukn'a hostel je 14 metrov od D2. Ramada Resort by Wyndham stoji ob vznožju smučišča, 70 metrov od D2 in 100 metrov od središča. Želiš spati na prostem? Kamp Špik v Gozdu Martuljku ima 200 parcel pod Špikovo skupino. V Kranjski Gori je 48 nastanitev."
+    "body": "Berghi je 20 metrov od STKP, ob kolesarski stezi proti Gozdu Martuljku, in ima zaklenjeno sobo za kolesa. Lukn'a hostel je 14 metrov od Savske kolesarske poti. Ramada Resort by Wyndham stoji ob vznožju smučišča, 70 metrov od iste poti in 100 metrov od središča. Želiš spati na prostem? Kamp Špik v Gozdu Martuljku ima 200 parcel pod Špikovo skupino. V Kranjski Gori je 48 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Več postankov je le nekaj metrov od poti. Gostilna pri Martinu v središču, 10 metrov od STKP, kuha slovenske jedi. Gostilna Mojmir pod vrhom, kjer se stikajo Slovenija, Italija in Avstrija, je 20 metrov od D2, odprta od 10.00 do 22.00, ob sredah pa zaprta. V Gozdu Martuljku Gostilna Jožica kuha od leta 1932, s pogledom na Špikovo skupino. Si želiš nagrade po vzponu? Mojčin dom na Vitrancu je lesena koča visoko nad krajem. Skupaj je tu 29 krajev, kjer lahko ješ."
+    "body": "Več postankov je le nekaj metrov od poti. Gostilna pri Martinu v središču, 10 metrov od STKP, kuha slovenske jedi. Gostilna Mojmir pod vrhom, kjer se stikajo Slovenija, Italija in Avstrija, je 20 metrov od Savske kolesarske poti, odprta od 10.00 do 22.00, ob sredah pa zaprta. V Gozdu Martuljku Gostilna Jožica kuha od leta 1932, s pogledom na Špikovo skupino. Si želiš nagrade po vzponu? Mojčin dom na Vitrancu je lesena koča visoko nad krajem. Skupaj je tu 29 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",

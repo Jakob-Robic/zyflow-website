@@ -1,13 +1,13 @@
 {
   "status": "published",
-  "_note": "Osnutek 2026-11-30 iz data.json poti. Pred objavo naj ga prebere nekdo, ki pot pozna, in naravni govorec. Vzpon je ocena iz podatkov o terenu. Sources: Route data (OpenStreetMap relation 2446939). Muggia at the Slovenian border: the Parenzana page and the borders file.",
-  "name": "FVG 2 Ciclovia del Mare Adriatico",
+  "_note": "Osnutek 2026-11-30 iz data.json poti. Pred objavo naj ga prebere nekdo, ki pot pozna, in naravni govorec. Vzpon je ocena iz podatkov o terenu. Sources: Route data (OpenStreetMap relation 2446939). Muggia at the Slovenian border: the Parenzana page and the borders file. 2026-12-11: route codes replaced by names.",
+  "name": "Ciclovia del Mare Adriatico",
   "from": "Milje",
   "to": "Lignano Sabbiadoro",
   "from_gen": "Milj",
-  "title": "FVG 2: od Milj do Lignana",
+  "title": "Ciclovia del Mare Adriatico do Lignana",
   "lede": "155 km ob jadranski strani Furlanije Julijske krajine, od Milj mimo Trsta in Gradeža do kraja Lignano Sabbiadoro.",
-  "intro": "FVG 2, Ciclovia del Mare Adriatico, se začne ob morju v Miljah, ob slovenski meji. Pelješ skozi Trst, nato do najvišje točke, le 89 m, pri Devinu okoli 33. kilometra. Od tam se pot spusti skozi Tržič do Gradeža in zavije v notranjost do Ogleja. Zadnji del te skozi niz majhnih občin pripelje do kraja Lignano Sabbiadoro, po 155 km in le okoli 170 m vzpona.",
+  "intro": "Ciclovia del Mare Adriatico se začne ob morju v Miljah, ob slovenski meji. Pelješ skozi Trst, nato do najvišje točke, le 89 m, pri Devinu okoli 33. kilometra. Od tam se pot spusti skozi Tržič do Gradeža in zavije v notranjost do Ogleja. Zadnji del te skozi niz majhnih občin pripelje do kraja Lignano Sabbiadoro, po 155 km in le okoli 170 m vzpona.",
   "towns": {
     "title": "Kraji ob poti",
     "body": "Trst ima od 7. kilometra 24 km. Sledi Devin Nabrežina z 11, najdaljši del pa ima Gradež, 29 km od 60. kilometra. Blizu cilja ima Precenicco 13 km. Pot skupaj prečka 21 občin."
@@ -31,7 +31,8 @@
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
   },
-  "seoDescription": "FVG 2 s kolesom, od Milj do kraja Lignano Sabbiadoro: 155 km ob Jadranu, skoraj ravno. Kje prespati, jesti, napolniti bidon in popraviti kolo.",
+  "seoDescription": "Ciclovia del Mare Adriatico, od Milj do kraja Lignano Sabbiadoro: 155 km ob Jadranu, skoraj ravno. Kje prespati, jesti, natočiti vodo in popraviti kolo.",
   "card": "Ob jadranski strani Furlanije od Milj do Lignana, skoraj ravno.",
-  "to_gen": "kraja Lignano Sabbiadoro"
+  "to_gen": "kraja Lignano Sabbiadoro",
+  "seoTitle": "Ciclovia del Mare Adriatico od Milj do Lignana, 155 km | Zyflow"
 }

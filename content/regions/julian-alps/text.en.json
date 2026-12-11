@@ -1,6 +1,6 @@
 {
  "status": "published",
- "_note": "Climb heights: Vršič 1,611 m, Mangart road 2,055 m, Predel 1,156 m (published figures); AWS terrain tiles give 1,616 m, about 2,000 to 2,100 m and 1,182 m at the passes (2026-11-29). Pokljuka plateau about 1,300 m (Rudno polje 1,359 m on terrain). 2026-11-30: rewritten in the story style (wording only, same facts).",
+ "_note": "Climb heights: Vršič 1,611 m, Mangart road 2,055 m, Predel 1,156 m (published figures); AWS terrain tiles give 1,616 m, about 2,000 to 2,100 m and 1,182 m at the passes (2026-11-29). Pokljuka plateau about 1,300 m (Rudno polje 1,359 m on terrain). 2026-11-30: rewritten in the story style (wording only, same facts). 2026-12-11: route codes replaced by names.",
  "seoTitle": "Cycling in the Julian Alps: climbs, lakes and bases | Zyflow",
  "seoDescription": "Cycling in the Julian Alps, Slovenia: Vršič, the Mangart road and Pokljuka, easy days by Bled, Bohinj and the Soča, where to stay and when to go.",
  "sub": "Passes, lakes and the Soča: the Julian Alps are the mountain heart of Slovenia, on both sides of Vršič. Know which climbs to ride, where the easy days are and where to stay.",
@@ -64,18 +64,18 @@
  },
  "valleys": {
   "title": "Easy days by lakes and rivers",
-  "body": "Between the climbs you have flat and gentle rides along signed routes: lake to lake on the G2, down the Sava valley on the D2, and along the Soča.",
+  "body": "Between the climbs you have flat and gentle rides along signed routes: lake to lake between Bled and Bohinj, down the Sava valley on the Sava Cycle Route, and along the Soča.",
   "cards": [
    {
     "icon": "drop",
     "name": "Lake Bled to Lake Bohinj",
-    "detail": "G2",
-    "desc": "Along the Sava Bohinjka through the valley to the lake, on the signed G2."
+    "detail": "Lesce to Most na Soči",
+    "desc": "Along the Sava Bohinjka through the valley to the lake, on a signed cycle route."
    },
    {
     "icon": "drop",
     "name": "Upper Sava valley",
-    "detail": "D2 · Rateče to Jesenice",
+    "detail": "Sava Cycle Route · Rateče to Jesenice",
     "desc": "Gently downhill on the old railway line past Kranjska Gora and Mojstrana."
    },
    {
@@ -97,9 +97,9 @@
    "tolmin"
   ],
   "why": {
-   "kranjska-gora": "At the foot of Vršič. Ride the pass in the morning, the flat D2 in the afternoon.",
+   "kranjska-gora": "At the foot of Vršič. Ride the pass in the morning, the flat Sava Cycle Route in the afternoon.",
    "bled": "The most stays, two national routes and the climb to Pokljuka from the door.",
-   "bohinj": "The quiet lake, with Pokljuka above and the Sorica climb at the end of G2.",
+   "bohinj": "The quiet lake, with Pokljuka above and the Sorica climb at the end of the route from Lesce.",
    "bovec": "The Soča side of Vršič, with Predel and the Mangart road a short ride away.",
    "kobarid": "Halfway down the Soča, with food worth the ride and the Italian border close.",
    "tolmin": "Where the Soča valley opens, with gorges, river beaches and the Bohinj railway."
@@ -126,7 +126,7 @@
   },
   {
    "q": "Are there easy rides in the Julian Alps?",
-   "a": "Yes: the G2 between Bled and Bohinj, the D2 down the Sava valley and the road along the Soča are flat or gently downhill."
+   "a": "Yes: the signed route between Bled and Bohinj, the Sava Cycle Route down the Sava valley and the road along the Soča are flat or gently downhill."
   }
  ],
  "nameIn": "the Julian Alps"

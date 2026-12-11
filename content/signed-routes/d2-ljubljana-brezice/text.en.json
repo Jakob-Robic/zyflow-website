@@ -1,16 +1,16 @@
 {
   "status": "published",
   "card": "Up the Sava from Brežice towards Ljubljana, with one big climb over Velika Goba.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Kilometres run from Nova vas pri Mokricah near Brežice (km 0) to Kamnica in Dol pri Ljubljani, as in data.json. Websites that did not confirm the place, so the line comes from data only: 2d53c38f (site shows only the name), 5cc44477 (Facebook page shows only the name). 65f39cd3: site names no town; Krško is from data. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
-  "title": "D2: Brežice to Ljubljana",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Kilometres run from Nova vas pri Mokricah near Brežice (km 0) to Kamnica in Dol pri Ljubljani, as in data.json. Websites that did not confirm the place, so the line comes from data only: 2d53c38f (site shows only the name), 5cc44477 (Facebook page shows only the name). 65f39cd3: site names no town; Krško is from data. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json). 2026-12-11: route codes replaced by names.",
+  "title": "Sava Cycle Route: Brežice to Ljubljana",
   "lede": "114 km up the Sava from Brežice towards Ljubljana, and one big climb over Velika Goba on the way.",
-  "intro": "D2, the Savska kolesarska pot, follows the Sava across Slovenia, and this page covers its lower half. You start low, at 151 m in Nova vas pri Mokricah near Brežice, and head upstream through Krško, Sevnica and Radeče. After Zagorje ob Savi comes the climb: around kilometre 78, in Litija, the route tops out at 787 m on Velika Goba. Then you come down through Šmartno pri Litiji and finish at Kamnica in Dol pri Ljubljani, 114 km and about 870 m of climbing from the start. The upper half, 96 km from Rateče to Ljubljana, has its own page.",
+  "intro": "The Sava Cycle Route, the Savska kolesarska pot, follows the Sava across Slovenia, and this page covers its lower half. You start low, at 151 m in Nova vas pri Mokricah near Brežice, and head upstream through Krško, Sevnica and Radeče. After Zagorje ob Savi comes the climb: around kilometre 78, in Litija, the route tops out at 787 m on Velika Goba. Then you come down through Šmartno pri Litiji and finish at Kamnica in Dol pri Ljubljani, 114 km and about 870 m of climbing from the start. The upper half, 96 km from Rateče to Ljubljana, has its own page.",
   "towns": {
     "title": "Towns along the route",
     "body": "Brežice has the first 17 km. Krško follows around kilometre 17, and Sevnica around kilometre 33 with 23 km. Radeče comes around kilometre 56 and Zagorje ob Savi around 66. Litija, from kilometre 69, has the longest part, 31 km, and with it the climb over Velika Goba. Šmartno pri Litiji comes around kilometre 87, and the last few kilometres belong to Dol pri Ljubljani."
   },
   "stays": {
-    "title": "Where to stay along D2",
+    "title": "Where to stay on the Sava Cycle Route",
     "body": "Beds are few on this route, only 6 near it, so plan your night before you set off. MC hostel Brežice is at kilometre 12, early in the ride."
   },
   "food": {
@@ -39,5 +39,8 @@
     "b4f91706": "A 15th century castle above Leskovec pri Krškem, 1.4 km off the route.",
     "cd961383": "The castle on the hill above Sevnica, with a view over the Sava.",
     "c8418bde": "A castle in Litija, 44 metres from the route."
-  }
+  },
+  "name": "Sava Cycle Route",
+  "seoTitle": "Sava Cycle Route: Brežice to Ljubljana, 114 km | Zyflow",
+  "seoDescription": "The Sava Cycle Route upstream from Brežice through Krško, Sevnica and Litija towards Ljubljana: 114 km. Where to sleep, eat, refill and fix your bike."
 }

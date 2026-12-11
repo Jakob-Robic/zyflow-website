@@ -1,12 +1,12 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from the route's data.json (OpenStreetMap line, place files, terrain tiles). Needs a read by someone who knows the route before publishing. Climb is a terrain estimate. Sources: Route data (OpenStreetMap relation 2446939). Muggia at the Slovenian border: the Parenzana page and the borders file.",
-  "name": "FVG 2 Ciclovia del Mare Adriatico",
+  "_note": "Drafted 2026-11-30 from the route's data.json (OpenStreetMap line, place files, terrain tiles). Needs a read by someone who knows the route before publishing. Climb is a terrain estimate. Sources: Route data (OpenStreetMap relation 2446939). Muggia at the Slovenian border: the Parenzana page and the borders file. 2026-12-11: route codes replaced by names.",
+  "name": "Ciclovia del Mare Adriatico",
   "from": "Muggia",
   "to": "Lignano Sabbiadoro",
-  "title": "FVG 2: Muggia to Lignano Sabbiadoro",
+  "title": "Ciclovia del Mare Adriatico: Muggia to Lignano",
   "lede": "155 km along the Adriatic side of Friuli Venezia Giulia, from Muggia past Trieste and Grado to Lignano Sabbiadoro.",
-  "intro": "FVG 2, the Ciclovia del Mare Adriatico, starts at sea level in Muggia, by the Slovenian border. You ride through Trieste, then up to the highest point, only 89 m, by Duino around kilometre 33. From there the route comes back down through Monfalcone to Grado and turns inland to Aquileia. The last part takes you through a string of small municipalities to Lignano Sabbiadoro, 155 km and only about 170 m of climbing from the start.",
+  "intro": "The Ciclovia del Mare Adriatico, the Adriatic Sea cycle route, starts at sea level in Muggia, by the Slovenian border. You ride through Trieste, then up to the highest point, only 89 m, by Duino around kilometre 33. From there the route comes back down through Monfalcone to Grado and turns inland to Aquileia. The last part takes you through a string of small municipalities to Lignano Sabbiadoro, 155 km and only about 170 m of climbing from the start.",
   "towns": {
     "title": "Towns along the route",
     "body": "Trieste has 24 km from kilometre 7. Duino Aurisina follows with 11, and Grado has the longest stretch, 29 km from kilometre 60. Near the end, Precenicco has 13. In all the route crosses 21 municipalities."
@@ -30,6 +30,7 @@
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
   },
-  "seoDescription": "FVG 2 by bike, Muggia to Lignano Sabbiadoro: 155 km along the Adriatic side, almost flat. Where to stay, eat, refill water and fix your bike.",
-  "card": "Along the Adriatic side of Friuli from Muggia to Lignano, almost flat."
+  "seoDescription": "Ciclovia del Mare Adriatico, the Adriatic Sea cycle route, Muggia to Lignano Sabbiadoro: 155 km, almost flat. Where to sleep, eat, refill and fix your bike.",
+  "card": "Along the Adriatic side of Friuli from Muggia to Lignano, almost flat.",
+  "seoTitle": "Ciclovia del Mare Adriatico: Muggia to Lignano, 155 km | Zyflow"
 }

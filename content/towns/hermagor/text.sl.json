@@ -1,11 +1,11 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it. 2026-12-11: route codes replaced by names.",
   "lede": "Ravno po dolini ali več kot 1.000 m navzgor do planin.",
-  "intro": "Šmohor leži na 602 m nadmorske višine, občina pa nosi ime po mestu in Preseškem jezeru. Ziljska kolesarska pot R3 pride sem 21 km po začetku v kraju Kötschach-Mauthen in se nato položno spušča naprej po dolini proti Beljaku. Jezero ima svoj krog, iz mesta pa se poti za gorska kolesa vzpenjajo do planin in celo čez mejo v Italijo.",
+  "intro": "Šmohor leži na 602 m nadmorske višine, občina pa nosi ime po mestu in Preseškem jezeru. Ziljska kolesarska pot pride sem 21 km po začetku v kraju Kötschach-Mauthen in se nato položno spušča naprej po dolini proti Beljaku. Jezero ima svoj krog, iz mesta pa se poti za gorska kolesa vzpenjajo do planin in celo čez mejo v Italijo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "Hrbtenica je Ziljska kolesarska pot R3: 85 km od kraja Kötschach-Mauthen do Beljaka, s samo približno 50 m vzpona, ko sledi dolini navzdol. Presseggersee Radweg je 14 km dolg krog s približno 30 m vzpona. Weissensee-Radweg je 13 km dolga, skoraj ravna pot iz kraja Gitschtal. Vzponi so na poteh za gorska kolesa: tura Poludniger Alm in HP3 imata vsaka približno 1.090 m vzpona, HP3 pa te na 29 km pripelje do Tablje v Italiji. Skozi Šmohor vodi 7 označenih poti."
+    "body": "Hrbtenica je Ziljska kolesarska pot: 85 km od kraja Kötschach-Mauthen do Beljaka, s samo približno 50 m vzpona, ko sledi dolini navzdol. Presseggersee Radweg je 14 km dolg krog s približno 30 m vzpona. Weissensee-Radweg je 13 km dolga, skoraj ravna pot iz kraja Gitschtal. Vzponi so na poteh za gorska kolesa: tura Poludniger Alm in pot do Tablje imata vsaka približno 1.090 m vzpona, pot do Tablje pa te na 29 km pripelje v Italijo. Skozi Šmohor vodi 7 označenih poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",

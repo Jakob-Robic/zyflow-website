@@ -1,15 +1,15 @@
 {
  "status": "published",
- "_note": "Drafted 2026-11-30 from data.json (whole region: borders file, place files, OpenStreetMap routes, Open-Meteo climate) and the town pages. Lakes and rivers named only where a town's official name carries them. Needs a read before publishing. 2026-11-30: rewritten in the story style (wording only, same facts).",
+ "_note": "Drafted 2026-11-30 from data.json (whole region: borders file, place files, OpenStreetMap routes, Open-Meteo climate) and the town pages. Lakes and rivers named only where a town's official name carries them. Needs a read before publishing. 2026-11-30: rewritten in the story style (wording only, same facts). 2026-12-11: route codes replaced by names.",
  "seoTitle": "Cycling in Friuli Venezia Giulia: routes and towns | Zyflow",
  "seoDescription": "Cycling in Friuli Venezia Giulia, Italy: the Alpe Adria Radweg, the numbered FVG routes and the coast, where to base yourself and when to ride.",
  "sub": "From Tarvisio in the mountains to Trieste and Grado at sea level, on the Alpe Adria Radweg and the numbered FVG routes. Start in the mountains and ride down to the coast.",
  "card": "From Tarvisio to the coast, on the FVG routes.",
  "intro": [
-  "Friuli Venezia Giulia drops from the mountains at Tarvisio to the sea at Trieste and Grado, and the region numbers its own routes across it. FVG 1 is the Italian part of the Alpe Adria Radweg, 169 km from the border to the coast. FVG 3 keeps to the foot of the mountains, FVG 4 crosses the plains, FVG 6 follows the Tagliamento and FVG 2 rides the Adriatic side. EuroVelo 8 and the long Aida route pass through too.",
+  "Friuli Venezia Giulia drops from the mountains at Tarvisio to the sea at Trieste and Grado, and the region has its own routes across it. The Ciclovia Alpe Adria is the Italian part of the Alpe Adria Radweg, 169 km from the border to the coast. The Ciclovia Pedemontana keeps to the foot of the mountains, the Ciclovia delle Pianure crosses the plains, the Ciclovia del Tagliamento follows the river and the Ciclovia del Mare Adriatico rides the Adriatic side. EuroVelo 8 and the long Aida route pass through too.",
   "Start high in Tarvisio, at 754 m, or in Malborghetto Valbruna nearby. Udine, Cividale del Friuli, Gorizia and Aviano lie in between, and on the coast you have Monfalcone, Duino Aurisina, Trieste and Grado, where the Alpe Adria Radweg ends."
  ],
  "bases": {
-  "body": "Riding the Alpe Adria Radweg? Tarvisio and Udine sit right on it. For the coast and FVG 2, stay in Trieste or Grado. Every town below has its own page with routes, places to stay and eat, water and repair."
+  "body": "Riding the Alpe Adria Radweg? Tarvisio and Udine sit right on it. For the coast and the Ciclovia del Mare Adriatico, stay in Trieste or Grado. Every town below has its own page with routes, places to stay and eat, water and repair."
  }
 }
