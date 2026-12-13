@@ -343,12 +343,35 @@ const CACHE_DIR =
   process.env.IMAGE_CACHE === "off"
     ? null
     : process.env.IMAGE_CACHE_DIR || path.join(__dirname, "..", "..", ".vercel", "cache", "zyflow-images");
-const cacheStats = { hits: 0, misses: 0 };
+const cacheStats = { hits: 0, misses: 0, skipped: 0 };
+
+/**
+ * Encoding has a time budget, so a build with an empty cache still finishes. Vercel stops a
+ * build at 45 minutes, and its build cache is only kept after a build that succeeds: on
+ * 2026-12-13 a deploy found the cache empty, tried to encode every size of every photo and
+ * timed out, so the cache never refilled. Once the budget is spent, a photo whose sizes are
+ * all cached is still used as before; a photo with sizes still to encode keeps its original
+ * <img> for this deploy and is encoded by a later one. A photo already being encoded when the
+ * budget runs out is finished. IMAGE_ENCODE_BUDGET_MIN sets the minutes (default 30, 0 for no
+ * limit).
+ */
+const ENCODE_BUDGET_MIN = Number(process.env.IMAGE_ENCODE_BUDGET_MIN ?? 30);
+const ENCODE_BUDGET_MS = Number.isFinite(ENCODE_BUDGET_MIN) && ENCODE_BUDGET_MIN > 0 ? ENCODE_BUDGET_MIN * 60_000 : Infinity;
+let encodeDeadline = Infinity;
+
+function cacheKeyFile(hash, width, format) {
+  return path.join(CACHE_DIR, `${hash}-${width || "full"}-${format}-${ENCODE_SETTINGS}`);
+}
+
+function isCached(hash, width, format) {
+  if (!CACHE_DIR) return false;
+  const file = cacheKeyFile(hash, width, format);
+  return fs.existsSync(file) && fs.existsSync(`${file}.json`);
+}
 
 async function encodeVariantCached(input, hash, width, format) {
   if (!CACHE_DIR) return encodeVariant(input, width, format);
-  const key = `${hash}-${width || "full"}-${format}-${ENCODE_SETTINGS}`;
-  const file = path.join(CACHE_DIR, key);
+  const file = cacheKeyFile(hash, width, format);
   try {
     const meta = JSON.parse(fs.readFileSync(`${file}.json`, "utf8"));
     const data = fs.readFileSync(file);
@@ -416,6 +439,11 @@ async function buildRaster(dist, absFile, sitePath) {
   const fallbackFormat = hasAlpha ? "png" : meta.format === "webp" ? "webp" : "jpeg";
   const fallbackExt = fallbackFormat === "jpeg" ? "jpg" : fallbackFormat;
   jobs.push({ format: fallbackFormat, width: widths[widths.length - 1], fallback: true });
+
+  if (Date.now() > encodeDeadline && !jobs.every((job) => isCached(hash, job.width, job.format))) {
+    cacheStats.skipped++;
+    return null;
+  }
 
   const dir = path.join(dist, "assets", "images", "opt", hash);
   fs.mkdirSync(dir, { recursive: true });
@@ -574,6 +602,7 @@ function rewriteHtml(html, rasters, contours) {
 }
 
 async function optimizeImages(dist) {
+  encodeDeadline = Date.now() + ENCODE_BUDGET_MS;
   if (CACHE_DIR) {
     let found = 0;
     try {
@@ -608,7 +637,8 @@ async function optimizeImages(dist) {
     rasterJobs.push({ src, abs });
   }
   await mapPool(rasterJobs, 2, async (job) => {
-    rasters.set(job.src, await buildRaster(dist, job.abs, job.src));
+    const variant = await buildRaster(dist, job.abs, job.src);
+    if (variant) rasters.set(job.src, variant);
   });
 
   const contours = new Map();
@@ -659,6 +689,11 @@ async function optimizeImages(dist) {
     droppedBytes += size;
   }
 
+  if (cacheStats.skipped) {
+    console.warn(
+      `image encoding budget of ${ENCODE_BUDGET_MIN} min spent: ${cacheStats.skipped} photos keep their original file this deploy and are encoded by the next ones`
+    );
+  }
   const rasterBefore = [...rasters.values()].reduce((sum, item) => sum + item.before, 0);
   const rasterGenerated = [...rasters.values()].reduce((sum, item) => sum + item.generated, 0);
   const largestAvif = [...rasters.values()].reduce((sum, item) => sum + item.largestAvif, 0);
