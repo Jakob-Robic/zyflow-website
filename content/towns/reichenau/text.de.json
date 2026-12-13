@@ -1,15 +1,15 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Reichenau fährst, schläfst, isst und Wasser auffüllst.",
-  "intro": "Reichenau liegt auf 1.095 m Seehöhe. Eine beschilderte Radroute führt durch Reichenau: Turracher Radweg (R2C). Du hast die Wahl zwischen 10 geprüften Unterkünften und 8 Lokalen, und an 16 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "intro": "Reichenau liegt auf 1.095 m Seehöhe. Eine beschilderte Radroute führt durch Reichenau: Turracher Radweg. Du hast die Wahl zwischen 10 geprüften Unterkünften und 8 Lokalen, und an 16 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Reichenau",
-    "body": "Eine beschilderte Route führt durch Reichenau, also folgst du einfach den Schildern aus dem Ort. Von den 34 km der Route Turracher Radweg (R2C) verlaufen 8 durch die Gemeinde."
+    "body": "Eine beschilderte Route führt durch Reichenau, also folgst du einfach den Schildern aus dem Ort. Von den 34 km der Route Turracher Radweg verlaufen 8 durch die Gemeinde."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",
-    "body": "In Reichenau hast du 10 geprüfte Unterkünfte. Quercus Appartements liegt 40 Meter von der Route Turracher Radweg (R2C) entfernt."
+    "body": "In Reichenau hast du 10 geprüfte Unterkünfte. Quercus Appartements liegt 40 Meter von der Route Turracher Radweg entfernt."
   },
   "food": {
     "title": "Wo du einkehrst",

@@ -1,15 +1,15 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo. 2026-12-11: route codes replaced by names.",
   "lede": "Izberi reko: Sočo navzgor ali Vipavo proti vzhodu.",
-  "intro": "Nova Gorica leži ob meji z Italijo, kjer Soča zapusti hribe in se proti vzhodu odpre Vipavska dolina. G1 (Soška kolesarska pot) sledi Soči, lokalna pot Vipava (Učna pot ob reki Vipavi) pa te ob svoji reki popelje proti vzhodu. Skozi mesto peljeta tudi mednarodna cestna pot Bimobis in državna pot D7. Solkan, Kromberk, Ozeljan, Branik in Banjška planota spadajo pod Novo Gorico.",
+  "intro": "Nova Gorica leži ob meji z Italijo, kjer Soča zapusti hribe in se proti vzhodu odpre Vipavska dolina. Soška kolesarska pot sledi reki, lokalna pot Vipava (Učna pot ob reki Vipavi) pa te ob svoji reki popelje proti vzhodu. Skozi mesto peljeta tudi mednarodna cestna pot Bimobis in državna pot od Robiča do Jelšan. Solkan, Kromberk, Ozeljan, Branik in Banjška planota spadajo pod Novo Gorico.",
   "routes": {
     "title": "Kolesarske poti skozi Novo Gorico",
-    "body": "Skozi Novo Gorico peljejo štiri označene poti, dve od njih ob rekah. G1 (Soška kolesarska pot) se drži Soče 15 km, od tega 7 km tu. Vipava (Učna pot ob reki Vipavi) je 48 km dolga lokalna pot ob Vipavi, od tega 13 km v Novi Gorici. Bimobis, mednarodna cestna pot, dolga 144 km, ima tu 12 km, D7, državna pot od Robiča čez Novo Gorico do Jelšan, pa 7 km."
+    "body": "Skozi Novo Gorico peljejo štiri označene poti, dve od njih ob rekah. Soška kolesarska pot se drži reke 15 km, od tega 7 km tu. Vipava (Učna pot ob reki Vipavi) je 48 km dolga lokalna pot ob Vipavi, od tega 13 km v Novi Gorici. Bimobis, mednarodna cestna pot, dolga 144 km, ima tu 12 km, državna pot od Robiča čez Novo Gorico do Jelšan pa 7 km."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Hotel Sabotin, nekdanji baročni dvorec, je 297 metrov od D7. V Solkanu ima Restavracija Primula sobe 210 metrov od Bimobisa. Želiš kolesariti po hribih nad Vipavsko dolino? Camp Park Lijak v Ozeljanu ima pumptrack in izposojo koles, 5,2 km od poti Vipava. Zgoraj na Banjški planoti ima DS Camping glamping hiške, konje in e-kolesa, 5,0 km od Bimobisa. Skupaj je tu 20 nastanitev."
+    "body": "Hotel Sabotin, nekdanji baročni dvorec, je 297 metrov od državne poti proti Jelšanam. V Solkanu ima Restavracija Primula sobe 210 metrov od Bimobisa. Želiš kolesariti po hribih nad Vipavsko dolino? Camp Park Lijak v Ozeljanu ima pumptrack in izposojo koles, 5,2 km od poti Vipava. Zgoraj na Banjški planoti ima DS Camping glamping hiške, konje in e-kolesa, 5,0 km od Bimobisa. Skupaj je tu 20 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",

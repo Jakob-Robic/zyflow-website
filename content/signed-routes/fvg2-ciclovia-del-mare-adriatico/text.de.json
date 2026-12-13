@@ -1,12 +1,12 @@
 {
   "status": "draft",
-  "_note": "Entwurf vom 2026-11-30 aus data.json der Route. Vor dem Veröffentlichen von jemandem lesen lassen, der die Route kennt, und von einer deutschen Muttersprachlerin. Der Anstieg ist eine Schätzung aus Geländedaten. Sources: Route data (OpenStreetMap relation 2446939). Muggia at the Slovenian border: the Parenzana page and the borders file.",
-  "name": "FVG 2 Ciclovia del Mare Adriatico",
+  "_note": "Entwurf vom 2026-11-30 aus data.json der Route. Vor dem Veröffentlichen von jemandem lesen lassen, der die Route kennt, und von einer deutschen Muttersprachlerin. Der Anstieg ist eine Schätzung aus Geländedaten. Sources: Route data (OpenStreetMap relation 2446939). Muggia at the Slovenian border: the Parenzana page and the borders file. 2026-12-11: route codes replaced by names.",
+  "name": "Ciclovia del Mare Adriatico",
   "from": "Muggia",
   "to": "Lignano Sabbiadoro",
-  "title": "FVG 2: Muggia nach Lignano Sabbiadoro",
+  "title": "Ciclovia del Mare Adriatico: Muggia nach Lignano",
   "lede": "155 km entlang der Adriaseite von Friaul-Julisch Venetien, von Muggia nach Lignano Sabbiadoro, fast flach.",
-  "intro": "Die FVG 2, Ciclovia del Mare Adriatico, führt 155 km von Muggia an der slowenischen Grenze über Triest, Duino Aurisina, Monfalcone, Grado und Aquileia nach Lignano Sabbiadoro. Sie ist fast flach: etwa 170 m Anstieg, der höchste Punkt liegt auf 89 m bei Duino.",
+  "intro": "Die Ciclovia del Mare Adriatico führt 155 km von Muggia an der slowenischen Grenze über Triest, Duino Aurisina, Monfalcone, Grado und Aquileia nach Lignano Sabbiadoro. Sie ist fast flach: etwa 170 m Anstieg, der höchste Punkt liegt auf 89 m bei Duino.",
   "towns": {
     "title": "Orte entlang der Route",
     "body": "21 Gemeinden teilen sich die Route. Grado hat das längste Stück, 29 km ab Kilometer 60. Triest folgt mit 24 km, Precenicco mit 13 und Duino Aurisina mit 11."
@@ -30,6 +30,7 @@
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
   },
-  "seoDescription": "FVG 2 mit dem Rad, von Muggia nach Lignano Sabbiadoro: 155 km an der Adria, fast flach. Wo du schläfst, isst, Wasser auffüllst und reparierst.",
-  "card": "Entlang der Adria in Friaul von Muggia nach Lignano, fast flach."
+  "seoDescription": "Ciclovia del Mare Adriatico mit dem Rad, von Muggia nach Lignano Sabbiadoro: 155 km, fast flach. Wo du schläfst, isst, Wasser auffüllst und reparierst.",
+  "card": "Entlang der Adria in Friaul von Muggia nach Lignano, fast flach.",
+  "seoTitle": "Ciclovia del Mare Adriatico: Muggia nach Lignano | Zyflow"
 }

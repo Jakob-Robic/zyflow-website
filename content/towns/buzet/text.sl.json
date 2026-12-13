@@ -1,15 +1,15 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Buzetu.",
-  "intro": "Buzet leži na 151 m nadmorske višine. V Buzetu so 3 označene kolesarske poti, med njimi EuroVelo 9 v Istri in Po obroncima Ćićarije (503). Izbiraš lahko med 9 preverjenimi nastanitvami in 12 lokali, bidon pa napolniš na 15 javnih točkah s pitno vodo.",
+  "intro": "Buzet leži na 151 m nadmorske višine. V Buzetu so 3 označene kolesarske poti, med njimi EuroVelo 9 v Istri in Po obroncima Ćićarije. Izbiraš lahko med 9 preverjenimi nastanitvami in 12 lokali, bidon pa napolniš na 15 javnih točkah s pitno vodo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Buzetu vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 125 km poti EuroVelo 9 v Istri jih skozi občino vodi 19. Od 45 km poti Po obroncima Ćićarije (503) jih skozi občino vodi 12. Od 96 km poti 98 KM FOR 98 VIEWS (281) jih skozi občino vodi 6. Ena od njih je označena za gorsko kolo."
+    "body": "V Buzetu vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 125 km poti EuroVelo 9 v Istri jih skozi občino vodi 19. Od 45 km poti Po obroncima Ćićarije jih skozi občino vodi 12. Od 96 km poti 98 KM FOR 98 VIEWS jih skozi občino vodi 6. Ena od njih je označena za gorsko kolo."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Buzetu imaš 9 preverjenih nastanitev. Roža je 110 metrov od poti Po obroncima Ćićarije (503). Hotel Vela Vrata je 250 metrov od poti EuroVelo 9 v Istri."
+    "body": "V Buzetu imaš 9 preverjenih nastanitev. Roža je 110 metrov od poti Po obroncima Ćićarije. Hotel Vela Vrata je 250 metrov od poti EuroVelo 9 v Istri."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",

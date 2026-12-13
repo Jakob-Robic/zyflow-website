@@ -1,11 +1,11 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo. 2026-12-11: route codes replaced by names.",
   "lede": "Po označeni poti lahko kreneš v skoraj vsako smer.",
-  "intro": "Ljubljana je slovenska prestolnica, zgrajena ob Ljubljanici pod grajskim hribom. Tu se srečajo dolge poti. D2 pripelje iz Rateč in se konča v mestu, Jakobova pot pelje skozi na polovici med Brežicami in Trstom, njen gorenjski in prekmursko-štajerski krak pa se tu začneta ali končata. Dve poti mesta sploh ne zapustita: Pot spominov in tovarištva in Plečnikova pot.",
+  "intro": "Ljubljana je slovenska prestolnica, zgrajena ob Ljubljanici pod grajskim hribom. Tu se srečajo dolge poti. Savska kolesarska pot pripelje iz Rateč in se konča v mestu, Jakobova pot pelje skozi na polovici med Brežicami in Trstom, njen gorenjski in prekmursko-štajerski krak pa se tu začneta ali končata. Dve poti mesta sploh ne zapustita: Pot spominov in tovarištva in Plečnikova pot.",
   "routes": {
     "title": "Kolesarske poti skozi Ljubljano",
-    "body": "Skozi Ljubljano pelje 14 označenih poti, zato lahko mesto po označeni poti zapustiš v skoraj vsako smer. D2 poveže mesto z Ratečami, 96 km po savski dolini navzgor. D1 te v 30 km pripelje jugozahodno do Vrhnike, G3 pa vodi 52 km proti Škofji Loki in Cerknu. Jakobova pot prečka mesto na svojih 299 km od Brežic do Trsta. Če želiš ostati v mestu, se zapelji po Poti spominov in tovarištva, ki vseh 33 km ostane v mestu, ali po 19 km dolgi Plečnikovi poti. Za cel dan na kolesu Ljubljančanka meri 71 km s 460 m vzpona."
+    "body": "Skozi Ljubljano pelje 14 označenih poti, zato lahko mesto po označeni poti zapustiš v skoraj vsako smer. Savska kolesarska pot poveže mesto z Ratečami, 96 km po dolini navzgor. Pot do Vrhnike te v 30 km pripelje jugozahodno, pot do Želina pa vodi 52 km proti Škofji Loki in Cerknu. Jakobova pot prečka mesto na svojih 299 km od Brežic do Trsta. Če želiš ostati v mestu, se zapelji po Poti spominov in tovarištva, ki vseh 33 km ostane v mestu, ali po 19 km dolgi Plečnikovi poti. Za cel dan na kolesu Ljubljančanka meri 71 km s 460 m vzpona."
   },
   "stays": {
     "title": "Kje prespati s kolesom",

@@ -1,11 +1,11 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Škocjanu v Podjuni.",
-  "intro": "Škocjan v Podjuni leži ob Klopinjskem jezeru, na 442 m nadmorske višine. V Škocjanu v Podjuni je 6 označenih kolesarskih poti, med njimi Dravska kolesarska pot R1. Izbiraš lahko med 50 preverjenimi nastanitvami in 9 lokali, bidon pa napolniš na 17 javnih točkah s pitno vodo.",
+  "intro": "Škocjan v Podjuni leži ob Klopinjskem jezeru, na 442 m nadmorske višine. V Škocjanu v Podjuni je 6 označenih kolesarskih poti, med njimi Dravska kolesarska pot. Izbiraš lahko med 50 preverjenimi nastanitvami in 9 lokali, bidon pa napolniš na 17 javnih točkah s pitno vodo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Škocjanu v Podjuni vodi 6 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 221 km poti Dravska kolesarska pot R1 jih skozi občino vodi 4. Poleg teh je še 5 lokalnih poti."
+    "body": "V Škocjanu v Podjuni vodi 6 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 221 km Dravske kolesarske poti jih skozi občino vodi 4. Poleg teh je še 5 lokalnih poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",

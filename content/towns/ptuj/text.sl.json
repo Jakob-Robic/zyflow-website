@@ -1,11 +1,11 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo. 2026-12-11: route codes replaced by names.",
   "lede": "Zapelji ob reki pod gradom, prespi pa v starem mestnem jedru.",
-  "intro": "Ptuj, ki ga pogosto imenujejo najstarejše mesto v Sloveniji, leži ob Dravi pod svojim gradom. Dravska kolesarska pot ob reki pelje skozenj, gorvodno proti Mariboru in dolvodno proti Ormožu. Prekmursko-štajerski krak Jakobove poti prečka središče na poti proti vzhodu, LAS-8 pa je kratka lokalna pot.",
+  "intro": "Ptuj, ki ga pogosto imenujejo najstarejše mesto v Sloveniji, leži ob Dravi pod svojim gradom. Dravska kolesarska pot ob reki pelje skozenj, gorvodno proti Mariboru in dolvodno proti Ormožu. Prekmursko-štajerski krak Jakobove poti prečka središče na poti proti vzhodu, tu pa je še kratka lokalna pot.",
   "routes": {
     "title": "Kolesarske poti skozi Ptuj",
-    "body": "Skozi Ptuj peljejo tri označene poti, dve od njih sta dolgi. Dravska kolesarska pot meri 147 km ob reki od Središča ob Dravi do Dravograda; tu jih prevoziš 17, Maribor pa je 24 km gorvodno. Jakobova pot pripelje s Hajdine in pelje skozi središče na svojih 261 km od Ljubljane do Kobilja. LAS-8 je lokalna pot, dolga 16 km."
+    "body": "Skozi Ptuj peljejo tri označene poti, dve od njih sta dolgi. Dravska kolesarska pot meri 147 km ob reki od Središča ob Dravi do Dravograda; tu jih prevoziš 17, Maribor pa je 24 km gorvodno. Jakobova pot pripelje s Hajdine in pelje skozi središče na svojih 261 km od Ljubljane do Kobilja. Tretja je lokalna pot, dolga 16 km."
   },
   "stays": {
     "title": "Kje prespati s kolesom",

@@ -1,11 +1,11 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: preoblikovano kot vzorec v slogu zgodbe, ki ga je Jakob odobril 30. 11. 2026: ista dejstva in polja, le besedilo. Ne generiraj znova čez to besedilo.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: preoblikovano kot vzorec v slogu zgodbe, ki ga je Jakob odobril 30. 11. 2026: ista dejstva in polja, le besedilo. Ne generiraj znova čez to besedilo. 2026-12-11: route codes replaced by names.",
   "lede": "Kjer se srečajo tri dolge poti: kje kolesariti, prespati in se ustaviti.",
   "intro": "Beljak leži ob Dravi, na 501 m nadmorske višine, in tu se srečajo tri dolge poti. Po poti Alpe Adria Radweg prideš v mesto na 191. kilometru, približno na polovici med Salzburgom in Gradežem. Dravska kolesarska pot pelje ob reki naravnost skozi mesto, Ziljska kolesarska pot pa se tu konča, ko se spusti po Ziljski dolini. Zato je Beljak dober postanek na dolgi turi in dobro izhodišče za enodnevne izlete do bližnjih jezer.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "Kam zapelješ iz mesta, je odvisno od dneva, ki si ga želiš. Po poti Alpe Adria Radweg proti jugu prestopiš v Italijo pri Trbižu. Po Dravski kolesarski poti R1 ostaneš ob reki: 221 km od tirolske meje do Labota, večinoma navzdol. Ziljska kolesarska pot R3 pride 85 km po Ziljski dolini iz kraja Kötschach-Mauthen in je skoraj ravna. Za vožnjo ob jezeru izberi Ossiacher See Radweg, 47 km do Celovca s približno 120 m vzpona. Z gorskim kolesom izberi Burg Tour, 16 km dolg krog s približno 290 m vzpona. Skupaj skozi Beljak vodi 11 označenih poti."
+    "body": "Kam zapelješ iz mesta, je odvisno od dneva, ki si ga želiš. Po poti Alpe Adria Radweg proti jugu prestopiš v Italijo pri Trbižu. Po Dravski kolesarski poti ostaneš ob reki: 221 km od tirolske meje do Labota, večinoma navzdol. Ziljska kolesarska pot pride 85 km po Ziljski dolini iz kraja Kötschach-Mauthen in je skoraj ravna. Za vožnjo ob jezeru izberi Ossiacher See Radweg, 47 km do Celovca s približno 120 m vzpona. Z gorskim kolesom izberi Burg Tour, 16 km dolg krog s približno 290 m vzpona. Skupaj skozi Beljak vodi 11 označenih poti."
   },
   "stays": {
     "title": "Kje prespati s kolesom",

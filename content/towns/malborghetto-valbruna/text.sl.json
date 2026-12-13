@@ -1,11 +1,11 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v občini Naborjet Ovčja vas.",
-  "intro": "Naborjet Ovčja vas leži na 721 m nadmorske višine. V občini Naborjet Ovčja vas so 3 označene kolesarske poti, med njimi Alpe Adria Radweg in Ciclovia Alpe Adria (FVG 1). Izbiraš lahko med 9 preverjenimi nastanitvami in 12 lokali, bidon pa napolniš na 19 javnih točkah s pitno vodo.",
+  "intro": "Naborjet Ovčja vas leži na 721 m nadmorske višine. V občini Naborjet Ovčja vas so 3 označene kolesarske poti, med njimi Alpe Adria Radweg in Ciclovia Alpe Adria. Izbiraš lahko med 9 preverjenimi nastanitvami in 12 lokali, bidon pa napolniš na 19 javnih točkah s pitno vodo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V občini Naborjet Ovčja vas vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 381 km poti Alpe Adria Radweg jih skozi občino vodi 10. Od 170 km poti Ciclovia Alpe Adria (FVG 1) jih skozi občino vodi 10. Poleg teh je še 1 lokalna pot. Ena od njih je označena za gorsko kolo."
+    "body": "V občini Naborjet Ovčja vas vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 381 km poti Alpe Adria Radweg jih skozi občino vodi 10. Od 170 km poti Ciclovia Alpe Adria jih skozi občino vodi 10. Poleg teh je še 1 lokalna pot. Ena od njih je označena za gorsko kolo."
   },
   "stays": {
     "title": "Kje prespati s kolesom",

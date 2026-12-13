@@ -1,19 +1,19 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo. 2026-12-11: route codes replaced by names.",
   "lede": "Ravnina je lahka vožnja, Krvavec pa je pravi vzpon.",
-  "intro": "Cerklje na Gorenjskem ležijo na ravnini pod Krvavcem, med Kranjem in Kamnikom, v občini pa je tudi Letališče Ljubljana na Brniku. Spodaj na ravnini se pelješ lahko, G7 pa te popelje čeznjo od Kranja proti Kamniku. Cesta na Krvavec je drug dan, pravi vzpon do smučišč. Tudi Vopovlje, Ambrož pod Krvavcem in Štefanja Gora spadajo pod Cerklje.",
+  "intro": "Cerklje na Gorenjskem ležijo na ravnini pod Krvavcem, med Kranjem in Kamnikom, v občini pa je tudi Letališče Ljubljana na Brniku. Spodaj na ravnini se pelješ lahko, pot od Kranja do Kamnika pa te popelje čeznjo. Cesta na Krvavec je drug dan, pravi vzpon do smučišč. Tudi Vopovlje, Ambrož pod Krvavcem in Štefanja Gora spadajo pod Cerklje.",
   "routes": {
     "title": "Kolesarske poti skozi Cerklje",
-    "body": "Tu slediš G7: 14 od njenih 32 km med Kranjem in Kamnikom pelje skozi Cerklje. LG4, lokalna pot od Križ do Velesovega, je dolga 20 km, v občini pa ima 2 km. Za cel dan na kolesu je Kamničanka lahka tura, dolga 72 km, s 254 m vzpona."
+    "body": "Tu slediš poti od Kranja do Kamnika: 14 od njenih 32 km pelje skozi Cerklje. Lokalna pot od Križ do Velesovega je dolga 20 km, v občini pa ima 2 km. Za cel dan na kolesu je Kamničanka lahka tura, dolga 72 km, s 254 m vzpona."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "Če spiš spodaj, si blizu G7. Sobe in apartmaji Jana v Vopovljah so 2,2 km od poti in 4 km od letališča. Pr Ambružarju, turistična kmetija v Ambrožu pod Krvavcem, je 2,3 km od nje. Hotel Krvavec, Hotel Rozka in Apartma Krvavec so ob smučiščih, več kot 4 km od G7 in na koncu dolgega vzpona. V Cerkljah je 8 nastanitev."
+    "body": "Če spiš spodaj, si blizu poti od Kranja do Kamnika. Sobe in apartmaji Jana v Vopovljah so 2,2 km od poti in 4 km od letališča. Pr Ambružarju, turistična kmetija v Ambrožu pod Krvavcem, je 2,3 km od nje. Hotel Krvavec, Hotel Rozka in Apartma Krvavec so ob smučiščih, več kot 4 km od poti in na koncu dolgega vzpona. V Cerkljah je 8 nastanitev."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ob G7 je Pizzerija Pod Jenkovo lipo 40 metrov od poti, odprta vsak dan od 10.00 do 21.00. Gostilna pod Krvavcem, družinska gostilna od leta 1958, kuha po sezoni, 820 metrov od G7. Za kmečko mizo je na Štefanji Gori Kmečki turizem Pri Mežnarju, odprt vsak dan od 8.00 do 20.00, 1,2 km od poti in v klanec. Odletiš z Brnika? Lolita Sweet & Salty je v javnem delu potniškega terminala. Skupaj je tu 8 krajev, kjer lahko ješ."
+    "body": "Ob poti od Kranja do Kamnika je Pizzerija Pod Jenkovo lipo 40 metrov od poti, odprta vsak dan od 10.00 do 21.00. Gostilna pod Krvavcem, družinska gostilna od leta 1958, kuha po sezoni, 820 metrov od poti. Za kmečko mizo je na Štefanji Gori Kmečki turizem Pri Mežnarju, odprt vsak dan od 8.00 do 20.00, 1,2 km od poti in v klanec. Odletiš z Brnika? Lolita Sweet & Salty je v javnem delu potniškega terminala. Skupaj je tu 8 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Trije lahki postanki so blizu G7 med Kranjem in Kamnikom. Grad Strmol je 340 metrov od poti. Grad Kamen nad Adergasom, nekdanji grad nad vasjo, je 170 metrov stran, Šmajčevo znamenje pa 160 metrov."
+    "body": "Trije lahki postanki so blizu poti med Kranjem in Kamnikom. Grad Strmol je 340 metrov od poti. Grad Kamen nad Adergasom, nekdanji grad nad vasjo, je 170 metrov stran, Šmajčevo znamenje pa 160 metrov."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

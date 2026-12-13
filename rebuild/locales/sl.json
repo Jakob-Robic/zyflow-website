@@ -81,43 +81,43 @@
         "description": "Jezerski vrh do Ankove planine z razgledom na Ravensko Kočno: 18,2 km in 457 m vzpona. Odpri pot v aplikaciji Zyflow."
       },
       "tour-k11-planine-pod-kosuto": {
-        "title": "K11 Planine pod Košuto: alpski dan iz Tržiča | Zyflow",
+        "title": "Planine pod Košuto s kolesom: alpski dan iz Tržiča | Zyflow",
         "description": "Iz Tržiča skozi Dovžanovo sotesko na planine pod Košuto: Pungrat, Šija in Kofce. Za to turo si vzemi cel dan. Odpri pot v aplikaciji Zyflow."
       },
       "tour-k16-trzic-jezersko": {
-        "title": "Od Tržiča do Jezerskega | Zyflow",
+        "title": "Od Tržiča do Jezerskega s kolesom po gozdnih cestah | Zyflow",
         "description": "Iz Tržiča na sedlo ob avstrijski meji in navzdol na Spodnje Jezersko. Pot je enosmerna, zato povratek načrtuj vnaprej. Odpri pot v aplikaciji Zyflow."
       },
       "tour-k21-dom-pod-storzicem": {
-        "title": "K21 Dom pod Storžičem: vzpon iz Tržiča | Zyflow",
+        "title": "Dom pod Storžičem s kolesom: vzpon iz Tržiča | Zyflow",
         "description": "Iz Tržiča skozi Lom pod Storžičem in po dolini do Doma pod Storžičem. Po počitku pri koči se vrneš po isti poti. Odpri pot v aplikaciji Zyflow."
       },
       "tour-k35-prelaz-ljubelj": {
-        "title": "Prelaz Ljubelj | Zyflow",
+        "title": "Prelaz Ljubelj s kolesom iz Tržiča (26 km, 900 m) | Zyflow",
         "description": "Iz Tržiča skozi Podljubelj in po stari cesti, zaprti za promet, v trinajstih ovinkih na prelaz Ljubelj s kočo na vrhu. Odpri pot v aplikaciji Zyflow."
       },
       "tour-k42-roznovenska": {
-        "title": "K42 Rožnovenska pot: vasi južno od Tržiča | Zyflow",
+        "title": "Rožnovenska pot s kolesom: vasi južno od Tržiča | Zyflow",
         "description": "Gozdne poti in mirne vasi južno od Tržiča, nato po oznakah Rožnovenske poti čez potok Strašnik in nazaj v mesto. Odpri pot v aplikaciji Zyflow."
       },
       "tour-k43-dobrca": {
-        "title": "K43 Dobrča: alpska tura iz Tržiča | Zyflow",
+        "title": "Dobrča s kolesom: alpska tura iz Tržiča | Zyflow",
         "description": "Iz Tržiča po gorenjskem balkonu in po gozdni cesti do koče na Dobrči, s pogledom skoraj na vse strani. Domov mimo dveh planin. Odpri pot v aplikaciji Zyflow."
       },
       "tour-k51-udin-borst": {
-        "title": "K51 Udin boršt: makadamski krog iz Tržiča | Zyflow",
+        "title": "Udin boršt s kolesom: makadamski krog iz Tržiča | Zyflow",
         "description": "Najprej okoli Udin boršta skozi Retnje, Duplje in Strahinj, z gorami za drevesi, nato po makadamu čez gozd in nazaj v Križe. Odpri pot v aplikaciji Zyflow."
       },
       "tour-k52-pot-treh-zvonov": {
-        "title": "K52 Pot treh zvonov: lahek krog iz Križ | Zyflow",
+        "title": "Pot treh zvonov: lahek kolesarski krog iz Križ | Zyflow",
         "description": "Najlažja tržiška tura: iz Križ v gozd Udin boršt, mimo vseh treh zvonov in čez travnike do stare lipe v Žiganji vasi. Odpri pot v aplikaciji Zyflow."
       },
       "tour-k53-kriva-jelka": {
-        "title": "K53 Kriva jelka: makadam iz Tržiča | Zyflow",
+        "title": "Kriva jelka s kolesom: makadam iz Tržiča | Zyflow",
         "description": "Iz Tržiča skozi vasi ob robu Udin boršta, nato v gozd do Krive jelke, znane ukrivljene jelke, in domov skozi Križe. Odpri pot v aplikaciji Zyflow."
       },
       "tour-k55-gozd-udin-borst": {
-        "title": "Od Gozda do Udinega boršta | Zyflow",
+        "title": "Od Gozda do Udinega boršta s kolesom po makadamu | Zyflow",
         "description": "Po makadamu iz Križ do zaselka Gozd pod Kriško goro, nato čez travnike in gozd ter skozi Udin boršt mimo Krive jelke domov. Odpri pot v aplikaciji Zyflow."
       },
       "tour-kamnicanka": {
@@ -1748,12 +1748,12 @@
       "distanceHtml": "39,7 <span>km</span>",
       "elevationHtml": "1740 <span>m</span>",
       "difficulty": "Zahtevno",
-      "intro": "K11 je velik dan v Tržiču. Skozi Dovžanovo sotesko se odpelješ v Jelendol in Medvodje, se povzpneš v gozd in nato povežeš tri planine pod grebenom Košute: Pungrat, Šijo in Kofce. Spust te pripelje proti Ravnam in skozi sotesko nazaj v mesto. S 1740 m vzpona si zanj vzemi ves dan.",
+      "intro": "Ta tura je velik dan v Tržiču. Skozi Dovžanovo sotesko se odpelješ v Jelendol in Medvodje, se povzpneš v gozd in nato povežeš tri planine pod grebenom Košute: Pungrat, Šijo in Kofce. Spust te pripelje proti Ravnam in skozi sotesko nazaj v mesto. S 1740 m vzpona si zanj vzemi ves dan.",
       "asideNote": "Alpska · Visit Tržič · K11",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "K11 Planine pod Košuto: alpski dan iz Tržiča | Zyflow",
+      "metaTitle": "Planine pod Košuto s kolesom: alpski dan iz Tržiča | Zyflow",
       "metaDescription": "Iz Tržiča skozi Dovžanovo sotesko na planine pod Košuto: Pungrat, Šija in Kofce. Za to turo si vzemi cel dan. Odpri pot v aplikaciji Zyflow.",
       "climb": "1740 m",
       "climbLabel": "Višinci",
@@ -1791,12 +1791,12 @@
       "distanceHtml": "28,1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Zahtevno",
-      "intro": "K16 te pelje iz ene doline v drugo. Iz Tržiča skozi Dovžanovo sotesko prideš do Medvodja, obkrožiš Bukov hrib, se povzpneš na sedlo tik ob avstrijski meji in se mimo ostankov karavle Pečovnik spustiš na Spodnje Jezersko. Tam se tura konča, zato pot domov načrtuj, preden se odpraviš.",
+      "intro": "Ta tura te pelje iz ene doline v drugo. Iz Tržiča skozi Dovžanovo sotesko prideš do Medvodja, obkrožiš Bukov hrib, se povzpneš na sedlo tik ob avstrijski meji in se mimo ostankov karavle Pečovnik spustiš na Spodnje Jezersko. Tam se tura konča, zato pot domov načrtuj, preden se odpraviš.",
       "asideNote": "Alpska · Visit Tržič · K16",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "K16 od Tržiča do Jezerskega | Zyflow",
+      "metaTitle": "Od Tržiča do Jezerskega s kolesom po gozdnih cestah | Zyflow",
       "metaDescription": "Iz Tržiča na sedlo ob avstrijski meji in navzdol na Spodnje Jezersko. Pot je enosmerna, zato povratek načrtuj vnaprej. Odpri pot v aplikaciji Zyflow.",
       "climb": "1299 m",
       "climbLabel": "Višinci",
@@ -1809,7 +1809,7 @@
       "sections": [
         {
           "title": "Iz Tržiča do Medvodja",
-          "body": "Začetek je enak kot pri K11: skozi Dovžanovo sotesko, nato blago ob Tržiški Bistrici do Jelendola in po makadamu po dolini do Medvodja.",
+          "body": "Začetek je enak kot pri turi na planine pod Košuto: skozi Dovžanovo sotesko, nato blago ob Tržiški Bistrici do Jelendola in po makadamu po dolini do Medvodja.",
           "body2": "V Medvodju pelji naravnost in po 1,1 km zavij desno proti Bukovemu hribu. Razgledna cesta ga obkroži, nato sledi še slabih 5 km vzpona, preden zapustiš cesto in po planinskih smerokazih kreneš na sedlo."
         },
         {
@@ -1820,7 +1820,7 @@
         {
           "title": "Pred vožnjo preveri",
           "body": "Visit Tržič opozarja, da je pot zaradi podrtega drevja težko prehodna, in vožnjo zaenkrat odsvetuje. Pred odhodom preveri njihovo stran.",
-          "body2": "K16 vodi v eno smer. Dogovori se za prevoz s Spodnjega Jezerskega ali se domov vrni po cesti čez Preddvor, Golnik in Križe, kar je še okrog 35 km."
+          "body2": "Ta tura vodi v eno smer. Dogovori se za prevoz s Spodnjega Jezerskega ali se domov vrni po cesti čez Preddvor, Golnik in Križe, kar je še okrog 35 km."
         }
       ]
     },
@@ -1834,12 +1834,12 @@
       "distanceHtml": "18,1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Zahtevno",
-      "intro": "K21 ima en cilj: Planinski dom pod Storžičem. Iz Tržiča se povzpneš do vasi Lom pod Storžičem, pelješ po široki zgornji dolini s Storžičem pred sabo in zadnji del opraviš po gozdni cesti ob potoku. Po postanku v domu se po isti poti spustiš nazaj.",
+      "intro": "Ta tura ima en cilj: Planinski dom pod Storžičem. Iz Tržiča se povzpneš do vasi Lom pod Storžičem, pelješ po široki zgornji dolini s Storžičem pred sabo in zadnji del opraviš po gozdni cesti ob potoku. Po postanku v domu se po isti poti spustiš nazaj.",
       "asideNote": "Alpska · Visit Tržič · K21",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "K21 Dom pod Storžičem: vzpon iz Tržiča | Zyflow",
+      "metaTitle": "Dom pod Storžičem s kolesom: vzpon iz Tržiča | Zyflow",
       "metaDescription": "Iz Tržiča skozi Lom pod Storžičem in po dolini do Doma pod Storžičem. Po počitku pri koči se vrneš po isti poti. Odpri pot v aplikaciji Zyflow.",
       "climb": "280 m",
       "climbLabel": "Višinci",
@@ -1877,12 +1877,12 @@
       "distanceHtml": "26 <span>km</span>",
       "elevationHtml": "900 <span>m</span>",
       "difficulty": "Srednje",
-      "intro": "K35 se po stari cesti povzpne na prelaz Ljubelj, najstarejši cestni prelaz v Evropi. Začneš v središču Tržiča, pelješ skozi Podljubelj in po kratkem, prometnem odseku glavne ceste, pred predorom pa zaviješ na staro cesto. Zadnjih 300 višinskih metrov je ponekod zelo strmih. Na vrhu počiješ v koči in se po isti cesti spustiš nazaj.",
+      "intro": "Ta tura se po stari cesti povzpne na prelaz Ljubelj, najstarejši cestni prelaz v Evropi. Začneš v središču Tržiča, pelješ skozi Podljubelj in po kratkem, prometnem odseku glavne ceste, pred predorom pa zaviješ na staro cesto. Zadnjih 300 višinskih metrov je ponekod zelo strmih. Na vrhu počiješ v koči in se po isti cesti spustiš nazaj.",
       "asideNote": "Alpska · Visit Tržič · K35 · 3 h",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "K35 Prelaz Ljubelj (26 km, 900 m) | Zyflow",
+      "metaTitle": "Prelaz Ljubelj s kolesom iz Tržiča (26 km, 900 m) | Zyflow",
       "metaDescription": "Iz Tržiča skozi Podljubelj in po stari cesti, zaprti za promet, v trinajstih ovinkih na prelaz Ljubelj s kočo na vrhu. Odpri pot v aplikaciji Zyflow.",
       "climb": "900 m",
       "climbLabel": "Višinci",
@@ -1906,7 +1906,7 @@
         {
           "title": "Preden se odpraviš",
           "body": "Preveri, ali je koča odprta: na vrhu je tvoj postanek za hrano. Za spust vzemi dodatno plast.",
-          "body2": "Odpri K35 v Zyflow in sledi zavojem z glavne ceste."
+          "body2": "Odpri turo v Zyflow in sledi zavojem z glavne ceste."
         }
       ]
     },
@@ -1920,12 +1920,12 @@
       "distanceHtml": "20,1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Lahko–srednje",
-      "intro": "K42 je krog po vaseh in gozdu tik južno od Tržiča. Skozi gozd se povzpneš na Hušico, pelješ skozi Brezje pri Tržiču, Leše in Peračico, nato pa slediš oznakam Rožnovenske poti čez potok Strašnik. Skozi Kovor in Loko se vrneš v mesto. Na nekaj kratkih odsekih boš kolo porinil.",
+      "intro": "To je krog po vaseh in gozdu tik južno od Tržiča. Skozi gozd se povzpneš na Hušico, pelješ skozi Brezje pri Tržiču, Leše in Peračico, nato pa slediš oznakam Rožnovenske poti čez potok Strašnik. Skozi Kovor in Loko se vrneš v mesto. Na nekaj kratkih odsekih boš kolo porinil.",
       "asideNote": "Turistična · Visit Tržič · K42",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "K42 Rožnovenska pot: vasi južno od Tržiča | Zyflow",
+      "metaTitle": "Rožnovenska pot s kolesom: vasi južno od Tržiča | Zyflow",
       "metaDescription": "Gozdne poti in mirne vasi južno od Tržiča, nato po oznakah Rožnovenske poti čez potok Strašnik in nazaj v mesto. Odpri pot v aplikaciji Zyflow.",
       "climb": "369 m",
       "climbLabel": "Višinci",
@@ -1949,7 +1949,7 @@
         {
           "title": "Dobro je vedeti",
           "body": "Na tem krogu se menjajo gozdne poti, makadam in asfalt.",
-          "body2": "Zavojev je veliko, posebej v gozdu, zato K42 pred začetkom odpri v Zyflow."
+          "body2": "Zavojev je veliko, posebej v gozdu, zato turo pred začetkom odpri v Zyflow."
         }
       ]
     },
@@ -1963,12 +1963,12 @@
       "distanceHtml": "26,9 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Zahtevno",
-      "intro": "K43 te pripelje do enega najširših razgledov okoli Tržiča. Skozi Bistrico pri Tržiču se povzpneš na Brezje pri Tržiču, pelješ po gorenjskem balkonu in nato zaviješ na gozdno cesto proti Dobrči. Od koče se spustiš mimo Lešanske in Bistriške planine nazaj na Brezje pri Tržiču in v mesto.",
+      "intro": "Ta tura te pripelje do enega najširših razgledov okoli Tržiča. Skozi Bistrico pri Tržiču se povzpneš na Brezje pri Tržiču, pelješ po gorenjskem balkonu in nato zaviješ na gozdno cesto proti Dobrči. Od koče se spustiš mimo Lešanske in Bistriške planine nazaj na Brezje pri Tržiču in v mesto.",
       "asideNote": "Alpska · Visit Tržič · K43",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "K43 Dobrča: alpska tura iz Tržiča | Zyflow",
+      "metaTitle": "Dobrča s kolesom: alpska tura iz Tržiča | Zyflow",
       "metaDescription": "Iz Tržiča po gorenjskem balkonu in po gozdni cesti do koče na Dobrči, s pogledom skoraj na vse strani. Domov mimo dveh planin. Odpri pot v aplikaciji Zyflow.",
       "climb": "1070 m",
       "climbLabel": "Višinci",
@@ -1991,8 +1991,8 @@
         },
         {
           "title": "Spust",
-          "body": "Spust se začne proti Lešanski planini in kmalu preide v vlako. Na Bistriški planini lahko izbereš zahtevnejši spust na Ravne (K43a) ali pa se po gozdni cesti spustiš do Brezij pri Tržiču in na glavni cesti zaviješ levo v Tržič.",
-          "body2": "Dolžina 26,9 km velja za osnovni krog brez K43a. V Zyflowu imaš pot pred sabo tudi na gozdnih cestah."
+          "body": "Spust se začne proti Lešanski planini in kmalu preide v vlako. Na Bistriški planini lahko izbereš zahtevnejši spust na Ravne ali pa se po gozdni cesti spustiš do Brezij pri Tržiču in na glavni cesti zaviješ levo v Tržič.",
+          "body2": "Dolžina 26,9 km velja za osnovni krog brez zahtevnejšega spusta na Ravne. V Zyflowu imaš pot pred sabo tudi na gozdnih cestah."
         }
       ]
     },
@@ -2006,12 +2006,12 @@
       "distanceHtml": "25,3 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Srednje",
-      "intro": "K51 gozd Udin boršt najprej obkroži, nato ga prečka. Iz Tržiča pelješ skozi vasi ob njegovem robu, Retnje, Duplje in Strahinj, z gozdom na levi in gorami za njim. Nato te makadam pelje čez gozd do Tenetiš, naprej mimo Letenic in Novak ter spet čez Udin boršt do Sebenj in Križ.",
+      "intro": "Ta krog gozd Udin boršt najprej obkroži, nato ga prečka. Iz Tržiča pelješ skozi vasi ob njegovem robu, Retnje, Duplje in Strahinj, z gozdom na levi in gorami za njim. Nato te makadam pelje čez gozd do Tenetiš, naprej mimo Letenic in Novak ter spet čez Udin boršt do Sebenj in Križ.",
       "asideNote": "Makadamska · Visit Tržič · K51",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "K51 Udin boršt: makadamski krog iz Tržiča | Zyflow",
+      "metaTitle": "Udin boršt s kolesom: makadamski krog iz Tržiča | Zyflow",
       "metaDescription": "Najprej okoli Udin boršta skozi Retnje, Duplje in Strahinj, z gorami za drevesi, nato po makadamu čez gozd in nazaj v Križe. Odpri pot v aplikaciji Zyflow.",
       "climb": "286 m",
       "climbLabel": "Višinci",
@@ -2049,12 +2049,12 @@
       "distanceHtml": "10 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Lahko",
-      "intro": "K52 je najkrajša in najlažja med tržiškimi turami. Iz Križ se odpelješ v Sebenje, se na kratko povzpneš v gozd Udin boršt in slediš oznakam Poti treh zvonov. Na poti srečaš vse tri zvonove, prečkaš travnike z razgledom na Kriško goro in Storžič, krog pa skleneš pod staro lipo v Žiganji vasi.",
+      "intro": "To je najkrajša in najlažja med tržiškimi turami. Iz Križ se odpelješ v Sebenje, se na kratko povzpneš v gozd Udin boršt in slediš oznakam Poti treh zvonov. Na poti srečaš vse tri zvonove, prečkaš travnike z razgledom na Kriško goro in Storžič, krog pa skleneš pod staro lipo v Žiganji vasi.",
       "asideNote": "Turistična · Visit Tržič · K52",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "K52 Pot treh zvonov: lahek krog iz Križ | Zyflow",
+      "metaTitle": "Pot treh zvonov: lahek kolesarski krog iz Križ | Zyflow",
       "metaDescription": "Najlažja tržiška tura: iz Križ v gozd Udin boršt, mimo vseh treh zvonov in čez travnike do stare lipe v Žiganji vasi. Odpri pot v aplikaciji Zyflow.",
       "climb": "144 m",
       "climbLabel": "Višinci",
@@ -2092,12 +2092,12 @@
       "distanceHtml": "24 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Lahko–srednje",
-      "intro": "K53 je vožnja do enega drevesa. Iz Tržiča slediš vasem ob robu Udin boršta do Strahinja, nato zaviješ v gozd in po 3,4 km prideš do Krive jelke. Od drevesa nadaljuješ do Žiganje vasi in se skozi Sebenje, Križe in Pristavo vrneš domov.",
+      "intro": "To je vožnja do enega drevesa. Iz Tržiča slediš vasem ob robu Udin boršta do Strahinja, nato zaviješ v gozd in po 3,4 km prideš do Krive jelke. Od drevesa nadaljuješ do Žiganje vasi in se skozi Sebenje, Križe in Pristavo vrneš domov.",
       "asideNote": "Makadamska · Visit Tržič · K53",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "K53 Kriva jelka: makadam iz Tržiča | Zyflow",
+      "metaTitle": "Kriva jelka s kolesom: makadam iz Tržiča | Zyflow",
       "metaDescription": "Iz Tržiča skozi vasi ob robu Udin boršta, nato v gozd do Krive jelke, znane ukrivljene jelke, in domov skozi Križe. Odpri pot v aplikaciji Zyflow.",
       "climb": "386 m",
       "climbLabel": "Višinci",
@@ -2110,7 +2110,7 @@
       "sections": [
         {
           "title": "Iz Tržiča do Strahinja",
-          "body": "Začetek je enak kot pri K51: iz Tržiča proti jugu do Pristave, po makadamu čez polje ter skozi Retnje in Breg ob Bistrici, z Udin borštom na levi.",
+          "body": "Začetek je enak kot pri krogu okoli Udin boršta: iz Tržiča proti jugu do Pristave, po makadamu čez polje ter skozi Retnje in Breg ob Bistrici, z Udin borštom na levi.",
           "body2": "Skozi Zgornje in Spodnje Duplje prideš v Strahinj, kjer se na koncu vasi konča asfalt. Po kratkem vzponu in spustu v križišču zavij levo in po 50 metrih si pri ribniku, prijetnem kraju za počitek."
         },
         {
@@ -2121,7 +2121,7 @@
         {
           "title": "Krajša različica",
           "body": "Za krajšo vožnjo začni in končaj v Križah, na parkirišču pri pokopališču ali pri osnovni šoli.",
-          "body2": "Si želiš več gozda? Tudi K51 in K55 vodita čez isti gozd. V Zyflow ju odpreš ob tej turi."
+          "body2": "Si želiš več gozda? Tudi krog okoli Udin boršta in tura na Gozd pod Kriško goro vodita čez isti gozd. V Zyflow ju odpreš ob tej turi."
         }
       ]
     },
@@ -2135,12 +2135,12 @@
       "distanceHtml": "26,9 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Srednje",
-      "intro": "K55 združi dve vrsti vožnje. Najprej se iz Križ po makadamu povzpneš na Poljano in naprej do zaselka Gozd pod Kriško goro. Nato se čez travnik in gozd spustiš proti Golniku, pelješ skozi Zalog in Goriče do Tenetiš ter čez Udin boršt mimo Krive jelke, preden te Žiganja vas in vaške ceste pripeljejo domov.",
+      "intro": "Ta tura združi dve vrsti vožnje. Najprej se iz Križ po makadamu povzpneš na Poljano in naprej do zaselka Gozd pod Kriško goro. Nato se čez travnik in gozd spustiš proti Golniku, pelješ skozi Zalog in Goriče do Tenetiš ter čez Udin boršt mimo Krive jelke, preden te Žiganja vas in vaške ceste pripeljejo domov.",
       "asideNote": "Makadamska · Visit Tržič · K55",
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "K55 od Gozda do Udinega boršta | Zyflow",
+      "metaTitle": "Od Gozda do Udinega boršta s kolesom po makadamu | Zyflow",
       "metaDescription": "Po makadamu iz Križ do zaselka Gozd pod Kriško goro, nato čez travnike in gozd ter skozi Udin boršt mimo Krive jelke domov. Odpri pot v aplikaciji Zyflow.",
       "climb": "763 m",
       "climbLabel": "Višinci",

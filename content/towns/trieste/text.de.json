@@ -1,6 +1,6 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Triest fährst, schläfst, isst und Wasser auffüllst.",
   "intro": "Triest liegt auf 2 m über dem Meer. Sechs beschilderte Radrouten führen durch Triest, darunter Etappe 8 der EuroVelo 8 in Italien und Aida. Du hast die Wahl zwischen 69 geprüften Unterkünften und 347 Lokalen, und an 249 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
@@ -9,7 +9,7 @@
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",
-    "body": "In Triest hast du 69 geprüfte Unterkünfte. DoubleTree by Hilton Trieste liegt 40 Meter von der Route Kolesarska Jakobova pot Slovenija Camino entfernt. Dependance Center Hotel liegt 50 Meter von der Route Ciclovia Variante del Carso (FVG2b) entfernt."
+    "body": "In Triest hast du 69 geprüfte Unterkünfte. DoubleTree by Hilton Trieste liegt 40 Meter von der Route Kolesarska Jakobova pot Slovenija Camino entfernt. Dependance Center Hotel liegt 50 Meter von der Route Ciclovia Variante del Carso entfernt."
   },
   "food": {
     "title": "Wo du einkehrst",

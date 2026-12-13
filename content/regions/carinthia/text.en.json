@@ -1,12 +1,12 @@
 {
  "status": "published",
- "_note": "Drafted 2026-11-30 from data.json (whole region: borders file, place files, OpenStreetMap routes, Open-Meteo climate) and the town pages. Lakes and rivers named only where a town's official name carries them. Needs a read before publishing. 2026-11-30: rewritten in the story style (wording only, same facts).",
+ "_note": "Drafted 2026-11-30 from data.json (whole region: borders file, place files, OpenStreetMap routes, Open-Meteo climate) and the town pages. Lakes and rivers named only where a town's official name carries them. Needs a read before publishing. 2026-11-30: rewritten in the story style (wording only, same facts). 2026-12-11: route codes replaced by names.",
  "seoTitle": "Cycling in Carinthia: routes, towns and when to go | Zyflow",
  "seoDescription": "Cycling in Carinthia, Austria: the Drauradweg, the Alpe Adria Radweg and the lake routes, where to base yourself and the best months to ride.",
  "sub": "Carinthia’s lakes and rivers, with the Drauradweg and the Alpe Adria Radweg running through them. Pick a lake town for easy days, or a town on the Drava for the long routes.",
  "card": "Lakes, the Drava and the Alpe Adria Radweg.",
  "intro": [
-  "The Drava runs right across Carinthia, and the Drauradweg R1 follows it for 221 km, all of them inside the region. The Alpe Adria Radweg crosses it too, 116 of its 381 km on the way to Italy, and the side valleys each have a route of their own: the Gailtal, the Mölltal, the Lavanttal and the Glan.",
+  "The Drava runs right across Carinthia, and the Drauradweg follows it for 221 km, all of them inside the region. The Alpe Adria Radweg crosses it too, 116 of its 381 km on the way to Italy, and the side valleys each have a route of their own: the Gailtal, the Mölltal, the Lavanttal and the Glan.",
   "For a base, you choose between a lake and the river. Klagenfurt, Velden and Pörtschach are on the Wörthersee, Millstatt and Seeboden on the Millstätter See, Finkenstein on the Faaker See and St. Kanzian on the Klopeiner See. Villach and Spittal are on the Drava, where the long routes pass."
  ],
  "bases": {

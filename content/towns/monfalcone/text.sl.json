@@ -1,11 +1,11 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Tržiču.",
   "intro": "Tržič leži na 7 m nadmorske višine. Italijansko ime mesta je Monfalcone. V Tržiču so 3 označene kolesarske poti, med njimi 8. etapa EuroVela 8 v Italiji in Aida. Izbiraš lahko med 13 preverjenimi nastanitvami in 29 lokali, bidon pa napolniš na 6 javnih točkah s pitno vodo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Tržiču vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 156 km poti 8. etapa EuroVela 8 v Italiji jih skozi občino vodi 9. Od 942 km poti Aida jih skozi občino vodi 7. Od 155 km poti FVG 2 Ciclovia del Mare Adriatico jih skozi občino vodi 9."
+    "body": "V Tržiču vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 156 km poti 8. etapa EuroVela 8 v Italiji jih skozi občino vodi 9. Od 942 km poti Aida jih skozi občino vodi 7. Od 155 km poti Ciclovia del Mare Adriatico jih skozi občino vodi 9."
   },
   "stays": {
     "title": "Kje prespati s kolesom",

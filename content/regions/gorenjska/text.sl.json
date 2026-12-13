@@ -5,7 +5,7 @@
  "sub": "Gorenjska je alpski sever Slovenije: Julijske Alpe in Karavanke, Blejsko in Bohinjsko jezero ter dolina Save do Kranja. Lahki dnevi v dolini in veliki vzponi v gorah so tu le kratko vožnjo narazen.",
  "card": "Alpski sever: jezera, dolina Save, Kranj in Karavanke.",
  "intro": [
-  "Sava teče po sredini Gorenjske in glavne poti ji sledijo. Državna pot D2 se začne na italijanski meji v Ratečah in pelje po dolini do Ljubljane. Od Lesc se G2 vzpne mimo Bleda in Bohinja proti Soči, gorenjski krak Jakobove poti pa prečka vso regijo.",
+  "Sava teče po sredini Gorenjske in glavne poti ji sledijo. Savska kolesarska pot, ena od državnih poti, se začne na italijanski meji v Ratečah in pelje po dolini do Ljubljane. Od Lesc se pot do Mosta na Soči vzpne mimo Bleda in Bohinja proti Soči, gorenjski krak Jakobove poti pa prečka vso regijo.",
   "Tu kolesariš na dva načina. V dolini so ravne označene poti med jezeri, starimi mesti in polji. V hribih pa te čakajo nekateri najtežji vzponi v državi: Vršič, Ljubelj, Jezerski vrh in ceste na Pokljuko."
  ],
  "mosaic": [
@@ -41,10 +41,10 @@
   ],
   "why": {
    "bled": "Jezero, otok in dve državni poti, ki se srečata v kraju. Najlažje izhodišče za prvi obisk.",
-   "kranjska-gora": "Pod Vršičem, z začetkom poti D2 nekaj kilometrov stran v Ratečah ter Italijo in Avstrijo čisto blizu.",
-   "bohinj": "Mirnejše jezero v Triglavskem narodnem parku, na koncu G2 in vzpona na Sorico.",
+   "kranjska-gora": "Pod Vršičem, z začetkom Savske kolesarske poti nekaj kilometrov stran v Ratečah ter Italijo in Avstrijo čisto blizu.",
+   "bohinj": "Mirnejše jezero v Triglavskem narodnem parku, na koncu poti od Lesc in vzpona na Sorico.",
    "radovljica": "Srednjeveško staro mesto na terasi nad Savo, kjer se križa več označenih poti. Dobro za enodnevne kroge.",
-   "cerklje-na-gorenjskem": "Ravna polja pod Kamniškimi Alpami, ob letališču. Lahka vožnja po G7 in Jakobovi poti."
+   "cerklje-na-gorenjskem": "Ravna polja pod Kamniškimi Alpami, ob letališču. Lahka vožnja po poti od Kranja do Kamnika in po Jakobovi poti."
   }
  },
  "rides": {
@@ -61,7 +61,7 @@
     "icon": "navigation",
     "name": "Letališče Ljubljana",
     "detail": "Brnik, ob Kranju",
-    "desc": "Glavno letališče v državi je na Gorenjskem, ob poti G7. Torbe s kolesi gredo na letališki prevoz ali taksi."
+    "desc": "Glavno letališče v državi je na Gorenjskem, ob poti od Kranja do Kamnika. Torbe s kolesi gredo na letališki prevoz ali taksi."
    },
    {
     "icon": "route",
@@ -73,7 +73,7 @@
     "icon": "flag",
     "name": "Čez mejo",
     "detail": "Rateče · Korensko sedlo · Ljubelj · Jezerski vrh",
-    "desc": "Iz Italije se pot D2 začne na meji v Ratečah. Iz Avstrije čez Karavanke vodijo trije cestni prelazi; avtocestni predor je za kolesa zaprt."
+    "desc": "Iz Italije se Savska kolesarska pot začne na meji v Ratečah. Iz Avstrije čez Karavanke vodijo trije cestni prelazi; avtocestni predor je za kolesa zaprt."
    }
   ]
  },
@@ -100,7 +100,7 @@
   },
   {
    "q": "Katere daljinske kolesarske poti vodijo čez Gorenjsko?",
-   "a": "D2 od Rateč do Ljubljane, G2 od Lesc proti Mostu na Soči, gorenjski krak Jakobove poti in gorska pot Trans Karavanke ob meji."
+   "a": "Savska kolesarska pot od Rateč do Ljubljane, pot od Lesc proti Mostu na Soči, gorenjski krak Jakobove poti in gorska pot Trans Karavanke ob meji."
   },
   {
    "q": "Ali lahko kolo vzamem na vlak?",

@@ -1,15 +1,15 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Spittal an der Drau fährst, schläfst, isst und Wasser auffüllst.",
-  "intro": "Spittal liegt an der Drau, auf 560 m Seehöhe. Vier beschilderte Radrouten führen durch Spittal an der Drau, darunter Drauradweg R1 und Alpe Adria Radweg. Du hast die Wahl zwischen 9 geprüften Unterkünften und 16 Lokalen, und an 5 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "intro": "Spittal liegt an der Drau, auf 560 m Seehöhe. Vier beschilderte Radrouten führen durch Spittal an der Drau, darunter Drauradweg und Alpe Adria Radweg. Du hast die Wahl zwischen 9 geprüften Unterkünften und 16 Lokalen, und an 5 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Spittal an der Drau",
-    "body": "Vier beschilderte Routen führen durch Spittal an der Drau, also folgst du einfach den Schildern aus dem Ort. Von den 221 km der Route Drauradweg R1 verlaufen 13 durch die Gemeinde. Von den 381 km der Route Alpe Adria Radweg verlaufen 13 durch die Gemeinde. Von den 28 km der Route Millstätter See Radweg (R2B) verlaufen 6 durch die Gemeinde."
+    "body": "Vier beschilderte Routen führen durch Spittal an der Drau, also folgst du einfach den Schildern aus dem Ort. Von den 221 km der Route Drauradweg verlaufen 13 durch die Gemeinde. Von den 381 km der Route Alpe Adria Radweg verlaufen 13 durch die Gemeinde. Von den 28 km der Route Millstätter See Radweg verlaufen 6 durch die Gemeinde."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",
-    "body": "In Spittal an der Drau hast du 9 geprüfte Unterkünfte. Freizeitheim Schlossvilla liegt 10 Meter von der Route Millstätter See Radweg (R2B) entfernt."
+    "body": "In Spittal an der Drau hast du 9 geprüfte Unterkünfte. Freizeitheim Schlossvilla liegt 10 Meter von der Route Millstätter See Radweg entfernt."
   },
   "food": {
     "title": "Wo du einkehrst",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Was du unterwegs siehst",
-    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Schloss Rothenthurn liegt 1,5 km von der Route Drauradweg entfernt. Museum für Volkskultur (Spittal an der Drau) liegt 200 Meter von der Route Lieserweg (R9) entfernt. Museum Carantana liegt 250 Meter von der Route Drauradweg entfernt."
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Schloss Rothenthurn liegt 1,5 km von der Route Drauradweg entfernt. Museum für Volkskultur (Spittal an der Drau) liegt 200 Meter von der Route Lieserweg entfernt. Museum Carantana liegt 250 Meter von der Route Drauradweg entfernt."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

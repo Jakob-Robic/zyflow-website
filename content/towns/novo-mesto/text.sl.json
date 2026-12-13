@@ -1,19 +1,19 @@
 {
   "status": "published",
-  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo.",
+  "_note": "Drafted 2026-11-17 from text.en.json; needs a read by a native speaker before publishing. 2026-11-30: preoblikovano v slogu zgodbe, ki ga je Jakob potrdil na vzorcu za Bled: ista dejstva in polja, le besedilo. 2026-12-11: route codes replaced by names.",
   "lede": "Sledi Krki od gradu do gradu in vzemi s seboj vodo.",
-  "intro": "Novo mesto leži ob Krki na jugovzhodu Slovenije. Tu se križata dve dolgi poti: Jakobova pot na poti od Brežic proti Ljubljani in D8, ki se začne 9 km stran v Dolenjskih Toplicah in nadaljuje proti vzhodu mimo Otočca. G10 te iz Ljubljane pripelje čez Žužemberk. Tudi Otočec z gradom ob D8 spada pod Novo mesto.",
+  "intro": "Novo mesto leži ob Krki na jugovzhodu Slovenije. Tu se križata dve dolgi poti: Jakobova pot na poti od Brežic proti Ljubljani in Zdraviliška kolesarska pot, ki se začne 9 km stran v Dolenjskih Toplicah in nadaljuje proti vzhodu mimo Otočca. Pot iz Ljubljane te pripelje čez Žužemberk. Tudi Otočec z gradom ob Zdraviliški kolesarski poti spada pod Novo mesto.",
   "routes": {
     "title": "Kolesarske poti skozi Novo mesto",
-    "body": "Skozi mesto pelje pet označenih poti. Najdaljša je Jakobova pot, 299 km od Brežic do Trsta, tu pa jih prevoziš 29. D8 (Zdraviliška kolesarska pot) meri 126 km od Dolenjskih Toplic do Rogaške Slatine in pelje mimo Otočca. G10 pripelje iz Ljubljane čez Škofljico in Žužemberk, skupaj 84 km, G12 in R16 pa povezujeta mesto s Trebnjem in Mokronogom."
+    "body": "Skozi mesto pelje pet označenih poti. Najdaljša je Jakobova pot, 299 km od Brežic do Trsta, tu pa jih prevoziš 29. Zdraviliška kolesarska pot meri 126 km od Dolenjskih Toplic do Rogaške Slatine in pelje mimo Otočca. Pot iz Ljubljane pripelje čez Škofljico in Žužemberk, skupaj 84 km, poti iz Sevnice in iz Litije pa povezujeta mesto s Trebnjem in Mokronogom."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V središču so apartmaji JANTAR 48 metrov od Jakobove poti, Aparthotel Ravbar, 290 metrov od iste poti, pa ima kolesarnico za goste. Ob D8 lahko spiš v gradu: hotel Grad Otočec je 132 metrov od poti. Za bivanje na kmetiji je Turistična kmetija Šeruga v Selah pri Ratežu 1,4 km od D8. Vseh nastanitev je 17."
+    "body": "V središču so apartmaji JANTAR 48 metrov od Jakobove poti, Aparthotel Ravbar, 290 metrov od iste poti, pa ima kolesarnico za goste. Ob Zdraviliški kolesarski poti lahko spiš v gradu: hotel Grad Otočec je 132 metrov od poti. Za bivanje na kmetiji je Turistična kmetija Šeruga v Selah pri Ratežu 1,4 km od Zdraviliške poti. Vseh nastanitev je 17."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "Ob D8 je Gostišče Loka ob Krki, 10 metrov od poti, restavracija, picerija, slaščičarna in pekarna v enem. Bistro Marof, 76 metrov od D8, čez dan ponuja kavo, tedenski meni, domače sladice in sladoled. V središču je Oštarija Rudolfswerth 26 metrov od Jakobove poti in peče pico v krušni peči; odpre ob 7.00, ob nedeljah pa je zaprta. Do Gostilne Vovko v Ratežu, družinske gostilne od leta 1977, je z D8 1,9 km odcepa. V Novem mestu je 8 krajev, kjer lahko ješ."
+    "body": "Ob Zdraviliški kolesarski poti je Gostišče Loka ob Krki, 10 metrov od poti, restavracija, picerija, slaščičarna in pekarna v enem. Bistro Marof, 76 metrov od iste poti, čez dan ponuja kavo, tedenski meni, domače sladice in sladoled. V središču je Oštarija Rudolfswerth 26 metrov od Jakobove poti in peče pico v krušni peči; odpre ob 7.00, ob nedeljah pa je zaprta. Do Gostilne Vovko v Ratežu, družinske gostilne od leta 1977, je z Zdraviliške poti 1,9 km odcepa. V Novem mestu je 8 krajev, kjer lahko ješ."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Vožnjo tu zaznamujejo gradovi. Ob D8 je Grad Otočec 111 metrov od poti in je danes hotel, Grad Graben pa je 231 metrov stran. Blizu Jakobove poti je Grad Grm 563 metrov stran, grad Luknja pa 764 metrov. Do gradu Hmeljnik je z G12 3 km odcepa."
+    "body": "Vožnjo tu zaznamujejo gradovi. Ob Zdraviliški kolesarski poti je Grad Otočec 111 metrov od poti in je danes hotel, Grad Graben pa je 231 metrov stran. Blizu Jakobove poti je Grad Grm 563 metrov stran, grad Luknja pa 764 metrov. Do gradu Hmeljnik je s poti proti Sevnici 3 km odcepa."
   },
   "places": {
     "_note": "One line per place, Slovenian version of the lines in text.en.json.",

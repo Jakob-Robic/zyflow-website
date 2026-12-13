@@ -1,11 +1,11 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Ljubljana's data and each place's own website. Needs a read by someone who knows Ljubljana before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Ljubljana's data and each place's own website. Needs a read by someone who knows Ljubljana before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only. 2026-12-11: route codes replaced by names.",
   "lede": "Leave on a signed line in almost any direction.",
-  "intro": "Ljubljana is Slovenia's capital, built along the Ljubljanica below its castle hill. Long rides meet here. D2 comes down from Rateče and ends in the city, the Jakobova pot passes through halfway between Brežice and Trieste, and its Gorenjska and Prekmurje branches start or end here. Two routes never leave town: the Pot spominov in tovarištva and the Plečnikova pot.",
+  "intro": "Ljubljana is Slovenia's capital, built along the Ljubljanica below its castle hill. Long rides meet here. The Sava Cycle Route comes down from Rateče and ends in the city, the Jakobova pot passes through halfway between Brežice and Trieste, and its Gorenjska and Prekmurje branches start or end here. Two routes never leave town: the Pot spominov in tovarištva and the Plečnikova pot.",
   "routes": {
     "title": "Cycle routes through Ljubljana",
-    "body": "Fourteen signed routes cross Ljubljana, so you can leave in almost any direction on a marked line. D2 links the city with Rateče, 96 km up the Sava valley. D1 takes you 30 km south-west to Vrhnika, and G3 heads 52 km towards Škofja Loka and Cerkno. The Jakobova pot crosses the city on its 299 km from Brežice to Trieste. To stay in town, ride the Pot spominov in tovarištva, all 33 km of it inside the city, or the 19 km Plečnikova pot. For a full day, Ljubljančanka is 71 km with 460 m of climbing."
+    "body": "Fourteen signed routes cross Ljubljana, so you can leave in almost any direction on a marked line. The Sava Cycle Route links the city with Rateče, 96 km up the valley. The route to Vrhnika takes you 30 km south-west, and the route to Želin heads 52 km towards Škofja Loka and Cerkno. The Jakobova pot crosses the city on its 299 km from Brežice to Trieste. To stay in town, ride the Pot spominov in tovarištva, all 33 km of it inside the city, or the 19 km Plečnikova pot. For a full day, Ljubljančanka is 71 km with 460 m of climbing."
   },
   "stays": {
     "title": "Where to stay with your bike",

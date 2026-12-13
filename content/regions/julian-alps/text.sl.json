@@ -63,18 +63,18 @@
  },
  "valleys": {
   "title": "Lahki dnevi ob jezerih in rekah",
-  "body": "Med vzponi so ravne in blage vožnje po označenih poteh: od jezera do jezera po G2, po dolini Save po D2 in ob Soči.",
+  "body": "Med vzponi so ravne in blage vožnje po označenih poteh: od jezera do jezera med Bledom in Bohinjem, po dolini Save po Savski kolesarski poti in ob Soči.",
   "cards": [
    {
     "icon": "drop",
     "name": "Od Bleda do Bohinja",
-    "detail": "G2",
-    "desc": "Ob Savi Bohinjki po dolini do jezera, po označeni poti G2."
+    "detail": "od Lesc do Mosta na Soči",
+    "desc": "Ob Savi Bohinjki po dolini do jezera, po označeni kolesarski poti."
    },
    {
     "icon": "drop",
     "name": "Zgornjesavska dolina",
-    "detail": "D2 · od Rateč do Jesenic",
+    "detail": "Savska kolesarska pot · od Rateč do Jesenic",
     "desc": "Rahlo navzdol po stari železniški progi mimo Kranjske Gore in Mojstrane."
    },
    {
@@ -96,9 +96,9 @@
    "tolmin"
   ],
   "why": {
-   "kranjska-gora": "Pod Vršičem. Zjutraj prelaz, popoldne ravna D2.",
+   "kranjska-gora": "Pod Vršičem. Zjutraj prelaz, popoldne ravna Savska kolesarska pot.",
    "bled": "Največ prenočišč, dve državni poti in vzpon na Pokljuko iz kraja.",
-   "bohinj": "Mirno jezero, nad njim Pokljuka, na koncu G2 pa vzpon na Sorico.",
+   "bohinj": "Mirno jezero, nad njim Pokljuka, na koncu poti od Lesc pa vzpon na Sorico.",
    "bovec": "Soška stran Vršiča, s Predelom in mangartsko cesto čisto blizu.",
    "kobarid": "Na polovici doline Soče, z dobro hrano in italijansko mejo blizu.",
    "tolmin": "Kjer se dolina Soče odpre, s koriti, rečnimi plažami in bohinjsko progo."
@@ -125,7 +125,7 @@
   },
   {
    "q": "Ali so v Julijskih Alpah tudi lahke poti?",
-   "a": "Da: G2 med Bledom in Bohinjem, D2 po dolini Save in cesta ob Soči so ravne ali rahlo navzdol."
+   "a": "Da: označena pot med Bledom in Bohinjem, Savska kolesarska pot po dolini Save in cesta ob Soči so ravne ali rahlo navzdol."
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Maribor's data and each place's own website. Needs a read by someone who knows Maribor before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Maribor's data and each place's own website. Needs a read by someone who knows Maribor before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only. 2026-12-11: route codes replaced by names.",
   "lede": "The river through town, and Pohorje right above it.",
   "intro": "Maribor lies on the Drava at the foot of Pohorje, so you choose between the river and the hills. The Drava Cycle Route brings you in from Ptuj and leaves upstream towards Ruše, while EuroVelo 9 (Baltic-Adriatic) crosses the city on its way from Šentilj to Celje. Marked mountain bike routes such as the Pohorje Flow Line and Okoli pohorskih smučišč run on Pohorje itself.",
   "routes": {
     "title": "Cycle routes through Maribor",
-    "body": "Nine signed routes pass through Maribor. The Drava Cycle Route runs 147 km along the river from Središče ob Dravi to Dravograd, 29 km of it here; after Maribor it climbs to its highest point, 564 m at Lovrenc na Pohorju. EuroVelo 9 (Baltic-Adriatic) crosses the city on its 121 km between Šentilj and Celje. D1 adds 15 km, and the STKP, a 276 km mountain bike route, 19 km. On Pohorje, the Pohorje Flow Line (7 km) and Okoli pohorskih smučišč (23 km) are marked for mountain bikes. North of the city, the Kungoška kolesarska pot is a 52 km road route."
+    "body": "Nine signed routes pass through Maribor. The Drava Cycle Route runs 147 km along the river from Središče ob Dravi to Dravograd, 29 km of it here; after Maribor it climbs to its highest point, 564 m at Lovrenc na Pohorju. EuroVelo 9 (Baltic-Adriatic) crosses the city on its 121 km between Šentilj and Celje. A national cycle route adds 15 km, and the STKP, a 276 km mountain bike route, 19 km. On Pohorje, the Pohorje Flow Line (7 km) and Okoli pohorskih smučišč (23 km) are marked for mountain bikes. North of the city, the Kungoška kolesarska pot is a 52 km road route."
   },
   "stays": {
     "title": "Where to stay with your bike",

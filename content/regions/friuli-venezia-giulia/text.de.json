@@ -1,15 +1,15 @@
 {
  "status": "draft",
- "_note": "Entwurf vom 2026-11-30 aus data.json (ganze Region) und den Ortsseiten. Seen und Flüsse nur dort genannt, wo sie im amtlichen Namen eines Ortes stehen. Vor dem Veröffentlichen lesen lassen, auch von einer deutschen Muttersprachlerin.",
+ "_note": "Entwurf vom 2026-11-30 aus data.json (ganze Region) und den Ortsseiten. Seen und Flüsse nur dort genannt, wo sie im amtlichen Namen eines Ortes stehen. Vor dem Veröffentlichen lesen lassen, auch von einer deutschen Muttersprachlerin. 2026-12-11: route codes replaced by names.",
  "seoTitle": "Radfahren in Friaul-Julisch Venetien: Routen und Orte | Zyflow",
  "seoDescription": "Radfahren in Friaul-Julisch Venetien, Italien: Alpe Adria Radweg, die FVG Routen und die Küste, wo du dich einquartierst und wann du fährst.",
  "sub": "Von Tarvis in den Bergen bis Triest und Grado auf Meereshöhe, auf dem Alpe Adria Radweg und den nummerierten FVG Routen. Wo du dich einquartierst, welche Routen du fährst und wann du kommst.",
  "card": "Von Tarvis bis an die Küste, auf den FVG Routen.",
  "intro": [
-  "Die 215 Gemeinden von Friaul-Julisch Venetien teilen sich 49 beschilderte Radrouten. Die Region nummeriert ihre eigenen: FVG 1 ist der italienische Teil des Alpe Adria Radwegs, FVG 2 folgt der Adriaseite, FVG 3 dem Fuß der Berge, FVG 4 der Ebene und FVG 6 dem Tagliamento. Auch die EuroVelo 8 und die lange Route Aida führen durch die Region.",
+  "Die 215 Gemeinden von Friaul-Julisch Venetien teilen sich 49 beschilderte Radrouten. Die Region hat ein eigenes Netz: Die Ciclovia Alpe Adria ist der italienische Teil des Alpe Adria Radwegs, die Ciclovia del Mare Adriatico folgt der Adriaseite, die Ciclovia Pedemontana dem Fuß der Berge, die Ciclovia delle Pianure der Ebene und die Ciclovia del Tagliamento dem Fluss. Auch die EuroVelo 8 und die lange Route Aida führen durch die Region.",
   "Die zehn Orte mit eigener Seite reichen von Tarvis auf 754 m und Malborghetto Valbruna im Norden über Udine, Cividale del Friuli, Görz und Aviano bis Monfalcone, Duino Aurisina, Triest und Grado an der Küste."
  ],
  "bases": {
-  "body": "Jeder Ort unten hat eine eigene Seite mit Routen, Unterkünften, Lokalen, Wasser und Reparatur. Für die Küste und die FVG 2 wohnst du in Triest oder Grado. Für den Alpe Adria Radweg liegen Tarvis und Udine direkt an der Route."
+  "body": "Jeder Ort unten hat eine eigene Seite mit Routen, Unterkünften, Lokalen, Wasser und Reparatur. Für die Küste und die Ciclovia del Mare Adriatico wohnst du in Triest oder Grado. Für den Alpe Adria Radweg liegen Tarvis und Udine direkt an der Route."
  }
 }

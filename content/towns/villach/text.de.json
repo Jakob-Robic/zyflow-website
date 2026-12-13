@@ -1,15 +1,15 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Villach fährst, schläfst, isst und Wasser auffüllst.",
-  "intro": "Villach liegt an der Drau, auf 501 m Seehöhe. Elf beschilderte Radrouten führen durch Villach, darunter Alpe Adria Radweg und Drauradweg R1. Du hast die Wahl zwischen 60 geprüften Unterkünften und 128 Lokalen, und an 63 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "intro": "Villach liegt an der Drau, auf 501 m Seehöhe. Elf beschilderte Radrouten führen durch Villach, darunter Alpe Adria Radweg und Drauradweg. Du hast die Wahl zwischen 60 geprüften Unterkünften und 128 Lokalen, und an 63 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Villach",
-    "body": "Elf beschilderte Routen führen durch Villach, also folgst du einfach den Schildern aus dem Ort. Von den 381 km der Route Alpe Adria Radweg verlaufen 21 durch die Gemeinde. Von den 221 km der Route Drauradweg R1 verlaufen 14 durch die Gemeinde. Von den 85 km der Route Gailtal Radweg R3 verlaufen 12 durch die Gemeinde. Dazu kommen fünf lokale Routen rund um Villach. Drei davon sind für Mountainbikes ausgeschildert."
+    "body": "Elf beschilderte Routen führen durch Villach, also folgst du einfach den Schildern aus dem Ort. Von den 381 km der Route Alpe Adria Radweg verlaufen 21 durch die Gemeinde. Von den 221 km der Route Drauradweg verlaufen 14 durch die Gemeinde. Von den 85 km der Route Gailtal Radweg verlaufen 12 durch die Gemeinde. Dazu kommen fünf lokale Routen rund um Villach. Drei davon sind für Mountainbikes ausgeschildert."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",
-    "body": "In Villach hast du 60 geprüfte Unterkünfte. Seecamping Berghof liegt 160 Meter von der Route Ossiacherweg (R2A) entfernt."
+    "body": "In Villach hast du 60 geprüfte Unterkünfte. Seecamping Berghof liegt 160 Meter von der Route Ossiacherweg entfernt."
   },
   "food": {
     "title": "Wo du einkehrst",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Was du unterwegs siehst",
-    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Burg Landskron liegt 260 Meter von der Route Burg Tour: Nr. 13 entfernt. Burgruine Federaun liegt 240 Meter von der Route Alpe Adria Radweg entfernt. Stadtmuseum Villach liegt 160 Meter von der Route Warmbaderweg (R3D) entfernt."
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Burg Landskron liegt 260 Meter von der Route Burg Tour entfernt. Burgruine Federaun liegt 240 Meter von der Route Alpe Adria Radweg entfernt. Stadtmuseum Villach liegt 160 Meter von der Route Warmbaderweg entfernt."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

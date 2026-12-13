@@ -1,15 +1,15 @@
 {
   "status": "draft",
-  "_note": "Entwurf vom 2026-11-30 aus data.json der Route. Vor dem Veröffentlichen von jemandem lesen lassen, der die Route kennt, und von einer deutschen Muttersprachlerin. Der Anstieg ist eine Schätzung aus Geländedaten. Sources: Route data (OpenStreetMap relations 10102927, 9733289, 10103325, the three Carinthian parts of the R1). The Tyrol border at the start: the Kärntner Tor entry on Wikidata.",
-  "name": "Drauradweg R1",
+  "_note": "Entwurf vom 2026-11-30 aus data.json der Route. Vor dem Veröffentlichen von jemandem lesen lassen, der die Route kennt, und von einer deutschen Muttersprachlerin. Der Anstieg ist eine Schätzung aus Geländedaten. Sources: Route data (OpenStreetMap relations 10102927, 9733289, 10103325, the three Carinthian parts of the R1). The Tyrol border at the start: the Kärntner Tor entry on Wikidata. 2026-12-11: route codes replaced by names.",
+  "name": "Drauradweg",
   "from": "Oberdrauburg",
   "to": "Lavamünd",
-  "title": "Drauradweg R1: Oberdrauburg nach Lavamünd",
+  "title": "Drauradweg: Oberdrauburg nach Lavamünd",
   "lede": "221 km die Drau entlang durch Kärnten, von Oberdrauburg nach Lavamünd, meist bergab.",
-  "intro": "Der R1 ist der Kärntner Abschnitt des Drauradwegs: 221 km flussabwärts von Oberdrauburg an der Grenze zu Tirol nach Lavamünd. Er führt an Spittal an der Drau und Villach vorbei, folgt dem Rosental nach Ferlach und erreicht Völkermarkt vor dem letzten Stück nach Lavamünd. Du verlierst mehr Höhe, als du gewinnst: etwa 310 m Anstieg und 570 m Abfahrt. Der slowenische Teil der Drauroute hat eine eigene Seite.",
+  "intro": "Diese Seite zeigt den Kärntner Abschnitt des Drauradwegs: 221 km flussabwärts von Oberdrauburg an der Grenze zu Tirol nach Lavamünd. Er führt an Spittal an der Drau und Villach vorbei, folgt dem Rosental nach Ferlach und erreicht Völkermarkt vor dem letzten Stück nach Lavamünd. Du verlierst mehr Höhe, als du gewinnst: etwa 310 m Anstieg und 570 m Abfahrt. Der slowenische Teil der Drauroute hat eine eigene Seite.",
   "towns": {
     "title": "Orte entlang der Route",
-    "body": "31 Gemeinden teilen sich den R1. Völkermarkt hat das längste Stück, 19 km ab Kilometer 171. Villach und St. Jakob im Rosental haben je 14 km, Spittal an der Drau und Ferlach je 13."
+    "body": "31 Gemeinden teilen sich diesen Abschnitt. Völkermarkt hat das längste Stück, 19 km ab Kilometer 171. Villach und St. Jakob im Rosental haben je 14 km, Spittal an der Drau und Ferlach je 13."
   },
   "stays": {
     "title": "Wo du unterwegs schläfst",

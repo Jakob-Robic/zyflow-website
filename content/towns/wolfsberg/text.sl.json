@@ -1,19 +1,19 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v Volšperku.",
-  "intro": "Volšperk leži na 463 m nadmorske višine. V Volšperku so 3 označene kolesarske poti, med njimi Lavantradweg (R10). Izbiraš lahko med 17 preverjenimi nastanitvami in 12 lokali, bidon pa napolniš na 8 javnih točkah s pitno vodo.",
+  "intro": "Volšperk leži na 463 m nadmorske višine. V Volšperku so 3 označene kolesarske poti, med njimi Lavantradweg. Izbiraš lahko med 17 preverjenimi nastanitvami in 12 lokali, bidon pa napolniš na 8 javnih točkah s pitno vodo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V Volšperku vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 58 km poti Lavantradweg (R10) jih skozi občino vodi 11. Poleg teh sta še 2 lokalni poti. Dve od njih sta označeni za gorsko kolo."
+    "body": "V Volšperku vodijo 3 označene poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 58 km poti Lavantradweg jih skozi občino vodi 11. Poleg teh sta še 2 lokalni poti. Dve od njih sta označeni za gorsko kolo."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V Volšperku imaš 17 preverjenih nastanitev. Friesacherhof je 130 metrov od poti Schulterkogel: Tour (MTB 12)."
+    "body": "V Volšperku imaš 17 preverjenih nastanitev. Friesacherhof je 130 metrov od poti Schulterkogel: Tour."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V Volšperku je 12 preverjenih lokalov, kjer lahko ješ. Kogelhütte „Mei Hoamat“ je 20 metrov od poti Schulterkogel: Tour (MTB 12)."
+    "body": "V Volšperku je 12 preverjenih lokalov, kjer lahko ješ. Kogelhütte „Mei Hoamat“ je 20 metrov od poti Schulterkogel: Tour."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Grad Hartneidstein je 5,1 km od poti Lavantradweg (R10). Schloss Himmelau je 3,3 km od poti Lavantradweg (R10). Mausoleum Henckel-Donnersmarck je 630 metrov od poti Lavantradweg (R10)."
+    "body": "Tri znamenitosti so vredne, da stopiš s kolesa. Grad Hartneidstein je 5,1 km od poti Lavantradweg. Schloss Himmelau je 3,3 km od poti Lavantradweg. Mausoleum Henckel-Donnersmarck je 630 metrov od poti Lavantradweg."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

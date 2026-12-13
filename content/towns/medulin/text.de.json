@@ -1,6 +1,6 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Medulin fährst, schläfst, isst und Wasser auffüllst.",
   "intro": "Zwei beschilderte Radrouten führen durch Medulin, darunter EuroVelo 8 in Kroatien. Du hast die Wahl zwischen 28 geprüften Unterkünften und 50 Lokalen, und an 6 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
@@ -9,11 +9,11 @@
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",
-    "body": "In Medulin hast du 28 geprüfte Unterkünfte. Apartmani Sandra liegt 30 Meter von der Route Banjolka (319) entfernt. Centinera Resort & Camping liegt 80 Meter von der Route Banjolka (319) entfernt."
+    "body": "In Medulin hast du 28 geprüfte Unterkünfte. Apartmani Sandra liegt 30 Meter von der Route Banjolka entfernt. Centinera Resort & Camping liegt 80 Meter von der Route Banjolka entfernt."
   },
   "food": {
     "title": "Wo du einkehrst",
-    "body": "Medulin hat 50 geprüfte Lokale. Pizzeria Nina liegt 70 Meter von der Route Banjolka (319) entfernt."
+    "body": "Medulin hat 50 geprüfte Lokale. Pizzeria Nina liegt 70 Meter von der Route Banjolka entfernt."
   },
   "practical": {
     "title": "Wasser, Reparatur und Laden",

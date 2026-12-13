@@ -1,11 +1,11 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Know where to ride, stay, eat and refill in Monfalcone.",
   "intro": "Monfalcone lies at 7 m above sea level. Three signed cycle routes pass through Monfalcone, among them EuroVelo 8 stage 8 in Italy and Aida. You can choose from 13 places to stay and 29 places to eat that we could confirm, and refill at 6 public water points.",
   "routes": {
     "title": "Cycle routes through Monfalcone",
-    "body": "Three signed routes pass through Monfalcone, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 stage 8 in Italy runs for 9 of its 156 km through the municipality. Aida runs for 7 of its 942 km through the municipality. FVG 2 Ciclovia del Mare Adriatico runs for 9 of its 155 km through the municipality."
+    "body": "Three signed routes pass through Monfalcone, so you can follow the signs out of town instead of planning your own line. EuroVelo 8 stage 8 in Italy runs for 9 of its 156 km through the municipality. Aida runs for 7 of its 942 km through the municipality. Ciclovia del Mare Adriatico runs for 9 of its 155 km through the municipality."
   },
   "stays": {
     "title": "Where to stay with your bike",

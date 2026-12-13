@@ -1,15 +1,15 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Kobarid's data and each place's own website. Needs a read by someone who knows Kobarid before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Kobarid's data and each place's own website. Needs a read by someone who knows Kobarid before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only. 2026-12-11: route codes replaced by names.",
   "lede": "Road or trail, with the town's history right beside the route.",
-  "intro": "Kobarid sits in the Soča valley between Bovec and Tolmin, a small town remembered for the battles fought here in the First World War. Bimobis, an international road route, brings you through the centre past the museum and the Napoleon bridge, while SI-C (SICAI Ciclo) takes mountain bikes off the road. To the west the municipality reaches into the Breginjski kot along the Nadiža, where Robidišče is the westernmost village in Slovenia.",
+  "intro": "Kobarid sits in the Soča valley between Bovec and Tolmin, a small town remembered for the battles fought here in the First World War. Bimobis, an international road route, brings you through the centre past the museum and the Napoleon bridge, while SICAI Ciclo takes mountain bikes off the road. To the west the municipality reaches into the Breginjski kot along the Nadiža, where Robidišče is the westernmost village in Slovenia.",
   "routes": {
     "title": "Cycle routes through Kobarid",
-    "body": "Two signed routes cross Kobarid, one on road and one on trail. Bimobis is an international road route of 144 km, and its 16 km here take you past the museum and the Napoleon bridge in town. SI-C (SICAI Ciclo) is for mountain bikes, 62 km in all, with 15 km in Kobarid."
+    "body": "Two signed routes cross Kobarid, one on road and one on trail. Bimobis is an international road route of 144 km, and its 16 km here take you past the museum and the Napoleon bridge in town. SICAI Ciclo is for mountain bikes, 62 km in all, with 15 km in Kobarid."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "Sleep on Bimobis and you are in the middle of things. Hostel Kobarid is 7 metres from the route, in a building from 1880 with bike storage and a shared kitchen. Apartmaji Mašera, 40 metres away, rents out e-bikes. In Idrsko, Gostišče Jazbec has a garage for bikes, a drying room and tools for small repairs. Riding SI-C? Nebesa Chalets is 60 metres from it. For camping, Eko Kamp Koren is 340 metres from Bimobis, and Kamp Lebanc lies by the Nadiža in the Breginjski kot. In all, Kobarid has 26 places to stay."
+    "body": "Sleep on Bimobis and you are in the middle of things. Hostel Kobarid is 7 metres from the route, in a building from 1880 with bike storage and a shared kitchen. Apartmaji Mašera, 40 metres away, rents out e-bikes. In Idrsko, Gostišče Jazbec has a garage for bikes, a drying room and tools for small repairs. Riding SICAI Ciclo? Nebesa Chalets is 60 metres from it. For camping, Eko Kamp Koren is 340 metres from Bimobis, and Kamp Lebanc lies by the Nadiža in the Breginjski kot. In all, Kobarid has 26 places to stay."
   },
   "food": {
     "title": "Where to stop and eat",

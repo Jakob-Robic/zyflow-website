@@ -1,19 +1,19 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native German reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Wo du in Wolfsberg fährst, schläfst, isst und Wasser auffüllst.",
-  "intro": "Wolfsberg liegt auf 463 m Seehöhe. Drei beschilderte Radrouten führen durch Wolfsberg, darunter Lavantradweg (R10). Du hast die Wahl zwischen 17 geprüften Unterkünften und 12 Lokalen, und an 8 öffentlichen Wasserstellen füllst du deine Flasche auf.",
+  "intro": "Wolfsberg liegt auf 463 m Seehöhe. Drei beschilderte Radrouten führen durch Wolfsberg, darunter Lavantradweg. Du hast die Wahl zwischen 17 geprüften Unterkünften und 12 Lokalen, und an 8 öffentlichen Wasserstellen füllst du deine Flasche auf.",
   "routes": {
     "title": "Radrouten durch Wolfsberg",
-    "body": "Drei beschilderte Routen führen durch Wolfsberg, also folgst du einfach den Schildern aus dem Ort. Von den 58 km der Route Lavantradweg (R10) verlaufen 11 durch die Gemeinde. Dazu kommen zwei lokale Routen rund um Wolfsberg. Zwei davon sind für Mountainbikes ausgeschildert."
+    "body": "Drei beschilderte Routen führen durch Wolfsberg, also folgst du einfach den Schildern aus dem Ort. Von den 58 km der Route Lavantradweg verlaufen 11 durch die Gemeinde. Dazu kommen zwei lokale Routen rund um Wolfsberg. Zwei davon sind für Mountainbikes ausgeschildert."
   },
   "stays": {
     "title": "Wo du mit dem Rad schläfst",
-    "body": "In Wolfsberg hast du 17 geprüfte Unterkünfte. Friesacherhof liegt 130 Meter von der Route Schulterkogel: Tour (MTB 12) entfernt."
+    "body": "In Wolfsberg hast du 17 geprüfte Unterkünfte. Friesacherhof liegt 130 Meter von der Route Schulterkogel: Tour entfernt."
   },
   "food": {
     "title": "Wo du einkehrst",
-    "body": "Wolfsberg hat 12 geprüfte Lokale. Kogelhütte „Mei Hoamat“ liegt 20 Meter von der Route Schulterkogel: Tour (MTB 12) entfernt."
+    "body": "Wolfsberg hat 12 geprüfte Lokale. Kogelhütte „Mei Hoamat“ liegt 20 Meter von der Route Schulterkogel: Tour entfernt."
   },
   "practical": {
     "title": "Wasser, Reparatur und Laden",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Was du unterwegs siehst",
-    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Burgruine Hartneidstein liegt 5,1 km von der Route Lavantradweg (R10) entfernt. Schloss Himmelau liegt 3,3 km von der Route Lavantradweg (R10) entfernt. Mausoleum Henckel-Donnersmarck liegt 630 Meter von der Route Lavantradweg (R10) entfernt."
+    "body": "Drei Sehenswürdigkeiten lohnen einen Halt. Burgruine Hartneidstein liegt 5,1 km von der Route Lavantradweg entfernt. Schloss Himmelau liegt 3,3 km von der Route Lavantradweg entfernt. Mausoleum Henckel-Donnersmarck liegt 630 Meter von der Route Lavantradweg entfernt."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."

@@ -1,11 +1,11 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Ptuj's data and each place's own website. Needs a read by someone who knows Ptuj before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Ptuj's data and each place's own website. Needs a read by someone who knows Ptuj before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only. 2026-12-11: route codes replaced by names.",
   "lede": "Ride the river below the castle, then sleep in the old town.",
-  "intro": "Ptuj, often called the oldest town in Slovenia, sits on the Drava below its castle. The Drava Cycle Route follows the river through it, upstream towards Maribor and downstream towards Ormož. The Prekmurje and Štajerska branch of the Jakobova pot crosses the centre on its way east, and LAS-8 is a short local route.",
+  "intro": "Ptuj, often called the oldest town in Slovenia, sits on the Drava below its castle. The Drava Cycle Route follows the river through it, upstream towards Maribor and downstream towards Ormož. The Prekmurje and Štajerska branch of the Jakobova pot crosses the centre on its way east, and there is also a short local route.",
   "routes": {
     "title": "Cycle routes through Ptuj",
-    "body": "Three signed routes cross Ptuj, and two of them are long. The Drava Cycle Route runs 147 km along the river from Središče ob Dravi to Dravograd; you ride 17 km of it here, and Maribor is 24 km upstream. The Jakobova pot comes in from Hajdina and runs through the centre on its 261 km from Ljubljana to Kobilje. LAS-8 is a local route of 16 km."
+    "body": "Three signed routes cross Ptuj, and two of them are long. The Drava Cycle Route runs 147 km along the river from Središče ob Dravi to Dravograd; you ride 17 km of it here, and Maribor is 24 km upstream. The Jakobova pot comes in from Hajdina and runs through the centre on its 261 km from Ljubljana to Kobilje. The third is a local route of 16 km."
   },
   "stays": {
     "title": "Where to stay with your bike",

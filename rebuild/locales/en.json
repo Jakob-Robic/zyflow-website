@@ -81,43 +81,43 @@
         "description": "Jezerski vrh to Ankova planina, a panorama above Ravenska Kočna: 18.2 km and 457 m of climbing. Open in Zyflow."
       },
       "tour-k11-planine-pod-kosuto": {
-        "title": "K11 Planine pod Košuto: alpine day from Tržič | Zyflow",
+        "title": "Planine pod Košuto by bike: alpine day from Tržič | Zyflow",
         "description": "One of Gorenjska’s most scenic MTB tours: shady forests and alpine pastures under the Košuta ridge (Pungrat, Šija, Kofce)."
       },
       "tour-k16-trzic-jezersko": {
-        "title": "K16 Tržič to Jezersko on forest roads | Zyflow",
+        "title": "Tržič to Jezersko by bike on forest roads | Zyflow",
         "description": "A demanding forest link from Tržič toward Jezersko, quiet, steep in places, rewarded with solitude and mountain views."
       },
       "tour-k21-dom-pod-storzicem": {
-        "title": "K21 Dom pod Storžičem: hut climb from Tržič | Zyflow",
+        "title": "Dom pod Storžičem by bike: hut climb from Tržič | Zyflow",
         "description": "Ride from Tržič up the Lom valley, with Storžič ahead, to the mountain hut Dom pod Storžičem. Rest there, then roll back down the way you came."
       },
       "tour-k35-prelaz-ljubelj": {
-        "title": "Prelaz Ljubelj | Zyflow",
+        "title": "Ljubelj pass by bike from Tržič (26 km, 900 m) | Zyflow",
         "description": "Climb the old Ljubelj / Loibl pass road, Europe’s oldest road pass, closed to cars, with 13 hairpins and big Karawanks views."
       },
       "tour-k42-roznovenska": {
-        "title": "K42 Rožnovenska pot: villages south of Tržič | Zyflow",
+        "title": "Rožnovenska pot by bike: villages south of Tržič | Zyflow",
         "description": "Follow the Rožnovenska pilgrimage route from Tržič through Brezje pri Tržiču: churches, villages and rolling Gorenjska roads."
       },
       "tour-k43-dobrca": {
-        "title": "K43 Dobrča: alpine ride from Tržič | Zyflow",
+        "title": "Dobrča by bike: alpine ride from Tržič | Zyflow",
         "description": "From Tržič along the Gorenjska “balcony” and up to the hut on Dobrča, a popular alpine day ride with big views."
       },
       "tour-k51-udin-borst": {
-        "title": "K51 Udin boršt: gravel loop from Tržič | Zyflow",
+        "title": "Udin boršt by bike: gravel loop from Tržič | Zyflow",
         "description": "Explore the karst forest of Udin boršt, sinkholes, quiet tracks and bandit lore, looping from Tržič through the foothills."
       },
       "tour-k52-pot-treh-zvonov": {
-        "title": "K52 Pot treh zvonov: easy loop from Križe | Zyflow",
+        "title": "Pot treh zvonov: easy bike loop from Križe | Zyflow",
         "description": "An easy foothill ride through Udin boršt on the Path of Three Bells, ideal for families and an e-bike warm-up around Tržič."
       },
       "tour-k53-kriva-jelka": {
-        "title": "K53 Kriva jelka: gravel ride from Tržič | Zyflow",
+        "title": "Kriva jelka by bike: gravel ride from Tržič | Zyflow",
         "description": "From Tržič through the villages under Udin boršt, then into the forest to Kriva jelka, the crooked fir, and home past Križe. Open it in Zyflow."
       },
       "tour-k55-gozd-udin-borst": {
-        "title": "K55 Gozd to Udin boršt on gravel | Zyflow",
+        "title": "Gozd to Udin boršt by bike: gravel loop near Tržič | Zyflow",
         "description": "A varied foothill loop linking Gozd under Kriška gora with Udin boršt, mountain views without committing to high alpine terrain."
       },
       "tour-kamnicanka": {
@@ -1748,12 +1748,12 @@
       "distanceHtml": "39.7 <span>km</span>",
       "elevationHtml": "1740 <span>m</span>",
       "difficulty": "Hard",
-      "intro": "K11 is the big day in Tržič. You ride out through the Dovžanova soteska gorge to Jelendol and Medvodje, climb into the forest and then link three pastures under the Košuta ridge: Pungrat, Šija and Kofce. The way down drops to Ravne and back through the gorge to town. With 1,740 m of climbing, give it the whole day.",
+      "intro": "This is the big day in Tržič. You ride out through the Dovžanova soteska gorge to Jelendol and Medvodje, climb into the forest and then link three pastures under the Košuta ridge: Pungrat, Šija and Kofce. The way down drops to Ravne and back through the gorge to town. With 1,740 m of climbing, give it the whole day.",
       "asideNote": "Alpine · Visit Tržič · K11",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K11 Planine pod Košuto: alpine day from Tržič | Zyflow",
+      "metaTitle": "Planine pod Košuto by bike: alpine day from Tržič | Zyflow",
       "metaDescription": "One of Gorenjska’s most scenic MTB tours: shady forests and alpine pastures under the Košuta ridge (Pungrat, Šija, Kofce).",
       "climb": "1740 m",
       "climbLabel": "Elevation",
@@ -1777,7 +1777,7 @@
         {
           "title": "Before you go",
           "body": "Cattle graze on the pastures in summer: close every gate behind you and ride slowly past the animals.",
-          "body2": "Pungrat, Šija and Kofce are your food stops, so check they are open before a long day. Open K11 in Zyflow to keep the line in view in the forest."
+          "body2": "Pungrat, Šija and Kofce are your food stops, so check they are open before a long day. Open the ride in Zyflow to keep the line in view in the forest."
         }
       ]
     },
@@ -1791,12 +1791,12 @@
       "distanceHtml": "28.1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Hard",
-      "intro": "K16 takes you from one valley to the next. From Tržič you ride through Dovžanova soteska to Medvodje, circle Bukov hrib, climb to a saddle right by the Austrian border and come down past the old Pečovnik guard post to Spodnje Jezersko. The route ends there, so plan your way home before you start.",
+      "intro": "This ride takes you from one valley to the next. From Tržič you ride through Dovžanova soteska to Medvodje, circle Bukov hrib, climb to a saddle right by the Austrian border and come down past the old Pečovnik guard post to Spodnje Jezersko. The route ends there, so plan your way home before you start.",
       "asideNote": "Alpine · Visit Tržič · K16",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K16 Tržič to Jezersko on forest roads | Zyflow",
+      "metaTitle": "Tržič to Jezersko by bike on forest roads | Zyflow",
       "metaDescription": "A demanding forest link from Tržič toward Jezersko, quiet, steep in places, rewarded with solitude and mountain views.",
       "climb": "1299 m",
       "climbLabel": "Elevation",
@@ -1809,7 +1809,7 @@
       "sections": [
         {
           "title": "From Tržič to Medvodje",
-          "body": "The start is the same as K11: through Dovžanova soteska, then gently along the Tržiška Bistrica to Jelendol and up the gravel valley to Medvodje.",
+          "body": "The start is the same as the ride to Planine pod Košuto: through Dovžanova soteska, then gently along the Tržiška Bistrica to Jelendol and up the gravel valley to Medvodje.",
           "body2": "Ride straight on in Medvodje and turn right after 1.1 km towards Bukov hrib. A scenic road takes you around it, then comes just under 5 km more of climbing before you leave the road and follow the mountain signs up to the saddle."
         },
         {
@@ -1820,7 +1820,7 @@
         {
           "title": "Check before you ride",
           "body": "Visit Tržič has warned that fallen trees make the route hard to get through, and advises against riding it for now. Check their page before you go.",
-          "body2": "K16 is one way. Arrange a lift back from Spodnje Jezersko, or ride home by road through Preddvor, Golnik and Križe, about 35 km more."
+          "body2": "This ride is one way. Arrange a lift back from Spodnje Jezersko, or ride home by road through Preddvor, Golnik and Križe, about 35 km more."
         }
       ]
     },
@@ -1834,12 +1834,12 @@
       "distanceHtml": "18.1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Hard",
-      "intro": "K21 has one goal: Planinski dom pod Storžičem. From Tržič you climb to the village of Lom pod Storžičem, ride through the wide upper valley with Storžič ahead and finish on a forest road along the stream. After a break at the hut you roll back down the way you came.",
+      "intro": "This ride has one goal: Planinski dom pod Storžičem. From Tržič you climb to the village of Lom pod Storžičem, ride through the wide upper valley with Storžič ahead and finish on a forest road along the stream. After a break at the hut you roll back down the way you came.",
       "asideNote": "Alpine · Visit Tržič · K21",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K21 Dom pod Storžičem: hut climb from Tržič | Zyflow",
+      "metaTitle": "Dom pod Storžičem by bike: hut climb from Tržič | Zyflow",
       "metaDescription": "Ride from Tržič up the Lom valley, with Storžič ahead, to the mountain hut Dom pod Storžičem. Rest there, then roll back down the way you came.",
       "climb": "280 m",
       "climbLabel": "Elevation",
@@ -1863,7 +1863,7 @@
         {
           "title": "Make it shorter",
           "body": "Start in Grahovše instead of Tržič and the ride is a lot easier: 5 km and 300 m of climbing less.",
-          "body2": "Check the hut’s opening times before you go, since that is where you will eat. Open K21 in Zyflow to keep the line and the hut on one map."
+          "body2": "Check the hut’s opening times before you go, since that is where you will eat. Open the ride in Zyflow to keep the line and the hut on one map."
         }
       ]
     },
@@ -1877,12 +1877,12 @@
       "distanceHtml": "26 <span>km</span>",
       "elevationHtml": "900 <span>m</span>",
       "difficulty": "Intermediate",
-      "intro": "K35 climbs to the Ljubelj pass on the old road, Europe’s oldest road pass. You start in the centre of Tržič, ride up through Podljubelj and along a short, busy stretch of main road, then turn onto the old road before the tunnel. The last 300 metres of height are very steep in places. At the top you rest at the hut, then ride back down the same way.",
+      "intro": "This ride climbs to the Ljubelj pass on the old road, Europe’s oldest road pass. You start in the centre of Tržič, ride up through Podljubelj and along a short, busy stretch of main road, then turn onto the old road before the tunnel. The last 300 metres of height are very steep in places. At the top you rest at the hut, then ride back down the same way.",
       "asideNote": "Alpine · Visit Tržič · K35 · 3 h",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K35 Prelaz Ljubelj (26 km, 900 m) | Zyflow",
+      "metaTitle": "Ljubelj pass by bike from Tržič (26 km, 900 m) | Zyflow",
       "metaDescription": "Climb the old Ljubelj / Loibl pass road, Europe’s oldest road pass, closed to cars, with 13 hairpins and big Karawanks views.",
       "climb": "900 m",
       "climbLabel": "Elevation",
@@ -1906,7 +1906,7 @@
         {
           "title": "Before you go",
           "body": "Check that the hut is open before you set off: it is your food stop at the top. Bring a layer for the descent.",
-          "body2": "Open K35 in Zyflow to follow the turns off the main road."
+          "body2": "Open the ride in Zyflow to follow the turns off the main road."
         }
       ]
     },
@@ -1920,12 +1920,12 @@
       "distanceHtml": "20.1 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Easy–intermediate",
-      "intro": "K42 is a loop of villages and forest just south of Tržič. You climb through the forest to Hušica, ride through Brezje pri Tržiču, Leše and Peračica, then follow the signs of the Rožnovenska pot, a pilgrim path, across the Strašnik stream. Kovor and Loka bring you back to town. On a few short stretches you will push the bike.",
+      "intro": "This is a loop of villages and forest just south of Tržič. You climb through the forest to Hušica, ride through Brezje pri Tržiču, Leše and Peračica, then follow the signs of the Rožnovenska pot, a pilgrim path, across the Strašnik stream. Kovor and Loka bring you back to town. On a few short stretches you will push the bike.",
       "asideNote": "Touring · Visit Tržič · K42",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K42 Rožnovenska pot: villages south of Tržič | Zyflow",
+      "metaTitle": "Rožnovenska pot by bike: villages south of Tržič | Zyflow",
       "metaDescription": "Follow the Rožnovenska pilgrimage route from Tržič through Brezje pri Tržiču: churches, villages and rolling Gorenjska roads.",
       "climb": "369 m",
       "climbLabel": "Elevation",
@@ -1949,7 +1949,7 @@
         {
           "title": "Good to know",
           "body": "Forest paths, gravel and asphalt take turns on this loop.",
-          "body2": "There are a lot of turns, especially in the forest, so open K42 in Zyflow before you start."
+          "body2": "There are a lot of turns, especially in the forest, so open the ride in Zyflow before you start."
         }
       ]
     },
@@ -1963,12 +1963,12 @@
       "distanceHtml": "26.9 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Hard",
-      "intro": "K43 takes you to one of the widest views around Tržič. You ride out through Bistrica pri Tržiču and climb to Brezje pri Tržiču, follow the road along the Gorenjska balcony, then turn onto the forest road up Dobrča. From the hut you come down past Lešanska planina and Bistriška planina, back to Brezje pri Tržiču and into town.",
+      "intro": "This ride takes you to one of the widest views around Tržič. You ride out through Bistrica pri Tržiču and climb to Brezje pri Tržiču, follow the road along the Gorenjska balcony, then turn onto the forest road up Dobrča. From the hut you come down past Lešanska planina and Bistriška planina, back to Brezje pri Tržiču and into town.",
       "asideNote": "Alpine · Visit Tržič · K43",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K43 Dobrča: alpine ride from Tržič | Zyflow",
+      "metaTitle": "Dobrča by bike: alpine ride from Tržič | Zyflow",
       "metaDescription": "From Tržič along the Gorenjska “balcony” and up to the hut on Dobrča, a popular alpine day ride with big views.",
       "climb": "1070 m",
       "climbLabel": "Elevation",
@@ -1991,8 +1991,8 @@
         },
         {
           "title": "The way down",
-          "body": "The descent starts towards Lešanska planina and soon becomes a rough logging track. At Bistriška planina you can take the harder K43a descent to Ravne, or stay on the forest road down to Brezje pri Tržiču and turn left for town.",
-          "body2": "The 26.9 km shown here is the main loop, without K43a. Open K43 in Zyflow to keep the line in view on the forest roads."
+          "body": "The descent starts towards Lešanska planina and soon becomes a rough logging track. At Bistriška planina you can take a harder descent to Ravne, or stay on the forest road down to Brezje pri Tržiču and turn left for town.",
+          "body2": "The 26.9 km shown here is the main loop, without the harder descent to Ravne. Open the ride in Zyflow to keep the line in view on the forest roads."
         }
       ]
     },
@@ -2006,12 +2006,12 @@
       "distanceHtml": "25.3 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Intermediate",
-      "intro": "K51 circles the Udin boršt forest first and crosses it later. From Tržič you ride through the villages along its edge, Retnje, Duplje and Strahinj, with the forest on your left and the mountains behind it. Then gravel takes you across to Tenetiše, on past Letenice and Novake, and back over the forest to Sebenje and Križe.",
+      "intro": "This loop circles the Udin boršt forest first and crosses it later. From Tržič you ride through the villages along its edge, Retnje, Duplje and Strahinj, with the forest on your left and the mountains behind it. Then gravel takes you across to Tenetiše, on past Letenice and Novake, and back over the forest to Sebenje and Križe.",
       "asideNote": "Gravel · Visit Tržič · K51",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K51 Udin boršt: gravel loop from Tržič | Zyflow",
+      "metaTitle": "Udin boršt by bike: gravel loop from Tržič | Zyflow",
       "metaDescription": "Explore the karst forest of Udin boršt, sinkholes, quiet tracks and bandit lore, looping from Tržič through the foothills.",
       "climb": "286 m",
       "climbLabel": "Elevation",
@@ -2035,7 +2035,7 @@
         {
           "title": "Make it shorter",
           "body": "For a shorter ride, start and finish in Križe, at the cemetery car park or by the school.",
-          "body2": "Watch for the priority road at the junctions in Pristava. Open K51 in Zyflow so you don’t miss the turns through the villages."
+          "body2": "Watch for the priority road at the junctions in Pristava. Open the ride in Zyflow so you don’t miss the turns through the villages."
         }
       ]
     },
@@ -2049,12 +2049,12 @@
       "distanceHtml": "10 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Easy",
-      "intro": "K52 is the shortest and easiest of the Tržič rides. From Križe you ride to Sebenje, climb briefly into the Udin boršt forest and follow the signs of the Pot treh zvonov, the path of three bells. On the way you pass all three bells, cross meadows with a view of Kriška gora and Storžič, and finish under the old linden tree in Žiganja vas.",
+      "intro": "This is the shortest and easiest of the Tržič rides. From Križe you ride to Sebenje, climb briefly into the Udin boršt forest and follow the signs of the Pot treh zvonov, the path of three bells. On the way you pass all three bells, cross meadows with a view of Kriška gora and Storžič, and finish under the old linden tree in Žiganja vas.",
       "asideNote": "Touring · Visit Tržič · K52",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K52 Pot treh zvonov: easy loop from Križe | Zyflow",
+      "metaTitle": "Pot treh zvonov: easy bike loop from Križe | Zyflow",
       "metaDescription": "An easy foothill ride through Udin boršt on the Path of Three Bells, ideal for families and an e-bike warm-up around Tržič.",
       "climb": "144 m",
       "climbLabel": "Elevation",
@@ -2078,7 +2078,7 @@
         {
           "title": "Good for families",
           "body": "At 10 km with 144 m of climbing, this is the route for children, a slow day or a first ride around Tržič.",
-          "body2": "Open K52 in Zyflow to keep the bell route in view where the forest roads cross."
+          "body2": "Open the ride in Zyflow to keep the bell route in view where the forest roads cross."
         }
       ]
     },
@@ -2092,12 +2092,12 @@
       "distanceHtml": "24 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Easy–intermediate",
-      "intro": "K53 is a ride to one tree. From Tržič you follow the villages along the edge of Udin boršt to Strahinj, then turn into the forest and ride 3.4 km to Kriva jelka, the crooked fir. After the tree you go on to Žiganja vas and home through Sebenje, Križe and Pristava.",
+      "intro": "This is a ride to one tree. From Tržič you follow the villages along the edge of Udin boršt to Strahinj, then turn into the forest and ride 3.4 km to Kriva jelka, the crooked fir. After the tree you go on to Žiganja vas and home through Sebenje, Križe and Pristava.",
       "asideNote": "Gravel · Visit Tržič · K53",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K53 Kriva jelka: gravel ride from Tržič | Zyflow",
+      "metaTitle": "Kriva jelka by bike: gravel ride from Tržič | Zyflow",
       "metaDescription": "From Tržič through the villages under Udin boršt, then into the forest to Kriva jelka, the crooked fir, and home past Križe. Open it in Zyflow.",
       "climb": "386 m",
       "climbLabel": "Elevation",
@@ -2110,7 +2110,7 @@
       "sections": [
         {
           "title": "From Tržič to Strahinj",
-          "body": "The start is the same as K51: south out of Tržič to Pristava, on gravel across the fields and through Retnje and Breg ob Bistrici, with Udin boršt on your left.",
+          "body": "The start is the same as the Udin boršt loop: south out of Tržič to Pristava, on gravel across the fields and through Retnje and Breg ob Bistrici, with Udin boršt on your left.",
           "body2": "Through Zgornje and Spodnje Duplje you reach Strahinj, where the asphalt ends at the edge of the village. After a short climb and descent, turn left at the junction and ride 50 metres to a pond, a quiet place for a rest."
         },
         {
@@ -2121,7 +2121,7 @@
         {
           "title": "Make it shorter",
           "body": "For a shorter ride, start and finish in Križe, at the cemetery car park or by the school.",
-          "body2": "Want more forest? K51 and K55 cross the same woods. Open them side by side in Zyflow."
+          "body2": "Want more forest? The Udin boršt loop and the ride up to Gozd cross the same woods. Open them side by side in Zyflow."
         }
       ]
     },
@@ -2135,12 +2135,12 @@
       "distanceHtml": "26.9 <span>km</span>",
       "elevationHtml": ", ",
       "difficulty": "Intermediate",
-      "intro": "K55 joins two kinds of riding. First you climb from Križe on gravel to Poljana and on to the hamlet of Gozd under Kriška gora. Then the route drops through meadow and forest towards Golnik, runs through Zalog and Goriče to Tenetiše and crosses Udin boršt past Kriva jelka, before Žiganja vas and the village roads bring you home.",
+      "intro": "This ride joins two kinds of riding. First you climb from Križe on gravel to Poljana and on to the hamlet of Gozd under Kriška gora. Then the route drops through meadow and forest towards Golnik, runs through Zalog and Goriče to Tenetiše and crosses Udin boršt past Kriva jelka, before Žiganja vas and the village roads bring you home.",
       "asideNote": "Gravel · Visit Tržič · K55",
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "K55 Gozd to Udin boršt on gravel | Zyflow",
+      "metaTitle": "Gozd to Udin boršt by bike: gravel loop near Tržič | Zyflow",
       "metaDescription": "A varied foothill loop linking Gozd under Kriška gora with Udin boršt, mountain views without committing to high alpine terrain.",
       "climb": "763 m",
       "climbLabel": "Elevation",
@@ -2164,7 +2164,7 @@
         {
           "title": "Good to know",
           "body": "The descent from Gozd follows a logging track that a hiking path joins lower down, so ride slowly and give way to walkers.",
-          "body2": "For a shorter ride, start and finish in Križe. Open K55 in Zyflow so you don’t miss the turns on the way down from Gozd."
+          "body2": "For a shorter ride, start and finish in Križe. Open the ride in Zyflow so you don’t miss the turns on the way down from Gozd."
         }
       ]
     },

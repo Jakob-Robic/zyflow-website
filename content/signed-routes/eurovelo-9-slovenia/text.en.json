@@ -1,8 +1,8 @@
 {
   "status": "published",
   "card": "From the Austrian border at Šentilj through Maribor to Celje, with little climbing.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Start named Šentilj (data: Šentilj v Slovenskih Goricah). The page covers only the part mapped so far, Šentilj to Celje. Place lines written from data only: f15b3b81 (reused from the Drava page, where it was also from data only), 6e51efab (Spomenik NOB: no website or Wikipedia entry). Sight lines from Wikipedia or well-known facts: cc609cb3, 8df9b7f3. Lines reused from the Drava page: 419dde37, feccd4d3, 078fa7b7. Hotel Betnava and Hotel Celeia were dropped as picks (curation.json): their websites no longer belong to them. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
-  "title": "EV9: Šentilj to Celje",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Start named Šentilj (data: Šentilj v Slovenskih Goricah). The page covers only the part mapped so far, Šentilj to Celje. Place lines written from data only: f15b3b81 (reused from the Drava page, where it was also from data only), 6e51efab (Spomenik NOB: no website or Wikipedia entry). Sight lines from Wikipedia or well-known facts: cc609cb3, 8df9b7f3. Lines reused from the Drava page: 419dde37, feccd4d3, 078fa7b7. Hotel Betnava and Hotel Celeia were dropped as picks (curation.json): their websites no longer belong to them. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json). 2026-12-11: route codes replaced by names.",
+  "title": "EuroVelo 9: Šentilj to Celje",
   "lede": "121 km of EuroVelo 9, from the Austrian border at Šentilj through Maribor to Celje, on easy ground all the way.",
   "intro": "EuroVelo 9 runs from the Baltic Sea to the Adriatic and enters Slovenia from Austria at Šentilj. You start there at 271 m and reach Maribor after 20 km. South of the city you pass Slovenska Bistrica and Poljčane, and around kilometre 87, at Beli Potok pri Lembergu in Rogaška Slatina, you reach the highest point, only 383 m. From there you ride on through Šmarje pri Jelšah to Celje, where you finish at 243 m after 121 km and about 390 m of climbing. The rest of the route towards the sea will follow when it is mapped.",
   "towns": {
@@ -10,7 +10,7 @@
     "body": "Šentilj and Pesnica bring you to Maribor at kilometre 20, which has 12 km of the route. Two short stretches south of the city lead to Slovenska Bistrica at kilometre 47, the longest at 20 km. Makole and Poljčane follow, then Rogaška Slatina at kilometre 86 and Šmarje pri Jelšah with 15 km. Šentjur and Štore take you to Celje at kilometre 118, the last of 13 municipalities."
   },
   "stays": {
-    "title": "Where to stay along EV9",
+    "title": "Where to stay along EuroVelo 9",
     "body": "Just south of Maribor, Gostilna Lesjak in Orehova vas, a family inn with rooms, is 29 metres from the route at kilometre 37. At the end in Celje, Hotel Evropa is at kilometre 121, with a motorhome stop by the Savinja close by. In all, 12 places to stay lie near the route."
   },
   "food": {
@@ -44,5 +44,8 @@
     "6e51efab": "A memorial to the National Liberation War in Slovenska Bistrica.",
     "cc609cb3": "A large baroque manor from the 18th century in the hills near Makole.",
     "8df9b7f3": "The castle on the hill above Celje, once the seat of the Counts of Celje and the largest castle in Slovenia."
-  }
+  },
+  "name": "EuroVelo 9 in Slovenia",
+  "seoTitle": "EuroVelo 9 in Slovenia: Šentilj to Celje, 121 km | Zyflow",
+  "seoDescription": "EuroVelo 9 in Slovenia, from the Austrian border at Šentilj through Maribor to Celje: 121 km on easy ground. Where to sleep, eat, refill and fix your bike."
 }

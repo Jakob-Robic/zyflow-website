@@ -1,19 +1,19 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Celje's data and each place's own website. Needs a read by someone who knows Celje before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8: plain, second person, sentence case, headlines of 7 words or fewer). Facts come from Celje's data and each place's own website. Needs a read by someone who knows Celje before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only. 2026-12-11: route codes replaced by names.",
   "lede": "Where EuroVelo 9 ends and the Jakobova pot rolls on east.",
   "intro": "Celje lies on the Savinja river, with the ruins of its castle on the hills south-east of town. For EuroVelo 9 this is the end of the ride down from Šentilj through Maribor. The Jakobova pot passes through on its way east and runs by Šmartinsko jezero, a lake north-east of the centre.",
   "routes": {
     "title": "Cycle routes through Celje",
-    "body": "Five signed routes meet in Celje. EuroVelo 9 (Baltic-Adriatic) comes down from Šentilj and ends here after 121 km. The Prekmurje and Štajerska branch of the Jakobova pot crosses town on its 261 km from Ljubljana to Kobilje, with 10 km inside Celje. D1 passes on a 183 km line and G13 has 4 km here. The Drameljska kolesarska pot, a local route of 30 km, runs into Celje for 2 km."
+    "body": "Five signed routes meet in Celje. EuroVelo 9 (Baltic-Adriatic) comes down from Šentilj and ends here after 121 km. The Prekmurje and Štajerska branch of the Jakobova pot crosses town on its 261 km from Ljubljana to Kobilje, with 10 km inside Celje. A national cycle route passes through on a 183 km line, and the route from Ljubljana to Celje has 4 km here. The Drameljska kolesarska pot, a local route of 30 km, runs into Celje for 2 km."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "Sleep in the old town and you start on EuroVelo 9: Hotel Evropa is 78 metres from it. Hotel Faraon has rooms facing the Savinja, 408 metres from G13. Travelling by campervan? The stop on Ulica XIV. divizije is 13 metres from D1 and next to a bike share station, and there is a second one up at Celjska koča. There are 12 places to stay in all."
+    "body": "Sleep in the old town and you start on EuroVelo 9: Hotel Evropa is 78 metres from it. Hotel Faraon has rooms facing the Savinja, 408 metres from the Ljubljana to Celje route. Travelling by campervan? The stop on Ulica XIV. divizije is 13 metres from the national route and next to a bike share station, and there is a second one up at Celjska koča. There are 12 places to stay in all."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "The old town is where you eat. LALU Bistro on Trg celjskih knezov is 164 metres from G13 and cooks simple dishes with local wine and beer. Stari pisker, 256 metres from EuroVelo 9, does steaks and burgers and stays open until midnight on Friday and Saturday. Riding the Jakobova pot past Šmartinsko jezero? Na Golfu, 90 metres from the route, serves breakfast and brunch every day until noon. Celje has 17 places to eat."
+    "body": "The old town is where you eat. LALU Bistro on Trg celjskih knezov is 164 metres from the Ljubljana to Celje route and cooks simple dishes with local wine and beer. Stari pisker, 256 metres from EuroVelo 9, does steaks and burgers and stays open until midnight on Friday and Saturday. Riding the Jakobova pot past Šmartinsko jezero? Na Golfu, 90 metres from the route, serves breakfast and brunch every day until noon. Celje has 17 places to eat."
   },
   "practical": {
     "title": "Water, repair and charging",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "Celje Castle, once the seat of the Counts of Celje, stands on the hills 453 metres from D1, and reaching it means a climb. Back in the old town, the Ducal Court is 133 metres from G13 and St. Mary's Column 127 metres. The Teharje memorial park is 1.6 km from EuroVelo 9."
+    "body": "Celje Castle, once the seat of the Counts of Celje, stands on the hills 453 metres from the national route, and reaching it means a climb. Back in the old town, the Ducal Court is 133 metres from the route to Ljubljana and St. Mary's Column 127 metres. The Teharje memorial park is 1.6 km from EuroVelo 9."
   },
   "places": {
     "90495994": "A campervan stop on Ulica XIV. divizije, 100 metres from the railway station, with a KolesCE bike-share station next to it. A path runs from here along the Savinja to Celjska koča.",

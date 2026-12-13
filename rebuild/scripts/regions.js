@@ -8,6 +8,7 @@
  *
  * Board approved by Jakob on 2026-11-29 (_notes/region-pages-board/make_regions.py).
  */
+const { riderName, stripCodes, hasCode } = require("./route-names");
 const fs = require("fs");
 const path = require("path");
 const towns = require("./towns");
@@ -418,19 +419,13 @@ function routeLabel(route, lang) {
 }
 
 function routeLabelRaw(route, lang) {
+  // Named as riders know it, never by network code (Jakob, 2026-12-11): "Sava Cycle Route",
+  // "Od Kranja do Kamnika", "Wörthersee Radweg". The route page's own name wins when it has one.
   const page = route.page;
   const written = page && page.text[lang];
-  if (written && written.name) return written.name;
-  if (route.code && written && written.from && written.to) return `${route.code} · ${written.from}${lang === "sl" ? " do " : " to "}${written.to}`;
-  const name = route.name || "";
-  // "Koper–Sečovlje" lists stops; "EuroVelo 7 – Sun Route" (spaced dash) is a title, not stops.
-  if (/(?<! )–(?! )/.test(name)) {
-    const parts = name.split(/(?<! )–(?! )/).map((p) => p.trim());
-    const label = `${parts[0]}${lang === "sl" ? " do " : " to "}${parts[parts.length - 1]}`;
-    return route.code && route.code !== name ? `${route.code} · ${label}` : label;
-  }
-  if (!route.code || route.code === name || /^\d+$/.test(route.code)) return name || route.code;
-  return name ? `${route.code} · ${name}` : route.code;
+  if (written && written.name && !hasCode(written.name)) return written.name;
+  const name = riderName(route, lang) || stripCodes(route.name || "");
+  return name ? name.charAt(0).toUpperCase() + name.slice(1) : route.level || "";
 }
 
 function prepare(source, lang) {
@@ -661,7 +656,7 @@ function mapJson(r, routes) {
   const pins = r.baseTowns.map((town) => ({ type: "town", name: town.name, coordinates: town.center }));
   return JSON.stringify({
     town: true,
-    routes: routes.filter((x) => x.line && x.line.length).map((x) => ({ color: x.color, name: x.code || x.name, lines: x.line.map(thin).filter((l) => l.length > 1) })),
+    routes: routes.filter((x) => x.line && x.line.length).map((x) => ({ color: x.color, name: riderName(x, "en") || stripCodes(x.name || "") || x.level || "", lines: x.line.map(thin).filter((l) => l.length > 1) })),
     pins,
     bounds: r.bounds,
   }).replace(/</g, "\\u003c");

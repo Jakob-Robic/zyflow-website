@@ -1,16 +1,16 @@
 {
   "status": "published",
   "card": "Along the Sava from Rateče to Ljubljana, mostly downhill.",
-  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 4c20b872 (Instagram shows only the name and 'poke bowls, brunch, matcha', no address). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
-  "title": "D2: Rateče to Ljubljana",
+  "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 4c20b872 (Instagram shows only the name and 'poke bowls, brunch, matcha', no address). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json). 2026-12-11: route codes replaced by names.",
+  "title": "Sava Cycle Route: Rateče to Ljubljana",
   "lede": "96 km along the Sava from Rateče to Ljubljana, downhill nearly all the way after the first kilometre.",
-  "intro": "D2 is the national cycle route along the Sava, and this page covers its upper half. You set off at 850 m in Rateče near the Italian border, top out at 886 m after the first kilometre, and from there the route mostly loses height. The first 25 km take you down the upper Sava valley through Kranjska Gora; after Jesenice you pass Radovljica, Kranj and Medvode. You roll into Ljubljana at 312 m, 96 km and only about 160 m of climbing later. Want to keep going? The lower half, 114 km between Ljubljana and Brežice, has its own page.",
+  "intro": "The Sava Cycle Route is Slovenia's national cycle route along the Sava, and this page covers its upper half. You set off at 850 m in Rateče near the Italian border, top out at 886 m after the first kilometre, and from there the route mostly loses height. The first 25 km take you down the upper Sava valley through Kranjska Gora; after Jesenice you pass Radovljica, Kranj and Medvode. You roll into Ljubljana at 312 m, 96 km and only about 160 m of climbing later. Want to keep going? The lower half, 114 km between Ljubljana and Brežice, has its own page.",
   "towns": {
     "title": "Towns along the route",
     "body": "Kranjska Gora gives you the first 25 km, the longest stretch, down the upper Sava valley. Jesenice takes over around kilometre 25, and Žirovnica and Radovljica follow around kilometres 37 and 44. Between kilometres 56 and 72 you pass through Naklo, Kranj and Šenčur. Medvode and Ljubljana bring you to the end, nine municipalities in all."
   },
   "stays": {
-    "title": "Where to stay along D2",
+    "title": "Where to stay on the Sava Cycle Route",
     "body": "Close to the start, the Ramada Resort in Kranjska Gora is 63 metres from the route at kilometre 7, and Lukn'a hostel in Mojstrana, where you can store your bike, is 18 metres off at kilometre 20. Trivrh Outdoor Hotel in Žirovnica comes at kilometre 38. Nearer the city you can stop at Bolero in Naklo at kilometre 63 or Hotel Baron in Medvode at kilometre 79, and City Hotel waits in central Ljubljana at the end. In all, 76 places to stay lie near the route."
   },
   "food": {
@@ -47,5 +47,8 @@
     "3789a578": "The castle on the hill above Ljubljana's old town. You can walk up or take the funicular.",
     "62f51227": "An 18th century farmhouse in the centre of Kranjska Gora, now a museum of how a well off farming family lived, with a room on the writer Josip Vandot.",
     "6447580e": "The remains of a late antique settlement just below the summit of Ajdna above Žirovnica, with an early Christian church. The site is a monument of national importance."
-  }
+  },
+  "name": "Sava Cycle Route",
+  "seoTitle": "Sava Cycle Route: Rateče to Ljubljana via Kranjska Gora | Zyflow",
+  "seoDescription": "The Sava Cycle Route from Rateče through Kranjska Gora, Jesenice and Kranj to Ljubljana: 96 km, mostly downhill. Where to sleep, eat, refill and fix your bike."
 }

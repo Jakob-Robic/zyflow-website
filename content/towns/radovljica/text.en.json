@@ -1,19 +1,19 @@
 {
   "status": "published",
-  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Radovljica's data and the places' own websites. Needs a local read by someone who knows Radovljica before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only.",
-  "lede": "Start G2 here, or join D2 on its way down to Ljubljana.",
-  "intro": "Radovljica sits on a terrace above the Sava a few kilometres from Bled, with a medieval old town at its centre. It is a crossroads for riders: G2 begins here and heads for Bled and Bohinj, while D2 and the Gorenjska branch of the Jakobova pot pass through on their way to Ljubljana. Lesce, with the Lesce-Bled railway station, belongs to Radovljica, and so do Begunje and the villages under Dobrča and Begunjščica.",
+  "_note": "Draft written 2026-11-17 in the brand voice (design-system/docs/brand-guidelines.md §8) from Radovljica's data and the places' own websites. Needs a local read by someone who knows Radovljica before publishing. 2026-11-30: rewritten in the story style Jakob approved on the Bled sample: same facts and fields, wording only. 2026-12-11: route codes replaced by names.",
+  "lede": "Start the route to Most na Soči here, or join the Sava Cycle Route on its way down to Ljubljana.",
+  "intro": "Radovljica sits on a terrace above the Sava a few kilometres from Bled, with a medieval old town at its centre. It is a crossroads for riders: the route from Lesce to Most na Soči begins here and heads for Bled and Bohinj, while the Sava Cycle Route and the Gorenjska branch of the Jakobova pot pass through on their way to Ljubljana. Lesce, with the Lesce-Bled railway station, belongs to Radovljica, and so do Begunje and the villages under Dobrča and Begunjščica.",
   "routes": {
     "title": "Cycle routes through Radovljica",
-    "body": "Seven signed routes pass through. G2 starts at Lesce and runs 53 km to Sorica, its first 8 km here before Bled. D2 crosses for 20 km and the Jakobova pot for 23 km, both heading down towards Ljubljana. LG6, from Bled to Podblica, runs 16 km through the municipality, and LG3, from Slovenski Javornik to Tržič, 7 km. For mountain bikes, Trans Karavanke and K32 head up under the Karavanke. Four rides are written up in full, among them Blejčanka, 76 km with 944 m of climbing, and K42 (Rožnovenska pot), 20 km with 369 m."
+    "body": "Seven signed routes pass through. The route from Lesce to Most na Soči starts at Lesce and runs 53 km as far as Sorica, its first 8 km here before Bled. The Sava Cycle Route crosses for 20 km and the Jakobova pot for 23 km, both heading down towards Ljubljana. The local route from Bled to Podblica runs 16 km through the municipality, and the one from Slovenski Javornik to Tržič 7 km. For mountain bikes, Trans Karavanke and a local mountain bike route head up under the Karavanke. Four rides are written up in full, among them Blejčanka, 76 km with 944 m of climbing, and Rožnovenska pot, 20 km with 369 m."
   },
   "stays": {
     "title": "Where to stay with your bike",
-    "body": "Arriving by train? 1A Adventure Hostel in Lesce is 200 metres from the Lesce-Bled station and 80 metres from D2. Camping Radovljica is 220 metres from D2, next to the town pools and a short walk from the old town. On the old town square, Gostilna Lectar has nine rooms, 20 metres from LG6. Camping Šobec, by the river near Lesce, rents, stores and repairs bikes. Radovljica has 25 places to stay."
+    "body": "Arriving by train? 1A Adventure Hostel in Lesce is 200 metres from the Lesce-Bled station and 80 metres from the Sava Cycle Route. Camping Radovljica is 220 metres from the same route, next to the town pools and a short walk from the old town. On the old town square, Gostilna Lectar has nine rooms, 20 metres from the local route from Bled to Podblica. Camping Šobec, by the river near Lesce, rents, stores and repairs bikes. Radovljica has 25 places to stay."
   },
   "food": {
     "title": "Where to stop and eat",
-    "body": "Most stops in town are close to D2. Gostilna Lectar on the old town square has cooked Slovenian food since 1822 and keeps a gingerbread museum; it is open every day from 12:00 to 22:00. Pizzeria Matiček bakes in a bread oven in the centre, 80 metres from D2. Čajna soba, 20 metres from the route, is a tea shop where you can sit and taste, open until 13:00 on Saturdays and closed on Sundays. In Lesce, Krčma Mexico is open every day from 12:00 to 22:00, and Slaščičarna Lincer is a pastry shop 10 metres from D2. You have 22 places to eat in all."
+    "body": "Most stops in town are close to the Sava Cycle Route. Gostilna Lectar on the old town square has cooked Slovenian food since 1822 and keeps a gingerbread museum; it is open every day from 12:00 to 22:00. Pizzeria Matiček bakes in a bread oven in the centre, 80 metres from the Sava route. Čajna soba, 20 metres from the route, is a tea shop where you can sit and taste, open until 13:00 on Saturdays and closed on Sundays. In Lesce, Krčma Mexico is open every day from 12:00 to 22:00, and Slaščičarna Lincer is a pastry shop 10 metres from the Sava route. You have 22 places to eat in all."
   },
   "practical": {
     "title": "Water, repair and charging",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "What to see on the way",
-    "body": "The Museum of Apiculture is 30 metres from LG6. Kamen Castle is 70 metres from Trans Karavanke, and the Museum of Hostages 90 metres from LG3. Podvin Castle is 90 metres from the Jakobova pot. For a short walk, Peračica Waterfall is 570 metres off D2."
+    "body": "The Museum of Apiculture is 30 metres from the local route from Bled to Podblica. Kamen Castle is 70 metres from Trans Karavanke, and the Museum of Hostages 90 metres from the local route from Slovenski Javornik to Tržič. Podvin Castle is 90 metres from the Jakobova pot. For a short walk, Peračica Waterfall is 570 metres off the Sava Cycle Route."
   },
   "places": {
     "63571954": "A small hotel in Radovljica with 14 rooms, most with balconies, an outdoor pool in summer and saunas.",

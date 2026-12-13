@@ -1,19 +1,19 @@
 {
   "status": "draft",
-  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing.",
+  "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-12-11: route codes replaced by names.",
   "lede": "Kje kolesariti, prespati, jesti in napolniti bidon v kraju Radenthein.",
-  "intro": "Radenthein leži na 746 m nadmorske višine. V kraju Radenthein je 7 označenih kolesarskih poti, med njimi Millstätter See Radweg (R2B). Izbiraš lahko med 13 preverjenimi nastanitvami in 11 lokali, bidon pa napolniš na 10 javnih točkah s pitno vodo.",
+  "intro": "Radenthein leži na 746 m nadmorske višine. V kraju Radenthein je 7 označenih kolesarskih poti, med njimi Millstätter See Radweg. Izbiraš lahko med 13 preverjenimi nastanitvami in 11 lokali, bidon pa napolniš na 10 javnih točkah s pitno vodo.",
   "routes": {
     "title": "Kolesarske poti skozi kraj",
-    "body": "V kraju Radenthein vodi 7 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 28 km poti Millstätter See Radweg (R2B) jih skozi občino vodi 3. Poleg teh je še 6 lokalnih poti. 6 od njih je označenih za gorsko kolo."
+    "body": "V kraju Radenthein vodi 7 označenih poti, zato lahko iz kraja slediš tablam, namesto da si pot rišeš po svoje. Od 28 km poti Millstätter See Radweg jih skozi občino vodi 3. Poleg teh je še 6 lokalnih poti. 6 od njih je označenih za gorsko kolo."
   },
   "stays": {
     "title": "Kje prespati s kolesom",
-    "body": "V kraju Radenthein imaš 13 preverjenih nastanitev. Camping Brunner je 90 metrov od poti Millstätter See Radweg (R2B). Hotel Burgstaller je 120 metrov od poti Millstätter Alm Tour (49)."
+    "body": "V kraju Radenthein imaš 13 preverjenih nastanitev. Camping Brunner je 90 metrov od poti Millstätter See Radweg. Hotel Burgstaller je 120 metrov od poti Millstätter Alm Tour."
   },
   "food": {
     "title": "Kje se ustaviti in jesti",
-    "body": "V kraju Radenthein je 11 preverjenih lokalov, kjer lahko ješ. s'Kunstwerk ima odprto od srede do ponedeljka, od 07.00 do 17.00. Rathaus Cafe & Bistro je 30 metrov od poti Millstätter Alm Tour (49)."
+    "body": "V kraju Radenthein je 11 preverjenih lokalov, kjer lahko ješ. s'Kunstwerk ima odprto od srede do ponedeljka, od 07.00 do 17.00. Rathaus Cafe & Bistro je 30 metrov od poti Millstätter Alm Tour."
   },
   "practical": {
     "title": "Voda, servis in polnjenje",
@@ -21,7 +21,7 @@
   },
   "sights": {
     "title": "Kaj videti ob poti",
-    "body": "Ena znamenitost je vredna, da stopiš s kolesa. Granatium je 330 metrov od poti Millstätter Alm Tour (49)."
+    "body": "Ena znamenitost je vredna, da stopiš s kolesa. Granatium je 330 metrov od poti Millstätter Alm Tour."
   },
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet: a card shows its type and distance until someone writes one."
