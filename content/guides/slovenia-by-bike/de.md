@@ -38,7 +38,7 @@ data:
       source: Slowenische Tourismusorganisation
       url: https://www.slovenia.info/de/geschichten/die-schonsten-radwege
       asOf: 2026-12-14
-    - label: Bled bis Bohinj auf Radwegen
+    - label: Bled bis Bohinj, Radroute
       value: fast 28 km
       source: Slowenische Tourismusorganisation, Pressemitteilung vom 15. Juli 2026
       url: https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/39047-one-of-slovenia-s-most-scenic-cycling-routes-now-links-lake-bled-and-lake-bohinj
@@ -62,6 +62,9 @@ sources:
   - title: Zyflow, Radrouten in Oberkrain (Englisch)
     url: https://www.zyflow.eu/tours
     accessed: 2026-12-14
+  - title: RTV Slovenija, Radroute Bled–Bohinj, 1. Oktober 2026 (Slowenisch)
+    url: https://www.rtvslo.si/zabava-in-slog/priljubljena-kolesarska-steza-bled-bohinj-odkriva-prve-tezave/795471
+    accessed: 2026-12-14
 related: [slovenia-cycling-rules, train-to-slovenia-with-bike, best-time-to-cycle-slovenia]
 ---
 ## Wie das Netz aufgebaut ist
@@ -78,8 +81,8 @@ Infrastrukturagentur und den beiden Gemeinden.
 ## Wo du fahren kannst
 
 - **Julische Alpen und Oberkrain.** Juliana Bike ist eine 290 km lange Runde
-  um und durch die Julischen Alpen. Von Bled nach Bohinj fährst du jetzt fast
-  28 km am Stück auf Radwegen.
+  um und durch die Julischen Alpen. Von Bled nach Bohinj führt jetzt eine fast
+  28 km lange Radroute; durch Bohinjska Bela fährst du auf der Dorfstraße.
 - **Soča-Tal und Karst.** Der slowenische Teil der Trans Dinarica beginnt im
   Soča-Tal und führt durch die Brda und das Vipava-Tal in den Karst.
 - **Küste.** Die Parenzana folgt einer alten Bahntrasse von Triest nach Poreč.

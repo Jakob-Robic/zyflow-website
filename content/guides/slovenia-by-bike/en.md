@@ -38,7 +38,7 @@ data:
       source: Slovenian Tourist Board
       url: https://www.slovenia.info/en/stories/the-most-beautiful-biking-trails
       asOf: 2026-12-14
-    - label: Bled to Bohinj on cycle paths
+    - label: Bled to Bohinj, cycle route
       value: almost 28 km
       source: Slovenian Tourist Board, press release of 15 July 2026
       url: https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/39047-one-of-slovenia-s-most-scenic-cycling-routes-now-links-lake-bled-and-lake-bohinj
@@ -62,6 +62,9 @@ sources:
   - title: Zyflow, cycling routes in Gorenjska
     url: https://www.zyflow.eu/tours
     accessed: 2026-12-14
+  - title: RTV Slovenija, Bled–Bohinj cycle route, 1 October 2026 (Slovenian)
+    url: https://www.rtvslo.si/zabava-in-slog/priljubljena-kolesarska-steza-bled-bohinj-odkriva-prve-tezave/795471
+    accessed: 2026-12-14
 related: [slovenia-cycling-rules, train-to-slovenia-with-bike, best-time-to-cycle-slovenia]
 ---
 ## What the network is
@@ -78,8 +81,8 @@ municipalities.
 ## Where riders go
 
 - **Julian Alps and Gorenjska.** Juliana Bike is a 290 km loop around and
-  across the Julian Alps. Bled to Bohinj is now almost 28 km of continuous
-  cycle path.
+  across the Julian Alps. Bled to Bohinj is now a cycle route of almost 28 km;
+  through Bohinjska Bela it runs on the village road.
 - **Soča valley and Karst.** The Slovenian part of Trans Dinarica starts in
   the Soča valley and runs through Brda and the Vipava valley to the Karst.
 - **Coast.** Parenzana follows a former railway from Trieste to Poreč. In

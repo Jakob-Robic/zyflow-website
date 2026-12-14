@@ -38,7 +38,7 @@ data:
       source: Slovenska turistična organizacija
       url: https://www.slovenia.info/sl/zgodbe/najlepse-kolesarske-poti
       asOf: 2026-12-14
-    - label: Od Bleda do Bohinja po kolesarskih poteh
+    - label: Od Bleda do Bohinja, kolesarska povezava
       value: skoraj 28 km
       source: Slovenska turistična organizacija, sporočilo za javnost 15. 7. 2026
       url: https://www.slovenia.info/sl/novinarsko-sredisce/novice/39047-bled-in-bohinj-povezuje-ena-najlepsih-kolesarskih-poti-v-sloveniji
@@ -59,6 +59,9 @@ sources:
   - title: Zyflow, kolesarske poti po Gorenjski
     url: https://www.zyflow.eu/sl/tours
     accessed: 2026-12-14
+  - title: RTV Slovenija, kolesarska povezava Bled–Bohinj, 1. oktober 2026
+    url: https://www.rtvslo.si/zabava-in-slog/priljubljena-kolesarska-steza-bled-bohinj-odkriva-prve-tezave/795471
+    accessed: 2026-12-14
 related: [slovenia-cycling-rules, train-to-slovenia-with-bike, best-time-to-cycle-slovenia]
 ---
 ## Kako je omrežje urejeno
@@ -75,8 +78,8 @@ Bled in Bohinj.
 ## Kam se odpraviti
 
 - **Julijske Alpe in Gorenjska.** Juliana Bike je 290 km dolga krožna pot
-  okrog in čez Julijce. Od Bleda do Bohinja je zdaj skoraj 28 km
-  neprekinjene kolesarske poti.
+  okrog in čez Julijce. Od Bleda do Bohinja zdaj vodi skoraj 28 km
+  dolga kolesarska povezava; skozi Bohinjsko Belo poteka po vaški cesti.
 - **Dolina Soče in Kras.** Slovenski del poti Trans Dinarica se začne v
   dolini Soče in te čez Brda in Vipavsko dolino pripelje na Kras.
 - **Obala.** Parenzana sledi nekdanji železnici od Trsta do Poreča. V
