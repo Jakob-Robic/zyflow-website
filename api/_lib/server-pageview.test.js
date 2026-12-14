@@ -345,7 +345,7 @@ test('middleware matcher skips api and hashed static prefixes', () => {
   assert.match(matcher, /js/);
 });
 
-test('proxy entrypoint is CommonJS and does not return a body', () => {
+test('proxy entrypoint is CommonJS and builds no response itself (text copies come from ai-text.js)', () => {
   const source = fs.readFileSync(path.join(__dirname, '..', '..', 'server-pageview-middleware.js'), 'utf8');
   assert.match(source, /handleMiddleware/);
   assert.match(source, /module\.exports/);

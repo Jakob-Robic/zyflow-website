@@ -10,7 +10,7 @@
   "proxy": {
     "entrypoint": "server-pageview-middleware.js",
     "matcher": [
-      "/((?!api(?:/|$)|assets/|css/|js/|fonts/|favicon\\.ico$|robots\\.txt$|sitemap\\.xml$|manifest\\.json$|blog/rss\\.xml(?:$|\\?)|sl/blog/rss\\.xml(?:$|\\?)).*)"
+      "/((?!api(?:/|$)|assets/|css/|js/|fonts/|favicon\\.ico$|robots\\.txt$|sitemap\\.xml$|manifest\\.json$|blog/rss\\.xml(?:$|\\?)|sl/blog/rss\\.xml(?:$|\\?)|.*\\.md$).*)"
     ]
   },
   "cleanUrls": true,
@@ -60,6 +60,19 @@
         {
           "key": "Access-Control-Allow-Origin",
           "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
         }
       ]
     },

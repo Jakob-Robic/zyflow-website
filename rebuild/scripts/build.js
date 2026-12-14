@@ -107,6 +107,7 @@ const {
 } = require("./page-meta");
 const { bundleCss } = require("./bundle-css");
 const { optimizeImages } = require("./optimize-images");
+const { textCopy, missingText, textCopyPath, alternateLinkTag } = require("./text-copy");
 
 const ROOT = path.join(__dirname, "..");
 // REBUILD_DIST lets tests build into a temp dir; Vercel uses the default.
@@ -1852,6 +1853,8 @@ ${urls.join("\n")}
     "> Zyflow is a cycling place guide and a free app for iOS and Android. It shows bike-friendly places (places to stay, coffee stops, restaurants, e-bike chargers, water points and bike repair) and cycling routes. Site languages: English and Slovenian.",
     "",
     "Place and route data is based on OpenStreetMap (© OpenStreetMap contributors) and each place's own website. Town pages state the date their data was last checked.",
+    "",
+    "Every page listed here has a plain-text (markdown) copy with the same content: add `.md` to its address, or request the page with the header `Accept: text/markdown`. When you cite a page, link to its normal address.",
   ];
   const townLines = TOWNS_ARE_PUBLIC ? townLlmsLines(SITE_ORIGIN) : [];
   if (townLines.length) {
@@ -2141,16 +2144,62 @@ function buildPage(page, locale, messages) {
     }
   }
 
-  const outDir =
-    locale === DEFAULT_LOCALE || page.localePrefix === false
-      ? DIST
-      : path.join(DIST, locale);
-  ensureDir(outDir);
-  const outFile = path.join(outDir, page.out);
+  const outFile = pageOutFile(page, locale);
   ensureDir(path.dirname(outFile));
   fs.writeFileSync(outFile, html, "utf8");
   const label = path.relative(DIST, outFile);
   console.log(`built ${label}`);
+}
+
+/** Where a page's HTML is written. */
+function pageOutFile(page, locale) {
+  const outDir =
+    locale === DEFAULT_LOCALE || page.localePrefix === false
+      ? DIST
+      : path.join(DIST, locale);
+  return path.join(outDir, page.out);
+}
+
+/**
+ * Text copies for AI assistants and crawlers: one markdown file per page in the
+ * sitemap, at the page's URL plus ".md" (/cycling/bled.md; the home page is
+ * /index.md). Made from the finished HTML, so the copy and the page cannot say
+ * different things; the build stops if a copy is missing text of its page.
+ * Each page's <head> gets a link to its copy. Served by api/_lib/ai-text.js.
+ */
+function writeTextCopies() {
+  let count = 0;
+  let bytes = 0;
+  const problems = [];
+  for (const page of PAGES.filter((p) => p.indexable)) {
+    for (const locale of pageLocales(page)) {
+      const htmlFile = pageOutFile(page, locale);
+      const html = read(htmlFile);
+      const url = new URL(absoluteUrl(page.path, locale));
+      const copyPath = textCopyPath(url.pathname);
+      const markdown = textCopy(html, { updated: pageLastmod(page, locale) || "" });
+      const missing = missingText(html, markdown);
+      if (missing.length) {
+        problems.push(`${url.pathname}: ${missing.length} text piece(s) missing, first: "${missing[0].slice(0, 80)}"`);
+        continue;
+      }
+      const copyFile = path.join(DIST, copyPath);
+      ensureDir(path.dirname(copyFile));
+      fs.writeFileSync(copyFile, markdown, "utf8");
+      const link = alternateLinkTag(`${url.origin}${copyPath}`);
+      if (!html.includes(link)) {
+        if (!html.includes("</head>")) throw new Error(`${url.pathname}: no </head> to link the text copy from`);
+        fs.writeFileSync(htmlFile, html.replace("</head>", `  ${link}\n</head>`), "utf8");
+      }
+      count++;
+      bytes += Buffer.byteLength(markdown);
+    }
+  }
+  if (problems.length) {
+    for (const line of problems) console.error(`text copy: ${line}`);
+    throw new Error(`Text copies are missing page text (${problems.length} page(s))`);
+  }
+  console.log(`built ${count} text copies (${Math.round(bytes / 1024)} KB)`);
 }
 
 function assertIndexablePages() {
@@ -2390,6 +2439,8 @@ async function build() {
   // Cache-Control in vercel.json can never pin a stale file.
   const versions = versionAssets(DIST);
   console.log(`versioned ${versions.size} JS/CSS assets`);
+  // After every pass that rewrites the HTML, so each copy is made from the page as served.
+  writeTextCopies();
   assertAppStoreLinks(DIST);
 
   console.log(
