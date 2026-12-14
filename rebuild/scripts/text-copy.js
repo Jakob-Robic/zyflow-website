@@ -6,8 +6,13 @@
  * The copy is made from the finished HTML of the page (its <main>), never from
  * a second template, so it cannot say anything the page does not say. What a
  * screen reader skips, the copy skips: decoration, mock-ups, icons, hidden
- * blocks. What is only for screen readers (the data table behind a chart) is
- * kept. Photos, maps, forms and plain buttons are left out.
+ * blocks. What is only for screen readers (the data table behind a chart, the
+ * label that names a chart column or a logo) is kept. Photos, maps, forms and
+ * plain buttons are left out.
+ *
+ * Two things a screen reader skips are kept, because the copy has no moving
+ * parts: a link that is hidden only until its turn (carousel slides), and the
+ * name of a logo shown as a bare image.
  *
  * build.js writes one copy per indexable page next to the site (see
  * textCopyFile) and fails the build when a copy is missing text of its page
@@ -56,12 +61,40 @@ function isContentButton(node) {
   return false;
 }
 
+/** A real destination: a link to a page, not a jump within this one. */
+function isPageLink(node) {
+  const href = String((node.attribs && node.attribs.href) || "");
+  return node.name === "a" && href !== "" && !href.startsWith("#");
+}
+
+/**
+ * A logo or mark that stands for a name: an image with alt text that is not a
+ * photo. The pages wrap every photo and screenshot in <picture>; a bare <img>
+ * is a partner or funder logo.
+ */
+function isNamedImage(node) {
+  if (node.name !== "img") return false;
+  if (!String((node.attribs && node.attribs.alt) || "").trim()) return false;
+  return !(node.parent && node.parent.name === "picture");
+}
+
+/** The label that replaces an item's visual pieces (a chart column: "January: 5° day high, 10 wet days"). */
+function itemLabel(node) {
+  if (node.name !== "li") return "";
+  const label = String((node.attribs && node.attribs["aria-label"]) || "").trim();
+  if (!label) return "";
+  const hasLink = (parent) => (parent.children || []).some((child) => isElement(child) && (child.name === "a" || hasLink(child)));
+  return hasLink(node) ? "" : label;
+}
+
 function isDropped(node) {
   if (!isElement(node)) return node.type !== "text";
+  if (isNamedImage(node)) return false;
   if (DROPPED_TAGS.has(node.name)) return true;
   const attribs = node.attribs || {};
   if (attribs.hidden != null) return true;
-  if (attribs["aria-hidden"] === "true") return true;
+  // Hidden from screen readers. A hidden link to a page is a carousel slide waiting for its turn: kept.
+  if (attribs["aria-hidden"] === "true" && !isPageLink(node)) return true;
   if (node.name === "button" && !isContentButton(node)) return true;
   // "See the routes": a button that only scrolls down the same page.
   if (node.name === "a" && String(attribs.href || "").startsWith("#") && classList(node).includes("btn")) return true;
@@ -126,6 +159,7 @@ function inlineChildren(node, ctx) {
 function inlineNode(node, ctx) {
   const name = node.name;
   if (name === "br") return " ";
+  if (name === "img") return tidy(node.attribs.alt);
   const inner = inlineChildren(node, ctx);
   const text = tidy(inner);
   if (!text) return BLOCK_TAGS.has(name) ? " " : "";
@@ -177,7 +211,7 @@ function listBlock(node, ctx, depth) {
       }
       return true;
     }) };
-    const text = tidy(inlineChildren(own, ctx));
+    const text = tidy(itemLabel(item) || inlineChildren(own, ctx));
     if (text) lines.push(`${"  ".repeat(depth)}${ordered ? `${number++}.` : "-"} ${text}`);
     for (const sub of nested) lines.push(...listBlock(sub, ctx, depth + 1));
   }
@@ -203,7 +237,10 @@ function blocksOf(node, ctx) {
   if (name === "table") return tableBlock(node, ctx);
   if (name === "ul" || name === "ol") {
     const lines = listBlock(node, ctx, 0);
-    return lines.length ? [lines.join("\n")] : [];
+    if (!lines.length) return [];
+    // A list that carries its own title ("Average day high and wet days per month in Bled").
+    const label = tidy((node.attribs && node.attribs["aria-label"]) || "");
+    return label ? [`**${label}**`, lines.join("\n")] : [lines.join("\n")];
   }
   if (isBreadcrumb(node)) {
     const crumbs = [];
@@ -258,7 +295,8 @@ function childBlocks(node, ctx) {
       continue;
     }
     if (isDropped(child)) continue;
-    if (BLOCK_TAGS.has(child.name) || hasBlockChild(child)) {
+    // A question that opens its answer stands on its own line, as a heading.
+    if (BLOCK_TAGS.has(child.name) || child.name === "button" || hasBlockChild(child)) {
       flush();
       blocks.push(...blocksOf(child, ctx));
     } else {
@@ -354,6 +392,13 @@ function missingText(html, markdown) {
         continue;
       }
       if (isSeparator(child) || isDropped(child)) continue;
+      // The item's label stands in for its visual pieces; the label must be in the copy.
+      const label = itemLabel(child);
+      if (label) {
+        const words = plainWords(label);
+        if (words && !body.includes(words)) missing.push(words);
+        continue;
+      }
       walk(child);
     }
   };

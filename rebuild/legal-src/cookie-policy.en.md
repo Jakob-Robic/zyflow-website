@@ -1,6 +1,6 @@
 # Zyflow cookie policy
 
-**Version:** 1.1 · **Effective date:** 19 October 2026 · **URL:** [https://www.zyflow.eu/legal-pages/cookie-policy](https://www.zyflow.eu/legal-pages/cookie-policy)
+**Version:** 1.2 · **Effective date:** 14 December 2026 · **URL:** [https://www.zyflow.eu/legal-pages/cookie-policy](https://www.zyflow.eu/legal-pages/cookie-policy)
 
 This Cookie Policy explains how HERKO d.o.o., Pševska cesta 10, 4000 Kranj, Slovenia ("we"), uses cookies and similar technologies on the websites [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) and [navigate.zyflow.eu](https://navigate.zyflow.eu). More about how we process personal data is in our [Privacy Policy](https://www.zyflow.eu/legal-pages/privacy-policy). Contact: [legal@zyflow.eu](mailto:legal@zyflow.eu).
 
@@ -12,7 +12,7 @@ Cookies are small text files that a website stores in your browser. Similar tech
 
 **At the moment our websites use no analytics, advertising or other non-essential cookies.** Only technically necessary storage may be used, for example to keep you signed in where a sign-in is offered. Our hosting provider Vercel delivers the websites and processes technical request data (see our [Privacy Policy](https://www.zyflow.eu/legal-pages/privacy-policy)).
 
-Without using cookies or running any code on your device, our hosting server counts page views anonymously: for each page request it sends only the page address, language and the referring website's domain to our analytics provider PostHog (EU cloud, acting as our processor), with no IP address, device information or identifier, to measure website reach (legitimate interest, Art. 6(1)(f) GDPR).
+Without using cookies or running any code on your device, our hosting server counts page views anonymously: for each page request it sends only the page address, language and the referring website's domain to our analytics provider PostHog (EU cloud, acting as our processor), with no IP address, device information or identifier, to measure website reach (legitimate interest, Art. 6(1)(f) GDPR). Visits from AI assistants and AI crawlers are counted separately: when one that we recognise by name (for example ChatGPT or Claude) requests a page, or a program asks for the text version of a page, the server sends PostHog only the page address, language, the name of that AI service (or, if we do not recognise it, that the text version was asked for) and whether the text version or the normal page was served, again with no IP address, device information or identifier, to understand how AI services read our website (legitimate interest, Art. 6(1)(f) GDPR).
 
 ## 3. Planned cookies – only with your consent
 

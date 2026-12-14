@@ -27,7 +27,6 @@ const {
   pathnameOf,
   localeFromPath,
   isHtmlPagePath,
-  isPrefetchRequest,
 } = require('./server-pageview');
 
 /**
@@ -42,12 +41,14 @@ const DEFAULT_SERVE_MODE = 'live';
 
 /**
  * Count AI fetches in PostHog (event ai_fetch: agent name, page path, language,
- * what was served). Off by default: the privacy policy says the server sends
- * "only the page address, language and the referring website's domain", and
- * this adds the crawler's name. Turn on (env AI_FETCH_COUNT=on, or the default
- * here) once the policy sentence covers it.
+ * what was served). On by default since privacy policy 2.10 / cookie policy 1.2
+ * (section 12 / section 2), whose sentence on AI assistants and crawlers names
+ * exactly these properties; api/_lib/server-pageview.test.js pins that sentence
+ * to COUNT_PROPERTY_KEYS. Policy and code ship in the same deploy. Env
+ * AI_FETCH_COUNT=off turns counting off (any value other than "on" does).
+ * Adding a property here means changing that policy sentence first.
  */
-const DEFAULT_COUNT = 'off';
+const DEFAULT_COUNT = 'on';
 const COUNT_EVENT = 'ai_fetch';
 const COUNT_PROPERTY_KEYS = ['$process_person_profile', '$ip', '$geoip_disable', 'path', 'locale', 'agent', 'served'];
 
@@ -61,8 +62,10 @@ const INTERNAL_HEADER = 'x-zyflow-text-copy';
  * Known AI agents, matched on the product token in the User-Agent (any case).
  * kind "live": fetches one page because a person asked an assistant something.
  * kind "crawler": collects pages for a search index or for training.
- * Checked 2026-12-13 against each operator's published crawler list. Names
+ * Checked 2026-12-14 against each operator's published crawler list. Names
  * change; an agent missing here simply keeps getting the HTML page.
+ * Google-Agent is left out on purpose: it drives a browser to act on pages, so
+ * it needs the HTML page.
  */
 const AI_AGENTS = [
   { name: 'ChatGPT-User', kind: 'live' },
@@ -71,13 +74,18 @@ const AI_AGENTS = [
   { name: 'MistralAI-User', kind: 'live' },
   { name: 'Meta-ExternalFetcher', kind: 'live' },
   { name: 'DuckAssistBot', kind: 'live' },
+  { name: 'Amzn-User', kind: 'live' },
+  { name: 'Google-GeminiNotebook', kind: 'live' },
+  { name: 'Google-NotebookLM', kind: 'live' },
   { name: 'GPTBot', kind: 'crawler' },
   { name: 'OAI-SearchBot', kind: 'crawler' },
   { name: 'ClaudeBot', kind: 'crawler' },
   { name: 'Claude-SearchBot', kind: 'crawler' },
   { name: 'PerplexityBot', kind: 'crawler' },
   { name: 'Meta-ExternalAgent', kind: 'crawler' },
+  { name: 'Meta-WebIndexer', kind: 'crawler' },
   { name: 'Amazonbot', kind: 'crawler' },
+  { name: 'Amzn-SearchBot', kind: 'crawler' },
   { name: 'Bytespider', kind: 'crawler' },
   { name: 'CCBot', kind: 'crawler' },
   { name: 'cohere-ai', kind: 'crawler' },
@@ -127,6 +135,16 @@ function copyPathFor(pathname) {
 }
 
 /**
+ * A page address exactly as the site writes it: one leading slash, no empty
+ * segment, no backslash, no trailing slash. Anything else is left to the host
+ * (it redirects or answers 404). This also keeps "//other.example/x" from ever
+ * being read as another website when the copy address is built.
+ */
+function isPlainPagePath(rawPath) {
+  return rawPath === '/' || /^(?:\/[^/\\]+)+$/.test(String(rawPath || ''));
+}
+
+/**
  * What to do with one request: who is asking, and whether the copy is served.
  * Returns null for requests this code leaves alone.
  */
@@ -134,6 +152,8 @@ function decide(request, env) {
   if (!request) return null;
   if (String(request.method || 'GET').toUpperCase() !== 'GET') return null;
   if (headerValue(request, INTERNAL_HEADER)) return null;
+  const url = requestUrl(request);
+  if (!url || !isPlainPagePath(url.pathname)) return null;
   const pathName = pathnameOf(request);
   if (!isHtmlPagePath(pathName)) return null;
   // Only clean page addresses have a copy; /page.html is redirected by the host first.
@@ -142,7 +162,6 @@ function decide(request, env) {
   const agent = aiAgentOf(headerValue(request, 'user-agent'));
   const asked = acceptsMarkdown(headerValue(request, 'accept'));
   if (!agent && !asked) return null;
-  if (!agent && isPrefetchRequest(request)) return null;
 
   const mode = serveMode(env);
   let serve = false;
@@ -165,7 +184,14 @@ function abortSignal(timeoutMs) {
 async function readCopy(request, pathName, fetchFn) {
   const url = requestUrl(request);
   if (!url || typeof fetchFn !== 'function') return null;
-  const copyUrl = new URL(copyPathFor(pathName), url.origin);
+  let copyUrl;
+  try {
+    copyUrl = new URL(`${url.origin}${copyPathFor(pathName)}`);
+  } catch {
+    return null;
+  }
+  // The copy is only ever read from the site that was asked.
+  if (copyUrl.origin !== url.origin || !copyUrl.pathname.endsWith('.md')) return null;
   try {
     const response = await fetchFn(copyUrl.href, {
       method: 'GET',
@@ -185,20 +211,25 @@ async function readCopy(request, pathName, fetchFn) {
   }
 }
 
-function copyResponse(request, pathName, markdown) {
-  const url = requestUrl(request);
-  const canonical = `${url.origin}${pathName === '/' ? '/' : pathName}`;
-  return new Response(markdown, {
-    status: 200,
-    headers: {
-      'Content-Type': 'text/markdown; charset=utf-8',
-      Link: `<${canonical}>; rel="canonical"`,
-      Vary: 'Accept, User-Agent',
-      // Never let a shared cache hand this answer to a browser asking for the same address.
-      'Cache-Control': 'no-store',
-      'X-Content-Type-Options': 'nosniff',
-    },
-  });
+/** The page's own address, as the build wrote it into the copy's front matter. */
+function canonicalOf(markdown) {
+  const end = markdown.indexOf('\n---', 4);
+  const head = end === -1 ? '' : markdown.slice(4, end);
+  const match = /^url: (https:\/\/[^\s<>"]+)$/m.exec(head);
+  return match ? match[1] : '';
+}
+
+function copyResponse(markdown) {
+  const headers = {
+    'Content-Type': 'text/markdown; charset=utf-8',
+    Vary: 'Accept, User-Agent',
+    // Never let a shared cache hand this answer to a browser asking for the same address.
+    'Cache-Control': 'no-store',
+    'X-Content-Type-Options': 'nosniff',
+  };
+  const canonical = canonicalOf(markdown);
+  if (canonical) headers.Link = `<${canonical}>; rel="canonical"`;
+  return new Response(markdown, { status: 200, headers });
 }
 
 function buildCountPayload(decision, served) {
@@ -218,13 +249,23 @@ function buildCountPayload(decision, served) {
   };
 }
 
+/** The privacy policy names these properties; refuse to send anything else. */
+function assertCountPayload(payload) {
+  const keys = Object.keys(payload.properties || {});
+  if (keys.length !== COUNT_PROPERTY_KEYS.length || keys.some((key) => !COUNT_PROPERTY_KEYS.includes(key))) {
+    throw new Error('ai_fetch property keys are not the ones the privacy policy names');
+  }
+}
+
 async function sendCount(decision, served, fetchFn) {
   if (typeof fetchFn !== 'function') return;
   try {
+    const payload = buildCountPayload(decision, served);
+    assertCountPayload(payload);
     await fetchFn(POSTHOG_CAPTURE_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(buildCountPayload(decision, served)),
+      body: JSON.stringify(payload),
       signal: abortSignal(COUNT_TIMEOUT_MS),
     });
   } catch {
@@ -246,7 +287,7 @@ async function answer(request, context, decision, options) {
   let response;
   try {
     const markdown = decision.serve ? await readCopy(request, decision.pathName, fetchFn) : null;
-    if (markdown) response = copyResponse(request, decision.pathName, markdown);
+    if (markdown) response = copyResponse(markdown);
   } catch {
     response = undefined;
   }
@@ -286,6 +327,9 @@ module.exports = {
   aiAgentOf,
   acceptsMarkdown,
   copyPathFor,
+  isPlainPagePath,
+  canonicalOf,
+  assertCountPayload,
   decide,
   readCopy,
   copyResponse,

@@ -4,16 +4,24 @@
  * Vercel Routing Middleware entry (Node.js via vercel.json proxy).
  * CommonJS so this static / CJS repo compiles without type:module.
  *
- * Two steps per page request:
- *  1. Page-view capture, fire-and-forget: never awaited, never changes the answer.
- *  2. Text copy for AI assistants and crawlers (api/_lib/ai-text.js): returns the
- *     page's markdown copy for them, and nothing (the HTML page) for everyone else.
+ * Each page request is one of two kinds, never both:
+ *  - an AI assistant, an AI crawler or a client asking for markdown
+ *    (api/_lib/ai-text.js): gets the page's markdown copy where it applies and
+ *    is counted as an AI fetch, not as a page view;
+ *  - everyone else: page-view capture, fire-and-forget, never awaited, and the
+ *    HTML page is served as before.
  */
 const { handleMiddleware, middlewareConfig } = require('./api/_lib/server-pageview');
-const { serveTextCopy } = require('./api/_lib/ai-text');
+const { decide, serveTextCopy } = require('./api/_lib/ai-text');
 
 function middleware(request, context) {
-  handleMiddleware(request, context);
+  let aiRequest = false;
+  try {
+    aiRequest = Boolean(decide(request, process.env));
+  } catch {
+    aiRequest = false;
+  }
+  if (!aiRequest) return handleMiddleware(request, context);
   return serveTextCopy(request, context);
 }
 

@@ -16,6 +16,9 @@ const {
   aiAgentOf,
   acceptsMarkdown,
   copyPathFor,
+  isPlainPagePath,
+  canonicalOf,
+  assertCountPayload,
   decide,
   buildCountPayload,
   serveTextCopy,
@@ -51,14 +54,17 @@ function copyFetch(calls, { status = 200, body = COPY, type = 'text/markdown; ch
   };
 }
 
-test('defaults: live assistants get the copy, counting is off', () => {
+test('defaults: live assistants get the copy, counting is on (Privacy Policy 2.10)', () => {
   assert.equal(DEFAULT_SERVE_MODE, 'live');
-  assert.equal(DEFAULT_COUNT, 'off');
+  assert.equal(DEFAULT_COUNT, 'on');
   assert.equal(serveMode({}), 'live');
   assert.equal(serveMode({ AI_TEXT_SERVE: 'ALL' }), 'all');
   assert.equal(serveMode({ AI_TEXT_SERVE: 'nonsense' }), 'live');
-  assert.equal(countEnabled({}), false);
+  assert.equal(countEnabled({}), true);
+  assert.equal(countEnabled({ AI_FETCH_COUNT: '' }), true);
   assert.equal(countEnabled({ AI_FETCH_COUNT: 'on' }), true);
+  assert.equal(countEnabled({ AI_FETCH_COUNT: 'off' }), false);
+  assert.equal(countEnabled({ AI_FETCH_COUNT: ' OFF ' }), false);
 });
 
 test('known AI agents are recognised by name, in any case; people and search engines are not', () => {
@@ -141,11 +147,77 @@ test('decide: only GET requests for clean page addresses', () => {
   assert.equal(decide(request('https://www.zyflow.eu/cycling/bled.html', headers), {}), null);
   assert.equal(decide(request('https://www.zyflow.eu/robots.txt', headers), {}), null);
   assert.equal(decide(request('https://www.zyflow.eu/cycling/bled', { ...headers, [INTERNAL_HEADER]: '1' }), {}), null);
-  assert.deepEqual(decide(request('https://www.zyflow.eu/cycling/bled/?utm=x', headers), {}), {
+  assert.deepEqual(decide(request('https://www.zyflow.eu/cycling/bled?utm=x', headers), {}), {
     pathName: '/cycling/bled',
     agent: 'ChatGPT-User',
     serve: true,
   });
+  // A trailing slash is the host's to redirect; the copy is for the page's own address.
+  assert.equal(decide(request('https://www.zyflow.eu/cycling/bled/', headers), {}), null);
+  assert.equal(decide(request('https://www.zyflow.eu/sl/', headers), {}), null);
+});
+
+test('an address that could be read as another website is never handled', async () => {
+  for (const pathName of ['//evil.example/x', '/\\evil.example/x', '//evil.example:8443/x', '/cycling//bled', '///x']) {
+    for (const headers of [{ 'user-agent': UA.claudeUser }, { 'user-agent': CHROME, accept: 'text/markdown' }]) {
+      const calls = [];
+      const asked = request(`https://www.zyflow.eu${pathName}`, headers);
+      assert.equal(decide(asked, {}), null, pathName);
+      assert.equal(serveTextCopy(asked, { waitUntil() {} }, { fetchFn: copyFetch(calls), env: {} }), undefined, pathName);
+      assert.equal(calls.length, 0, pathName);
+    }
+  }
+  assert.equal(isPlainPagePath('/'), true);
+  assert.equal(isPlainPagePath('/sl'), true);
+  assert.equal(isPlainPagePath('/cycling/bled'), true);
+  assert.equal(isPlainPagePath('/cycling/bled/'), false);
+  assert.equal(isPlainPagePath('//evil.example'), false);
+  assert.equal(isPlainPagePath('/a\\b'), false);
+  assert.equal(isPlainPagePath(''), false);
+});
+
+test('every copy request goes to the site that was asked, whatever the page address', async () => {
+  for (const pagePath of ['/', '/sl', '/cycling/bled', '/stay/some-place', '/o/route/123', '/%2F%2Fevil/x', '/a@evil']) {
+    const calls = [];
+    await serveTextCopy(
+      request(`https://www.zyflow.eu${pagePath}`, { 'user-agent': UA.claudeUser }),
+      { waitUntil() {} },
+      { fetchFn: copyFetch(calls), env: { AI_FETCH_COUNT: 'off' } }
+    );
+    assert.equal(calls.length, 1, pagePath);
+    assert.equal(new URL(calls[0].url).origin, 'https://www.zyflow.eu', pagePath);
+    assert.ok(new URL(calls[0].url).pathname.endsWith('.md'), pagePath);
+  }
+});
+
+test('a script in a browser that asks for markdown gets the copy (Sec-Fetch-Dest: empty is not a prefetch here)', async () => {
+  const calls = [];
+  const response = await serveTextCopy(
+    request('https://www.zyflow.eu/cycling/bled', { 'user-agent': CHROME, accept: 'text/markdown', 'sec-fetch-dest': 'empty', 'sec-fetch-mode': 'cors' }),
+    { waitUntil() {} },
+    { fetchFn: copyFetch(calls), env: { AI_FETCH_COUNT: 'off' } }
+  );
+  assert.ok(response instanceof Response);
+});
+
+test('the canonical link comes from the copy itself, never from the request', async () => {
+  assert.equal(canonicalOf(COPY), 'https://www.zyflow.eu/cycling/bled');
+  assert.equal(canonicalOf('---\ntitle: "x"\n---\n\nurl: https://evil.example/\n'), '');
+  assert.equal(canonicalOf('---\nurl: javascript:alert(1)\n---\n'), '');
+  const calls = [];
+  const preview = await serveTextCopy(
+    request('https://zyflow-website-git-x.vercel.app/cycling/bled', { 'user-agent': UA.chatgptUser }),
+    { waitUntil() {} },
+    { fetchFn: copyFetch(calls), env: { AI_FETCH_COUNT: 'off' } }
+  );
+  assert.equal(calls[0].url, 'https://zyflow-website-git-x.vercel.app/cycling/bled.md');
+  assert.equal(preview.headers.get('link'), '<https://www.zyflow.eu/cycling/bled>; rel="canonical"');
+  const bare = await serveTextCopy(
+    request('https://www.zyflow.eu/cycling/bled', { 'user-agent': UA.chatgptUser }),
+    { waitUntil() {} },
+    { fetchFn: copyFetch([], { body: '---\ntitle: "x"\n---\n\n# x\n' }), env: { AI_FETCH_COUNT: 'off' } }
+  );
+  assert.equal(bare.headers.get('link'), null);
 });
 
 test('ordinary visitors: returns undefined at once and fetches nothing', () => {
@@ -164,7 +236,7 @@ test('a live assistant gets the markdown copy of the page it asked for', async (
   const response = await serveTextCopy(
     request('https://www.zyflow.eu/cycling/bled', { 'user-agent': UA.chatgptUser, cookie: 'a=b', 'x-forwarded-for': '203.0.113.9' }),
     { waitUntil() {} },
-    { fetchFn: copyFetch(calls), env: {} }
+    { fetchFn: copyFetch(calls), env: { AI_FETCH_COUNT: 'off' } }
   );
   assert.ok(response instanceof Response);
   assert.equal(response.status, 200);
@@ -186,7 +258,7 @@ test('the home page copy is /index.md and its canonical is the site root', async
   const response = await serveTextCopy(
     request('https://www.zyflow.eu/', { 'user-agent': 'claude-code/2', accept: 'text/markdown, text/html, */*' }),
     null,
-    { fetchFn: copyFetch(calls), env: {} }
+    { fetchFn: copyFetch(calls, { body: '---\ntitle: "Zyflow"\nurl: https://www.zyflow.eu/\n---\n\n# Zyflow\n' }), env: {} }
   );
   assert.equal(calls[0].url, 'https://www.zyflow.eu/index.md');
   assert.equal(response.headers.get('link'), '<https://www.zyflow.eu/>; rel="canonical"');
@@ -208,22 +280,31 @@ test('no copy, wrong answer or a failing fetch: the HTML page is served as befor
   assert.equal(serveTextCopy(null, null, {}), undefined);
 });
 
-test('crawlers keep the HTML page in the default mode, and nothing is fetched or counted', () => {
+test('crawlers keep the HTML page in the default mode: no copy is fetched, the visit is only counted', async () => {
   const calls = [];
-  const result = serveTextCopy(request('https://www.zyflow.eu/cycling/bled', { 'user-agent': UA.gptbot }), { waitUntil() {} }, { fetchFn: copyFetch(calls), env: {} });
+  const jobs = [];
+  const context = { waitUntil: (job) => jobs.push(job) };
+  const result = await serveTextCopy(request('https://www.zyflow.eu/cycling/bled', { 'user-agent': UA.gptbot }), context, { fetchFn: copyFetch(calls), env: {} });
+  await Promise.all(jobs);
   assert.equal(result, undefined);
-  assert.equal(calls.length, 0);
+  assert.deepEqual(calls.map((call) => call.url), [POSTHOG_CAPTURE_URL]);
+  assert.equal(JSON.parse(calls[0].init.body).properties.served, 'html');
+
+  const off = [];
+  const quiet = serveTextCopy(request('https://www.zyflow.eu/cycling/bled', { 'user-agent': UA.gptbot }), { waitUntil() {} }, { fetchFn: copyFetch(off), env: { AI_FETCH_COUNT: 'off' } });
+  assert.equal(quiet, undefined);
+  assert.equal(off.length, 0);
 });
 
-test('counting is off by default; when on it sends the agent name, path, language and what was served, nothing else', async () => {
+test('counting is on by default and AI_FETCH_COUNT=off stops it; it sends the agent name, path, language and what was served, nothing else', async () => {
   const off = [];
-  await serveTextCopy(request('https://www.zyflow.eu/cycling/bled', { 'user-agent': UA.chatgptUser }), { waitUntil() {} }, { fetchFn: copyFetch(off), env: {} });
+  await serveTextCopy(request('https://www.zyflow.eu/cycling/bled', { 'user-agent': UA.chatgptUser }), { waitUntil() {} }, { fetchFn: copyFetch(off), env: { AI_FETCH_COUNT: 'off' } });
   assert.equal(off.some((call) => call.url === POSTHOG_CAPTURE_URL), false);
 
   const calls = [];
   const jobs = [];
   const context = { waitUntil: (job) => jobs.push(job) };
-  const env = { AI_FETCH_COUNT: 'on' };
+  const env = {};
   await serveTextCopy(
     request('https://www.zyflow.eu/sl/kolesarjenje/bled?x=1', { 'user-agent': UA.claudeUser, 'x-forwarded-for': '203.0.113.9', referer: 'https://claude.ai/chat/abc' }),
     context,
@@ -253,10 +334,54 @@ test('counting is off by default; when on it sends the agent name, path, languag
   assert.deepEqual(Object.keys(buildCountPayload({ pathName: '/', agent: 'GPTBot' }, 'html').properties), COUNT_PROPERTY_KEYS);
 });
 
-test('entry runs the page-view capture first, then returns the text-copy answer', () => {
-  const source = fs.readFileSync(path.join(__dirname, '..', '..', 'server-pageview-middleware.js'), 'utf8');
-  assert.ok(source.indexOf('handleMiddleware(request, context)') < source.indexOf('return serveTextCopy(request, context)'));
+test('the count refuses a payload with any property the privacy policy does not name', () => {
+  const payload = buildCountPayload({ pathName: '/', agent: 'GPTBot' }, 'html');
+  assert.doesNotThrow(() => assertCountPayload(payload));
+  assert.throws(() => assertCountPayload({ ...payload, properties: { ...payload.properties, user_agent: 'x' } }));
+  const { served, ...fewer } = payload.properties;
+  assert.throws(() => assertCountPayload({ ...payload, properties: fewer }));
+});
+
+test('entry: a request is a page view or an AI fetch, never both', async () => {
   const middleware = require('../../server-pageview-middleware');
-  const visitor = request('https://www.zyflow.eu/assets/a.js', { 'user-agent': CHROME });
-  assert.equal(middleware(visitor, { waitUntil() {} }), undefined);
+  const realFetch = globalThis.fetch;
+  const realCount = process.env.AI_FETCH_COUNT;
+  const seen = [];
+  globalThis.fetch = async (url, init) => {
+    if (url === POSTHOG_CAPTURE_URL) seen.push(JSON.parse(init.body).event);
+    return { status: 200, ok: true, headers: { get: () => 'text/markdown' }, text: async () => COPY };
+  };
+  delete process.env.AI_FETCH_COUNT;
+  const run = async (asked) => {
+    seen.length = 0;
+    const jobs = [];
+    const answer = await middleware(asked, { waitUntil: (job) => jobs.push(job) });
+    await Promise.all(jobs);
+    return { answer, events: [...seen] };
+  };
+  try {
+    const person = await run(request('https://www.zyflow.eu/cycling/bled', { 'user-agent': CHROME, accept: BROWSER_ACCEPT }));
+    assert.equal(person.answer, undefined);
+    assert.deepEqual(person.events, ['server_pageview']);
+
+    const assistant = await run(request('https://www.zyflow.eu/cycling/bled', { 'user-agent': UA.chatgptUser }));
+    assert.ok(assistant.answer instanceof Response);
+    assert.deepEqual(assistant.events, [COUNT_EVENT]);
+
+    const script = await run(request('https://www.zyflow.eu/cycling/bled', { 'user-agent': CHROME, accept: 'text/markdown' }));
+    assert.ok(script.answer instanceof Response);
+    assert.deepEqual(script.events, [COUNT_EVENT]);
+
+    const crawler = await run(request('https://www.zyflow.eu/cycling/bled', { 'user-agent': UA.gptbot }));
+    assert.equal(crawler.answer, undefined);
+    assert.deepEqual(crawler.events, [COUNT_EVENT]);
+
+    const asset = await run(request('https://www.zyflow.eu/assets/a.js', { 'user-agent': CHROME }));
+    assert.equal(asset.answer, undefined);
+    assert.deepEqual(asset.events, []);
+  } finally {
+    globalThis.fetch = realFetch;
+    if (realCount === undefined) delete process.env.AI_FETCH_COUNT;
+    else process.env.AI_FETCH_COUNT = realCount;
+  }
 });

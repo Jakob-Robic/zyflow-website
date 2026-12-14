@@ -39,7 +39,7 @@ const STATIC_FILES = new Set([
 
 /** Used only to skip capture. Never copied into the PostHog payload or fetch. */
 const BOT_UA_RE =
-  /(?:^|[^a-z])(?:bot|crawler|spider|crawling|slurp|preview|prerender|lighthouse|pagespeed|pingdom|gtmetrix|headless|phantom|facebookexternalhit|facebot|twitterbot|slackbot|linkedinbot|whatsapp|telegram|applebot|bingbot|googlebot|duckduck|yandex|baidu|semrush|ahrefs|dotbot|petal|bytespider|gptbot|chatgpt|claudebot|claude-user|claude-searchbot|oai-searchbot|perplexity|mistralai-user|meta-external|duckassistbot|youbot|cohere-ai|ccbot|amazonbot|ia_archiver|uptime|monitor|wget|curl|httpclient|python-requests|axios\/|go-http-client|libwww)/i;
+  /(?:^|[^a-z])(?:bot|crawler|spider|crawling|slurp|preview|prerender|lighthouse|pagespeed|pingdom|gtmetrix|headless|phantom|facebookexternalhit|facebot|twitterbot|slackbot|linkedinbot|whatsapp|telegram|applebot|bingbot|googlebot|duckduck|yandex|baidu|semrush|ahrefs|dotbot|petal|bytespider|gptbot|chatgpt|claudebot|claude-user|claude-searchbot|oai-searchbot|perplexitybot|perplexity-user|mistralai-user|meta-external|meta-webindexer|duckassistbot|youbot|cohere-ai|ccbot|amazonbot|amzn-searchbot|amzn-user|google-gemininotebook|google-notebooklm|ia_archiver|uptime|monitor|wget|curl|httpclient|python-requests|axios\/|go-http-client|libwww)/i;
 
 const middlewareConfig = {
   runtime: 'nodejs',
