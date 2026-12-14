@@ -662,25 +662,80 @@ function renderCrumbs(lang, messages, current) {
   return `<nav class="post-crumbs" aria-label="Breadcrumb"><ol>${items.join("")}</ol></nav>`;
 }
 
+/**
+ * A row whose label and value both list the same number of " / " parts
+ * ("day high May / Jun / Sep" → "21.4 / 24.6 / 21.6 °C") is shown as one
+ * number per part with its own caption. Nothing is added: the captions are
+ * the words on either side of each slash in the label, and a unit on the
+ * last value is repeated on the others.
+ */
+function splitRow(row) {
+  const values = row.value.split(" / ").map((part) => part.trim());
+  const heads = row.label.split(" / ").map((part) => part.trim());
+  if (values.length < 2 || values.length !== heads.length) return null;
+  const before = heads[0].split(/\s+/);
+  const after = heads[heads.length - 1].split(/\s+/);
+  heads[0] = before.pop();
+  heads[heads.length - 1] = after.shift();
+  const label = [before.join(" "), after.join(" ")].filter(Boolean).join(" ");
+  if (!label || heads.some((head) => !head)) return null;
+  const unitMatch = values[values.length - 1].match(/^([\d.,]+)\s*(\D+)$/);
+  const unit = unitMatch && values.slice(0, -1).every((value) => /^[\d.,]+$/.test(value)) ? unitMatch[2] : "";
+  if (unit) values[values.length - 1] = unitMatch[1];
+  return { label, cells: values.map((value, index) => ({ value, head: heads[index] })), unit };
+}
+
+/**
+ * Columns for the fact tiles on a wide screen, so every row of tiles is full:
+ * 4 or 3 across, and the first tiles span two columns when the count does not
+ * divide evenly.
+ */
+function factGrid(count) {
+  if (count <= 4) return { cols: Math.max(count, 1), wide: 0 };
+  const options = [4, 3].map((cols) => ({ cols, wide: (cols - (count % cols)) % cols }));
+  return options[1].wide < options[0].wide ? options[1] : options[0];
+}
+
+/** Values up to this length are set large, like the stat tiles on a route page. */
+const SHORT_VALUE = 16;
+
 function renderDataBlock(guide, lang, messages) {
   const parts = [];
   if (guide.rows.length) {
+    const grid = factGrid(guide.rows.length);
     const items = guide.rows
-      .map((row) => {
-        const source = row.url
+      .map((row, index) => {
+        const link = row.url
           ? `<a href="${esc(row.url)}" rel="noopener">${esc(row.source)}</a>`
           : esc(row.source);
-        const note = fill(messages, "guides.dataSource", {
-          source: "\u0000",
-          date: formatDate(row.asOf, lang),
-        })
-          .split("\u0000")
-          .map(esc)
-          .join(source);
-        return `<div class="post-facts__item"><dt>${esc(row.label)}</dt><dd>${esc(row.value)}</dd><dd class="guide-data__source">${note}</dd></div>`;
+        // The date is only repeated on a tile when it differs from "Checked on".
+        const note =
+          row.asOf === guide.checked
+            ? link
+            : fill(messages, "guides.dataSource", { source: "\u0000", date: formatDate(row.asOf, lang) })
+                .split("\u0000")
+                .map(esc)
+                .join(link);
+        const split = splitRow(row);
+        const classes = ["tour-meta__box", "guide-fact"];
+        if (index === 0) classes.push("tour-meta__box--accent");
+        if (index < grid.wide) classes.push("guide-fact--wide");
+        if (!split && row.value.length > SHORT_VALUE) classes.push("guide-fact--long");
+        const value = split
+          ? `<dd class="tour-meta__value guide-fact__split">${split.cells
+              .map(
+                (cell) =>
+                  `<span class="guide-fact__cell"><span class="guide-fact__num">${esc(cell.value)}${
+                    split.unit ? `<span class="guide-fact__unit">${esc(split.unit)}</span>` : ""
+                  }</span><span class="guide-fact__head">${esc(cell.head)}</span></span>`
+              )
+              .join("")}</dd>`
+          : `<dd class="tour-meta__value">${esc(row.value)}</dd>`;
+        return `<div class="${classes.join(" ")}"><dt class="tour-meta__label"><span class="motif" aria-hidden="true"></span><span>${esc(split ? split.label : row.label)}</span></dt>${value}<dd class="guide-fact__source">${note}</dd></div>`;
       })
       .join("");
-    parts.push(`<div class="post-facts guide-data__rows"><dl>${items}</dl></div>`);
+    const odd = guide.rows.length % 2 ? " guide-facts--odd" : "";
+    parts.push(`<dl class="tour-meta guide-facts guide-facts--cols-${grid.cols}${odd}">${items}</dl>`);
   }
   if (guide.map) {
     const credit = fill(messages, "guides.mapCredit", {
@@ -696,15 +751,23 @@ function renderDataBlock(guide, lang, messages) {
   return `<section class="guide-data" aria-label="${esc(t(messages, "guides.dataLabel"))}">${parts.join("\n")}</section>`;
 }
 
-/** One main CTA: the app, on both stores. The planner is the quieter second path. */
-function renderCta(guide, messages) {
-  return `<aside class="post-app guide-cta">
-  <p class="post-app__title">${esc(t(messages, "guides.cta.title"))}</p>
-  <div class="app-stage__ctas">
-    <a class="btn btn--primary" href="{{appStoreUrl}}">${esc(t(messages, "guides.cta.ios"))}</a>
-    <a class="btn btn--secondary" href="${esc(PLAY_STORE_URL)}">${esc(t(messages, "guides.cta.android"))}</a>
+/**
+ * One main CTA: the app, on both stores. The planner is the quieter second
+ * path. Sits in the route page's side card, with the "Checked on" date as its note.
+ */
+function renderCta(guide, lang, messages) {
+  return `<aside class="tour-aside guide-aside">
+  <div class="tour-aside__card">
+    <div class="post-app guide-cta">
+      <p class="tour-aside__title">${esc(t(messages, "guides.cta.title"))}</p>
+      <div class="tour-aside__actions">
+        <a class="btn btn--primary tour-aside__cta" href="{{appStoreUrl}}">${esc(t(messages, "guides.cta.ios"))}</a>
+        <a class="btn btn--secondary tour-aside__cta" href="${esc(PLAY_STORE_URL)}">${esc(t(messages, "guides.cta.android"))}</a>
+      </div>
+      <p class="guide-cta__planner"><a class="link link--arrow" href="${esc(plannerUrl(guide))}" data-planner-link>${esc(t(messages, "guides.cta.planner"))}</a></p>
+    </div>
+    <p class="guide__checked">${esc(t(messages, "guides.checked"))} <time datetime="${esc(guide.checked)}">${esc(formatDate(guide.checked, lang))}</time></p>
   </div>
-  <p class="guide-cta__planner"><a class="link link--arrow" href="${esc(plannerUrl(guide))}" data-planner-link>${esc(t(messages, "guides.cta.planner"))}</a></p>
 </aside>`;
 }
 
@@ -712,9 +775,11 @@ function renderSources(guide, lang, messages) {
   if (!guide.sources.length) return "";
   const items = guide.sources
     .map((source) => {
-      const accessed = source.accessed
-        ? `, ${esc(fill(messages, "guides.accessed", { date: formatDate(source.accessed, lang) }))}`
-        : "";
+      // "accessed" is only printed when it differs from the page's "Checked on" date.
+      const accessed =
+        source.accessed && source.accessed !== guide.checked
+          ? `<span class="guide-sources__date">${esc(fill(messages, "guides.accessed", { date: formatDate(source.accessed, lang) }))}</span>`
+          : "";
       return `<li><a href="${esc(source.url)}" rel="noopener">${esc(source.title)}</a>${accessed}</li>`;
     })
     .join("");
@@ -736,9 +801,14 @@ function renderRelated(guide, messages) {
   const related = relatedGuides(guide);
   if (!related.length) return "";
   const items = related
-    .map((item) => `<li><a class="link link--arrow" href="${guidePath(item.lang, item.slug)}">${esc(item.question)}</a></li>`)
+    .map((item) => `<li class="route-towns__item"><a class="route-towns__link" href="${guidePath(item.lang, item.slug)}">${esc(item.question)}</a></li>`)
     .join("");
-  return `<section class="guide-related"><h2>${esc(t(messages, "guides.related"))}</h2><ul>${items}</ul></section>`;
+  return `<section class="guide-related">
+  <div class="container">
+    <h2 class="route-towns__title">${esc(t(messages, "guides.related"))}</h2>
+    <ul class="route-towns__list">${items}</ul>
+  </div>
+</section>`;
 }
 
 function renderFixtureNote(guide, messages) {
@@ -746,6 +816,11 @@ function renderFixtureNote(guide, messages) {
   return `<p class="guide-fixture" role="note">${esc(t(messages, "guides.fixtureNote"))}</p>`;
 }
 
+/**
+ * Laid out like a route page (tour.css): type-led hero, fact tiles, then the
+ * reading column with the side card. The sections sit directly in <main>, so
+ * the last one clears the footer's torn edge (home.css).
+ */
 function renderGuide(page, messages) {
   const guide = guideFor(page);
   if (!guide) throw new Error(`Missing published guide for ${page.id}`);
@@ -753,38 +828,45 @@ function renderGuide(page, messages) {
   const problems = [];
   const bodyHtml = renderMarkdown(guide.body, problems);
   if (problems.length) throw new Error(`${guide.file}:\n- ${problems.join("\n- ")}`);
-  return `<article class="article post guide">
-  <div class="container article__content">
+  return `<section class="tour-hero guide-hero">
+  <div class="container">
     ${renderFixtureNote(guide, messages)}
     ${renderCrumbs(lang, messages, guide.question)}
-    <header class="article__header guide__header">
+    <header class="guide-hero__copy">
       <h1 class="article__title">${esc(guide.question)}</h1>
       <p class="guide__answer">${esc(guide.answer)}</p>
     </header>
     ${renderDataBlock(guide, lang, messages)}
-    <div class="article__body">${bodyHtml}</div>
-    ${renderCta(guide, messages)}
-    <p class="guide__checked">${esc(t(messages, "guides.checked"))} <time datetime="${esc(guide.checked)}">${esc(formatDate(guide.checked, lang))}</time></p>
-    ${renderSources(guide, lang, messages)}
-    ${renderRelated(guide, messages)}
   </div>
-</article>`;
+</section>
+<section class="tour-body guide-body">
+  <div class="container tour-body__layout guide-body__layout">
+    <div class="tour-article guide-body__text">
+      <div class="article__body">${bodyHtml}</div>
+    </div>
+    ${renderCta(guide, lang, messages)}
+    <div class="tour-article guide-body__refs">
+      ${renderSources(guide, lang, messages)}
+    </div>
+  </div>
+</section>
+${renderRelated(guide, messages)}`;
 }
 
 function renderGuidesIndex(page, messages) {
   const lang = page.guideLang;
   const guides = publishedGuides(lang);
   const list = guides.length
-    ? `<ul class="guides-list">${guides
+    ? `<ul class="guides-list${guides.length % 2 ? " guides-list--odd" : ""}">${guides
         .map(
-          (guide) => `<li class="guides-list__item"><a class="guides-list__link" href="${guidePath(lang, guide.slug)}"><span class="guides-list__q">${esc(guide.question)}</span><span class="guides-list__a">${esc(guide.answer)}</span></a></li>`
+          (guide) => `<li class="guides-list__item"><a class="guides-list__link tour-meta__box" href="${guidePath(lang, guide.slug)}"><span class="guides-list__q">${esc(guide.question)}</span><span class="guides-list__a">${esc(guide.answer)}</span></a></li>`
         )
         .join("")}</ul>`
     : `<p class="guides-index__empty">${esc(t(messages, "guides.index.empty"))} <a class="link link--arrow" href="${GUIDE_BASE.en}">${esc(t(messages, "guides.index.emptyLink"))}</a></p>`;
-  return `<section class="article guides-index">
-  <div class="container article__content">
+  return `<section class="tour-hero guide-hero guides-index">
+  <div class="container">
     ${renderCrumbs(lang, messages, "")}
-    <header class="article__header">
+    <header class="guide-hero__copy">
       <h1 class="article__title">${esc(t(messages, "guides.index.title"))}</h1>
       <p class="article__lede">${esc(t(messages, "guides.index.lede"))}</p>
     </header>
