@@ -87,3 +87,9 @@ test('the brand book at /brand is unlisted: rewritten to the synced kit and serv
   assert.ok(cfg.redirects.some((r) => r.source === '/styleguide' && r.destination === '/brand'));
   assert.ok(fs.existsSync(path.join(__dirname, '..', '..', 'rebuild', 'assets', 'design-system', 'brand', 'index.html')));
 });
+
+test('text copies (.md) are served as markdown and kept out of search indexes', () => {
+  const copyHeaders = headersFor('/(.*)\\.md');
+  assert.equal(copyHeaders['Content-Type'], 'text/markdown; charset=utf-8');
+  assert.equal(copyHeaders['X-Robots-Tag'], 'noindex');
+});

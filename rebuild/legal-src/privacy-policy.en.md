@@ -1,6 +1,6 @@
 # Zyflow privacy policy
 
-**Version:** 2.9 · **Effective date:** 26 November 2026 · Replaces version 2.8 of 26 November 2026
+**Version:** 2.10 · **Effective date:** 14 December 2026 · Replaces version 2.9 of 26 November 2026
 
 This Privacy Policy explains how HERKO d.o.o. processes personal data when you use the Zyflow mobile app (iOS and Android) and the Zyflow websites [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) and [navigate.zyflow.eu](https://navigate.zyflow.eu). It is written to meet the requirements of the EU General Data Protection Regulation (GDPR), the Slovenian Personal Data Protection Act (ZVOP-2) and the Slovenian Electronic Communications Act (ZEKom-2).
 
@@ -380,7 +380,7 @@ Zyflow is intended for people aged **16 and over** and is offered in the EU only
 >
 > The mobile app does not use browser cookies; see section 3.14 for data stored on your device.
 >
-> Without using cookies or running any code on your device, our hosting server counts page views anonymously: for each page request it sends only the page address, language and the referring website's domain to our analytics provider PostHog (EU cloud, acting as our processor), with no IP address, device information or identifier, to measure website reach (legitimate interest, Art. 6(1)(f) GDPR).
+> Without using cookies or running any code on your device, our hosting server counts page views anonymously: for each page request it sends only the page address, language and the referring website's domain to our analytics provider PostHog (EU cloud, acting as our processor), with no IP address, device information or identifier, to measure website reach (legitimate interest, Art. 6(1)(f) GDPR). Visits from AI assistants and AI crawlers are counted separately: when one that we recognise by name (for example ChatGPT or Claude) requests a page, or a program asks for the text version of a page, the server sends PostHog only the page address, language, the name of that AI service (or, if we do not recognise it, that the text version was asked for) and whether the text version or the normal page was served, again with no IP address, device information or identifier, to understand how AI services read our website (legitimate interest, Art. 6(1)(f) GDPR).
 
 ## 13. Security
 

@@ -1,6 +1,6 @@
 # Politika zasebnosti Zyflow
 
-**Različica:** 2.9 · **Datum začetka veljavnosti:** 26. 11. 2026 · Nadomešča različico 2.8 z dne 26. 11. 2026
+**Različica:** 2.10 · **Datum začetka veljavnosti:** 14. 12. 2026 · Nadomešča različico 2.9 z dne 26. 11. 2026
 
 Ta politika zasebnosti pojasnjuje, kako družba HERKO d.o.o. obdeluje osebne podatke, ko uporabljate mobilno aplikacijo Zyflow (iOS in Android) ter spletna mesta [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) in [navigate.zyflow.eu](https://navigate.zyflow.eu). Pripravljena je v skladu s Splošno uredbo o varstvu podatkov (GDPR, v nadaljevanju: Splošna uredba), Zakonom o varstvu osebnih podatkov (ZVOP-2) in Zakonom o elektronskih komunikacijah (ZEKom-2).
 
@@ -380,7 +380,7 @@ Zyflow je namenjen osebam, starim **16 let ali več**, in je na voljo samo v EU.
 >
 > Mobilna aplikacija ne uporablja brskalniških piškotkov; o podatkih, shranjenih na napravi, glej točko 3.14.
 >
-> Brez piškotkov in brez izvajanja kakršne koli kode na vaši napravi naš strežnik anonimno šteje oglede strani: za vsako zahtevo strani našemu ponudniku analitike PostHog (oblak v EU, ki deluje kot naš obdelovalec) pošlje le naslov strani, jezik in domeno spletnega mesta, s katerega ste prišli, brez naslova IP, podatkov o napravi ali identifikatorja, za merjenje dosega spletnega mesta (zakoniti interes, točka (f) prvega odstavka 6. člena Splošne uredbe o varstvu podatkov).
+> Brez piškotkov in brez izvajanja kakršne koli kode na vaši napravi naš strežnik anonimno šteje oglede strani: za vsako zahtevo strani našemu ponudniku analitike PostHog (oblak v EU, ki deluje kot naš obdelovalec) pošlje le naslov strani, jezik in domeno spletnega mesta, s katerega ste prišli, brez naslova IP, podatkov o napravi ali identifikatorja, za merjenje dosega spletnega mesta (zakoniti interes, točka (f) prvega odstavka 6. člena Splošne uredbe o varstvu podatkov). Obiske pomočnikov in pajkov umetne inteligence štejemo ločeno: ko stran zahteva pomočnik ali pajek, ki ga prepoznamo po imenu (na primer ChatGPT ali Claude), ali ko program zahteva besedilno različico strani, strežnik storitvi PostHog pošlje le naslov strani, jezik, ime te storitve umetne inteligence (če je ne prepoznamo, pa podatek, da je bila zahtevana besedilna različica) in podatek, ali je bila poslana besedilna različica ali običajna stran, prav tako brez naslova IP, podatkov o napravi ali identifikatorja, da razumemo, kako storitve umetne inteligence berejo naše spletno mesto (zakoniti interes, točka (f) prvega odstavka 6. člena Splošne uredbe o varstvu podatkov).
 
 ## 13. Varnost
 

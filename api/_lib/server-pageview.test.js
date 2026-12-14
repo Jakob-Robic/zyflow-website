@@ -345,7 +345,7 @@ test('middleware matcher skips api and hashed static prefixes', () => {
   assert.match(matcher, /js/);
 });
 
-test('proxy entrypoint is CommonJS and does not return a body', () => {
+test('proxy entrypoint is CommonJS and builds no response itself (text copies come from ai-text.js)', () => {
   const source = fs.readFileSync(path.join(__dirname, '..', '..', 'server-pageview-middleware.js'), 'utf8');
   assert.match(source, /handleMiddleware/);
   assert.match(source, /module\.exports/);
@@ -371,6 +371,15 @@ const LEGAL_EN =
 const LEGAL_SL =
   'Brez piškotkov in brez izvajanja kakršne koli kode na vaši napravi naš strežnik anonimno šteje oglede strani: za vsako zahtevo strani našemu ponudniku analitike PostHog (oblak v EU, ki deluje kot naš obdelovalec) pošlje le naslov strani, jezik in domeno spletnega mesta, s katerega ste prišli, brez naslova IP, podatkov o napravi ali identifikatorja, za merjenje dosega spletnega mesta (zakoniti interes, točka (f) prvega odstavka 6. člena Splošne uredbe o varstvu podatkov).';
 
+// Privacy Policy 2.10 / Cookie Policy 1.2: the AI fetch count (api/_lib/ai-text.js, event ai_fetch)
+// follows the page-view sentence in the same paragraph.
+const LEGAL_AI_EN =
+  "Visits from AI assistants and AI crawlers are counted separately: when one that we recognise by name (for example ChatGPT or Claude) requests a page, or a program asks for the text version of a page, the server sends PostHog only the page address, language, the name of that AI service (or, if we do not recognise it, that the text version was asked for) and whether the text version or the normal page was served, again with no IP address, device information or identifier, to understand how AI services read our website (legitimate interest, Art. 6(1)(f) GDPR).";
+const LEGAL_AI_SL =
+  'Obiske pomočnikov in pajkov umetne inteligence štejemo ločeno: ko stran zahteva pomočnik ali pajek, ki ga prepoznamo po imenu (na primer ChatGPT ali Claude), ali ko program zahteva besedilno različico strani, strežnik storitvi PostHog pošlje le naslov strani, jezik, ime te storitve umetne inteligence (če je ne prepoznamo, pa podatek, da je bila zahtevana besedilna različica) in podatek, ali je bila poslana besedilna različica ali običajna stran, prav tako brez naslova IP, podatkov o napravi ali identifikatorja, da razumemo, kako storitve umetne inteligence berejo naše spletno mesto (zakoniti interes, točka (f) prvega odstavka 6. člena Splošne uredbe o varstvu podatkov).';
+const LEGAL_PARAGRAPH_EN = `${LEGAL_EN} ${LEGAL_AI_EN}`;
+const LEGAL_PARAGRAPH_SL = `${LEGAL_SL} ${LEGAL_AI_SL}`;
+
 function readLegal(name) {
   return fs.readFileSync(path.join(__dirname, '..', '..', 'rebuild', 'legal-src', name), 'utf8');
 }
@@ -387,10 +396,10 @@ function markdownSection(md, heading) {
 test('Legal sentence is the final paragraph of Privacy Policy section 12 (EN + SL)', () => {
   const en = markdownSection(readLegal('privacy-policy.en.md'), '12. Website and cookies');
   const sl = markdownSection(readLegal('privacy-policy.sl.md'), '12. Spletno mesto in piškotki');
-  assert.equal(en.includes(LEGAL_EN), true);
-  assert.equal(sl.includes(LEGAL_SL), true);
-  assert.ok(en.trimEnd().endsWith(LEGAL_EN) || en.trimEnd().endsWith(`> ${LEGAL_EN}`));
-  assert.ok(sl.trimEnd().endsWith(LEGAL_SL) || sl.trimEnd().endsWith(`> ${LEGAL_SL}`));
+  assert.equal(en.includes(LEGAL_PARAGRAPH_EN), true);
+  assert.equal(sl.includes(LEGAL_PARAGRAPH_SL), true);
+  assert.ok(en.trimEnd().endsWith(`> ${LEGAL_PARAGRAPH_EN}`));
+  assert.ok(sl.trimEnd().endsWith(`> ${LEGAL_PARAGRAPH_SL}`));
   assert.ok(en.indexOf('The mobile app does not use browser cookies') < en.indexOf(LEGAL_EN));
   assert.ok(sl.indexOf('Mobilna aplikacija ne uporablja brskalniških piškotkov') < sl.indexOf(LEGAL_SL));
 });
@@ -404,6 +413,73 @@ test('Legal sentence follows the no-analytics-cookies statement in Cookie Policy
   assert.ok(
     sl.indexOf(LEGAL_SL) > sl.indexOf('ne uporabljajo analitičnih, oglaševalskih ali drugih nenujnih piškotkov')
   );
-  assert.equal(en.includes(LEGAL_EN), true);
-  assert.equal(sl.includes(LEGAL_SL), true);
+  // One paragraph of its own: page-view sentence, then the AI-count sentence.
+  assert.equal(en.endsWith(`\n\n${LEGAL_PARAGRAPH_EN}`), true);
+  assert.equal(sl.endsWith(`\n\n${LEGAL_PARAGRAPH_SL}`), true);
+});
+
+test('Legal: each AI-count sentence appears once per document, after the page-view sentence (EN + SL)', () => {
+  const docs = [
+    ['privacy-policy.en.md', LEGAL_EN, LEGAL_AI_EN],
+    ['privacy-policy.sl.md', LEGAL_SL, LEGAL_AI_SL],
+    ['cookie-policy.en.md', LEGAL_EN, LEGAL_AI_EN],
+    ['cookie-policy.sl.md', LEGAL_SL, LEGAL_AI_SL],
+  ];
+  for (const [name, pageViews, aiCount] of docs) {
+    const md = readLegal(name);
+    assert.equal(md.split(pageViews).length - 1, 1, `${name}: page-view sentence once`);
+    assert.equal(md.split(aiCount).length - 1, 1, `${name}: AI-count sentence once`);
+    assert.ok(md.indexOf(aiCount) === md.indexOf(pageViews) + pageViews.length + 1, `${name}: AI sentence follows`);
+  }
+});
+
+test('Legal: policy versions that describe the AI count (Privacy 2.10, Cookie 1.2)', () => {
+  assert.ok(
+    readLegal('privacy-policy.en.md').includes(
+      '**Version:** 2.10 · **Effective date:** 14 December 2026 · Replaces version 2.9 of 26 November 2026'
+    )
+  );
+  assert.ok(
+    readLegal('privacy-policy.sl.md').includes(
+      '**Različica:** 2.10 · **Datum začetka veljavnosti:** 14. 12. 2026 · Nadomešča različico 2.9 z dne 26. 11. 2026'
+    )
+  );
+  assert.ok(readLegal('cookie-policy.en.md').includes('**Version:** 1.2 · **Effective date:** 14 December 2026'));
+  assert.ok(readLegal('cookie-policy.sl.md').includes('**Različica:** 1.2 · **Datum začetka veljavnosti:** 14. 12. 2026'));
+});
+
+test('Legal: every data property of the ai_fetch count is named in the pinned AI sentence (EN + SL)', () => {
+  const { COUNT_EVENT, COUNT_PROPERTY_KEYS, buildCountPayload } = require('./ai-text');
+  const FLAGS = ['$process_person_profile', '$ip', '$geoip_disable'];
+  // What each data property is called in the policy sentence. A new property fails here until the policy names it.
+  const DESCRIBED = {
+    path: { en: 'the page address', sl: 'naslov strani' },
+    locale: { en: 'language', sl: 'jezik' },
+    agent: { en: 'the name of that AI service', sl: 'ime te storitve umetne inteligence' },
+    served: {
+      en: 'whether the text version or the normal page was served',
+      sl: 'ali je bila poslana besedilna različica ali običajna stran',
+    },
+  };
+  const dataKeys = COUNT_PROPERTY_KEYS.filter((key) => !FLAGS.includes(key));
+  assert.deepEqual(dataKeys.slice().sort(), Object.keys(DESCRIBED).sort());
+  for (const key of dataKeys) {
+    assert.ok(LEGAL_AI_EN.includes(DESCRIBED[key].en), `EN sentence names ${key}`);
+    assert.ok(LEGAL_AI_SL.includes(DESCRIBED[key].sl), `SL sentence names ${key}`);
+  }
+  // The literal "accept-markdown" agent is described as "the text version was asked for".
+  assert.ok(LEGAL_AI_EN.includes('that the text version was asked for'));
+  assert.ok(LEGAL_AI_SL.includes('da je bila zahtevana besedilna različica'));
+  // The flags keep the "no IP address, device information or identifier" promise.
+  const payload = buildCountPayload({ pathName: '/sl/kolesarjenje/bled', agent: 'accept-markdown' }, 'text');
+  assert.equal(payload.event, COUNT_EVENT);
+  assert.equal(payload.distinct_id, DISTINCT_ID);
+  assert.deepEqual(Object.keys(payload).sort(), ALLOWED_PAYLOAD_KEYS.slice().sort());
+  assert.equal(payload.properties.$ip, null);
+  assert.equal(payload.properties.$geoip_disable, true);
+  assert.equal(payload.properties.$process_person_profile, false);
+  assert.deepEqual(Object.keys(payload.properties), COUNT_PROPERTY_KEYS);
+  assert.ok(LEGAL_AI_EN.includes('no IP address, device information or identifier'));
+  assert.ok(LEGAL_AI_SL.includes('brez naslova IP, podatkov o napravi ali identifikatorja'));
+  assert.ok(LEGAL_AI_EN.includes('PostHog') && LEGAL_AI_SL.includes('PostHog'));
 });

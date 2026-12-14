@@ -50,6 +50,10 @@ Nothing else is included: no client IP, no User-Agent string, no cookies, no UTM
 
 Implementation: `server-pageview-middleware.js` (CommonJS, scheduled with `waitUntil`) plus `vercel.json` `proxy.entrypoint` so this static build uses Node.js routing middleware. Helpers and tests live in `api/_lib/server-pageview.js`.
 
+## Server-side AI fetches (`ai_fetch`)
+
+The same middleware sends a separate `ai_fetch` event (`api/_lib/ai-text.js`) when a page is requested by a known AI assistant or crawler (`AI_AGENTS`) or by a client that asks for the markdown copy (`Accept: text/markdown`). Same endpoint, key, headers, `distinct_id` and the three `$` flags as above; properties are exactly `path`, `locale`, `agent` (a name from `AI_AGENTS`, or `accept-markdown`; never the raw User-Agent) and `served` (`text` or `html`). No referrer. On by default since Privacy Policy 2.10 / Cookie Policy 1.2; env `AI_FETCH_COUNT=off` turns it off. A request is a page view or an AI fetch, never both: the middleware entry skips `server_pageview` for every request that `ai-text.js` handles.
+
 ## Consent
 
 The vanilla-cookieconsent banner (categories `necessary` / `analytics` / `advertisement`) and Google Consent Mode v2 stay as they were.
