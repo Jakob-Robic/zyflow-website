@@ -126,7 +126,13 @@
     "sources": "Quellen",
     "accessed": "abgerufen am {date}",
     "related": "Weitere Ratgeber",
-    "fixtureNote": "Testratgeber für die Vorschau des Layouts. Er wird nie veröffentlicht."
+    "fixtureNote": "Testratgeber für die Vorschau des Layouts. Er wird nie veröffentlicht.",
+    "asOf": "Stand {date}",
+    "sourcesCount": "Quellen ({count})",
+    "card": {
+      "facts": "{count} Fakten geprüft",
+      "sources": "aus {count} Quellen"
+    }
   },
   "home": {
     "faq": {

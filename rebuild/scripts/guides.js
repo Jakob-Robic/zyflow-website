@@ -705,17 +705,12 @@ function renderDataBlock(guide, lang, messages) {
     const grid = factGrid(guide.rows.length);
     const items = guide.rows
       .map((row, index) => {
-        const link = row.url
-          ? `<a href="${esc(row.url)}" rel="noopener">${esc(row.source)}</a>`
-          : esc(row.source);
-        // The date is only repeated on a tile when it differs from "Checked on".
+        // Sources are listed once at the end of the page, not on every tile.
+        // A tile only carries a date when it differs from the page's "Checked on".
         const note =
-          row.asOf === guide.checked
-            ? link
-            : fill(messages, "guides.dataSource", { source: "\u0000", date: formatDate(row.asOf, lang) })
-                .split("\u0000")
-                .map(esc)
-                .join(link);
+          row.asOf && row.asOf !== guide.checked
+            ? `<dd class="guide-fact__source">${esc(fill(messages, "guides.asOf", { date: formatDate(row.asOf, lang) }))}</dd>`
+            : "";
         const split = splitRow(row);
         const classes = ["tour-meta__box", "guide-fact"];
         if (index === 0) classes.push("tour-meta__box--accent");
@@ -731,7 +726,7 @@ function renderDataBlock(guide, lang, messages) {
               )
               .join("")}</dd>`
           : `<dd class="tour-meta__value">${esc(row.value)}</dd>`;
-        return `<div class="${classes.join(" ")}"><dt class="tour-meta__label"><span class="motif" aria-hidden="true"></span><span>${esc(split ? split.label : row.label)}</span></dt>${value}<dd class="guide-fact__source">${note}</dd></div>`;
+        return `<div class="${classes.join(" ")}"><dt class="tour-meta__label"><span class="motif" aria-hidden="true"></span><span>${esc(split ? split.label : row.label)}</span></dt>${value}${note}</div>`;
       })
       .join("");
     const odd = guide.rows.length % 2 ? " guide-facts--odd" : "";
@@ -783,7 +778,8 @@ function renderSources(guide, lang, messages) {
       return `<li><a href="${esc(source.url)}" rel="noopener">${esc(source.title)}</a>${accessed}</li>`;
     })
     .join("");
-  return `<section class="guide-sources"><h2>${esc(t(messages, "guides.sources"))}</h2><ol>${items}</ol></section>`;
+  // Folded away: the reader gets the answer, the checker opens the list.
+  return `<details class="guide-sources"><summary>${esc(fill(messages, "guides.sourcesCount", { count: String(guide.sources.length) }))}</summary><ol>${items}</ol></details>`;
 }
 
 /** Related guides in the same language. A related guide missing in this language is skipped. */
@@ -816,6 +812,106 @@ function renderFixtureNote(guide, messages) {
   return `<p class="guide-fixture" role="note">${esc(t(messages, "guides.fixtureNote"))}</p>`;
 }
 
+const photoCache = new Map();
+
+/**
+ * The guide's photos (content/guides/<key>/photos.json, chosen on Wikimedia
+ * Commons, one page only): photo 1 is the hero, the rest sit between sections.
+ * Captions and alt text per language; credits are on the photo credits page.
+ */
+function guidePhotos(guide) {
+  const cacheKey = `${guide.key}:${guide.lang}`;
+  if (photoCache.has(cacheKey)) return photoCache.get(cacheKey);
+  const file = path.join(guide.dir, "photos.json");
+  let photos = [];
+  if (fs.existsSync(file)) {
+    const data = JSON.parse(fs.readFileSync(file, "utf8"));
+    photos = (data.photos || []).map((photo) => {
+      if (!fs.existsSync(path.join(guide.dir, "images", photo.file))) {
+        throw new Error(`${path.relative(REPO, file)}: missing image ${photo.file}`);
+      }
+      const pick = (field) => (field && (field[guide.lang] || field.en)) || "";
+      return {
+        ...photo,
+        src: `./assets/images/guides/${guide.key}/${photo.file}`,
+        caption: pick(photo.caption),
+        alt: pick(photo.alt) || pick(photo.caption),
+      };
+    });
+  }
+  photoCache.set(cacheKey, photos);
+  return photos;
+}
+
+function guideFigure(photo) {
+  if (!photo) return "";
+  return `<figure class="tour-article__figure town-figure guide-figure">
+        <img src="${esc(photo.src)}" alt="${esc(photo.alt)}" loading="lazy" decoding="async" />
+        ${photo.caption ? `<figcaption class="town-figure__caption">${esc(photo.caption)}</figcaption>` : ""}
+      </figure>`;
+}
+
+/**
+ * Photos between sections: the second photo before the second heading, the
+ * third before the last one (or after the text when there are fewer headings).
+ */
+function bodyWithPhotos(html, photos) {
+  const extra = photos.slice(1);
+  if (!extra.length) return html;
+  const parts = html.split(/(?=<h2[\s>])/);
+  const heads = parts.length - (parts[0].startsWith("<h2") ? 0 : 1);
+  const first = parts[0].startsWith("<h2") ? 0 : 1;
+  const slots = [first + 1, first + heads - 1].filter((slot, i, all) => slot > first && slot < parts.length && all.indexOf(slot) === i);
+  const out = [];
+  let used = 0;
+  parts.forEach((part, index) => {
+    if (slots.includes(index) && used < extra.length) out.push(guideFigure(extra[used++]));
+    out.push(part);
+  });
+  while (used < extra.length) out.push(guideFigure(extra[used++]));
+  return out.join("");
+}
+
+/** The home page's photo hero (as on town pages): the question on the scrim, a glass card with the check. */
+function renderPhotoHero(guide, photo, lang, messages) {
+  const facts = guide.rows.length;
+  const title = facts ? fill(messages, "guides.card.facts", { count: String(facts) }) : t(messages, "guides.name");
+  return `<section class="hero section town-hero guide-photo-hero">
+  ${require("./routes-places").renderCrumbs(
+    [
+      { name: textAt(messages, "chrome.nav.links.home") || "Home", home: true, path: "/" },
+      { name: t(messages, "guides.name"), href: GUIDE_BASE[lang], path: GUIDE_BASE[lang] },
+      { name: guide.question, current: true },
+    ],
+    lang,
+    "crumbs--photo"
+  )}
+  <div class="hero__frame">
+    <div class="hero__media">
+      <img src="${esc(photo.src)}" alt="${esc(photo.alt)}" fetchpriority="high" />
+      <div class="hero__scrim"></div>
+    </div>
+    <div class="hero__content">
+      <div class="hero__head">
+        <p class="hero__h1">${esc(t(messages, "guides.name"))}</p>
+        <h1 class="hero__title guide-photo-hero__q">${esc(guide.question)}</h1>
+      </div>
+      <p class="hero__sub">${esc(guide.description)}</p>
+    </div>
+    <aside class="hero__card">
+      <div class="hero__card-body">
+        <div class="hero__card-label"><span class="motif" aria-hidden="true"></span><span>${esc(t(messages, "guides.checked"))} ${esc(formatDate(guide.checked, lang))}</span></div>
+        <div>
+          <p class="hero__card-title">${esc(title)}</p>
+          <p class="hero__card-date">${esc(fill(messages, "guides.card.sources", { count: String(guide.sources.length) }))}</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+  ${photo.caption ? `<p class="town-hero__credit">${esc(photo.caption)}</p>` : ""}
+</section>`;
+}
+
 /**
  * Laid out like a route page (tour.css): type-led hero, fact tiles, then the
  * reading column with the side card. The sections sit directly in <main>, so
@@ -828,7 +924,17 @@ function renderGuide(page, messages) {
   const problems = [];
   const bodyHtml = renderMarkdown(guide.body, problems);
   if (problems.length) throw new Error(`${guide.file}:\n- ${problems.join("\n- ")}`);
-  return `<section class="tour-hero guide-hero">
+  const photos = guidePhotos(guide);
+  const top = photos[0]
+    ? `${renderPhotoHero(guide, photos[0], lang, messages)}
+<section class="tour-hero guide-hero guide-hero--after-photo" id="answer">
+  <div class="container">
+    ${renderFixtureNote(guide, messages)}
+    <p class="guide__answer guide__answer--lede">${esc(guide.answer)}</p>
+    ${renderDataBlock(guide, lang, messages)}
+  </div>
+</section>`
+    : `<section class="tour-hero guide-hero">
   <div class="container">
     ${renderFixtureNote(guide, messages)}
     ${renderCrumbs(lang, messages, guide.question)}
@@ -838,11 +944,12 @@ function renderGuide(page, messages) {
     </header>
     ${renderDataBlock(guide, lang, messages)}
   </div>
-</section>
+</section>`;
+  return `${top}
 <section class="tour-body guide-body">
   <div class="container tour-body__layout guide-body__layout">
     <div class="tour-article guide-body__text">
-      <div class="article__body">${bodyHtml}</div>
+      <div class="article__body">${bodyWithPhotos(bodyHtml, photos)}</div>
     </div>
     ${renderCta(guide, lang, messages)}
     <div class="tour-article guide-body__refs">
@@ -979,4 +1086,5 @@ module.exports = {
   publishedGuides,
   renderGuide,
   renderGuidesIndex,
+  guidePhotos,
 };

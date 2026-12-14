@@ -2522,7 +2522,13 @@
     "sources": "Viri",
     "accessed": "dostopano {date}",
     "related": "Sorodni vodniki",
-    "fixtureNote": "Testni vodnik za predogled postavitve strani. Nikoli ni objavljen."
+    "fixtureNote": "Testni vodnik za predogled postavitve strani. Nikoli ni objavljen.",
+    "asOf": "stanje {date}",
+    "sourcesCount": "Viri ({count})",
+    "card": {
+      "facts": "{count} preverjenih podatkov",
+      "sources": "iz {count} virov"
+    }
   },
   "businessPlaces": {
     "hero": {

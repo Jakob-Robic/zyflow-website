@@ -1,0 +1,62 @@
+{
+ "_note": "Photos chosen from Wikimedia Commons for this guide, one page only. Captions per language.",
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "author": "Lars Plougmann",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:My_biggest_climb_and_my_most_beautiful_ride_to_date_(54792423021).jpg",
+   "width": 1920,
+   "height": 1346,
+   "caption": {
+    "en": "Two road cyclists on a hairpin bend through hill pastures in Slovenia.",
+    "de": "Zwei Rennradfahrer in einer Haarnadelkurve zwischen Bergwiesen in Slowenien.",
+    "sl": "Kolesarja na cestnih kolesih v ostrem ovinku med travniki v slovenskem hribovju."
+   },
+   "alt": {
+    "en": "Two cyclists ride around a tight hairpin bend on a narrow road through green meadows, with forested hills and a blue sky behind.",
+    "de": "Zwei Radfahrer fahren durch eine enge Haarnadelkurve auf einer schmalen Straße zwischen grünen Wiesen, dahinter bewaldete Hügel und blauer Himmel.",
+    "sl": "Kolesarja peljeta skozi oster ovinek na ozki cesti med zelenimi travniki, v ozadju so gozdnati hribi in modro nebo."
+   }
+  },
+  {
+   "file": "photo-2.jpg",
+   "author": "Lars Plougmann",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:One_of_the_excellent_bike_trails_in_Slovenia_(54861643709).jpg",
+   "width": 1920,
+   "height": 1401,
+   "caption": {
+    "en": "A new section of the cycle path between Lake Bohinj and Lake Bled.",
+    "de": "Ein neuer Abschnitt des Radwegs zwischen dem Bohinjer See und dem Bleder See.",
+    "sl": "Nov odsek kolesarske poti med Bohinjskim in Blejskim jezerom."
+   },
+   "alt": {
+    "en": "A paved cycle path with a centre line and a wooden railing runs along a forested slope protected by rockfall nets.",
+    "de": "Ein asphaltierter Radweg mit Mittellinie und Holzgeländer führt an einem bewaldeten Hang mit Steinschlagnetzen entlang.",
+    "sl": "Asfaltirana kolesarska pot s sredinsko črto in leseno ograjo poteka ob gozdnatem pobočju, zavarovanem z mrežami proti padajočemu kamenju."
+   }
+  },
+  {
+   "file": "photo-3.jpg",
+   "author": "Julien Seguinot",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Entering_Slovenia_(50209050481).jpg",
+   "width": 1920,
+   "height": 1280,
+   "caption": {
+    "en": "A loaded touring bike at the Fusine and Rateče border crossing, where the cycle path from Italy enters Slovenia.",
+    "de": "Ein bepacktes Reiserad am Grenzübergang Fusine und Rateče, wo der Radweg aus Italien nach Slowenien führt.",
+    "sl": "Obloženo potovalno kolo na mejnem prehodu Fusine in Rateče, kjer kolesarska pot iz Italije vstopi v Slovenijo."
+   },
+   "alt": {
+    "en": "A touring bike with panniers leans against a border sign reading Slovenia next to an old white border stone and a paved cycle path.",
+    "de": "Ein Reiserad mit Packtaschen lehnt an einem Grenzschild mit der Aufschrift Slovenia, daneben ein alter weißer Grenzstein und ein asphaltierter Radweg.",
+    "sl": "Potovalno kolo s torbami je naslonjeno na mejno tablo z napisom Slovenija, ob njem stoji star bel mejni kamen in asfaltirana kolesarska pot."
+   }
+  }
+ ]
+}

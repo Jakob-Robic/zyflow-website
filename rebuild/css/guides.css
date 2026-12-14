@@ -471,3 +471,67 @@
     line-height: var(--leading-h4);
   }
 }
+
+/* —— Photo hero (the town pages' hero, decided 2026-11-17): the question on the photo —— */
+.guide-photo-hero .guide-photo-hero__q {
+  max-width: 16ch;
+  font-size: clamp(2.5rem, 1.6rem + 3.2vw, 4.5rem);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+/* The short answer opens the page under the photo, set large like a lede. */
+.guide-hero--after-photo {
+  padding-block-start: var(--section-pad-md);
+}
+
+.guide__answer--lede {
+  max-width: 46ch;
+  margin: 0 0 var(--space-gap-9);
+  font-size: clamp(1.25rem, 1rem + 0.7vw, 1.625rem);
+  line-height: 1.45;
+  color: var(--color-text-heading);
+  text-wrap: pretty;
+}
+
+/* A photo between sections: wider and taller than the reading line. */
+.guide-figure {
+  margin-block: var(--space-gap-8) var(--space-gap-8);
+}
+
+.guide-figure img {
+  height: auto;
+  aspect-ratio: 3 / 2;
+}
+
+/* —— Sources, folded —— */
+details.guide-sources > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-gap-3);
+  cursor: pointer;
+  list-style: none;
+  font-size: var(--type-small);
+  color: var(--color-text-body-muted);
+}
+
+details.guide-sources > summary::-webkit-details-marker {
+  display: none;
+}
+
+details.guide-sources > summary::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: var(--color-brand-primary);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  transition: transform 160ms ease;
+}
+
+details.guide-sources[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+details.guide-sources[open] > ol {
+  margin-block-start: var(--space-gap-5);
+}

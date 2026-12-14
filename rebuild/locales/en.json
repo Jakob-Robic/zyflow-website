@@ -2522,7 +2522,13 @@
     "sources": "Sources",
     "accessed": "accessed {date}",
     "related": "Related guides",
-    "fixtureNote": "Test guide for previewing the page layout. It is never published."
+    "fixtureNote": "Test guide for previewing the page layout. It is never published.",
+    "asOf": "as of {date}",
+    "sourcesCount": "Sources ({count})",
+    "card": {
+      "facts": "{count} facts checked",
+      "sources": "from {count} sources"
+    }
   },
   "businessPlaces": {
     "hero": {
