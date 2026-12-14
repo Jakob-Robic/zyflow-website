@@ -253,6 +253,32 @@ test('a live assistant gets the markdown copy of the page it asked for', async (
   assert.equal(/cookie|forwarded|user-agent/i.test(JSON.stringify(calls[0].init)), false);
 });
 
+test('a protected test deployment: the tester\'s Vercel pass goes with the copy request, to the same site only', async () => {
+  const calls = [];
+  const response = await serveTextCopy(
+    request('https://zyflow-test.vercel.app/cycling/bled', { 'user-agent': UA.chatgptUser, 'x-vercel-protection-bypass': 'abcDEF123_-' }),
+    { waitUntil() {} },
+    { fetchFn: copyFetch(calls), env: { AI_FETCH_COUNT: 'off' } }
+  );
+  assert.ok(response instanceof Response);
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].url, 'https://zyflow-test.vercel.app/cycling/bled.md');
+  assert.equal(calls[0].init.headers['x-vercel-protection-bypass'], 'abcDEF123_-');
+  assert.equal(calls[0].init.redirect, 'manual');
+
+  // Anything that is not a plain token is dropped.
+  for (const bad of ['a b', 'x\r\ny: z', 'a'.repeat(129), 'é']) {
+    const badCalls = [];
+    await serveTextCopy(
+      request('https://zyflow-test.vercel.app/cycling/bled', { 'user-agent': UA.chatgptUser, 'x-vercel-protection-bypass': bad }),
+      { waitUntil() {} },
+      { fetchFn: copyFetch(badCalls), env: { AI_FETCH_COUNT: 'off' } }
+    );
+    assert.equal(badCalls.length, 1);
+    assert.equal('x-vercel-protection-bypass' in badCalls[0].init.headers, false, JSON.stringify(bad));
+  }
+});
+
 test('the home page copy is /index.md and its canonical is the site root', async () => {
   const calls = [];
   const response = await serveTextCopy(

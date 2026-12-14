@@ -57,6 +57,10 @@ const COUNT_TIMEOUT_MS = 2500;
 const MAX_COPY_BYTES = 1024 * 1024;
 /** Marks the middleware's own request for a copy, so it is never handled twice. */
 const INTERNAL_HEADER = 'x-zyflow-text-copy';
+// Vercel's own pass for protected test deployments. A tester's request carries it; the copy
+// request must carry it too, or the test deployment answers with its login wall and the
+// HTML page is served. It only ever goes back to the site that was asked.
+const PROTECTION_BYPASS_HEADER = 'x-vercel-protection-bypass';
 
 /**
  * Known AI agents, matched on the product token in the User-Agent (any case).
@@ -192,10 +196,13 @@ async function readCopy(request, pathName, fetchFn) {
   }
   // The copy is only ever read from the site that was asked.
   if (copyUrl.origin !== url.origin || !copyUrl.pathname.endsWith('.md')) return null;
+  const headers = { Accept: 'text/markdown', [INTERNAL_HEADER]: '1' };
+  const bypass = headerValue(request, PROTECTION_BYPASS_HEADER);
+  if (/^[A-Za-z0-9_-]{1,128}$/.test(bypass)) headers[PROTECTION_BYPASS_HEADER] = bypass;
   try {
     const response = await fetchFn(copyUrl.href, {
       method: 'GET',
-      headers: { Accept: 'text/markdown', [INTERNAL_HEADER]: '1' },
+      headers,
       redirect: 'manual',
       signal: abortSignal(COPY_FETCH_TIMEOUT_MS),
     });
