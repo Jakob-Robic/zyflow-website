@@ -31,7 +31,6 @@ const {
   walkTokens,
 } = require("./blog");
 const { descriptionIssues, titleIssues, languageIssues } = require("./page-meta");
-const { PLAY_STORE_URL } = require("./store-links");
 
 const REPO = path.join(__dirname, "..", "..");
 const FIXTURE_DIR = path.join(__dirname, "fixtures", "guides");
@@ -741,24 +740,26 @@ function renderDataBlock(guide, lang, messages) {
   return `<section class="guide-data" aria-label="${esc(t(messages, "guides.dataLabel"))}">${parts.join("\n")}</section>`;
 }
 
-/**
- * One main CTA: the app, on both stores. The planner is the quieter second
- * path. Sits in the route page's side card, with the "Checked on" date as its note.
- */
-function renderCta(guide, lang, messages) {
+/** The same side card as on town and route pages: what is in the app, one button, one line. */
+function renderCta(lang, messages) {
+  const items = messages.guides.cta.items
+    .map((item) => `<li><span class="motif" aria-hidden="true"></span><span>${esc(item)}</span></li>`)
+    .join("");
   return `<aside class="tour-aside guide-aside">
   <div class="tour-aside__card">
-    <div class="post-app guide-cta">
-      <p class="tour-aside__title">${esc(t(messages, "guides.cta.title"))}</p>
-      <div class="tour-aside__actions">
-        <a class="btn btn--primary tour-aside__cta" href="{{appStoreUrl}}">${esc(t(messages, "guides.cta.ios"))}</a>
-        <a class="btn btn--secondary tour-aside__cta" href="${esc(PLAY_STORE_URL)}">${esc(t(messages, "guides.cta.android"))}</a>
-      </div>
-      <p class="guide-cta__planner"><a class="link link--arrow" href="${esc(plannerUrl(guide))}" data-planner-link>${esc(t(messages, "guides.cta.planner"))}</a></p>
+    <p class="tour-aside__title">${esc(t(messages, "guides.cta.title"))}</p>
+    <ul class="tour-aside__list">${items}</ul>
+    <div class="tour-aside__actions">
+      <a class="btn btn--primary tour-aside__cta" href="{{appStoreUrl}}" data-app-modal-open>${esc(t(messages, "guides.cta.getApp"))}</a>
     </div>
-    <p class="guide__checked">${esc(t(messages, "guides.checked"))} <time datetime="${esc(guide.checked)}">${esc(formatDate(guide.checked, lang))}</time></p>
+    <p class="tour-aside__note">${esc(t(messages, "guides.cta.note"))}</p>
   </div>
 </aside>`;
+}
+
+/** "Checked on": on the photo card, or under the text when a guide has no photo. */
+function renderChecked(guide, lang, messages) {
+  return `${esc(t(messages, "guides.checked"))} <time datetime="${esc(guide.checked)}">${esc(formatDate(guide.checked, lang))}</time>`;
 }
 
 /** Related guides in the same language. A related guide missing in this language is skipped. */
@@ -879,7 +880,7 @@ function renderPhotoHero(guide, photo, lang, messages) {
     </div>
     <aside class="hero__card">
       <div class="hero__card-body">
-        <div class="hero__card-label"><span class="motif" aria-hidden="true"></span><span>${esc(t(messages, "guides.checked"))} ${esc(formatDate(guide.checked, lang))}</span></div>
+        <div class="hero__card-label"><span class="motif" aria-hidden="true"></span><span>${renderChecked(guide, lang, messages)}</span></div>
         <div>
           <p class="hero__card-title">${esc(title)}</p>
         </div>
@@ -915,7 +916,7 @@ function renderGuide(page, messages) {
       ${renderDataBlock(guide, lang, messages)}
       <div class="article__body">${bodyWithPhotos(bodyHtml, photos)}</div>
     </div>
-    ${renderCta(guide, lang, messages)}
+    ${renderCta(lang, messages)}
   </div>
 </section>
 ${renderRelated(guide, messages)}`;
@@ -935,8 +936,9 @@ ${renderRelated(guide, messages)}`;
   <div class="container tour-body__layout guide-body__layout">
     <div class="tour-article guide-body__text">
       <div class="article__body">${bodyHtml}</div>
+      <p class="guide__checked">${renderChecked(guide, lang, messages)}</p>
     </div>
-    ${renderCta(guide, lang, messages)}
+    ${renderCta(lang, messages)}
   </div>
 </section>
 ${renderRelated(guide, messages)}`;

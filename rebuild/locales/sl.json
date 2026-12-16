@@ -2513,9 +2513,15 @@
     "mapCredit": "{credit}, stanje {date}",
     "cta": {
       "title": "Najdi postanke v Zyflow",
-      "ios": "App Store",
-      "android": "Google Play",
-      "planner": "Odpri v načrtovalniku"
+      "items": [
+        "Nastanitve",
+        "Restavracije in kavarne",
+        "Točke s pitno vodo",
+        "Servisne točke",
+        "Polnilnice za e-kolesa"
+      ],
+      "getApp": "Prenesi aplikacijo",
+      "note": "Celotni seznami, delovni časi in zemljevid so v aplikaciji."
     },
     "checked": "Preverjeno",
     "related": "Sorodni vodniki",

@@ -10,7 +10,7 @@ const os = require("os");
 const path = require("path");
 const { execFileSync, spawnSync } = require("child_process");
 const YAML = require("yaml");
-const { loadGuides, countWords, FIXTURE_DIR } = require("./guides");
+const { loadGuides, countWords, plannerUrl, FIXTURE_DIR } = require("./guides");
 const { missingI18nKeys } = require("./build");
 const { tempDir } = require("./test-temp");
 
@@ -366,14 +366,14 @@ test("public: pages, meta, hreflang, sitemap, German chrome and attribution", ()
     de: "/de/ratgeber",
     sl: "/sl/vodniki/kako-strm-je-mali-vrh",
   });
-  // Page order: question, answer, data, body, CTA, checked, related. Sources stay in the content file.
+  // Page order: question, answer, data, body, checked, app card, related. Sources stay in the content file.
   const order = [
     '<h1 class="article__title">How steep is Mali vrh?</h1>',
     'class="guide__answer"',
     'class="guide-data"',
     'class="article__body"',
-    'class="post-app guide-cta"',
     'class="guide__checked"',
+    'class="tour-aside guide-aside"',
     'class="guide-related"',
   ].map((needle) => mali.indexOf(needle));
   assert.ok(order.every((at) => at > 0), `missing a section: ${order}`);
@@ -381,15 +381,16 @@ test("public: pages, meta, hreflang, sitemap, German chrome and attribution", ()
   assert.match(mali, /href="\/guides\/is-the-kamnicanka-loop-hard">Is the Kamničanka loop hard\?<\/a>/);
   assert.match(mali, /<time datetime="2026-11-07">7 Nov 2026<\/time>/);
   assert.doesNotMatch(mali, /guide-sources|Mali vrh route page/);
-  // One main CTA (both stores) plus the planner link with this page's UTMs.
+  // The town pages' side card: a list, one "Get the app" button, one line.
   assert.match(mali, /<body[^>]*data-page-campaign="guide-mali-vrh" data-page-medium="guide"/);
   const main = mali.match(/<main>([\s\S]*?)<\/main>/)[1];
   assert.equal((main.match(/\bbtn--primary\b/g) || []).length, 1, "one main CTA in the page body");
-  assert.match(
-    mali,
-    /href="https:\/\/navigate\.zyflow\.eu\/\?utm_source=zyflow\.eu&amp;utm_medium=guide&amp;utm_campaign=guide-mali-vrh" data-planner-link/
+  assert.equal((main.match(/<ul class="tour-aside__list">([\s\S]*?)<\/ul>/)[1].match(/<li>/g) || []).length, 5);
+  assert.equal(
+    plannerUrl({ key: "mali-vrh" }),
+    "https://navigate.zyflow.eu/?utm_source=zyflow.eu&utm_medium=guide&utm_campaign=guide-mali-vrh"
   );
-  assert.match(mali, /href="https:\/\/apps\.apple\.com\/si\/app\/zyflow\/id6763228086(?:\?v=[^"]*)?">App Store<\/a>/);
+  assert.match(mali, /href="https:\/\/apps\.apple\.com\/si\/app\/zyflow\/id6763228086(?:\?v=[^"]*)?" data-app-modal-open>Get the app<\/a>/);
   assert.doesNotMatch(mali, /\{\{/);
 
   // German page: German chrome, links to the English site, x-default to EN.

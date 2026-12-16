@@ -117,9 +117,15 @@
     "mapCredit": "{credit}, Stand {date}",
     "cta": {
       "title": "Finde deine Stopps in Zyflow",
-      "ios": "App Store",
-      "android": "Google Play",
-      "planner": "Im Routenplaner öffnen"
+      "items": [
+        "Unterkünfte",
+        "Restaurants und Cafés",
+        "Trinkwasser",
+        "Reparaturpunkte",
+        "Ladestationen für E-Bikes"
+      ],
+      "getApp": "App holen",
+      "note": "Vollständige Listen, Öffnungszeiten und die Karte findest du in der App."
     },
     "checked": "Geprüft am",
     "related": "Weitere Ratgeber",

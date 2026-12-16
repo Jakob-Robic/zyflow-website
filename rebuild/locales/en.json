@@ -2513,9 +2513,15 @@
     "mapCredit": "{credit}, as of {date}",
     "cta": {
       "title": "Find your stops in Zyflow",
-      "ios": "App Store",
-      "android": "Google Play",
-      "planner": "Open in the planner"
+      "items": [
+        "Places to stay",
+        "Places to eat",
+        "Water points",
+        "Repair points",
+        "E-bike chargers"
+      ],
+      "getApp": "Get the app",
+      "note": "Full lists, opening hours and the map are in the app."
     },
     "checked": "Checked on",
     "related": "Related guides",
