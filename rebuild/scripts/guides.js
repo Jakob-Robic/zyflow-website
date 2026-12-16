@@ -705,7 +705,7 @@ function renderDataBlock(guide, lang, messages) {
     const grid = factGrid(guide.rows.length);
     const items = guide.rows
       .map((row, index) => {
-        // Sources are listed once at the end of the page, not on every tile.
+        // Sources stay in the content files for our own checks; the page shows none.
         // A tile only carries a date when it differs from the page's "Checked on".
         const note =
           row.asOf && row.asOf !== guide.checked
@@ -764,22 +764,6 @@ function renderCta(guide, lang, messages) {
     <p class="guide__checked">${esc(t(messages, "guides.checked"))} <time datetime="${esc(guide.checked)}">${esc(formatDate(guide.checked, lang))}</time></p>
   </div>
 </aside>`;
-}
-
-function renderSources(guide, lang, messages) {
-  if (!guide.sources.length) return "";
-  const items = guide.sources
-    .map((source) => {
-      // "accessed" is only printed when it differs from the page's "Checked on" date.
-      const accessed =
-        source.accessed && source.accessed !== guide.checked
-          ? `<span class="guide-sources__date">${esc(fill(messages, "guides.accessed", { date: formatDate(source.accessed, lang) }))}</span>`
-          : "";
-      return `<li><a href="${esc(source.url)}" rel="noopener">${esc(source.title)}</a>${accessed}</li>`;
-    })
-    .join("");
-  // Folded away: the reader gets the answer, the checker opens the list.
-  return `<details class="guide-sources"><summary>${esc(fill(messages, "guides.sourcesCount", { count: String(guide.sources.length) }))}</summary><ol>${items}</ol></details>`;
 }
 
 /** Related guides in the same language. A related guide missing in this language is skipped. */
@@ -903,7 +887,6 @@ function renderPhotoHero(guide, photo, lang, messages) {
         <div class="hero__card-label"><span class="motif" aria-hidden="true"></span><span>${esc(t(messages, "guides.checked"))} ${esc(formatDate(guide.checked, lang))}</span></div>
         <div>
           <p class="hero__card-title">${esc(title)}</p>
-          <p class="hero__card-date">${esc(fill(messages, "guides.card.sources", { count: String(guide.sources.length) }))}</p>
         </div>
       </div>
     </aside>
@@ -952,9 +935,6 @@ function renderGuide(page, messages) {
       <div class="article__body">${bodyWithPhotos(bodyHtml, photos)}</div>
     </div>
     ${renderCta(guide, lang, messages)}
-    <div class="tour-article guide-body__refs">
-      ${renderSources(guide, lang, messages)}
-    </div>
   </div>
 </section>
 ${renderRelated(guide, messages)}`;

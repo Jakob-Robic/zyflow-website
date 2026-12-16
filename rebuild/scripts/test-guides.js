@@ -366,7 +366,7 @@ test("public: pages, meta, hreflang, sitemap, German chrome and attribution", ()
     de: "/de/ratgeber",
     sl: "/sl/vodniki/kako-strm-je-mali-vrh",
   });
-  // Page order: question, answer, data, body, CTA, checked, sources, related.
+  // Page order: question, answer, data, body, CTA, checked, related. Sources stay in the content file.
   const order = [
     '<h1 class="article__title">How steep is Mali vrh?</h1>',
     'class="guide__answer"',
@@ -374,13 +374,13 @@ test("public: pages, meta, hreflang, sitemap, German chrome and attribution", ()
     'class="article__body"',
     'class="post-app guide-cta"',
     'class="guide__checked"',
-    'class="guide-sources"',
     'class="guide-related"',
   ].map((needle) => mali.indexOf(needle));
   assert.ok(order.every((at) => at > 0), `missing a section: ${order}`);
   assert.deepEqual([...order].sort((a, b) => a - b), order);
   assert.match(mali, /href="\/guides\/is-the-kamnicanka-loop-hard">Is the Kamničanka loop hard\?<\/a>/);
   assert.match(mali, /<time datetime="2026-11-07">7 Nov 2026<\/time>/);
+  assert.doesNotMatch(mali, /guide-sources|Mali vrh route page/);
   // One main CTA (both stores) plus the planner link with this page's UTMs.
   assert.match(mali, /<body[^>]*data-page-campaign="guide-mali-vrh" data-page-medium="guide"/);
   const main = mali.match(/<main>([\s\S]*?)<\/main>/)[1];
