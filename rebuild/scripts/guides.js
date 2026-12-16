@@ -908,16 +908,24 @@ function renderGuide(page, messages) {
   const bodyHtml = renderMarkdown(guide.body, problems);
   if (problems.length) throw new Error(`${guide.file}:\n- ${problems.join("\n- ")}`);
   const photos = guidePhotos(guide);
-  const top = photos[0]
-    ? `${renderPhotoHero(guide, photos[0], lang, messages)}
-<section class="tour-hero guide-hero guide-hero--after-photo" id="answer">
-  <div class="container">
-    ${renderFixtureNote(guide, messages)}
-    <p class="guide__answer guide__answer--lede">${esc(guide.answer)}</p>
-    ${renderDataBlock(guide, lang, messages)}
+  // With photos (town page layout): the answer, the facts and the text share one
+  // left edge, and the app card stands beside them from the first line.
+  if (photos[0]) {
+    return `${renderPhotoHero(guide, photos[0], lang, messages)}
+<section class="tour-body guide-body guide-body--photo" id="answer">
+  <div class="container tour-body__layout guide-body__layout">
+    <div class="guide-main">
+      ${renderFixtureNote(guide, messages)}
+      <p class="guide__answer guide__answer--lede">${esc(guide.answer)}</p>
+      ${renderDataBlock(guide, lang, messages)}
+      <div class="article__body">${bodyWithPhotos(bodyHtml, photos)}</div>
+    </div>
+    ${renderCta(guide, lang, messages)}
   </div>
-</section>`
-    : `<section class="tour-hero guide-hero">
+</section>
+${renderRelated(guide, messages)}`;
+  }
+  return `<section class="tour-hero guide-hero">
   <div class="container">
     ${renderFixtureNote(guide, messages)}
     ${renderCrumbs(lang, messages, guide.question)}
@@ -927,12 +935,11 @@ function renderGuide(page, messages) {
     </header>
     ${renderDataBlock(guide, lang, messages)}
   </div>
-</section>`;
-  return `${top}
+</section>
 <section class="tour-body guide-body">
   <div class="container tour-body__layout guide-body__layout">
     <div class="tour-article guide-body__text">
-      <div class="article__body">${bodyWithPhotos(bodyHtml, photos)}</div>
+      <div class="article__body">${bodyHtml}</div>
     </div>
     ${renderCta(guide, lang, messages)}
   </div>

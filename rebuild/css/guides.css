@@ -413,18 +413,58 @@
   text-wrap: balance;
 }
 
-/* The short answer opens the page under the photo, in the same size as the text below. */
-.guide-hero--after-photo {
-  padding-block-start: var(--section-pad-md);
+/* Under the photo: answer, facts, text and photos on one left edge, the app card
+   beside them from the first line (the town pages' two columns). */
+.guide-body--photo {
+  padding-block-start: var(--space-gap-8);
+}
+
+.guide-main {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
 }
 
 .guide__answer--lede {
-  max-width: var(--measure-reading);
-  margin: 0 0 var(--space-gap-8);
+  max-width: none;
+  margin: 0 0 var(--space-gap-7);
   font-size: var(--type-body);
   line-height: var(--leading-body);
   color: var(--color-text-body);
   text-wrap: pretty;
+}
+
+.guide-main .guide-facts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.guide-main .guide-fact--wide {
+  grid-column: auto;
+}
+
+.guide-main .guide-facts--odd .guide-fact:first-child {
+  grid-column: span 2;
+}
+
+.guide-main .article__body {
+  max-width: none;
+  margin-block-start: var(--space-gap-8);
+}
+
+@media (max-width: 1000px) {
+  .guide-main {
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .guide-main .guide-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .guide-main .guide-facts--odd .guide-fact:first-child {
+    grid-column: auto;
+  }
 }
 
 /* A photo between sections: wider and taller than the reading line. */
