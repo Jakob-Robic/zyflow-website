@@ -2520,7 +2520,6 @@
     "checked": "Preverjeno",
     "related": "Sorodni vodniki",
     "fixtureNote": "Testni vodnik za predogled postavitve strani. Nikoli ni objavljen.",
-    "asOf": "stanje {date}",
     "card": {
       "facts": "{count} preverjenih podatkov"
     }

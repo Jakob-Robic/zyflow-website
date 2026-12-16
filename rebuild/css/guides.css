@@ -100,21 +100,15 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-/* Label, value and source sit on shared rows, so they line up across a row of
-   tiles whatever the length of a label. */
-.guide-fact {
-  display: grid;
-  grid-row: span 3;
-  grid-template-rows: subgrid;
-  row-gap: var(--space-gap-5);
-  align-content: start;
-  min-height: 0;
+/* Every tile on a page is the same height, as tall as the fullest one: label on
+   top, value at the bottom, like the route page's tiles. */
+.guide-facts {
+  grid-auto-rows: 1fr;
 }
 
-@supports not (grid-template-rows: subgrid) {
-  .guide-fact {
-    grid-template-rows: auto 1fr auto;
-  }
+.guide-fact {
+  gap: var(--space-gap-5);
+  min-height: 0;
 }
 
 .guide-fact--wide {
@@ -161,32 +155,10 @@
   color: var(--color-text-body-muted);
 }
 
-.guide-fact__source {
-  align-self: end;
-  font-size: var(--type-small);
-  line-height: var(--leading-body);
-  color: var(--color-text-body-muted);
-  overflow-wrap: anywhere;
-}
-
-.guide-fact__source a {
-  color: inherit;
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 3px;
-  transition: text-decoration-color 160ms ease;
-}
-
-.guide-fact__source a:hover,
-.guide-fact__source a:focus-visible {
-  text-decoration-color: currentColor;
-}
-
 /* The ink tile: every text on it takes the contrast pair's colour. */
 .guide-fact.tour-meta__box--accent,
 .guide-fact.tour-meta__box--accent .tour-meta__label,
-.guide-fact.tour-meta__box--accent .guide-fact__head,
-.guide-fact.tour-meta__box--accent .guide-fact__source {
+.guide-fact.tour-meta__box--accent .guide-fact__head {
   color: var(--color-text-on-contrast, var(--color-surface-1));
 }
 

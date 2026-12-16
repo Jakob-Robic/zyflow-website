@@ -2520,7 +2520,6 @@
     "checked": "Checked on",
     "related": "Related guides",
     "fixtureNote": "Test guide for previewing the page layout. It is never published.",
-    "asOf": "as of {date}",
     "card": {
       "facts": "{count} facts checked"
     }

@@ -124,7 +124,6 @@
     "checked": "Geprüft am",
     "related": "Weitere Ratgeber",
     "fixtureNote": "Testratgeber für die Vorschau des Layouts. Er wird nie veröffentlicht.",
-    "asOf": "Stand {date}",
     "card": {
       "facts": "{count} Fakten geprüft"
     }

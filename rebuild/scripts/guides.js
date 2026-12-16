@@ -705,12 +705,7 @@ function renderDataBlock(guide, lang, messages) {
     const grid = factGrid(guide.rows.length);
     const items = guide.rows
       .map((row, index) => {
-        // Sources stay in the content files for our own checks; the page shows none.
-        // A tile only carries a date when it differs from the page's "Checked on".
-        const note =
-          row.asOf && row.asOf !== guide.checked
-            ? `<dd class="guide-fact__source">${esc(fill(messages, "guides.asOf", { date: formatDate(row.asOf, lang) }))}</dd>`
-            : "";
+        // Sources and dates stay in the content files for our own checks, so every tile is label + value.
         const split = splitRow(row);
         const classes = ["tour-meta__box", "guide-fact"];
         if (index === 0) classes.push("tour-meta__box--accent");
@@ -726,7 +721,7 @@ function renderDataBlock(guide, lang, messages) {
               )
               .join("")}</dd>`
           : `<dd class="tour-meta__value">${esc(row.value)}</dd>`;
-        return `<div class="${classes.join(" ")}"><dt class="tour-meta__label"><span class="motif" aria-hidden="true"></span><span>${esc(split ? split.label : row.label)}</span></dt>${value}${note}</div>`;
+        return `<div class="${classes.join(" ")}"><dt class="tour-meta__label"><span class="motif" aria-hidden="true"></span><span>${esc(split ? split.label : row.label)}</span></dt>${value}</div>`;
       })
       .join("");
     const odd = guide.rows.length % 2 ? " guide-facts--odd" : "";
