@@ -3,13 +3,13 @@ status: draft
 slug: slovenia-by-bike
 question: Can you tour Slovenia by bike?
 seoTitle: "Slovenia by bike: routes, regions and which map to use"
-description: Yes. Slovenia has a state cycling network and long-distance routes in the Alps, Soča valley, Karst, coast and Pohorje. Where to ride and which map to use.
+description: Around the Alps, along an old railway or beside the Drava? Slovenia's long cycle routes, and which map to use.
 answer: >-
-  Yes. Slovenia has a state network of cycling connections, numbered by law
-  as long-distance, main and regional routes. On top of that come
-  long-distance tourist routes such as Juliana Bike, Parenzana and the Drava
-  Cycling Route. Plan with the Slovenian Tourist Board's cycling pages; any
-  good routing app can draw the line.
+  Yes, and the hard part is choosing. Circle the Julian Alps on Juliana Bike,
+  follow an old railway to the sea on the Parenzana, or ride beside the Drava.
+  There is also a state network of numbered long-distance, main and regional
+  routes. Pick a route on the Slovenian Tourist Board's cycling pages, and let
+  any good routing app draw the line.
 checked: 2026-12-14
 data:
   rows:
@@ -67,41 +67,46 @@ sources:
     accessed: 2026-12-14
 related: [slovenia-cycling-rules, train-to-slovenia-with-bike, best-time-to-cycle-slovenia]
 ---
-## What the network is
+## For the mountains
 
-State cycling connections are set by the Rules on cycling connections. Each
-one has a number: D1 to D8 for long-distance routes, G1 to G17 for main routes
-and R1 to R34 for regional routes. The Slovenian Tourist Board also
-describes long-distance tourist routes, with links to each route's own website.
+Got a week and good legs? Juliana Bike is a 290 km loop around and across the
+Julian Alps.
 
-New paths keep opening. In July 2026 a cycle route between Lake Bled and Lake
-Bohinj opened, built by the Slovenian Infrastructure Agency with both
-municipalities.
+Got a day? Ride from Bled to Bohinj, lake to lake. A cycle route of almost 28
+km opened in July 2026. Through Bohinjska Bela it runs on the village road, so
+watch for cars there.
 
-## Where riders go
+Want to be tested? The Pohorje Cycling Transversal runs 75 km from Maribor to
+Slovenj Gradec and is rated very difficult.
 
-- **Julian Alps and Gorenjska.** Juliana Bike is a 290 km loop around and
-  across the Julian Alps. Bled to Bohinj is now a cycle route of almost 28 km;
-  through Bohinjska Bela it runs on the village road.
-- **Soča valley and Karst.** The Slovenian part of Trans Dinarica starts in
-  the Soča valley and runs through Brda and the Vipava valley to the Karst.
-- **Coast.** Parenzana follows a former railway from Trieste to Poreč. In
-  Slovenia it runs from Koper to the Sečovlje saltpans.
-- **Pohorje and the Drava.** The Pohorje Cycling Transversal runs 75 km from
-  Maribor to Slovenj Gradec and is rated very difficult. The Drava Cycling
-  Route is easy: 145 km in Slovenia, from Dravograd past Maribor and Ptuj to
-  Ormož.
+## For rivers, wine and the sea
+
+The Drava Cycling Route is the easy one: 145 km in Slovenia, from Dravograd
+past Maribor and Ptuj to Ormož.
+
+In the west, Trans Dinarica starts its Slovenian part in the Soča valley, then
+runs through Brda and the Vipava valley to the Karst.
+
+On the coast, trains once ran where you ride. The Parenzana follows the old
+line from Trieste to Poreč, and its Slovenian part goes from Koper to the
+Sečovlje saltpans.
+
+## What D, G and R mean
+
+Every state cycling connection has a letter and a number. D1 to D8 are the
+long-distance routes, G1 to G17 the main ones, R1 to R34 the regional ones.
+The [gov.si cycling page](https://www.gov.si/teme/kolesarska-infrastruktura/)
+explains them, but has no map of the whole network.
 
 ## Which map to use
 
-Start with the cycling pages of the [Slovenian Tourist
-Board](https://www.slovenia.info/en/things-to-do/active-holidays/biking/long-distance-biking).
-They describe each route and link to its operator. Their brochure "Cycling in
-Slovenia" is offered in English, German, Italian and Slovenian.
+For ideas, open the [Slovenian Tourist Board's cycling
+pages](https://www.slovenia.info/en/things-to-do/active-holidays/biking/long-distance-biking).
+They describe each route and link to its own website. Their brochure "Cycling
+in Slovenia" comes in English, German, Italian and Slovenian.
 
-The [gov.si cycling page](https://www.gov.si/teme/kolesarska-infrastruktura/)
-explains the numbering, but has no map of the whole network. For the line
-itself, any routing app works.
+For the line, any routing app works.
 
-Zyflow is for the stops along the ride: cafés, stays, water and repair. Our
-own routes in Gorenjska are on [zyflow.eu/tours](https://www.zyflow.eu/tours).
+For everything between start and finish, there is Zyflow: cafés, stays, water
+and repair along the ride. Want a day that is already planned? See [our routes
+in Gorenjska](https://www.zyflow.eu/tours).

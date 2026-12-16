@@ -3,12 +3,13 @@ status: draft
 slug: kdaj-kolesariti-po-sloveniji
 question: Kdaj je najbolje kolesariti po Sloveniji?
 seoTitle: "Kdaj kolesariti po Sloveniji: meseci, vreme in gneča"
-description: Konec maja, junij in september so najboljši za večino tur po Sloveniji. Dnevne temperature po regijah in nočitve za Bled, Bohinj in Bovec.
+description: Aprila na morje, junija v Alpe, septembra skoraj kamorkoli. Kolesarsko leto v Sloveniji po mesecih, s temperaturami in gnečo.
 answer: >-
-  Konec maja, junij in september. V Ljubljani je takrat najvišja dnevna
-  temperatura v povprečju od 21 do 25 °C, maja in septembra pa v povprečju ni
-  dneva nad 30 °C. Julij in avgust sta bolj vroča in najbolj polna na Bledu, v
-  Bohinju in v Posočju. Na Obali lahko dobro kolesariš tudi aprila in oktobra.
+  Najboljši so konec maja, junij in september. V Ljubljani je takrat čez dan v
+  povprečju od 21 do 25 °C, maja in septembra pa v povprečju ni dneva nad 30
+  °C. Julij in avgust sta bolj vroča, na Bledu, v Bohinju in v Posočju pa je
+  takrat največja gneča. Ne moreš čakati do maja ali si želiš še ene ture pred
+  zimo? Na Obali se dobro kolesari tudi aprila in oktobra.
 checked: 2026-12-14
 data:
   rows:
@@ -63,32 +64,39 @@ sources:
     accessed: 2026-12-14
 related: [slovenia-by-bike, slovenia-cycling-rules, train-to-slovenia-with-bike]
 ---
-## Alpe, notranjost in Obala
+## April: začni na morju
 
-- **Alpe:** v Ratečah pri Kranjski Gori sneg marca leži še 21 dni, aprila 7.
-  Kolesari od maja. Junija je čez dan 21 °C, septembra 18,5 °C. Posočje je
-  najbolj mokro jeseni: v Bovcu oktobra pade 324 mm dežja in novembra 331 mm,
-  julija 187 mm.
-- **Notranjost:** Ljubljana je primerna od maja do septembra. Julij in avgust
-  imata v povprečju 8 in 7 dni nad 30 °C, zato začni zgodaj.
-- **Obala:** Portorož ima aprila čez dan 17 °C, oktobra 19 °C. Julija je
-  najvišja dnevna temperatura v povprečju 28,8 °C.
+V Ratečah pri Kranjski Gori aprila sneg leži še 7 dni. V Portorožu je čez dan
+17 °C. Začni torej na Obali, gore pa prihrani za pozneje.
 
-## Prelazi
+## Maj in junij: najlepši čas
 
-Cesta čez Vršič je lahko zaradi zimskih razmer zaprta, kot decembra 2022. Pred
-odhodom preveri promet.si. Leta 2026 so brezplačni avtobusi čez prelaz med
-Kranjsko Goro in Bovcem vozili od 1. junija do 30. septembra, od 26. junija do
-31. avgusta pogosteje.
+Zdaj pride na vrsto vsa Slovenija. V Ljubljani se z majskih 21 °C ogreje na
+skoraj 25 °C v juniju. V alpske doline se odpravi od maja, junija pa je tudi v
+Ratečah čez dan 21 °C. Visoke ceste prihrani za junij. Tudi Bled je mirnejši:
+junija ima približno tretjino manj nočitev kot avgusta.
 
-## Gneča
+## Julij in avgust: na kolo zjutraj
 
-Avgusta 2025 je bilo na Bledu, v Bohinju in v Bovcu največ nočitev. Julij in
-avgust skupaj sta v Bovcu prinesla 55 % nočitev v letu, v Bohinju 45 % in na
-Bledu 37 %. Junija in septembra je imel Bled približno tretjino manj nočitev
-kot avgusta.
+Ljubljana ima julija 8, avgusta pa 7 dni nad 30 °C. V Portorožu je julija čez
+dan v povprečju 28,8 °C. Kolesari zjutraj, popoldne pa skoči v vodo.
 
-## Na kratko
+Ne boš edini obiskovalec. Leta 2025 sta ta dva meseca v Bovcu prinesla 55 %
+vseh nočitev v letu, v Bohinju 45 % in na Bledu 37 %. Najprej rezerviraj
+posteljo, potem načrtuj pot.
 
-Načrtuj konec maja, junij ali september. Aprila in oktobra izberi Obalo. V
-visokogorje šele od junija, prej pa preveri prelaze.
+Greš čez Vršič? Leta 2026 so med Kranjsko Goro in Bovcem od 1. junija do 30.
+septembra čez prelaz vozili brezplačni avtobusi, od 26. junija do 31. avgusta
+pogosteje.
+
+## September: toplo in manj gneče
+
+V Ljubljani je spet 21,6 °C, v Ratečah 18,5 °C, Bled pa ima približno tretjino
+manj nočitev kot avgusta. Če lahko izbereš samo en mesec, najprej poglej sem.
+
+## Oktober: nazaj na morje
+
+V Posočju se začne deževje: v Bovcu oktobra pade 324 mm dežja in novembra 331
+mm, julija 187 mm. V Portorožu je še vedno 19 °C. Visoki prelazi so lahko
+zaradi zimskih razmer zaprti, kot Vršič decembra 2022, zato pred vzponom
+preveri promet.si.

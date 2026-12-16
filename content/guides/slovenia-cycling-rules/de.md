@@ -3,13 +3,14 @@ status: draft
 slug: radfahren-slowenien-regeln
 question: Welche Regeln gelten für Radfahrer in Slowenien?
 seoTitle: "Radfahren in Slowenien: Helmpflicht, Licht, Wald, Warntafel"
-description: Helmpflicht unter 18, Licht bei Nacht, 0,5 Promille, im Wald nur auf Forststraßen und wann der Fahrradträger eine Warntafel braucht. Nach slowenischem Recht.
+description: Wer einen Helm braucht, wo du im Wald fahren darfst und wann der Fahrradträger eine Warntafel braucht. Geprüft nach slowenischem Recht.
 answer: >-
-  Unter 18 gilt Helmpflicht. Nachts brauchst du vorne weißes und hinten
-  rotes Licht sowie Reflektoren. Fahr hintereinander und nutze Radwege, wo
-  es sie gibt. Die Alkoholgrenze liegt bei 0,5 Promille. Im Wald bleibst du
-  auf Forststraßen und markierten Wegen. Der Fahrradträger braucht erst ab
-  1 m Überstand eine rot-weiße Tafel. Italien verlangt sie bei jedem Überstand.
+  Unter 18 fährst du mit Helm. Nachts brauchst du vorne weißes und hinten
+  rotes Licht, dazu Reflektoren. Wo es einen Radweg gibt, nimmst du ihn, und
+  gefahren wird hintereinander. Ein Bier unterwegs? Die Grenze liegt bei 0,5
+  Promille. Im Wald bleibst du auf Forststraßen und markierten Wegen. Am Auto
+  braucht der Fahrradträger ab mehr als 1 m Überstand eine Warntafel. In
+  Italien braucht er sie immer.
 checked: 2026-12-14
 data:
   rows:
@@ -70,34 +71,39 @@ related: [slovenia-by-bike, train-to-slovenia-with-bike, best-time-to-cycle-slov
 ---
 ## Auf der Straße
 
-Gibt es einen Radfahrstreifen oder Radweg, musst du ihn nutzen. Sonst
-fährst du am rechten Fahrbahnrand. Gefahren wird hintereinander.
+Siehst du einen Radfahrstreifen oder Radweg, dann nimm ihn, denn er ist
+Pflicht. Sonst fährst du am rechten Fahrbahnrand. Mit Freunden unterwegs? Dann
+hintereinander. Nebeneinander geht nur auf Radwegen, die breit genug für zwei
+sind.
 
-Fehlen Licht oder Reflektoren, kostet das 40 Euro. Ohne Helm unter 18 sind
-es 120 Euro; bei Kindern zahlen die Eltern oder die Begleitperson.
+Schau vor dem Losfahren auf dein Licht: Fehlen Licht oder Reflektoren, kostet
+das 40 Euro. Ohne Helm unter 18 sind es 120 Euro, und bei Kindern zahlen die
+Eltern oder die Begleitperson.
 
-## E-Bikes
+## Mit dem E-Bike
 
-Ein Pedelec mit höchstens 0,25 kW, dessen Unterstützung bei 25 km/h endet,
-gilt als Fahrrad. Es gelten dieselben Regeln.
+Hat es Pedale, höchstens 0,25 kW und eine Unterstützung, die bei 25 km/h
+endet? Dann ist es in Slowenien ein Fahrrad. Gleiche Wege, gleiche Regeln.
 
-## Forststraßen und Trails
+## Ab in den Wald
 
-Im Wald darfst du nur auf Forststraßen und öffentlichen Straßen fahren.
-Rückewege und andere Wege sind nur erlaubt, wenn sie für Räder markiert
-sind. Unmarkierte Singletrails sind tabu. Die Strafe liegt bei 300 bis 600
+Neben der Forststraße zweigt ein schmaler Trail ab und sieht nach Spaß aus.
+Such zuerst nach einer Markierung für Räder. Forststraßen und öffentliche
+Straßen stehen dir offen. Rückewege und andere Wege nur, wenn sie für Räder
+markiert sind. Unmarkierte Singletrails sind tabu, und die Strafe liegt bei
+300 bis 600 Euro.
+
+## Anreise mit dem Fahrradträger
+
+Nimm vor der Abfahrt den Zollstock in die Hand. In Slowenien darf Ladung
+hinten bis zu 1,5 m überstehen. Ab mehr als 1 m braucht ein Pkw eine
+reflektierende rot-weiße Tafel von mindestens 25 × 25 cm. Tagsüber bei guter
+Sicht reicht ein rotes Tuch von 40 × 40 cm. Verdeckt der Träger Kennzeichen
+oder Rückleuchten, muss er beides selbst tragen.
+
+Du fährst durch Italien? Dann pack die größere Tafel ein. Dort braucht jede
+Ladung, die hinten übersteht, eine reflektierende Tafel von mindestens 2.500
+cm², also 50 × 50 cm, mit rot-weißen Streifen. Ohne sie zahlst du 87 bis 344
 Euro.
-
-## Fahrradträger am Auto
-
-In Slowenien darf Ladung hinten bis zu 1,5 m überstehen. Ab mehr als 1 m
-braucht ein Pkw eine reflektierende rot-weiße Tafel von mindestens
-25 × 25 cm. Tagsüber bei guter Sicht reicht ein rotes Tuch von 40 × 40 cm.
-Verdeckt der Träger Kennzeichen oder Rückleuchten, muss er beides selbst
-tragen.
-
-Italien ist strenger: Jede Ladung, die hinten übersteht, braucht eine
-reflektierende Tafel von mindestens 2.500 cm², also 50 × 50 cm, mit
-rot-weißen Streifen. Die Strafe dort liegt bei 87 bis 344 Euro.
 
 Das ist eine Zusammenfassung, keine Rechtsberatung.

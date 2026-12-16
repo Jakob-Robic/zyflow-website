@@ -3,12 +3,13 @@ status: draft
 slug: best-time-to-cycle-slovenia
 question: When should I cycle in Slovenia?
 seoTitle: "Best time to cycle in Slovenia: months, weather, crowds"
-description: Late May to June and September suit most rides in Slovenia. Day highs by region from ARSO and visitor numbers for Bled, Bohinj and Bovec.
+description: April by the sea, June in the Alps, September almost anywhere. Cycling in Slovenia month by month, with real temperatures and crowds.
 answer: >-
-  Late May to June, and September. Day highs in Ljubljana then average 21 to
-  25 °C, and May and September have no days over 30 °C on average. July and
-  August are hotter and the busiest months at Bled, Bohinj and in the Soča
-  valley. The coast also rides well in April and October.
+  Come in late May, June or September. Days in Ljubljana then reach 21 to 25
+  °C on average, and May and September have no days over 30 °C on average.
+  July and August are hotter, and the busiest months at Bled, Bohinj and in
+  the Soča valley. Can't wait that long, or want one more ride? The coast is
+  good in April and October.
 checked: 2026-12-14
 data:
   rows:
@@ -63,32 +64,42 @@ sources:
     accessed: 2026-12-14
 related: [slovenia-by-bike, slovenia-cycling-rules, train-to-slovenia-with-bike]
 ---
-## Alps, interior and coast
+## April: start by the sea
 
-- **Alps:** at Rateče, near Kranjska Gora, snow still lies on 21 days in March
-  and 7 in April. Ride from May. June day highs are 21 °C, September 18.5 °C.
-  The Soča valley is wettest in autumn: Bovec gets 324 mm of rain in October
-  and 331 mm in November, against 187 mm in July.
-- **Interior:** Ljubljana is good from May to September. July and August
-  average 8 and 7 days over 30 °C, so start early.
-- **Coast:** Portorož reaches 17 °C in April and 19 °C in October. July day
-  highs average 28.8 °C.
+Snow still lies on 7 days in April at Rateče, near Kranjska Gora. In Portorož,
+the day reaches 17 °C. So begin on the coast and leave the mountains for
+later.
 
-## Mountain passes
+## May and June: the sweet spot
 
-The road over Vršič can close in winter conditions, as in December 2022.
-Check promet.si before you go. In 2026 free buses ran over the pass between
-Kranjska Gora and Bovec from 1 June to 30 September, with more departures
-from 26 June to 31 August.
+Now the rest of the country opens up. Ljubljana climbs from 21 °C in May to
+almost 25 °C in June. The Alps are ready from May in the valleys, and by June
+the day reaches 21 °C at Rateče. Save the high roads for June. Bled is calmer
+too, with about a third fewer overnight stays in June than in August.
 
-## Crowds
+## July and August: start early
 
-August had the most overnight stays in Bled, Bohinj and Bovec in 2025. July
-and August together made up 55 % of the year in Bovec, 45 % in Bohinj and
-37 % in Bled. In June and September Bled had about a third fewer stays than
-in August.
+Ljubljana gets 8 days over 30 °C in July and 7 in August, and Portorož
+averages 28.8 °C by day in July. Ride in the morning and swim in the
+afternoon.
 
-## In short
+You will have company. In 2025, these two months brought 55 % of the year's
+overnight stays in Bovec, 45 % in Bohinj and 37 % in Bled. Book your bed
+before you plan your route.
 
-Plan late May to June or September. Pick the coast for April and October. Go
-high only from June, and check the passes first.
+Going over Vršič? In 2026, free buses crossed the pass between Kranjska Gora
+and Bovec from 1 June to 30 September, with more of them from 26 June to 31
+August.
+
+## September: warm days, more room
+
+Ljubljana is back at 21.6 °C, Rateče at 18.5 °C, and Bled has about a third
+fewer overnight stays than in August. If you can choose only one month, look
+here first.
+
+## October: back to the sea
+
+The Soča valley turns wet: Bovec gets 324 mm of rain in October and 331 mm in
+November, against 187 mm in July. Portorož still reaches 19 °C. High passes
+can close once winter arrives, as Vršič did in December 2022, so check
+promet.si before you climb.

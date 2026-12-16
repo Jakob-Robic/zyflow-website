@@ -3,13 +3,13 @@ status: draft
 slug: pravila-za-kolesarje
 question: Katera pravila veljajo za kolesarje v Sloveniji?
 seoTitle: "Kolesarska pravila v Sloveniji: čelada, luči, gozd, nosilec"
-description: Čelada do 18. leta, luči ponoči, 0,5 g/kg alkohola, v gozdu le gozdne ceste in kdaj nosilec za kolesa potrebuje opozorilno tablo. Po slovenskih predpisih.
+description: Kdo potrebuje čelado, kje smeš voziti po gozdu in kdaj nosilec za kolesa potrebuje opozorilno tablo. Preverjeno v slovenskih predpisih.
 answer: >-
-  Do 18. leta je čelada obvezna. Ponoči potrebuješ spredaj belo in zadaj
-  rdečo luč ter odsevnike. Vozi drug za drugim in uporabljaj kolesarske
-  površine, kjer so. Meja alkohola je 0,5 g/kg krvi. V gozdu ostani na
-  gozdnih cestah in označenih poteh. Nosilec za kolesa potrebuje rdeče-belo
-  tablo šele, če sega več kot 1 m čez vozilo. Italija jo zahteva vedno.
+  Do 18. leta je čelada obvezna. Ponoči potrebuješ spredaj belo in zadaj rdečo
+  luč ter odsevnike. Kjer je kolesarska steza, vozi po njej, v skupini pa drug
+  za drugim. Postanek za pivo? Meja je 0,5 g/kg krvi. V gozdu ostani na
+  gozdnih cestah in označenih poteh. Na avtu potrebuje nosilec za kolesa
+  tablo, ko sega več kot 1 m čez vozilo. V Italiji jo potrebuje vedno.
 checked: 2026-12-14
 data:
   rows:
@@ -70,33 +70,36 @@ related: [slovenia-by-bike, train-to-slovenia-with-bike, best-time-to-cycle-slov
 ---
 ## Na cesti
 
-Kjer je kolesarski pas, steza ali pot, vozi po njej. Kjer je ni, vozi ob
-desnem robu vozišča. Kolesarji vozijo drug za drugim.
+Vidiš kolesarski pas, stezo ali pot? Zapelji nanjo, ker je obvezna. Kjer je
+ni, vozi ob desnem robu vozišča. Greste v družbi? Vozite drug za drugim.
+Vzporedno smete le po kolesarski poti, ki je dovolj široka za dva.
 
-Brez luči ali odsevnikov je globa 40 evrov. Brez čelade do 18. leta je
-globa 120 evrov; za otroka plača starš, skrbnik ali spremljevalec.
+Pred odhodom preveri luči: brez luči ali odsevnikov je globa 40 evrov. Brez
+čelade do 18. leta je 120 evrov, za otroka pa plača starš, skrbnik ali
+spremljevalec.
 
-## E-kolesa
+## Z električnim kolesom
 
-Kolo s pedali, motorjem do 0,25 kW in pomočjo, ki se izklopi pri 25 km/h,
-šteje za kolo. Zanj veljajo ista pravila.
+Ima pedala, motor do 0,25 kW in pomoč, ki se izklopi pri 25 km/h? Potem je po
+predpisih kolo. Iste steze, ista pravila.
 
-## Gozdne ceste in poti
+## V gozd
 
-V gozdu smeš voziti le po gozdnih cestah in javnih cestah. Po gozdnih
-vlakah in drugih poteh le, če so označene za kolesarje. Neoznačene steze
-niso dovoljene. Globa je od 300 do 600 evrov.
+Z gozdne ceste se odcepi ozka steza in vabi na spust. Najprej poišči oznako za
+kolesarje. Po gozdnih in javnih cestah smeš voziti. Po vlakah in drugih poteh
+le, če so označene za kolesarje. Neoznačene steze niso dovoljene, globa pa je
+od 300 do 600 evrov.
 
-## Nosilec za kolesa na avtu
+## Z nosilcem na avtu
 
-V Sloveniji sme tovor segati do 1,5 m čez zadnji del vozila. Če sega več
-kot 1 m, mora biti na osebnem avtu označen z odsevno rdeče-belo tablo,
-veliko najmanj 25 × 25 cm. Podnevi ob dobri vidljivosti zadošča rdeča
-tkanina 40 × 40 cm. Če nosilec zakriva registrsko tablico ali luči, mora
-imeti nameščeno svojo tablico in luči.
+Pred odhodom vzemi v roke meter. V Sloveniji sme tovor segati do 1,5 m čez
+zadnji del vozila. Če sega več kot 1 m, potrebuje osebni avto odsevno
+rdeče-belo tablo, veliko najmanj 25 × 25 cm. Podnevi ob dobri vidljivosti
+zadošča rdeča tkanina 40 × 40 cm. Če nosilec zakriva registrsko tablico ali
+luči, mora imeti svoje.
 
-Italija je strožja: vsak tovor, ki sega čez zadnji del vozila, mora biti
-označen z odsevno tablo, veliko najmanj 2.500 cm², torej 50 × 50 cm, z
-rdeče-belimi progami. Globa tam je od 87 do 344 evrov.
+Greš v Italijo? Vzemi večjo tablo. Tam jo potrebuje vsak tovor, ki sega čez
+zadnji del vozila: odsevno, veliko najmanj 2.500 cm², torej 50 × 50 cm, z
+rdeče-belimi progami. Brez nje je globa od 87 do 344 evrov.
 
 To je povzetek, ne pravni nasvet.

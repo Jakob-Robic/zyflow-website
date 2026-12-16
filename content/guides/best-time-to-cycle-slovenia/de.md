@@ -3,13 +3,13 @@ status: draft
 slug: beste-reisezeit-radfahren-slowenien
 question: Beste Reisezeit für Radfahrer in Slowenien?
 seoTitle: "Beste Reisezeit zum Radfahren in Slowenien: Wetter, Andrang"
-description: Ende Mai bis Juni und September passen für die meisten Touren in Slowenien. Tageshöchstwerte nach Region und Gästezahlen für Bled, Bohinj und Bovec.
+description: Im April ans Meer, im Juni in die Alpen, im September fast überallhin. Slowenien Monat für Monat, mit Temperaturen und Andrang.
 answer: >-
-  Ende Mai bis Juni und der September. In Ljubljana liegen die Tageshöchstwerte
-  dann im Schnitt bei 21 bis 25 °C, und im Mai und September gibt es im Schnitt
-  keinen Tag über 30 °C. Juli und August sind heißer und an Bled, Bohinj und im
-  Soča-Tal die vollsten Monate. An der Küste fährst du auch im April und
-  Oktober gut.
+  Komm Ende Mai, im Juni oder im September. In Ljubljana wird es dann tagsüber
+  im Schnitt 21 bis 25 °C warm, und im Mai und September gibt es im Schnitt
+  keinen Tag über 30 °C. Juli und August sind heißer und in Bled, Bohinj und
+  im Soča-Tal am vollsten. So lange willst du nicht warten, oder du willst
+  noch eine letzte Tour? An der Küste fährst du auch im April und Oktober gut.
 checked: 2026-12-14
 data:
   rows:
@@ -64,32 +64,43 @@ sources:
     accessed: 2026-12-14
 related: [slovenia-by-bike, slovenia-cycling-rules, train-to-slovenia-with-bike]
 ---
-## Alpen, Landesinneres und Küste
+## April: Auftakt am Meer
 
-- **Alpen:** In Rateče bei Kranjska Gora liegt im März noch an 21 Tagen Schnee,
-  im April an 7. Fahr ab Mai. Im Juni erreicht es tagsüber 21 °C, im September
-  18,5 °C. Das Soča-Tal ist im Herbst am nassesten: Bovec bekommt im Oktober
-  324 mm und im November 331 mm Regen, im Juli 187 mm.
-- **Landesinneres:** Ljubljana passt von Mai bis September. Juli und August
-  haben im Schnitt 8 und 7 Tage über 30 °C, also früh starten.
-- **Küste:** Portorož kommt im April auf 17 °C und im Oktober auf 19 °C. Im
-  Juli liegt der Tageshöchstwert im Schnitt bei 28,8 °C.
+In Rateče bei Kranjska Gora liegt im April noch an 7 Tagen Schnee. In Portorož
+sind es tagsüber 17 °C. Fang also an der Küste an und heb dir die Berge für
+später auf.
 
-## Pässe
+## Mai und Juni: die beste Zeit
 
-Die Straße über den Vršič kann bei Winterverhältnissen gesperrt sein, wie im
-Dezember 2022. Schau vor der Fahrt auf promet.si. 2026 fuhren kostenlose Busse
-zwischen Kranjska Gora und Bovec über den Pass, vom 1. Juni bis 30. September,
-vom 26. Juni bis 31. August öfter.
+Jetzt ist der Rest des Landes dran. In Ljubljana steigt das Thermometer von 21
+°C im Mai auf fast 25 °C im Juni. In den Alpentälern fährst du ab Mai, und im
+Juni erreicht Rateče tagsüber 21 °C. Die hohen Straßen hebst du dir für Juni
+auf. Auch in Bled ist es ruhiger: Im Juni gibt es dort etwa ein Drittel
+weniger Übernachtungen als im August.
 
-## Andrang
+## Juli und August: früh los
 
-Im August 2025 gab es in Bled, Bohinj und Bovec die meisten Übernachtungen.
-Juli und August zusammen machten in Bovec 55 % des Jahres aus, in Bohinj 45 %
-und in Bled 37 %. Im Juni und September hatte Bled etwa ein Drittel weniger
-Übernachtungen als im August.
+Ljubljana hat im Juli 8 und im August 7 Tage über 30 °C, und Portorož kommt im
+Juli tagsüber im Schnitt auf 28,8 °C. Fahr am Morgen und geh am Nachmittag
+baden.
 
-## Kurz gesagt
+Allein bist du dann nicht. 2025 brachten diese zwei Monate in Bovec 55 % der
+Übernachtungen des Jahres, in Bohinj 45 % und in Bled 37 %. Buch dein Bett,
+bevor du die Route planst.
 
-Plane Ende Mai bis Juni oder September. Im April und Oktober lohnt die Küste.
-In die Höhe erst ab Juni, und prüf vorher die Pässe.
+Du willst über den Vršič? 2026 fuhren vom 1. Juni bis 30. September kostenlose
+Busse zwischen Kranjska Gora und Bovec über den Pass, vom 26. Juni bis 31.
+August öfter.
+
+## September: warm und mehr Platz
+
+Ljubljana liegt wieder bei 21,6 °C, Rateče bei 18,5 °C, und Bled zählt etwa
+ein Drittel weniger Übernachtungen als im August. Wenn du dir nur einen Monat
+aussuchen kannst, schau zuerst hier.
+
+## Oktober: zurück ans Meer
+
+Im Soča-Tal wird es nass: Bovec bekommt im Oktober 324 mm und im November 331
+mm Regen, im Juli sind es 187 mm. Portorož erreicht noch 19 °C. Hohe Pässe
+können bei Winterverhältnissen gesperrt sein, wie der Vršič im Dezember 2022.
+Schau also auf promet.si, bevor du hochfährst.

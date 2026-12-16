@@ -3,12 +3,12 @@ status: draft
 slug: slovenija-s-kolesom
 question: Ali lahko Slovenijo raziščeš s kolesom?
 seoTitle: "Slovenija s kolesom: poti, pokrajine in zemljevidi"
-description: Da. Slovenija ima državno kolesarsko omrežje in daljinske poti v Julijcih, ob Soči, na Krasu, ob morju in na Pohorju. Kje kolesariti in kateri zemljevid vzeti.
+description: Okrog Julijcev, po stari železniški progi ali ob Dravi? Dolge kolesarske poti po Sloveniji in kateri zemljevid vzeti.
 answer: >-
-  Da. Slovenija ima državno omrežje kolesarskih povezav, ki jih pravilnik deli
-  na daljinske, glavne in regionalne. Poleg njih so daljinske turistične poti,
-  kot so Juliana Bike, Parenzana in Dravska kolesarska pot. Za načrtovanje
-  vzemi kolesarske strani Slovenske turistične organizacije, traso pa ti
+  Da, težko je le izbrati. Obkroži Julijce po poti Juliana Bike, zapelji se po
+  nekdanji železniški progi na Parenzani ali kolesari ob Dravi. Zraven je še
+  državno omrežje oštevilčenih daljinskih, glavnih in regionalnih povezav. Pot
+  izberi na kolesarskih straneh Slovenske turistične organizacije, traso pa ti
   nariše katerakoli dobra aplikacija za načrtovanje poti.
 checked: 2026-12-14
 data:
@@ -64,39 +64,45 @@ sources:
     accessed: 2026-12-14
 related: [slovenia-cycling-rules, train-to-slovenia-with-bike, best-time-to-cycle-slovenia]
 ---
-## Kako je omrežje urejeno
+## Za ljubitelje gora
 
-Državne kolesarske povezave določa Pravilnik o kolesarskih povezavah. Vsaka
-ima evidenčno številko: od D1 do D8 za daljinske, od G1 do G17 za glavne in
-od R1 do R34 za regionalne povezave. Slovenska turistična organizacija k temu
-opisuje daljinske turistične poti in povezuje na strani posameznih poti.
+Imaš teden dni in dobre noge? Juliana Bike je 290 km dolga krožna pot okrog in
+čez Julijce.
 
-Nove poti še nastajajo. Julija 2026 so odprli kolesarsko pot med Blejskim in
-Bohinjskim jezerom. Zgradile so jo Direkcija RS za infrastrukturo ter občini
-Bled in Bohinj.
+Imaš en dan? Zapelji se od Blejskega do Bohinjskega jezera. Skoraj 28 km dolgo
+kolesarsko povezavo so odprli julija 2026. Skozi Bohinjsko Belo poteka po
+vaški cesti, zato tam pazi na avtomobile.
 
-## Kam se odpraviti
+Iščeš izziv? Pohorska kolesarska transverzala je dolga 75 km, od Maribora do
+Slovenj Gradca, in je zelo zahtevna.
 
-- **Julijske Alpe in Gorenjska.** Juliana Bike je 290 km dolga krožna pot
-  okrog in čez Julijce. Od Bleda do Bohinja zdaj vodi skoraj 28 km
-  dolga kolesarska povezava; skozi Bohinjsko Belo poteka po vaški cesti.
-- **Dolina Soče in Kras.** Slovenski del poti Trans Dinarica se začne v
-  dolini Soče in te čez Brda in Vipavsko dolino pripelje na Kras.
-- **Obala.** Parenzana sledi nekdanji železnici od Trsta do Poreča. V
-  Sloveniji teče od Kopra do Sečoveljskih solin.
-- **Pohorje in Drava.** Pohorska kolesarska transverzala je dolga 75 km, od
-  Maribora do Slovenj Gradca, in je zelo zahtevna. Dravska kolesarska pot je
-  lahka: 145 km v Sloveniji, od Koroške mimo Maribora in Ptuja do Ormoža.
+## Za reke, vino in morje
+
+Dravska kolesarska pot je lahka: 145 km v Sloveniji, od Koroške mimo Maribora
+in Ptuja do Ormoža.
+
+Na zahodu se slovenski del poti Trans Dinarica začne v dolini Soče in te čez
+Brda in Vipavsko dolino pripelje na Kras.
+
+Ob morju kolesariš tam, kjer je nekoč vozil vlak. Parenzana sledi nekdanji
+železnici od Trsta do Poreča, v Sloveniji od Kopra do Sečoveljskih solin.
+
+## Kaj pomenijo D, G in R
+
+Vsaka državna kolesarska povezava ima črko in številko. Od D1 do D8 so
+daljinske, od G1 do G17 glavne in od R1 do R34 regionalne. Razloži jih [stran
+o kolesarski infrastrukturi na
+gov.si](https://www.gov.si/teme/kolesarska-infrastruktura/), zemljevida
+celotnega omrežja pa nima.
 
 ## Kateri zemljevid vzeti
 
-Začni pri kolesarskih straneh [Slovenske turistične
+Za ideje odpri [kolesarske strani Slovenske turistične
 organizacije](https://www.slovenia.info/sl/dozivetja/aktivne-pocitnice/kolesarjenje/daljinsko-kolesarjenje).
-Tam je opisana vsaka pot s povezavo na njenega upravljavca.
+Tam je opisana vsaka pot s povezavo na njeno spletno stran.
 
-[Stran o kolesarski infrastrukturi na gov.si](https://www.gov.si/teme/kolesarska-infrastruktura/)
-razloži številke, zemljevida celotnega omrežja pa nima. Za samo traso je
-dovolj katerakoli aplikacija za načrtovanje poti.
+Za traso je dovolj katerakoli aplikacija za načrtovanje poti.
 
-Zyflow je za postanke ob poti: kavarne, prenočišča, vodo in servis. Naše
-poti po Gorenjski so na [zyflow.eu/sl/tours](https://www.zyflow.eu/sl/tours).
+Za vse med startom in ciljem je Zyflow: kavarne, prenočišča, voda in servis ob
+poti. Želiš že pripravljen dan? Poglej [naše poti po
+Gorenjski](https://www.zyflow.eu/sl/tours).

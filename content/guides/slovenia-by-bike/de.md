@@ -3,13 +3,14 @@ status: draft
 slug: slowenien-mit-dem-rad
 question: Kann man Slowenien mit dem Rad erkunden?
 seoTitle: "Slowenien mit dem Rad: Radwege, Regionen und Karten"
-description: Ja. Slowenien hat ein staatliches Radnetz und Fernradwege in den Alpen, im Soča-Tal, im Karst, an der Küste und am Pohorje. Wo du fährst und mit welcher Karte.
+description: Rund um die Alpen, auf einer alten Bahntrasse oder an der Drau entlang? Sloweniens lange Radrouten und die passende Karte.
 answer: >-
-  Ja. Slowenien hat ein staatliches Netz von Radverbindungen, per Verordnung
-  in Fern-, Haupt- und Regionalrouten eingeteilt. Dazu kommen
-  Fernradwege wie Juliana Bike, Parenzana und der Drauradweg. Zum Planen
-  nimmst du die Radseiten der Slowenischen Tourismusorganisation; die Linie
-  selbst zeichnet dir jede gute Routing-App.
+  Ja, und schwer ist nur die Auswahl. Du kannst die Julischen Alpen auf der
+  Juliana Bike umrunden, auf der Parenzana einer alten Bahntrasse folgen oder
+  an der Drau entlangfahren. Dazu kommt ein staatliches Netz mit nummerierten
+  Fern-, Haupt- und Regionalrouten. Such dir auf den Radseiten der
+  Slowenischen Tourismusorganisation einen Radweg aus; die Linie zeichnet dir
+  jede gute Routing-App.
 checked: 2026-12-14
 data:
   rows:
@@ -67,42 +68,48 @@ sources:
     accessed: 2026-12-14
 related: [slovenia-cycling-rules, train-to-slovenia-with-bike, best-time-to-cycle-slovenia]
 ---
-## Wie das Netz aufgebaut ist
+## Für die Berge
 
-Die staatlichen Radverbindungen legt die Verordnung über Radverbindungen fest.
-Jede hat eine Nummer: D1 bis D8 für Fernrouten, G1 bis G17 für Hauptrouten und
-R1 bis R34 für Regionalrouten. Die Slowenische Tourismusorganisation beschreibt
-dazu Fernradwege für Urlauber und verlinkt die Seite jeder Route.
+Du hast eine Woche und gute Beine? Juliana Bike ist eine 290 km lange Runde um
+und durch die Julischen Alpen.
 
-Es kommen laufend neue Wege dazu. Im Juli 2026 wurde der Radweg zwischen dem
-Bleder See und dem Bohinjer See eröffnet, gebaut von der slowenischen
-Infrastrukturagentur und den beiden Gemeinden.
+Du hast einen Tag? Fahr von Bled nach Bohinj, von See zu See. Im Juli 2026
+wurde dort eine fast 28 km lange Radroute eröffnet. Durch Bohinjska Bela
+fährst du auf der Dorfstraße, also achte dort auf Autos.
 
-## Wo du fahren kannst
+Du willst es wissen? Die Pohorje-Radtransversale führt 75 km von Maribor nach
+Slovenj Gradec und gilt als sehr schwer.
 
-- **Julische Alpen und Oberkrain.** Juliana Bike ist eine 290 km lange Runde
-  um und durch die Julischen Alpen. Von Bled nach Bohinj führt jetzt eine fast
-  28 km lange Radroute; durch Bohinjska Bela fährst du auf der Dorfstraße.
-- **Soča-Tal und Karst.** Der slowenische Teil der Trans Dinarica beginnt im
-  Soča-Tal und führt durch die Brda und das Vipava-Tal in den Karst.
-- **Küste.** Die Parenzana folgt einer alten Bahntrasse von Triest nach Poreč.
-  In Slowenien verläuft sie von Koper bis zu den Salinen von Sečovlje.
-- **Pohorje und Drau.** Die Pohorje-Radtransversale führt 75 km von Maribor
-  nach Slovenj Gradec und gilt als sehr schwer. Der Drauradweg ist leicht:
-  145 km in Slowenien, von Dravograd über Maribor und Ptuj bis Ormož.
+## Für Flüsse, Wein und Meer
+
+Der Drauradweg ist der leichte: 145 km in Slowenien, von Dravograd über
+Maribor und Ptuj bis Ormož.
+
+Im Westen beginnt der slowenische Teil der Trans Dinarica im Soča-Tal und
+führt durch die Brda und das Vipava-Tal in den Karst.
+
+An der Küste fährst du, wo früher Züge fuhren. Die Parenzana folgt der alten
+Bahntrasse von Triest nach Poreč, in Slowenien von Koper bis zu den Salinen
+von Sečovlje.
+
+## Was D, G und R bedeuten
+
+Jede staatliche Radverbindung hat einen Buchstaben und eine Nummer. D1 bis D8
+sind die Fernrouten, G1 bis G17 die Hauptrouten, R1 bis R34 die
+Regionalrouten. Die [Radseite auf
+gov.si](https://www.gov.si/teme/kolesarska-infrastruktura/) erklärt sie, hat
+aber keine Karte des ganzen Netzes.
 
 ## Welche Karte du brauchst
 
-Fang mit den Radseiten der [Slowenischen
-Tourismusorganisation](https://www.slovenia.info/de/aktivitaten/aktivurlaub/radfahren/fernradtouren)
-an. Dort ist jede Route beschrieben und mit ihrem Betreiber verlinkt. Die
+Für Ideen öffnest du die [Radseiten der Slowenischen
+Tourismusorganisation](https://www.slovenia.info/de/aktivitaten/aktivurlaub/radfahren/fernradtouren).
+Dort ist jede Route beschrieben und mit ihrer eigenen Website verlinkt. Die
 Broschüre „Radfahren in Slowenien“ gibt es auf Deutsch, Englisch, Italienisch
 und Slowenisch.
 
-Die [Radseite auf gov.si](https://www.gov.si/teme/kolesarska-infrastruktura/)
-erklärt die Nummern, hat aber keine Karte des ganzen Netzes. Für die Linie
-selbst reicht jede Routing-App.
+Für die Linie reicht jede Routing-App.
 
-Zyflow zeigt dir die Stopps unterwegs: Cafés, Unterkünfte, Wasser und
-Werkstätten. Unsere eigenen Routen in Oberkrain findest du auf
-[zyflow.eu/tours](https://www.zyflow.eu/tours).
+Für alles zwischen Start und Ziel gibt es Zyflow: Cafés, Unterkünfte, Wasser
+und Werkstätten an deiner Strecke. Du willst einen fertig geplanten Tag? Schau
+dir [unsere Routen in Oberkrain](https://www.zyflow.eu/tours) an.

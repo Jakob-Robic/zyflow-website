@@ -3,12 +3,12 @@ status: draft
 slug: train-to-slovenia-with-a-bike
 question: Can bikes go by train to Slovenia?
 seoTitle: "Train to Slovenia with a bike: tickets and reservations"
-description: Bikes ride on Slovenian trains for a €3 supplement. From Austria, EuroCity trains need a bike reservation. What to book and where.
+description: Bikes ride Slovenian trains for €3. Coming from Austria, the EuroCity needs a bike reservation. What to book, where and when.
 answer: >-
-  Yes. In Slovenia, bikes ride on trains marked with a bike symbol for a €3
-  supplement, paid on board. From Austria, direct trains run from Villach,
-  Graz and Vienna to Ljubljana. On EuroCity trains ÖBB requires a bike
-  reservation, €3 online. Book early in summer, both ways.
+  Yes, and your bike travels cheaply. In Slovenia, it is a €3 supplement, paid
+  on board, on trains marked with a bike symbol. Direct trains reach Ljubljana
+  from Villach, Graz and Vienna. On the EuroCity, ÖBB wants a bike
+  reservation, €3 online. Travelling in summer? Book early, both ways.
 checked: 2026-12-14
 data:
   rows:
@@ -63,42 +63,44 @@ related: [slovenia-by-bike, slovenia-cycling-rules, best-time-to-cycle-slovenia]
 ---
 ## Inside Slovenia
 
-Slovenske železnice (SŽ) carries bikes on trains marked with a bike symbol in
-the timetable. A bike or e-bike ticket is €3 per journey, also valid when you
-change trains. You buy it on board from the train staff. There are no
-reservations, and staff can refuse bikes when the train is full.
+Look for the bike symbol in the timetable, roll your bike on and pay the train
+staff. It is €3 per journey, e-bikes too, and the ticket still counts when you
+change trains.
 
-- One bike per person; you load and watch it yourself.
-- Folding bikes ride free, folded, as luggage.
-- No bikes on the ICS tilting train between Maribor and Ljubljana.
-- No bikes on replacement buses during track works.
-- Avoid weekday peaks, 6:00–8:00 and 14:00–16:00.
+The catch: Slovenske železnice (SŽ) takes no bike reservations, and staff can
+turn you away when the train is full. So keep clear of the weekday rush,
+6:00–8:00 and 14:00–16:00.
 
-## From Austria and Germany
+Good to know before you reach the platform:
 
-Direct trains run to Ljubljana: 6 a day from Villach, 3 from Graz and a daily
-EuroCity from Vienna (ÖBB).
+- One bike per person. You lift it on and keep an eye on it.
+- A folded folding bike counts as luggage and rides free.
+- The ICS tilting train between Maribor and Ljubljana takes no bikes.
+- Neither do replacement buses during track works.
 
-On EuroCity, Railjet and Nightjet trains you need a bike ticket and a bike
-reservation. The reservation costs €3 online or €3.50 at a counter and must
-be booked before departure. On regional trains in Austria there is no
-reservation; your bike rides if there is space. A folded bike up to
-90 × 60 × 40 cm travels free.
+## From Austria
 
-No Nightjet with bike spaces serves Slovenia.
+Six direct trains a day run from Villach to Ljubljana, three from Graz, and
+one EuroCity from Vienna.
+
+For a EuroCity, Railjet or Nightjet, your bike needs its own ticket and a
+reservation. Book before departure: €3 online, €3.50 at a counter. Austrian
+regional trains are more relaxed, with no reservation, and your bike comes
+along if there is space. Folded down to 90 × 60 × 40 cm, it travels free.
+
+Hoping to sleep your way here? No Nightjet with bike spaces serves Slovenia.
 
 ## From Italy
 
-Trenitalia and SŽ run trains from Trieste and Udine to Ljubljana all year,
-with a change at Villa Opicina. Bike rules for this link are not listed on
-Trenitalia's page, so ask before you travel.
+Trains link Trieste and Udine with Ljubljana all year, with a change at Villa
+Opicina. Trenitalia's page says nothing about bikes on this link, so ask
+before you travel.
 
-The other way in is Micotra, Udine to Villach, then a train to Ljubljana.
-Micotra requires a bike reservation. It is free and added when you buy the
-bike ticket from ÖBB.
+Or go the mountain way: Micotra from Udine to Villach, then a train to
+Ljubljana. Your bike needs a reservation on Micotra, but it is free and comes
+with the ÖBB bike ticket.
 
-## The way back
+## Don't forget the way home
 
-Same rules on the return. Book the bike reservation together with your
-outbound trip. You can book up to 6 months ahead, and summer trains fill
-first.
+The same rules apply going back, and summer trains fill first. You can book up
+to 6 months ahead, so reserve both directions at once.

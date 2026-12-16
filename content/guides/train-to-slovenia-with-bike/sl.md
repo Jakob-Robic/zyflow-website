@@ -3,12 +3,12 @@ status: draft
 slug: s-kolesom-z-vlakom
 question: Kako vzeti kolo na vlak?
 seoTitle: "S kolesom z vlakom: doma, v Avstrijo in Italijo"
-description: Na vlakih SŽ kolo stane 3 € doplačila. Na EuroCity vlakih ÖBB potrebuješ rezervacijo za kolo. Kaj in kje rezervirati.
+description: Na vlakih SŽ kolo potuje za 3 €. Na EuroCity vlakih v Avstrijo potrebuješ rezervacijo zanj. Kaj rezervirati, kje in kdaj.
 answer: >-
-  Na vlakih Slovenskih železnic s simbolom kolesa plačaš za kolo 3 €
-  doplačila, kar osebju na vlaku. V Avstrijo vozijo direktni vlaki iz
-  Ljubljane v Beljak, Gradec in na Dunaj. Na EuroCity vlakih ÖBB zahteva
-  rezervacijo za kolo, na spletu 3 €. Poleti rezerviraj zgodaj, v obe smeri.
+  Poišči vlak s simbolom kolesa, naloži kolo in osebju na vlaku plačaj 3 €
+  doplačila. Greš čez mejo? Iz Ljubljane vozijo direktni vlaki v Beljak,
+  Gradec in na Dunaj. Na EuroCity vlakih ÖBB zahteva rezervacijo za kolo, na
+  spletu 3 €. Poleti rezerviraj zgodaj, v obe smeri.
 checked: 2026-12-14
 data:
   rows:
@@ -63,41 +63,43 @@ related: [slovenia-by-bike, slovenia-cycling-rules, best-time-to-cycle-slovenia]
 ---
 ## Doma, na vlakih SŽ
 
-Kolo lahko pelješ z vlaki, ki so v voznem redu označeni s simbolom kolesa.
-Vozovnica za kolo ali električno kolo stane 3 € za pot, velja tudi s
-prestopom. Kupiš jo na vlaku pri osebju. Rezervacij ni, in ko je vlak poln,
-lahko osebje kolo zavrne.
+V voznem redu poišči simbol kolesa. Vozovnico kupiš kar na vlaku: 3 € za pot,
+tudi za električno kolo, velja pa tudi, ko prestopiš.
 
-- Eno kolo na osebo; naložiš in paziš ga sam.
-- Zložljivo kolo potuje brezplačno, zloženo kot prtljaga.
-- Na nagibnem vlaku ICS med Mariborom in Ljubljano koles ne prevažajo.
-- Na nadomestnih avtobusih koles ne prevažajo.
-- Izogni se prometnim konicam med tednom, 6.00–8.00 in 14.00–16.00.
+Ima pa to eno slabo stran: rezervacij za kolesa ni, in ko je vlak poln, lahko
+osebje kolo zavrne. Zato se med tednom izogni konicam, 6.00–8.00 in
+14.00–16.00.
 
-## V Avstrijo in Nemčijo
+Dobro je vedeti, še preden stopiš na peron:
 
-Iz Ljubljane vozijo direktni vlaki: 6 na dan v Beljak, 3 v Gradec in vsak dan
-EuroCity na Dunaj (ÖBB).
+- Eno kolo na osebo. Naložiš ga in paziš nanj brez pomoči osebja.
+- Zloženo zložljivo kolo šteje za prtljago in potuje brezplačno.
+- Nagibni vlak ICS med Mariborom in Ljubljano koles ne prevaža.
+- Nadomestni avtobusi tudi ne.
 
-Na vlakih EuroCity, Railjet in Nightjet potrebuješ vozovnico za kolo in
-rezervacijo zanj. Rezervacija stane 3 € na spletu ali 3,50 € na blagajni,
-urediti jo moraš pred odhodom. Na regionalnih vlakih v Avstriji rezervacije
-ni; kolo gre zraven, če je prostor. Zloženo kolo do 90 × 60 × 40 cm potuje
-brezplačno.
+## V Avstrijo
 
-Nočnega vlaka Nightjet z mesti za kolesa v Slovenijo ni.
+Iz Ljubljane vsak dan vozi šest direktnih vlakov v Beljak, trije v Gradec in
+EuroCity na Dunaj.
+
+Na vlakih EuroCity, Railjet in Nightjet potrebuje kolo svojo vozovnico in
+rezervacijo. Uredi jo pred odhodom: 3 € na spletu, 3,50 € na blagajni. Na
+avstrijskih regionalnih vlakih je bolj preprosto: rezervacije ni, kolo gre
+zraven, če je prostor. Zloženo na 90 × 60 × 40 cm potuje brezplačno.
+
+Razmišljaš o nočnem vlaku? Vlaka Nightjet z mesti za kolesa v Sloveniji ni.
 
 ## V Italijo
 
-Trenitalia in SŽ vse leto povezujeta Ljubljano s Trstom in Vidmom, s
-prestopom na Opčinah. Pravil za kolo na tej povezavi Trenitalia ne navaja,
-zato vprašaj pred potjo.
+Vlaki vse leto povezujejo Ljubljano s Trstom in Vidmom, s prestopom na
+Opčinah. O kolesih na tej povezavi Trenitalia ne piše ničesar, zato vprašaj
+pred potjo.
 
-Druga pot je čez Beljak in naprej z vlakom Micotra v Videm. Na Micotri je
-rezervacija za kolo obvezna. Je brezplačna in jo dobiš skupaj z vozovnico za
-kolo pri ÖBB.
+Lahko pa greš skozi gore: z vlakom v Beljak in naprej z Micotro v Videm. Na
+Micotri potrebuje kolo rezervacijo, ki je brezplačna in jo dobiš z vozovnico
+za kolo pri ÖBB.
 
-## Pot domov
+## Ne pozabi na pot domov
 
-Pravila so enaka. Rezervacijo za kolo za povratek uredi skupaj z odhodom.
-Rezerviraš lahko do 6 mesecev vnaprej, poleti pa mest hitro zmanjka.
+Za povratek veljajo enaka pravila, poleti pa mest hitro zmanjka. Rezerviraš
+lahko do 6 mesecev vnaprej, zato uredi obe smeri hkrati.

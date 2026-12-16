@@ -3,13 +3,13 @@ status: draft
 slug: mit-dem-fahrrad-im-zug-nach-slowenien
 question: Mit dem Fahrrad im Zug nach Slowenien?
 seoTitle: "Mit dem Fahrrad im Zug nach Slowenien: Ticket, Reservierung"
-description: In Sloweniens Zügen kostet das Fahrrad 3 € Zuschlag. Im EuroCity aus Österreich brauchst du eine Radreservierung. Was du wo buchst.
+description: In Sloweniens Zügen fährt dein Rad für 3 € mit. Im EuroCity aus Österreich brauchst du eine Radreservierung. Was du wo buchst.
 answer: >-
-  Ja. In Slowenien fährt dein Rad in Zügen mit Fahrradsymbol mit, für 3 €
-  Zuschlag, bezahlt im Zug. Aus Österreich fahren Direktzüge ab Villach, Graz
-  und Wien nach Ljubljana. Im EuroCity verlangen die ÖBB eine
-  Fahrradreservierung, online 3 €. Im Sommer früh buchen, auch für die
-  Rückfahrt.
+  Ja, und dein Rad fährt günstig mit. In Slowenien zahlst du 3 € Zuschlag,
+  direkt im Zug, wenn er ein Fahrradsymbol trägt. Direktzüge nach Ljubljana
+  fahren ab Villach, Graz und Wien. Im EuroCity verlangen die ÖBB eine
+  Fahrradreservierung, online 3 €. Du reist im Sommer? Dann buch früh, hin und
+  zurück.
 checked: 2026-12-14
 data:
   rows:
@@ -64,42 +64,47 @@ related: [slovenia-by-bike, slovenia-cycling-rules, best-time-to-cycle-slovenia]
 ---
 ## In Slowenien
 
-Die Slowenischen Bahnen (SŽ) nehmen Räder in Zügen mit, die im Fahrplan ein
-Fahrradsymbol tragen. Ein Ticket für Rad oder E-Bike kostet 3 € pro Fahrt,
-auch mit Umstieg. Du kaufst es im Zug beim Personal. Reservieren kannst du
-nicht, und ist der Zug voll, darf das Personal dein Rad ablehnen.
+Such im Fahrplan das Fahrradsymbol, schieb dein Rad in den Zug und zahl beim
+Personal. Das kostet 3 € pro Fahrt, auch für E-Bikes, und das Ticket gilt auch
+nach dem Umsteigen.
 
-- Ein Rad pro Person; ein- und ausladen musst du selbst.
-- Falträder fahren gratis, gefaltet als Gepäck.
-- Kein Rad im Neigezug ICS zwischen Maribor und Ljubljana.
-- Kein Rad im Schienenersatzbus.
-- Meide werktags 6–8 Uhr und 14–16 Uhr.
+Der Haken: Bei den Slowenischen Bahnen (SŽ) kannst du fürs Rad nicht
+reservieren, und ist der Zug voll, darf das Personal es ablehnen. Meide also
+werktags die Stoßzeiten, 6–8 Uhr und 14–16 Uhr.
 
-## Aus Österreich und Deutschland
+Gut zu wissen, bevor du am Bahnsteig stehst:
 
-Direktzüge nach Ljubljana: 6 pro Tag ab Villach, 3 ab Graz und täglich ein
-EuroCity ab Wien (ÖBB).
+- Ein Rad pro Person. Du hebst es selbst hinein und passt darauf auf.
+- Ein gefaltetes Faltrad gilt als Gepäck und fährt gratis.
+- Der Neigezug ICS zwischen Maribor und Ljubljana nimmt keine Räder mit.
+- Der Schienenersatzbus auch nicht.
 
-Im EuroCity, Railjet und Nightjet brauchst du ein Fahrradticket und eine
-Fahrradreservierung. Sie kostet online 3 €, am Schalter 3,50 €, und du musst
-sie vor der Abfahrt buchen. In Regionalzügen in Österreich gibt es keine
-Reservierung; das Rad kommt mit, wenn Platz ist. Ein Faltrad bis
-90 × 60 × 40 cm fährt gratis.
+## Aus Österreich
 
-Kein Nightjet mit Radplätzen fährt nach Slowenien.
+Sechs Direktzüge am Tag fahren von Villach nach Ljubljana, drei von Graz und
+ein EuroCity von Wien.
+
+Im EuroCity, Railjet und Nightjet braucht dein Rad ein eigenes Ticket und eine
+Reservierung. Buch sie vor der Abfahrt: online 3 €, am Schalter 3,50 €. In
+österreichischen Regionalzügen geht es lockerer zu: keine Reservierung, und
+das Rad kommt mit, wenn Platz ist. Auf 90 × 60 × 40 cm gefaltet fährt es
+gratis.
+
+Du wolltest im Schlaf anreisen? Kein Nightjet mit Radplätzen fährt nach
+Slowenien.
 
 ## Aus Italien
 
-Trenitalia und SŽ verbinden Triest und Udine das ganze Jahr mit Ljubljana,
-mit Umstieg in Villa Opicina. Regeln fürs Rad nennt Trenitalia dafür nicht,
-also frag vor der Fahrt nach.
+Züge verbinden Triest und Udine das ganze Jahr mit Ljubljana, mit Umstieg in
+Villa Opicina. Zu Rädern sagt Trenitalia auf der Seite dieser Verbindung
+nichts, also frag vor der Fahrt nach.
 
-Der andere Weg ist die Micotra von Udine nach Villach, dann weiter nach
-Ljubljana. In der Micotra ist eine Radreservierung Pflicht. Sie ist
-kostenlos und kommt automatisch mit dem Fahrradticket der ÖBB.
+Oder du nimmst den Weg durch die Berge: mit der Micotra von Udine nach
+Villach, dann weiter nach Ljubljana. In der Micotra braucht dein Rad eine
+Reservierung. Sie ist kostenlos und kommt mit dem Fahrradticket der ÖBB.
 
-## Die Rückfahrt
+## Denk an die Rückfahrt
 
-Es gelten dieselben Regeln. Buch die Radreservierung für die Rückfahrt gleich
-mit. Das geht bis zu 6 Monate im Voraus, und im Sommer sind die Plätze zuerst
-weg.
+Auf dem Heimweg gelten dieselben Regeln, und im Sommer sind die Plätze zuerst
+weg. Buchen kannst du bis zu 6 Monate im Voraus, also reservier beide
+Richtungen auf einmal.

@@ -3,13 +3,14 @@ status: draft
 slug: slovenia-cycling-rules
 question: What are the cycling rules in Slovenia?
 seoTitle: "Cycling rules in Slovenia: helmet, lights, forest, bike rack"
-description: Helmet under 18, lights at night, 0.5 g/kg alcohol limit, forest roads only, and when a bike rack needs a warning panel. Checked against Slovenian law.
+description: Who needs a helmet, where you can ride in the forest and when your bike rack needs a warning panel. Checked against Slovenian law.
 answer: >-
-  Riders under 18 must wear a helmet. At night you need a white front light,
-  a red rear light and reflectors. Ride single file and use cycle lanes where
-  they exist. The alcohol limit is 0.5 g/kg. In forests, stay on forest roads
-  and marked trails. A bike rack needs a red-white panel only if it sticks
-  out more than 1 m. Italy requires one for any overhang.
+  Under 18, you wear a helmet. After dark, you need a white light in front, a
+  red one behind, and reflectors. Take the cycle lane where there is one, and
+  ride one behind the other. Stopping for a drink? The limit is 0.5 g/kg. In
+  the forest, stick to forest roads and marked trails. If you drive here, your
+  bike rack needs a warning panel once it sticks out more than 1 m. In Italy,
+  it always does.
 checked: 2026-12-14
 data:
   rows:
@@ -70,32 +71,36 @@ related: [slovenia-by-bike, train-to-slovenia-with-bike, best-time-to-cycle-slov
 ---
 ## On the road
 
-Use the cycle lane, track or path where there is one. Where there is none,
-ride on the right edge of the road. Ride one behind the other.
+See a cycle lane or path? Take it, because you have to. Where there is none,
+keep to the right edge of the road. Riding with friends? Line up one behind
+the other. Side by side is only for cycle paths wide enough for two.
 
-Missing lights or reflectors cost €40. A missing helmet under 18 costs €120;
-for a child, the parent or guardian is fined.
+Check your lights before you set off: missing lights or reflectors cost €40.
+Riding under 18 without a helmet costs €120, and for a child it is the parent
+or guardian who pays.
 
-## E-bikes
+## Bringing an e-bike
 
-An e-bike with pedals, a motor of up to 0.25 kW and assistance that stops at
-25 km/h counts as a bicycle. The same rules apply.
+Does it have pedals, a motor of up to 0.25 kW and assistance that stops at 25
+km/h? Then Slovenian law sees a bicycle. Same lanes, same rules.
 
-## Forest roads and trails
+## Into the forest
 
-Riding in the forest is only allowed on forest roads and on public roads.
-Bikes are also allowed on skid trails and other paths that are marked for
-it. Unmarked singletrack is off limits. The fine is €300 to €600.
+A narrow trail drops off the forest road and looks like fun. Look for a bike
+marking first. Forest roads and public roads are open to you. Skid trails and
+other paths are open only when they are marked for bikes. Unmarked singletrack
+is off limits, and the fine is €300 to €600.
 
-## Bike rack on the car
+## Driving here with a bike rack
 
-In Slovenia a load may stick out up to 1.5 m at the back. Over 1 m, a car
-needs a reflective red-white panel of at least 25 × 25 cm. By day, in good
-visibility, a red cloth of 40 × 40 cm will do. If the rack hides the number
-plate or rear lights, it must carry the plate and lights itself.
+Take out a tape measure before you leave. In Slovenia, a load may stick out up
+to 1.5 m at the back. Past 1 m, a car needs a reflective red-white panel of at
+least 25 × 25 cm. By day, in good visibility, a red cloth of 40 × 40 cm will
+do. And if the rack hides your number plate or rear lights, it has to carry
+its own.
 
-Italy is stricter: any load sticking out at the back must be marked with a
-reflective panel of at least 2,500 cm², which is 50 × 50 cm, with red and
-white stripes. The fine there is €87 to €344.
+Coming through Italy? Pack the bigger panel. There, any load sticking out at
+the back needs a reflective one of at least 2,500 cm², which is 50 × 50 cm,
+with red and white stripes. Forget it and the fine is €87 to €344.
 
 This is a summary, not legal advice.
