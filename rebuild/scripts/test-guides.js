@@ -295,14 +295,18 @@ test("routes: per-language paths, hreflang only for written languages, switch fa
   assert.equal(byPath["/de/ratgeber/ist-die-kamnicanka-schwer"].out, "de/ratgeber/ist-die-kamnicanka-schwer.html");
 });
 
-test("an index with no guides in its language is built but not indexed", () => {
+test("a language with no published guide is not built or offered", () => {
   const dir = tempDir("zyflow-guide-index-");
   writeGuide(dir, "mali-vrh", "en", validFront());
   const pages = loadGuides(dir, { today: TODAY }).pages;
-  const de = pages.find((page) => page.path === "/de/ratgeber");
-  assert.equal(de.indexable, false);
-  assert.equal(de.hreflang, false);
-  assert.equal(pages.find((page) => page.path === "/guides").indexable, true);
+  assert.equal(pages.find((page) => page.path === "/de/ratgeber"), undefined);
+  assert.equal(pages.find((page) => page.path === "/sl/vodniki"), undefined);
+  const index = pages.find((page) => page.path === "/guides");
+  assert.equal(index.indexable, true);
+  assert.deepEqual(index.langSwitch, { en: "/guides" });
+  assert.deepEqual(pages.find((page) => page.path === "/guides/how-steep-is-mali-vrh").langSwitch, {
+    en: "/guides/how-steep-is-mali-vrh",
+  });
 });
 
 test("missingI18nKeys finds strings a partial locale does not define", () => {
@@ -355,7 +359,7 @@ test("public: pages, meta, hreflang, sitemap, German chrome and attribution", ()
   assert.match(mali, /<html lang="en"/);
   assert.match(mali, /<meta name="robots" content="index, follow" \/>/);
   assert.match(mali, new RegExp(`<link rel="canonical" href="${ORIGIN}/guides/how-steep-is-mali-vrh" />`));
-  assert.match(mali, /<title>How steep is Mali vrh\?<\/title>/);
+  assert.match(mali, /<title>How steep is Mali vrh\? \| Zyflow<\/title>/);
   assert.deepEqual(hreflangs(mali), {
     en: `${ORIGIN}/guides/how-steep-is-mali-vrh`,
     sl: `${ORIGIN}/sl/vodniki/kako-strm-je-mali-vrh`,

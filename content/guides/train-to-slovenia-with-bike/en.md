@@ -1,5 +1,5 @@
 ---
-status: draft
+status: published
 slug: train-to-slovenia-with-a-bike
 question: Can bikes go by train to Slovenia?
 seoTitle: "Train to Slovenia with a bike: tickets and reservations"

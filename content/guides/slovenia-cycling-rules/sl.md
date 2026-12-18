@@ -1,8 +1,8 @@
 ---
-status: draft
+status: published
 slug: pravila-za-kolesarje
 question: Katera pravila veljajo za kolesarje v Sloveniji?
-seoTitle: "Kolesarska pravila v Sloveniji: čelada, luči, gozd, nosilec"
+seoTitle: "Kolesarska pravila v Sloveniji: čelada, luči in gozd"
 description: Kdo potrebuje čelado, kje smeš voziti po gozdu in kdaj nosilec za kolesa potrebuje opozorilno tablo. Preverjeno v slovenskih predpisih.
 answer: >-
   Do 18. leta je čelada obvezna. Ponoči potrebuješ spredaj belo in zadaj rdečo

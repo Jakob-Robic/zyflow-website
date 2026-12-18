@@ -1,5 +1,5 @@
 ---
-status: draft
+status: published
 slug: best-time-to-cycle-slovenia
 question: When should I cycle in Slovenia?
 seoTitle: "Best time to cycle in Slovenia: months, weather, crowds"

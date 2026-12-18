@@ -2,7 +2,7 @@
 status: draft
 slug: radfahren-slowenien-regeln
 question: Welche Regeln gelten für Radfahrer in Slowenien?
-seoTitle: "Radfahren in Slowenien: Helmpflicht, Licht, Wald, Warntafel"
+seoTitle: "Radregeln in Slowenien: Helm, Licht, Wald, Warntafel"
 description: Wer einen Helm braucht, wo du im Wald fahren darfst und wann der Fahrradträger eine Warntafel braucht. Geprüft nach slowenischem Recht.
 answer: >-
   Unter 18 fährst du mit Helm. Nachts brauchst du vorne weißes und hinten

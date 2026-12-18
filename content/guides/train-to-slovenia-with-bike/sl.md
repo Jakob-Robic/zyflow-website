@@ -1,5 +1,5 @@
 ---
-status: draft
+status: published
 slug: s-kolesom-z-vlakom
 question: Kako vzeti kolo na vlak?
 seoTitle: "S kolesom z vlakom: doma, v Avstrijo in Italijo"

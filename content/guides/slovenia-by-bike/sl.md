@@ -1,5 +1,5 @@
 ---
-status: draft
+status: published
 slug: slovenija-s-kolesom
 question: Ali lahko Slovenijo raziščeš s kolesom?
 seoTitle: "Slovenija s kolesom: poti, pokrajine in zemljevidi"
@@ -86,14 +86,6 @@ Brda in Vipavsko dolino pripelje na Kras.
 
 Ob morju kolesariš tam, kjer je nekoč vozil vlak. Parenzana sledi nekdanji
 železnici od Trsta do Poreča, v Sloveniji od Kopra do Sečoveljskih solin.
-
-## Kaj pomenijo D, G in R
-
-Vsaka državna kolesarska povezava ima črko in številko. Od D1 do D8 so
-daljinske, od G1 do G17 glavne in od R1 do R34 regionalne. Razloži jih [stran
-o kolesarski infrastrukturi na
-gov.si](https://www.gov.si/teme/kolesarska-infrastruktura/), zemljevida
-celotnega omrežja pa nima.
 
 ## Kateri zemljevid vzeti
 

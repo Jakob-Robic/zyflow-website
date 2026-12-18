@@ -1,5 +1,5 @@
 ---
-status: draft
+status: published
 slug: kdaj-kolesariti-po-sloveniji
 question: Kdaj je najbolje kolesariti po Sloveniji?
 seoTitle: "Kdaj kolesariti po Sloveniji: meseci, vreme in gneča"

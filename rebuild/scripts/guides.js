@@ -42,7 +42,8 @@ const STATUSES = new Set(["draft", "published"]);
 const MAX_HEADLINE_WORDS = 7;
 const MAX_ANSWER_WORDS = 100;
 const MAX_PAGE_WORDS = 600;
-const MAX_SEO_TITLE = 60;
+// The page title is the seoTitle plus " | Zyflow" (9 characters), 65 at most like every page.
+const MAX_SEO_TITLE = 56;
 const KEBAB = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const PLANNER_ORIGIN = "https://navigate.zyflow.eu";
 const UTM_SOURCE = "zyflow.eu";
@@ -524,36 +525,38 @@ function sortGuides(list) {
   );
 }
 
-function indexPages(published) {
+/** Languages with at least one published guide: only these are built and offered. */
+function liveLangs(published) {
   const withGuides = new Set(published.map((guide) => guide.lang));
-  const alternates = Object.fromEntries(
-    GUIDE_LANGS.filter((lang) => withGuides.has(lang)).map((lang) => [lang, GUIDE_BASE[lang]])
-  );
-  return GUIDE_LANGS.map((lang) => {
-    const page = {
+  return GUIDE_LANGS.filter((lang) => withGuides.has(lang));
+}
+
+function indexPages(published) {
+  const live = liveLangs(published);
+  const alternates = Object.fromEntries(live.map((lang) => [lang, GUIDE_BASE[lang]]));
+  // A language with no published guide gets no index: nothing in that
+  // language is built, linked or offered in the switch (German was kept off
+  // at launch, Jakob 2026-12-18).
+  return live.map((lang) => ({
       id: "guides",
       file: "guides.html",
       out: outFor(GUIDE_BASE[lang]),
       path: GUIDE_BASE[lang],
       locales: [lang],
       localePrefix: false,
-      // An index with no guides yet is built so the language switch has a
-      // target, but it stays out of search and the sitemap.
-      indexable: withGuides.has(lang),
+      indexable: true,
       guideKind: "index",
       guideLang: lang,
       campaign: "guides",
-      langSwitch: { ...GUIDE_BASE },
-    };
-    if (withGuides.has(lang)) page.alternates = alternates;
-    else page.hreflang = false;
-    return page;
-  });
+      langSwitch: { ...alternates },
+      alternates,
+  }));
 }
 
 function buildPages(guides) {
   const published = guides.filter((guide) => guide.status === "published");
   const pages = indexPages(published);
+  const live = liveLangs(published);
   const byKey = new Map();
   for (const guide of published) {
     if (!byKey.has(guide.key)) byKey.set(guide.key, {});
@@ -575,17 +578,17 @@ function buildPages(guides) {
       guideLang: guide.lang,
       campaign: campaignFor(guide.key),
       dateUpdated: guide.checked,
-      // The switch always offers EN · DE · SL. A language this guide is not
-      // written in goes to that language's guides index.
+      // The switch offers every language with published guides. A language
+      // this guide is not written in goes to that language's guides index.
       langSwitch: Object.fromEntries(
-        GUIDE_LANGS.map((lang) => [lang, set[lang] ? guidePath(lang, set[lang].slug) : GUIDE_BASE[lang]])
+        live.map((lang) => [lang, set[lang] ? guidePath(lang, set[lang].slug) : GUIDE_BASE[lang]])
       ),
       // hreflang lists only the languages the guide exists in.
       alternates: Object.fromEntries(
         GUIDE_LANGS.filter((lang) => set[lang]).map((lang) => [lang, guidePath(lang, set[lang].slug)])
       ),
       seo: {
-        title: guide.seoTitle || guide.question,
+        title: `${guide.seoTitle || guide.question} | Zyflow`,
         description: guide.description,
         ogType: "article",
       },

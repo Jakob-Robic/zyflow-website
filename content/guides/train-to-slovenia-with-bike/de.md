@@ -2,7 +2,7 @@
 status: draft
 slug: mit-dem-fahrrad-im-zug-nach-slowenien
 question: Mit dem Fahrrad im Zug nach Slowenien?
-seoTitle: "Mit dem Fahrrad im Zug nach Slowenien: Ticket, Reservierung"
+seoTitle: "Mit dem Rad im Zug nach Slowenien: Ticket, Reservierung"
 description: In Sloweniens Zügen fährt dein Rad für 3 € mit. Im EuroCity aus Österreich brauchst du eine Radreservierung. Was du wo buchst.
 answer: >-
   Ja, und dein Rad fährt günstig mit. In Slowenien zahlst du 3 € Zuschlag,

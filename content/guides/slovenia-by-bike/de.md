@@ -92,14 +92,6 @@ An der Küste fährst du, wo früher Züge fuhren. Die Parenzana folgt der alten
 Bahntrasse von Triest nach Poreč, in Slowenien von Koper bis zu den Salinen
 von Sečovlje.
 
-## Was D, G und R bedeuten
-
-Jede staatliche Radverbindung hat einen Buchstaben und eine Nummer. D1 bis D8
-sind die Fernrouten, G1 bis G17 die Hauptrouten, R1 bis R34 die
-Regionalrouten. Die [Radseite auf
-gov.si](https://www.gov.si/teme/kolesarska-infrastruktura/) erklärt sie, hat
-aber keine Karte des ganzen Netzes.
-
 ## Welche Karte du brauchst
 
 Für Ideen öffnest du die [Radseiten der Slowenischen

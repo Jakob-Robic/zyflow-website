@@ -22,7 +22,7 @@ checks the files here, so a broken guide fails CI before launch.
 status: draft                 # draft | published
 slug: is-the-kamnicanka-loop-hard   # per language
 question: Is the Kamničanka loop hard?   # the H1, 7 words at most
-seoTitle: Is the Kamničanka bike loop hard? Distance and climbing   # optional, 60 characters
+seoTitle: Is the Kamničanka bike loop hard? Distance and climbing   # optional, 56 characters; the page adds " | Zyflow"
 description: One or two sentences, 160 characters at most, in the page language.
 answer: >-
   The short answer. Question + answer stay under 100 words.

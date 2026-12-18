@@ -2,7 +2,7 @@
 status: draft
 slug: beste-reisezeit-radfahren-slowenien
 question: Beste Reisezeit für Radfahrer in Slowenien?
-seoTitle: "Beste Reisezeit zum Radfahren in Slowenien: Wetter, Andrang"
+seoTitle: "Radfahren in Slowenien: beste Reisezeit, Wetter, Andrang"
 description: Im April ans Meer, im Juni in die Alpen, im September fast überallhin. Slowenien Monat für Monat, mit Temperaturen und Andrang.
 answer: >-
   Komm Ende Mai, im Juni oder im September. In Ljubljana wird es dann tagsüber

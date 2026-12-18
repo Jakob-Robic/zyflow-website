@@ -1,5 +1,5 @@
 ---
-status: draft
+status: published
 slug: slovenia-by-bike
 question: Can you tour Slovenia by bike?
 seoTitle: "Slovenia by bike: routes, regions and which map to use"
@@ -90,13 +90,6 @@ runs through Brda and the Vipava valley to the Karst.
 On the coast, trains once ran where you ride. The Parenzana follows the old
 line from Trieste to Poreč, and its Slovenian part goes from Koper to the
 Sečovlje saltpans.
-
-## What D, G and R mean
-
-Every state cycling connection has a letter and a number. D1 to D8 are the
-long-distance routes, G1 to G17 the main ones, R1 to R34 the regional ones.
-The [gov.si cycling page](https://www.gov.si/teme/kolesarska-infrastruktura/)
-explains them, but has no map of the whole network.
 
 ## Which map to use
 
