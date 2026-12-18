@@ -34,7 +34,7 @@
       },
       "guides": {
         "title": "Vodniki: odgovori na kolesarska vprašanja | Zyflow",
-        "description": "Kratki, preverjeni odgovori na vprašanja kolesarjev in voznikov e-koles, s pravimi številkami, viri in datumom zadnjega preverjanja."
+        "description": "Kratki, preverjeni odgovori na vprašanja kolesarjev in voznikov e-koles, s pravimi številkami in datumom zadnjega preverjanja."
       },
       "contact": {
         "title": "Kontakt | Zyflow",
@@ -2505,24 +2505,30 @@
     "name": "Vodniki",
     "index": {
       "title": "Odgovori na kolesarska vprašanja",
-      "lede": "Kratki odgovori za kolesarje in voznike e-koles, s številkami in viri, na katerih temeljijo.",
+      "lede": "Kratki odgovori za kolesarje in voznike e-koles, s številkami, na katerih temeljijo.",
       "empty": "V tem jeziku še ni vodnikov.",
       "emptyLink": "Preberi angleške vodnike"
     },
     "dataLabel": "Ključne številke",
-    "dataSource": "{source}, stanje {date}",
     "mapCredit": "{credit}, stanje {date}",
     "cta": {
       "title": "Najdi postanke v Zyflow",
-      "ios": "App Store",
-      "android": "Google Play",
-      "planner": "Odpri v načrtovalniku"
+      "items": [
+        "Nastanitve",
+        "Restavracije in kavarne",
+        "Točke s pitno vodo",
+        "Servisne točke",
+        "Polnilnice za e-kolesa"
+      ],
+      "getApp": "Prenesi aplikacijo",
+      "note": "Celotni seznami, delovni časi in zemljevid so v aplikaciji."
     },
     "checked": "Preverjeno",
-    "sources": "Viri",
-    "accessed": "dostopano {date}",
     "related": "Sorodni vodniki",
-    "fixtureNote": "Testni vodnik za predogled postavitve strani. Nikoli ni objavljen."
+    "fixtureNote": "Testni vodnik za predogled postavitve strani. Nikoli ni objavljen.",
+    "card": {
+      "facts": "{count} preverjenih podatkov"
+    }
   },
   "businessPlaces": {
     "hero": {

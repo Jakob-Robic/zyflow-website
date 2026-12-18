@@ -3,7 +3,7 @@ fixture: true
 status: published
 slug: je-kamnicanka-zahtevna
 question: Je Kamničanka zahtevna?
-seoTitle: "Je kolesarska zanka Kamničanka zahtevna? Dolžina in vzpon"
+seoTitle: "Je kolesarska zanka Kamničanka zahtevna? Dolžina, vzpon"
 description: Kamničanka je 70 km dolga turistična zanka iz Kranja čez Kamnik z 254 m vzpona. Tako jo načrtuješ za cel dan.
 answer: >-
   Ne. Kamničanka je dolga 70 km, vzpona pa ima le 254 m, zato je večinoma

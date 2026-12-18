@@ -18,6 +18,7 @@ const TEXT = {
     countries: "Countries",
     regions: "Regions",
     routes: "Routes",
+    guides: "Guides",
     photo: "Photo",
   },
   sl: {
@@ -29,6 +30,7 @@ const TEXT = {
     countries: "Države",
     regions: "Regije",
     routes: "Poti",
+    guides: "Vodniki",
     photo: "Fotografija",
   },
 };
@@ -112,6 +114,21 @@ function routeSection(lang) {
   return out;
 }
 
+/** Guide photos (published guides in this language only). */
+function guideSection(lang) {
+  if (!require("./pages").GUIDES_ARE_PUBLIC) return [];
+  const guides = require("./guides");
+  const out = [];
+  for (const guide of guides.publishedGuides(lang)) {
+    const lines = guides
+      .guidePhotos(guide)
+      .filter((photo) => photo.author)
+      .map((photo) => line(photo.caption || guide.question, photo));
+    if (lines.length) out.push(`### ${md(guide.question)}\n\n${unique(lines).join("\n")}`);
+  }
+  return out;
+}
+
 /** The page as legal markdown (same format as rebuild/legal-src/*.md). */
 function photoCreditsMarkdown(lang) {
   const t = TEXT[lang] || TEXT.en;
@@ -124,6 +141,8 @@ function photoCreditsMarkdown(lang) {
   if (countryParts.length) parts.push(`## ${t.countries}`, ...countryParts);
   if (regionParts.length) parts.push(`## ${t.regions}`, ...regionParts);
   if (routeParts.length) parts.push(`## ${t.routes}`, ...routeParts);
+  const guideParts = guideSection(lang);
+  if (guideParts.length) parts.push(`## ${t.guides}`, ...guideParts);
   return parts.join("\n\n") + "\n";
 }
 

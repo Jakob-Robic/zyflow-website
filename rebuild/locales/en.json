@@ -34,7 +34,7 @@
       },
       "guides": {
         "title": "Guides: rider questions, answered | Zyflow",
-        "description": "Short, checked answers to questions cyclists and e-bike riders ask, with real numbers, sources and the date we last checked them."
+        "description": "Short, checked answers to questions cyclists and e-bike riders ask, with real numbers and the date we last checked them."
       },
       "contact": {
         "title": "Contact | Zyflow",
@@ -2505,24 +2505,30 @@
     "name": "Guides",
     "index": {
       "title": "Rider questions, answered",
-      "lede": "Short answers for cyclists and e-bike riders, with the numbers and sources behind them.",
+      "lede": "Short answers for cyclists and e-bike riders, with the numbers behind them.",
       "empty": "No guides in this language yet.",
       "emptyLink": "Read the English guides"
     },
     "dataLabel": "Key numbers",
-    "dataSource": "{source}, as of {date}",
     "mapCredit": "{credit}, as of {date}",
     "cta": {
       "title": "Find your stops in Zyflow",
-      "ios": "App Store",
-      "android": "Google Play",
-      "planner": "Open in the planner"
+      "items": [
+        "Places to stay",
+        "Places to eat",
+        "Water points",
+        "Repair points",
+        "E-bike chargers"
+      ],
+      "getApp": "Get the app",
+      "note": "Full lists, opening hours and the map are in the app."
     },
     "checked": "Checked on",
-    "sources": "Sources",
-    "accessed": "accessed {date}",
     "related": "Related guides",
-    "fixtureNote": "Test guide for previewing the page layout. It is never published."
+    "fixtureNote": "Test guide for previewing the page layout. It is never published.",
+    "card": {
+      "facts": "{count} facts checked"
+    }
   },
   "businessPlaces": {
     "hero": {

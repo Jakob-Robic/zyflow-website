@@ -1,0 +1,62 @@
+{
+ "_note": "Photos chosen from Wikimedia Commons for this guide, one page only. Captions per language.",
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "author": "Branko Borjaški",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Solkan_bridges.jpg",
+   "width": 2000,
+   "height": 1506,
+   "caption": {
+    "en": "The Solkan railway bridge on the Bohinj railway crosses the Soča near Nova Gorica.",
+    "de": "Die Eisenbahnbrücke von Solkan an der Wocheiner Bahn überspannt die Soča bei Nova Gorica.",
+    "sl": "Solkanski železniški most na Bohinjski progi čez Sočo pri Novi Gorici."
+   },
+   "alt": {
+    "en": "A stone arch railway bridge crosses a turquoise river in a green gorge, with a modern road bridge upstream.",
+    "de": "Eine steinerne Eisenbahnbogenbrücke überquert einen türkisfarbenen Fluss in einer grünen Schlucht, flussaufwärts eine moderne Straßenbrücke.",
+    "sl": "Kamniti ločni železniški most prečka turkizno reko v zeleni soteski, više ob reki je sodoben cestni most."
+   }
+  },
+  {
+   "file": "photo-2.jpg",
+   "author": "Petar Milošević",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bicycle_transport_Stadler_Flirt_3_(Slovenian_railways).jpg",
+   "width": 1920,
+   "height": 1280,
+   "caption": {
+    "en": "A bicycle in the bike rack of a Slovenian Railways Stadler FLIRT train.",
+    "de": "Ein Fahrrad im Radhalter eines Stadler FLIRT Zuges der Slowenischen Eisenbahnen.",
+    "sl": "Kolo na držalu za kolesa v vlaku Stadler FLIRT Slovenskih železnic."
+   },
+   "alt": {
+    "en": "Inside a train carriage, a road bike hangs upright from a rack beside rows of empty seats.",
+    "de": "Im Inneren eines Zugwagens hängt ein Rennrad senkrecht an einer Halterung neben leeren Sitzreihen.",
+    "sl": "V notranjosti vagona cestno kolo visi navpično na držalu ob vrstah praznih sedežev."
+   }
+  },
+  {
+   "file": "photo-3.jpg",
+   "author": "Rob Hodgkins",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Most_Na_Soci_Station_Bohinj_railway_Slovenia_05-07-2017_(35819582136).jpg",
+   "width": 1920,
+   "height": 1280,
+   "caption": {
+    "en": "Two riders with bicycles on the platform at Most na Soči station on the Bohinj railway.",
+    "de": "Zwei Radfahrer mit ihren Rädern auf dem Bahnsteig des Bahnhofs Most na Soči an der Wocheiner Bahn.",
+    "sl": "Dva kolesarja s kolesoma na peronu železniške postaje Most na Soči na Bohinjski progi."
+   },
+   "alt": {
+    "en": "A stone station building with green shutters, tracks in front and two people with bicycles on the platform, wooded hills behind.",
+    "de": "Ein steinernes Bahnhofsgebäude mit grünen Fensterläden, davor Gleise und zwei Personen mit Fahrrädern auf dem Bahnsteig, dahinter bewaldete Hügel.",
+    "sl": "Kamnita postajna stavba z zelenimi polkni, pred njo tiri in dve osebi s kolesi na peronu, zadaj gozdnati hribi."
+   }
+  }
+ ]
+}

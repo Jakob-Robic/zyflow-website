@@ -1,0 +1,62 @@
+{
+ "_note": "Photos chosen from Wikimedia Commons for this guide, one page only. Captions per language.",
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "author": "MollySVH",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Slovenia_(15045612572).jpg",
+   "width": 2560,
+   "height": 1831,
+   "caption": {
+    "en": "A road cyclist wearing a helmet on a road above Planina pri Cerknem.",
+    "de": "Ein Rennradfahrer mit Helm auf einer Straße oberhalb von Planina pri Cerknem.",
+    "sl": "Kolesar s čelado na cesti nad Planino pri Cerknem."
+   },
+   "alt": {
+    "en": "A cyclist in a helmet rides along a road with a crash barrier, with green hills and a village with a church in the valley behind.",
+    "de": "Ein Radfahrer mit Helm fährt auf einer Straße mit Leitplanke, dahinter grüne Hügel und ein Dorf mit Kirche im Tal.",
+    "sl": "Kolesar s čelado vozi po cesti z varnostno ograjo, v dolini za njim so zeleni hribi in vas s cerkvijo."
+   }
+  },
+  {
+   "file": "photo-2.jpg",
+   "author": "Upwinxp",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kolesarska_ulica_Poljanski_nasip.jpg",
+   "width": 1920,
+   "height": 1278,
+   "caption": {
+    "en": "Poljanski nasip in Ljubljana, signed as a cycle street with a 30 km/h limit.",
+    "de": "Der Poljanski nasip in Ljubljana, als Fahrradstraße mit Tempo 30 ausgeschildert.",
+    "sl": "Poljanski nasip v Ljubljani, urejen kot kolesarska ulica z omejitvijo 30 km/h."
+   },
+   "alt": {
+    "en": "A street with a large blue cycle street marking on the asphalt, road signs and a cyclist riding away under autumn trees.",
+    "de": "Eine Straße mit großer blauer Fahrradstraßenmarkierung auf dem Asphalt, Verkehrsschildern und einem Radfahrer unter herbstlichen Bäumen.",
+    "sl": "Ulica z veliko modro oznako kolesarske ulice na asfaltu, prometnimi znaki in kolesarjem pod jesenskimi drevesi."
+   }
+  },
+  {
+   "file": "photo-3.jpg",
+   "author": "Doremo",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kitni_Vrh_Slovenia_-_road.jpg",
+   "width": 1920,
+   "height": 1440,
+   "caption": {
+    "en": "A gravel forest road between Kitni Vrh and Sušica in the municipality of Ivančna Gorica.",
+    "de": "Eine geschotterte Forststraße zwischen Kitni Vrh und Sušica in der Gemeinde Ivančna Gorica.",
+    "sl": "Makadamska gozdna cesta med Kitnim Vrhom in Sušico v občini Ivančna Gorica."
+   },
+   "alt": {
+    "en": "A gravel road leads straight through a tall mixed forest in summer.",
+    "de": "Ein Schotterweg führt geradeaus durch einen hohen Mischwald im Sommer.",
+    "sl": "Makadamska cesta vodi naravnost skozi visok mešani gozd poleti."
+   }
+  }
+ ]
+}

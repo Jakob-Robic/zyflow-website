@@ -45,7 +45,7 @@ const JOURNAL_IS_PUBLIC = journalIsPublic();
  * (used by npm run guides:preview and tests). The line itself stays the
  * switch for a real launch.
  */
-const GUIDES_PUBLIC = false;
+const GUIDES_PUBLIC = true;
 
 function guidesArePublic() {
   const override = process.env.GUIDES_PUBLIC;

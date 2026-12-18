@@ -1,0 +1,62 @@
+{
+ "_note": "Photos chosen from Wikimedia Commons for this guide, one page only. Captions per language.",
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "author": "Vremenska Štorje",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%C5%A0torje6.jpg",
+   "width": 2560,
+   "height": 1707,
+   "caption": {
+    "en": "Vineyards in autumn colours at Štorje on the Karst plateau.",
+    "de": "Weinberge in Herbstfarben bei Štorje auf dem Karst.",
+    "sl": "Vinogradi v jesenskih barvah pri Štorjah na Krasu."
+   },
+   "alt": {
+    "en": "Rows of vines with bright red and orange leaves stretch towards trees and distant hills under a pale sky.",
+    "de": "Rebzeilen mit leuchtend roten und orangen Blättern ziehen sich zu Bäumen und fernen Hügeln unter blassem Himmel.",
+    "sl": "Vrste trt z živo rdečimi in oranžnimi listi segajo proti drevesom in oddaljenim hribom pod bledim nebom."
+   }
+  },
+  {
+   "file": "photo-2.jpg",
+   "author": "LeDucky",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunday_ride_up_to_Lipoglav_20180422_135226_(41745268382).jpg",
+   "width": 1920,
+   "height": 1080,
+   "caption": {
+    "en": "A fruit tree in blossom beside the road up to Lipoglav near Ljubljana in April.",
+    "de": "Ein blühender Obstbaum an der Straße hinauf nach Lipoglav bei Ljubljana im April.",
+    "sl": "Cvetoče sadno drevo ob cesti proti Lipoglavu pri Ljubljani aprila."
+   },
+   "alt": {
+    "en": "A large tree covered in white blossom stands on a green verge beside an empty road under a clear blue sky.",
+    "de": "Ein großer, weiß blühender Baum steht auf einem grünen Wiesenstreifen neben einer leeren Straße unter klarem blauem Himmel.",
+    "sl": "Veliko drevo, prekrito z belimi cvetovi, stoji na zeleni travi ob prazni cesti pod jasnim modrim nebom."
+   }
+  },
+  {
+   "file": "photo-3.jpg",
+   "author": "Smihael",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kolomban,_pogled_proti_Debelemu_Rti%C4%8Du.jpg",
+   "width": 1920,
+   "height": 781,
+   "caption": {
+    "en": "The Slovenian coast seen from Kolomban, looking towards Debeli rtič.",
+    "de": "Die slowenische Küste von Kolomban aus, mit Blick auf Debeli rtič.",
+    "sl": "Slovenska obala s Kolombana, pogled proti Debelemu rtiču."
+   },
+   "alt": {
+    "en": "A vineyard and a gravel track in the foreground, with wooded hills and a small headland reaching into the calm sea.",
+    "de": "Vorne ein Weinberg und ein Schotterweg, dahinter bewaldete Hügel und eine kleine Landzunge im ruhigen Meer.",
+    "sl": "Spredaj vinograd in makadamska pot, zadaj gozdnati hribi in majhen rt v mirnem morju."
+   }
+  }
+ ]
+}

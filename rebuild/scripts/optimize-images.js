@@ -146,6 +146,12 @@ function layoutFor(sitePath) {
       ? { maxCss: 1280, sizes: "(max-width: 720px) 100vw, (max-width: 1340px) 92vw, 1280px" }
       : { maxCss: 480, sizes: "(max-width: 720px) 84vw, (max-width: 1240px) 44vw, 400px" };
   }
+  if (sitePath.includes("/guides/")) {
+    // Guides: photo 1 is the full-width hero, the rest sit in the reading column.
+    return base.startsWith("photo-1.")
+      ? { maxCss: 1280, sizes: "(min-width: 1320px) 1280px, 100vw", priority: "high" }
+      : { maxCss: 860, sizes: "(max-width: 1000px) 100vw, 846px" };
+  }
   if (sitePath.includes("/gallery/")) {
     return { maxCss: 800, sizes: "(max-width: 720px) 100vw, 720px" };
   }

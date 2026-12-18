@@ -1,100 +1,242 @@
 /**
  * Guides: one rider question per page (/guides, /de/ratgeber, /sl/vodniki).
- * Builds on the article column, data strip (.post-facts) and app CTA
- * (.post-app) from article.css.
+ *
+ * Laid out with the route page's parts (tour.css): the type-led hero, the
+ * stat tiles (.tour-meta), the reading column beside the side card
+ * (.tour-body__layout, .tour-aside) and the "Towns on this route" chips
+ * (.route-towns). This file only fits those parts to a guide's content.
  */
 
-.guide__header {
-  gap: var(--space-gap-5);
-  margin-bottom: var(--space-gap-6);
+/* —— Hero: question and answer —— */
+.guide-hero {
+  padding-block: var(--section-pad-md) var(--space-gap-9);
 }
 
-/* The answer to the question, right under it. */
-.guide__answer {
+.guide-hero .post-crumbs ol {
+  align-items: center;
+  gap: var(--space-gap-2) var(--space-gap-3);
+  margin: 0 0 var(--space-gap-6);
+  font-size: var(--type-small);
+  line-height: 1.4;
+  color: var(--color-text-body-muted);
+}
+
+.guide-hero .post-crumbs li {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-gap-3);
+}
+
+/* The route page's breadcrumb mark, in place of the article "›". */
+.guide-hero .post-crumbs li + li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
   margin: 0;
-  padding-inline-start: var(--space-gap-5);
-  border-inline-start: 2px solid var(--color-text-heading);
+  background: var(--color-brand-primary);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+
+.guide-hero .post-crumbs a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: color 160ms ease, text-decoration-color 160ms ease;
+}
+
+.guide-hero .post-crumbs a:hover,
+.guide-hero .post-crumbs a:focus-visible {
+  color: var(--color-text-heading);
+  text-decoration-color: currentColor;
+}
+
+.guide-hero .post-crumbs [aria-current="page"] {
+  color: var(--color-text-body);
+}
+
+.guide-hero__copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap-6);
+  margin-bottom: var(--space-gap-9);
+}
+
+.guide-hero .article__title {
+  max-width: 18ch;
+  font-size: var(--type-h1);
+  line-height: var(--leading-h1);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.guide__answer,
+.guide-hero .article__lede {
+  max-width: 44rem;
+  margin: 0;
   font-size: var(--type-lead);
   line-height: var(--leading-lead);
   color: var(--color-text-heading);
 }
 
+/* —— Key facts: the route page's stat tiles —— */
 .guide-data {
-  margin-block: var(--space-gap-6) var(--space-gap-7);
-}
-
-.guide-data .post-facts {
-  margin-block: 0;
-}
-
-.guide-data .post-facts__item dd.guide-data__source {
-  margin-block-start: var(--space-gap-2);
-  font-size: var(--type-small);
-  text-transform: none;
-  letter-spacing: 0;
-  color: var(--color-text-body-muted);
-}
-
-.guide-data__source a {
-  color: inherit;
-  text-underline-offset: 2px;
-}
-
-.guide-cta__planner {
-  margin: var(--space-gap-5) 0 0;
-}
-
-.guide__checked {
-  margin: var(--space-gap-6) 0;
-  font-family: var(--font-badge);
-  font-size: var(--type-small);
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--color-text-body-muted);
-}
-
-.guide-sources,
-.guide-related {
-  margin-block: var(--space-gap-6);
-  padding-top: var(--space-gap-6);
-  border-top: 1px solid var(--color-border-default);
-}
-
-.guide-sources h2,
-.guide-related h2 {
-  margin: 0 0 var(--space-gap-4);
-  font-family: var(--font-badge);
-  font-size: var(--type-small);
-  font-weight: 400;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--color-text-body-muted);
-}
-
-.guide-sources ol {
   margin: 0;
-  padding-inline-start: var(--space-gap-6);
+}
+
+.guide-facts {
+  margin: 0;
+}
+
+.guide-facts--cols-1 {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.guide-facts--cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.guide-facts--cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Every tile on a page is the same height, as tall as the fullest one: label on
+   top, value at the bottom, like the route page's tiles. */
+.guide-facts {
+  grid-auto-rows: 1fr;
+}
+
+.guide-fact {
+  gap: var(--space-gap-5);
+  min-height: 0;
+}
+
+.guide-fact--wide {
+  grid-column: span 2;
+}
+
+.guide-fact dd {
+  margin: 0;
+}
+
+.guide-fact .tour-meta__label {
+  flex-wrap: nowrap;
+  align-items: baseline;
+  color: var(--color-text-body-muted);
+}
+
+.guide-fact--long .tour-meta__value {
+  font-size: var(--type-h5);
+  line-height: var(--leading-h5);
+}
+
+/* Several numbers in one row: one column each, its caption under it. */
+.guide-fact__split {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-gap-4) var(--space-gap-7);
+}
+
+.guide-fact__cell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap-1);
+}
+
+.guide-fact__unit {
+  margin-inline-start: 0.2em;
+  font-size: 0.5em;
+}
+
+.guide-fact__head {
+  font-family: var(--font-badge);
   font-size: var(--type-small);
+  line-height: var(--leading-body);
+  color: var(--color-text-body-muted);
+}
+
+/* The ink tile: every text on it takes the contrast pair's colour. */
+.guide-fact.tour-meta__box--accent,
+.guide-fact.tour-meta__box--accent .tour-meta__label,
+.guide-fact.tour-meta__box--accent .guide-fact__head {
+  color: var(--color-text-on-contrast, var(--color-surface-1));
+}
+
+.guide-data__map {
+  margin: var(--space-gap-4) 0 0;
+}
+
+/* —— Body beside the app card —— */
+.guide-body__text {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.guide-aside {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.guide-body .article__body > :first-child {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.guide-body .article__body h2 {
+  margin: var(--space-gap-7) 0 var(--space-gap-5);
+  padding-top: 0;
+}
+
+.guide-body .article__body ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap-5);
+  margin: 0 0 var(--space-gap-6);
+  padding: 0;
+  list-style: none;
+}
+
+.guide-body .article__body ul li {
+  position: relative;
+  padding-inline-start: var(--space-gap-6);
   line-height: var(--leading-body);
 }
 
-.guide-sources li + li {
-  margin-top: var(--space-gap-2);
+.guide-body .article__body ul li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  background: var(--color-brand-primary);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
 }
 
-.guide-sources a {
-  color: var(--color-text-heading);
-  overflow-wrap: anywhere;
-  text-underline-offset: 2px;
-}
-
-.guide-related ul {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-gap-4);
+.guide__checked {
   margin: 0;
-  padding: 0;
-  list-style: none;
+  font-size: var(--type-small);
+  color: var(--color-text-body-muted);
+}
+
+/* —— Related guides: the "Towns on this route" chips —— */
+.guide-related {
+  padding-block: 0 var(--section-pad-md);
+}
+
+.guide-related .route-towns__title {
+  margin-bottom: var(--space-gap-6);
+}
+
+.guide-related .route-towns__link {
+  justify-content: center;
+  min-height: 72px;
+  padding: var(--space-gap-5) var(--space-gap-6);
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: var(--type-h5);
+  line-height: 1.1;
 }
 
 /* Marks the preview fixture so a screenshot can never pass for real content. */
@@ -109,48 +251,58 @@
   letter-spacing: 0.04em;
 }
 
-/* —— Index —— */
+/* —— Index: one tile per question —— */
+.guides-index {
+  padding-block: var(--section-pad-md);
+}
+
 .guides-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-gap-4);
   margin: 0;
   padding: 0;
   list-style: none;
-  border-top: 2px solid var(--color-text-heading);
 }
 
-.guides-list__item {
-  border-bottom: 1px solid var(--color-border-default);
+.guides-list--odd .guides-list__item:first-child {
+  grid-column: span 2;
 }
 
 .guides-list__link {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-gap-2);
-  padding-block: var(--space-gap-5);
+  justify-content: flex-start;
+  gap: var(--space-gap-5);
+  height: 100%;
+  padding: var(--space-gap-6);
   color: inherit;
   text-decoration: none;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.guides-list__link:hover,
+.guides-list__link:focus-visible {
+  background: var(--color-surface-2);
+  border-color: var(--color-surface-2);
 }
 
 .guides-list__q {
   font-family: var(--font-heading);
   font-weight: 400;
   font-synthesis: none;
-  font-size: var(--type-h4);
-  line-height: var(--leading-h4);
+  font-size: var(--type-h3);
+  line-height: var(--leading-h3);
   color: var(--color-text-heading);
+  text-wrap: balance;
 }
 
 .guides-list__a {
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 3;
   overflow: hidden;
+  max-width: 40rem;
   color: var(--color-text-body);
-}
-
-.guides-list__link:hover .guides-list__q,
-.guides-list__link:focus-visible .guides-list__q {
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  line-height: var(--leading-body);
 }
 
 .guides-index__empty {
@@ -161,15 +313,125 @@
   margin: 0;
 }
 
-/* Phones: one data row per line, so a third item never wraps with a stray divider. */
-@media (max-width: 560px) {
-  .guide-data .post-facts dl {
-    grid-template-columns: 1fr;
+/* Tablet: two tiles across; an odd count opens with a full-width tile. */
+@media (max-width: 1000px) {
+  .guide-facts--cols-3,
+  .guide-facts--cols-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .guide-data .post-facts__item + .post-facts__item {
-    padding-inline-start: 0;
-    border-inline-start: 0;
-    border-top: 1px solid var(--color-border-default);
+  .guide-fact--wide {
+    grid-column: auto;
   }
+
+  .guide-facts--odd .guide-fact:first-child {
+    grid-column: span 2;
+  }
+
+  .guide-body__text,
+  .guide-aside {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .guide-hero .article__title {
+    font-size: var(--type-h2);
+    line-height: var(--leading-h2);
+  }
+
+  .guide-hero__copy {
+    margin-bottom: var(--space-gap-8);
+  }
+
+  .guide-facts.guide-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .guide-facts--odd .guide-fact:first-child,
+  .guides-list--odd .guides-list__item:first-child {
+    grid-column: auto;
+  }
+
+  .guides-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .guides-list__q {
+    font-size: var(--type-h4);
+    line-height: var(--leading-h4);
+  }
+}
+
+/* —— Photo hero (the town pages' hero, decided 2026-11-17): the question on the photo —— */
+.guide-photo-hero .guide-photo-hero__q {
+  max-width: 16ch;
+  font-size: clamp(2.5rem, 1.6rem + 3.2vw, 4.5rem);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+/* Under the photo: answer, facts, text and photos on one left edge, the app card
+   beside them from the first line (the town pages' two columns). */
+.guide-body--photo {
+  padding-block-start: var(--space-gap-8);
+}
+
+.guide-main {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.guide__answer--lede {
+  max-width: none;
+  margin: 0 0 var(--space-gap-7);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-body);
+  text-wrap: pretty;
+}
+
+.guide-main .guide-facts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.guide-main .guide-fact--wide {
+  grid-column: auto;
+}
+
+.guide-main .guide-facts--odd .guide-fact:first-child {
+  grid-column: span 2;
+}
+
+.guide-main .article__body {
+  max-width: none;
+  margin-block-start: var(--space-gap-8);
+}
+
+@media (max-width: 1000px) {
+  .guide-main {
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .guide-main .guide-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .guide-main .guide-facts--odd .guide-fact:first-child {
+    grid-column: auto;
+  }
+}
+
+/* A photo between sections: wider and taller than the reading line. */
+.guide-figure {
+  margin-block: var(--space-gap-8) var(--space-gap-8);
+}
+
+.guide-figure img {
+  height: auto;
+  aspect-ratio: 3 / 2;
 }
