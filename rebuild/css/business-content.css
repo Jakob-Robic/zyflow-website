@@ -988,6 +988,7 @@
 .biz-plan__price { margin-bottom: 0; }
 .biz-plan__price b { font-size: clamp(3.5rem, 2.4rem + 3vw, 4.75rem); }
 .biz-plan__rows { margin: var(--space-gap-7) 0; gap: var(--space-gap-3); }
+.biz-plan__launch { margin: calc(-1 * var(--space-gap-3)) 0 var(--space-gap-6); font-size: var(--type-small); font-weight: 600; }
 .biz-plan__rows li { font-size: var(--type-body); }
 .biz-plan__rows--ticks li { justify-content: flex-start; align-items: baseline; gap: var(--space-gap-3); }
 .biz-plan__rows--ticks li::before, .biz-yes { content: ""; flex: none; display: inline-block; width: 12px; height: 7px; border-left: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-3px) rotate(-45deg); }
