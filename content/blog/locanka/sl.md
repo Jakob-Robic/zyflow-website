@@ -21,7 +21,7 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: cesta nad Selško dolino, kolesar majhen v kadru"
+  alt: "Zemljevid ture po podatkih Zyflow: Ločanka: izhodišče, parkiranje, čas"
   credit: Zyflow
   licence: own
 facts:

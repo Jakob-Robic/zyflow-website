@@ -24,7 +24,7 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: kolesarska pot na stari železniški progi v Zgornjesavski dolini, kolesar majhen v kadru"
+  alt: "Zemljevid ture po podatkih Zyflow: Kolesarske poti v Kranjski Gori"
   credit: Zyflow
   licence: own
 facts:

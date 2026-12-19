@@ -23,7 +23,7 @@ tags:
   - water
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: mirna cesta med travniki v dolini Radovna, kolesar od zadaj"
+  alt: "Zemljevid ture po podatkih Zyflow: Dolina Radovna s kolesom"
   credit: Zyflow
   licence: own
 facts:

@@ -24,7 +24,7 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Not chosen yet: the cycle path on the old railway line in the Upper Sava Valley, rider small in the frame"
+  alt: "Map of the ride on Zyflow route data: Kranjska Gora by bike: routes and map"
   credit: Zyflow
   licence: own
 facts:

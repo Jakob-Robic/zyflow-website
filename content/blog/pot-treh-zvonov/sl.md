@@ -22,7 +22,7 @@ tags:
   - first-rides
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: gozdna cesta v Udin borštu, za njo travniki in Storžič"
+  alt: "Zemljevid ture po podatkih Zyflow: Pot treh zvonov s kolesom"
   credit: Zyflow
   licence: own
 facts:

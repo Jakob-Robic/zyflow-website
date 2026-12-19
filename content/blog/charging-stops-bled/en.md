@@ -21,7 +21,7 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Not chosen yet: an e-bike parked by a restaurant terrace near Bled, charger cable to a wall socket"
+  alt: "Map of the ride on Zyflow route data: Charging stops around Bled"
   credit: Zyflow
   licence: own
 facts:

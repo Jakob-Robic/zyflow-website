@@ -22,7 +22,7 @@ tags:
   - first-rides
 hero:
   src: images/hero.jpg
-  alt: "Not chosen yet: a forest road in Udin boršt with meadows and Storžič behind"
+  alt: "Map of the ride on Zyflow route data: Pot treh zvonov: a half-day loop"
   credit: Zyflow
   licence: own
 facts:

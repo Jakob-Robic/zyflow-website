@@ -21,7 +21,7 @@ tags:
   - quiet-roads
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: makadamska gozdna cesta nad dolino Tržiške Bistrice, kolesar majhen v kadru"
+  alt: "Zemljevid ture po podatkih Zyflow: Iz Tržiča na Jezersko v enem dnevu"
   credit: Zyflow
   licence: own
 facts:

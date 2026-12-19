@@ -21,7 +21,7 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Not chosen yet: a road climbing above the Selca valley, rider small in the frame"
+  alt: "Map of the ride on Zyflow route data: Ločanka: start, parking, how long"
   credit: Zyflow
   licence: own
 facts:

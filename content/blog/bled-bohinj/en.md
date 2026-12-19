@@ -23,7 +23,7 @@ tags:
   - charging
 hero:
   src: images/hero.jpg
-  alt: "Not chosen yet: the cycle path beside the Sava Bohinjka in a forested valley, rider from behind"
+  alt: "Map of the ride on Zyflow route data: Bled to Bohinj: path or road?"
   credit: Zyflow
   licence: own
 facts:

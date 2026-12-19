@@ -22,7 +22,7 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: podeželska cesta nad Gorenjsko ravnino s Karavankami zadaj, kolesar majhen v kadru"
+  alt: "Zemljevid ture po podatkih Zyflow: Kolesarski vikend na Gorenjskem"
   credit: Zyflow
   licence: own
 facts:

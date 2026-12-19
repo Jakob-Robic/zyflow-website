@@ -20,7 +20,7 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Not chosen yet: a regional train on the Bohinj line, bikes on a platform in the foreground"
+  alt: "Map of the ride on Zyflow route data: Ride one way, train back in Gorenjska"
   credit: Zyflow
   licence: own
 facts:

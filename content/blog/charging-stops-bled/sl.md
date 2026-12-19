@@ -21,7 +21,7 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: e-kolo ob terasi gostilne blizu Bleda, kabel polnilca v stenski vtičnici"
+  alt: "Zemljevid ture po podatkih Zyflow: Polnjenje e-koles okoli Bleda"
   credit: Zyflow
   licence: own
 facts:
