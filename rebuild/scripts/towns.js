@@ -42,7 +42,7 @@ const TEXT = {
     placeFallback: () => "",
     crumb: "Cycling",
     hubEyebrow: "cycling by town",
-    hubTitle: "Slovenian towns by bike",
+    hubTitle: "Cycling in Slovenia, town by town",
     hubLede:
       "Pick a town and plan the ride before you leave: the signed routes through it, where to sleep and eat, and where to refill.",
     hubSeoTitle: "Cycling in Slovenia by town: routes and stops | Zyflow",
@@ -279,7 +279,7 @@ const TEXT = {
     placeFallback: () => "",
     crumb: "Kolesarjenje",
     hubEyebrow: "kolesarjenje po krajih",
-    hubTitle: "Slovenski kraji s kolesom",
+    hubTitle: "Kolesarjenje po Sloveniji, kraj za krajem",
     hubLede:
       "Izberi kraj in vožnjo načrtuj pred odhodom: označene poti skozi kraj, kje prespati in jesti ter kje natočiti vodo.",
     hubSeoTitle: "Kolesarjenje po Sloveniji po krajih: poti in postanki | Zyflow",

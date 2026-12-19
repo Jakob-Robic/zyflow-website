@@ -533,15 +533,51 @@ function renderPicture(attrs, variant, { lazy }) {
   return `<picture>${sources}<img ${imgAttrs.join(" ")} /></picture>`;
 }
 
-function rewriteImgTag(tag, { lazy, rasters, contours }) {
+function svgSize(abs) {
+  const text = fs.readFileSync(abs, "utf8");
+  const width = text.match(/\bwidth="([\d.]+)(?:px)?"/);
+  const height = text.match(/\bheight="([\d.]+)(?:px)?"/);
+  if (width && height) return { width: Math.round(Number(width[1])), height: Math.round(Number(height[1])) };
+  const box = text.match(/\bviewBox="\s*([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s+([-\d.]+)\s*"/);
+  if (!box) return null;
+  const w = Math.round(Number(box[3]));
+  const h = Math.round(Number(box[4]));
+  return w > 0 && h > 0 ? { width: w, height: h } : null;
+}
+
+async function imageSize(abs) {
+  if (!fs.existsSync(abs)) return null;
+  if (/\.svg$/i.test(abs)) return svgSize(abs);
+  if (!RASTER_EXT.test(abs)) return null;
+  try {
+    const meta = await sharp(abs).metadata();
+    if (meta.width && meta.height) return { width: meta.width, height: meta.height };
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+function stampSize(tag, size) {
+  if (!size) return tag;
+  let next = tag;
+  if (!/\swidth=/.test(next)) next = next.replace(/<img\b/i, `<img width="${size.width}"`);
+  if (!/\sheight=/.test(next)) next = next.replace(/<img\b/i, `<img height="${size.height}"`);
+  return next;
+}
+
+function rewriteImgTag(tag, { lazy, rasters, contours, sizes }) {
   const attrs = parseAttrs(tag);
   // loading="eager" opts out of below-fold lazy loading (e.g. images inside a closed <dialog>).
   if (attrs.loading === "eager") lazy = false;
   const src = attrs.src || "";
   if (!src.startsWith("/assets/")) return tag;
+  const size = sizes && sizes.get(src);
 
   if (CONTOUR_EXT.test(src) && contours.has(src)) {
     const next = { ...attrs, src: contours.get(src).url };
+    if (!next.width && size) next.width = String(size.width);
+    if (!next.height && size) next.height = String(size.height);
     const parts = [];
     const consumed = new Set(["loading", "decoding", "fetchpriority"]);
     for (const [key, value] of Object.entries(next)) {
@@ -558,10 +594,13 @@ function rewriteImgTag(tag, { lazy, rasters, contours }) {
 
   const variant = rasters.get(src);
   if (!variant) {
-    if (!lazy || attrs.loading) return tag;
-    if (/\sloading=/.test(tag)) return tag;
-    return tag.replace(/<img\b/i, '<img loading="lazy" decoding="async"');
+    let next = stampSize(tag, size);
+    if (!lazy || attrs.loading) return next;
+    if (/\sloading=/.test(next)) return next;
+    return next.replace(/<img\b/i, '<img loading="lazy" decoding="async"');
   }
+  if (!attrs.width && (variant.width || (size && size.width))) attrs.width = String(variant.width || size.width);
+  if (!attrs.height && (variant.height || (size && size.height))) attrs.height = String(variant.height || size.height);
   return renderPicture(attrs, variant, { lazy });
 }
 
@@ -592,7 +631,7 @@ function rewriteJsonLdImages(html, rasters) {
   );
 }
 
-function rewriteHtml(html, rasters, contours) {
+function rewriteHtml(html, rasters, contours, sizes) {
   const tagRe = /<img\b[^>]*>/gi;
   let out = "";
   let last = 0;
@@ -600,7 +639,7 @@ function rewriteHtml(html, rasters, contours) {
   while ((match = tagRe.exec(html))) {
     const lazy = belowFold(html, match.index);
     out += html.slice(last, match.index);
-    out += rewriteImgTag(match[0], { lazy, rasters, contours });
+    out += rewriteImgTag(match[0], { lazy, rasters, contours, sizes });
     last = match.index + match[0].length;
   }
   out += html.slice(last);
@@ -622,12 +661,15 @@ async function optimizeImages(dist) {
   const htmlByFile = new Map(htmlFiles.map((file) => [file, fs.readFileSync(file, "utf8")]));
   const rasterSrcs = new Set();
   const contourSrcs = new Set();
+  const sizeSrcs = new Set();
   for (const html of htmlByFile.values()) {
-    for (const match of html.matchAll(/<img\b[^>]*\bsrc="([^"]+)"[^>]*>/gi)) {
-      const src = match[1];
+    for (const match of html.matchAll(/<img\b[^>]*>/gi)) {
+      const tag = match[0];
+      const src = (tag.match(/\bsrc="([^"]+)"/) || [])[1] || "";
       if (!src.startsWith("/assets/")) continue;
       if (RASTER_EXT.test(src)) rasterSrcs.add(src);
       else if (CONTOUR_EXT.test(src)) contourSrcs.add(src);
+      if (!/\bwidth=/.test(tag) || !/\bheight=/.test(tag)) sizeSrcs.add(src);
     }
     if (html.includes("/assets/images/home/hero.jpg")) {
       rasterSrcs.add("/assets/images/home/hero.jpg");
@@ -666,8 +708,15 @@ async function optimizeImages(dist) {
     contourAfter += simplified.length;
   }
 
+  const sizes = new Map();
+  for (const src of sizeSrcs) {
+    const abs = path.join(dist, src.replace(/^\//, ""));
+    const size = await imageSize(abs);
+    if (size) sizes.set(src, size);
+  }
+
   for (const [file, html] of htmlByFile) {
-    const next = rewriteJsonLdImages(rewriteHtml(html, rasters, contours), rasters);
+    const next = rewriteJsonLdImages(rewriteHtml(html, rasters, contours, sizes), rasters);
     if (next !== html) fs.writeFileSync(file, next, "utf8");
   }
 

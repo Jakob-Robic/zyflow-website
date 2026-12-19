@@ -4,7 +4,7 @@
   "name": "EuroVelo 9 in Istria",
   "from": "Buje",
   "to": "Pula",
-  "title": "EuroVelo 9: Buje to Pula",
+  "title": "EuroVelo 9 by bike: Buje to Pula",
   "lede": "125 km across inland Istria, from Buje through Buzet and Pazin to Pula, up and down most of the way.",
   "intro": "EuroVelo 9 runs from the Baltic to the Adriatic, and its Croatian part crosses Istria. You start in Buje and ride inland through Grožnjan and Oprtalj to Buzet. From there the route turns south to Pazin and reaches its highest point, 436 m, around kilometre 80. The second half runs through Barban and Vodnjan to the sea at Pula, 125 km from the start. It is a hilly ride: about 1,040 m of climbing and as much descent.",
   "towns": {
@@ -30,5 +30,6 @@
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
   },
-  "card": "Across inland Istria from Buje to Pula, a hilly ride through Buzet and Pazin."
+  "card": "Across inland Istria from Buje to Pula, a hilly ride through Buzet and Pazin.",
+  "seoTitle": "EuroVelo 9 by bike in Istria: Buje to Pula | Zyflow"
 }

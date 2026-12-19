@@ -3,7 +3,7 @@
   "status": "published",
   "card": "Jakobova pot skozi Gorenjsko, od italijanske meje mimo Bleda do Ljubljane.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 7fea44f7 (elpatron.si serves only a large PDF that could not be read). da7c45d3: site gives no location; town is from data. ed83bcee: line reused from the Bled town page. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
-  "title": "Jakobova pot: od Žabnic do Ljubljane",
+  "title": "Jakobova pot s kolesom do Ljubljane",
   "lede": "137 km po Jakobovi poti skozi Gorenjsko, od italijanske meje mimo Bleda in navzdol do Ljubljane.",
   "intro": "Jakobova pot je slovenski del Camina, romarskih poti v Santiago de Compostela, to pa je njena kolesarska veja skozi Gorenjsko. Začneš na 802 m v Žabnicah, na italijanski strani meje, in pripelješ v Kranjsko Goro. Od tam pot zavije v dolino Radovne do najvišje točke, 865 m v Zgornji Radovni okoli 38. kilometra. Nato izgubljaš višino mimo Bleda, Radovljice, Kranja in Škofje Loke, vse do Ljubljane na 285 m. Na 137 km se povzpneš za približno 740 m in spustiš za približno 1.240 m. V Ljubljani se veja sreča z drugima dvema: z glavno vejo od Sežane skozi Ljubljano in Novo mesto do Brežic ter z vejo iz Prekmurja čez Štajersko.",
   "towns": {
@@ -50,5 +50,6 @@
     "adfcbcec": "Penzion z 10 sobami v mirnem delu Bleda, približno 150 metrov od jezera in smučišča Straža.",
     "7fea44f7": "Restavracija v Ljubljani, odprta od ponedeljka do srede od 11.00 do 20.00, od četrtka do sobote do 20.30, ob nedeljah pa od 11.00 do 15.00.",
     "ef29ee9b": "Ruševine gradu iz 15. stoletja na griču nad Fužinami (Fusine in Valromana), tik čez mejo v Italiji. Varoval je pot ter železarne zgornje savske doline."
-  }
+  },
+  "seoTitle": "Jakobova pot s kolesom, gorenjski krak, 137 km | Zyflow"
 }

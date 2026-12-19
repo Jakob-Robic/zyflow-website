@@ -6,7 +6,7 @@
   "to": "Pulj",
   "from_gen": "Buj",
   "to_gen": "Pulja",
-  "title": "EuroVelo 9: od Buj do Pulja",
+  "title": "EuroVelo 9 s kolesom do Pulja",
   "lede": "125 km po notranjosti Istre, od Buj skozi Buzet in Pazin do Pulja, večinoma gor in dol.",
   "intro": "EuroVelo 9 vodi od Baltika do Jadrana, njen hrvaški del pa prečka Istro. Začneš v Bujah in pelješ v notranjost skozi Grožnjan in Oprtalj do Buzeta. Od tam pot zavije proti jugu do Pazina in okoli 80. kilometra doseže najvišjo točko, 436 m. Druga polovica te skozi Barban in Vodnjan pripelje do morja v Pulju, 125 km od začetka. Pot je razgibana: približno 1.040 m vzpona in prav toliko spusta.",
   "towns": {
@@ -32,5 +32,6 @@
   "places": {
     "_note": "One line per place, keyed by the start of its id, written from the place's own website. None yet."
   },
-  "card": "Čez notranjost Istre od Buj do Pulja, razgibano skozi Buzet in Pazin."
+  "card": "Čez notranjost Istre od Buj do Pulja, razgibano skozi Buzet in Pazin.",
+  "seoTitle": "EuroVelo 9 s kolesom v Istri: od Buj do Pulja | Zyflow"
 }

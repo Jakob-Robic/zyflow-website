@@ -473,7 +473,7 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.equal(image(slJezerski), image(jezerski));
   assert.equal(
     prop(slJezerski, "og:image:alt"),
-    "Naslovna fotografija: Od Jezerskega vrha do Ankove planine"
+    "Naslovna fotografija: Jezerski vrh in Ankova planina s kolesom"
   );
   assert.equal(named(slJezerski, "twitter:image:alt"), prop(slJezerski, "og:image:alt"));
 
@@ -488,7 +488,7 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
     /^Z Zgornjega Jezerskega do razgledišča pod Malim vrhom: 17,3 km in 596 m vzpona\./
   );
   const slVirnik = read("sl/tours/spodnji-virnik.html");
-  assert.equal(title(slVirnik), "Spodnji Virnik in kamnolom lehnjaka | Zyflow");
+  assert.equal(title(slVirnik), "Spodnji Virnik in kamnolom lehnjaka s kolesom | Zyflow");
   assert.match(desc(slVirnik), /ekološke kmetije Spodnji Virnik: 9,4 km in 304 m vzpona/);
   assert.doesNotMatch(desc(slVirnik), /Kehnjak/);
 
@@ -506,11 +506,13 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   const homeLd = jsonLd(home);
   assert.deepEqual(
     homeLd["@graph"].map((node) => node["@type"]),
-    ["Organization", "WebSite", "MobileApplication", "WebPage", "FAQPage"]
+    ["Organization", "WebSite", "MobileApplication", "SoftwareApplication", "WebPage", "FAQPage"]
   );
   assert.equal(homeLd["@graph"][0].legalName, "HERKO d.o.o.");
+  assert.equal(homeLd["@graph"][3].isAccessibleForFree, true);
+  assert.equal(homeLd["@graph"][3].publisher["@id"], "https://www.zyflow.eu/#organization");
   // The FAQ in JSON-LD is the one the page shows.
-  const homeFaq = homeLd["@graph"][4].mainEntity;
+  const homeFaq = homeLd["@graph"][5].mainEntity;
   assert.ok(homeFaq.length > 0);
   for (const item of homeFaq) assert.ok(home.includes(item.name.replace(/&/g, "&amp;").replace(/'/g, "&#39;")) || home.includes(item.name), item.name);
 

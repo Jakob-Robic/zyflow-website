@@ -55,6 +55,13 @@
   line-height: var(--leading-h1);
 }
 
+.contact-hero__note {
+  margin: 0;
+  font-size: var(--type-small, 0.875rem);
+  line-height: 1.4;
+  color: var(--color-text-muted, var(--color-text-heading));
+}
+
 .contact-hero__line {
   margin: 0;
   font-size: var(--type-lead);

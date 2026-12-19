@@ -586,6 +586,18 @@ function cardMeta(idx, lang) {
     .join("");
 }
 
+/** Visible card title: featured loops from the locale, signed routes from their rider name. */
+function routeCardTitle(entry, lang) {
+  if (entry.source === "featured") {
+    const card = (CARD_TEXT[lang] || CARD_TEXT.en)[entry.index] || {};
+    return card.title || entry.slug;
+  }
+  const ends = entry.ends ? entry.ends(lang) : { from: entry.from, to: entry.to };
+  const named = ends.written && !hasCode(ends.written) ? ends.written : riderName({ code: entry.code, name: ends.name || entry.name }, lang);
+  const base = towns.spokenName(named || stripCodes(ends.name || entry.name) || `${ends.from} → ${ends.to}`);
+  return sharedName(base, lang) ? `${base}: ${ends.from} → ${ends.to}` : base;
+}
+
 /** Card for one route. Featured loops read their words from the locale (tours.cards.<n>); signed routes from their data. */
 function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = "" } = {}) {
   const href = entry.href(lang);
@@ -622,11 +634,7 @@ function renderRouteCard(entry, lang, { lazy = false, attrs = true, classes = ""
   const t = text(lang);
   // No dash in page text (brand rule): "D2: Rateče → Ljubljana", the ends in the page's language.
   const ends = entry.ends ? entry.ends(lang) : { from: entry.from, to: entry.to };
-  // The route's name as riders know it, never its network code (Jakob, 2026-12-11).
-  const named = ends.written && !hasCode(ends.written) ? ends.written : riderName({ code: entry.code, name: ends.name || entry.name }, lang);
-  const base = towns.spokenName(named || stripCodes(ends.name || entry.name) || `${ends.from} → ${ends.to}`);
-  // Two pages of one route (both halves of the Sava Cycle Route) tell their cards apart by the ends.
-  const title = sharedName(base, lang) ? `${base}: ${ends.from} → ${ends.to}` : base;
+  const title = routeCardTitle(entry, lang);
   const where = [placeLabel("region", entry.region, lang), placeLabel("country", entry.country, lang)].filter(Boolean).join(", ");
   // The route's cover (photo or map of the line) in the card's media slot, as on the featured loops.
   const media = entry.cover
@@ -839,6 +847,7 @@ module.exports = {
   renderCrumbs,
   crumbsLd,
   renderRouteCard,
+  routeCardTitle,
   cardMeta,
   renderFilterGroups,
   filterOptions,

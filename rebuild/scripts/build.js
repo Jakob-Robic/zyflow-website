@@ -84,6 +84,7 @@ const {
   renderCrumbs,
   renderRouteCard,
   renderTownsOnRoute,
+  routeCardTitle,
   routeCrumbs,
   routeEntriesFor,
 } = require("./routes-places");
@@ -833,10 +834,16 @@ function injectGuides(html, page, locale, messages) {
     );
 }
 
-function galleryFigure(src) {
+function galleryAlt(route, index, locale, messages) {
+  const alts = getByPath(messages, `routes.${route.slug}.galleryAlts`);
+  if (Array.isArray(alts) && alts[index]) return alts[index];
+  return "";
+}
+
+function galleryFigure(src, alt = "") {
   if (!src) return "";
   return `<figure class="tour-article__figure">
-        <img src="${src}" alt="" />
+        <img src="${src}" alt="${escapeAttr(alt)}" />
       </figure>`;
 }
 
@@ -845,8 +852,8 @@ function galleryFigure(src) {
  * page; Jakob, 2026-11-30, confirmed 2026-12-01). Town photos are never borrowed (they belong
  * to their town page), so a route without a gallery keeps the slot empty.
  */
-function tourIntroFigure(route) {
-  return galleryFigure(route.gallery[0]);
+function tourIntroFigure(route, locale, messages) {
+  return galleryFigure(route.gallery[0], galleryAlt(route, 0, locale, messages));
 }
 
 function renderTourMore(slug) {
@@ -994,9 +1001,9 @@ function injectTourContent(html, routeSlug, locale = DEFAULT_LOCALE, messages = 
       .replaceAll("__COVER__", route.cover.replace(/^\.\//, "/"))
       .replaceAll("__GPX__", gpxHref)
       .replaceAll("__ROUTE_JSON__", routeJson)
-      .replaceAll("__GALLERY_0__", tourIntroFigure(route, locale))
-      .replaceAll("__GALLERY_1__", galleryFigure(route.gallery[1]))
-      .replaceAll("__GALLERY_2__", galleryFigure(route.gallery[2]));
+      .replaceAll("__GALLERY_0__", tourIntroFigure(route, locale, messages))
+      .replaceAll("__GALLERY_1__", galleryFigure(route.gallery[1], galleryAlt(route, 1, locale, messages)))
+      .replaceAll("__GALLERY_2__", galleryFigure(route.gallery[2], galleryAlt(route, 2, locale, messages)));
 
   hero = replaceTokens(hero);
   body = replaceTokens(body);
@@ -1232,6 +1239,7 @@ function webPageLd(page, locale, messages, type = "WebPage", extra = {}) {
 /** The site itself and the app, on the home page: what AI answers about "Zyflow" start from. */
 function homeLd(page, locale, messages) {
   const description = getByPath(messages, "meta.pages.home.description") || "";
+  const stores = [appStoreUrlForLocale(locale), PLAY_STORE_URL];
   return [
     {
       "@type": "WebSite",
@@ -1250,8 +1258,67 @@ function homeLd(page, locale, messages) {
       operatingSystem: "iOS, Android",
       applicationCategory: "TravelApplication",
       offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
-      installUrl: [appStoreUrlForLocale(locale), PLAY_STORE_URL],
+      installUrl: stores,
       publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": `${SITE_ORIGIN}/#software`,
+      name: "Zyflow",
+      ...(description ? { description } : {}),
+      url: absoluteUrl(page.path, locale),
+      operatingSystem: "iOS, Android",
+      applicationCategory: "TravelApplication",
+      isAccessibleForFree: true,
+      offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
+      installUrl: stores,
+      downloadUrl: stores,
+      publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+    },
+  ];
+}
+
+function homePath(locale) {
+  return locale === DEFAULT_LOCALE ? "/" : `/${locale}`;
+}
+
+function businessSectionCrumbs(page, locale, messages) {
+  const section =
+    page.id === "business-stays"
+      ? getByPath(messages, "businessStays.hero.crumb")
+      : page.id === "business-places"
+        ? getByPath(messages, "businessPlaces.hero.label")
+        : getByPath(messages, "businessDestinations.hero.label");
+  return [
+    { name: getByPath(messages, "chrome.nav.links.home") || "Home", path: homePath(locale) },
+    { name: getByPath(messages, "chrome.nav.links.business") || "For businesses", path: localizedPath("/business", locale) },
+    { name: section || page.id, path: localizedPath(page.path, locale, page), current: true },
+  ];
+}
+
+function toursCollectionNodes(page, locale, messages) {
+  const url = absoluteUrl(page.path, locale);
+  const entries = routeEntriesFor(locale);
+  return [
+    crumbsLd(
+      [
+        { name: getByPath(messages, "chrome.nav.links.home") || "Home", path: homePath(locale) },
+        { name: getByPath(messages, "chrome.nav.links.tours") || "Routes", path: localizedPath("/tours", locale), current: true },
+      ],
+      SITE_ORIGIN,
+      `${url}#breadcrumb`
+    ),
+    webPageLd(page, locale, messages, "CollectionPage", { mainEntity: { "@id": `${url}#routes` } }),
+    {
+      "@type": "ItemList",
+      "@id": `${url}#routes`,
+      numberOfItems: entries.length,
+      itemListElement: entries.map((entry, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: routeCardTitle(entry, locale),
+        url: absoluteUrl(`/tours/${entry.slug}`, locale),
+      })),
     },
   ];
 }
@@ -1261,7 +1328,7 @@ function structuredData(page, locale, messages, html = "") {
   if (page.id === "home") {
     const url = absoluteUrl(page.path, locale);
     graph.push(...homeLd(page, locale, messages));
-    graph.push(webPageLd(page, locale, messages, "WebPage", { about: { "@id": `${SITE_ORIGIN}/#app` } }));
+    graph.push(webPageLd(page, locale, messages, "WebPage", { about: { "@id": `${SITE_ORIGIN}/#software` } }));
     const faq = faqPageLd(url, faqFromSection(html, "home.faq"));
     if (faq) graph.push(faq);
     return { "@context": "https://schema.org", "@graph": graph };
@@ -1271,13 +1338,35 @@ function structuredData(page, locale, messages, html = "") {
     return { "@context": "https://schema.org", "@graph": graph };
   }
   if (BUSINESS_FAQ_SECTIONS[page.id]) {
+    if (page.id === "business-stays" || page.id === "business-places" || page.id === "business-destinations") {
+      graph.push(crumbsLd(businessSectionCrumbs(page, locale, messages), SITE_ORIGIN, `${absoluteUrl(page.path, locale)}#breadcrumb`));
+    }
     graph.push(webPageLd(page, locale, messages));
     const faq = faqPageLd(absoluteUrl(page.path, locale), faqFromSection(html, BUSINESS_FAQ_SECTIONS[page.id]));
     if (faq) graph.push(faq);
     return { "@context": "https://schema.org", "@graph": graph };
   }
   if (page.id === "contact") {
-    graph.push(webPageLd(page, locale, messages, "ContactPage"));
+    const contact = webPageLd(page, locale, messages, "ContactPage");
+    contact.contactPoint = [
+      {
+        "@type": "ContactPoint",
+        email: "hello@zyflow.eu",
+        contactType: "sales",
+        description: getByPath(messages, "contact.hero.emailNote") || "Listings, partnerships and press",
+      },
+      {
+        "@type": "ContactPoint",
+        email: "support@zyflow.eu",
+        contactType: "customer support",
+        description: getByPath(messages, "contact.hero.supportNote") || "App help and account support",
+      },
+    ];
+    graph.push(contact);
+    return { "@context": "https://schema.org", "@graph": graph };
+  }
+  if (page.id === "tours") {
+    graph.push(...toursCollectionNodes(page, locale, messages));
     return { "@context": "https://schema.org", "@graph": graph };
   }
   const guideNodes = guideStructuredNodes(

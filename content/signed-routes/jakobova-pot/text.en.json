@@ -3,7 +3,7 @@
   "card": "From near Brežice through Novo mesto, Ljubljana and the Karst to Trieste.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Start named Brežice (data start: Slovenska vas, in the municipality of Brežice); end Trieste (data: Trst). Kilometres run from Slovenska vas (km 0) to Trieste, as in data.json. Place lines written from data only: 5b7420a7 (Kavarna Napoleon: ninine-tortice.si has an expired certificate and could not be read). Sight lines from Wikipedia or well-known facts: 16ed0ae7, cdc56d81, 0ad5998c, 19cf5392. Lines reused from other route pages: ddbbc7d6, ed8b5cae, 8ca836cf, 27d3ca88, bbdeb1d1, 508f6961, 3789a578. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "name": "Jakobova pot, main line",
-  "title": "Jakobova pot: Brežice to Trieste",
+  "title": "Jakobova pot by bike: Brežice to Trieste",
   "lede": "299 km on the Camino, from Slovenska vas near Brežice through Novo mesto and Ljubljana, then over the Karst to Trieste.",
   "intro": "The Jakobova pot is Slovenia's part of the Camino, the pilgrim ways to Santiago de Compostela, and this is its main cycle line. You start at 172 m in Slovenska vas near Brežice and ride west through Kostanjevica na Krki, Novo mesto and Trebnje, reaching Ljubljana around kilometre 150. The second half takes you on through Vrhnika, Logatec and Postojna to the high point, 667 m at Strmca around kilometre 225. From there you drop across the Karst past Sežana and finish in Trieste at 57 m, 299 km and about 3,310 m of climbing later. In Ljubljana the line meets the other two arms, each with its own page: the Gorenjska arm from Žabnice past Kranjska Gora and Bled, and the Prekmurje and Štajerska arm through Celje and Ptuj to Kobilje.",
   "towns": {
@@ -48,5 +48,6 @@
     "3789a578": "The castle on the hill above Ljubljana's old town. You can walk up or take the funicular.",
     "0ad5998c": "A castle built into the mouth of a cave, halfway up a high cliff.",
     "19cf5392": "The remains of a Roman theatre from the first century AD, at the foot of the old town of Trieste."
-  }
+  },
+  "seoTitle": "Jakobova pot by bike: Brežice to Trieste, 299 km | Zyflow"
 }

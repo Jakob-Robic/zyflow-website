@@ -3,7 +3,7 @@
   "card": "From Ljubljana through the Savinja valley, Celje and Ptuj to Kobilje in Prekmurje.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. Kilometres run from Ljubljana (km 0) to Kobilje, as in data.json. Place lines written from data only: d14e4859 and 45b98553 (grof.eu shows only a security check page), 4ef07aaf (Pušn šank: Facebook page), f08f95b2 (Pomaranča: not checked against its website yet), c12a4918 (Zbelovo Castle: no website or Wikipedia entry), e737e7b3 (Železne Dveri: no website or Wikipedia entry). Sight lines from Wikipedia: 1da6ed85, df9d22c1. Lines reused from other route pages: ed8b5cae, 8ca836cf, 1a90d755, bbdeb1d1, 3789a578, 82a1678a. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "name": "Jakobova pot, Prekmurje arm",
-  "title": "Jakobova pot: Ljubljana to Kobilje",
+  "title": "Jakobova pot by bike: Ljubljana to Kobilje",
   "lede": "261 km on the Camino, from Ljubljana through the Savinja valley, Celje and Ptuj to Kobilje in Prekmurje.",
   "intro": "The Jakobova pot is Slovenia's part of the Camino, the pilgrim ways to Santiago de Compostela, and this arm links Ljubljana with Štajerska and Prekmurje. You leave Ljubljana at 297 m and head north through Medvode and Komenda to Kamnik. Then you climb to the high point, 674 m at Češnjice v Tuhinju around kilometre 55, and drop to Vransko. The Savinja valley takes you through Žalec to Celje at kilometre 106. Past Slovenske Konjice and Poljčane you reach Ptuj at kilometre 179, then Ormož and Ljutomer, and the last stretch crosses the flat Prekmurje plain to Kobilje at 209 m. In 261 km you climb about 1,520 m. In Ljubljana this arm meets the main line from Brežice to Trieste and the Gorenjska arm, each with its own page.",
   "towns": {
@@ -48,5 +48,6 @@
     "82a1678a": "The castle on the hill above Ptuj and the Drava, now home to the regional museum.",
     "e737e7b3": "A historic site near Ljutomer, 25 metres from the route.",
     "f08f95b2": "A restaurant in Ptuj, 44 metres from the route."
-  }
+  },
+  "seoTitle": "Jakobova pot by bike: Ljubljana to Kobilje | Zyflow"
 }
