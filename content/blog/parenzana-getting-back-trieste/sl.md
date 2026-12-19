@@ -20,9 +20,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Parenzane od Poreča nazaj do Trsta s povezavami z avtobusom in trajektom ob obali"
-  credit: Zyflow
-  licence: own
+  alt: "Kolesarska pot Parenzana pod starim kamnitim železniškim mostom pri Rabujezu blizu Trsta."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rabuiese,_overpass_over_former_Parenzana_route_01.jpg"
 facts:
   bestSeason: "mar.–nov. (Bike-Bus, konci tedna)"
 sources:

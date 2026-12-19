@@ -21,9 +21,10 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Gorenjske s pitniki na Bledu, v Kranjski Gori, Radovljici, Kranju in Bohinju ob savskih poteh"
-  credit: Zyflow
-  licence: own
+  alt: "Obloženo potovalno kolo ob starem kamnitem vodnjaku na Linhartovem trgu v Radovljici."
+  credit: "lienyuan lee via Wikimedia Commons"
+  licence: cc-by-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Town_Square_Radovljica_%E6%8B%89%E5%A4%9A%E5%A4%AB%E5%88%A9%E6%9F%A5%E5%B0%8F%E9%8E%AE%E5%BB%A3%E5%A0%B4_-_panoramio.jpg"
 facts:
   bestSeason: apr.–okt.
 sources:

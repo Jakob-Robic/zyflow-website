@@ -21,9 +21,10 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Map of Gorenjska with drinking water points in Bled, Kranjska Gora, Radovljica, Kranj and Bohinj along the Sava routes"
-  credit: Zyflow
-  licence: own
+  alt: "A loaded touring bike parked by the old stone fountain on Linhartov trg in Radovljica."
+  credit: "lienyuan lee via Wikimedia Commons"
+  licence: cc-by-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Town_Square_Radovljica_%E6%8B%89%E5%A4%9A%E5%A4%AB%E5%88%A9%E6%9F%A5%E5%B0%8F%E9%8E%AE%E5%BB%A3%E5%A0%B4_-_panoramio.jpg"
 facts:
   bestSeason: Apr–Oct
 sources:

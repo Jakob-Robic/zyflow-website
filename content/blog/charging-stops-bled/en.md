@@ -21,9 +21,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride on Zyflow route data: Charging stops around Bled"
-  credit: Zyflow
-  licence: own
+  alt: "Lake Bled with the island church and Bled Castle on its cliff on a calm summer morning."
+  credit: "Julien Seguinot via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Lake_Bled_and_Castle_(50209049471).jpg"
 facts:
   bestSeason: Apr–Oct
   charge: Lesce and Moste, Schuko sockets

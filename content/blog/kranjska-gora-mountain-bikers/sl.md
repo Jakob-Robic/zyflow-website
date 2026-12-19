@@ -22,9 +22,10 @@ tags:
   - repairs
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid gorsko-kolesarskih krogov okoli Kranjske Gore, od Tromeje in Blekove planine do Krnice"
-  credit: Zyflow
-  licence: own
+  alt: "Kranjska Gora poleti, nad krajem sedežnica in travnato pobočje Vitranca, okoli pa gozdnate gore."
+  credit: "benj500 via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranjska_Gora-2736049.jpg"
 facts:
   distanceKm: 26.7
   climbM: 713

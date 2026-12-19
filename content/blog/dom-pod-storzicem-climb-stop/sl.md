@@ -22,9 +22,10 @@ tags:
   - huts
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti iz Tržiča po Lomski dolini skozi Grahovše do Doma pod Storžičem"
-  credit: Zyflow
-  licence: own
+  alt: "Storžič se dviga nad polji in kolovozom pri Preddvoru v jasnem poletnem jutru."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:View_of_Storzic_from_the_road_betwen_Preddor_and_Breg_ob_Kokri_01.jpg"
 facts:
   distanceKm: 18.1
   climbM: 650

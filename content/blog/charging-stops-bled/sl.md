@@ -21,9 +21,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid ture po podatkih Zyflow: Polnjenje e-koles okoli Bleda"
-  credit: Zyflow
-  licence: own
+  alt: "Blejsko jezero z otoško cerkvijo in Blejskim gradom na pečini v mirnem poletnem jutru."
+  credit: "Julien Seguinot via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Lake_Bled_and_Castle_(50209049471).jpg"
 facts:
   bestSeason: Apr–Oct
   charge: Lesce in Moste, vtičnici Schuko

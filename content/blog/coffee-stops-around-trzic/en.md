@@ -23,9 +23,10 @@ tags:
   - huts
 hero:
   src: images/hero.jpg
-  alt: "Map of coffee stops in and around Tržič, with the Tržičanka, Dobrča and Dom pod Storžičem routes"
-  credit: Zyflow
-  licence: own
+  alt: "The rooftops and church towers of Tržič between forested hills, seen from the road to Ljubelj."
+  credit: "Matijap via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Trzic_09_2009.jpg"
 facts:
   bestSeason: Apr–Oct
   eat: Tržič square, Podljubelj, two mountain huts

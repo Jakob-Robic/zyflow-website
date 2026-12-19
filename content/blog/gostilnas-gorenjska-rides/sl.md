@@ -21,9 +21,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Gorenjske od Rateč do Cerkelj, z družinskimi gostilnami ob Savski kolesarski poti in poteh okoli Bleda in Bohinja"
-  credit: Zyflow
-  licence: own
+  alt: "Pročelje Gostilne Lectar na Linhartovem trgu v Radovljici v sončnem dnevu."
+  credit: "lienyuan lee via Wikimedia Commons"
+  licence: cc-by-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Lectar_Gostilna_%E8%90%8A%E5%85%8B%E5%A1%94%E7%88%BE%E9%A3%AF%E5%BA%97_-_panoramio.jpg"
 facts:
   bestSeason: maj–sep
   eat: Bled, Radovljica, Bohinj, Kranjska Gora, Cerklje
