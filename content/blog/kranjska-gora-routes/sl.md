@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: kranjska-gora-routes
 slug: kolesarske-poti-kranjska-gora
 title: Kolesarske poti v Kranjski Gori
 seoTitle: "Kolesarske poti Kranjska Gora: zemljevid, MTB, bike park"
 description: "Kolesarske poti v Kranjski Gori, od ravne poti po dolini do gozdnih vzponov, gorskih poti in bike parka: katera tura je zate in kje se ustaviti."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -34,6 +34,8 @@ facts:
   bestSeason: May–Sep
   eat: Gostilna pri Martinu
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: municipality
     note: "Krog po dolini (47,7 km, 310 m, lahka pot, nekdanja proga, zaprta 1966), pot Rateče, Tromeja, Vrata in Krma, izposoja koles in čelada po straneh kranjska-gora.si, prebrano 18. 12. 2026."
   - kind: municipality
@@ -46,8 +48,10 @@ relatedPosts:
   - radovna-valley
   - kranjska-gora-villach
   - bled-bohinj
+  - kranjska-gora-mountain-bikers
+  - vrsic-pass-bike
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov poti turistične organizacije Kranjska Gora in podatkov Zyflow, pred objavo ga Jakob prevozi in preveri."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov poti turistične organizacije Kranjska Gora in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
 Kolesarske poti v Kranjski Gori se začnejo na lahki poti po stari železniški progi, od tam pa se vzpnejo v stranske doline, na gozdne ceste in po progah bike parka. Kraj leži na vrhu Zgornjesavske doline, blizu Avstrije in Italije, zato v enem dnevu prevoziš tri države. Tu so poti razvrščene po tem, kakšen dan si želiš, z zemljevidom in postanki za vsako.
@@ -65,7 +69,7 @@ Kolesarske poti v Kranjski Gori se začnejo na lahki poti po stari železniški 
 
 ## Pot po dolini
 
-Lahka tura, zaradi katere pride večina. Turistična organizacija jo imenuje kolesarska pot Jureta Robiča, del državne poti D2. Pelje po trasi stare železnice, zaprte leta 1966, od Jesenic do mejnega prehoda Rateče, okoli 28 km.
+Lahka tura, zaradi katere pride večina. Turistična organizacija jo imenuje kolesarska pot Jureta Robiča, del državne Savske kolesarske poti. Pelje po trasi stare železnice, zaprte leta 1966, od Jesenic do mejnega prehoda Rateče, okoli 28 km.
 
 Krog turistične organizacije se začne na parkirišču pred Slovenskim planinskim muzejem v Mojstrani: 47,7 km, 310 m vzpona, lahka pot, tri do pet ur. Večinoma je asfaltirana, na začetku je kratek makadamski del. V Kranjski Gori pot nekaj časa teče po cesti, v Ratečah prečkaš glavno cesto proti Italiji, skok do jezera Jasna pa pelje po glavni cesti proti Vršiču. Na teh treh mestih bodi pozoren.
 
@@ -98,6 +102,8 @@ Greš čez mejo? Tura do [Beljaka](/sl/kolesarjenje/avstrija/beljak) pelje skozi
 - **Trgovine s kolesi.** Sport point in Športna točka v Kranjski Gori, ob dolini pa še javna servisna stojala.
 
 Odpri Kranjsko Goro v Zyflow in na zemljevidu vidiš vse nastanitve, postanke, pitne vode in polnilnice.
+
+Preberi še: [Kranjska Gora za gorske kolesarje](/blog/key:kranjska-gora-mountain-bikers) in [Vršič s kolesom: kdaj in kako](/blog/key:vrsic-pass-bike).
 
 :::faq
 ### Ali ima Kranjska Gora kolesarsko pot?

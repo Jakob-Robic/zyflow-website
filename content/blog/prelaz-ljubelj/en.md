@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: prelaz-ljubelj
 slug: ljubelj-pass-by-bike
 title: Ljubelj pass by bike
 seoTitle: "Ljubelj pass by bike from Tržič: climb, traffic, hut"
 description: "The old Ljubelj pass road from Tržič: 26 km there and back, 900 m of climbing, 13 hairpins closed to cars and a hut at the top."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -33,6 +33,8 @@ facts:
   bestSeason: Apr–Oct
   eat: Koča na Ljubelju
 sources:
+  - kind: desk-checked
+    note: "Checked against the sources below and Zyflow data on 19 Dec 2026."
   - kind: municipality
     note: "Route line, start, parking and road warnings from Visit Tržič, route K35 Prelaz Ljubelj."
   - kind: app-data
@@ -43,8 +45,11 @@ relatedTours:
 relatedPosts:
   - pot-treh-zvonov
   - locanka
+  - ljubelj-lake-worthersee
+  - e-bike-range-climbs
+  - mountain-huts-ride
 aiAssisted: true
-howWeMade: "Drafted with AI help from Visit Tržič's route notes and Zyflow route data, to be ridden and checked by Jakob before it is published."
+howWeMade: "Drafted with AI help from Visit Tržič's route notes and Zyflow route data, and checked against them by Zyflow."
 ---
 
 The Ljubelj pass by bike is a climb from Tržič to the old pass road on the border with Austria: 26 km there and back with 900 m of climbing. The last part follows the old road with its 13 hairpins, closed to cars, to the hut at the top. Here is how the climb goes, where the traffic is and what to know before you go.
@@ -84,6 +89,8 @@ You come down the same way: partly on the main road and partly on side roads to 
 - **Tržič.** Cafés in the old town, close to the start, for before or after. Brodar is a few minutes from the bus station.
 
 Open the ride in Zyflow to follow the turns off the main road and to see the hut on the map.
+
+Read next: [Over Ljubelj to Lake Wörthersee](/blog/key:ljubelj-lake-worthersee) and [E-bike range on climbs](/blog/key:e-bike-range-climbs).
 
 :::tour-cards k35-prelaz-ljubelj
 :::

@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: kranjska-gora-villach
 slug: kranjska-gora-beljak-s-kolesom
 title: Iz Kranjske Gore v Beljak
-seoTitle: "Kranjska Gora–Beljak s kolesom: pot čez Rateče in Trbiž"
+seoTitle: "Iz Kranjske Gore v Beljak s kolesom: čez Rateče"
 description: "Iz Kranjske Gore v Beljak s kolesom: okoli 52 km čez Rateče in Trbiž, po stari progi in poti Alpe Adria, večinoma navzdol. Kako nazaj."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -31,6 +31,8 @@ facts:
   bestSeason: May–Sep
   eat: Trbiž
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: municipality
     note: "Pot po nekdanji progi Trbiž–Jesenice, meja na 847 m, nadaljevanje proti Trbižu in odcep za Belopeška jezera po kranjska-gora.si (strani D-2 in Tromeja), prebrano 18. 12. 2026."
   - kind: app-data
@@ -41,8 +43,10 @@ relatedPosts:
   - kranjska-gora-routes
   - radovna-valley
   - ride-train-back-gorenjska
+  - tarvisio-bled-bike
+  - villach-faaker-see-bike
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov poti turistične organizacije Kranjska Gora, ÖBB in podatkov Zyflow, pred objavo ga Jakob prevozi in preveri."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov poti turistične organizacije Kranjska Gora, ÖBB in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
 Tura Kranjska Gora–Beljak s kolesom pelje skozi tri države: po stari železniški progi do Rateč, čez mejo v Trbiž in nato po poti Alpe Adria Radweg proti severu do Beljaka ob Dravi. Tura je dolga okoli 52 km, po Ratečah pa večinoma izgubljaš višino, od 850 m do 501 m v Beljaku. Tu izveš, kako pot poteka in kako se vrneš.
@@ -91,6 +95,8 @@ Južno od Beljaka so ruševine gradu Federaun 240 m od poti. V središče Beljak
 - **Beljak.** La Mattina, 210 m od poti Alpe Adria Radweg, streže kavo in pecivo med tednom od 8.00 do 17.00, ob sobotah do 14.00. Nastanitve in trgovine s kolesi najdeš na naši [strani o Beljaku](/sl/kolesarjenje/avstrija/beljak).
 
 Odpri turo v Zyflow in na zemljevidu vidiš postanke, pitne vode in polnilnice v vseh treh državah.
+
+Preberi še: [Iz Trbiža na Bled s kolesom](/blog/key:tarvisio-bled-bike) in [Beljak in Baško jezero s kolesom](/blog/key:villach-faaker-see-bike).
 
 :::faq
 ### Koliko je s kolesom iz Kranjske Gore do Beljaka?

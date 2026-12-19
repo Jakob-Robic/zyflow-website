@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: bled-bohinj
 slug: bled-bohinj-kolesarska-steza
-title: "Bled–Bohinj: steza ali cesta?"
-seoTitle: "Bled–Bohinj kolesarska steza: potek, zapore, cesta"
+title: "Z Bleda v Bohinj: steza ali cesta?"
+seoTitle: "Kolesarska steza Bled Bohinj: potek, zapore, cesta"
 description: "Nova kolesarska povezava Bled–Bohinj: okoli 28 km ob Savi Bohinjki, večinoma stran od avtomobilov. Kje pelje in kdaj še pride v poštev cesta."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -32,6 +32,8 @@ facts:
   eat: Gostilnica Štrud'l, Bohinjska Bistrica
   charge: Tri javne polnilnice v Bohinju; GALA IN v Lescah pri Bledu
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: municipality
     note: "Novica Vlade RS, 17. 7. 2026: okoli 20 km nove povezave Bled–Bohinjska Bistrica, 28 km do Bohinjskega jezera, večinoma ločeno od prometa, prej prometne in precej ozke ceste, sanacija plazu pri Obrnem."
   - kind: municipality
@@ -53,8 +55,10 @@ relatedTours:
 relatedPosts:
   - charging-stops-bled
   - gorenjska-weekend
+  - bike-rental-bled
+  - blejcanka-loop-around-bled
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz uradnih novic o novi povezavi, turistične strani Bohinja in Zyflow strani krajev, pred objavo ga Jakob prevozi in preveri."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz uradnih novic o novi povezavi, turistične strani Bohinja in Zyflow strani krajev, Zyflow ga je preveril z njimi."
 ---
 
 Z Bleda v Bohinj si s kolesom včasih moral po glavni cesti. Od 15. julija 2026 je tu nova kolesarska steza Bled–Bohinj: okoli 20 km od Bleda do Bohinjske Bistrice, skupaj z obstoječo potjo do Bohinjskega jezera pa okoli 28 km. Večinoma pelje stran od avtomobilov, ob Savi Bohinjki. Kratek odgovor je torej steza. Tu izveš, kje pelje, kaj je bilo prvo poletje zaprto in kdaj še prideš na cesto.
@@ -106,6 +110,8 @@ V Bohinjski Bistrici se nova steza priključi obstoječi bohinjski poti. Novica 
 Odpiralni časi so z naših strani krajev, preverjenih 17. novembra 2026. Prostor za kolesa še ni potrjen nikjer. Celotne sezname najdeš na straneh [Bled s kolesom](/sl/kolesarjenje/bled) in [Bohinj s kolesom](/sl/kolesarjenje/bohinj).
 
 Želiš daljši dan? Označena [kolesarska pot Bled–Bohinj](/sl/tours/g2-lesce-most-na-soci) iz Bohinjske Bistrice nadaljuje do Soriške planine in Sorice, 53 km in 1.020 m od Radovljice. Odpri Zyflow, da vidiš polnilnice, vodo in gostilne ob dolini.
+
+Preberi še: [Polnjenje e-koles okoli Bleda](/blog/key:charging-stops-bled) in [Izposoja koles na Bledu](/blog/key:bike-rental-bled).
 
 :::tour-cards blejcanka
 :::

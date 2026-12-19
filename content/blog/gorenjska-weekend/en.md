@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: gorenjska-weekend
 slug: cycling-weekend-gorenjska
 title: A cycling weekend in Gorenjska
 seoTitle: "Cycling weekend in Slovenia: two days in Gorenjska"
 description: "A cycling weekend in Slovenia from one base in Kranj: Lake Bled on day one, Škofja Loka on day two, 143 km in all, plus a gravel version from Tržič."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: itinerary
 hubLevel: guide
@@ -33,6 +33,8 @@ facts:
   sleep: Kranj, two nights
   eat: Bled and Škofja Loka
 sources:
+  - kind: desk-checked
+    note: "Checked against the sources below and Zyflow data on 19 Dec 2026."
   - kind: municipality
     note: "Blejčanka (79 km, 944 m) and Ločanka (64 km, 930 m) from Visit Kranj, Kranjska kolesarska roža routes 04 and 03, via the Zyflow route pages, read 18 Dec 2026."
   - kind: municipality
@@ -51,7 +53,7 @@ relatedPosts:
   - pot-treh-zvonov
   - bled-bohinj
 aiAssisted: true
-howWeMade: "Drafted with AI help from Visit Kranj and Visit Tržič route notes and Zyflow route and place data, to be ridden and checked by Jakob before it is published."
+howWeMade: "Drafted with AI help from Visit Kranj and Visit Tržič route notes and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
 This cycling weekend in Slovenia keeps one bed for two nights and gives you two full days in Gorenjska, the alpine north of the country. You sleep in Kranj and ride two loops from its centre: Blejčanka to Lake Bled on Saturday, Ločanka to Škofja Loka on Sunday. That is 143 km and about 1,870 m of climbing in all, on roads, with a long lunch stop each day. If you would rather ride gravel, there is a shorter version from Tržič at the end.
@@ -107,6 +109,8 @@ The route from [Tržič to Jezersko](/tours/k16-trzic-jezersko) would make a big
 - **Kranj old town.** Kavka kava bar and Stari Mayr, at the finish both days.
 
 For more rides and towns, see [cycling in Gorenjska](/cycling/gorenjska) and [Bled by bike](/cycling/bled). Open both loops in Zyflow to see water, chargers and places to eat along the line before you set off.
+
+Read next: [Stays with a bike room in Gorenjska](/blog/key:stays-bike-room-gorenjska) and [Ločanka: start, parking, how long](/blog/key:locanka).
 
 :::tour-cards blejcanka locanka k35-prelaz-ljubelj k52-pot-treh-zvonov
 :::

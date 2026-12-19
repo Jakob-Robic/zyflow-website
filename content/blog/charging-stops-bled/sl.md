@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: charging-stops-bled
 slug: polnjenje-e-kolesa-bled
 title: Polnjenje e-koles okoli Bleda
 seoTitle: "Polnjenje e-kolesa na Bledu: kje priklopiš baterijo"
 description: "Kje napolniš e-kolo okoli Bleda: kamp ob jezeru, dve brezplačni vtičnici v gostilnah v Lescah in na Mostah ter hotel v Žirovnici."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-20
+dateUpdated: 2026-12-20
 author: jakob-robic
 type: spot-list
 hubLevel: guide
@@ -28,6 +28,8 @@ facts:
   bestSeason: Apr–Oct
   charge: Lesce in Moste, vtičnici Schuko
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: app-data
     note: "Mesta za polnjenje, vrsta vtičnice, brezplačna uporaba, upravljavec, naslovi in polnjenje e-koles v nastanitvah iz krajev Zyflow (pois, samo objavljeni), do približno 4,5 km od središča Bleda, prebrano 18. 12. 2026."
   - kind: app-data
@@ -38,8 +40,10 @@ relatedPosts:
   - e-bike-range-climbs
   - bled-bohinj
   - ride-train-back-gorenjska
+  - charging-e-bike-way
+  - blejcanka-loop-around-bled
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov o krajih v Zyflow, pred objavo Jakob preveri vsak kraj na licu mesta."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov o krajih v Zyflow, Zyflow ga je preveril z njimi."
 ---
 
 Polnjenje e-kolesa na Bledu je težje, kot bi pričakoval glede na to, koliko kolesarjev je tu. V naših podatkih mesta za polnjenje niso ob jezeru, ampak na robu kraja: eno je v kampu na zahodnem koncu jezera, ostala so nekaj kilometrov vzhodno, v Lescah, na Mostah in v Žirovnici. Seznam je za vse, ki z e-kolesom krožijo okoli jezera ali vozijo [Blejčanko](/sl/tours/blejcanka), vsi kraji pa so iz Zyflowovih podatkov o krajih. Nobenega še nismo preverili na licu mesta, zato preberi opombe pri vsakem.
@@ -93,6 +97,8 @@ Naši podatki na samem bregu jezera ne kažejo javne polnilnice za e-kolesa. Bat
 - Če spiš ob jezeru, najprej vprašaj svojo nastanitev. Naši podatki kažejo le nastanitve, ki polnjenje e-koles navajajo.
 
 V naših podatkih blizu Bleda še ni kavarne z vtičnico za kolesarje. Če zanjo veš, piši na support@zyflow.eu. Če je kraj tvoj, ga [dodaj v Zyflow](/sl/business/places).
+
+Preberi še: [Kje napolniti e-kolo na poti](/blog/key:charging-e-bike-way) in [Blejčanka: krog okoli Bleda](/blog/key:blejcanka-loop-around-bled).
 
 :::faq
 ### Kje lahko napolnim e-kolo na Bledu?

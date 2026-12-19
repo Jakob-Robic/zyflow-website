@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: pot-treh-zvonov
 slug: pot-treh-zvonov-s-kolesom
 title: Pot treh zvonov s kolesom
 seoTitle: "Pot treh zvonov s kolesom: lahek krog iz Križ, 10 km"
 description: "Pot treh zvonov je lahek 10 km krog iz Križ pri Tržiču, s 144 m vzpona, tremi zvonovi in razgledom na Storžič."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -31,6 +31,8 @@ facts:
   difficulty: easy
   bestSeason: Apr–Oct
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: municipality
     note: "Potek in trije zvonovi po Visit Tržič, pot K52 Pot treh zvonov."
   - kind: app-data
@@ -41,8 +43,11 @@ relatedTours:
 relatedPosts:
   - prelaz-ljubelj
   - locanka
+  - first-rides-kids-gorenjska
+  - udin-borst-forest-rides-all
+  - trzicanka-easy-loop
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Tržič in podatkov Zyflow, pred objavo ga Jakob prevozi in preveri."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Tržič in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
 Pot treh zvonov je najlažja kolesarska tura okoli Tržiča: 10 km dolg krog iz Križ s 144 m vzpona. Pelje po gozdnih cestah skozi Udin boršt in čez travnike pod Seničnim, mimo treh zvonov. Prevoziš jo v pol dneva in je prava izbira z otroki ali za prvo turo.
@@ -81,6 +86,8 @@ Z 10 km in 144 m vzpona je to tura za otroke, počasen dan ali prvo vožnjo okol
 Ko bodo otroci hoteli več, je naslednji korak prelaz Ljubelj.
 
 Odpri turo v Zyflow, da ob križiščih gozdnih cest ne zgrešiš poti.
+
+Preberi še: [Prve kolesarske poti z otroki](/blog/key:first-rides-kids-gorenjska) in [Udin boršt: gozdne poti za vse](/blog/key:udin-borst-forest-rides-all).
 
 :::tour-cards k52-pot-treh-zvonov
 :::

@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: radovna-valley
 slug: dolina-radovna-s-kolesom
 title: Dolina Radovna s kolesom
 seoTitle: "Kolesarska pot Radovna: iz Mojstrane po dolini na Bled"
 description: "Kolesarska pot po dolini Radovna: okoli 23 km iz Mojstrane čez Zgornjo Radovno na Bled, na robu Triglavskega narodnega parka, s postanki."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -32,6 +32,8 @@ facts:
   bestSeason: May–Sep
   eat: Gostilna Pri planincu, Bled
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: municipality
     note: "Lega doline, rob Triglavskega narodnega parka, kolesarska pot, primerna za družine, jezero Kreda, Gogalova lipa, Pocarjeva domačija, mlini, spomenik in Vintgar po bled.si, stran Dolina Radovna, prebrano 18. 12. 2026."
   - kind: municipality
@@ -47,8 +49,9 @@ relatedPosts:
   - kranjska-gora-villach
   - bled-bohinj
   - charging-stops-bled
+  - first-rides-kids-gorenjska
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani turističnih organizacij Bled in Kranjska Gora ter podatkov Zyflow, pred objavo ga Jakob prevozi in preveri."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani turističnih organizacij Bled in Kranjska Gora ter podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
 Kolesarska pot po dolini Radovna je miren prehod iz Zgornjesavske doline na Bled. Iz Mojstrane se vzpneš do Zgornje Radovne na 865 m in se spustiš po dolini med Mežaklo in Pokljuko do Gorij in Bleda, skupaj okoli 23 km. Dolina leži na robu Triglavskega narodnega parka, turistična organizacija Bled pa njeno kolesarsko pot opisuje kot primerno za družine.
@@ -91,6 +94,8 @@ Iz Gorij se Jakobova pot spusti na [Bled](/sl/kolesarjenje/bled) in do jezera. �
 - **Gostilna Pri planincu, Bled.** Družinska gostilna od leta 1929, blizu Jakobove poti, odprta vsak dan od 12.00 do 21.30.
 
 Prihajaš iz Kranja? Blejčanka te pripelje na Bled in nazaj.
+
+Preberi še: [Bled–Bohinj: steza ali cesta?](/blog/key:bled-bohinj) in [Prve kolesarske poti z otroki](/blog/key:first-rides-kids-gorenjska).
 
 :::tour-cards blejcanka
 :::

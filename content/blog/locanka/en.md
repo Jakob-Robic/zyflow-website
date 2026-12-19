@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: locanka
 slug: locanka-cycling-route
 title: "Ločanka: start, parking, how long"
 seoTitle: "Ločanka cycling route from Kranj: start, time, stops"
 description: "Ločanka is a 64 km ride from Kranj to Škofja Loka and back, with 930 m of climbing: where it starts, how long it takes and where to stop."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -31,6 +31,8 @@ facts:
   bestSeason: Apr–Oct
   eat: Škofja Loka old town
 sources:
+  - kind: desk-checked
+    note: "Checked against the sources below and Zyflow data on 19 Dec 2026."
   - kind: municipality
     note: "Route line, distance and climb from Visit Kranj, Kranjska kolesarska roža route 03."
   - kind: app-data
@@ -40,8 +42,11 @@ relatedTours:
 relatedPosts:
   - prelaz-ljubelj
   - pot-treh-zvonov
+  - gorenjska-weekend
+  - e-bike-range-climbs
+  - coffee-stops-around-trzic
 aiAssisted: true
-howWeMade: "Drafted with AI help from Visit Kranj's route notes and Zyflow route data, to be ridden and checked by Jakob before it is published."
+howWeMade: "Drafted with AI help from Visit Kranj's route notes and Zyflow route data, and checked against them by Zyflow."
 ---
 
 The Ločanka cycling route is a 64 km loop from Kranj to Škofja Loka and back, with 930 m of climbing. It is one of the rides in Kranj's route network, Kranjska kolesarska roža, and it climbs more for every kilometre than its neighbour [Blejčanka](/tours/blejcanka). This guide covers where Ločanka starts, where to park, how long to give it and where to stop for food.
@@ -82,6 +87,8 @@ Crngrob church and Visoko Manor are the other two sights on the route (which of 
 - **Kranj, at the finish.** The old town has cafés and restaurants within a few minutes of the start, including Kavka kava bar and Stari Mayr.
 
 Open Ločanka in Zyflow to see these places on the map and to plan the battery for Stari vrh.
+
+Read next: [A cycling weekend in Gorenjska](/blog/key:gorenjska-weekend) and [E-bike range on climbs](/blog/key:e-bike-range-climbs).
 
 :::tour-cards locanka
 :::

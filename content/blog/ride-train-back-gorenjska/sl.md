@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: ride-train-back-gorenjska
 slug: kolo-na-vlaku-gorenjska
 title: Tja s kolesom, nazaj z vlakom
-seoTitle: "Kolo na vlaku: tja s kolesom, nazaj z vlakom po Gorenjski"
+seoTitle: "Kolo na vlaku: tja s kolesom, nazaj z vlakom"
 description: "Po Gorenjskem se lahko pelješ ob Savi navzdol ali po Bohinjski dolini navzgor, nazaj pa vzameš kolo na vlak. Katere postaje so prave in kaj preveriti."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -26,6 +26,8 @@ hero:
 facts:
   bestSeason: Apr–Oct
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: notes
     note: "Pravila za e-kolesa, konice in nadomestni avtobusi po Slovenskih železnicah, S kolesom na vlak (potniski.sz.si/en/useful-information/take-your-bike-on-the-train/), prebrano 18. 12. 2026."
   - kind: notes
@@ -38,8 +40,10 @@ relatedPosts:
   - bled-bohinj
   - kranjska-gora-routes
   - e-bike-range-climbs
+  - d2-ratece-ljubljana
+  - bikes-buses-flixbus-others
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Slovenskih železnic in podatkov Zyflow, pred objavo ga Jakob prevozi in preveri."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Slovenskih železnic in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
 Kolo na vlaku je na Gorenjskem najlažji način za vožnjo v eno smer: prevoziš del, ki ti je všeč, navzdol ali po dolini navzgor, nazaj na izhodišče pa te pripelje vlak. Za to sta pravi dve progi: proga Ljubljana–Jesenice ob Savi in bohinjska proga z Jesenic čez Bled. Tu izveš, kako vsako združiš z označeno kolesarsko potjo.
@@ -48,7 +52,7 @@ Vozovnice, doplačilo za kolo, zložljiva kolesa in vlake iz Avstrije ali Italij
 
 ## Ob Savi navzdol, z vlakom gor
 
-[Savska kolesarska pot (D2)](/sl/tours/d2-ratece-ljubljana) od Rateč do Ljubljane skoraj ves čas izgublja višino: 96 km in le okoli 160 m vzpona. V to smer je lahka, nazaj pa ne.
+[Savska kolesarska pot](/sl/tours/d2-ratece-ljubljana) od Rateč do Ljubljane skoraj ves čas izgublja višino: 96 km in le okoli 160 m vzpona. V to smer je lahka, nazaj pa ne.
 
 Pot pelje skozi tri kraje s postajo na progi Ljubljana–Jesenice: Jesenice, Kranj in Ljubljano. Na isti progi so med Jesenicami in Kranjem še Lesce Bled. Kako daleč od poti je posamezna postaja, še ni potrjeno.
 
@@ -59,7 +63,7 @@ Kaj narediš: začni zgoraj in vozi s tokom reke, vzpon naj opravi vlak.
 
 ## Po Bohinjski dolini gor, z vlakom nazaj
 
-[Kolesarska pot Bled in Bohinj (G2)](/sl/tours/g2-lesce-most-na-soci) se začne v Lescah pri Radovljici, pelje mimo Blejskega jezera in na 36. kilometru doseže Bohinjsko Bistrico. Za njo se pot strmo vzpne na Soriško planino, zato je Bohinjska Bistrica pravi kraj, kjer vožnjo v eno smer končaš.
+[Kolesarska pot Bled in Bohinj](/sl/tours/g2-lesce-most-na-soci) se začne v Lescah pri Radovljici, pelje mimo Blejskega jezera in na 36. kilometru doseže Bohinjsko Bistrico. Za njo se pot strmo vzpne na Soriško planino, zato je Bohinjska Bistrica pravi kraj, kjer vožnjo v eno smer končaš.
 
 Bohinjska proga pelje z Jesenic čez Vintgar, Bled Jezero, Bohinjsko Belo in Bohinjsko Bistrico naprej v Podbrdo, Most na Soči in Novo Gorico. Po navedbah Slovenskih železnic je postaja Bled Jezero tik ob jezeru.
 
@@ -91,7 +95,9 @@ Kaj narediš: dan začni s polno baterijo, polnjenje načrtuj na poti, ne na vla
 
 ## Načrtuj v Zyflow
 
-Pred odhodom odpri pot D2 ali G2 v Zyflow. Vidiš kraje za hrano in pitnike ob poti, na e-kolesu pa še načrt baterije s polnilnicami. Izberi postajo, kjer končaš, nato na potniski.sz.si preveri vozni red.
+Pred odhodom odpri Savsko kolesarsko pot ali pot Bled–Bohinj v Zyflow. Vidiš kraje za hrano in pitnike ob poti, na e-kolesu pa še načrt baterije s polnilnicami. Izberi postajo, kjer končaš, nato na potniski.sz.si preveri vozni red.
+
+Preberi še: [Savska kolesarska pot od Rateč do Ljubljane](/blog/key:d2-ratece-ljubljana) in [Kolo na avtobusu](/blog/key:bikes-buses-flixbus-others).
 
 :::app-cta
 :::

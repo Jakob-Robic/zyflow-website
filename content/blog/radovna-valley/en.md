@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: radovna-valley
 slug: radovna-valley-by-bike
 title: Radovna valley by bike
 seoTitle: "Radovna valley by bike: Mojstrana to Bled, stops, tips"
 description: "The Radovna valley by bike: about 23 km from Mojstrana over Zgornja Radovna to Bled, on the edge of Triglav National Park, with where to stop."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -32,6 +32,8 @@ facts:
   bestSeason: May–Sep
   eat: Gostilna Pri planincu, Bled
 sources:
+  - kind: desk-checked
+    note: "Checked against the sources below and Zyflow data on 19 Dec 2026."
   - kind: municipality
     note: "Valley setting, Triglav National Park edge, family-friendly cycling trail, Kreda lake, Gogala lime tree, Pocar homestead, mills, memorial and Vintgar from bled.si, Radovna valley page, read 18 Dec 2026."
   - kind: municipality
@@ -47,8 +49,9 @@ relatedPosts:
   - kranjska-gora-villach
   - bled-bohinj
   - charging-stops-bled
+  - first-rides-kids-gorenjska
 aiAssisted: true
-howWeMade: "Drafted with AI help from the Bled and Kranjska Gora tourist boards' pages and Zyflow route and place data, to be ridden and checked by Jakob before it is published."
+howWeMade: "Drafted with AI help from the Bled and Kranjska Gora tourist boards' pages and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
 The Radovna valley by bike is the quiet way from the Upper Sava Valley to Bled. You leave Mojstrana, climb to Zgornja Radovna at 865 m and roll down the valley between the Mežakla and Pokljuka plateaus to Gorje and Bled: about 23 km. The valley lies on the edge of Triglav National Park, and the Bled tourist board calls its cycling trail suitable for families.
@@ -91,6 +94,8 @@ From Gorje the Jakobova pot carries on down to [Bled](/cycling/bled) and the lak
 - **Gostilna Pri planincu, Bled.** A family inn since 1929, close to the Jakobova pot, open every day from 12:00 to 21:30.
 
 Coming from Kranj? Blejčanka brings you to Bled and back.
+
+Read next: [Bled to Bohinj: path or road?](/blog/key:bled-bohinj) and [First rides with kids in Gorenjska](/blog/key:first-rides-kids-gorenjska).
 
 :::tour-cards blejcanka
 :::

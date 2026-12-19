@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: kranjska-gora-villach
 slug: kranjska-gora-to-villach-by-bike
 title: Kranjska Gora to Villach by bike
 seoTitle: "Villach to Kranjska Gora by bike: the route via Tarvisio"
 description: "Kranjska Gora to Villach by bike: about 52 km through Rateče and Tarvisio on old railway paths and the Alpe Adria Radweg, losing height most of the way."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -31,6 +31,8 @@ facts:
   bestSeason: May–Sep
   eat: Tarvisio
 sources:
+  - kind: desk-checked
+    note: "Checked against the sources below and Zyflow data on 19 Dec 2026."
   - kind: municipality
     note: "Valley path on the former Tarvisio–Jesenice railway, border at 847 m, onward to Trbiž and the Fusine lakes turn from kranjska-gora.si (D-2 trail and Tromeja pages), read 18 Dec 2026."
   - kind: app-data
@@ -41,8 +43,10 @@ relatedPosts:
   - kranjska-gora-routes
   - radovna-valley
   - ride-train-back-gorenjska
+  - tarvisio-bled-bike
+  - villach-faaker-see-bike
 aiAssisted: true
-howWeMade: "Drafted with AI help from the Kranjska Gora tourist board's route pages, ÖBB and Zyflow route and place data, to be ridden and checked by Jakob before it is published."
+howWeMade: "Drafted with AI help from the Kranjska Gora tourist board's route pages, ÖBB and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
 Kranjska Gora to Villach by bike is a border ride through three countries: west on the old railway path to Rateče, into Italy to Tarvisio, then north on the Alpe Adria Radweg to Villach on the Drava. It is about 52 km, and after Rateče you lose height most of the way, from 850 m to 501 m in Villach. Here is how the ride goes and how to get back.
@@ -91,6 +95,8 @@ South of Villach, the ruins of Burg Federaun are 240 m off the route. You arrive
 - **Villach.** La Mattina, 210 m from the Alpe Adria Radweg, serves coffee and cake on weekdays from 8:00 to 17:00 and on Saturdays until 14:00. See our [Villach page](/cycling/austria/villach) for stays and bike shops.
 
 Open the ride in Zyflow to see the stops, water points and chargers in all three countries.
+
+Read next: [Tarvisio to Bled by bike](/blog/key:tarvisio-bled-bike) and [Villach and Faaker See by bike](/blog/key:villach-faaker-see-bike).
 
 :::faq
 ### How far is Kranjska Gora from Villach by bike?

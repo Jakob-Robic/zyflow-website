@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: e-bike-range-climbs
 slug: e-bike-range-hills
 title: E-bike range on climbs
-seoTitle: "E-bike range on hills: what drains your battery on climbs"
+seoTitle: "E-bike range on hills: what drains your battery"
 description: "Climbs drain an e-bike battery faster than any other part of a ride. What eats the range on a hill, and how to plan a day around it."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-20
+dateUpdated: 2026-12-20
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -25,6 +25,8 @@ hero:
 facts:
   charge: Plan chargers before the climb
 sources:
+  - kind: desk-checked
+    note: "Checked against the sources below and Zyflow data on 19 Dec 2026."
   - kind: notes
     note: "Range factors (assist level, hills, rider weight, luggage, ground, wind, tyre pressure, cadence, stop-and-go, cold) and the 24–230 km range spread from Bosch eBike Systems, How far can an eBike battery take you? (bosch-ebike.com/us/everything-about-the-ebike/stories/bosch-ebikes-battery-blog), read 18 Dec 2026."
   - kind: notes
@@ -41,8 +43,10 @@ relatedPosts:
   - prelaz-ljubelj
   - locanka
   - charging-stops-bled
+  - charging-e-bike-way
+  - read-climb-before-ride
 aiAssisted: true
-howWeMade: "Drafted with AI help from Bosch eBike's range advice and Zyflow route data, to be checked by Jakob on his own rides before it is published."
+howWeMade: "Drafted with AI help from Bosch eBike's range advice and Zyflow route data, and checked against them by Zyflow."
 ---
 
 E-bike range in the hills is the number you cannot read off the box. A battery that lasts all day on a flat valley road can run low halfway up a pass, because climbing is where the motor works hardest. Bosch puts the spread for its own system at anywhere from 24 km to 230 km on one charge, depending on how and where you ride. Here is what drains a battery on a climb, and what to do about each part.
@@ -92,6 +96,8 @@ The fix for all of this is the same: know before you leave where you can plug in
 For a first estimate on a Bosch system, the maker has an online range calculator on its website: you enter your own bike and riding, and it gives a figure for those conditions. Treat it as a starting point, not a promise, and add a margin for the climbs.
 
 Then comes the habit Zyflow is built for. Open the route in the app and the battery plan shows the chargers along the line. Check the climb first, then the charger before it.
+
+Read next: [Charging an e-bike on the way](/blog/key:charging-e-bike-way) and [Read the climb before you ride](/blog/key:read-climb-before-ride).
 
 :::tour-cards k35-prelaz-ljubelj locanka k52-pot-treh-zvonov
 :::

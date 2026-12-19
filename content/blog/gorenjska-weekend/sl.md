@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: gorenjska-weekend
 slug: kolesarski-vikend-gorenjska
 title: Kolesarski vikend na Gorenjskem
 seoTitle: "Kolesarski vikend na Gorenjskem: dva dneva iz Kranja"
 description: "Kolesarski vikend na Gorenjskem z bazo v Kranju: v soboto na Bled, v nedeljo v Škofjo Loko, skupaj 143 km, in makadamska različica iz Tržiča."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: itinerary
 hubLevel: guide
@@ -33,6 +33,8 @@ facts:
   sleep: Kranj, dve noči
   eat: Bled in Škofja Loka
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: municipality
     note: "Blejčanka (79 km, 944 m) in Ločanka (64 km, 930 m) po Visit Kranj, Kranjska kolesarska roža, poti 04 in 03, prek strani poti na Zyflow, prebrano 18. 12. 2026."
   - kind: municipality
@@ -51,7 +53,7 @@ relatedPosts:
   - pot-treh-zvonov
   - bled-bohinj
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov Visit Kranj in Visit Tržič ter podatkov Zyflow o poteh in krajih, pred objavo ga Jakob prevozi in preveri."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov Visit Kranj in Visit Tržič ter podatkov Zyflow o poteh in krajih, Zyflow ga je preveril z njimi."
 ---
 
 Za kolesarski vikend na Gorenjskem ne rabiš selitve: dve noči spiš v Kranju in iz središča prevoziš dva kroga. V soboto Blejčanko do Blejskega jezera, v nedeljo Ločanko do Škofje Loke. Skupaj je to 143 km in okoli 1.870 m vzpona, po cestah, z dolgim postankom za kosilo vsak dan. Če ti je bolj všeč makadam, je na koncu krajša različica iz Tržiča.
@@ -107,6 +109,8 @@ Pot [Tržič–Jezersko](/sl/tours/k16-trzic-jezersko) bi bila večji drugi dan,
 - **Staro jedro Kranja.** Kavka kava bar in Stari Mayr, na cilju oba dneva.
 
 Več tur in krajev najdeš na straneh [kolesarjenje po Gorenjskem](/sl/kolesarjenje/gorenjska) in [Bled s kolesom](/sl/kolesarjenje/bled). Odpri oba kroga v Zyflow, da pred odhodom vidiš vodo, polnilnice in gostilne ob poti.
+
+Preberi še: [Prenočišča s kolesarnico na Gorenjskem](/blog/key:stays-bike-room-gorenjska) in [Ločanka: start, parkiranje in čas vožnje](/blog/key:locanka).
 
 :::tour-cards blejcanka locanka k35-prelaz-ljubelj k52-pot-treh-zvonov
 :::

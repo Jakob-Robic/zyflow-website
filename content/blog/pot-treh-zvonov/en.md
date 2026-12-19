@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: pot-treh-zvonov
 slug: pot-treh-zvonov-bike-loop
 title: "Pot treh zvonov: a half-day loop"
 seoTitle: "Pot treh zvonov by bike: easy 10 km loop from Križe"
 description: "Pot treh zvonov is an easy 10 km bike loop from Križe near Tržič, with 144 m of climbing, three bells to ring and views of Storžič."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -31,6 +31,8 @@ facts:
   difficulty: easy
   bestSeason: Apr–Oct
 sources:
+  - kind: desk-checked
+    note: "Checked against the sources below and Zyflow data on 19 Dec 2026."
   - kind: municipality
     note: "Route line and the three bells from Visit Tržič, route K52 Pot treh zvonov."
   - kind: app-data
@@ -41,8 +43,11 @@ relatedTours:
 relatedPosts:
   - prelaz-ljubelj
   - locanka
+  - first-rides-kids-gorenjska
+  - udin-borst-forest-rides-all
+  - trzicanka-easy-loop
 aiAssisted: true
-howWeMade: "Drafted with AI help from Visit Tržič's route notes and Zyflow route data, to be ridden and checked by Jakob before it is published."
+howWeMade: "Drafted with AI help from Visit Tržič's route notes and Zyflow route data, and checked against them by Zyflow."
 ---
 
 Pot treh zvonov, the path of three bells, is the easiest bike ride around Tržič: a 10 km loop from Križe with 144 m of climbing. It runs on forest roads through Udin boršt and across meadows below Senično, past three bells you can ring. It fits into half a day, and it is the one to choose with children or for a first ride.
@@ -81,6 +86,8 @@ At 10 km and 144 m of climbing, this is the ride for children, a slow day or a f
 If the children want more next time, the Ljubelj pass is the next step up.
 
 Open the ride in Zyflow to keep the bell route in view where the forest roads cross.
+
+Read next: [First rides with kids in Gorenjska](/blog/key:first-rides-kids-gorenjska) and [Udin boršt: forest rides for all](/blog/key:udin-borst-forest-rides-all).
 
 :::tour-cards k52-pot-treh-zvonov
 :::

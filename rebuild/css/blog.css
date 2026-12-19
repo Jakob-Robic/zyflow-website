@@ -210,11 +210,11 @@
     align-items: stretch;
   }
 
+  /* Stacked: the picture runs the full width, like a story card on a phone. */
   .blog-feature__media {
     width: 100%;
     height: auto;
-    aspect-ratio: 1;
-    max-width: 420px;
+    aspect-ratio: 16 / 10;
   }
 }
 
@@ -228,7 +228,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-gap-6);
-  margin-block: var(--space-gap-6);
+  margin-block: var(--space-gap-6) var(--space-gap-8);
 }
 
 .blog-filters__label,
@@ -276,9 +276,62 @@
   display: none;
 }
 
-.blog-explore,
+/* Under the stories: the places the journal covers, and the feed. */
 .blog-hub__foot {
-  margin-block-start: var(--space-gap-8);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-gap-4) var(--space-gap-8);
+  margin-block-start: var(--space-gap-9);
+}
+
+.blog-explore {
+  align-items: baseline;
+  gap: var(--space-gap-2) var(--space-gap-4);
+  min-width: 0;
+}
+
+.blog-explore__label {
+  font-family: var(--font-badge);
+  font-size: var(--type-small);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-body-muted);
+}
+
+.blog-explore a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 160ms ease;
+}
+
+.blog-explore a:hover,
+.blog-explore a:focus-visible {
+  text-decoration-color: currentColor;
+}
+
+/* A card's title is a link to the story, in the heading's own colour. */
+.blog-story__title a,
+.blog-feature__title a,
+.journal__story-body h3 a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  transition: text-decoration-color 160ms ease;
+}
+
+.journal__story-body h3 a:hover,
+.journal__story-body h3 a:focus-visible,
+.blog-story__title a:hover,
+.blog-story__title a:focus-visible,
+.blog-feature__title a:hover,
+.blog-feature__title a:focus-visible {
+  text-decoration-color: currentColor;
 }
 
 @media (max-width: 720px) {

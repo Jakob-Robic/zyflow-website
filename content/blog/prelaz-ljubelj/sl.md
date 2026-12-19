@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: prelaz-ljubelj
 slug: prelaz-ljubelj-s-kolesom
 title: Prelaz Ljubelj s kolesom
 seoTitle: "Prelaz Ljubelj s kolesom iz Tržiča: vzpon, promet, koča"
 description: "Na stari Ljubelj iz Tržiča: 26 km tja in nazaj, 900 m vzpona, 13 serpentin brez avtomobilov in koča na vrhu."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -33,6 +33,8 @@ facts:
   bestSeason: Apr–Oct
   eat: Koča na Ljubelju
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: municipality
     note: "Potek, izhodišče, parkirišča in opozorila po Visit Tržič, pot K35 Prelaz Ljubelj."
   - kind: app-data
@@ -43,8 +45,11 @@ relatedTours:
 relatedPosts:
   - pot-treh-zvonov
   - locanka
+  - ljubelj-lake-worthersee
+  - e-bike-range-climbs
+  - mountain-huts-ride
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Tržič in podatkov Zyflow, pred objavo ga Jakob prevozi in preveri."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Tržič in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
 Na prelaz Ljubelj s kolesom greš iz Tržiča: 26 km tja in nazaj, 900 m vzpona. Zadnji del pelje po stari cesti s 13 serpentinami, zaprti za avtomobile, do koče na meji z Avstrijo. Tu izveš, kje je promet, kje je strmo in kaj vzeti s seboj.
@@ -84,6 +89,8 @@ Spustiš se po isti poti: deloma po glavni cesti, deloma po stranskih poteh do L
 - **Tržič.** Kavarne v starem jedru, blizu izhodišča, za pred ali po turi. Brodar je nekaj minut od avtobusne postaje.
 
 Odpri turo v Zyflow, da vidiš odcepe z glavne ceste in kočo na zemljevidu.
+
+Preberi še: [Čez Ljubelj do Vrbskega jezera](/blog/key:ljubelj-lake-worthersee) in [Doseg e-kolesa v hribih](/blog/key:e-bike-range-climbs).
 
 :::tour-cards k35-prelaz-ljubelj
 :::

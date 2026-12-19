@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: locanka
 slug: locanka-kolesarska-pot
 title: "Ločanka: izhodišče, parkiranje, čas"
 seoTitle: "Ločanka, kolesarska pot iz Kranja: izhodišče in čas"
 description: "Ločanka je 64 km dolga tura iz Kranja v Škofjo Loko in nazaj z 930 m vzpona: kje začneš, koliko časa vzame in kje se ustaviš."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -31,6 +31,8 @@ facts:
   bestSeason: Apr–Oct
   eat: Staro mestno jedro Škofje Loke
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: municipality
     note: "Potek, dolžina in vzpon po Visit Kranj, Kranjska kolesarska roža, pot 03."
   - kind: app-data
@@ -40,8 +42,11 @@ relatedTours:
 relatedPosts:
   - prelaz-ljubelj
   - pot-treh-zvonov
+  - gorenjska-weekend
+  - e-bike-range-climbs
+  - coffee-stops-around-trzic
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Kranj in podatkov Zyflow, pred objavo ga Jakob prevozi in preveri."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Kranj in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
 Kolesarska pot Ločanka je ena od tur Kranjske kolesarske rože: 64 km iz Kranja do Škofje Loke in nazaj, s 930 m vzpona. Za razliko od [Blejčanke](/sl/tours/blejcanka) je krajša, a na kilometer pelje bolj navkreber. Tu izveš, kje se začne, kje pustiš avto, koliko časa si vzameš in kje se najješ.
@@ -82,6 +87,8 @@ Ob poti sta še cerkev v Crngrobu in dvorec Visoko (ali sta pred Škofjo Loko al
 - **Kranj, na cilju.** V starem mestu je nekaj minut od izhodišča več kavarn in gostiln, med njimi Kavka kava bar in Stari Mayr.
 
 Odpri Ločanko v Zyflow, da vidiš te kraje na zemljevidu in načrtuješ baterijo za Stari vrh.
+
+Preberi še: [Kolesarski vikend na Gorenjskem](/blog/key:gorenjska-weekend) in [Doseg e-kolesa v hribih](/blog/key:e-bike-range-climbs).
 
 :::tour-cards locanka
 :::

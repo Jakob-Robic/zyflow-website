@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: trzic-jezersko
 slug: trzic-jezersko-s-kolesom
-title: Tržič–Jezersko v enem dnevu
-seoTitle: "Tržič–Jezersko s kolesom: gozdna pot čez sedlo ob meji"
+title: Iz Tržiča na Jezersko v enem dnevu
+seoTitle: "Iz Tržiča na Jezersko s kolesom: gozdna pot ob meji"
 description: "S Tržiča na Jezersko z gorskim kolesom: 28 km v eno smer po gozdnih cestah, vzpon do okoli 1.560 m ob meji in prevoz domov."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -31,6 +31,8 @@ facts:
   bestSeason: Apr–Oct
   eat: Gostišče Kanonir, blizu cilja
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: municipality
     note: "Potek, izhodišče, parkirišča, opozorilo o podrtem drevju, 28 km, 1.100 m, okoli 3,5 ure in povratek po cesti po Visit Tržič, pot K16 Tržič–Jezersko, prebrano 18. 12. 2026."
   - kind: app-data
@@ -46,8 +48,10 @@ relatedPosts:
   - prelaz-ljubelj
   - pot-treh-zvonov
   - gorenjska-weekend
+  - jezerski-vrh-austria
+  - coffee-stops-around-trzic
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Tržič, našega GPX poti in Zyflow krajev, pred objavo ga Jakob prevozi in preveri."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Tržič, našega GPX poti in Zyflow krajev, Zyflow ga je preveril z njimi."
 ---
 
 Pot Tržič–Jezersko s kolesom te iz ene doline pripelje v drugo po gozdnih cestah: 28 km v eno smer, z dolgim vzponom na sedlo tik ob avstrijski meji in spustom mimo ostankov karavle Pečovnik na Spodnje Jezersko. Visit Tržič jo vodi kot gorsko-kolesarsko pot, mestoma zelo zahtevno. Konča se na Jezerskem, ne v Tržiču, zato je pot domov del načrta.
@@ -96,6 +100,8 @@ Tam se začne gozdna cesta, ki te mimo opuščenega kamnoloma lehnjaka pripelje 
 Ostaneš čez noč? Naslednji dan prevozi [krog na Jezerski vrh](/sl/tours/jezerski-vrh) iz Zgornjega Jezerskega: 18,2 km in 457 m do nekdanjega mejnega prehoda in Ankove planine. Za krajši vzpon iz Tržiča je tu [prelaz Ljubelj](/sl/tours/k35-prelaz-ljubelj), 26 km tja in nazaj. Več tur v regiji najdeš na strani [kolesarjenje po Gorenjskem](/sl/kolesarjenje/gorenjska).
 
 Odpri pot v Zyflow, da vidiš odcepe v Medvodjah in pri Bukovem hribu ter vodo in prenočišča blizu cilja.
+
+Preberi še: [Čez Jezerski vrh v Avstrijo](/blog/key:jezerski-vrh-austria) in [Kava ob poti okoli Tržiča](/blog/key:coffee-stops-around-trzic).
 
 :::tour-cards k16-trzic-jezersko jezerski-vrh
 :::

@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: e-bike-range-climbs
 slug: doseg-e-kolesa-v-hribih
 title: Doseg e-kolesa v hribih
 seoTitle: "Doseg e-kolesa v hribih: kaj prazni baterijo na vzponih"
 description: "Na vzponih se baterija e-kolesa prazni hitreje kot kjerkoli drugje. Kaj ti v klancu pobere doseg in kako dan načrtuješ okoli tega."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-20
+dateUpdated: 2026-12-20
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -25,6 +25,8 @@ hero:
 facts:
   charge: Polnilnice načrtuj pred vzponom
 sources:
+  - kind: desk-checked
+    note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
   - kind: notes
     note: "Dejavniki dosega (stopnja pomoči, klanci, teža kolesarja, prtljaga, podlaga, veter, tlak v pnevmatikah, kadenca, ustavljanje, mraz) in razpon 24–230 km po Bosch eBike Systems, How far can an eBike battery take you? (bosch-ebike.com/us/everything-about-the-ebike/stories/bosch-ebikes-battery-blog), prebrano 18. 12. 2026."
   - kind: notes
@@ -41,8 +43,10 @@ relatedPosts:
   - prelaz-ljubelj
   - locanka
   - charging-stops-bled
+  - charging-e-bike-way
+  - read-climb-before-ride
 aiAssisted: true
-howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz Boschevih nasvetov o dosegu in podatkov Zyflow, pred objavo ga Jakob preveri na svojih turah."
+howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz Boschevih nasvetov o dosegu in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
 Doseg e-kolesa v hribih je številka, ki je ne prebereš na škatli. Baterija, ki na ravni cesti po dolini zdrži ves dan, lahko sredi prelaza že zmanjkuje, ker motor v klancu dela največ. Bosch za svoj sistem navaja, da z enim polnjenjem prevoziš od 24 do 230 km, odvisno od tega, kako in kje voziš. Tu izveš, kaj v klancu prazni baterijo in kaj narediš glede vsakega dela.
@@ -92,6 +96,8 @@ Rešitev je pri vsem tem enaka: preden greš, vedi, kje lahko priklopiš baterij
 Za prvo oceno na sistemu Bosch ima proizvajalec na svoji spletni strani kalkulator dosega: vneseš svoje kolo in način vožnje, on pa ti da številko za te pogoje. Vzemi jo kot izhodišče, ne kot obljubo, in za klance dodaj rezervo.
 
 Potem pride navada, za katero je narejen Zyflow. Odpri pot v aplikaciji in načrt baterije ti pokaže polnilnice ob poti. Najprej preveri klanec, potem polnilnico pred njim.
+
+Preberi še: [Kje napolniti e-kolo na poti](/blog/key:charging-e-bike-way) in [Višinski profil: preberi ga prej](/blog/key:read-climb-before-ride).
 
 :::tour-cards k35-prelaz-ljubelj locanka k52-pot-treh-zvonov
 :::

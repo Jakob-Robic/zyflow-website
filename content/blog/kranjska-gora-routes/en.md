@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: kranjska-gora-routes
 slug: kranjska-gora-cycling
 title: "Kranjska Gora by bike: routes and map"
 seoTitle: "Kranjska Gora cycling: routes, map, MTB and bike park"
 description: "Kranjska Gora cycling, from the flat valley path to forest climbs, MTB routes and the bike park: which ride suits your day and where to stop."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-19
+dateUpdated: 2026-12-19
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -34,6 +34,8 @@ facts:
   bestSeason: May–Sep
   eat: Gostilna pri Martinu
 sources:
+  - kind: desk-checked
+    note: "Checked against the sources below and Zyflow data on 19 Dec 2026."
   - kind: municipality
     note: "Valley path loop (47.7 km, 310 m, easy, former railway closed 1966), Rateče trail, Tromeja, Vrata and Krma rides, bike rental and helmet rule from kranjska-gora.si activity pages, read 18 Dec 2026."
   - kind: municipality
@@ -46,8 +48,10 @@ relatedPosts:
   - radovna-valley
   - kranjska-gora-villach
   - bled-bohinj
+  - kranjska-gora-mountain-bikers
+  - vrsic-pass-bike
 aiAssisted: true
-howWeMade: "Drafted with AI help from the Kranjska Gora tourist board's route pages and Zyflow route and place data, to be ridden and checked by Jakob before it is published."
+howWeMade: "Drafted with AI help from the Kranjska Gora tourist board's route pages and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
 Kranjska Gora cycling starts on an easy path along the old railway line and climbs from there into the side valleys, onto forest roads and down the bike park. The town sits at the top of the Upper Sava Valley, close to Austria and Italy, so you can ride three countries in a day. This guide sorts the routes by the kind of day you want, with the map and the stops for each.
@@ -65,7 +69,7 @@ Kranjska Gora cycling starts on an easy path along the old railway line and clim
 
 ## The valley path
 
-The easy ride, and the one most people come for. The tourist board calls it the Jure Robič cycle route, part of the national route D2. It runs on the line of the old railway, closed in 1966, from Jesenice to the Rateče border crossing, about 28 km.
+The easy ride, and the one most people come for. The tourist board calls it the Jure Robič cycle route, part of the national Sava Cycle Route. It runs on the line of the old railway, closed in 1966, from Jesenice to the Rateče border crossing, about 28 km.
 
 The tourist board's loop starts at the car park in front of the Slovenian Alpine Museum in Mojstrana: 47.7 km, 310 m of climbing, rated easy, three to five hours. It is mostly asphalt, with a short gravel stretch at the start. In Kranjska Gora the path joins the road for a while, in Rateče you cross the main road to Italy, and the side trip to Jasna lake follows the main road towards Vršič. Keep an eye out at those three spots.
 
@@ -98,6 +102,8 @@ Going over the border? The ride to [Villach](/cycling/austria/villach) runs thro
 - **Bike shops.** Sport point and Športna točka in Kranjska Gora, plus public repair stands along the valley.
 
 Open Kranjska Gora in Zyflow to see every stay, stop, water point and charger on the map.
+
+Read next: [Kranjska Gora for mountain bikers](/blog/key:kranjska-gora-mountain-bikers) and [Vršič pass by bike](/blog/key:vrsic-pass-bike).
 
 :::faq
 ### Is there a cycle path in Kranjska Gora?

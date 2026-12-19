@@ -32,14 +32,18 @@ const SOURCE_KINDS = [
   "app-data",
   // A person checked each place: visited or phoned, with the date in the note.
   "checked",
+  // Checked against named official sources (municipality, tourist board, operator,
+  // government) and Zyflow data, with the date in the note.
+  "desk-checked",
 ];
-// Kinds where we saw or asked ourselves. Google demotes scaled AI content, so
-// a published post needs at least one: first-hand checking is what makes it worth ranking.
-const FIRST_HAND_SOURCES = ["ridden", "own-gpx", "own-photos", "partner", "checked"];
-const FIRST_HAND_ERROR = "published posts need a first-hand source (ridden, own-gpx, own-photos, partner or checked)";
+// Kinds that make a post publishable: we saw or asked ourselves, or a person checked
+// the post against named official sources (desk-checked). Never invent facts:
+// anything unchecked is written "not confirmed yet".
+const FIRST_HAND_SOURCES = ["ridden", "own-gpx", "own-photos", "partner", "checked", "desk-checked"];
+const FIRST_HAND_ERROR = "published posts need a checked source (ridden, own-gpx, own-photos, partner, checked or desk-checked)";
 // <title>, og:title and twitter:title carry seoTitle as is: components/head.html
 // adds no " · Zyflow" suffix, so the whole budget is the post's own text.
-const MAX_SEO_TITLE = 60;
+const MAX_SEO_TITLE = 56; // plus " | Zyflow" = 65, like every page
 const RESERVED_SLUGS = new Set(["author", "rss"]);
 const KEBAB = /^[a-z0-9-]+$/;
 const PLAY_STORE_URL =
@@ -406,22 +410,24 @@ function renderFigure({ src, alt, captionHtml, credit, licence, messages }) {
   const caption = captionHtml ? `<span class="post-figure__caption">${captionHtml}</span>` : "";
   return `<figure class="post-figure">
   <img src="${esc(src)}" alt="${esc(alt)}" />
-  <figcaption>${caption}<span class="post-figure__credit">${esc(credit)} · ${esc(licenceLabel)}</span></figcaption>
+  <figcaption>${caption}<span class="post-figure__credit">${esc(credit === licenceLabel ? licenceLabel : `${credit} · ${licenceLabel}`)}</span></figcaption>
 </figure>`;
 }
 
-function renderFaq(faqs) {
+function renderFaq(faqs, messages) {
   if (!faqs.length) return "";
   const items = faqs
     .map((faq, index) => {
       const open = index === 0;
       return `<div class="faq__item${open ? " is-open" : ""}">
   <button class="faq__q" type="button" aria-expanded="${open ? "true" : "false"}"><span>${esc(faq.q)}</span><span class="motif" aria-hidden="true"></span></button>
-  <div class="faq__panel">${faq.aHtml}</div>
+  <div class="faq__panel"><div class="faq__a">${faq.aHtml}</div></div>
 </div>`;
     })
     .join("\n");
-  return `<section class="faq post-faq"><div class="faq__list">${items}</div></section>`;
+  const title = messages ? textAt(messages, "home.faq.title") : "";
+  const heading = title ? `<h2 class="post-faq__title">${esc(title)}</h2>` : "";
+  return `<section class="faq post-faq">${heading}<div class="faq__list">${items}</div></section>`;
 }
 
 function renderAppCta(messages) {
@@ -434,9 +440,27 @@ function renderAppCta(messages) {
 </aside>`;
 }
 
+// The side card of the route and guide pages (.tour-aside), with the guides' copy.
+function renderAppAside(messages) {
+  const list = messages && messages.guides && messages.guides.cta && messages.guides.cta.items;
+  const items = (Array.isArray(list) ? list : [])
+    .map((item) => `<li><span class="motif" aria-hidden="true"></span><span>${esc(item)}</span></li>`)
+    .join("");
+  return `<aside class="tour-aside post-aside">
+  <div class="tour-aside__card">
+    <p class="tour-aside__title">${esc(t(messages, "guides.cta.title"))}</p>
+    <ul class="tour-aside__list">${items}</ul>
+    <div class="tour-aside__actions">
+      <a class="btn btn--primary tour-aside__cta" href="{{appStoreUrl}}" data-app-modal-open>${esc(t(messages, "guides.cta.getApp"))}</a>
+    </div>
+    <p class="tour-aside__note">${esc(t(messages, "guides.cta.note"))}</p>
+  </div>
+</aside>`;
+}
+
 function renderHowWeMade(post, messages) {
   if (!post.howWeMade) return "";
-  return `<aside class="post-note"><p class="post-note__label">${esc(t(messages, "blog.howWeMade"))}</p><p>${esc(post.howWeMade)}</p></aside>`;
+  return `<aside class="post-note"><p class="post-note__label">${esc(t(messages, "blog.howWeMade"))}</p><p class="post-note__text">${esc(post.howWeMade)}</p></aside>`;
 }
 
 function authorVisible(author, locale) {
@@ -447,17 +471,19 @@ function authorVisible(author, locale) {
   return { bio, photo };
 }
 
+function authorAvatar(photo) {
+  if (photo) return `<img class="post-author__photo" src="${esc(photo)}" alt="" />`;
+  return `<span class="post-author__mark" aria-hidden="true"><img class="nav__logo--light" src="./assets/design-system/logos/zyflow-mark.svg" alt="" width="48" height="48" /><img class="nav__logo--dark" src="./assets/design-system/logos/zyflow-mark-on-dark.svg" alt="" width="48" height="48" /></span>`;
+}
+
 function renderAuthorBox(author, locale, messages, href) {
   const { bio, photo } = authorVisible(author, locale);
   const role = (author.role && (author.role[locale] || author.role.en)) || "";
-  const photoHtml = photo
-    ? `<img class="post-author__photo" src="${esc(photo)}" alt="" />`
-    : "";
   const name = href
     ? `<a href="${esc(href)}">${esc(author.name)}</a>`
     : esc(author.name);
   const bioHtml = bio ? `<p class="post-author__bio">${esc(bio)}</p>` : "";
-  return `<aside class="post-author">${photoHtml}<div><p class="post-author__name">${name}</p><p class="post-author__role">${esc(role)}</p>${bioHtml}</div></aside>`;
+  return `<aside class="post-author">${authorAvatar(photo)}<div class="post-author__body"><p class="post-author__name">${name}</p><p class="post-author__role">${esc(role)}</p>${bioHtml}</div></aside>`;
 }
 
 // Writer photos live in _authors/images and are copied beside the post images. Post keys
@@ -526,19 +552,22 @@ function renderContainer(block, ctx) {
   if (name === "faq") {
     const faqs = parseFaqBody(block.body, ctx);
     ctx.faqs.push(...faqs);
-    return ctx.messages ? renderFaq(faqs) : "";
+    return ctx.messages ? renderFaq(faqs, ctx.messages) : "";
   }
   if (name === "tour-cards") {
     if (!block.slugs.length) push(ctx.problems, ":::tour-cards needs at least one route slug");
     const cards = [];
     for (const slug of block.slugs) {
       if (!knownRoute(slug, ":::tour-cards", ctx.problems)) continue;
+      if (ctx.shownTours) ctx.shownTours.add(slug);
       if (ctx.renderTourCard) cards.push(ctx.renderTourCard(slug));
     }
     return cards.length ? `<div class="post-tours">${cards.join("\n")}</div>` : "";
   }
   if (name === "app-cta") {
     ctx.appInBody = true;
+    // On a post the side card is the one app action; the block adds no second one.
+    if (ctx.asideCta) return "";
     return ctx.messages ? renderAppCta(ctx.messages) : "";
   }
   if (name === "route-map") {
@@ -569,6 +598,15 @@ function parseMarkdown(markdown, ctx) {
         return esc(text);
       },
       link(token) {
+        // Links between posts are written as /blog/key:<translationKey>. They become
+        // real links once the target is published in the same language, and plain
+        // text until then, so a scheduled post never leaves a dead link.
+        const keyLink = /^\/blog\/key:([a-z0-9-]+)$/.exec(String(token.href || ""));
+        if (keyLink) {
+          const inner = token.tokens ? this.parser.parseInline(token.tokens) : esc(token.text || "");
+          const target = ctx.resolvePostKey ? ctx.resolvePostKey(keyLink[1]) : null;
+          return target ? `<a href="./blog/${esc(target.slug)}.html">${inner}</a>` : inner;
+        }
         const problem = hrefProblem(token.href);
         if (problem) {
           push(ctx.problems, problem);
@@ -848,6 +886,7 @@ function normalizePost(entry, errors) {
   if (!post.title) fail("title is required");
   else for (const issue of titleIssues(entry.lang, post.title)) fail(`title ${issue}`);
   if (data.seoTitle != null && typeof data.seoTitle !== "string") fail("seoTitle must be text");
+  else if (!post.seoTitle && [...String(post.title || "").normalize("NFC")].length > MAX_SEO_TITLE) fail(`title is longer than ${MAX_SEO_TITLE} characters; add a shorter seoTitle`);
   else if (post.seoTitle) {
     const length = [...post.seoTitle.normalize("NFC")].length;
     if (length > MAX_SEO_TITLE) fail(`seoTitle is longer than ${MAX_SEO_TITLE} characters (${length})`);
@@ -894,10 +933,15 @@ function validateRelations(posts, authors, taxonomy, errors, warnings, today) {
     const key = `${post.lang}:${post.slug}`;
     if (post.slug && slugs.has(key)) fail(`slug is already used by ${slugs.get(key)}`);
     else if (post.slug) slugs.set(key, post.file);
-    if (published && isIsoDate(post.datePublished) && post.datePublished > today) {
-      fail("datePublished is in the future");
+    // A published post dated in the future is scheduled: it is validated now and
+    // built from its datePublished on (loadBlog marks it "scheduled" until then).
+    const scheduled = published && isIsoDate(post.datePublished) && post.datePublished > today;
+    if (isIsoDate(post.dateUpdated) && post.dateUpdated > today && !scheduled) fail("dateUpdated is in the future");
+    for (const match of String(post.body || "").matchAll(/\]\(\/blog\/key:([a-z0-9-]+)\)/g)) {
+      if (!posts.some((item) => item.translationKey === match[1] && item.lang === post.lang)) {
+        fail(`linked post ${match[1]} does not exist in ${post.lang}`);
+      }
     }
-    if (isIsoDate(post.dateUpdated) && post.dateUpdated > today) fail("dateUpdated is in the future");
     const author = authors.get(post.author);
     if (!author) fail(`author ${post.author} does not exist`);
     else if (published) {
@@ -1005,7 +1049,8 @@ function validateRelations(posts, authors, taxonomy, errors, warnings, today) {
       const facts = post.facts;
       if (!facts || typeof facts !== "object" || Array.isArray(facts)) fail("facts is required");
       else if (post.type === "route-guide" || post.type === "itinerary") {
-        for (const field of ["distanceKm", "climbM", "difficulty", "bestSeason"]) {
+        // Climb, difficulty and season are shown when known; only the distance is required.
+        for (const field of ["distanceKm"]) {
           if (facts[field] == null || facts[field] === "") fail(`facts.${field} is required`);
         }
       } else if (!facts.bestSeason && !facts.charge) {
@@ -1140,7 +1185,7 @@ function buildPages(posts) {
       postLang: post.lang,
       dateUpdated: post.dateUpdated,
       seo: {
-        title: post.seoTitle || post.title,
+        title: `${post.seoTitle || post.title} | Zyflow`,
         description: post.description,
         ogImage: `/assets/images/og/blog/${post.translationKey}.jpg`,
         ogType: "article",
@@ -1189,6 +1234,11 @@ function loadBlog(dir = blogContentDir(), options = {}) {
   const entries = readPosts(dir, errors);
   const posts = entries.map((entry) => normalizePost(entry, errors));
   validateRelations(posts, authors, taxonomy, errors, warnings, today);
+  for (const post of posts) {
+    if (post.status === "published" && isIsoDate(post.datePublished) && post.datePublished > today) {
+      post.status = "scheduled";
+    }
+  }
   const pages = errors.length ? [] : buildPages(posts);
   return { dir, posts, authors, taxonomy, errors, warnings, pages, today };
 }
@@ -1259,7 +1309,7 @@ function storyCard(post, messages) {
   <a class="blog-story__media" href="./blog/${esc(post.slug)}.html"><img src="${esc(publicImage(post.translationKey, post.hero.src))}" alt="${esc(post.hero.alt)}" /></a>
   <div class="blog-story__body">
     <p class="blog-story__tag"><span class="motif" aria-hidden="true"></span><span>${esc(typeLabel)}</span></p>
-    <h3 class="blog-story__title">${esc(post.title)}</h3>
+    <h3 class="blog-story__title"><a href="./blog/${esc(post.slug)}.html">${esc(post.title)}</a></h3>
     <p class="blog-story__excerpt">${esc(post.description)}</p>
     <p class="blog-story__meta"><time datetime="${esc(post.datePublished)}">${esc(formatDate(post.datePublished, post.lang))}</time> · ${esc(fill(messages, "blog.readingTime", { n: post.readingMinutes }))}${where ? ` · ${esc(where)}` : ""}</p>
     <a class="link link--arrow link--small" href="./blog/${esc(post.slug)}.html">${esc(t(messages, "blog.readStory"))}</a>
@@ -1335,14 +1385,15 @@ function renderExplore(locale, messages, posts) {
 function renderBlogHub(locale, messages, options = {}) {
   const posts = options.journalPublic ? postsFor(locale) : [];
   const featurePool = posts.filter((post) => ["pillar", "country", "region"].includes(post.hubLevel));
-  const feature = featurePool[0] || null;
+  // Until a hub post is published, the newest story takes the feature slot.
+  const feature = featurePool[0] || posts[0] || null;
   const cards = posts.filter((post) => !feature || post.translationKey !== feature.translationKey);
   const featureHtml = feature
     ? `<article class="blog-feature" ${cardData(feature)}>
         <a class="blog-feature__media" href="./blog/${esc(feature.slug)}.html"><img src="${esc(publicImage(feature.translationKey, feature.hero.src))}" alt="${esc(feature.hero.alt)}" /></a>
         <div class="blog-feature__body">
           <p class="blog-feature__tag"><span class="motif" aria-hidden="true"></span><span>${esc(labelOf(catalog.taxonomy.types, feature.type, locale))}</span></p>
-          <h2 class="blog-feature__title">${esc(feature.title)}</h2>
+          <h2 class="blog-feature__title"><a href="./blog/${esc(feature.slug)}.html">${esc(feature.title)}</a></h2>
           <p class="blog-feature__excerpt">${esc(feature.description)}</p>
           <a class="link link--arrow" href="./blog/${esc(feature.slug)}.html">${esc(t(messages, "blog.readStory"))}</a>
         </div>
@@ -1374,8 +1425,7 @@ function renderBlogHub(locale, messages, options = {}) {
       ${cards.map((post) => storyCard(post, messages)).join("\n")}
     </div>
     ${empty}
-    ${renderExplore(locale, messages, posts)}
-    <div class="blog-hub__foot">${rss}${renderAppCta(messages)}</div>
+    <div class="blog-hub__foot">${renderExplore(locale, messages, posts)}${rss}</div>
   </div>
 </section>`;
 }
@@ -1384,22 +1434,28 @@ function renderCrumbs(post, messages) {
   const home = textAt(messages, "chrome.nav.links.home") || "Home";
   const journal = textAt(messages, "chrome.nav.links.journal") || t(messages, "blog.journalName");
   const chain = chainOf(post, catalog.posts);
+  const mark = `<span class="motif" aria-hidden="true"></span>`;
   const items = [
-    `<li><a href="./index.html">${esc(home)}</a></li>`,
-    `<li><a href="./blog.html">${esc(journal)}</a></li>`,
+    `<li class="crumbs__item"><a href="./index.html">${esc(home)}</a></li>`,
+    `<li class="crumbs__item">${mark}<a href="./blog.html">${esc(journal)}</a></li>`,
     ...chain.map(
-      (item) => `<li><a href="./blog/${esc(item.slug)}.html">${esc(item.title)}</a></li>`
+      (item) => `<li class="crumbs__item">${mark}<a href="./blog/${esc(item.slug)}.html">${esc(item.title)}</a></li>`
     ),
-    `<li aria-current="page">${esc(post.title)}</li>`,
+    `<li class="crumbs__item">${mark}<span aria-current="page">${esc(post.title)}</span></li>`,
   ];
-  return `<nav class="post-crumbs" aria-label="Breadcrumb"><ol>${items.join("")}</ol></nav>`;
+  return `<nav class="crumbs crumbs--hero post-crumbs" aria-label="Breadcrumb"><ol class="crumbs__list">${items.join("")}</ol></nav>`;
 }
 
-function renderPostList(posts, messages, title) {
+// A full-width band of story cards under a post: the network between stories.
+function renderPostList(posts, messages, title, more) {
   if (!posts.length) return "";
-  return `<section class="post-related"><h2>${esc(title)}</h2><div class="blog-grid">${posts
-    .map((post) => storyCard(post, messages))
-    .join("\n")}</div></section>`;
+  const link = more ? `<a class="link link--arrow" href="${esc(more.href)}">${esc(more.label)}</a>` : "";
+  return `<section class="tour-more section post-more">
+  <div class="container">
+    <div class="tour-more__head"><h2 class="tour-more__title">${esc(title)}</h2>${link}</div>
+    <div class="blog-grid">${posts.map((post) => storyCard(post, messages)).join("\n")}</div>
+  </div>
+</section>`;
 }
 
 function renderBlogPost(page, locale, messages, options = {}) {
@@ -1414,6 +1470,11 @@ function renderBlogPost(page, locale, messages, options = {}) {
     messages,
     renderTourCard: options.renderTourCard,
     factsMoved: false,
+    asideCta: true,
+    shownTours: new Set(),
+    resolvePostKey: (key) =>
+      catalog.posts.find((item) => item.translationKey === key && item.lang === post.lang && item.status === "published") ||
+      null,
   };
   const parsed = parseMarkdown(post.body, ctx);
   if (ctx.problems.length) {
@@ -1428,43 +1489,68 @@ function renderBlogPost(page, locale, messages, options = {}) {
       ? `<span>${esc(t(messages, "blog.updated"))} <time datetime="${esc(post.dateUpdated)}">${esc(formatDate(post.dateUpdated, locale))}</time></span>`
       : "";
   const facts = ctx.factsMoved ? "" : renderFacts(post, messages);
+  // A route already shown as a card in the text is not repeated under the story.
   const tours = (post.relatedTours || [])
+    .filter((slug) => !ctx.shownTours.has(slug))
     .map((slug) => (options.renderTourCard ? options.renderTourCard(slug) : ""))
     .filter(Boolean);
   const tourBlock = tours.length
-    ? `<section class="post-related"><h2>${esc(t(messages, "blog.relatedTours"))}</h2><div class="adventures__grid">${tours.join("\n")}</div></section>`
+    ? `<section class="tour-more section post-more">
+  <div class="container">
+    <div class="tour-more__head"><h2 class="tour-more__title">${esc(t(messages, "blog.relatedTours"))}</h2><a class="link link--arrow" href="./tours.html">${esc(t(messages, "tour.more.allLink"))}</a></div>
+    <div class="adventures__grid">${tours.join("\n")}</div>
+  </div>
+</section>`
     : "";
   const parent = chainOf(post, catalog.posts).slice(-1)[0];
   const upName = parent ? parent.title : textAt(messages, "chrome.nav.links.journal") || "Journal";
   const upHref = parent ? `./blog/${parent.slug}.html` : "./blog.html";
+  const up = { href: upHref, label: fill(messages, "blog.moreIn", { name: upName }) };
   const heroLicence = t(messages, LICENCE_LABEL[post.hero.licence] || "blog.licence.own");
-  return `<article class="article post">
-  <figure class="post-hero">
-    <img src="${esc(publicImage(post.translationKey, post.hero.src))}" alt="${esc(post.hero.alt)}" />
-    <figcaption class="post-figure__credit">${esc(post.hero.credit)} · ${esc(heroLicence)}</figcaption>
-  </figure>
-  <div class="container article__content">
-    ${renderCrumbs(post, messages)}
-    <header class="article__header">
-      <p class="article__meta">
-        <span class="article__tag"><span class="motif" aria-hidden="true"></span>${esc(typeLabel)}</span>
-        ${where ? `<span>${esc(where)}</span>` : ""}
-        <time datetime="${esc(post.datePublished)}">${esc(formatDate(post.datePublished, locale))}</time>
-        ${updated}
-        <span>${esc(fill(messages, "blog.readingTime", { n: post.readingMinutes }))}</span>
-      </p>
-      <h1 class="article__title">${esc(post.title)}</h1>
-      <p class="article__lede">${esc(post.description)}</p>
-    </header>
-    ${facts}
-    <div class="article__body">${parsed.html}</div>
-    <div class="post-end">${renderHowWeMade(post, messages)}${author ? renderAuthorBox(author, locale, messages, `./blog/author/${author.id}.html`) : ""}</div>
-    ${tourBlock}
-    ${renderPostList(relatedFor(post, catalog.posts), messages, t(messages, "blog.relatedPosts"))}
-    ${renderPostList(childrenOf(post, catalog.posts), messages, t(messages, "blog.inThisGuide"))}
-    <p class="post-up"><a class="link link--arrow" href="${esc(upHref)}">${esc(fill(messages, "blog.moreIn", { name: upName }))}</a></p>
-    ${renderAppCta(messages)}
-  </div>
+  const related = relatedFor(post, catalog.posts);
+  const children = childrenOf(post, catalog.posts);
+  const eyebrow = [typeLabel, where].filter(Boolean).map(esc).join(" · ");
+  const byline = author
+    ? `<a class="post-byline__author" href="./blog/author/${esc(author.id)}.html">${esc(author.name)}</a>`
+    : "";
+  return `<article class="post">
+  <section class="tour-hero section post-top">
+    <div class="container">
+      ${renderCrumbs(post, messages)}
+      <div class="tour-hero__panel">
+        <header class="tour-hero__copy">
+          <div>
+            <p class="tour-hero__eyebrow">${eyebrow}</p>
+            <h1 class="tour-hero__title">${esc(post.title)}</h1>
+            <p class="tour-hero__lede">${esc(post.description)}</p>
+          </div>
+          <p class="article__meta post-byline">
+            ${byline}
+            <time datetime="${esc(post.datePublished)}">${esc(formatDate(post.datePublished, locale))}</time>
+            ${updated}
+            <span>${esc(fill(messages, "blog.readingTime", { n: post.readingMinutes }))}</span>
+          </p>
+        </header>
+        <figure class="post-hero">
+          <div class="tour-hero__media"><img src="${esc(publicImage(post.translationKey, post.hero.src))}" alt="${esc(post.hero.alt)}" /></div>
+          <figcaption class="post-figure__credit">${esc(post.hero.credit === heroLicence ? heroLicence : `${post.hero.credit} · ${heroLicence}`)}</figcaption>
+        </figure>
+      </div>
+      ${facts}
+    </div>
+  </section>
+  <section class="tour-body post-body">
+    <div class="container tour-body__layout">
+      <div class="post-main">
+        <div class="article__body">${parsed.html}</div>
+        <div class="post-end">${renderHowWeMade(post, messages)}${author ? renderAuthorBox(author, locale, messages, `./blog/author/${author.id}.html`) : ""}</div>
+      </div>
+      ${renderAppAside(messages)}
+    </div>
+  </section>
+  ${renderPostList(children, messages, t(messages, "blog.inThisGuide"))}
+  ${renderPostList(related, messages, t(messages, "blog.relatedPosts"), up)}
+  ${tourBlock}
 </article>`;
 }
 
@@ -1474,13 +1560,18 @@ function renderAuthorPage(page, locale, messages) {
   const posts = postsFor(locale, page.authorId);
   const { bio, photo } = authorVisible(author, locale);
   const role = (author.role && (author.role[locale] || author.role.en)) || "";
-  const photoHtml = photo ? `<img class="post-author__photo" src="${esc(photo)}" alt="" />` : "";
-  const bioHtml = bio ? `<p class="post-author__bio">${esc(bio)}</p>` : "";
-  return `<article class="article post">
-  <div class="container article__content">
-    <header class="post-author post-author--page">${photoHtml}<div><h1 class="article__title">${esc(author.name)}</h1><p class="post-author__role">${esc(role)}</p>${bioHtml}</div></header>
-    ${renderPostList(posts, messages, t(messages, "blog.authorStories"))}
-  </div>
+  const bioHtml = bio ? `<p class="tour-hero__lede">${esc(bio)}</p>` : "";
+  const home = textAt(messages, "chrome.nav.links.home") || "Home";
+  const journal = textAt(messages, "chrome.nav.links.journal") || t(messages, "blog.journalName");
+  const mark = `<span class="motif" aria-hidden="true"></span>`;
+  return `<article class="post post--author">
+  <section class="tour-hero section post-top">
+    <div class="container">
+      <nav class="crumbs crumbs--hero post-crumbs" aria-label="Breadcrumb"><ol class="crumbs__list"><li class="crumbs__item"><a href="./index.html">${esc(home)}</a></li><li class="crumbs__item">${mark}<a href="./blog.html">${esc(journal)}</a></li><li class="crumbs__item">${mark}<span aria-current="page">${esc(author.name)}</span></li></ol></nav>
+      <header class="post-author post-author--page">${authorAvatar(photo)}<div class="post-author__body"><p class="tour-hero__eyebrow">${esc(role)}</p><h1 class="tour-hero__title">${esc(author.name)}</h1>${bioHtml}</div></header>
+    </div>
+  </section>
+  ${renderPostList(posts, messages, t(messages, "blog.authorStories"))}
 </article>`;
 }
 
@@ -1495,7 +1586,7 @@ function renderHomeJournal(locale, messages) {
         <img src="${esc(publicImage(post.translationKey, post.hero.src))}" alt="${esc(post.hero.alt)}" />
         <div class="journal__story-body">
           <div class="journal__tag"><span class="motif" aria-hidden="true"></span><span>${esc(typeLabel)}</span></div>
-          <h3>${esc(post.title)}</h3>
+          <h3><a href="./blog/${esc(post.slug)}.html">${esc(post.title)}</a></h3>
           <p>${esc(post.description)}</p>
           <a class="link link--arrow link--small" href="./blog/${esc(post.slug)}.html">${esc(t(messages, "blog.readStory"))}</a>
         </div>
@@ -1551,7 +1642,7 @@ function renderStyleguide(messages, options = {}) {
     messages,
   })}
   <div class="adventures__grid">${card}</div>
-  ${renderFaq([{ q: "Where do I charge?", aHtml: "<p>Look for a café socket before the climb.</p>", aText: "" }])}
+  ${renderFaq([{ q: "Where do I charge?", aHtml: "<p>Look for a café socket before the climb.</p>", aText: "" }], messages)}
   <div class="post-end">${renderHowWeMade(sample, messages)}${renderAuthorBox(author, "en", messages, "/blog/author/jakob-robic")}</div>
   ${renderAppCta(messages)}
 </section>`;

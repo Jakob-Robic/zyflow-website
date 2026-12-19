@@ -76,15 +76,29 @@ function one(data, body = "Find the café socket before the climb.\n", folder = 
   return { [rel]: text };
 }
 
-test("the journal stays unpublished in source", () => {
+test("the journal is public and every post in source is valid", () => {
   const pages = fs.readFileSync(path.join(__dirname, "pages.js"), "utf8");
-  assert.match(pages, /const JOURNAL_PUBLIC = false/);
-  assert.equal(getCatalog().posts.every((post) => post.status === "draft" && post.lang === "en"), true);
+  assert.match(pages, /const JOURNAL_PUBLIC = true/);
+  assert.deepEqual(getCatalog().errors, []);
   assert.equal(getCatalog().posts.some((post) => post.slug === "zyflow-is-live-on-ios-and-android"), false);
-  assert.equal(getCatalog().pages.length, 0);
   const areas = getCatalog().taxonomy.regions.find((region) => region.id === "gorenjska").areas.map((area) => area.id);
   assert.ok(["bled", "trzic", "jezersko", "kranj"].every((id) => areas.includes(id)));
   assert.equal(getCatalog().taxonomy.regions.find((region) => region.id === "gorenjska").country, "slovenia");
+});
+
+test("a published post dated in the future is scheduled and not built until its day", () => {
+  const files = {
+    ...one(basePost({ datePublished: "2026-10-22", dateUpdated: "2026-10-22" })),
+  };
+  const catalog = catalogFrom(files);
+  assert.deepEqual(catalog.errors, []);
+  assert.equal(catalog.posts[0].status, "scheduled");
+  assert.equal(catalog.pages.some((page) => page.blogKind === "post"), false);
+});
+
+test("a link to another post by key must point at a post that exists", () => {
+  const found = errorsOf(one(basePost(), "Find the ride. See [the other one](/blog/key:missing-post).\n"));
+  assert.match(found, /linked post missing-post does not exist in en/);
 });
 
 test("the taxonomy maps the neighbours and keeps ids unique", () => {
@@ -159,7 +173,7 @@ test("validation reports each §1.4 failure", () => {
     [basePost({ title: "" }), "title is required"],
     [basePost({ description: "Find the café" }), "description does not end at a sentence boundary"],
     [basePost({ datePublished: "2026-13-01" }), "datePublished must be YYYY-MM-DD"],
-    [basePost({ datePublished: "2026-10-22" }), "datePublished is in the future"],
+    [basePost({ datePublished: "2026-10-22", dateUpdated: "2026-10-22" }), "in the future", false],
     [basePost({ dateUpdated: "2026-08-01" }), "dateUpdated is before datePublished"],
     [basePost({ dateUpdated: "2026-10-22" }), "dateUpdated is in the future"],
     [basePost({ author: "missing" }), "author missing does not exist"],
@@ -185,13 +199,14 @@ test("validation reports each §1.4 failure", () => {
     [basePost({ facts: null }), "facts is required"],
     [basePost({ type: "route-guide", facts: { bestSeason: "Apr–Oct" } }), "facts.distanceKm is required"],
     [basePost({ sources: [] }), "sources needs at least one entry"],
-    [basePost({ sources: [{ kind: "guessed", note: "x" }] }), "source kind must be one of ridden, own-gpx, own-photos, notes, partner, municipality, app-data, checked"],
+    [basePost({ sources: [{ kind: "guessed", note: "x" }] }), "source kind must be one of ridden, own-gpx, own-photos, notes, partner, municipality, app-data, checked, desk-checked"],
     [
       basePost({ sources: [{ kind: "notes", note: "Desk notes." }, { kind: "municipality", note: "Občina Bled site." }] }),
-      "published posts need a first-hand source (ridden, own-gpx, own-photos, partner or checked)",
+      "published posts need a checked source (ridden, own-gpx, own-photos, partner, checked or desk-checked)",
     ],
-    [basePost({ status: "draft", sources: [{ kind: "notes", note: "Desk notes." }] }), "first-hand source", false],
-    [basePost({ seoTitle: "E-bike charging stops around Bled and the Julian Alps foothills" }), "seoTitle is longer than 60 characters (63)"],
+    [basePost({ status: "draft", sources: [{ kind: "notes", note: "Desk notes." }] }), "checked source", false],
+    [basePost({ type: "route-guide", facts: { distanceKm: 20 } }), "facts.climbM is required", false],
+    [basePost({ seoTitle: "E-bike charging stops around Bled and the Julian Alps foothills" }), "seoTitle is longer than 56 characters (63)"],
     [basePost({ seoTitle: "E-bike charging stops around Bled {{appStoreUrl}}" }), "template tokens {{...}} are not allowed in front matter"],
     [basePost({ seoTitle: ["E-bike charging"] }), "seoTitle must be text"],
     [basePost({ aiAssisted: true, howWeMade: "" }), "howWeMade is required"],
@@ -224,7 +239,7 @@ test("validation reports each §1.4 failure", () => {
 });
 
 test("every first-hand source kind is enough to publish, checked included", () => {
-  for (const kind of ["ridden", "own-gpx", "own-photos", "partner", "checked"]) {
+  for (const kind of ["ridden", "own-gpx", "own-photos", "partner", "checked", "desk-checked"]) {
     const sources = [{ kind: "municipality", note: "Občina Bled site." }, { kind, note: "Phoned on 2026-10-20." }];
     assert.deepEqual(catalogFrom(one(basePost({ sources }))).errors, [], kind);
   }
@@ -232,18 +247,18 @@ test("every first-hand source kind is enough to publish, checked included", () =
 
 test("seoTitle goes in seo.title, and the title stays on the page", () => {
   const seoTitle = "E-bike charging stops around Bled: cafés with a socket";
-  assert.equal([...seoTitle].length <= 60, true);
+  assert.equal([...seoTitle].length <= 56, true);
   const withSeo = catalogFrom(one(basePost({ seoTitle: `  ${seoTitle}  ` })));
   assert.deepEqual(withSeo.errors, []);
   const post = withSeo.pages.find((page) => page.blogKind === "post");
-  assert.equal(post.seo.title, seoTitle);
-  const exactly60 = "x".repeat(59) + "é";
-  assert.deepEqual(catalogFrom(one(basePost({ seoTitle: exactly60 }))).errors, []);
+  assert.equal(post.seo.title, `${seoTitle} | Zyflow`);
+  const exactly56 = "x".repeat(55) + "é";
+  assert.deepEqual(catalogFrom(one(basePost({ seoTitle: exactly56 }))).errors, []);
   const without = catalogFrom(one(basePost({ seoTitle: "" })));
   assert.deepEqual(without.errors, []);
   assert.equal(
     without.pages.find((page) => page.blogKind === "post").seo.title,
-    "Café charging before a Gorenjska climb"
+    "Café charging before a Gorenjska climb | Zyflow"
   );
 });
 
@@ -377,9 +392,9 @@ test("published fixture renders posts, JSON-LD, RSS, filters, and sitemap dates"
     assert.ok(graph.includes("Article"));
     assert.ok(graph.includes("FAQPage"));
     assert.ok(graph.includes("BreadcrumbList"));
-    assert.match(post, /<title>E-bike charging at Gorenjska cafés before the climb<\/title>/);
-    assert.match(post, /property="og:title" content="E-bike charging at Gorenjska cafés before the climb"/);
-    assert.match(post, /name="twitter:title" content="E-bike charging at Gorenjska cafés before the climb"/);
+    assert.match(post, /<title>E-bike charging at Gorenjska cafés before the climb \| Zyflow<\/title>/);
+    assert.match(post, /property="og:title" content="E-bike charging at Gorenjska cafés before the climb \| Zyflow"/);
+    assert.match(post, /name="twitter:title" content="E-bike charging at Gorenjska cafés before the climb \| Zyflow"/);
     assert.match(post, /<h1[^>]*>[^<]*Café charging before a Gorenjska climb/);
     assert.match(post, /property="og:image:width" content="1200"/);
     assert.match(post, /property="og:image:height" content="630"/);
@@ -570,7 +585,7 @@ test("a hidden journal hub does not list published posts", () => {
       REBUILD_DIST: dist,
       MAPTILER_KEY: "",
     };
-    delete env.JOURNAL_PUBLIC;
+    env.JOURNAL_PUBLIC = "false";
     try {
       execFileSync(process.execPath, [BUILD], { env, stdio: "pipe" });
     } catch (error) {

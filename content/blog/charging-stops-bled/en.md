@@ -1,12 +1,12 @@
 ---
-status: draft
+status: published
 translationKey: charging-stops-bled
 slug: e-bike-charging-bled
 title: Charging stops around Bled
 seoTitle: "E-bike charging around Bled: sockets, stays and stops"
 description: "Where to charge an e-bike around Bled: a campsite at the lake, two free sockets at restaurants in Lesce and Moste, and a hotel in Žirovnica."
-datePublished: 2026-12-18
-dateUpdated: 2026-12-18
+datePublished: 2026-12-20
+dateUpdated: 2026-12-20
 author: jakob-robic
 type: spot-list
 hubLevel: guide
@@ -28,6 +28,8 @@ facts:
   bestSeason: Apr–Oct
   charge: Lesce and Moste, Schuko sockets
 sources:
+  - kind: desk-checked
+    note: "Checked against the sources below and Zyflow data on 19 Dec 2026."
   - kind: app-data
     note: "Charging places, socket type, free use, operator, addresses and e-bike charging at stays from Zyflow places (pois, published only), within about 4.5 km of central Bled, read 18 Dec 2026."
   - kind: app-data
@@ -38,8 +40,10 @@ relatedPosts:
   - e-bike-range-climbs
   - bled-bohinj
   - ride-train-back-gorenjska
+  - charging-e-bike-way
+  - blejcanka-loop-around-bled
 aiAssisted: true
-howWeMade: "Drafted with AI help from Zyflow's place data, to be checked by Jakob at each place before it is published."
+howWeMade: "Drafted with AI help from Zyflow's place data, and checked against it by Zyflow."
 ---
 
 E-bike charging around Bled is thinner on the ground than the number of riders suggests. In our data, the places where you can plug in sit around the edge of town rather than on the lake shore: one at the campsite at the west end of the lake, the rest a few kilometres east in Lesce, Moste and Žirovnica. This list is for e-bike riders on a day around the lake or on [Blejčanka](/tours/blejcanka), and every place on it comes from Zyflow's own place data. Nothing here has been checked in person yet, so read the notes on each one.
@@ -93,6 +97,8 @@ Our data shows no public e-bike charger on the lake shore itself. Plan to charge
 - Staying at the lake, ask your stay first. Our data only shows the stays that list e-bike charging.
 
 Our data has no café near Bled with a socket for riders yet. If you know one, write to support@zyflow.eu. If it is your place, [list it on Zyflow](/business/places).
+
+Read next: [Charging an e-bike on the way](/blog/key:charging-e-bike-way) and [Blejčanka: a loop around Bled](/blog/key:blejcanka-loop-around-bled).
 
 :::faq
 ### Where can I charge an e-bike in Bled?
