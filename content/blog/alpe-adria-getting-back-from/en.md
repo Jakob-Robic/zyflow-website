@@ -21,9 +21,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Map of the last stretch of the Alpe Adria Radweg from Udine through Palmanova and Aquileia to Grado, with Cervignano station"
-  credit: Zyflow
-  licence: own
+  alt: "The seafront promenade of Grado curves along the sea at sunset."
+  credit: "Luboš Holič via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:34073_Grado,_Province_of_Gorizia,_Italy_-_panoramio_(12).jpg"
 facts:
   bestSeason: "Apr–Sep (BiciBus)"
 sources:

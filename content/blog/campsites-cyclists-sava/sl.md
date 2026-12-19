@@ -22,9 +22,10 @@ tags:
   - charging
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid doline Save od Kranjske Gore in Bohinja do Ljubljane s kampi ob savskih kolesarskih poteh"
-  credit: Zyflow
-  licence: own
+  alt: "Borovci ob megleni jezerski gladini na Šobcu ob sončnem vzhodu."
+  credit: "Dreamy Pixel via Wikimedia Commons"
+  licence: cc-by-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mystic_sunrise_at_Lake_%C5%A0obec.jpg"
 facts:
   bestSeason: maj–sep.
   sleep: kampi od Gozd Martuljka do Ljubljane

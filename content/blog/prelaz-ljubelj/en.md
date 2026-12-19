@@ -23,9 +23,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride on Zyflow route data: Ljubelj pass by bike"
-  credit: Zyflow
-  licence: own
+  alt: "The gravel old road to the Ljubelj pass winds through the forest with a rocky peak ahead."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Old_road_to_the_Ljubelj_pass_(Slovenian_section)_15.jpg"
 facts:
   distanceKm: 26
   climbM: 900

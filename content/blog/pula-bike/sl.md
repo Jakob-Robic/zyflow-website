@@ -23,9 +23,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid zadnjega odseka poti EuroVelo 9 od Vodnjana do Pulja, z EuroVelo 8 ob obali"
-  credit: Zyflow
-  licence: own
+  alt: "Rimski amfiteater v Pulju žari v večerni svetlobi ob mirni ulici."
+  credit: "Sietze Kraak via Wikimedia Commons"
+  licence: cc-by-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Amphitheatre,_2015_Pula,_Croatia_-_panoramio_(12).jpg"
 facts:
   distanceKm: 15
   eat: Pulj, blizu Arene

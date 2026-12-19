@@ -23,9 +23,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride from Tarvisio over the border at Rateče, through Kranjska Gora and Mojstrana and down the Radovna valley to Bled"
-  credit: Zyflow
-  licence: own
+  alt: "An old railway guardhouse stands beside the paved cycle path east of Tarvisio."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Former_railway_guardhouse_east_of_Tarvisio_02.jpg"
 facts:
   distanceKm: 53
   bestSeason: May–Sep

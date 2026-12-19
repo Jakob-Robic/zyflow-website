@@ -21,9 +21,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Savske kolesarske poti od Dola pri Ljubljani čez Veliko Gobo in po dolini Save skozi Litijo, Sevnico in Krško do Brežic"
-  credit: Zyflow
-  licence: own
+  alt: "Sava se vije skozi Litijo med gozdnatimi griči."
+  credit: "Peter Jovanovič via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Litija_2021.jpg"
 facts:
   distanceKm: 114
   climbM: 760

@@ -21,9 +21,10 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Zgornjesavske doline od Kranjske Gore do Bleda, s Savsko kolesarsko potjo med njima"
-  credit: Zyflow
-  licence: own
+  alt: "Blejsko jezero in mesto v jesenskih barvah, pogled z gradu z gorami v ozadju."
+  credit: "Mihael Grmek via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bled1a.jpg"
 facts:
   bestSeason: Jun, Sep
   charge: Kranjska Gora; na Bledu ne

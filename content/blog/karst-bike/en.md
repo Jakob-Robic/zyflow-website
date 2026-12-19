@@ -23,9 +23,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Map of the Karst around Sežana, with the GEOMOB routes to Komen, Tomačevica, Kobjeglava and Volčji Grad and the Jakobova pot"
-  credit: Zyflow
-  licence: own
+  alt: "Rows of vines lead up to the Karst village of Tomaj under a summer sky."
+  credit: "Gorupka from Tomaj, Slovenia via Wikimedia Commons"
+  licence: cc-by-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tomaj_view_from_the_valley_(2865577153).jpg"
 facts:
   distanceKm: 20
   climbM: 160

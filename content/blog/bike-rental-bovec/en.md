@@ -21,9 +21,10 @@ tags:
   - first-rides
 hero:
   src: images/hero.jpg
-  alt: "Map of Bovec and the upper Soča valley with bike rental places in town, Čezsoča and Žaga"
-  credit: Zyflow
-  licence: own
+  alt: "The main street of Bovec with the pointed peak of Svinjak behind the houses."
+  credit: "Tiia Monto via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bovec_-_Trg_golobarskih.jpg"
 facts:
   bestSeason: May–Sep
 sources:

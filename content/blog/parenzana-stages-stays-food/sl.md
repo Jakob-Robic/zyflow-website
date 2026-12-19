@@ -23,9 +23,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Parenzane od Milj ob slovenski obali in čez Grožnjan do Poreča"
-  credit: Zyflow
-  licence: own
+  alt: "Kamniti portal predora Freski na nekdanji železnici Parenzana, danes kolesarski poti."
+  credit: "Kiki273 via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tunel_Freski.jpg"
 facts:
   distanceKm: 118
   climbM: 770

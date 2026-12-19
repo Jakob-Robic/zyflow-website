@@ -22,9 +22,10 @@ tags:
   - cycle-paths
 hero:
   src: images/hero.jpg
-  alt: "Map of the Soča valley from Bovec through Kobarid and Tolmin to Solkan, with the Bimobis route and the Soča cycle route"
-  credit: Zyflow
-  licence: own
+  alt: "The Soča winds through the green valley below Kobarid between wooded mountains."
+  credit: "Lokiseinchef via Wikimedia Commons"
+  licence: cc-by-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kostnica_Sacrario_view_on_Isonzo_south.jpg"
 facts:
   distanceKm: 36
   bestSeason: May–Jun, Sep

@@ -22,9 +22,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Map of the Parenzana from Koper along the Slovenian coast past Izola and Portorož, over the border to Buje and Grožnjan, and across Istria to Poreč"
-  credit: Zyflow
-  licence: own
+  alt: "The arched stone loggia on the cobbled square of Grožnjan."
+  credit: "APneunzehn74 via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fontic_s_ladom_(Gro%C5%BEnjan).jpg"
 facts:
   distanceKm: 100
   bestSeason: Apr–Jun, Sep–Oct

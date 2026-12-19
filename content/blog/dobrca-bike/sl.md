@@ -22,9 +22,10 @@ tags:
   - viewpoints
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti na Dobrčo iz Tržiča po gorenjskem balkonu do koče in navzdol mimo Lešanske in Bistriške planine"
-  credit: Zyflow
-  licence: own
+  alt: "Lesena koča na Dobrči s teraso na robu gozda."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Dobrca,_Dobrca_Lodge.jpg"
 facts:
   distanceKm: 26.9
   climbM: 1070

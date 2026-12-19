@@ -20,9 +20,10 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride on Zyflow route data: Ride one way, train back in Gorenjska"
-  credit: Zyflow
-  licence: own
+  alt: "The yellow Lesce-Bled railway station with its platform under a blue sky."
+  credit: "Sončni vrh via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%C5%BDelezni%C5%A1ka_postaja_Lesce.jpg"
 facts:
   bestSeason: Apr–Oct
 sources:

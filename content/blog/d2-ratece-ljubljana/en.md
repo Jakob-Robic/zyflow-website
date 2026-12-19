@@ -22,9 +22,11 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Map of the Sava Cycle Route from Rateče through Kranjska Gora, Jesenice, Radovljica and Kranj to Ljubljana"
-  credit: Zyflow
-  licence: own
+  alt: "A rust-red iron cycle bridge crosses the Sava Dolinka at Gozd Martuljek among spruces."
+  credit: "Johann Jaritz via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_Gozd_Martuljek_Fahrradwegbruecke_Wurzener_Save_19032015_0908.jpg"
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en"
 facts:
   distanceKm: 96
   climbM: 160

@@ -23,9 +23,10 @@ tags:
   - family
 hero:
   src: images/hero.jpg
-  alt: "Map of the Slovenian coast from Koper through Izola and Portorož to Sečovlje, with the Koper–Sečovlje route and the Parenzana"
-  credit: Zyflow
-  licence: own
+  alt: "Cyclists with panniers ride the seaside path between Koper and Izola."
+  credit: "Steve Haslam from London, United Kingdom via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Koper_to_Izola_(15126625269).jpg"
 facts:
   distanceKm: 29
   climbM: 90

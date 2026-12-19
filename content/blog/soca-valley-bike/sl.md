@@ -22,9 +22,10 @@ tags:
   - cycle-paths
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid doline Soče od Bovca čez Kobarid in Tolmin do Solkana, s potjo Bimobis in Soško kolesarsko potjo"
-  credit: Zyflow
-  licence: own
+  alt: "Soča se vije skozi zeleno dolino pod Kobaridom med gozdnatimi gorami."
+  credit: "Lokiseinchef via Wikimedia Commons"
+  licence: cc-by-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kostnica_Sacrario_view_on_Isonzo_south.jpg"
 facts:
   distanceKm: 36
   bestSeason: maj–jun, sep

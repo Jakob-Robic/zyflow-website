@@ -23,9 +23,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Map of EuroVelo 9 across inland Istria from Buje through Buzet and Pazin to Pula"
-  credit: Zyflow
-  licence: own
+  alt: "Houses of Pazin stand on the cliff above the green canyon of the Pazinčica."
+  credit: "Dguendel via Wikimedia Commons"
+  licence: cc-by-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Pazin,_the_canyon_of_the_Pazin%C4%8Dica_river_(1).jpg"
 facts:
   distanceKm: 125
   climbM: 1040

@@ -23,9 +23,10 @@ tags:
   - family
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid obale od Kopra do Pirana z izposojami koles v Izoli in traso Parenzane"
-  credit: Zyflow
-  licence: own
+  alt: "Kolesa, parkirana ob morju na široki obalni kolesarski poti pri Izoli."
+  credit: "Fabio Bruna from Den Haag, Netherlands via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kolesarska_pot_Koper-Izola_(53930905656).jpg"
 facts:
   bestSeason: apr.–okt.
 sources:

@@ -21,9 +21,10 @@ tags:
   - quiet-roads
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid ture po podatkih Zyflow: Iz Tržiča na Jezersko v enem dnevu"
-  credit: Zyflow
-  licence: own
+  alt: "Krave se pasejo v zeleni kotlini Jezerskega pod skalnatimi Kamniškimi Alpami."
+  credit: "puffin11k from Mirfield, UK via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jezersko_(35915070541).jpg"
 facts:
   distanceKm: 28
   climbM: 1299

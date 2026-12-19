@@ -23,9 +23,10 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Map of the Alpe Adria Radweg from Villach through Tarvisio to Grado, with the link from Kranjska Gora over Rateče"
-  credit: Zyflow
-  licence: own
+  alt: "A loaded touring bike at the Italy–Slovenia border on the cycle path near Rateče."
+  credit: "Herzi Pinki via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cycling_route_border_Italy_-_Slovenia,_Rate%C4%8De.jpg"
 facts:
   distanceKm: 381
   climbM: 1470

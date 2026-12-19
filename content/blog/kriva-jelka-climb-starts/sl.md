@@ -23,9 +23,10 @@ tags:
   - family
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti do Krive jelke iz Tržiča skozi Duplje in Strahinj v Udin boršt in nazaj"
-  credit: Zyflow
-  licence: own
+  alt: "Storžič v mraku rožnato zažari nad vasjo Strahinj in njenimi polji."
+  credit: "Janezdrilc via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Strahinj_18.jpg"
 facts:
   distanceKm: 24
   climbM: 386

@@ -22,9 +22,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Map of the Ciclovia del Mare Adriatico from Muggia through Trieste, Duino, Monfalcone, Grado and Aquileia to Lignano Sabbiadoro"
-  credit: Zyflow
-  licence: own
+  alt: "A narrow path runs through the flat fields towards the bell tower of Aquileia."
+  credit: "Szeder László via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:IT-UD-Aquileia02.jpg"
 facts:
   distanceKm: 155
   climbM: 170

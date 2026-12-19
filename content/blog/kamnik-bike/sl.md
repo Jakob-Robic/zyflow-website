@@ -23,9 +23,10 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid krožne poti Kamničanka od Kranja čez Cerklje in Kamnik do Mengša in Vodic, s potjo v dolino Kamniške Bistrice"
-  credit: Zyflow
-  licence: own
+  alt: "Pogled na Kamnik in njegovo dolino proti Kamniškim Alpam."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:View_of_Kamnik_from_Velika_spica_02.jpg"
 facts:
   distanceKm: 70
   climbM: 254

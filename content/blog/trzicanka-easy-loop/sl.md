@@ -22,9 +22,10 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid kroga Tržičanka iz Kranja v Tržič in nazaj mimo Begunj in Brezij"
-  credit: Zyflow
-  licence: own
+  alt: "Ozka cesta vodi mimo sadovnjakov v Brezjah pri Tržiču pod gozdnato Dobrčo."
+  credit: "Katjaspehar via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Brezje_pri_Tr%C5%BEi%C4%8Du,_v_ozadju_Dobr%C4%8Da.jpg"
 facts:
   distanceKm: 68
   climbM: 850

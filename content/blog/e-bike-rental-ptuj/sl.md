@@ -21,9 +21,10 @@ tags:
   - wine
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Ptuja s postajami Pecikl, izposojo e-koles in Dravsko kolesarsko potjo"
-  credit: Zyflow
-  licence: own
+  alt: "Most čez Dravo pod ptujskim gradom in rdečimi strehami."
+  credit: "obzorje1 via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ptuj-1937209.jpg"
 facts:
   bestSeason: maj–sep.
 sources:

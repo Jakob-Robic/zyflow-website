@@ -23,9 +23,10 @@ tags:
   - charging
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid ture po podatkih Zyflow: Z Bleda v Bohinj: steza ali cesta?"
-  credit: Zyflow
-  licence: own
+  alt: "Zelena Sava Bohinjka teče med gozdovi pod zasneženim vrhom."
+  credit: "Doremo via Wikimedia Commons"
+  licence: cc-by-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Selo_pri_Bledu_Slovenia_-_Sava_Bohinjka.jpg"
 facts:
   distanceKm: 28
   difficulty: easy

@@ -22,9 +22,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Map of the Bimobis route through Brda, from Podsabotin past Dobrovo to Medana, with Gorizia and the Collio to the south"
-  credit: Zyflow
-  licence: own
+  alt: "Terraced vineyards roll over the hills of Goriška Brda towards distant mountains."
+  credit: "tomislav medak via Wikimedia Commons"
+  licence: cc-by-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Gori%C5%A1ka_Brda_(7933202414).jpg"
 facts:
   distanceKm: 25
   eat: Medana and Dobrovo

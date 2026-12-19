@@ -22,9 +22,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Map of the spa cycle route from Dolenjske Toplice down the Krka valley past Novo mesto and Brežice, then north along the Sotla to Rogaška Slatina"
-  credit: Zyflow
-  licence: own
+  alt: "A path leads through the spa park past the yellow hotels of Rogaška Slatina."
+  credit: "Nxr-at via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Roga%C5%A1ka_Slatina_Park.jpg"
 facts:
   distanceKm: 126
   climbM: 520

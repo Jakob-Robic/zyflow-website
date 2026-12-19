@@ -23,9 +23,10 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Map of the Kamničanka loop from Kranj through Cerklje and Kamnik to Mengeš and Vodice, with the valley route to Kamniška Bistrica"
-  credit: Zyflow
-  licence: own
+  alt: "View over the town of Kamnik and its valley towards the Kamnik Alps."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:View_of_Kamnik_from_Velika_spica_02.jpg"
 facts:
   distanceKm: 70
   climbM: 254

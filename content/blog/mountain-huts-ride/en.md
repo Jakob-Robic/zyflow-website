@@ -22,9 +22,10 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Map of the mountains above Tržič with four huts marked: Koča na Ljubelju, Dom na Kofcah, Koča na Dobrči and Dom pod Storžičem"
-  credit: Zyflow
-  licence: own
+  alt: "The Kofce mountain hut with its wooden terrace stands above a grassy pasture."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kofce_Lodge_02.jpg"
 facts:
   bestSeason: Apr–Oct
   eat: at the huts, on open days

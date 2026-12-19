@@ -23,9 +23,10 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride on Zyflow route data: Kranjska Gora to Villach by bike"
-  credit: Zyflow
-  licence: own
+  alt: "The paved cycle path at the old border crossing near Rateče, lined with trees."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ratece-Tarvisio_cycling_route,_border_crossing_near_Ratece.jpg"
 facts:
   distanceKm: 52
   bestSeason: May–Sep

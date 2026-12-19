@@ -22,9 +22,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid kolesarske poti Gailtal Radweg po Ziljski dolini od Kötschach-Mauthna skozi Šmohor in Podklošter do Beljaka"
-  credit: Zyflow
-  licence: own
+  alt: "Asfaltirana kolesarska pot ob reki Zilji pri Kötschach-Mauthnu ob sončnem zahodu."
+  credit: "Codas via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:R3_at_K%C3%B6tschach-Mauthen_01.jpg"
 facts:
   distanceKm: 85
   climbM: 50

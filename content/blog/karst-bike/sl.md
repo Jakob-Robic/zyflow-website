@@ -23,9 +23,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Krasa okoli Sežane, s potmi GEOMOB do Komna, Tomačevice, Kobjeglave in Volčjega Grada ter Jakobovo potjo"
-  credit: Zyflow
-  licence: own
+  alt: "Vrste trte vodijo proti kraški vasi Tomaj pod poletnim nebom."
+  credit: "Gorupka from Tomaj, Slovenia via Wikimedia Commons"
+  licence: cc-by-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tomaj_view_from_the_valley_(2865577153).jpg"
 facts:
   distanceKm: 20
   climbM: 160

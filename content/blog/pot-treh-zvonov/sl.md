@@ -22,9 +22,10 @@ tags:
   - first-rides
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid ture po podatkih Zyflow: Pot treh zvonov s kolesom"
-  credit: Zyflow
-  licence: own
+  alt: "Vas Križe z visokim cerkvenim zvonikom pod gozdnato goro."
+  credit: "Kaktus999 at English Wikipedia via Wikimedia Commons"
+  licence: pd
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kri%C5%BEe.jpg"
 facts:
   distanceKm: 10
   climbM: 144

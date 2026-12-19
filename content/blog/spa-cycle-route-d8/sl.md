@@ -22,9 +22,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Zdraviliške kolesarske poti od Dolenjskih Toplic po dolini Krke mimo Novega mesta in Brežic, nato ob Sotli do Rogaške Slatine"
-  credit: Zyflow
-  licence: own
+  alt: "Pot vodi skozi zdraviliški park mimo rumenih hotelov v Rogaški Slatini."
+  credit: "Nxr-at via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Roga%C5%A1ka_Slatina_Park.jpg"
 facts:
   distanceKm: 126
   climbM: 520

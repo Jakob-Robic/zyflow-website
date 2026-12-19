@@ -20,9 +20,10 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Map of the Drava cycle route from Dravograd to Ormož with the railway stations along the valley"
-  credit: Zyflow
-  licence: own
+  alt: "The railway and village of Podvelka run along the green Drava in its wooded valley."
+  credit: "J_A_N at sl.wikipedia via Wikimedia Commons"
+  licence: pd
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Podvelka.jpg"
 facts:
   charge: No charging on Slovenian trains
 sources:

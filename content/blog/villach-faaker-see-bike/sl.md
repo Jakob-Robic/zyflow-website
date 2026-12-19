@@ -23,9 +23,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti Rosentalweg od Beljaka mimo Baškega jezera proti Šentjakobu v Rožu"
-  credit: Zyflow
-  licence: own
+  alt: "Turkizno Baško jezero leži pod skalnato Kepo na sončen dan."
+  credit: "Joergsam via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Faakersee2014-1.JPG"
 facts:
   distanceKm: 18
   climbM: 100

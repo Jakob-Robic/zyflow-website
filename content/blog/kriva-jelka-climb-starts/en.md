@@ -23,9 +23,10 @@ tags:
   - family
 hero:
   src: images/hero.jpg
-  alt: "Map of the Kriva jelka route from Tržič through Duplje and Strahinj into Udin boršt and back"
-  credit: Zyflow
-  licence: own
+  alt: "Storžič glows pink at dusk above the village of Strahinj and its fields."
+  credit: "Janezdrilc via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Strahinj_18.jpg"
 facts:
   distanceKm: 24
   climbM: 386

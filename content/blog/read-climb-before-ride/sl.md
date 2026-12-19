@@ -22,9 +22,10 @@ tags:
   - range
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid tur na Ljubelj, po Udin borštu in na Gozd severno in južno od Tržiča"
-  credit: Zyflow
-  licence: own
+  alt: "Cestni kolesar se vzpenja po mirni podeželski cesti z ograjo in razgledom na dolino."
+  credit: "Lars Plougmann from United States via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:With_Alek,_as_we_leave_the_flats_and_start_a_medium_climb_(54792756775).jpg"
 facts:
   bestSeason: Apr–Oct
 sources:

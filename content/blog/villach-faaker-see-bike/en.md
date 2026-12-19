@@ -23,9 +23,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Map of the Rosentalweg from Villach past the Faaker See towards St. Jakob im Rosental"
-  credit: Zyflow
-  licence: own
+  alt: "The turquoise Faaker See lies below the rocky Mittagskogel on a sunny day."
+  credit: "Joergsam via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Faakersee2014-1.JPG"
 facts:
   distanceKm: 18
   climbM: 100

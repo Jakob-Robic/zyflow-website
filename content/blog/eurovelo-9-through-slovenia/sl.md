@@ -22,9 +22,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti EuroVelo 9 od avstrijske meje pri Šentilju skozi Maribor, Slovensko Bistrico in Rogaško Slatino do Celja"
-  credit: Zyflow
-  licence: own
+  alt: "Ločni Stari most se pne čez mirno Dravo v Mariboru pod modrim nebom."
+  credit: "Szilas via Wikimedia Commons"
+  licence: cc-by-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:2026-09-06_Maribor_07.jpg"
 facts:
   distanceKm: 121
   climbM: 390

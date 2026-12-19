@@ -23,9 +23,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Parenzane od Milj čez Koper, Izolo, Portorož in Buje do Poreča, z označenimi postanki za hrano"
-  credit: Zyflow
-  licence: own
+  alt: "Stara kamnita postajna stavba v Livadah ob poti Parenzana."
+  credit: "Walter Della Schiava via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:LIVADE_stazione_della_Parenzana_-_panoramio.jpg"
 facts:
   bestSeason: apr–okt
   charge: Koper, 5. in 13. km

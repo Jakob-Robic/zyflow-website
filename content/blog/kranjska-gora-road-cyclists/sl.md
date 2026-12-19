@@ -22,9 +22,10 @@ tags:
   - cycle-paths
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid cestnih tur iz Kranjske Gore: Savska kolesarska pot, cesta na Vršič ter ceste proti Italiji in Avstriji"
-  credit: Zyflow
-  licence: own
+  alt: "Cesta na Vršič se vzpenja skozi macesnov gozd pod svetlimi apnenčastimi stenami."
+  credit: "Zairon via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vrsic-Pass_15.JPG"
 facts:
   distanceKm: 96
   climbM: 160

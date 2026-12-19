@@ -21,9 +21,10 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Map of the Upper Sava valley from Kranjska Gora down to Bled, with the Sava Cycle Route between them"
-  credit: Zyflow
-  licence: own
+  alt: "Lake Bled and the town in autumn colours, seen from the castle with mountains behind."
+  credit: "Mihael Grmek via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bled1a.jpg"
 facts:
   bestSeason: Jun, Sep
   charge: Kranjska Gora; none in Bled itself

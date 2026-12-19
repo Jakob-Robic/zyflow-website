@@ -22,9 +22,10 @@ tags:
   - charging
 hero:
   src: images/hero.jpg
-  alt: "Map of the Soča valley from Trenta to Tolmin with campsites near Bovec, Kobarid and Tolmin"
-  credit: Zyflow
-  licence: own
+  alt: "Gravel paths lead across a green campsite in Bovec below steep mountains."
+  credit: "Tiia Monto via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bovec_-_camping.jpg"
 facts:
   bestSeason: May–Sep
   sleep: campsites from Trenta to Most na Soči

@@ -20,9 +20,10 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Dravske kolesarske poti od Dravograda do Ormoža z železniškimi postajami ob dolini"
-  credit: Zyflow
-  licence: own
+  alt: "Železnica in vas Podvelka ob zeleni Dravi v gozdnati dolini."
+  credit: "J_A_N at sl.wikipedia via Wikimedia Commons"
+  licence: pd
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Podvelka.jpg"
 facts:
   charge: Na slovenskih vlakih ni polnjenja
 sources:

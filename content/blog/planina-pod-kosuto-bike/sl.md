@@ -22,9 +22,10 @@ tags:
   - viewpoints
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid kroga Planine pod Košuto iz Tržiča skozi Jelendol na Pungrat, Šijo in Kofce"
-  credit: Zyflow
-  licence: own
+  alt: "Kamnita pot vodi čez zeleno planino Kofce proti koči pod grebenom Košute."
+  credit: "Mihael Grmek via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kofce_panorama_01.jpg"
 facts:
   distanceKm: 39.7
   climbM: 1740

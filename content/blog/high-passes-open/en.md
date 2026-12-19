@@ -21,9 +21,10 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Map of the Vršič pass road from Kranjska Gora to Trenta and the Mangart road above Bovec"
-  credit: Zyflow
-  licence: own
+  alt: "Snow still covers the Mangart road between larches and rock high above the valley."
+  credit: "AndrejS.K via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mangart_Road_Winter_1.jpg"
 facts:
   bestSeason: Jun–Sep
 sources:

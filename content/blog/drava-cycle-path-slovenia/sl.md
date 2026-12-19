@@ -23,9 +23,10 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Dravske kolesarske poti v Sloveniji od Dravograda čez Maribor in Ptuj do Središča ob Dravi"
-  credit: Zyflow
-  licence: own
+  alt: "Pot ob reki vodi ob Dravi skozi gozdnato dolino pri Ožbaltu v jeseni."
+  credit: "Josef Moser via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:O%C5%BEbalt_Drautal_von_der_Aussichtsplattform_Ri_Osten.jpg"
 facts:
   distanceKm: 147
   climbM: 710

@@ -22,9 +22,10 @@ tags:
   - viewpoints
 hero:
   src: images/hero.jpg
-  alt: "Map of the Dobrča route from Tržič along the Gorenjska balcony to the hut and down past Lešanska and Bistriška planina"
-  credit: Zyflow
-  licence: own
+  alt: "The wooden Dobrča mountain hut with its terrace at the edge of the forest."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Dobrca,_Dobrca_Lodge.jpg"
 facts:
   distanceKm: 26.9
   climbM: 1070

@@ -22,9 +22,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti Ciclovia del Mare Adriatico od Milj skozi Trst, Devin, Tržič, Gradež in Oglej do Lignana Sabbiadoro"
-  credit: Zyflow
-  licence: own
+  alt: "Ozka pot vodi skozi ravna polja proti zvoniku Ogleja."
+  credit: "Szeder László via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:IT-UD-Aquileia02.jpg"
 facts:
   distanceKm: 155
   climbM: 170

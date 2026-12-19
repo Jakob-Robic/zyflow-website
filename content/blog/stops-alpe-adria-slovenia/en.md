@@ -23,9 +23,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Map of the Alpe Adria Radweg from Villach through Arnoldstein and Tarvisio to Pontebba, with the link to Rateče and Kranjska Gora"
-  credit: Zyflow
-  licence: own
+  alt: "The Alpe-Adria cycle path runs straight along the old Pontebbana railway between wooded cuttings."
+  credit: "AviaWiki via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ciclovia_Alpe_Adria.jpg"
 facts:
   bestSeason: May–Sep
   charge: Tarvisio and Malborghetto, two public chargers each

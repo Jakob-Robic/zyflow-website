@@ -24,9 +24,10 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid ture po podatkih Zyflow: Kolesarske poti v Kranjski Gori"
-  credit: Zyflow
-  licence: own
+  alt: "Kolesarji se peljejo skozi središče Kranjske Gore, za cerkvijo se dvigajo nazobčane gore."
+  credit: ".snoopy. via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_Center.jpg"
 facts:
   distanceKm: 47.7
   climbM: 310
