@@ -21,9 +21,10 @@ tags:
   - charging
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Gorenjske z nastanitvami z varno shrambo koles ali kolesom v sobi, od Kranjske Gore in Bohinja do Krvavca"
-  credit: Zyflow
-  licence: own
+  alt: "Hotel Kompas v Kranjski Gori, pogled s parkirišča."
+  credit: "Ronny Ueckermann via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_Hotel_Kompas.jpg"
 facts:
   bestSeason: maj–sep.
   sleep: hoteli, hostel, kamp in gostilna

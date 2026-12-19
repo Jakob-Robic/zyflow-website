@@ -23,9 +23,10 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Map of the three Jakobova pot cycle lines in Slovenia meeting in Ljubljana: from Brežice to Trieste, from the Italian border past Bled, and from Prekmurje through Celje"
-  credit: Zyflow
-  licence: own
+  alt: "A Jakobova pot waymark with the scallop shell on a wooden post in Slovenia, below a sign for Rančka."
+  credit: "Shabicht via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Camino_SLO.jpg"
 facts:
   distanceKm: 299
   climbM: 3310

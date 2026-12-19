@@ -23,9 +23,10 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid treh kolesarskih tras Jakobove poti po Sloveniji, ki se srečajo v Ljubljani: od Brežic do Trsta, od italijanske meje mimo Bleda in iz Prekmurja skozi Celje"
-  credit: Zyflow
-  licence: own
+  alt: "Smerokaz Jakobove poti s školjko na lesenem drogu v Sloveniji, pod smerokazom za Rančko."
+  credit: "Shabicht via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Camino_SLO.jpg"
 facts:
   distanceKm: 299
   climbM: 3310

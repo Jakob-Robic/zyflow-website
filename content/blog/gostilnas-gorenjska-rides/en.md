@@ -21,9 +21,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Map of Gorenjska from Rateče to Cerklje, with family gostilnas marked along the Sava cycle route and the routes around Bled and Bohinj"
-  credit: Zyflow
-  licence: own
+  alt: "The front of Gostilna Lectar on Linhartov trg in Radovljica on a sunny day."
+  credit: "lienyuan lee via Wikimedia Commons"
+  licence: cc-by-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Lectar_Gostilna_%E8%90%8A%E5%85%8B%E5%A1%94%E7%88%BE%E9%A3%AF%E5%BA%97_-_panoramio.jpg"
 facts:
   bestSeason: May–Sep
   eat: Bled, Radovljica, Bohinj, Kranjska Gora, Cerklje

@@ -20,9 +20,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Map of the Parenzana from Poreč back to Trieste, with the bus and ferry links along the coast"
-  credit: Zyflow
-  licence: own
+  alt: "The Parenzana cycle path running under an old stone railway bridge at Rabuiese, near Trieste."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Rabuiese,_overpass_over_former_Parenzana_route_01.jpg"
 facts:
   bestSeason: "Mar–Nov (Bike-Bus, weekends)"
 sources:

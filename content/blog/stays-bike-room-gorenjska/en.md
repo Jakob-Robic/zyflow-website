@@ -21,9 +21,10 @@ tags:
   - charging
 hero:
   src: images/hero.jpg
-  alt: "Map of Gorenjska with stays that offer secure bike storage or bikes in the room, from Kranjska Gora and Bohinj to Krvavec"
-  credit: Zyflow
-  licence: own
+  alt: "Hotel Kompas in Kranjska Gora, seen from its car park."
+  credit: "Ronny Ueckermann via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_Hotel_Kompas.jpg"
 facts:
   bestSeason: May–Sep
   sleep: hotels, a hostel, a campsite and a gostilna

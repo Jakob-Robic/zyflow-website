@@ -23,9 +23,10 @@ tags:
   - huts
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid postankov za kavo v Tržiču in okolici s potmi Tržičanka, Dobrča in Dom pod Storžičem"
-  credit: Zyflow
-  licence: own
+  alt: "Strehe in zvoniki Tržiča med gozdnatimi hribi, pogled s ceste proti Ljubelju."
+  credit: "Matijap via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Trzic_09_2009.jpg"
 facts:
   bestSeason: apr.–okt.
   eat: trg v Tržiču, Podljubelj, dve planinski koči

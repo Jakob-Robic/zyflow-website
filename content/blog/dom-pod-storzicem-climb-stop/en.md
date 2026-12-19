@@ -22,9 +22,10 @@ tags:
   - huts
 hero:
   src: images/hero.jpg
-  alt: "Map of the route from Tržič up the Lom valley through Grahovše to Dom pod Storžičem"
-  credit: Zyflow
-  licence: own
+  alt: "Storžič rising above fields and a farm track near Preddvor on a clear summer morning."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:View_of_Storzic_from_the_road_betwen_Preddor_and_Breg_ob_Kokri_01.jpg"
 facts:
   distanceKm: 18.1
   climbM: 650
