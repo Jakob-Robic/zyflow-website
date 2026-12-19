@@ -1358,7 +1358,7 @@ function buildHead(page, locale, messages) {
   if (page.blogKind === "author") {
     const author = getCatalog().authors.get(page.authorId);
     if (author) {
-      title = author.name;
+      title = `${author.name} | Zyflow`;
       const template = getByPath(messages, "blog.authorDescription") || "";
       description = template
         ? template.replace("{name}", author.name)

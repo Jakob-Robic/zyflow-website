@@ -320,7 +320,7 @@ test("missingI18nKeys finds strings a partial locale does not define", () => {
 // —— Builds ——
 
 test("hidden: nothing built, linked, listed or crawlable", () => {
-  const dist = buildDist({ GUIDES_PUBLIC: "false", GUIDES_CONTENT: realContent() });
+  const dist = buildDist({ GUIDES_PUBLIC: "false", JOURNAL_PUBLIC: "false", GUIDES_CONTENT: realContent() });
   for (const rel of ["guides.html", "de/ratgeber.html", "sl/vodniki.html", "guides", "de", "sl/vodniki"]) {
     assert.equal(fs.existsSync(path.join(dist, rel)), false, `${rel} was built while hidden`);
   }

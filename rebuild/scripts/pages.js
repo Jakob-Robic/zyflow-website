@@ -22,7 +22,7 @@ const DEFAULT_LOCALE = "en";
  * A process env JOURNAL_PUBLIC=true|false overrides this line for one build
  * (used by tests). The line itself stays the switch for a real launch.
  */
-const JOURNAL_PUBLIC = false;
+const JOURNAL_PUBLIC = true;
 
 function journalIsPublic() {
   const override = process.env.JOURNAL_PUBLIC;

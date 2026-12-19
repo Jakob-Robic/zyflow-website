@@ -17,7 +17,7 @@ const TOWNS_DIR = path.join(__dirname, "..", "..", "content", "towns");
 function buildDist(env) {
   const dist = tempDir("zyflow-towns-dist-");
   execFileSync(process.execPath, [BUILD], {
-    env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "false", TOWNS_DRAFTS: "", SITE_INDEX: "", ...env },
+    env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "false", TOWNS_DRAFTS: "", SITE_INDEX: "", JOURNAL_PUBLIC: "false", ...env },
     stdio: "pipe",
   });
   return dist;
@@ -26,7 +26,7 @@ function buildDist(env) {
 function buildFails(env) {
   const dist = tempDir("zyflow-towns-fail-");
   const result = spawnSync(process.execPath, [BUILD], {
-    env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "false", TOWNS_DRAFTS: "", SITE_INDEX: "", ...env },
+    env: { ...process.env, REBUILD_DIST: dist, MAPTILER_KEY: "", TOWNS_PUBLIC: "false", TOWNS_DRAFTS: "", SITE_INDEX: "", JOURNAL_PUBLIC: "false", ...env },
     encoding: "utf8",
   });
   assert.notEqual(result.status, 0, "build was expected to fail");

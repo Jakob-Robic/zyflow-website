@@ -216,145 +216,529 @@
   }
 }
 
+/* ——————————————————————————————————————————————————————————————
+ * Journal post and author page.
+ *
+ * Built from the route page's parts (tour.css): the type-led hero beside a
+ * picture (.tour-hero__panel), the reading column beside the app card
+ * (.tour-body__layout, .tour-aside) and the card bands under it (.tour-more).
+ * This file only fits those parts to a story.
+ * —————————————————————————————————————————————————————————————— */
+
+.post-top {
+  padding-block-end: var(--space-gap-8);
+}
+
+.post-top .tour-hero__panel {
+  margin-bottom: 0;
+}
+
+.post-top .tour-hero__eyebrow {
+  margin-bottom: var(--space-gap-5);
+  color: var(--color-text-body-muted);
+}
+
+/* The title block is one group inside the copy column, so it carries its own
+   title-to-lede space (the phone rules zero the route page's). */
+.post-top .tour-hero__title {
+  max-width: 18ch;
+  margin-bottom: var(--space-gap-6);
+}
+
+/* The copy column ends level with the picture, not with the credit under it. */
+.post-top .tour-hero__copy {
+  padding-bottom: calc(var(--space-gap-2) + 1.5 * var(--type-small));
+}
+
+/* Under the title block: who wrote it, when, how long it reads. Mono, as data.
+   It keeps to the bottom of the column, like the route page's figures. */
+.post-byline {
+  margin-top: auto;
+  flex-wrap: wrap;
+  gap: var(--space-gap-2) var(--space-gap-6);
+  color: var(--color-text-body-muted);
+}
+
+.post-byline__author {
+  color: var(--color-text-heading);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 160ms ease;
+}
+
+.post-byline__author:hover,
+.post-byline__author:focus-visible {
+  text-decoration-color: currentColor;
+}
+
+/* The hero picture: the post's map, in the route page's picture frame. */
 .post-hero {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap-2);
+  min-width: 0;
   margin: 0;
 }
 
-.post-hero img,
+.post-hero .tour-hero__media {
+  flex: 1 1 auto;
+  background: var(--color-surface-2);
+}
+
 .post-figure img {
   width: 100%;
   display: block;
   object-fit: cover;
+  border-radius: var(--radius-md);
 }
 
-.post-hero img {
-  max-height: 70vh;
+.post-figure {
+  margin-block: var(--space-gap-7);
 }
 
-/* The brand's data strip: mono caps between an ink rule and a hairline,
-   values divided by hairlines. */
-.post-facts {
-  margin-block: var(--space-gap-6);
-  border-top: 2px solid var(--color-text-heading);
-  border-bottom: 1px solid var(--color-border-default);
+.post-figure figcaption {
+  margin-top: var(--space-gap-3);
 }
 
-.post-facts dl {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+.post-figure__credit,
+.post-figure__caption {
+  display: block;
+  font-size: var(--type-small);
+  line-height: 1.5;
+  color: var(--color-text-body-muted);
+}
+
+.post-figure__caption p {
   margin: 0;
 }
 
-.post-facts__item {
-  padding: var(--space-gap-4) var(--space-gap-4) var(--space-gap-4) 0;
+/* —— The brand's data strip: mono caps between an ink rule and a hairline,
+   values divided by hairlines. A second row starts on the same left edge. —— */
+.post-facts {
+  margin-block: var(--space-gap-8) 0;
+  border-top: 2px solid var(--color-text-heading);
+  border-bottom: 1px solid var(--color-border-default);
+  overflow: hidden;
 }
 
-.post-facts__item + .post-facts__item {
-  padding-inline-start: var(--space-gap-4);
+.article__body .post-facts {
+  margin-block: var(--space-gap-7);
+}
+
+.post-facts dl {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  /* Pulls each row's first divider out of sight, behind the strip's left edge. */
+  margin-inline-start: calc(-1 * var(--space-gap-6) - 1px);
+  padding-block: var(--space-gap-2);
+}
+
+.post-facts__item {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin-block: var(--space-gap-4);
+  padding-inline: var(--space-gap-6);
   border-inline-start: 1px solid var(--color-border-default);
 }
 
 .post-facts__item dt,
 .post-facts__item dd {
+  margin: 0;
   font-family: var(--font-badge);
+  font-size: var(--type-small);
+  line-height: var(--leading-body);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
 
-.post-facts__item dd {
-  margin-block-start: var(--space-gap-2);
-  color: var(--color-text-heading);
-}
-
-/* Related stories sit in the narrow article column: one row per story. */
-.post-related .blog-grid {
-  grid-template-columns: 1fr;
-  gap: var(--space-gap-6);
-}
-
-.post-related .blog-story__media {
-  width: 120px;
-  height: 120px;
-}
-
-.post-related .blog-story__excerpt {
-  display: none;
-}
-
-.post-facts__item dt,
-.post-note__label,
-.post-figure__credit,
-.post-figure__caption {
-  font-size: var(--type-small);
+.post-facts__item dt {
   color: var(--color-text-body-muted);
 }
 
-.post-facts__item dd,
-.post-note__label,
-.post-author__name,
-.post-author__role {
+.post-facts__item dd {
+  margin-block-start: var(--space-gap-1);
+  color: var(--color-text-heading);
+}
+
+/* —— Reading column —— */
+.post-main {
+  grid-column: 1;
+  min-width: 0;
+  max-width: 44rem;
+}
+
+.post-body .article__body > :first-child {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.post-body .article__body p {
+  text-wrap: pretty;
+}
+
+.post-body .article__body h2,
+.post-faq__title {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: var(--type-h4);
+  line-height: var(--leading-h4);
+  margin: var(--space-gap-8) 0 var(--space-gap-5);
+  padding-top: 0;
+  text-wrap: balance;
+}
+
+.post-body .article__body h3 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: var(--type-h5);
+  line-height: var(--leading-h5);
+  margin: var(--space-gap-7) 0 var(--space-gap-4);
+}
+
+.post-body .article__body strong {
+  font-weight: 600;
+}
+
+/* A link in the text is the way to the next story: green and underlined,
+   like the links in the legal texts. */
+.post-body .article__body a:not(.btn):not(.tour-card__cta):not(.link),
+.post-note__text a,
+.post-author__bio a {
+  color: var(--color-brand-primary);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 160ms ease;
+}
+
+.post-body .article__body a:not(.btn):not(.tour-card__cta):not(.link):hover {
+  text-decoration-thickness: 2px;
+}
+
+.post-body .article__body a:focus-visible {
+  outline: 2px solid var(--zy-focus-ring);
+  outline-offset: 3px;
+  border-radius: var(--radius-xs);
+}
+
+/* Lists: the route page's triangle list. */
+.post-body .article__body ul,
+.post-body .article__body ol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap-4);
+  margin: 0 0 var(--space-gap-6);
+  padding: 0;
+  list-style: none;
+}
+
+.post-body .article__body li {
+  position: relative;
+  padding-inline-start: var(--space-gap-6);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+}
+
+.post-body .article__body li > p {
   margin: 0;
 }
 
-.post-figure {
-  margin-block: var(--space-gap-6);
+.post-body .article__body ul > li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  background: var(--color-brand-primary);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
 }
 
-.post-figure img {
+.post-body .article__body ol {
+  counter-reset: post-step;
+}
+
+.post-body .article__body ol > li {
+  counter-increment: post-step;
+}
+
+.post-body .article__body ol > li::before {
+  content: counter(post-step);
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  font-family: var(--font-badge);
+  color: var(--color-text-body-muted);
+}
+
+/* The line worth sharing: the article quote panel. */
+.post-body .article__body blockquote {
+  margin: var(--space-gap-7) 0;
+  padding: var(--space-gap-6);
+  border: 0;
+  background: var(--color-surface-2);
   border-radius: var(--radius-md);
 }
 
-.post-figure__caption,
-.post-figure__credit {
-  display: block;
+.post-body .article__body blockquote p {
+  margin: 0;
+  font-size: var(--type-lead);
+  line-height: var(--leading-lead);
+  color: var(--color-text-heading);
 }
 
-.post-author {
+.post-body .article__body blockquote p + p {
+  margin-top: var(--space-gap-4);
+}
+
+.post-body .article__body hr {
+  border: 0;
+  border-top: 1px solid var(--color-border-default);
+  margin: var(--space-gap-8) 0;
+}
+
+/* Tables: as in the legal texts. */
+.post-body .article__body table {
+  width: 100%;
+  margin: 0 0 var(--space-gap-6);
+  border-collapse: collapse;
+  font-size: var(--type-small);
+  line-height: var(--leading-body);
+}
+
+.post-body .article__body th,
+.post-body .article__body td {
+  text-align: left;
+  vertical-align: top;
+  padding: var(--space-gap-3) var(--space-gap-4);
+  border-bottom: 1px solid var(--color-border-default);
+}
+
+.post-body .article__body th {
+  font-weight: 600;
+  background: var(--color-surface-2);
+}
+
+/* Route cards placed in the text. */
+.post-tours {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: var(--space-gap-6);
+  margin-block: var(--space-gap-7);
+}
+
+/* Questions: the home page's FAQ rows, in the reading column. */
+.post-faq {
+  padding-block: 0;
+  margin-block: var(--space-gap-8) 0;
+  overflow-x: visible;
+}
+
+.post-faq .faq__item:first-child {
+  padding-block-start: 0;
+}
+
+.post-faq .faq__a p {
+  margin: 0;
+}
+
+.post-faq .faq__a p + p {
+  margin-top: var(--space-gap-4);
+}
+
+/* —— End of the story: how it was made, who wrote it. One rule above both. —— */
+.post-end {
   display: flex;
-  gap: var(--space-gap-4);
-  align-items: center;
-  margin-block: var(--space-gap-6);
+  flex-direction: column;
+  gap: var(--space-gap-7);
+  margin-top: var(--space-gap-8);
+  padding-top: var(--space-gap-7);
+  border-top: 1px solid var(--color-border-default);
 }
 
-.post-author__photo {
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  object-fit: cover;
+.post-end:empty {
+  display: none;
 }
 
 .post-note,
 .post-app {
-  margin-block: var(--space-gap-6);
+  margin: 0;
 }
 
-.post-note {
-  padding: var(--space-gap-4);
-  border: 1px solid var(--color-border-default);
-  border-radius: var(--radius-md);
-}
-
-.post-crumbs ol {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-gap-2);
-  list-style: none;
-  padding: 0;
-  margin: 0 0 var(--space-gap-6);
-}
-
-.post-crumbs li + li::before {
-  content: "›";
-  margin-right: var(--space-gap-2);
+.post-note__label {
+  margin: 0 0 var(--space-gap-2);
+  font-family: var(--font-badge);
+  font-size: var(--type-small);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
   color: var(--color-text-body-muted);
 }
 
-.article__body ul {
-  padding-left: var(--space-gap-6);
+.post-note__text {
+  margin: 0;
+  font-size: var(--type-small);
+  line-height: var(--leading-body);
 }
 
-.article__body blockquote {
-  margin-inline: 0;
-  padding-left: var(--space-gap-4);
-  border-left: 2px solid var(--color-border-default);
+.post-author {
+  display: flex;
+  gap: var(--space-gap-5);
+  align-items: flex-start;
+  margin: 0;
+}
+
+.post-author__body {
+  min-width: 0;
+}
+
+.post-author__photo,
+.post-author__mark {
+  flex: none;
+  width: 48px;
+  height: 48px;
+}
+
+.post-author__photo {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* No photo yet: the Zyflow mark is the avatar, in its own colours, no circle. */
+.post-author__mark img {
+  width: 100%;
+  height: 100%;
+}
+
+.post-author__name,
+.post-author__role,
+.post-author__bio {
+  margin: 0;
+}
+
+.post-author__name {
+  font-weight: 600;
+  line-height: var(--leading-body);
+}
+
+.post-author__name a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 160ms ease;
+}
+
+.post-author__name a:hover,
+.post-author__name a:focus-visible {
+  text-decoration-color: currentColor;
+}
+
+.post-author__role {
+  font-size: var(--type-small);
+  color: var(--color-text-body-muted);
+}
+
+.post-author__bio {
+  margin-top: var(--space-gap-3);
+  font-size: var(--type-small);
+  line-height: var(--leading-body);
+}
+
+/* Author page: the writer in the hero. */
+.post--author .post-top {
+  padding-block-end: var(--space-gap-9);
+}
+
+.post-author--page {
+  gap: var(--space-gap-6);
+}
+
+.post-author--page .post-author__photo,
+.post-author--page .post-author__mark {
+  width: 72px;
+  height: 72px;
+}
+
+.post-author--page .tour-hero__title {
+  margin-bottom: var(--space-gap-5);
+}
+
+/* —— Bands under the story: more stories, related routes —— */
+.post-more {
+  padding-block: 0 var(--section-pad-md);
+}
+
+.post-more .tour-more__head {
+  margin-bottom: var(--space-gap-8);
+}
+
+/* The last band keeps one section gap above the footer's torn edge (72px pull-up),
+   as main's last section does in home.css. */
+main > .post > section:last-of-type {
+  padding-bottom: calc(var(--section-pad-md) + 72px);
+}
+
+/* Story cards stand three across here, picture on top, like the route cards. */
+.post-more .blog-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-gap-8) var(--space-gap-6);
+}
+
+.post-more .blog-story {
+  flex-direction: column;
+  gap: var(--space-gap-5);
+}
+
+.post-more .blog-story__media {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+}
+
+.post-more .blog-story__body {
+  gap: var(--space-gap-4);
+  padding-top: 0;
+}
+
+@media (max-width: 1000px) {
+  .post-main {
+    max-width: none;
+  }
+
+  /* Stacked: the app card stands clear of the author line above it. */
+  .post-body .tour-body__layout {
+    row-gap: var(--space-gap-8);
+  }
+
+  .post-more .blog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .post-hero .tour-hero__media {
+    aspect-ratio: 16 / 10;
+  }
+
+  .post-top .tour-hero__copy {
+    padding-bottom: var(--space-gap-6);
+  }
+}
+
+@media (max-width: 720px) {
+  .post-top .tour-hero__title {
+    max-width: none;
+    margin-bottom: var(--space-gap-5);
+  }
+
+  .post-more .blog-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .post-facts__item {
+    flex-basis: 34%;
+  }
 }

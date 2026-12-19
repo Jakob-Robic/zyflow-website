@@ -389,5 +389,11 @@
       "source": "/api/collect",
       "destination": "https://embed.zyflow.eu/api/collect"
     }
+  ],
+  "crons": [
+    {
+      "path": "/api/journal-release",
+      "schedule": "10 0 * * *"
+    }
   ]
 }

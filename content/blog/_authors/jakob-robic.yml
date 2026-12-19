@@ -4,9 +4,8 @@ role:
   en: Founder
   sl: Ustanovitelj
 bio:
-  placeholder: true
-  en: Placeholder. Jakob will replace this bio before launch.
-  sl: Začasno. Jakob ta opis zamenja pred objavo.
+  en: Jakob founded Zyflow, the free app for finding bike-friendly stays, coffee stops, restaurants and chargers in Slovenia and the countries around it.
+  sl: Jakob je ustanovil Zyflow, brezplačno aplikacijo za iskanje kolesarjem prijaznih prenočišč, kavarn, gostiln in polnilnic v Sloveniji in sosednjih državah.
 photo:
   placeholder: true
 links: []

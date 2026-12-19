@@ -182,8 +182,8 @@ test("JOURNAL_PUBLIC=true restores journal links, sitemap, and robots", () => {
     assert.match(explore[0], /href="\/tours"/);
 
     assert.match(sl, /href="\/sl\/blog"/);
-    assert.doesNotMatch(home, /data-section="home\.journal"/);
-    assert.doesNotMatch(sl, /data-section="home\.journal"/);
+    assert.match(home, /data-section="home\.journal"/);
+    assert.match(sl, /data-section="home\.journal"/);
     assert.match(sitemap, /<loc>https:\/\/www\.zyflow\.eu\/blog<\/loc>/);
     assert.match(sitemap, /<loc>https:\/\/www\.zyflow\.eu\/sl\/blog<\/loc>/);
     assert.doesNotMatch(sitemap, /e-bike-charging-at-hospitality-stops/);
@@ -192,14 +192,13 @@ test("JOURNAL_PUBLIC=true restores journal links, sitemap, and robots", () => {
     assert.doesNotMatch(robots, /Disallow:\s*\/blog\b/);
     assert.doesNotMatch(robots, /Disallow:\s*\/sl\/blog\b/);
     assert.match(blogHead, /name="robots" content="index, follow"/);
-    assert.doesNotMatch(blogHead, /application\/rss\+xml/);
+    assert.match(blogHead, /application\/rss\+xml/);
     const blog = readDist(dist, "blog.html");
     const slBlog = readDist(dist, "sl/blog.html");
     const slHead = slBlog.split("</head>")[0];
-    assert.doesNotMatch(slHead, /application\/rss\+xml/);
-    assert.doesNotMatch(slBlog, /rss\.xml/);
-    assert.match(blog, /Stories are on the way/);
-    assert.match(slBlog, /Članki v slovenščini še prihajajo/);
+    assert.match(slHead, /application\/rss\+xml/);
+    assert.doesNotMatch(blog, /Stories are on the way/);
+    assert.doesNotMatch(slBlog, /Članki v slovenščini še prihajajo/);
     assert.match(slBlog, /href="\/blog"/);
   } finally {
     fs.rmSync(dist, { recursive: true, force: true });
@@ -228,7 +227,7 @@ test("a commute route in ROUTES builds a card, the filter, and the footer tile",
 });
 
 test("without a commute card the filter and footer tile stay off", () => {
-  const dist = buildDist({});
+  const dist = buildDist({ JOURNAL_PUBLIC: "false" });
   try {
     const tours = readDist(dist, "tours.html");
     const home = readDist(dist, "index.html");
