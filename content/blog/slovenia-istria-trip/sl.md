@@ -22,9 +22,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Parenzane od Kopra ob slovenski obali mimo Izole in Portoroža, čez mejo do Buj in Grožnjana ter čez Istro do Poreča"
-  credit: Zyflow
-  licence: own
+  alt: "Kamnita loža z oboki na tlakovanem trgu v Grožnjanu."
+  credit: "APneunzehn74 via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fontic_s_ladom_(Gro%C5%BEnjan).jpg"
 facts:
   distanceKm: 100
   bestSeason: apr–jun, sep–okt

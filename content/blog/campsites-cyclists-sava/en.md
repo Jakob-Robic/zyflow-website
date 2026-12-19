@@ -22,9 +22,10 @@ tags:
   - charging
 hero:
   src: images/hero.jpg
-  alt: "Map of the Sava valley from Kranjska Gora and Bohinj to Ljubljana with campsites near the Sava cycle routes"
-  credit: Zyflow
-  licence: own
+  alt: "Pine trees stand by the misty lake at Šobec at sunrise."
+  credit: "Dreamy Pixel via Wikimedia Commons"
+  licence: cc-by-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mystic_sunrise_at_Lake_%C5%A0obec.jpg"
 facts:
   bestSeason: May–Sep
   sleep: campsites from Gozd Martuljek to Ljubljana

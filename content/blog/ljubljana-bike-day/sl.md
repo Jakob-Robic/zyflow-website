@@ -23,9 +23,10 @@ tags:
   - first-rides
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Ljubljane s Potjo spominov in tovarištva okoli mesta in Plečnikovo potjo skozi središče"
-  credit: Zyflow
-  licence: own
+  alt: "Kolesarja se peljeta po makadamski Poti spominov in tovarištva v Ljubljani, obdani z drevoredom."
+  credit: "LeDucky via Wikimedia Commons"
+  licence: cc-by-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ljubljana_(33542735034).jpg"
 facts:
   distanceKm: 33
   bestSeason: maj–jun, sep

@@ -23,9 +23,10 @@ tags:
   - viewpoints
 hero:
   src: images/hero.jpg
-  alt: "Map of the Jezerski vrh loop from Zgornje Jezersko to the old border crossing and Ankova planina"
-  credit: Zyflow
-  licence: own
+  alt: "Jagged grey peaks of the Kamnik Alps rise above the rooftops of Zgornje Jezersko."
+  credit: "cafuego from Melbourne, Australia via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Up_the_Pass_(36920484674).jpg"
 facts:
   distanceKm: 18.2
   climbM: 457

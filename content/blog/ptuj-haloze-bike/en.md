@@ -23,9 +23,10 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Map of Ptuj on the Drava, with the Drava Cycle Route towards Maribor and the Haloze hills to the south"
-  credit: Zyflow
-  licence: own
+  alt: "Ptuj's old town and castle rise above the calm Drava under a blue sky."
+  credit: "Husond via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ptuj_Drava.JPG"
 facts:
   distanceKm: 24
   eat: Ptuj old town

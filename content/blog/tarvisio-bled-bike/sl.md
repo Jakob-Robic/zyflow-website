@@ -23,9 +23,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti iz Trbiža čez mejo pri Ratečah, skozi Kranjsko Goro in Mojstrano ter po dolini Radovne na Bled"
-  credit: Zyflow
-  licence: own
+  alt: "Stara železniška čuvajnica ob asfaltirani kolesarski poti vzhodno od Trbiža."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Former_railway_guardhouse_east_of_Tarvisio_02.jpg"
 facts:
   distanceKm: 53
   bestSeason: maj–sep

@@ -23,9 +23,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Map of the Parenzana from Muggia through Koper, Izola, Portorož and Buje to Poreč, with the food stops marked"
-  credit: Zyflow
-  licence: own
+  alt: "The old stone station building at Livade on the Parenzana trail."
+  credit: "Walter Della Schiava via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:LIVADE_stazione_della_Parenzana_-_panoramio.jpg"
 facts:
   bestSeason: Apr–Oct
   charge: Koper, km 5 and km 13

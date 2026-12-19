@@ -23,9 +23,10 @@ tags:
   - first-rides
 hero:
   src: images/hero.jpg
-  alt: "Map of Ljubljana with the Pot spominov in tovarištva ring around the city and the Plečnik route through the centre"
-  credit: Zyflow
-  licence: own
+  alt: "Two cyclists ride the tree-lined gravel path of the Ljubljana Path of Remembrance and Comradeship."
+  credit: "LeDucky via Wikimedia Commons"
+  licence: cc-by-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ljubljana_(33542735034).jpg"
 facts:
   distanceKm: 33
   bestSeason: May–Jun, Sep

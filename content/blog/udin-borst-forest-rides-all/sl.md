@@ -23,9 +23,11 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid tur po Udin borštu iz Tržiča in Križ, z gozdom med Dupljami, Strahinjem in Tenetišami"
-  credit: Zyflow
-  licence: own
+  alt: "Pogled z gore na gozdnato planoto Udin boršt in vasi okoli nje."
+  credit: "Mich973 via Wikimedia Commons"
+  licence: cc-by-sa-2.5
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Udin_bor%C5%A1t.JPG"
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/2.5/si/deed.en"
 facts:
   distanceKm: 25.3
   climbM: 286

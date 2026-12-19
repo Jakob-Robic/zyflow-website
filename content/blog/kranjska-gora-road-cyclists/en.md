@@ -22,9 +22,10 @@ tags:
   - cycle-paths
 hero:
   src: images/hero.jpg
-  alt: "Map of road rides from Kranjska Gora: the Sava Cycle Route, the Vršič road and the roads to Italy and Austria"
-  credit: Zyflow
-  licence: own
+  alt: "The Vršič road climbs through larch forest below pale limestone cliffs."
+  credit: "Zairon via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vrsic-Pass_15.JPG"
 facts:
   distanceKm: 96
   climbM: 160

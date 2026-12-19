@@ -21,9 +21,10 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid ceste čez Vršič od Kranjske Gore do Trente in mangartske ceste nad Bovcem"
-  credit: Zyflow
-  licence: own
+  alt: "Sneg še pokriva Mangartsko cesto med macesni in skalami visoko nad dolino."
+  credit: "AndrejS.K via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Mangart_Road_Winter_1.jpg"
 facts:
   bestSeason: Jun–Sep
 sources:

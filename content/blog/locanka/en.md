@@ -21,9 +21,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride on Zyflow route data: Ločanka: start, parking, how long"
-  credit: Zyflow
-  licence: own
+  alt: "Loka Castle rises above the red roofs of Škofja Loka's old town."
+  credit: "Petar Milošević via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%C5%A0kofjelo%C5%A1ki_grad_panorama_(panorama_of_Loka_Castle).jpg"
 facts:
   distanceKm: 64
   climbM: 930

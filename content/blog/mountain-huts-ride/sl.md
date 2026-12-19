@@ -22,9 +22,10 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid gora nad Tržičem s štirimi kočami: Koča na Ljubelju, Dom na Kofcah, Koča na Dobrči in Dom pod Storžičem"
-  credit: Zyflow
-  licence: own
+  alt: "Koča na Kofcah z leseno teraso stoji nad travnato planino."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kofce_Lodge_02.jpg"
 facts:
   bestSeason: apr–okt
   eat: v kočah, ob dnevih odprtja

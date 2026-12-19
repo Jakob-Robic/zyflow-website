@@ -23,9 +23,10 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti Alpe Adria Radweg od Beljaka čez Trbiž do Gradeža s povezavo iz Kranjske Gore čez Rateče"
-  credit: Zyflow
-  licence: own
+  alt: "Kolo s prtljago na meji med Italijo in Slovenijo na kolesarski poti pri Ratečah."
+  credit: "Herzi Pinki via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Cycling_route_border_Italy_-_Slovenia,_Rate%C4%8De.jpg"
 facts:
   distanceKm: 381
   climbM: 1470

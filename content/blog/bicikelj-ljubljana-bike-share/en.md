@@ -18,9 +18,10 @@ tags:
   - first-rides
 hero:
   src: images/hero.jpg
-  alt: "Map of central Ljubljana showing the area covered by the Bicikelj bike share stations"
-  credit: Zyflow
-  licence: own
+  alt: "A row of BicikeLJ bikes at a station on the Ljubljanica embankment near the Triple Bridge."
+  credit: "Steve Cayford via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:BicikeLJ_at_Tromostovje_(14478053488).jpg"
 facts:
   bestSeason: May–Sep
 sources:

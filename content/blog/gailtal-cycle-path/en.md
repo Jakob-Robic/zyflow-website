@@ -22,9 +22,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Map of the Gailtal Radweg down the Gail valley from Kötschach-Mauthen through Hermagor and Arnoldstein to Villach"
-  credit: Zyflow
-  licence: own
+  alt: "The paved Gailtal cycle path runs beside the Gail at Kötschach-Mauthen at sunset."
+  credit: "Codas via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:R3_at_K%C3%B6tschach-Mauthen_01.jpg"
 facts:
   distanceKm: 85
   climbM: 50

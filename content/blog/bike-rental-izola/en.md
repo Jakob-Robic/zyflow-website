@@ -23,9 +23,10 @@ tags:
   - family
 hero:
   src: images/hero.jpg
-  alt: "Map of the Slovenian coast from Koper to Piran with bike rental places in Izola and the Parenzana line"
-  credit: Zyflow
-  licence: own
+  alt: "Bicycles parked by the sea on the wide coastal cycle path near Izola."
+  credit: "Fabio Bruna from Den Haag, Netherlands via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kolesarska_pot_Koper-Izola_(53930905656).jpg"
 facts:
   bestSeason: Apr–Oct
 sources:

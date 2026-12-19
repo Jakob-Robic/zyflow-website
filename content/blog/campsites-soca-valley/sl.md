@@ -22,9 +22,10 @@ tags:
   - charging
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Soške doline od Trente do Tolmina s kampi pri Bovcu, Kobaridu in Tolminu"
-  credit: Zyflow
-  licence: own
+  alt: "Prodnate poti vodijo čez zeleni kamp v Bovcu pod strmimi gorami."
+  credit: "Tiia Monto via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bovec_-_camping.jpg"
 facts:
   bestSeason: maj–sep.
   sleep: kampi od Trente do Mosta na Soči

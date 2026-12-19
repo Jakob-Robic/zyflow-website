@@ -21,9 +21,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid ture po podatkih Zyflow: Ločanka: izhodišče, parkiranje, čas"
-  credit: Zyflow
-  licence: own
+  alt: "Loški grad se dviga nad rdečimi strehami starega mestnega jedra Škofje Loke."
+  credit: "Petar Milošević via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%C5%A0kofjelo%C5%A1ki_grad_panorama_(panorama_of_Loka_Castle).jpg"
 facts:
   distanceKm: 64
   climbM: 930

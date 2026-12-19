@@ -22,9 +22,10 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Map of the Tržičanka loop from Kranj to Tržič and back past Begunje and Brezje"
-  credit: Zyflow
-  licence: own
+  alt: "A narrow road runs past orchards at Brezje pri Tržiču below the forested Dobrča."
+  credit: "Katjaspehar via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Brezje_pri_Tr%C5%BEi%C4%8Du,_v_ozadju_Dobr%C4%8Da.jpg"
 facts:
   distanceKm: 68
   climbM: 850

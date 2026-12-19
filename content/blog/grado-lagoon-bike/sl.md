@@ -21,9 +21,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid ravne poti od Ogleja do Gradeža, z obalnima potema na obeh straneh"
-  credit: Zyflow
-  licence: own
+  alt: "Kolesa so parkirana ob zelenem grmovnem delfinu na trgu s kavarnami v Gradežu."
+  credit: "Herzi Pinki via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Dolphin_fountain_Grado,_Italy_01.jpg"
 facts:
   distanceKm: 12
   eat: Gradež, ob poti iz Ogleja

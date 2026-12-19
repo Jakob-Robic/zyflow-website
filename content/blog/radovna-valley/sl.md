@@ -23,9 +23,10 @@ tags:
   - water
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid ture po podatkih Zyflow: Dolina Radovna s kolesom"
-  credit: Zyflow
-  licence: own
+  alt: "Krave in konji se pasejo na travniku v dolini Radovne pod gozdnatimi vrhovi."
+  credit: "Julien Seguinot from Lille, France via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Radovna_Valley_(50209328657).jpg"
 facts:
   distanceKm: 23
   difficulty: easy

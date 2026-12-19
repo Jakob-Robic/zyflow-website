@@ -21,9 +21,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Map of the Sava Cycle Route from Dol pri Ljubljani over Velika Goba and down the Sava through Litija, Sevnica and Krško to Brežice"
-  credit: Zyflow
-  licence: own
+  alt: "The Sava curves through the town of Litija between wooded hills."
+  credit: "Peter Jovanovič via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Litija_2021.jpg"
 facts:
   distanceKm: 114
   climbM: 760

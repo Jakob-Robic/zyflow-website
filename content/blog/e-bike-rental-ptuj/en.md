@@ -21,9 +21,10 @@ tags:
   - wine
 hero:
   src: images/hero.jpg
-  alt: "Map of Ptuj with Pecikl bike share stations, e-bike rental and the Drava cycle route"
-  credit: Zyflow
-  licence: own
+  alt: "A bridge crosses the Drava below Ptuj's castle and red rooftops."
+  credit: "obzorje1 via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ptuj-1937209.jpg"
 facts:
   bestSeason: May–Sep
 sources:

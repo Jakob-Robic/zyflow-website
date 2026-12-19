@@ -22,9 +22,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride on Zyflow route data: A cycling weekend in Gorenjska"
-  credit: Zyflow
-  licence: own
+  alt: "A weir and old mill in the green Kokra canyon below Kranj's old town."
+  credit: "Mihael Grmek via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranj_Kokra_01.jpg"
 facts:
   distanceKm: 143
   climbM: 1874

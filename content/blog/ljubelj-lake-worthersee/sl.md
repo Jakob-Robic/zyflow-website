@@ -23,9 +23,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti iz Tržiča čez prelaz Ljubelj v Borovlje in Celovec, nato ob južni obali Vrbskega jezera do Vrbe"
-  credit: Zyflow
-  licence: own
+  alt: "Tlakovano sprehajališče ob Vrbskem jezeru v Vrbi s svetilkami in pomolom."
+  credit: "Johann Jaritz via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Velden_Seecorso_Promenade_26032016_1148.jpg"
 facts:
   distanceKm: 61
   bestSeason: apr–okt

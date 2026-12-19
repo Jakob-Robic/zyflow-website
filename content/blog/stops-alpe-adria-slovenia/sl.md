@@ -23,9 +23,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti Alpe Adria Radweg od Beljaka čez Podklošter in Trbiž do Pontebbe, s povezavo do Rateč in Kranjske Gore"
-  credit: Zyflow
-  licence: own
+  alt: "Kolesarska pot Alpe-Adria vodi naravnost po stari železnici Pontebbana med gozdnatimi useki."
+  credit: "AviaWiki via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ciclovia_Alpe_Adria.jpg"
 facts:
   bestSeason: maj–sep
   charge: Trbiž in Naborjet, po dve javni polnilnici

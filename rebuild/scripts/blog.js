@@ -21,7 +21,20 @@ const HUB_RANK = { pillar: 0, country: 1, region: 2, area: 3, guide: 4 };
 // These types are about a place, so they need a region. Tips may have none.
 const PLACE_TYPES = new Set(["route-guide", "spot-list", "itinerary"]);
 const ACTIVITIES = ["road", "gravel", "mtb", "e-bike", "ev"];
-const LICENCES = ["own", "partner-permission", "guest-rider", "cc-by-4.0", "cc-by-sa-4.0", "cc0"];
+const LICENCES = [
+  "own",
+  "partner-permission",
+  "guest-rider",
+  "cc-by-2.0",
+  "cc-by-3.0",
+  "cc-by-4.0",
+  "cc-by-sa-2.0",
+  "cc-by-sa-2.5",
+  "cc-by-sa-3.0",
+  "cc-by-sa-4.0",
+  "cc0",
+  "pd",
+];
 const SOURCE_KINDS = [
   "ridden",
   "own-gpx",
@@ -53,9 +66,27 @@ const LICENCE_LABEL = {
   own: "blog.licence.own",
   "partner-permission": "blog.licence.partner",
   "guest-rider": "blog.licence.guest",
+  "cc-by-2.0": "blog.licence.ccBy20",
+  "cc-by-3.0": "blog.licence.ccBy30",
   "cc-by-4.0": "blog.licence.ccBy",
+  "cc-by-sa-2.0": "blog.licence.ccBySa20",
+  "cc-by-sa-2.5": "blog.licence.ccBySa25",
+  "cc-by-sa-3.0": "blog.licence.ccBySa30",
   "cc-by-sa-4.0": "blog.licence.ccBySa",
   cc0: "blog.licence.cc0",
+  pd: "blog.licence.pd",
+};
+
+// Default deed for each open licence; a hero can name a ported deed in licenceUrl.
+const LICENCE_URL = {
+  "cc-by-2.0": "https://creativecommons.org/licenses/by/2.0/",
+  "cc-by-3.0": "https://creativecommons.org/licenses/by/3.0/",
+  "cc-by-4.0": "https://creativecommons.org/licenses/by/4.0/",
+  "cc-by-sa-2.0": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "cc-by-sa-2.5": "https://creativecommons.org/licenses/by-sa/2.5/",
+  "cc-by-sa-3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "cc-by-sa-4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
+  cc0: "https://creativecommons.org/publicdomain/zero/1.0/",
 };
 
 function blogContentDir() {
@@ -197,7 +228,7 @@ function imageProblems(image, label, { dir, published }) {
   const licence = image && image.licence;
   if (!LICENCES.includes(licence)) {
     problems.push(`${label}: licence must be one of ${LICENCES.join(", ")}`);
-  } else if (licence.startsWith("cc-") || licence === "cc0") {
+  } else if (licence.startsWith("cc-") || licence === "cc0" || licence === "pd") {
     if (!String(image.sourceUrl || "").trim()) {
       problems.push(`${label}: sourceUrl is required for ${licence}`);
     }
@@ -489,6 +520,16 @@ function renderAuthorBox(author, locale, messages, href) {
 // Writer photos live in _authors/images and are copied beside the post images. Post keys
 // are kebab-case, so this folder name never meets one.
 const AUTHOR_IMAGES = "_authors";
+
+// Hero credit line. Open-licence photos link to their source page and licence deed.
+function heroCredit(hero, licenceLabel) {
+  if (hero.credit === licenceLabel) return esc(licenceLabel);
+  const source = String(hero.sourceUrl || "").trim();
+  const deed = String(hero.licenceUrl || "").trim() || LICENCE_URL[hero.licence] || "";
+  const credit = source ? `<a href="${esc(source)}" rel="nofollow noopener">${esc(hero.credit)}</a>` : esc(hero.credit);
+  const licence = deed ? `<a href="${esc(deed)}" rel="license nofollow noopener">${esc(licenceLabel)}</a>` : esc(licenceLabel);
+  return `${credit} · ${licence}`;
+}
 
 function publicImage(translationKey, src) {
   return `./assets/images/blog/${translationKey}/${path.basename(src)}`;
@@ -1533,7 +1574,7 @@ function renderBlogPost(page, locale, messages, options = {}) {
         </header>
         <figure class="post-hero">
           <div class="tour-hero__media"><img src="${esc(publicImage(post.translationKey, post.hero.src))}" alt="${esc(post.hero.alt)}" /></div>
-          <figcaption class="post-figure__credit">${esc(post.hero.credit === heroLicence ? heroLicence : `${post.hero.credit} · ${heroLicence}`)}</figcaption>
+          <figcaption class="post-figure__credit">${heroCredit(post.hero, heroLicence)}</figcaption>
         </figure>
       </div>
       ${facts}

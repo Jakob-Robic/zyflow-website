@@ -21,9 +21,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Map of the flat route from Aquileia to Grado across the lagoon, with the coast routes either side"
-  credit: Zyflow
-  licence: own
+  alt: "Bicycles are parked by a green dolphin topiary on a café square in Grado."
+  credit: "Herzi Pinki via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Dolphin_fountain_Grado,_Italy_01.jpg"
 facts:
   distanceKm: 12
   eat: Grado, by the Aquileia route

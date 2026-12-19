@@ -22,9 +22,10 @@ tags:
   - range
 hero:
   src: images/hero.jpg
-  alt: "Map of the Ljubelj, Udin boršt and Gozd routes north and south of Tržič"
-  credit: Zyflow
-  licence: own
+  alt: "A road cyclist climbs a quiet country road with a guardrail and valley view in Slovenia."
+  credit: "Lars Plougmann from United States via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:With_Alek,_as_we_leave_the_flats_and_start_a_medium_climb_(54792756775).jpg"
 facts:
   bestSeason: Apr–Oct
 sources:

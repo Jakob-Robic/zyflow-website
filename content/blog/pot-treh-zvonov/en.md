@@ -22,9 +22,10 @@ tags:
   - first-rides
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride on Zyflow route data: Pot treh zvonov: a half-day loop"
-  credit: Zyflow
-  licence: own
+  alt: "The village of Križe with its tall church tower under a forested mountain."
+  credit: "Kaktus999 at English Wikipedia via Wikimedia Commons"
+  licence: pd
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kri%C5%BEe.jpg"
 facts:
   distanceKm: 10
   climbM: 144

@@ -21,9 +21,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid zadnjega dela poti Alpe Adria Radweg od Vidma čez Palmanovo in Oglej do Gradeža s postajo Červinjan"
-  credit: Zyflow
-  licence: own
+  alt: "Obmorsko sprehajališče v Gradežu se ob sončnem zahodu vije ob morju."
+  credit: "Luboš Holič via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:34073_Grado,_Province_of_Gorizia,_Italy_-_panoramio_(12).jpg"
 facts:
   bestSeason: "apr.–sep. (BiciBus)"
 sources:

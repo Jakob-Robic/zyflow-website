@@ -21,9 +21,10 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti Alpe Adria od Salzburga do Gradeža in Dravske poti od Koroške do Slovenije, ki se srečata v Beljaku"
-  credit: Zyflow
-  licence: own
+  alt: "Kolesarska pot vodi mimo travnika proti Moggiu Udinese pod gorami doline Fella."
+  credit: "Sirleonidas via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Moggio_Udinese_veduta_01.jpg"
 facts:
   bestSeason: May–Jun, Sep
 sources:

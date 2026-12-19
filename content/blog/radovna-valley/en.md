@@ -23,9 +23,10 @@ tags:
   - water
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride on Zyflow route data: Radovna valley by bike"
-  credit: Zyflow
-  licence: own
+  alt: "Cows and horses graze on a meadow in the Radovna valley below forested peaks."
+  credit: "Julien Seguinot from Lille, France via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Radovna_Valley_(50209328657).jpg"
 facts:
   distanceKm: 23
   difficulty: easy

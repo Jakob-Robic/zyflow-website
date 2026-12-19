@@ -23,9 +23,11 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Map of the Udin boršt loops from Tržič and Križe, with the forest between Duplje, Strahinj and Tenetiše"
-  credit: Zyflow
-  licence: own
+  alt: "View from a mountain over the wooded Udin boršt plateau and the villages around it."
+  credit: "Mich973 via Wikimedia Commons"
+  licence: cc-by-sa-2.5
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Udin_bor%C5%A1t.JPG"
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/2.5/si/deed.en"
 facts:
   distanceKm: 25.3
   climbM: 286

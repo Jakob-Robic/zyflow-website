@@ -21,9 +21,10 @@ tags:
   - first-rides
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Bovca in zgornje Soške doline z izposojami koles v kraju, Čezsoči in na Žagi"
-  credit: Zyflow
-  licence: own
+  alt: "Glavna ulica v Bovcu, za hišami koničast vrh Svinjaka."
+  credit: "Tiia Monto via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bovec_-_Trg_golobarskih.jpg"
 facts:
   bestSeason: maj–sep.
 sources:

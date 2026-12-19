@@ -24,9 +24,10 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride on Zyflow route data: Kranjska Gora by bike: routes and map"
-  credit: Zyflow
-  licence: own
+  alt: "Cyclists ride through the centre of Kranjska Gora with jagged mountains behind the church."
+  credit: ".snoopy. via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_Center.jpg"
 facts:
   distanceKm: 47.7
   climbM: 310

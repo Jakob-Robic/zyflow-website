@@ -22,9 +22,11 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Savske kolesarske poti od Rateč skozi Kranjsko Goro, Jesenice, Radovljico in Kranj do Ljubljane"
-  credit: Zyflow
-  licence: own
+  alt: "Rdeč železen kolesarski most čez Savo Dolinko pri Gozdu Martuljku med smrekami."
+  credit: "Johann Jaritz via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_Gozd_Martuljek_Fahrradwegbruecke_Wurzener_Save_19032015_0908.jpg"
+  licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en"
 facts:
   distanceKm: 96
   climbM: 160

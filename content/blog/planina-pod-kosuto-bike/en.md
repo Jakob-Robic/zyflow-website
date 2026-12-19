@@ -22,9 +22,10 @@ tags:
   - viewpoints
 hero:
   src: images/hero.jpg
-  alt: "Map of the Planine pod Košuto loop from Tržič through Jelendol to Pungrat, Šija and Kofce"
-  credit: Zyflow
-  licence: own
+  alt: "A stone path crosses the green Kofce pasture towards the hut below the Košuta ridge."
+  credit: "Mihael Grmek via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Kofce_panorama_01.jpg"
 facts:
   distanceKm: 39.7
   climbM: 1740

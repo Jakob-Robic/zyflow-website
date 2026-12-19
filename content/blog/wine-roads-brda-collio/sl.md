@@ -22,9 +22,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti Bimobis čez Brda, od Podsabotina mimo Dobrovega do Medane, z Gorico in Collio na jugu"
-  credit: Zyflow
-  licence: own
+  alt: "Terasasti vinogradi se vijejo čez griče Goriških Brd proti oddaljenim goram."
+  credit: "tomislav medak via Wikimedia Commons"
+  licence: cc-by-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Gori%C5%A1ka_Brda_(7933202414).jpg"
 facts:
   distanceKm: 25
   eat: Medana in Dobrovo

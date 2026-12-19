@@ -22,9 +22,10 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Map of three half-day rides from Radovljica: south to Kropa, west to Bled and north to Begunje"
-  credit: Zyflow
-  licence: own
+  alt: "A street sign on the Gradiška pot viewpoint in Radovljica, overlooking the Sava valley and the Julian Alps."
+  credit: "Johann Jaritz via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Radovljica_Gradi%C5%A1ka_pot_SW-Blick_auf_Save_und_Julische_Alpen_10042017_7432.jpg"
 facts:
   distanceKm: 22
   climbM: 470

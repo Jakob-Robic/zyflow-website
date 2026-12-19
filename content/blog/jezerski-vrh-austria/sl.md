@@ -23,9 +23,10 @@ tags:
   - viewpoints
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid kroga na Jezerski vrh iz Zgornjega Jezerskega do nekdanjega mejnega prehoda in Ankove planine"
-  credit: Zyflow
-  licence: own
+  alt: "Nazobčani sivi vrhovi Kamniških Alp se dvigajo nad strehami Zgornjega Jezerskega."
+  credit: "cafuego from Melbourne, Australia via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Up_the_Pass_(36920484674).jpg"
 facts:
   distanceKm: 18.2
   climbM: 457

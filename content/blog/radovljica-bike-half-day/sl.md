@@ -22,9 +22,10 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid treh poldnevnih tur iz Radovljice: na jug v Kropo, na zahod na Bled in na sever v Begunje"
-  credit: Zyflow
-  licence: own
+  alt: "Kažipot na razgledni Gradiški poti v Radovljici nad dolino Save in Julijskimi Alpami."
+  credit: "Johann Jaritz via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Radovljica_Gradi%C5%A1ka_pot_SW-Blick_auf_Save_und_Julische_Alpen_10042017_7432.jpg"
 facts:
   distanceKm: 22
   climbM: 470

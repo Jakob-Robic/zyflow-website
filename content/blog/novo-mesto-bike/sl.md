@@ -22,9 +22,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Kolesarske poti med zdravilišči ob Krki od Dolenjskih Toplic skozi Novo mesto do Otočca"
-  credit: Zyflow
-  licence: own
+  alt: "Lesen most čez Krko vodi do gradu Otočec v jutranji meglici."
+  credit: "Sl-Ziga via Wikimedia Commons"
+  licence: pd
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Otocec-Hotel1.JPG"
 facts:
   distanceKm: 23
   eat: Novo mesto, ob Krki

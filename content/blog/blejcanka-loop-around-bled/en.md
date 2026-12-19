@@ -22,9 +22,10 @@ tags:
   - charging
 hero:
   src: images/hero.jpg
-  alt: "Map of the Blejčanka loop from Kranj over Jamnik to Kropa, around Lake Bled and back through Radovljica"
-  credit: Zyflow
-  licence: own
+  alt: "Old houses line the stream in Kropa, with the church on the wooded hillside above."
+  credit: "Julien Seguinot from Lille, France via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Church_in_Kropa_(50209048776).jpg"
 facts:
   distanceKm: 79
   climbM: 944

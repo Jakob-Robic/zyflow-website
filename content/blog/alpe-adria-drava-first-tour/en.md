@@ -21,9 +21,10 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Map of the Alpe Adria Radweg from Salzburg to Grado and the Drava route from Carinthia into Slovenia, meeting at Villach"
-  credit: Zyflow
-  licence: own
+  alt: "The cycle path runs past a meadow towards Moggio Udinese below the mountains of the Fella valley."
+  credit: "Sirleonidas via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Moggio_Udinese_veduta_01.jpg"
 facts:
   bestSeason: May–Jun, Sep
 sources:

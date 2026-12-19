@@ -22,9 +22,10 @@ tags:
   - safety
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid ceste na Vršič iz Kranjske Gore mimo jezera Jasna do prelaza in navzdol v Trento"
-  credit: Zyflow
-  licence: own
+  alt: "Serpentina ceste na prelaz Vršič s kamnitimi zidovi pod nazobčanimi vrhovi Julijskih Alp."
+  credit: "Petar Milošević via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Road_to_Vr%C5%A1i%C4%8D_pass.jpg"
 facts:
   distanceKm: 12.2
   eat: Tičarjev dom na vrhu

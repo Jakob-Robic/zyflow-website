@@ -951,8 +951,14 @@
       "partner": "Used with permission",
       "guest": "Guest rider",
       "ccBy": "CC BY 4.0",
+      "ccBy20": "CC BY 2.0",
+      "ccBy30": "CC BY 3.0",
       "ccBySa": "CC BY-SA 4.0",
-      "cc0": "CC0"
+      "ccBySa20": "CC BY-SA 2.0",
+      "ccBySa25": "CC BY-SA 2.5",
+      "ccBySa30": "CC BY-SA 3.0",
+      "cc0": "CC0",
+      "pd": "Public domain"
     }
   },
   "about": {

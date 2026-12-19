@@ -22,9 +22,10 @@ tags:
   - safety
 hero:
   src: images/hero.jpg
-  alt: "Map of the Vršič pass road from Kranjska Gora past Lake Jasna to the pass and down into Trenta"
-  credit: Zyflow
-  licence: own
+  alt: "A hairpin bend of the Vršič pass road with stone walls below jagged Julian Alps peaks."
+  credit: "Petar Milošević via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Road_to_Vr%C5%A1i%C4%8D_pass.jpg"
 facts:
   distanceKm: 12.2
   eat: Tičarjev dom at the top

@@ -23,9 +23,10 @@ tags:
   - climbs
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Ptuja ob Dravi, z Dravsko kolesarsko potjo proti Mariboru in Halozami na jugu"
-  credit: Zyflow
-  licence: own
+  alt: "Staro mestno jedro Ptuja z gradom se dviga nad mirno Dravo pod modrim nebom."
+  credit: "Husond via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ptuj_Drava.JPG"
 facts:
   distanceKm: 24
   eat: staro mestno jedro Ptuja

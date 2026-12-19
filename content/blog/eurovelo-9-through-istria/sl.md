@@ -23,9 +23,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid poti EuroVelo 9 po notranjosti Istre od Buj skozi Buzet in Pazin do Pulja"
-  credit: Zyflow
-  licence: own
+  alt: "Hiše Pazina stojijo na pečini nad zelenim kanjonom Pazinčice."
+  credit: "Dguendel via Wikimedia Commons"
+  licence: cc-by-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Pazin,_the_canyon_of_the_Pazin%C4%8Dica_river_(1).jpg"
 facts:
   distanceKm: 125
   climbM: 1040

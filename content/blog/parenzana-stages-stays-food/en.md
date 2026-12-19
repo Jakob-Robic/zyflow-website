@@ -23,9 +23,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Map of the Parenzana from Muggia along the Slovenian coast and through Grožnjan to Poreč"
-  credit: Zyflow
-  licence: own
+  alt: "The stone portal of the Freski tunnel on the old Parenzana railway, now a cycle path."
+  credit: "Kiki273 via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Tunel_Freski.jpg"
 facts:
   distanceKm: 118
   climbM: 770

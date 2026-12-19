@@ -23,9 +23,10 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid ture po podatkih Zyflow: Prelaz Ljubelj s kolesom"
-  credit: Zyflow
-  licence: own
+  alt: "Makadamska stara cesta na prelaz Ljubelj se vije skozi gozd, pred njo se dviga skalnat vrh."
+  credit: "Ajznponar via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Old_road_to_the_Ljubelj_pass_(Slovenian_section)_15.jpg"
 facts:
   distanceKm: 26
   climbM: 900

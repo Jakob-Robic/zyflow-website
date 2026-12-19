@@ -22,9 +22,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Map of the Spa Cycle Route along the Krka from Dolenjske Toplice through Novo mesto to Otočec"
-  credit: Zyflow
-  licence: own
+  alt: "A wooden bridge crosses the Krka to Otočec Castle in the morning mist."
+  credit: "Sl-Ziga via Wikimedia Commons"
+  licence: pd
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Otocec-Hotel1.JPG"
 facts:
   distanceKm: 23
   eat: Novo mesto, on the Krka

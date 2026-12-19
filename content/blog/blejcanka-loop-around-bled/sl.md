@@ -22,9 +22,10 @@ tags:
   - charging
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid kroga Blejčanka iz Kranja čez Jamnik v Kropo, okoli Blejskega jezera in nazaj skozi Radovljico"
-  credit: Zyflow
-  licence: own
+  alt: "Stare hiše ob potoku v Kropi, nad njimi cerkev na gozdnatem pobočju."
+  credit: "Julien Seguinot from Lille, France via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Church_in_Kropa_(50209048776).jpg"
 facts:
   distanceKm: 79
   climbM: 944

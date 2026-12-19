@@ -23,9 +23,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid Dravske kolesarske poti skozi Maribor, s Pohorjem na jugozahodu"
-  credit: Zyflow
-  licence: own
+  alt: "Kolesar se pelje čez Stari most v Mariboru proti rdečim strehom Lenta ob Dravi."
+  credit: "Szilas via Wikimedia Commons"
+  licence: cc-by-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:2026-09-05_Maribor_04.jpg"
 facts:
   distanceKm: 17
   bestSeason: May–Sep

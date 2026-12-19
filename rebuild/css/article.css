@@ -742,3 +742,10 @@ main > .post > section:last-of-type {
     flex-basis: 34%;
   }
 }
+
+.post-figure__credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}

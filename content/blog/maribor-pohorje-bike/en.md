@@ -23,9 +23,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Map of the Drava Cycle Route through Maribor, with Pohorje to the south-west"
-  credit: Zyflow
-  licence: own
+  alt: "A cyclist rides across Maribor's Old Bridge towards the red roofs of Lent on the Drava."
+  credit: "Szilas via Wikimedia Commons"
+  licence: cc-by-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:2026-09-05_Maribor_04.jpg"
 facts:
   distanceKm: 17
   bestSeason: May–Sep

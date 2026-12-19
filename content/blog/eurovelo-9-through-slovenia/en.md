@@ -22,9 +22,10 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Map of EuroVelo 9 from the Austrian border at Šentilj through Maribor, Slovenska Bistrica and Rogaška Slatina to Celje"
-  credit: Zyflow
-  licence: own
+  alt: "The arched Old Bridge spans the calm Drava in Maribor under a blue sky."
+  credit: "Szilas via Wikimedia Commons"
+  licence: cc-by-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:2026-09-06_Maribor_07.jpg"
 facts:
   distanceKm: 121
   climbM: 390

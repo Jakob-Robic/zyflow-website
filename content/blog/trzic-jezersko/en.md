@@ -21,9 +21,10 @@ tags:
   - quiet-roads
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride on Zyflow route data: Tržič to Jezersko in one day"
-  credit: Zyflow
-  licence: own
+  alt: "Cows graze in the green basin of Jezersko below the rocky Kamnik Alps."
+  credit: "puffin11k from Mirfield, UK via Wikimedia Commons"
+  licence: cc0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Jezersko_(35915070541).jpg"
 facts:
   distanceKm: 28
   climbM: 1299

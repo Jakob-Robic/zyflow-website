@@ -23,9 +23,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Map of the ride from Tržič over the Ljubelj pass to Ferlach and Klagenfurt, then along the south shore of the Wörthersee to Velden"
-  credit: Zyflow
-  licence: own
+  alt: "The paved lakeside promenade in Velden with lamp posts and a jetty on the Wörthersee."
+  credit: "Johann Jaritz via Wikimedia Commons"
+  licence: cc-by-sa-4.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Velden_Seecorso_Promenade_26032016_1148.jpg"
 facts:
   distanceKm: 61
   bestSeason: Apr–Oct

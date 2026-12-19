@@ -23,9 +23,10 @@ tags:
   - first-rides
 hero:
   src: images/hero.jpg
-  alt: "Map of Bled with bike rental places around the lake and the Blejčanka route"
-  credit: Zyflow
-  licence: own
+  alt: "A shaded lakeside path under big trees along Lake Bled."
+  credit: "Veni from New York, USA via Wikimedia Commons"
+  licence: cc-by-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bled,_Slovenia_(3550390811).jpg"
 facts:
   bestSeason: May–Sep
 sources:

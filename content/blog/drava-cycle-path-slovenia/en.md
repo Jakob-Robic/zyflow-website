@@ -23,9 +23,10 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Map of the Drava cycle route in Slovenia from Dravograd through Maribor and Ptuj to Središče ob Dravi"
-  credit: Zyflow
-  licence: own
+  alt: "A riverside path runs along the Drava through the wooded valley at Ožbalt in autumn."
+  credit: "Josef Moser via Wikimedia Commons"
+  licence: cc-by-sa-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:O%C5%BEbalt_Drautal_von_der_Aussichtsplattform_Ri_Osten.jpg"
 facts:
   distanceKm: 147
   climbM: 710

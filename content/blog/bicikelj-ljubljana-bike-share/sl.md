@@ -18,9 +18,10 @@ tags:
   - first-rides
 hero:
   src: images/hero.jpg
-  alt: "Zemljevid središča Ljubljane z območjem postaj sistema Bicikelj"
-  credit: Zyflow
-  licence: own
+  alt: "Vrsta koles BicikeLJ na postaji ob nabrežju Ljubljanice blizu Tromostovja."
+  credit: "Steve Cayford via Wikimedia Commons"
+  licence: cc-by-sa-2.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:BicikeLJ_at_Tromostovje_(14478053488).jpg"
 facts:
   bestSeason: maj–sep.
 sources:

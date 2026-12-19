@@ -23,9 +23,10 @@ tags:
   - stays
 hero:
   src: images/hero.jpg
-  alt: "Map of the last stretch of EuroVelo 9 from Vodnjan into Pula, with EuroVelo 8 along the coast"
-  credit: Zyflow
-  licence: own
+  alt: "The Roman amphitheatre in Pula glows in the evening light beside a quiet street."
+  credit: "Sietze Kraak via Wikimedia Commons"
+  licence: cc-by-3.0
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Amphitheatre,_2015_Pula,_Croatia_-_panoramio_(12).jpg"
 facts:
   distanceKm: 15
   eat: Pula, near the Arena
