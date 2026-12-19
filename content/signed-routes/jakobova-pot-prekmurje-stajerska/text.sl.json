@@ -3,7 +3,7 @@
   "card": "Od Ljubljane skozi Savinjsko dolino, Celje in Ptuj do Kobilja v Prekmurju.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker before publishing. Place lines written from data only: d14e4859 and 45b98553 (grof.eu shows only a security check page), 4ef07aaf (Pušn šank: Facebook page), f08f95b2 (Pomaranča: not checked against its website yet), c12a4918 (Zbelovski grad: no website or Wikipedia entry), e737e7b3 (Železne Dveri: no website or Wikipedia entry). Sight lines from Wikipedia: 1da6ed85, df9d22c1. Lines reused from other route pages: ed8b5cae, 8ca836cf, 1a90d755, bbdeb1d1, 3789a578, 82a1678a. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "name": "Jakobova pot, prekmurski krak",
-  "title": "Jakobova pot: od Ljubljane do Kobilja",
+  "title": "Jakobova pot s kolesom do Kobilja",
   "lede": "261 km po Jakobovi poti, od Ljubljane skozi Savinjsko dolino, Celje in Ptuj do Kobilja v Prekmurju.",
   "intro": "Jakobova pot je slovenski del Camina, romarskih poti v Santiago de Compostela, ta veja pa povezuje Ljubljano s Štajersko in Prekmurjem. Iz Ljubljane odpelješ na 297 m in greš proti severu skozi Medvode in Komendo do Kamnika. Nato se povzpneš do najvišje točke, 674 m v Češnjicah v Tuhinju okoli 55. kilometra, in se spustiš na Vransko. Savinjska dolina te pelje skozi Žalec do Celja na 106. kilometru. Mimo Slovenskih Konjic in Poljčan prideš do Ptuja na 179. kilometru, nato do Ormoža in Ljutomera, zadnji del pa prečka ravnino Prekmurja do Kobilja na 209 m. Na 261 km je vzpona približno 1.520 m. V Ljubljani se ta veja sreča z glavno vejo od Brežic do Trsta in z gorenjsko vejo, vsaka ima svojo stran.",
   "towns": {
@@ -50,5 +50,6 @@
     "82a1678a": "Grad na griču nad Ptujem in Dravo, danes dom pokrajinskega muzeja.",
     "e737e7b3": "Zgodovinska znamenitost pri Ljutomerju, 25 metrov od poti.",
     "f08f95b2": "Restavracija na Ptuju, 44 metrov od poti."
-  }
+  },
+  "seoTitle": "Jakobova pot s kolesom, prekmurski krak, 261 km | Zyflow"
 }

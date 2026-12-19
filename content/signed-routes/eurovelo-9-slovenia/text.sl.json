@@ -2,7 +2,7 @@
   "status": "published",
   "card": "Od avstrijske meje pri Šentilju skozi Maribor do Celja, z malo vzponi.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker before publishing. The page covers only the part mapped so far, Šentilj to Celje. Place lines written from data only: f15b3b81 (reused from the Drava page, where it was also from data only), 6e51efab (Spomenik NOB: no website or Wikipedia entry). Sight lines from Wikipedia or well-known facts: cc609cb3, 8df9b7f3. Lines reused from the Drava page: 419dde37, feccd4d3, 078fa7b7. Hotel Betnava in Hotel Celeia sta izločena (curation.json): njuni spletni strani nista več njuni. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json). 2026-12-11: route codes replaced by names.",
-  "title": "EuroVelo 9: od Šentilja do Celja",
+  "title": "EuroVelo 9 s kolesom do Celja",
   "lede": "121 km poti EuroVelo 9, od avstrijske meje pri Šentilju skozi Maribor do Celja, ves čas po lahkem terenu.",
   "intro": "EuroVelo 9 vodi od Baltskega morja do Jadrana, v Slovenijo pa pride iz Avstrije pri Šentilju. Tam začneš na 271 m in po 20 km si v Mariboru. Južno od mesta pelješ mimo Slovenske Bistrice in Poljčan, okoli 87. kilometra, v Belem Potoku pri Lembergu v občini Rogaška Slatina, pa dosežeš najvišjo točko, le 383 m. Od tam nadaljuješ skozi Šmarje pri Jelšah do Celja, kjer končaš na 243 m, po 121 km in približno 390 m vzpona. Preostanek poti proti morju bo sledil, ko bo vrisan.",
   "towns": {
@@ -48,6 +48,6 @@
     "8df9b7f3": "Grad na griču nad Celjem, nekdanji sedež celjskih grofov in največji grad v Sloveniji."
   },
   "name": "EuroVelo 9 v Sloveniji",
-  "seoTitle": "EuroVelo 9 v Sloveniji od Šentilja do Celja, 121 km | Zyflow",
+  "seoTitle": "EuroVelo 9 s kolesom v Sloveniji: Šentilj do Celja | Zyflow",
   "seoDescription": "EuroVelo 9 v Sloveniji, od avstrijske meje pri Šentilju skozi Maribor do Celja: 121 km po lahkem terenu. Kje prespati, jesti, natočiti vodo in popraviti kolo."
 }

@@ -123,7 +123,7 @@ test("no dash in any title, og:title or H1; every title reads 'X | Zyflow' in ab
   }
   assert.equal(titleOf(read("index.html")), "Bike-friendly stays, cafés and chargers | Zyflow");
   assert.equal(titleOf(read("press.html")), "Press and investors | Zyflow");
-  assert.equal(h1Of(read("press.html")), "zyflow at a glance");
+  assert.equal(h1Of(read("press.html")), "Zyflow press kit for bike-friendly places");
   assert.match(h1Of(read("legal-pages/privacy-policy.html")), /^Zyflow privacy policy$/);
 });
 

@@ -6,13 +6,13 @@ lede: LEADER – Lokalni razvoj, ki ga vodi skupnost
 <div class="eu-logos" role="group" aria-label="Logotipi sofinancerjev">
   <a class="eu-logos__item eu-logos__item--eu" href="https://evropskasredstva.si/" rel="noopener"><img src="./assets/images/eu-project/sofinancira-evropska-unija.png" alt="Sofinancira Evropska unija" width="2560" height="673" /></a>
   <span class="eu-logos__item"><img src="./assets/images/eu-project/zastava-slovenije.jpg" alt="Zastava Republike Slovenije" width="217" height="170" /></span>
-  <a class="eu-logos__item" href="https://skp.si/" rel="noopener"><img src="./assets/images/eu-project/skupna-kmetijska-politika.jpg" alt="Skupna kmetijska politika" width="283" height="170" /></a>
+  <a class="eu-logos__item" href="https://www.gov.si/zbirke/projekti-in-programi/skupna-kmetijska-politika/" rel="noopener"><img src="./assets/images/eu-project/skupna-kmetijska-politika.jpg" alt="Skupna kmetijska politika" width="283" height="170" /></a>
   <span class="eu-logos__item eu-logos__item--small"><img src="./assets/images/eu-project/i-feel-slovenia.png" alt="I feel Slovenia" width="136" height="68" /></span>
   <a class="eu-logos__item eu-logos__item--small" href="https://podezelje.las-gorenjskakosarica.si/" rel="noopener"><img src="./assets/images/eu-project/las-gorenjska-kosarica.png" alt="LAS Gorenjska košarica za podeželje" width="1200" height="364" /></a>
 </div>
 
 <dl class="eu-facts">
-  <div><dt>Sklad</dt><dd><a href="https://www.skp.si">EKSRP – Evropski kmetijski sklad za razvoj podeželja</a></dd></div>
+  <div><dt>Sklad</dt><dd><a href="https://www.gov.si/zbirke/projekti-in-programi/skupna-kmetijska-politika/">EKSRP – Evropski kmetijski sklad za razvoj podeželja</a></dd></div>
   <div><dt>Trajanje operacije</dt><dd>oktober 2026 – september 2028 (1. faza: 1. 10. 2026 – 30. 9. 2027, 2. faza: 1. 10. 2027 – 30. 9. 2028)</dd></div>
   <div><dt>Partnerji</dt><dd>HERKO d.o.o. (VP), Komplet, d.o.o. (PP)</dd></div>
   <div><dt>Skupna vrednost operacije</dt><dd>74.984,14 € (neto upravičeni stroški + DDV), od tega vrednost sofinanciranja EKSRP 59.987,31 € (80 %), neinvesticijski projekt</dd></div>
@@ -89,6 +89,6 @@ Sistem bo v pilotni fazi uporabilo najmanj 200 uporabnikov, vključno z mladimi,
 
 ## Koristne povezave
 
-- [Evropska komisija za EKSRP](https://ec.europa.eu/agriculture/rural-development-2014-2020_sl)
-- [Program razvoja podeželja](http://www.program-podezelja.si/)
+- [Evropska komisija za EKSRP](https://agriculture.ec.europa.eu/cap-my-country/rural-development_sl)
+- [Program razvoja podeželja](https://www.gov.si/zbirke/projekti-in-programi/skupna-kmetijska-politika/)
 - [LAS Gorenjska košarica za podeželje: stran projekta](https://podezelje.las-gorenjskakosarica.si/model-e-pametne-podezelske-destinacije/)

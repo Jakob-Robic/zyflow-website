@@ -51,6 +51,14 @@ test("home page describes the website, the free app and its FAQ", () => {
     assert.ok(app.installUrl.some((u) => u.startsWith("https://apps.apple.com/si/app/zyflow/")));
     assert.ok(app.installUrl.some((u) => u.startsWith("https://play.google.com/store/apps/details?id=")));
     assert.ok(app.description, "app description from the page meta");
+    const software = node(data, "SoftwareApplication");
+    assert.ok(software, "SoftwareApplication node");
+    assert.equal(software.isAccessibleForFree, true);
+    assert.equal(software.operatingSystem, "iOS, Android");
+    assert.equal(software.publisher["@id"], "https://www.zyflow.eu/#organization");
+    assert.ok(software.installUrl.some((u) => u.startsWith("https://apps.apple.com/si/app/zyflow/")));
+    assert.ok(software.installUrl.some((u) => u.startsWith("https://play.google.com/store/apps/details?id=")));
+    assert.equal(software.aggregateRating, undefined);
     assert.equal(node(data, "FAQPage").mainEntity.length, 2);
   }
 });
@@ -62,7 +70,12 @@ test("home page without a rendered FAQ section gets no FAQPage", () => {
 
 test("about, contact and business pages are typed", () => {
   assert.ok(node(structuredData(page("about"), "en", messages.en, ""), "AboutPage"));
-  assert.ok(node(structuredData(page("contact"), "en", messages.en, ""), "ContactPage"));
+  const contact = structuredData(page("contact"), "en", messages.en, "");
+  assert.ok(node(contact, "ContactPage"));
+  assert.deepEqual(
+    node(contact, "ContactPage").contactPoint.map((item) => item.email),
+    ["hello@zyflow.eu", "support@zyflow.eu"]
+  );
   const business = structuredData(
     page("business"),
     "en",
@@ -70,6 +83,21 @@ test("about, contact and business pages are typed", () => {
     FAQ_HTML.replace('data-section="home.faq"', 'data-section="business.faq"')
   );
   assert.equal(node(business, "FAQPage").mainEntity[0].name, "Is Zyflow free?");
+});
+
+test("tours listing and B2B subpages carry CollectionPage or BreadcrumbList", () => {
+  const tours = structuredData(page("tours"), "en", messages.en, "");
+  assert.ok(node(tours, "CollectionPage"));
+  assert.ok(node(tours, "ItemList").itemListElement.length > 0);
+  assert.deepEqual(
+    node(tours, "BreadcrumbList").itemListElement.map((item) => item.name),
+    ["Home", "Routes"]
+  );
+  const stays = structuredData(page("business-stays"), "sl", messages.sl, "");
+  assert.deepEqual(
+    node(stays, "BreadcrumbList").itemListElement.map((item) => item.name),
+    ["Domov", "Za podjetja", "Nastanitve"]
+  );
 });
 
 test("curated route pages link a dated WebPage to their TouristTrip", () => {

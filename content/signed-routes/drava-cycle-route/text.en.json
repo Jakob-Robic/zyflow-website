@@ -3,7 +3,7 @@
   "status": "published",
   "card": "Up the Drava valley from the Croatian border past Ptuj and Maribor to Dravograd.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read before publishing. End named Dravograd (data end: Tribej). Place lines written from data only: 70ead77c (Divino Momento Caffe: Facebook page shows only the name), f15b3b81 (Restavracija Interspar: site refused the request). 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
-  "title": "Drava route: Središče ob Dravi to Dravograd",
+  "title": "Drava Cycle Route to Dravograd",
   "lede": "147 km upstream along the Drava, from the Croatian border past Ptuj and Maribor into Koroška and on to Dravograd.",
   "intro": "The Drava cycle route follows the river across Slovenia, between Croatia and Austria, and this page rides it upstream. You start at 178 m in Središče ob Dravi and head west through Ormož to Ptuj at kilometre 41. Maribor comes at kilometre 65. Past the city the route starts to climb, up to its high point of 564 m in Lovrenc na Pohorju at kilometre 105. Then you follow the Drava through Radlje ob Dravi and Vuzenica to Dravograd, 147 km and about 910 metres of climbing from the start. Ride it downstream instead and you climb only about 710.",
   "towns": {
@@ -48,5 +48,6 @@
     "ca0b29bc": "The ruins of a medieval castle above the Drava.",
     "70ead77c": "A café in Ptuj, 285 metres from the route.",
     "82a1678a": "The castle on the hill above Ptuj and the Drava, now home to the regional museum."
-  }
+  },
+  "seoTitle": "Drava Cycle Route: Središče ob Dravi to Dravograd | Zyflow"
 }

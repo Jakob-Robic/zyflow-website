@@ -3,7 +3,7 @@
   "status": "published",
   "card": "The Camino through Gorenjska, from the Italian border past Bled to Ljubljana.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites. Needs a read by someone who knows the route before publishing. Websites that did not confirm the place, so the line comes from data only: 13a81d73 (Facebook page shows only the name), 7fea44f7 (elpatron.si serves only a large PDF that could not be read). da7c45d3: site gives no location; town is from data. ed83bcee: line reused from the Bled town page. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
-  "title": "Jakobova pot: Žabnice to Ljubljana",
+  "title": "Jakobova pot by bike: Žabnice to Ljubljana",
   "lede": "137 km on the Camino through Gorenjska, from the Italian border past Bled and down to Ljubljana.",
   "intro": "The Jakobova pot is Slovenia's part of the Camino, the pilgrim ways to Santiago de Compostela, and this is its cycle route through Gorenjska. You start at 802 m in Žabnice, on the Italian side of the border, and ride into Kranjska Gora. From there the route turns up the Radovna valley to its high point, 865 m at Zgornja Radovna around kilometre 38. Then you lose height past Bled, Radovljica, Kranj and Škofja Loka, all the way to Ljubljana at 285 m. In 137 km you climb about 740 m and come down about 1,240. In Ljubljana the arm meets the other two: the main line from Sežana through Ljubljana and Novo mesto to Brežice, and the arm from Prekmurje through Štajerska.",
   "towns": {
@@ -48,5 +48,6 @@
     "adfcbcec": "A guesthouse with 10 rooms in a quiet part of Bled, about 150 metres from the lake and the Straža ski slope.",
     "7fea44f7": "A restaurant in Ljubljana, open Monday to Wednesday from 11:00 to 20:00, Thursday to Saturday until 20:30 and on Sunday from 11:00 to 15:00.",
     "ef29ee9b": "The ruins of a 15th century castle on a hill above Fusine in Valromana, just over the border in Italy. It guarded the road and the iron works of the upper Sava valley."
-  }
+  },
+  "seoTitle": "Jakobova pot by bike: Žabnice to Ljubljana | Zyflow"
 }

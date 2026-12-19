@@ -3,7 +3,7 @@
   "card": "Od Brežic skozi Novo mesto, Ljubljano in Kras do Trsta.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites, next to text.en.json. Needs a read by a native speaker before publishing. Start named Brežice (data start: Slovenska vas, občina Brežice); end Trst. Place lines written from data only: 5b7420a7 (Kavarna Napoleon: ninine-tortice.si has an expired certificate and could not be read). Sight lines from Wikipedia or well-known facts: 16ed0ae7, cdc56d81, 0ad5998c, 19cf5392. Lines reused from other route pages: ddbbc7d6, ed8b5cae, 8ca836cf, 27d3ca88, bbdeb1d1, 508f6961, 3789a578. 2026-11-30: rewritten in the approved story style (wording only; facts from data.json).",
   "name": "Jakobova pot, glavna trasa",
-  "title": "Jakobova pot: od Brežic do Trsta",
+  "title": "Jakobova pot s kolesom do Trsta",
   "lede": "299 km po Jakobovi poti, od Slovenske vasi pri Brežicah skozi Novo mesto in Ljubljano, nato čez Kras do Trsta.",
   "intro": "Jakobova pot je slovenski del Camina, romarskih poti v Santiago de Compostela, to pa je njena glavna kolesarska veja. Začneš na 172 m v Slovenski vasi pri Brežicah in pelješ proti zahodu skozi Kostanjevico na Krki, Novo mesto in Trebnje, do Ljubljane okoli 150. kilometra. Druga polovica te pelje naprej skozi Vrhniko, Logatec in Postojno do najvišje točke, 667 m v Strmci okoli 225. kilometra. Od tam se spustiš čez Kras mimo Sežane in končaš v Trstu na 57 m, po 299 km in približno 3.310 m vzpona. V Ljubljani se glavna veja sreča z drugima dvema, vsaka ima svojo stran: z gorenjsko vejo od Žabnic mimo Kranjske Gore in Bleda ter s prekmursko in štajersko vejo skozi Celje in Ptuj do Kobilja.",
   "towns": {
@@ -50,5 +50,6 @@
     "3789a578": "Grad na griču nad ljubljanskim starim mestom. Gor greš peš ali z vzpenjačo.",
     "0ad5998c": "Grad, zgrajen v vhod v jamo, sredi visoke skalne stene.",
     "19cf5392": "Ostanki rimskega gledališča iz 1. stoletja, ob vznožju tržaškega starega mesta."
-  }
+  },
+  "seoTitle": "Jakobova pot s kolesom: od Brežic do Trsta | Zyflow"
 }

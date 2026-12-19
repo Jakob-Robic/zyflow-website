@@ -3,7 +3,7 @@
   "status": "published",
   "card": "Po stari železniški progi od Milj ob slovenski obali in čez Istro do Poreča.",
   "_note": "Drafted 2026-11-27 from the route data and the places' own websites, together with text.en.json. Needs a read by a native speaker before publishing. Start named Milje (Muggia) because the data's start, Farnei, is taken to be part of Muggia: please check. Place lines written from data only: a716ec0a, 24764372, 7619a62b. 2026-11-30: preoblikovano kot vzorec v slogu zgodbe (osnutek PR, ne za združitev): ista dejstva in polja, le besedilo.",
-  "title": "Parenzana: od Milj do Poreča",
+  "title": "Parenzana s kolesom: od Milj do Poreča",
   "lede": "118 km po stari železniški progi: najprej obala, nato počasen vzpon v Istro in spust do Poreča.",
   "intro": "Parenzana sledi ozkotirni železnici, ki je med letoma 1902 in 1935 vozila med Trstom in Porečem, zato so vzponi ves čas položni. Začneš ob morju na italijanski meji pri Miljah, po 4 km pa si v Sloveniji. Naslednjih 35 km te pelje skozi Koper, Izolo in Portorož do Sečoveljskih solin in na Hrvaško. Od tam proga zavije v Istro in se počasi vzpenja do najvišje točke, 309 m pri Grožnjanu na 62. kilometru. Od tam izgubljaš višino do Poreča, kjer si po 118 km in skupaj približno 770 metrih vzpona spet ob morju. Kartice krajev zajemajo slovenski del; v Italiji in na Hrvaškem še vedno vidiš nastanitve, vodo, servis in znamenitosti.",
   "towns": {
@@ -50,5 +50,6 @@
     "038142b5": "Muzej solinarstva v Sečoveljskih solinah, ob meji s Hrvaško.",
     "517d4642": "Kraška turistična jama v hrvaški Istri, odprta za obiskovalce od leta 1995.",
     "f04d518b": "Palača iz časa okoli leta 1600 v starem mestnem jedru Kopra, danes dom Pokrajinskega muzeja Koper."
-  }
+  },
+  "seoTitle": "Parenzana s kolesom: od Milj do Poreča, 118 km | Zyflow"
 }

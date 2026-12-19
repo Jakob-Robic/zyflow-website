@@ -71,10 +71,10 @@ const TEXT = {
     crumbHref: "./tours.html",
     seoTitle: (r) =>
       fitTitle([
-        `${r.short}: ${r.from} to ${r.to}, ${r.km} km`,
-        `${r.short}: ${r.from} to ${r.to}`,
-        `${r.short}, ${r.km} km`,
-        r.short,
+        `${r.short} by bike: ${r.from} to ${r.to}, ${r.km} km`,
+        `${r.short} by bike: ${r.from} to ${r.to}`,
+        `${r.short} by bike, ${r.km} km`,
+        `${r.short} by bike`,
       ]),
     seoDescription: (r) =>
       fitDescription(`${r.slug}:seo`, [
@@ -180,10 +180,10 @@ const TEXT = {
     crumbHref: "./sl/tours.html",
     seoTitle: (r) =>
       fitTitle([
-        `${cap(r.short)}: ${slSpan(r)}, ${r.km} km`,
-        `${cap(r.short)}: ${slSpan(r)}`,
-        `${cap(r.short)}, ${r.km} km`,
-        cap(r.short),
+        `${cap(r.short)} s kolesom: ${slSpan(r)}, ${r.km} km`,
+        `${cap(r.short)} s kolesom: ${slSpan(r)}`,
+        `${cap(r.short)} s kolesom, ${r.km} km`,
+        `${cap(r.short)} s kolesom`,
       ]),
     seoDescription: (r) =>
       fitDescription(`${r.slug}:seo`, [
