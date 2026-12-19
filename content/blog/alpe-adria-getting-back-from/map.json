@@ -1,1 +1,1 @@
-{"routes": ["alpe-adria-radweg", "fvg2-ciclovia-del-mare-adriatico"], "center": [45.83, 13.38], "radiusKm": 30, "label": "Grado"}
+{"routes": ["alpe-adria-radweg", "fvg2-ciclovia-del-mare-adriatico"], "center": [45.83, 13.38], "radiusKm": 30, "label": "Grado", "frame": {"center": [45.8, 13.38], "radiusKm": 22}}

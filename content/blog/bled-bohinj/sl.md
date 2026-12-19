@@ -23,7 +23,7 @@ tags:
   - charging
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: kolesarska steza ob Savi Bohinjki v gozdnati dolini, kolesar od zadaj"
+  alt: "Zemljevid ture po podatkih Zyflow: Z Bleda v Bohinj: steza ali cesta?"
   credit: Zyflow
   licence: own
 facts:

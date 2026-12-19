@@ -20,7 +20,7 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: regionalni vlak na bohinjski progi, v ospredju kolesa na peronu"
+  alt: "Zemljevid ture po podatkih Zyflow: Tja s kolesom, nazaj z vlakom"
   credit: Zyflow
   licence: own
 facts:

@@ -22,7 +22,7 @@ tags:
   - food
 hero:
   src: images/hero.jpg
-  alt: "Not chosen yet: a country road above the Gorenjska plain with the Karawanks behind, rider small in the frame"
+  alt: "Map of the ride on Zyflow route data: A cycling weekend in Gorenjska"
   credit: Zyflow
   licence: own
 facts:

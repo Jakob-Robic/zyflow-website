@@ -21,7 +21,7 @@ tags:
   - quiet-roads
 hero:
   src: images/hero.jpg
-  alt: "Not chosen yet: a gravel forest road climbing above the Tržiška Bistrica valley, rider small in the frame"
+  alt: "Map of the ride on Zyflow route data: Tržič to Jezersko in one day"
   credit: Zyflow
   licence: own
 facts:

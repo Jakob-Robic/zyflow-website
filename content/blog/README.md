@@ -20,7 +20,7 @@ npm run blog:preview                                # build with drafts shown, t
 - **Checked against official sources is enough to publish.** Source kind `desk-checked`: a person checked the post against named official sources (municipality, tourist board, operator, government, manufacturer) and Zyflow data, with the date in the note. Riding it (`ridden`) is still better, never required.
 - **Never invent facts.** Anything unchecked is written "not confirmed yet"; that never blocks publishing.
 - **Route guides need only `distanceKm`.** Climb, difficulty and season are shown when sourced.
-- **Hero = a map from our data.** Put `map.json` in the post folder (`{"routes": [...], "center": [lat, lon], "radiusKm": n}`) and run `node rebuild/scripts/blog-map-hero.js`; it draws `images/hero.jpg`. A real photo can replace it any time.
+- **Hero = a map from our data.** Put `map.json` in the post folder (`{"routes": [...], "center": [lat, lon], "radiusKm": n}`) and run `node rebuild/scripts/blog-map-render.js` (PLAYWRIGHT_CORE set, see its header); it renders `images/hero.jpg` on the real base map. Add `"frame": {"center": [lat, lon], "radiusKm": n}` so posts sharing a route get their own image. A real photo can replace it any time.
 - **Links between posts:** write `[text](/blog/key:<translationKey>)`. It becomes a link once the target post is live in the same language, plain text until then. Every post has 2+ of these and 3–5 `relatedPosts`.
 - **Scheduling:** a `published` post with a future `datePublished` is validated now and built from that day on. A Vercel cron (`/api/journal-release`) rebuilds production daily so each day's posts appear.
 

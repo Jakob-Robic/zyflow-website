@@ -23,7 +23,7 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Not chosen yet: the cycle path on the old railway line near the Italian border, rider from behind"
+  alt: "Map of the ride on Zyflow route data: Kranjska Gora to Villach by bike"
   credit: Zyflow
   licence: own
 facts:

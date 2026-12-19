@@ -23,7 +23,7 @@ tags:
   - borders
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: serpentina na stari ljubeljski cesti, kolesar od zadaj"
+  alt: "Zemljevid ture po podatkih Zyflow: Prelaz Ljubelj s kolesom"
   credit: Zyflow
   licence: own
 facts:

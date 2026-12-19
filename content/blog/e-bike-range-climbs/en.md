@@ -19,7 +19,7 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Not chosen yet: an e-bike rider from behind on a hairpin road, valley below"
+  alt: "Map of the ride on Zyflow route data: E-bike range on climbs"
   credit: Zyflow
   licence: own
 facts:

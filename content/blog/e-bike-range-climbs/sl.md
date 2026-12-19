@@ -19,7 +19,7 @@ tags:
   - planning
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: kolesar na e-kolesu od zadaj v serpentini, spodaj dolina"
+  alt: "Zemljevid ture po podatkih Zyflow: Doseg e-kolesa v hribih"
   credit: Zyflow
   licence: own
 facts:

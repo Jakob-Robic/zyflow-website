@@ -23,7 +23,7 @@ tags:
   - trains
 hero:
   src: images/hero.jpg
-  alt: "Še ni izbrana: kolesarska pot na stari železniški progi pri italijanski meji, kolesar od zadaj"
+  alt: "Zemljevid ture po podatkih Zyflow: Iz Kranjske Gore v Beljak"
   credit: Zyflow
   licence: own
 facts:

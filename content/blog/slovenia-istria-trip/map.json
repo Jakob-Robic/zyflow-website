@@ -1,1 +1,1 @@
-{"routes": ["parenzana"], "center": [45.4, 13.68], "radiusKm": 25, "label": "Koper to Poreč on the Parenzana"}
+{"routes": ["parenzana", "eurovelo-9-istria"], "center": [45.4, 13.68], "radiusKm": 25, "label": "Koper to Pore\u010d on the Parenzana", "frame": {"center": [45.42, 13.7], "radiusKm": 30}}

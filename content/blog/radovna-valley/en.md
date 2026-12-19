@@ -23,7 +23,7 @@ tags:
   - water
 hero:
   src: images/hero.jpg
-  alt: "Not chosen yet: a quiet road through meadows in the Radovna valley, rider from behind"
+  alt: "Map of the ride on Zyflow route data: Radovna valley by bike"
   credit: Zyflow
   licence: own
 facts:
