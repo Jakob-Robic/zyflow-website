@@ -79,18 +79,19 @@
 /* —— /tours filter bar: type and the other rows as the Journal's filter chips (.blog-filters) ——
    One row per group, label above its chips, groups side by side while they fit. */
 .blog-filters.tours-filterbar {
-  align-items: flex-start;
-  gap: var(--space-gap-5) var(--space-gap-8);
   margin: 0;
+}
+
+/* The Filters popup hangs below the hero over the route cards: the hero clips sideways
+   only (its contour lines), and sits above the grid. */
+.page-tours .tours-hero {
+  overflow-x: clip;
+  overflow-y: visible;
+  z-index: 2;
 }
 
 .tours-filterbar > [hidden] {
   display: none;
-}
-
-.tours-filterbar .blog-filters__label {
-  font-weight: 600;
-  color: var(--color-text-heading);
 }
 
 .tours-filters__group {
@@ -147,12 +148,6 @@ html[data-theme="dark"] .tours-chip.is-active img {
 /* Phone: every row is one line of chips that scrolls sideways (snap, a fade on the edge),
    never a stack of tall buttons; the page itself never scrolls sideways. */
 @media (max-width: 720px) {
-  .blog-filters.tours-filterbar {
-    flex-direction: column;
-    flex-wrap: nowrap;
-    gap: var(--space-gap-4);
-  }
-
   .tours-filters__group {
     width: 100%;
   }

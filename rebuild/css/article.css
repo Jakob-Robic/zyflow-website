@@ -702,20 +702,36 @@ main > .post > section:last-of-type {
   gap: var(--space-gap-8) var(--space-gap-6);
 }
 
+/* Each related story is one card, the route card's (home.css .tour-card): recessed
+   sand, 12px corners, picture on top, the words padded inside. */
 .post-more .blog-story {
   flex-direction: column;
-  gap: var(--space-gap-5);
+  gap: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--color-surface-2);
+  /* The cover is page sand, so the card needs its own edge: the brand hairline
+     (editorial pages stay flat, no shadow). */
+  border: 1px solid var(--color-border-default);
 }
 
 .post-more .blog-story__media {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 10;
+  border-radius: 0;
+}
+
+/* Inside a card the card's own hairline is the edge; the picture gets a rule above the words. */
+.post-more .blog-story__media.is-cover {
+  border: 0;
+  border-bottom: 1px solid var(--color-border-default);
 }
 
 .post-more .blog-story__body {
+  flex: 1 1 auto;
   gap: var(--space-gap-4);
-  padding-top: 0;
+  padding: var(--space-gap-5) var(--space-gap-6) var(--space-gap-6);
 }
 
 @media (max-width: 1000px) {

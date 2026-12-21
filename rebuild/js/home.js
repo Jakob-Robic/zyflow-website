@@ -698,7 +698,106 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
   }
 })();
 
-/** Journal hub filters (?country=&region=&type=&act=&topic=). No-JS visitors still see every card. */
+/**
+ * Filters popup (Journal and Routes): one Filters button opens a panel with the other
+ * groups. Under the button on wide screens, a sheet from the bottom on a phone. Chips
+ * apply as they are pressed (the page script owns them); "Show N" closes the panel.
+ * The page script keeps the count on the button and the number on "Show N" current.
+ */
+(function initFilterPopups() {
+  document.querySelectorAll("[data-fpop]").forEach((root) => {
+    const open = root.querySelector("[data-fpop-open]");
+    const panel = root.querySelector("[data-fpop-panel]");
+    const scrim = root.querySelector("[data-fpop-scrim]");
+    if (!open || !panel) return;
+    const phone = window.matchMedia("(max-width: 720px)");
+
+    // On a phone the sheet moves to the end of <body> while open, so no section's stacking
+    // or reveal animation can cover or carry it; it goes back into place when it closes.
+    const home = document.createComment("fpop");
+    root.insertBefore(home, panel);
+    function place(sheet) {
+      if (sheet && panel.parentElement !== document.body) {
+        if (scrim) document.body.appendChild(scrim);
+        document.body.appendChild(panel);
+        panel.classList.add("fpop__panel--sheet");
+      } else if (!sheet && panel.parentElement === document.body) {
+        if (scrim) root.insertBefore(scrim, home);
+        root.insertBefore(panel, home);
+        panel.classList.remove("fpop__panel--sheet");
+      }
+    }
+
+    function setOpen(on, { focus = true } = {}) {
+      place(on && phone.matches);
+      panel.hidden = !on;
+      if (scrim) scrim.hidden = !on;
+      open.setAttribute("aria-expanded", on ? "true" : "false");
+      document.documentElement.classList.toggle("fpop-sheet-open", on && phone.matches);
+      if (on) {
+        const first = panel.querySelector(".is-active, button");
+        if (first) first.focus({ preventScroll: true });
+      } else if (focus) {
+        open.focus({ preventScroll: true });
+      }
+    }
+
+    open.addEventListener("click", () => setOpen(panel.hidden));
+    if (scrim) scrim.addEventListener("click", () => setOpen(false));
+    // "Show N" closes and brings the first results into view (a short list can leave the page scrolled past them).
+    root.querySelectorAll("[data-fpop-show]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        setOpen(false);
+        const top = root.getBoundingClientRect().top;
+        if (top < 0 || top > window.innerHeight * 0.6) window.scrollTo({ top: window.scrollY + top - 120 });
+      })
+    );
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !panel.hidden) setOpen(false);
+    });
+    // A click anywhere else closes the panel (the page stays as filtered).
+    document.addEventListener("click", (event) => {
+      if (panel.hidden || root.contains(event.target) || panel.contains(event.target)) return;
+      if (scrim && event.target === scrim) return;
+      setOpen(false, { focus: false });
+    });
+    phone.addEventListener("change", () => {
+      if (!panel.hidden) setOpen(false, { focus: false });
+    });
+  });
+})();
+
+window.fpopShowLabel = fpopShowLabel;
+window.fpopSetCount = fpopSetCount;
+
+/** Fills "Show N stories" in the visitor's language: data-show-one/two/few/other hold "{n}". */
+function fpopShowLabel(root, n) {
+  const lang = document.documentElement.lang || "en";
+  let form = "other";
+  try {
+    form = new Intl.PluralRules(lang).select(n);
+  } catch (error) {
+    form = n === 1 ? "one" : "other";
+  }
+  const text = root.getAttribute(`data-show-${form}`) || root.getAttribute("data-show-other") || "{n}";
+  return text.replace("{n}", String(n));
+}
+
+/** The Filters button's own count: how many filters inside the panel are on (the lead row not counted). */
+function fpopSetCount(root, active) {
+  const count = root.querySelector("[data-fpop-count]");
+  const open = root.querySelector("[data-fpop-open]");
+  if (!count || !open) return;
+  count.hidden = active === 0;
+  count.textContent = active ? `· ${active}` : "";
+  open.classList.toggle("is-on", active > 0);
+}
+
+/**
+ * Journal hub: filters (?country=&region=&type=&act=&topic=) and "Show more".
+ * The page ships every story; the script keeps the first rows in view and the
+ * button brings the next ones. No-JS visitors still see every card.
+ */
 (function initBlogFilter() {
   const bar = document.querySelector("[data-blog-filters]");
   const grid = document.querySelector("[data-blog-grid]");
@@ -706,49 +805,105 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
 
   const cards = Array.from(document.querySelectorAll("[data-blog-card]"));
   const empty = document.querySelector("[data-blog-empty]");
+  const more = document.querySelector("[data-blog-more]");
+  const pop = bar.querySelector("[data-fpop]");
+  const popPanel = pop ? pop.querySelector("[data-fpop-panel]") : null;
+  // Every chip and Clear, also while the phone sheet sits at the end of <body>.
+  const inFilters = (node) => bar.contains(node) || (popPanel && popPanel.contains(node));
+  const chips = () => Array.from(document.querySelectorAll("[data-blog-filter]")).filter(inFilters);
   const state = { country: "all", region: "all", type: "all", act: "all", topic: "all" };
+  // A shared link keeps working for every tag, also one the popup no longer lists (?topic=gear).
   const params = new URLSearchParams(window.location.search);
   for (const key of Object.keys(state)) {
     const value = params.get(key);
     if (value) state[key] = value;
   }
 
+  // Whole rows at every width: two rows of four, three of three, six on a phone.
+  function pageSize() {
+    const columns = getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length;
+    return { 4: 8, 3: 9, 2: 8 }[columns] || 6;
+  }
+  let limit = more ? pageSize() : Infinity;
+
+  function matches(card) {
+    const listOf = (name) => (card.getAttribute(name) || "").split(/\s+/).filter(Boolean);
+    return (
+      (state.country === "all" || card.getAttribute("data-country") === state.country) &&
+      (state.region === "all" || card.getAttribute("data-region") === state.region) &&
+      (state.type === "all" || card.getAttribute("data-type") === state.type) &&
+      (state.act === "all" || listOf("data-activities").includes(state.act)) &&
+      (state.topic === "all" || listOf("data-tags").includes(state.topic))
+    );
+  }
+
+  /** Returns the cards this pass brought into view. */
   function apply() {
-    let shown = 0;
+    let matched = 0;
+    let inGrid = 0;
+    const revealed = [];
     for (const card of cards) {
-      const listOf = (name) => (card.getAttribute(name) || "").split(/\s+/).filter(Boolean);
-      const ok =
-        (state.country === "all" || card.getAttribute("data-country") === state.country) &&
-        (state.region === "all" || card.getAttribute("data-region") === state.region) &&
-        (state.type === "all" || card.getAttribute("data-type") === state.type) &&
-        (state.act === "all" || listOf("data-activities").includes(state.act)) &&
-        (state.topic === "all" || listOf("data-tags").includes(state.topic));
-      card.hidden = !ok;
-      if (ok) shown += 1;
+      const ok = matches(card);
+      if (ok) matched += 1;
+      if (!grid.contains(card)) {
+        card.hidden = !ok;
+        continue;
+      }
+      if (ok) inGrid += 1;
+      const show = ok && inGrid <= limit;
+      if (show && card.hidden) revealed.push(card);
+      card.hidden = !show;
     }
-    if (empty) empty.hidden = shown !== 0;
-    bar.querySelectorAll("[data-blog-filter]").forEach((btn) => {
+    if (empty) empty.hidden = matched !== 0;
+    if (more) more.hidden = inGrid <= limit;
+    chips().forEach((btn) => {
       const group = btn.getAttribute("data-blog-filter");
       const on = (btn.getAttribute("data-value") || "all") === state[group];
       btn.classList.toggle("is-active", on);
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
+    if (pop) {
+      const show = popPanel && popPanel.querySelector("[data-fpop-show]");
+      if (show) show.textContent = fpopShowLabel(pop, matched);
+      fpopSetCount(pop, Object.keys(state).filter((key) => key !== "type" && state[key] !== "all").length);
+    }
+    return revealed;
   }
 
-  bar.addEventListener("click", (event) => {
-    const btn = event.target.closest("[data-blog-filter]");
-    if (!btn || !bar.contains(btn)) return;
-    const group = btn.getAttribute("data-blog-filter");
-    if (!group || !Object.prototype.hasOwnProperty.call(state, group)) return;
-    state[group] = btn.getAttribute("data-value") || "all";
+  function syncUrl() {
     const next = new URLSearchParams();
     for (const key of Object.keys(state)) {
       if (state[key] && state[key] !== "all") next.set(key, state[key]);
     }
     const query = next.toString();
     history.replaceState(null, "", query ? `${window.location.pathname}?${query}` : window.location.pathname);
+  }
+
+  document.addEventListener("click", (event) => {
+    if (!inFilters(event.target)) return;
+    if (event.target.closest("[data-fpop-clear]")) {
+      for (const key of Object.keys(state)) state[key] = "all";
+    } else {
+      const btn = event.target.closest("[data-blog-filter]");
+      if (!btn) return;
+      const group = btn.getAttribute("data-blog-filter");
+      if (!group || !Object.prototype.hasOwnProperty.call(state, group)) return;
+      state[group] = btn.getAttribute("data-value") || "all";
+    }
+    syncUrl();
+    if (more) limit = pageSize();
     apply();
   });
+
+  if (more) {
+    more.addEventListener("click", () => {
+      limit += pageSize();
+      const revealed = apply();
+      // Keyboard and screen-reader users carry on from the first new story.
+      const link = revealed.length ? revealed[0].querySelector("a[href]") : null;
+      if (link) link.focus({ preventScroll: true });
+    });
+  }
 
   apply();
 })();

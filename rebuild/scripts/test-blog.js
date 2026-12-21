@@ -419,16 +419,20 @@ test("published fixture renders posts, JSON-LD, RSS, filters, and sitemap dates"
     assert.match(hub, /data-region="gorenjska"/);
     assert.match(hub, /data-type="practical"/);
     assert.match(hub, /data-activities="e-bike"/);
-    assert.match(hub, /data-blog-filter="region"/);
+    // A group with one value (only Gorenjska) filters nothing, so it is left out, like country.
+    assert.doesNotMatch(hub, /data-blog-filter="region"/);
     assert.match(hub, /data-country="slovenia"/);
     assert.match(hub, /data-tags="charging"/);
     assert.match(hub, /data-blog-filter="topic"/);
     assert.match(hub, /data-value="charging"/);
     assert.doesNotMatch(hub, /data-value="borders"/);
     assert.doesNotMatch(hub, /data-blog-filter="country"/);
-    const explore = hub.match(/<nav class="blog-explore"[\s\S]*?<\/nav>/)[0];
-    assert.match(explore, /class="blog-explore__item">Slovenia: Gorenjska/);
-    assert.doesNotMatch(explore, /Austria|Croatia|Primorska|Bohinj/);
+    // The plain-text "Explore" line was removed from the hub (21 Dec 2026).
+    assert.doesNotMatch(hub, /class="blog-explore"/);
+    // Popup filters (21 Dec 2026): the type row on the page, the rest behind one Filters button.
+    assert.match(hub, /data-fpop-open/);
+    assert.match(hub, /class="fpop__panel"[^>]*hidden/);
+    assert.match(hub, /data-show-other="Show \{n\} stories"/);
 
     const author = fs.readFileSync(path.join(dist, "blog/author/jakob-robic.html"), "utf8");
     const authorTypes = JSON.parse(author.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])[

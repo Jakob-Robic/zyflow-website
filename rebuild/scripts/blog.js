@@ -432,7 +432,8 @@ function renderFacts(post, messages) {
   add("eat", facts.eat);
   add("sleep", facts.sleep);
   add("charge", facts.charge);
-  if (!rows.length) return "";
+  // A lone fact (a rules post's "Season: all year") is not worth a strip of its own.
+  if (rows.length < 2) return "";
   return `<aside class="post-facts"><dl>${rows.join("")}</dl></aside>`;
 }
 
@@ -487,11 +488,6 @@ function renderAppAside(messages) {
     <p class="tour-aside__note">${esc(t(messages, "guides.cta.note"))}</p>
   </div>
 </aside>`;
-}
-
-function renderHowWeMade(post, messages) {
-  if (!post.howWeMade) return "";
-  return `<aside class="post-note"><p class="post-note__label">${esc(t(messages, "blog.howWeMade"))}</p><p class="post-note__text">${esc(post.howWeMade)}</p></aside>`;
 }
 
 function authorVisible(author, locale) {
@@ -1358,11 +1354,12 @@ function cardData(post) {
   return `data-blog-card data-country="${esc(post.country)}" data-region="${esc(post.region)}" data-type="${esc(post.type)}" data-activities="${esc((post.activities || []).join(" "))}" data-tags="${esc((post.tags || []).join(" "))}"`;
 }
 
-function storyCard(post, messages) {
+// wide: the related-stories card, whose 16:10 picture takes the wide hero, not the square card.
+function storyCard(post, messages, { wide = false } = {}) {
   const typeLabel = labelOf(catalog.taxonomy.types, post.type, post.lang);
   const where = placeLabel(post, post.lang);
   return `<article class="blog-story" ${cardData(post)}>
-  <a class="blog-story__media${coverClass(post)}" href="./blog/${esc(post.slug)}.html"><img src="${esc(cardImage(post))}" alt="${esc(post.hero.alt)}" /></a>
+  <a class="blog-story__media${coverClass(post)}" href="./blog/${esc(post.slug)}.html"><img src="${esc(wide ? publicImage(post.translationKey, post.hero.src) : cardImage(post))}" alt="${esc(post.hero.alt)}" /></a>
   <div class="blog-story__body">
     <p class="blog-story__tag"><span class="motif" aria-hidden="true"></span><span>${esc(typeLabel)}</span></p>
     <h3 class="blog-story__title"><a href="./blog/${esc(post.slug)}.html">${esc(post.title)}</a></h3>
@@ -1373,69 +1370,84 @@ function storyCard(post, messages) {
 </article>`;
 }
 
+// The hub's card: the route card's look (recessed sand, 12px corners, picture on top), the whole
+// card one link. It carries a type label, the title and one meta line, nothing else.
+function hubCard(post, messages) {
+  const typeLabel = labelOf(catalog.taxonomy.types, post.type, post.lang);
+  const where = placeLabel(post, post.lang);
+  const minutes = fill(messages, "blog.readingTime", { n: post.readingMinutes });
+  return `<article class="blog-card" ${cardData(post)}>
+  <a class="blog-card__link" href="./blog/${esc(post.slug)}.html">
+    <div class="blog-card__media${coverClass(post)}"><img src="${esc(cardImage(post))}" alt="${esc(post.hero.alt)}" sizes="(max-width: 720px) 240px, 800px" loading="lazy" decoding="async" /></div>
+    <div class="blog-card__body">
+      <p class="blog-card__tag">${esc(typeLabel)}</p>
+      <h3 class="blog-card__title">${esc(post.title)}</h3>
+      <p class="blog-card__meta">${where ? `${esc(where)} · ` : ""}${esc(minutes)}</p>
+    </div>
+  </a>
+</article>`;
+}
+
+// The topics a rider looks for; the posts keep all their tags, the filter offers these.
+const TOPIC_FILTERS = ["cafes", "stays", "charging", "water", "repairs", "climbs", "family", "safety"];
+
+const FILTER_ICON =
+  '<svg class="fpop__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.2" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2.2" stroke="currentColor" stroke-width="2"/></svg>';
+
 function renderFilterBar(messages, posts) {
   // Offer only values some post uses, so no button leads to an empty list.
   const used = (items, values) => items.filter((item) => item && values.has(item.id));
   const all = (pick) => new Set(posts.flatMap(pick));
   const countries = used(catalog.taxonomy.countries, all((post) => [post.country]));
+  const regions = used(catalog.taxonomy.regions, all((post) => [post.region]));
+  const tagsUsed = all((post) => post.tags || []);
+  const topics = TOPIC_FILTERS.map((id) => catalog.taxonomy.tags.find((tag) => tag && tag.id === id)).filter(
+    (tag) => tag && tagsUsed.has(tag.id)
+  );
+  // A group with one value filters nothing, so it waits until there is a second.
   const groups = [
-    countries.length > 1 ? ["country", countries, "blog.filters.country"] : null,
-    ["region", used(catalog.taxonomy.regions, all((post) => [post.region])), "blog.filters.region"],
     ["type", used(catalog.taxonomy.types, all((post) => [post.type])), "blog.filters.type"],
+    countries.length > 1 ? ["country", countries, "blog.filters.country"] : null,
+    regions.length > 1 ? ["region", regions, "blog.filters.region"] : null,
     ["act", used(catalog.taxonomy.activities, all((post) => post.activities || [])), "blog.filters.activity"],
-    ["topic", used(catalog.taxonomy.tags, all((post) => post.tags || [])), "blog.filters.topic"],
+    ["topic", topics, "blog.filters.topic"],
   ].filter((group) => group && group[1].length);
-  const html = groups
-    .map(([name, items, labelKey]) => {
-      const buttons = [
-        `<button type="button" class="blog-filters__btn is-active" data-blog-filter="${name}" data-value="all" aria-pressed="true">${esc(t(messages, "blog.filters.all"))}</button>`,
-        ...items.map(
-          (item) =>
-            `<button type="button" class="blog-filters__btn" data-blog-filter="${name}" data-value="${esc(item.id)}" aria-pressed="false">${esc(labelOf(items, item.id, messages.meta && messages.meta.locale === "sl" ? "sl" : "en"))}</button>`
-        ),
-      ];
-      return `<div class="blog-filters__group"><p class="blog-filters__label">${esc(t(messages, labelKey))}</p><div class="blog-filters__links">${buttons.join("")}</div></div>`;
-    })
-    .join("");
-  return `<div class="blog-filters" data-blog-filters>${html}</div>`;
+  const lang = messages.meta && messages.meta.locale === "sl" ? "sl" : "en";
+  const chips = ([name, items]) =>
+    [
+      `<button type="button" class="blog-filters__btn is-active" data-blog-filter="${name}" data-value="all" aria-pressed="true">${esc(t(messages, "blog.filters.all"))}</button>`,
+      ...items.map(
+        (item) =>
+          `<button type="button" class="blog-filters__btn" data-blog-filter="${name}" data-value="${esc(item.id)}" aria-pressed="false">${esc(labelOf(items, item.id, lang))}</button>`
+      ),
+    ].join("");
+  // One row of chips stays in view (the kind of story); the other groups sit in the Filters popup.
+  const lead = groups.find((group) => group[0] === "type") || groups[0];
+  const rest = groups.filter((group) => group !== lead);
+  const leadHtml = `<div class="blog-filters__links" role="group" aria-label="${esc(t(messages, lead[2]))}">${chips(lead)}</div>`;
+  const show = (form) => esc(t(messages, `blog.filters.show.${form}`));
+  const total = posts.length;
+  const restHtml = rest.length
+    ? `<div class="fpop" data-fpop data-show-one="${show("one")}" data-show-two="${show("two")}" data-show-few="${show("few")}" data-show-other="${show("other")}">
+      <button type="button" class="fpop__btn" data-fpop-open aria-haspopup="dialog" aria-expanded="false" aria-controls="blog-filters-pop">${FILTER_ICON}<span>${esc(t(messages, "blog.filters.button"))}</span><span class="fpop__count" data-fpop-count hidden></span></button>
+      <div class="fpop__scrim" data-fpop-scrim hidden></div>
+      <div class="fpop__panel" id="blog-filters-pop" role="dialog" aria-labelledby="blog-filters-pop-title" data-fpop-panel hidden>
+        <div class="fpop__head"><p class="fpop__title" id="blog-filters-pop-title">${esc(t(messages, "blog.filters.button"))}</p><button type="button" class="fpop__clear" data-fpop-clear>${esc(t(messages, "blog.filters.clear"))}</button></div>
+        <div class="fpop__body"><div class="fpop__group fpop__group--lead" role="group" aria-label="${esc(t(messages, lead[2]))}"><p class="blog-filters__label">${esc(t(messages, lead[2]))}</p><div class="blog-filters__links">${chips(lead)}</div></div>${rest
+          .map(
+            (group) =>
+              `<div class="fpop__group" role="group" aria-label="${esc(t(messages, group[2]))}"><p class="blog-filters__label">${esc(t(messages, group[2]))}</p><div class="blog-filters__links">${chips(group)}</div></div>`
+          )
+          .join("")}</div>
+        <div class="fpop__foot"><button type="button" class="fpop__clear" data-fpop-clear>${esc(t(messages, "blog.filters.clear"))}</button><button type="button" class="fpop__show" data-fpop-show>${show("other").replace("{n}", String(total))}</button></div>
+      </div>
+    </div>`
+    : "";
+  return `<div class="blog-filters" data-blog-filters>${leadHtml}${restHtml}</div>`;
 }
 
 function filterLocale(messages) {
   return messages && messages.meta && messages.meta.locale === "sl" ? "sl" : "en";
-}
-
-function renderExplore(locale, messages, posts) {
-  const hubLink = (hub, label) =>
-    hub ? `<a href="./blog/${esc(hub.slug)}.html">${esc(label)}</a>` : esc(label);
-  // The taxonomy maps more places than the journal covers; list only places some post uses.
-  const usedCountries = new Set(posts.map((post) => post.country).filter(Boolean));
-  const usedRegions = new Set(posts.map((post) => post.region).filter(Boolean));
-  const usedAreas = new Set(posts.map((post) => post.area).filter(Boolean));
-  const regionPart = (region) => {
-    const hub = posts.find((post) => post.hubLevel === "region" && post.region === region.id);
-    const areas = (region.areas || []).filter((area) => usedAreas.has(area.id)).map((area) => {
-      const areaHub = posts.find((post) => post.hubLevel === "area" && post.area === area.id);
-      return hubLink(areaHub, labelOf([area], area.id, locale));
-    });
-    const areaHtml = areas.length ? ` <span aria-hidden="true">›</span> ${areas.join(" · ")}` : "";
-    return `${hubLink(hub, labelOf([region], region.id, locale))}${areaHtml}`;
-  };
-  const parts = [
-    ...posts
-      .filter((post) => post.hubLevel === "pillar")
-      .map((hub) => `<span class="blog-explore__item">${hubLink(hub, hub.title)}</span>`),
-    ...catalog.taxonomy.countries.filter((country) => usedCountries.has(country.id)).map((country) => {
-      const hub = posts.find((post) => post.hubLevel === "country" && post.country === country.id);
-      const regions = catalog.taxonomy.regions.filter((region) => region.country === country.id && usedRegions.has(region.id));
-      const regionHtml = regions.length ? `: ${regions.map(regionPart).join("; ")}` : "";
-      return `<span class="blog-explore__item">${hubLink(hub, labelOf([country], country.id, locale))}${regionHtml}</span>`;
-    }),
-    ...catalog.taxonomy.regions
-      .filter((region) => !region.country && usedRegions.has(region.id))
-      .map((region) => `<span class="blog-explore__item">${regionPart(region)}</span>`),
-  ];
-  if (!parts.length) return "";
-  return `<nav class="blog-explore" aria-label="${esc(t(messages, "blog.explore"))}"><span class="blog-explore__label">${esc(t(messages, "blog.explore"))}</span>${parts.join("")}</nav>`;
 }
 
 function renderBlogHub(locale, messages, options = {}) {
@@ -1454,6 +1466,10 @@ function renderBlogHub(locale, messages, options = {}) {
           <a class="link link--arrow" href="./blog/${esc(feature.slug)}.html">${esc(t(messages, "blog.readStory"))}</a>
         </div>
       </article>`
+    : "";
+  // Hidden until the script has put the later stories away; without it every story stays in view.
+  const more = cards.length
+    ? `<p class="blog-more"><button type="button" class="btn btn--secondary" data-blog-more hidden>${esc(t(messages, "blog.showMore"))}</button></p>`
     : "";
   const empty = posts.length
     ? `<p class="blog-empty" data-blog-empty hidden>${esc(t(messages, "blog.empty"))}</p>`
@@ -1477,11 +1493,12 @@ function renderBlogHub(locale, messages, options = {}) {
       ${featureHtml}
     </div>
     ${posts.length ? renderFilterBar({ ...messages, meta: { ...(messages.meta || {}), locale } }, posts) : ""}
-    <div class="blog-grid" data-blog-grid>
-      ${cards.map((post) => storyCard(post, messages)).join("\n")}
+    <div class="blog-cards" data-blog-grid>
+      ${cards.map((post) => hubCard(post, messages)).join("\n")}
     </div>
     ${empty}
-    <div class="blog-hub__foot">${renderExplore(locale, messages, posts)}${rss}</div>
+    ${more}
+    <div class="blog-hub__foot">${rss}</div>
   </div>
 </section>`;
 }
@@ -1509,7 +1526,7 @@ function renderPostList(posts, messages, title, more) {
   return `<section class="tour-more section post-more">
   <div class="container">
     <div class="tour-more__head"><h2 class="tour-more__title">${esc(title)}</h2>${link}</div>
-    <div class="blog-grid">${posts.map((post) => storyCard(post, messages)).join("\n")}</div>
+    <div class="blog-grid">${posts.map((post) => storyCard(post, messages, { wide: true })).join("\n")}</div>
   </div>
 </section>`;
 }
@@ -1599,7 +1616,7 @@ function renderBlogPost(page, locale, messages, options = {}) {
     <div class="container tour-body__layout">
       <div class="post-main">
         <div class="article__body">${parsed.html}</div>
-        <div class="post-end">${renderHowWeMade(post, messages)}${author ? renderAuthorBox(author, locale, messages, `./blog/author/${author.id}.html`) : ""}</div>
+        <div class="post-end">${author ? renderAuthorBox(author, locale, messages, `./blog/author/${author.id}.html`) : ""}</div>
       </div>
       ${renderAppAside(messages)}
     </div>
@@ -1699,7 +1716,7 @@ function renderStyleguide(messages, options = {}) {
   })}
   <div class="adventures__grid">${card}</div>
   ${renderFaq([{ q: "Where do I charge?", aHtml: "<p>Look for a café socket before the climb.</p>", aText: "" }], messages)}
-  <div class="post-end">${renderHowWeMade(sample, messages)}${renderAuthorBox(author, "en", messages, "/blog/author/jakob-robic")}</div>
+  <div class="post-end">${renderAuthorBox(author, "en", messages, "/blog/author/jakob-robic")}</div>
   ${renderAppCta(messages)}
 </section>`;
 }

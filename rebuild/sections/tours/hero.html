@@ -35,20 +35,28 @@
       </div>
     </div>
 
-    <!-- One filter bar: type (with its icons) and the rows from TOURS_FILTER_GROUPS share the
-         Journal's filter chips (.blog-filters); on a phone each row scrolls sideways. -->
+    <!-- One row of route types, then the Filters popup (the Journal's, .fpop in blog.css) with
+         the rows from TOURS_FILTER_GROUPS: under the button on wide screens, a sheet on a phone. -->
     <div class="blog-filters tours-filterbar" data-tours-filterbar>
-      <div class="blog-filters__group tours-filters__group" role="group" aria-labelledby="tours-filter-type" data-tours-type>
-        <p class="blog-filters__label" id="tours-filter-type" data-i18n="tours.filter.label">Type</p>
-        <div class="blog-filters__links tours-filters__links">
+      <div class="blog-filters__links tours-filters__links" role="group" aria-labelledby="tours-filter-type" data-tours-type>
+        <span class="visually-hidden" id="tours-filter-type" data-i18n="tours.filter.label">Type</span>
           <button type="button" class="blog-filters__btn tours-chip is-active" data-filter="all" aria-pressed="true"><span data-i18n="tours.filter.all">All</span></button>
           <button type="button" class="blog-filters__btn tours-chip" data-filter="tour" aria-pressed="false"><img src="./assets/images/icons/bicycle.svg" alt="" width="20" height="20" aria-hidden="true" /><span data-i18n="tours.filter.tour">Touring</span></button>
           <button type="button" class="blog-filters__btn tours-chip" data-filter="commute" data-requires-category="commute" aria-pressed="false"><img src="./assets/images/icons/buildings.svg" alt="" width="20" height="20" aria-hidden="true" /><span data-i18n="tours.filter.commute">Commute</span></button>
           <button type="button" class="blog-filters__btn tours-chip" data-filter="alpine" aria-pressed="false"><img src="./assets/images/icons/mountains.svg" alt="" width="20" height="20" aria-hidden="true" /><span data-i18n="tours.filter.alpine">Alpine</span></button>
           <button type="button" class="blog-filters__btn tours-chip" data-filter="gravel" aria-pressed="false"><img src="./assets/images/icons/path.svg" alt="" width="20" height="20" aria-hidden="true" /><span data-i18n="tours.filter.gravel">Gravel</span></button>
+      </div>
+      <div class="fpop" data-fpop data-i18n-attr="data-show-one:tours.filters.show.one;data-show-two:tours.filters.show.two;data-show-few:tours.filters.show.few;data-show-other:tours.filters.show.other" data-show-one="Show {n} route" data-show-two="Show {n} routes" data-show-few="Show {n} routes" data-show-other="Show {n} routes">
+        <button type="button" class="fpop__btn" data-fpop-open aria-haspopup="dialog" aria-expanded="false" aria-controls="tours-filters-pop"><svg class="fpop__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.2" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2.2" stroke="currentColor" stroke-width="2"/></svg><span data-i18n="tours.filters.button">Filters</span><span class="fpop__count" data-fpop-count hidden></span></button>
+        <div class="fpop__scrim" data-fpop-scrim hidden></div>
+        <div class="fpop__panel" id="tours-filters-pop" role="dialog" aria-labelledby="tours-filters-pop-title" data-fpop-panel hidden>
+          <div class="fpop__head"><p class="fpop__title" id="tours-filters-pop-title" data-i18n="tours.filters.button">Filters</p><button type="button" class="fpop__clear" data-tours-clear data-i18n="tours.filters.reset">Clear</button></div>
+          <div class="fpop__body">
+      <!-- TOURS_FILTER_GROUPS -->
+          </div>
+          <div class="fpop__foot"><button type="button" class="fpop__clear" data-tours-clear data-i18n="tours.filters.reset">Clear</button><button type="button" class="fpop__show" data-fpop-show>Show routes</button></div>
         </div>
       </div>
-      <!-- TOURS_FILTER_GROUPS -->
     </div>
   </div>
 </section>

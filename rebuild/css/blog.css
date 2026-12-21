@@ -90,11 +90,6 @@
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 480ms ease;
-}
-
-.blog-feature__media:hover img {
-  transform: scale(1.06);
 }
 
 .blog-feature__body {
@@ -188,33 +183,40 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .blog-feature__media img,
   .blog-story__media img {
     transition: none;
   }
 
-  .blog-feature__media:hover img,
   .blog-story__media:hover img {
     transform: none;
   }
 }
 
-@media (max-width: 1000px) {
+/* Narrower than the wide desktop: the lead story drops under the title, still picture beside words. */
+@media (max-width: 1100px) {
   .blog-hero__top {
     grid-template-columns: 1fr;
     gap: var(--space-gap-8);
+    margin-bottom: var(--space-gap-9);
   }
+}
 
+@media (max-width: 720px) {
   .blog-feature {
     flex-direction: column;
     align-items: stretch;
+    gap: var(--space-gap-6);
   }
 
-  /* Stacked: the picture runs the full width, like a story card on a phone. */
+  /* Stacked: a photo runs the full width; a statement cover keeps its square, so no text is cut. */
   .blog-feature__media {
     width: 100%;
     height: auto;
     aspect-ratio: 16 / 10;
+  }
+
+  .blog-feature__media.is-cover {
+    aspect-ratio: 1;
   }
 }
 
@@ -224,11 +226,13 @@
   }
 }
 
+/* One row of chips in view (the kind of story); the other groups open under it. */
 .blog-filters {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-gap-6);
-  margin-block: var(--space-gap-6) var(--space-gap-8);
+  align-items: center;
+  gap: var(--space-gap-4) var(--space-gap-6);
+  margin-block: 0 var(--space-gap-7);
 }
 
 .blog-filters__label,
@@ -240,6 +244,9 @@
 
 .blog-filters__label {
   margin: 0 0 var(--space-gap-2);
+  font-family: var(--font-badge);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .blog-filters__links,
@@ -247,6 +254,249 @@
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-gap-2);
+}
+
+/*
+ * Filters popup (Journal and Routes). One outlined pill at the end of the type row opens
+ * a panel with the other groups: under the button on wide screens, a sheet from the
+ * bottom on a phone. Sand panel, hairline, 12px corners; the only shadow on the page,
+ * because it floats over the cards. "Show N" is the ink button (the green stays the
+ * nav's Download).
+ */
+.fpop {
+  position: relative;
+}
+
+.fpop__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-gap-2);
+  min-height: 40px;
+  padding: 0 var(--space-gap-4);
+  border: 1px solid var(--color-text-heading);
+  border-radius: var(--zy-radius-pill);
+  background: transparent;
+  color: var(--color-text-heading);
+  font: inherit;
+  font-size: var(--type-small);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.fpop__btn:hover,
+.fpop__btn[aria-expanded="true"] {
+  background: var(--color-surface-2);
+}
+
+.fpop__btn:focus-visible,
+.fpop__show:focus-visible,
+.fpop__clear:focus-visible,
+.blog-filters__btn:focus-visible {
+  outline: 2px solid var(--zy-focus-ring);
+  outline-offset: 3px;
+  border-radius: var(--zy-radius-pill);
+}
+
+.fpop__icon {
+  flex: none;
+}
+
+.fpop__count {
+  font-family: var(--font-badge);
+  font-weight: 400;
+}
+
+.fpop__count[hidden],
+.fpop__panel[hidden],
+.fpop__scrim[hidden] {
+  display: none;
+}
+
+.fpop__panel {
+  position: absolute;
+  z-index: 40;
+  top: calc(100% + var(--space-gap-3));
+  left: 0;
+  width: min(480px, calc(100vw - 2 * var(--page-pad-sm)));
+  padding: var(--space-gap-6);
+  background: var(--color-surface-1);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 32px rgba(24, 24, 27, 0.14);
+}
+
+/* Narrower than the button's distance to the right edge? The panel opens leftwards. */
+.fpop--end .fpop__panel {
+  left: auto;
+  right: 0;
+}
+
+.fpop__head {
+  display: none;
+}
+
+.fpop__group + .fpop__group {
+  margin-top: var(--space-gap-6);
+}
+
+/* The type row is already on the page; the panel repeats it only in the phone sheet. */
+.fpop__group--lead {
+  display: none;
+}
+
+.fpop__group--lead + .fpop__group {
+  margin-top: 0;
+}
+
+.fpop__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-gap-5);
+  margin-top: var(--space-gap-6);
+  padding-top: var(--space-gap-5);
+  border-top: 1px solid var(--color-border-default);
+}
+
+.fpop__clear {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-heading);
+  font: inherit;
+  font-size: var(--type-small);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.fpop__show {
+  min-height: 44px;
+  padding: 0 var(--space-gap-6);
+  border: 0;
+  border-radius: var(--zy-radius-pill);
+  background: var(--color-surface-contrast);
+  color: var(--color-text-on-contrast);
+  font: inherit;
+  font-size: var(--type-small);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  /* One row: the types scroll sideways (fading at the edge), Filters stays at the end. */
+  .blog-filters,
+  .blog-filters.tours-filterbar {
+    flex-wrap: nowrap;
+    gap: var(--space-gap-3);
+  }
+
+  .blog-filters > .blog-filters__links,
+  .blog-filters.tours-filterbar > .blog-filters__links.tours-filters__links {
+    flex: 1 1 auto;
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    margin: -2px 0 -2px -2px;
+    padding: 2px var(--space-gap-6) 2px 2px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+  }
+
+  .blog-filters > .blog-filters__links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .blog-filters > .blog-filters__links > .blog-filters__btn {
+    flex: none;
+    white-space: nowrap;
+  }
+
+  .fpop {
+    position: static;
+    flex: none;
+  }
+
+  .fpop__scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    background: rgba(24, 24, 27, 0.4);
+  }
+
+  .fpop__panel {
+    position: fixed;
+    z-index: 91;
+    inset: auto 0 0 0;
+    top: auto;
+    width: auto;
+    max-height: 85vh;
+    max-height: 85dvh;
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-gap-6) var(--page-pad-sm) calc(var(--space-gap-5) + env(safe-area-inset-bottom));
+    border: 0;
+    border-radius: 24px 24px 0 0;
+    box-shadow: none;
+  }
+
+  .fpop__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: var(--space-gap-5);
+  }
+
+  .fpop__title {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 26px;
+    line-height: 1;
+    text-transform: uppercase;
+    color: var(--color-text-heading);
+  }
+
+  .fpop__body {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .fpop__group--lead {
+    display: block;
+  }
+
+  .fpop__group--lead + .fpop__group {
+    margin-top: var(--space-gap-6);
+  }
+
+  .fpop__foot .fpop__clear {
+    display: none;
+  }
+
+  .fpop__show {
+    flex: 1;
+  }
+
+  /* In the sheet the chips wrap; on the page the rows scroll sideways. */
+  .fpop__panel .blog-filters__links,
+  .fpop__panel .blog-filters__links.tours-filters__links {
+    flex-wrap: wrap;
+    overflow: visible;
+    margin: 0;
+    padding: 0;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  html.fpop-sheet-open,
+  html.fpop-sheet-open body {
+    overflow: hidden;
+  }
+
 }
 
 /*
@@ -263,6 +513,7 @@
   border-radius: var(--zy-radius-pill);
   padding: var(--space-gap-2) var(--space-gap-4);
   cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
 }
 
 .blog-filters__btn.is-active {
@@ -272,8 +523,169 @@
 }
 
 .blog-story[hidden],
+.blog-card[hidden],
 .blog-feature[hidden] {
   display: none;
+}
+
+/*
+ * The hub's stories: the route card (home.css .tour-card) four across. Recessed sand,
+ * 12px corners, a square picture on top, then a type label, the title and one meta line.
+ * The whole card is one link. No lift, no zoom: the title underlines.
+ */
+.blog-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-gap-6);
+}
+
+.blog-card {
+  min-width: 0;
+  display: flex;
+}
+
+.blog-card__link {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--color-surface-2);
+  color: inherit;
+  text-decoration: none;
+}
+
+.blog-card__link:focus-visible {
+  outline: 2px solid var(--zy-focus-ring);
+  outline-offset: 3px;
+}
+
+/* Square, so a statement cover's square card is never cut; photos crop. */
+.blog-card__media {
+  flex-shrink: 0;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+
+.blog-card__media img,
+.blog-card__media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.blog-card__media img {
+  object-fit: cover;
+}
+
+/* A statement cover is page sand: a rule sets it off from the words under it.
+   Its text is never cut: the cover is fitted, and the frame is the same sand. */
+.blog-card__media.is-cover {
+  border-bottom: 1px solid var(--color-border-default);
+  background: var(--color-surface-1);
+}
+
+.blog-card__media.is-cover img {
+  object-fit: contain;
+}
+
+.blog-card__body {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-gap-3);
+  padding: var(--space-gap-5) var(--space-gap-5) var(--space-gap-6);
+}
+
+.blog-card__tag,
+.blog-card__meta {
+  margin: 0;
+  font-family: var(--font-badge);
+  font-size: var(--type-small);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.blog-card__tag {
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Muted text on recessed sand needs the darker muted (brand book §3). */
+.blog-card__meta {
+  margin-top: auto;
+  padding-top: var(--space-gap-2);
+  color: var(--color-text-muted-on-sand);
+}
+
+.blog-card__title {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: var(--type-h5);
+  line-height: var(--leading-h5);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  transition: text-decoration-color 160ms ease;
+}
+
+.blog-card__link:hover .blog-card__title,
+.blog-card__link:focus-visible .blog-card__title {
+  text-decoration-color: currentColor;
+}
+
+.blog-more {
+  margin: var(--space-gap-8) 0 0;
+}
+
+.blog-more .btn {
+  cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+  .blog-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Phones: one story per row, a small square picture beside the words. */
+@media (max-width: 720px) {
+  .blog-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-gap-4);
+  }
+
+  .blog-card__link {
+    flex-direction: row;
+  }
+
+  .blog-card__media {
+    width: 120px;
+    align-self: stretch;
+    aspect-ratio: auto;
+    min-height: 120px;
+  }
+
+  .blog-card__media.is-cover {
+    border-bottom: 0;
+    border-right: 1px solid var(--color-border-default);
+  }
+
+  .blog-card__body {
+    padding: var(--space-gap-4) var(--space-gap-5);
+    justify-content: center;
+  }
+
+  .blog-card__meta {
+    margin-top: 0;
+    padding-top: 0;
+  }
 }
 
 /* Under the stories: the places the journal covers, and the feed. */
