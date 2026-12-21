@@ -1378,7 +1378,7 @@ function hubCard(post, messages) {
   const minutes = fill(messages, "blog.readingTime", { n: post.readingMinutes });
   return `<article class="blog-card" ${cardData(post)}>
   <a class="blog-card__link" href="./blog/${esc(post.slug)}.html">
-    <div class="blog-card__media${coverClass(post)}"><img src="${esc(cardImage(post))}" alt="${esc(post.hero.alt)}" sizes="(max-width: 720px) 120px, 320px" loading="lazy" decoding="async" /></div>
+    <div class="blog-card__media${coverClass(post)}"><img src="${esc(cardImage(post))}" alt="${esc(post.hero.alt)}" sizes="(max-width: 720px) 240px, 800px" loading="lazy" decoding="async" /></div>
     <div class="blog-card__body">
       <p class="blog-card__tag">${esc(typeLabel)}</p>
       <h3 class="blog-card__title">${esc(post.title)}</h3>
@@ -1429,40 +1429,6 @@ function filterLocale(messages) {
   return messages && messages.meta && messages.meta.locale === "sl" ? "sl" : "en";
 }
 
-function renderExplore(locale, messages, posts) {
-  const hubLink = (hub, label) =>
-    hub ? `<a href="./blog/${esc(hub.slug)}.html">${esc(label)}</a>` : esc(label);
-  // The taxonomy maps more places than the journal covers; list only places some post uses.
-  const usedCountries = new Set(posts.map((post) => post.country).filter(Boolean));
-  const usedRegions = new Set(posts.map((post) => post.region).filter(Boolean));
-  const usedAreas = new Set(posts.map((post) => post.area).filter(Boolean));
-  const regionPart = (region) => {
-    const hub = posts.find((post) => post.hubLevel === "region" && post.region === region.id);
-    const areas = (region.areas || []).filter((area) => usedAreas.has(area.id)).map((area) => {
-      const areaHub = posts.find((post) => post.hubLevel === "area" && post.area === area.id);
-      return hubLink(areaHub, labelOf([area], area.id, locale));
-    });
-    const areaHtml = areas.length ? ` <span aria-hidden="true">›</span> ${areas.join(" · ")}` : "";
-    return `${hubLink(hub, labelOf([region], region.id, locale))}${areaHtml}`;
-  };
-  const parts = [
-    ...posts
-      .filter((post) => post.hubLevel === "pillar")
-      .map((hub) => `<span class="blog-explore__item">${hubLink(hub, hub.title)}</span>`),
-    ...catalog.taxonomy.countries.filter((country) => usedCountries.has(country.id)).map((country) => {
-      const hub = posts.find((post) => post.hubLevel === "country" && post.country === country.id);
-      const regions = catalog.taxonomy.regions.filter((region) => region.country === country.id && usedRegions.has(region.id));
-      const regionHtml = regions.length ? `: ${regions.map(regionPart).join("; ")}` : "";
-      return `<span class="blog-explore__item">${hubLink(hub, labelOf([country], country.id, locale))}${regionHtml}</span>`;
-    }),
-    ...catalog.taxonomy.regions
-      .filter((region) => !region.country && usedRegions.has(region.id))
-      .map((region) => `<span class="blog-explore__item">${regionPart(region)}</span>`),
-  ];
-  if (!parts.length) return "";
-  return `<nav class="blog-explore" aria-label="${esc(t(messages, "blog.explore"))}"><span class="blog-explore__label">${esc(t(messages, "blog.explore"))}</span>${parts.join("")}</nav>`;
-}
-
 function renderBlogHub(locale, messages, options = {}) {
   const posts = options.journalPublic ? postsFor(locale) : [];
   const featurePool = posts.filter((post) => ["pillar", "country", "region"].includes(post.hubLevel));
@@ -1511,7 +1477,7 @@ function renderBlogHub(locale, messages, options = {}) {
     </div>
     ${empty}
     ${more}
-    <div class="blog-hub__foot">${renderExplore(locale, messages, posts)}${rss}</div>
+    <div class="blog-hub__foot">${rss}</div>
   </div>
 </section>`;
 }

@@ -426,9 +426,8 @@ test("published fixture renders posts, JSON-LD, RSS, filters, and sitemap dates"
     assert.match(hub, /data-value="charging"/);
     assert.doesNotMatch(hub, /data-value="borders"/);
     assert.doesNotMatch(hub, /data-blog-filter="country"/);
-    const explore = hub.match(/<nav class="blog-explore"[\s\S]*?<\/nav>/)[0];
-    assert.match(explore, /class="blog-explore__item">Slovenia: Gorenjska/);
-    assert.doesNotMatch(explore, /Austria|Croatia|Primorska|Bohinj/);
+    // The plain-text "Explore" line was removed from the hub (21 Dec 2026).
+    assert.doesNotMatch(hub, /class="blog-explore"/);
 
     const author = fs.readFileSync(path.join(dist, "blog/author/jakob-robic.html"), "utf8");
     const authorTypes = JSON.parse(author.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])[
