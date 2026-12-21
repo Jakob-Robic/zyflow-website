@@ -1,6 +1,6 @@
 # Zyflow terms of service
 
-**Version:** 2.2.1 · **Effective date:** 30 November 2026 · Replaces version 2.2.0 (adds the photo credits paragraph in section 14)
+**Version:** 2.3.0 · **Effective date:** 21 December 2026 · Replaces version 2.2.1 (section 15: Start, Plus and Pro plans, trials, paused maps and deletion)
 
 ## 1. Who we are and what these Terms cover
 
@@ -130,7 +130,7 @@ You must not:
 
 ## 12. Liability
 
-12.1 The Service is free and provided with reasonable care, but we cannot guarantee that it is always available, error-free or that the data in it is complete and accurate (see sections 5 and 11). Your **statutory rights** as a consumer, including rights in case a digital service is not in conformity with the contract, remain unaffected.
+12.1 The Service is free (except Zyflow for Businesses plans, section 15) and provided with reasonable care, but we cannot guarantee that it is always available, error-free or that the data in it is complete and accurate (see sections 5 and 11). Your **statutory rights** as a consumer, including rights in case a digital service is not in conformity with the contract, remain unaffected.
 
 12.2 We are **liable without limitation** for damage caused intentionally or through gross negligence, for injury to life, body or health caused by our fault, and where liability cannot be excluded or limited under mandatory law (including product liability rules).
 
@@ -162,7 +162,7 @@ Map data from OpenStreetMap is subject to the Open Database License; these restr
 
 ## 15. Business users: partner portal and Zyflow for Businesses
 
-15.1 **Partner portal.** Businesses (for example accommodation, restaurants, cafés, bike shops, charger operators) can request access to the Zyflow partner portal to claim their place, manage its details and set up Zyflow for Businesses. Partner access is granted at our discretion after review. Listing and managing your place in the partner portal is free. Zyflow for Businesses plans (sections 15.6 to 15.10) are paid and apply only if you order one or accept a trial.
+15.1 **Partner portal.** Businesses (for example accommodation, restaurants, cafés, bike shops, charger operators) can request access to the Zyflow partner portal to claim their place, manage its details and set up Zyflow for Businesses. Partner access is granted at our discretion after review. Listing and managing your place in the partner portal is free, and so is publishing a route network. Zyflow for Businesses plans for accommodation (sections 15.6 to 15.10) are paid and apply only if you start a trial or order a plan.
 
 15.2 **Authority and accuracy.** The person who requests access, claims a map or orders a plan confirms that they are authorised to act for the business and to accept these Terms for it. Partners must keep their information accurate and lawful, may only edit places they are entitled to represent, and are responsible for the content they publish (including prices, opening hours and offers) and for complying with consumer and advertising law.
 
@@ -172,25 +172,31 @@ Map data from OpenStreetMap is subject to the Open Database License; these restr
 
 15.5 **Review of owner content.** Owner content you publish for your own widgets and hosted pages appears there when you publish it. It is shown to users of the Zyflow app and websites only after our team has reviewed and approved it. We may edit (for example to correct formatting or obvious errors), reject or remove owner content that is inaccurate, unlawful or breaks these Terms, and may revoke partner access, with reasons (section 10.3). Section 10.4 does not apply to owner content that is shown in the app.
 
-15.6 **Plans and prices.** Zyflow for Businesses plans are priced **per place**. We currently offer Basic, Pro and Hotel plans. What each plan includes and its price are shown in the partner portal or in our written offer when you order. You can pay monthly or yearly. Prices are in euros and do not include VAT; VAT is added at the applicable rate, or the reverse-charge rule applies if you give us a valid EU VAT ID outside Slovenia. Launch offers, discounts and free trials apply only as stated when you order.
+15.6 **Plans and prices.** Zyflow for Businesses plans are offered only to businesses (companies, sole traders and other organisations acting for their business), not to consumers, so the consumer right of withdrawal does not apply. Plans are priced **per place**. For accommodation we offer the **Start, Plus and Pro** plans. What each plan includes and its price are shown on our pricing page ([https://www.zyflow.eu/business/stays/pricing](https://www.zyflow.eu/business/stays/pricing)) and in the partner portal; the version shown when you order applies. You can pay monthly or yearly. Prices are in euros and do not include VAT; VAT is added at the applicable rate, or the reverse-charge rule applies if you give us a valid EU VAT ID from a country other than Slovenia. For groups of properties and destinations we make a written offer.
 
-15.7 **Billing and payment.**
+- **Launch price (First 20).** The first 20 places that order Plus with yearly billing pay the launch price shown when they order (currently €228 a year instead of €348). The place keeps the launch price for as long as its plan renews without a break. It ends for good if the plan is cancelled or ends, or if you move the place to another plan or to monthly billing.
+- Other discounts apply only as stated when you order. Discounts cannot be combined unless we say so.
 
-- **Card payment through Stripe.** Basic and Pro plans can be paid in the partner portal through our payment provider Stripe. The fee for each billing period is charged in advance at its start. Stripe processes your card details; we do not receive them. Invoices are available under Manage billing.
-- **Invoice.** The Hotel plan, and other plans if we agree, are billed by invoice in advance for each billing period and are payable within the term stated on the invoice.
-- **Free trials.** If we set up a free trial, nothing is charged during the trial. If you choose a paid plan during the trial, the first payment is taken when the trial ends. If you do not choose a plan, the trial ends like a plan that is not renewed (section 15.9).
+15.7 **Trial, billing and payment.**
 
-15.8 **Renewal and cancellation.** Paid plans renew automatically for the same billing period (month or year) unless you cancel before the end of the current period. You can cancel at any time: Stripe plans under Manage billing in the partner portal, invoice plans by email to [info@zyflow.eu](mailto:info@zyflow.eu). The plan then continues until the end of the period you have paid for. Fees already paid are not refunded, except where we end the plan without cause (section 15.10) or where the law requires a refund. We may change plan prices or contents for future billing periods; we will tell you by email at least 30 days before the change applies to you, and you may cancel before then.
+- **Free trial.** Each place can have **one** free trial of 14 days. To start it you enter a payment card in checkout; nothing is charged during the trial. Unless you cancel before the trial ends, the plan you chose starts when the trial ends and the first fee is charged then. A place that has had a trial, or comes back after its setup was deleted (section 15.9), does not get another one.
+- **Card payment through Stripe.** Plans are paid by card through our payment provider Stripe. The fee for each billing period is charged in advance at its start. Stripe processes your card details; we do not receive them. Invoices and your payment details are available under Manage billing in the partner portal.
+- **Invoice.** Plans we agree in writing (for example for groups and destinations) are billed by invoice in advance for each billing period and are payable within the term stated on the invoice.
+- **Changing plan.** You can move a place to another plan or billing period in the partner portal. The change applies at once; the difference for the rest of the current period is charged or credited on your next invoice.
+- **Failed payment.** If a payment fails, Stripe tries again and we tell you by email. Your map keeps working for **14 days**. If the payment is not settled by then, the plan ends (section 15.9).
 
-15.9 **When a plan ends: grace period, basic map and data.** If a plan ends (because it was cancelled, not renewed, a trial ended or a payment failed and was not settled):
+15.8 **Renewal and cancellation.** Paid plans renew automatically for the same billing period (month or year) unless you cancel before the end of the current period. You can cancel at any time in the partner portal (Cancel plan on the Plan tab, or under Manage billing); invoice plans by email to [info@zyflow.eu](mailto:info@zyflow.eu). The plan then continues until the end of the period you have paid for and ends on that day, without extra days. When you cancel, we may offer you a one-time discount to stay (currently 30% off the next three monthly fees, or 30% off the next yearly fee); each place can use this offer once. Fees already paid are not refunded, except where we end the plan without cause (section 15.10) or where the law requires a refund. We may change plan prices or contents for future billing periods; we will tell you by email at least 30 days before the change applies to you, and you may cancel before then.
 
-- your map keeps working in full for a **grace period of 14 days** after the end of the paid period;
-- after the grace period, your widgets and hosted pages switch to a **basic Zyflow-branded map** of your place in place of your own branding and extra features, until you remove the embed code from your website;
-- we keep your map settings, owner content and statistics for **12 months** after the grace period ends, so that you can resume your plan with everything in place. After that we may delete them. Owner content that we approved for your place in the Zyflow app may stay there while your place is listed, unless you remove it. Records we must keep by law (for example invoices) are kept for the statutory period.
+15.9 **When a plan ends: paused map and deletion.** A plan ends when it is cancelled, is not renewed, a trial is cancelled, or a failed payment is not settled within 14 days (section 15.7). Then:
+
+- your bike map is **paused**: the guide switches off, your widgets disappear from your website, and your map page and QR codes show a page saying the map is paused. There is no free version of the map. Route networks are never paused;
+- for **60 days** after pausing your setup stays as it is, and you can bring the map back by choosing a plan in the partner portal;
+- **60 days after pausing we may delete your setup:** the bike map, your own rides (lines and photos), your tips on places, widgets, looks (colours, logo and texts), QR designs and room labels, and the address of your map page. We will warn you by email 30 and 7 days before. We keep your account and organisation, your place listing (name, photos, services), invoices, the record of your trial and offer to stay, and anonymous guest statistics. Records we must keep by law are kept for the statutory period;
+- if you come back after the setup was deleted, you set the map up again, without a trial or launch price.
 
 15.10 **Ending the business relationship.** We may end a plan for convenience with at least 30 days' notice by email; we then refund the fees you paid for the period after the end date. We may suspend or end a plan with immediate effect if you seriously breach these Terms (for example section 15.11) and do not remedy the breach within a reasonable period after our warning, where a warning is appropriate.
 
-15.11 **Zyflow branding stays visible.** Widgets and hosted pages always show the **"Open in Zyflow"** button and the **"Powered by Zyflow"** mark, on every plan. You must not hide, cover, crop, alter or remove them (for example with CSS, overlays or frame sizes), and you may embed Zyflow only with the embed code or links we provide. You must not copy, scrape or reuse map tiles, routes or data from the widget outside it.
+15.11 **Zyflow branding.** Widgets and hosted pages always show the **"Open in Zyflow"** button, on every plan. They also show the **"Powered by Zyflow"** credit in the form your plan includes (Start: logo; Plus: small text); on Pro you can switch the credit off in the portal. You must not hide, cover, crop, alter or remove the button or the credit in any other way (for example with CSS, overlays or frame sizes), and you may embed Zyflow only with the embed code or links we provide. You must not copy, scrape or reuse map tiles, routes or data from the widget outside it.
 
 15.12 **Your website and its visitors.** You are responsible for your website, including informing its visitors about the Zyflow widget in your privacy information. The widget does not set cookies or store anything on visitors' devices. A text you can use is at [https://www.zyflow.eu/legal-pages/business-privacy](https://www.zyflow.eu/legal-pages/business-privacy), and how we handle data for business customers, including our data processing agreement, is explained at [https://www.zyflow.eu/legal-pages/business-dpa](https://www.zyflow.eu/legal-pages/business-dpa).
 

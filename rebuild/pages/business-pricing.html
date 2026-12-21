@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- rebuild-head -->
+  </head>
+  <body class="page-business page-business-pricing" data-nav="business" data-biz-page="stays">
+    <!-- include:components/announcement.html -->
+    <!-- include:components/nav.html -->
+    <main>
+      <!-- Prices for stays, as approved on the B2B canvas page "9 · Website pricing" (21 Dec 2026): plan table = portal PlanCompare, chrome and questions = /business/stays. -->
+      <section class="section biz-price" data-section="businessPricing.head" data-billing="y" data-pricing>
+        <div class="container">
+          <nav class="crumbs crumbs--hero" aria-label="Breadcrumb" data-i18n-aria-label="chrome.crumbLabel"><ol class="crumbs__list"><li class="crumbs__item"><a href="./index.html" data-i18n="chrome.nav.links.home">Home</a></li><li class="crumbs__item"><span class="motif" aria-hidden="true"></span><a href="./business.html" data-i18n="business.hero.crumb1">For businesses</a></li><li class="crumbs__item"><span class="motif" aria-hidden="true"></span><a href="./business/stays.html" data-i18n="businessStays.hero.crumb">Stays</a></li><li class="crumbs__item"><span class="motif" aria-hidden="true"></span><span aria-current="page" data-i18n="businessPricing.head.crumb">Prices</span></li></ol></nav>
+          <div class="biz-price__head">
+            <div><p class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessPricing.head.eyebrow">Zyflow for hotels, hostels and campsites</p><h1 class="biz-price__title" data-i18n="businessPricing.head.title">Prices</h1><p class="biz-price__sub" data-i18n="businessPricing.head.sub">Per place. 14 days free. Cancel any time.</p></div>
+            <div class="biz-price__bill">
+              <button class="biz-price__billbtn" type="button" data-set-billing="m"><span data-i18n="businessPricing.bill.monthly">Monthly</span></button>
+              <button class="biz-price__switch" type="button" role="switch" aria-checked="true" aria-label="Billed yearly" data-i18n-attr="aria-label:businessPricing.bill.aria" data-billing-switch><span class="biz-price__knob" aria-hidden="true"></span></button>
+              <button class="biz-price__billbtn" type="button" data-set-billing="y"><span data-i18n="businessPricing.bill.yearly">Yearly</span><span class="biz-price__save" data-i18n="businessPricing.bill.save">Save 50%</span></button>
+            </div>
+          </div>
+          <div class="biz-price__table" role="table" aria-label="Plans" data-i18n-attr="aria-label:businessPricing.tableAria">
+            <div role="row" class="biz-price__row biz-price__row--head"><span class="biz-price__corner" role="columnheader"></span>
+              <div role="columnheader" class="biz-price__colhead"><p class="biz-price__name">Start</p><p class="biz-price__who" data-i18n="businessPricing.tiers.0.who">For guesthouses &amp; apartments</p><p class="biz-price__amount"><span class="biz-price__num"><span data-bill="y">€19</span><span data-bill="m">€38</span></span><span class="biz-price__per" data-i18n="businessPricing.perMonth"> / month</span></p><p class="biz-price__billed"><span data-bill="y" data-i18n="businessPricing.tiers.0.billedYearly">Billed yearly · €228 + VAT</span><span data-bill="m" data-i18n="businessPricing.billedMonthly">Billed monthly · + VAT</span></p><p class="biz-price__pillrow"></p><a class="btn btn--secondary biz-price__cta" href="https://app.zyflow.eu/request?for=stays" data-i18n="businessPricing.tiers.0.cta">Try Start free</a></div>
+              <div role="columnheader" class="biz-price__colhead biz-price__col--feat"><p class="biz-price__name">Plus</p><p class="biz-price__who" data-i18n="businessPricing.tiers.1.who">For hotels</p><p class="biz-price__amount"><s class="biz-price__was" data-bill="y">€29</s><span class="biz-price__num"><span data-bill="y">€19</span><span data-bill="m">€58</span></span><span class="biz-price__per" data-i18n="businessPricing.perMonth"> / month</span></p><p class="biz-price__billed"><span data-bill="y" data-i18n="businessPricing.tiers.1.billedYearly">Billed yearly · €228 + VAT</span><span data-bill="m" data-i18n="businessPricing.billedMonthly">Billed monthly · + VAT</span></p><p class="biz-price__pillrow"><span class="biz-price__pill" data-bill="y"><span class="biz-price__dot" aria-hidden="true"></span><span data-i18n="businessPricing.pill">First 20 · launch price</span></span></p><a class="btn btn--primary biz-price__cta" href="https://app.zyflow.eu/request?for=stays" data-i18n="businessPricing.tiers.1.cta">Try Plus free</a></div>
+              <div role="columnheader" class="biz-price__colhead"><p class="biz-price__name">Pro</p><p class="biz-price__who" data-i18n="businessPricing.tiers.2.who">For resorts &amp; large hotels</p><p class="biz-price__amount"><span class="biz-price__num"><span data-bill="y">€59</span><span data-bill="m">€118</span></span><span class="biz-price__per" data-i18n="businessPricing.perMonth"> / month</span></p><p class="biz-price__billed"><span data-bill="y" data-i18n="businessPricing.tiers.2.billedYearly">Billed yearly · €708 + VAT</span><span data-bill="m" data-i18n="businessPricing.billedMonthly">Billed monthly · + VAT</span></p><p class="biz-price__pillrow"></p><a class="btn btn--secondary biz-price__cta" href="https://app.zyflow.eu/request?for=stays" data-i18n="businessPricing.tiers.2.cta">Try Pro free</a></div>
+            </div>
+            <div role="row" class="biz-price__row biz-price__row--first"><span class="biz-price__label" data-i18n="businessPricing.rows.0" role="rowheader">Rides</span><span role="cell" class="biz-price__cell">1</span><span role="cell" class="biz-price__cell biz-price__col--feat">5</span><span role="cell" class="biz-price__cell"><span data-i18n="businessPricing.values.unl">Unlimited</span></span></div>
+            <div role="row" class="biz-price__row"><span class="biz-price__label" data-i18n="businessPricing.rows.1" role="rowheader">Places on the map</span><span role="cell" class="biz-price__cell"><span data-i18n="businessPricing.values.unl">Unlimited</span></span><span role="cell" class="biz-price__cell biz-price__col--feat"><span data-i18n="businessPricing.values.unl">Unlimited</span></span><span role="cell" class="biz-price__cell"><span data-i18n="businessPricing.values.unl">Unlimited</span></span></div>
+            <div role="row" class="biz-price__row"><span class="biz-price__label" data-i18n="businessPricing.rows.2" role="rowheader">Widgets, map page, reception QR</span><span role="cell" class="biz-price__cell"><span data-i18n="businessPricing.values.all4">All 4</span></span><span role="cell" class="biz-price__cell biz-price__col--feat"><span data-i18n="businessPricing.values.all4">All 4</span></span><span role="cell" class="biz-price__cell"><span data-i18n="businessPricing.values.all4">All 4</span></span></div>
+            <div role="row" class="biz-price__row"><span class="biz-price__label" data-i18n="businessPricing.rows.3" role="rowheader">Languages</span><span role="cell" class="biz-price__cell">2</span><span role="cell" class="biz-price__cell biz-price__col--feat">4</span><span role="cell" class="biz-price__cell"><span data-i18n="businessPricing.values.all11">All 11</span></span></div>
+            <div role="row" class="biz-price__row"><span class="biz-price__label" data-i18n="businessPricing.rows.4" role="rowheader">QR codes for rooms</span><span role="cell" class="biz-price__cell">3</span><span role="cell" class="biz-price__cell biz-price__col--feat">15</span><span role="cell" class="biz-price__cell"><span data-i18n="businessPricing.values.unl">Unlimited</span></span></div>
+            <div role="row" class="biz-price__row"><span class="biz-price__label" data-i18n="businessPricing.rows.5" role="rowheader">Guest statistics</span><span role="cell" class="biz-price__cell"><span data-i18n="businessPricing.values.monthly">Monthly totals</span></span><span role="cell" class="biz-price__cell biz-price__col--feat"><span data-i18n="businessPricing.values.full">Full</span></span><span role="cell" class="biz-price__cell"><span data-i18n="businessPricing.values.full">Full</span></span></div>
+            <div role="row" class="biz-price__row"><span class="biz-price__label" data-i18n="businessPricing.rows.6" role="rowheader">Zyflow credit</span><span role="cell" class="biz-price__cell"><span data-i18n="businessPricing.values.logo">Logo</span></span><span role="cell" class="biz-price__cell biz-price__col--feat"><span data-i18n="businessPricing.values.text">Text</span></span><span role="cell" class="biz-price__cell"><span data-i18n="businessPricing.values.hide">Can hide</span></span></div>
+            <div role="row" class="biz-price__row biz-price__row--last"><span class="biz-price__label" data-i18n="businessPricing.rows.7" role="rowheader">Own domain, setup call</span><span role="cell" class="biz-price__cell">—</span><span role="cell" class="biz-price__cell biz-price__col--feat">—</span><span role="cell" class="biz-price__cell"><span class="biz-price__tick" role="img" aria-label="Included" data-i18n-attr="aria-label:businessPricing.included"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17L4 12"/></svg></span></span></div>
+          </div>
+          <div class="biz-price__cards" data-cards>
+            <article class="biz-price__card">
+              <h2 class="biz-price__name">Start</h2><p class="biz-price__who" data-i18n="businessPricing.tiers.0.who">For guesthouses &amp; apartments</p><p class="biz-price__amount"><span class="biz-price__num"><span data-bill="y">€19</span><span data-bill="m">€38</span></span><span class="biz-price__per" data-i18n="businessPricing.perMonth"> / month</span></p><p class="biz-price__billed"><span data-bill="y" data-i18n="businessPricing.tiers.0.billedYearly">Billed yearly · €228 + VAT</span><span data-bill="m" data-i18n="businessPricing.billedMonthly">Billed monthly · + VAT</span></p>
+              <a class="btn btn--secondary biz-price__cta" href="https://app.zyflow.eu/request?for=stays" data-i18n="businessPricing.tiers.0.cta">Try Start free</a>
+              <dl class="biz-price__list">
+                <div><dt data-i18n="businessPricing.rows.0">Rides</dt><dd>1</dd></div>
+                <div data-more hidden><dt data-i18n="businessPricing.rows.1">Places on the map</dt><dd><span data-i18n="businessPricing.values.unl">Unlimited</span></dd></div>
+                <div data-more hidden><dt data-i18n="businessPricing.rows.2">Widgets, map page, reception QR</dt><dd><span data-i18n="businessPricing.values.all4">All 4</span></dd></div>
+                <div><dt data-i18n="businessPricing.rows.3">Languages</dt><dd>2</dd></div>
+                <div><dt data-i18n="businessPricing.rows.4">QR codes for rooms</dt><dd>3</dd></div>
+                <div><dt data-i18n="businessPricing.rows.5">Guest statistics</dt><dd><span data-i18n="businessPricing.values.monthly">Monthly totals</span></dd></div>
+                <div data-more hidden><dt data-i18n="businessPricing.rows.6">Zyflow credit</dt><dd><span data-i18n="businessPricing.values.logo">Logo</span></dd></div>
+                <div><dt data-i18n="businessPricing.rows.7">Own domain, setup call</dt><dd>—</dd></div>
+              </dl>
+            </article>
+            <article class="biz-price__card biz-price__card--feat">
+              <h2 class="biz-price__name">Plus</h2><p class="biz-price__who" data-i18n="businessPricing.tiers.1.who">For hotels</p><p class="biz-price__amount"><s class="biz-price__was" data-bill="y">€29</s><span class="biz-price__num"><span data-bill="y">€19</span><span data-bill="m">€58</span></span><span class="biz-price__per" data-i18n="businessPricing.perMonth"> / month</span></p><p class="biz-price__billed"><span data-bill="y" data-i18n="businessPricing.tiers.1.billedYearly">Billed yearly · €228 + VAT</span><span data-bill="m" data-i18n="businessPricing.billedMonthly">Billed monthly · + VAT</span></p>
+              <p class="biz-price__pillrow"><span class="biz-price__pill" data-bill="y"><span class="biz-price__dot" aria-hidden="true"></span><span data-i18n="businessPricing.pill">First 20 · launch price</span></span></p>
+              <a class="btn btn--primary biz-price__cta" href="https://app.zyflow.eu/request?for=stays" data-i18n="businessPricing.tiers.1.cta">Try Plus free</a>
+              <dl class="biz-price__list">
+                <div><dt data-i18n="businessPricing.rows.0">Rides</dt><dd>5</dd></div>
+                <div data-more hidden><dt data-i18n="businessPricing.rows.1">Places on the map</dt><dd><span data-i18n="businessPricing.values.unl">Unlimited</span></dd></div>
+                <div data-more hidden><dt data-i18n="businessPricing.rows.2">Widgets, map page, reception QR</dt><dd><span data-i18n="businessPricing.values.all4">All 4</span></dd></div>
+                <div><dt data-i18n="businessPricing.rows.3">Languages</dt><dd>4</dd></div>
+                <div><dt data-i18n="businessPricing.rows.4">QR codes for rooms</dt><dd>15</dd></div>
+                <div><dt data-i18n="businessPricing.rows.5">Guest statistics</dt><dd><span data-i18n="businessPricing.values.full">Full</span></dd></div>
+                <div data-more hidden><dt data-i18n="businessPricing.rows.6">Zyflow credit</dt><dd><span data-i18n="businessPricing.values.text">Text</span></dd></div>
+                <div><dt data-i18n="businessPricing.rows.7">Own domain, setup call</dt><dd>—</dd></div>
+              </dl>
+            </article>
+            <article class="biz-price__card">
+              <h2 class="biz-price__name">Pro</h2><p class="biz-price__who" data-i18n="businessPricing.tiers.2.who">For resorts &amp; large hotels</p><p class="biz-price__amount"><span class="biz-price__num"><span data-bill="y">€59</span><span data-bill="m">€118</span></span><span class="biz-price__per" data-i18n="businessPricing.perMonth"> / month</span></p><p class="biz-price__billed"><span data-bill="y" data-i18n="businessPricing.tiers.2.billedYearly">Billed yearly · €708 + VAT</span><span data-bill="m" data-i18n="businessPricing.billedMonthly">Billed monthly · + VAT</span></p>
+              <a class="btn btn--secondary biz-price__cta" href="https://app.zyflow.eu/request?for=stays" data-i18n="businessPricing.tiers.2.cta">Try Pro free</a>
+              <dl class="biz-price__list">
+                <div><dt data-i18n="businessPricing.rows.0">Rides</dt><dd><span data-i18n="businessPricing.values.unl">Unlimited</span></dd></div>
+                <div data-more hidden><dt data-i18n="businessPricing.rows.1">Places on the map</dt><dd><span data-i18n="businessPricing.values.unl">Unlimited</span></dd></div>
+                <div data-more hidden><dt data-i18n="businessPricing.rows.2">Widgets, map page, reception QR</dt><dd><span data-i18n="businessPricing.values.all4">All 4</span></dd></div>
+                <div><dt data-i18n="businessPricing.rows.3">Languages</dt><dd><span data-i18n="businessPricing.values.all11">All 11</span></dd></div>
+                <div><dt data-i18n="businessPricing.rows.4">QR codes for rooms</dt><dd><span data-i18n="businessPricing.values.unl">Unlimited</span></dd></div>
+                <div><dt data-i18n="businessPricing.rows.5">Guest statistics</dt><dd><span data-i18n="businessPricing.values.full">Full</span></dd></div>
+                <div data-more hidden><dt data-i18n="businessPricing.rows.6">Zyflow credit</dt><dd><span data-i18n="businessPricing.values.hide">Can hide</span></dd></div>
+                <div><dt data-i18n="businessPricing.rows.7">Own domain, setup call</dt><dd><span data-i18n="businessPricing.values.yes">Yes</span></dd></div>
+              </dl>
+            </article>
+            <button class="btn btn--secondary btn--sm biz-price__more" type="button" aria-expanded="false" data-see-all><span data-i18n="businessPricing.seeAll">See everything included</span></button>
+          </div>
+          <p class="biz-price__note" data-i18n-html="businessPricing.note">Prices per place, plus VAT · Card · Several properties or a destination? <a class="link" href="./contact.html#message">Talk to us</a></p>
+          <div class="biz-price__listing">
+            <div><p class="biz-eyebrow biz-eyebrow--muted" data-i18n="businessPricing.listing.eyebrow">In the Zyflow app</p><p class="biz-price__ltitle" data-i18n="businessPricing.listing.title">Listing · Free</p></div>
+            <a class="btn btn--secondary" href="https://app.zyflow.eu/request?for=stays" data-i18n="businessPricing.listing.cta">List your place</a>
+          </div>
+        </div>
+      </section>
+      <section class="faq section biz-price-faq" id="questions" data-section="businessPricing.faq">
+        <div class="faq__inner">
+          <h2 class="faq__title" data-i18n="businessPricing.faq.title">Price questions</h2>
+          <div class="faq__list">
+            <div class="faq__item is-open"><button class="faq__q" type="button" aria-expanded="true"><span data-i18n="businessPricing.faq.items.0.q">What happens after 14 days?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessPricing.faq.items.0.a">Your plan starts and your card is charged. Cancel before then and you pay nothing. One trial per place.</p></div></div>
+            <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessPricing.faq.items.1.q">What is First 20?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessPricing.faq.items.1.a">The first 20 places get Plus for €228 a year instead of €348, with a setup call. The price stays as long as you do.</p></div></div>
+            <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessPricing.faq.items.2.q">Can I change plan later?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessPricing.faq.items.2.a">Yes, any time in the portal. The difference is settled on your next invoice.</p></div></div>
+            <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessPricing.faq.items.3.q">What happens if I cancel?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessPricing.faq.items.3.a">Your map runs to the end of the paid period, then pauses. Your setup stays 60 days, then it is deleted.</p></div></div>
+            <div class="faq__item"><button class="faq__q" type="button" aria-expanded="false"><span data-i18n="businessPricing.faq.items.4.q">Do I get an invoice?</span><span class="motif" aria-hidden="true"></span></button><div class="faq__panel"><p class="faq__a" data-i18n="businessPricing.faq.items.4.a">Yes. Every payment has a VAT invoice in the portal.</p></div></div>
+          </div>
+          <p class="biz-price-faq__terms" data-i18n-html="businessPricing.terms"><a class="link" href="./legal-pages/terms.html#15-business-users-partner-portal-and-zyflow-for-businesses">Terms for businesses</a></p>
+        </div>
+      </section>
+    </main>
+    <!-- include:components/footer.html -->
+    <script src="./js/home.js" defer></script>
+    <script src="./js/business-pricing.js" defer></script>
+  </body>
+</html>

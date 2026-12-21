@@ -62,7 +62,7 @@
       },
       "business": {
         "title": "Za podjetja: brezplačen vpis in kolesarski zemljevid | Zyflow",
-        "description": "Brezplačno vpiši nastanitev, kavarno, restavracijo ali kolesarsko trgovino. Na voljo v 8 državah. Zemljevid za nastanitve kmalu."
+        "description": "Brezplačno vpiši nastanitev, kavarno, restavracijo ali kolesarsko trgovino. Na voljo v 8 državah. Zemljevid za nastanitve od 19 € na mesec pri letnem plačilu."
       },
       "press": {
         "title": "Mediji in vlagatelji | Zyflow",
@@ -190,7 +190,7 @@
       },
       "business-stays": {
         "title": "Za nastanitve: kolesarski vodnik za tvoje goste | Zyflow",
-        "description": "Ture od tvojih vrat, postanki za kavo in servis v bližini za tvoje goste. Vpis v Zyflow je brezplačen, kolesarski zemljevid za tvojo stran prihaja kmalu."
+        "description": "Ture od tvojih vrat, postanki za kavo in servis v bližini za tvoje goste. Vpis v Zyflow je brezplačen, kolesarski zemljevid za tvojo stran od 19 € na mesec."
       },
       "proto-business-places": {
         "title": "Zyflow za kavarne, restavracije in kolesarske trgovine",
@@ -219,6 +219,10 @@
       "business-faq": {
         "title": "Pogosta vprašanja za hotele in turizem | Zyflow",
         "description": "Kratki odgovori za nastanitve, kavarne, kolesarske trgovine in turistične organizacije: vpis, kolesarski zemljevid za spletno stran, pravno in podpora."
+      },
+      "business-pricing": {
+        "title": "Cene za hotele, hostle in kampe | Zyflow",
+        "description": "Kolesarski zemljevid za tvojo nastanitev: Start, Plus in Pro, za posamezen kraj, brez DDV. 14 dni brezplačno, odpoveš kadar koli. Vpis je brezplačen."
       }
     }
   },
@@ -1211,7 +1215,7 @@
       "items": [
         {
           "q": "Kaj je brezplačno in kaj plačljivo?",
-          "a": "Vpis na zemljevid Zyflow je brezplačen za vsako podjetje. Nastanitve lahko dodajo kolesarski zemljevid za svojo spletno stran; ta je plačljiv in prihaja kmalu."
+          "a": "Vpis na zemljevid Zyflow je brezplačen za vsako podjetje. Nastanitve lahko dodajo kolesarski zemljevid za svojo spletno stran; ta je plačljiv, od 19 € na mesec pri letnem plačilu."
         },
         {
           "q": "Je moje podjetje že na Zyflowu?",
@@ -1359,7 +1363,7 @@
       "sub": "Ture od tvojih vrat, postanki za kavo in servis za kolesa ob poti. Na tvoji spletni strani, na recepciji in v aplikaciji Zyflow.",
       "cta": "Dodaj svoje podjetje",
       "micro0": "Brezplačen vpis",
-      "micro1": "Kolesarski zemljevid kmalu"
+      "micro1": "Kolesarski zemljevid: 14 dni brezplačno"
     },
     "day": {
       "title": "Dan tvojega gosta",
@@ -1429,8 +1433,8 @@
           "Zemljevid s seznamom, vrtiljak krajev, kartica ture ali cela stran",
           "Lastna stran, QR kode in statistika gostov"
         ],
-        "price": "Kmalu",
-        "cta": "Vprašaj nas"
+        "price": "Od 19 € / mesec",
+        "cta": "Poglej cene"
       }
     },
     "widgets": {
@@ -1509,7 +1513,7 @@
           "items": [
             {
               "q": "Koliko stane?",
-              "a": "Vpis je brezplačen. Kolesarski zemljevid za tvojo spletno stran je plačljiv in prihaja kmalu."
+              "a": "Vpis je brezplačen. Kolesarski zemljevid za tvojo spletno stran stane od 19 € na mesec pri letnem plačilu. <a class=\"link\" href=\"./business/stays/pricing.html\">Poglej cene</a>."
             },
             {
               "q": "Mi bo to prineslo več rezervacij?",
@@ -3123,5 +3127,95 @@
       "gtitle6": "Turistične organizacije",
       "none": "Nobeno vprašanje se ne ujema. <a class=\"link link--arrow\" href=\"./contact.html#message\">Vprašaj nas</a>"
     }
+  },
+  "businessPricing": {
+    "head": {
+      "eyebrow": "Zyflow za hotele, hostle in kampe",
+      "title": "Cene",
+      "sub": "Za posamezen kraj. 14 dni brezplačno. Odpoveš kadar koli.",
+      "crumb": "Cene"
+    },
+    "bill": {
+      "monthly": "Mesečno",
+      "yearly": "Letno",
+      "save": "Prihraniš 50 %",
+      "aria": "Letni obračun"
+    },
+    "perMonth": " / mesec",
+    "billedMonthly": "Mesečni obračun · + DDV",
+    "pill": "Prvih 20 · uvodna cena",
+    "tableAria": "Paketi",
+    "included": "Vključeno",
+    "seeAll": "Poglej vse, kar je vključeno",
+    "tiers": [
+      {
+        "who": "Za gostišča in apartmaje",
+        "billedYearly": "Letni obračun · 228 € + DDV",
+        "cta": "Preizkusi Start brezplačno"
+      },
+      {
+        "who": "Za hotele",
+        "billedYearly": "Letni obračun · 228 € + DDV",
+        "cta": "Preizkusi Plus brezplačno"
+      },
+      {
+        "who": "Za letovišča in velike hotele",
+        "billedYearly": "Letni obračun · 708 € + DDV",
+        "cta": "Preizkusi Pro brezplačno"
+      }
+    ],
+    "values": {
+      "unl": "Neomejeno",
+      "all4": "Vsi 4",
+      "all11": "Vseh 11",
+      "monthly": "Mesečni seštevki",
+      "full": "Celotna",
+      "logo": "Logotip",
+      "text": "Besedilo",
+      "hide": "Lahko skriješ",
+      "yes": "Da"
+    },
+    "rows": [
+      "Ture",
+      "Kraji na zemljevidu",
+      "Gradniki, stran zemljevida, QR na recepciji",
+      "Jeziki",
+      "QR kode za sobe",
+      "Statistika gostov",
+      "Oznaka Zyflow",
+      "Lastna domena, klic za nastavitev"
+    ],
+    "note": "Cene za posamezen kraj, brez DDV · Kartica · Več nastanitev ali destinacija? <a class=\"link\" href=\"./contact.html#message\">Piši nam</a>",
+    "listing": {
+      "eyebrow": "V aplikaciji Zyflow",
+      "title": "Vpis · Brezplačno",
+      "cta": "Dodaj svoje podjetje"
+    },
+    "faq": {
+      "title": "Vprašanja o cenah",
+      "items": [
+        {
+          "q": "Kaj se zgodi po 14 dneh?",
+          "a": "Tvoj paket se začne in kartica se bremeni. Če prej odpoveš, ne plačaš ničesar. En preizkus na kraj."
+        },
+        {
+          "q": "Kaj je Prvih 20?",
+          "a": "Prvih 20 krajev dobi Plus za 228 € na leto namesto 348 €, s klicem za nastavitev. Cena ostane, dokler ostaneš ti."
+        },
+        {
+          "q": "Lahko pozneje zamenjam paket?",
+          "a": "Da, kadar koli v portalu. Razlika se obračuna na naslednjem računu."
+        },
+        {
+          "q": "Kaj se zgodi, če odpovem?",
+          "a": "Zemljevid deluje do konca plačanega obdobja, nato se zaustavi. Nastavitve ostanejo 60 dni, nato jih izbrišemo."
+        },
+        {
+          "q": "Dobim račun?",
+          "a": "Da. Za vsako plačilo je v portalu račun z DDV."
+        }
+      ]
+    },
+    "terms": "<a class=\"link\" href=\"./legal-pages/terms.html#15-poslovni-uporabniki-partnerski-portal-in-zyflow-for-businesses\">Pogoji za podjetja</a>"
   }
 }
