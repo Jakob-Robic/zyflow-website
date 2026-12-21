@@ -602,7 +602,15 @@
       "remove": "Remove filter",
       "more": "Show more routes",
       "countOne": "route",
-      "countOther": "routes"
+      "countOther": "routes",
+      "button": "Filters",
+      "reset": "Clear",
+      "show": {
+        "one": "Show {n} route",
+        "two": "Show {n} routes",
+        "few": "Show {n} routes",
+        "other": "Show {n} routes"
+      }
     },
     "viewCta": "View route",
     "empty": "No routes here yet. New rides are added as we map more bike-friendly places.",
@@ -921,7 +929,14 @@
       "activity": "Activity",
       "topic": "Topic",
       "all": "All",
-      "more": "More filters"
+      "button": "Filters",
+      "clear": "Clear",
+      "show": {
+        "one": "Show {n} story",
+        "two": "Show {n} stories",
+        "few": "Show {n} stories",
+        "other": "Show {n} stories"
+      }
     },
     "empty": "No stories match these filters.",
     "comingSoon": "Stories are on the way.",

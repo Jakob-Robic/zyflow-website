@@ -256,58 +256,215 @@
   gap: var(--space-gap-2);
 }
 
-/* Opens the other filter groups. Text with a caret, so it does not read as one more chip. */
-.blog-filters__toggle {
+/*
+ * Filters popup (Journal and Routes). One outlined pill at the end of the type row opens
+ * a panel with the other groups: under the button on wide screens, a sheet from the
+ * bottom on a phone. Sand panel, hairline, 12px corners; the only shadow on the page,
+ * because it floats over the cards. "Show N" is the ink button (the green stays the
+ * nav's Download).
+ */
+.fpop {
+  position: relative;
+}
+
+.fpop__btn {
   display: inline-flex;
   align-items: center;
   gap: var(--space-gap-2);
-  min-height: 44px;
-  padding: 0;
-  border: 0;
-  background: none;
+  min-height: 40px;
+  padding: 0 var(--space-gap-4);
+  border: 1px solid var(--color-text-heading);
+  border-radius: var(--zy-radius-pill);
+  background: transparent;
+  color: var(--color-text-heading);
   font: inherit;
   font-size: var(--type-small);
   font-weight: 600;
-  color: inherit;
+  white-space: nowrap;
   cursor: pointer;
-  transition: opacity 160ms ease;
 }
 
-.blog-filters__toggle::after {
-  content: "";
-  width: 7px;
-  height: 7px;
-  margin-top: -4px;
-  border-right: 1.5px solid currentColor;
-  border-bottom: 1.5px solid currentColor;
-  transform: rotate(45deg);
+.fpop__btn:hover,
+.fpop__btn[aria-expanded="true"] {
+  background: var(--color-surface-2);
 }
 
-.blog-filters__toggle[aria-expanded="true"]::after {
-  margin-top: 4px;
-  transform: rotate(225deg);
-}
-
-.blog-filters__toggle:hover {
-  opacity: 0.7;
-}
-
-.blog-filters__toggle:focus-visible,
+.fpop__btn:focus-visible,
+.fpop__show:focus-visible,
+.fpop__clear:focus-visible,
 .blog-filters__btn:focus-visible {
   outline: 2px solid var(--zy-focus-ring);
   outline-offset: 3px;
   border-radius: var(--zy-radius-pill);
 }
 
-.blog-filters__more {
-  flex-basis: 100%;
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-gap-5) var(--space-gap-8);
+.fpop__icon {
+  flex: none;
 }
 
-.blog-filters__more[hidden] {
+.fpop__count {
+  font-family: var(--font-badge);
+  font-weight: 400;
+}
+
+.fpop__count[hidden],
+.fpop__panel[hidden],
+.fpop__scrim[hidden] {
   display: none;
+}
+
+.fpop__panel {
+  position: absolute;
+  z-index: 40;
+  top: calc(100% + var(--space-gap-3));
+  left: 0;
+  width: min(480px, calc(100vw - 2 * var(--page-pad-sm)));
+  padding: var(--space-gap-6);
+  background: var(--color-surface-1);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 32px rgba(24, 24, 27, 0.14);
+}
+
+/* Narrower than the button's distance to the right edge? The panel opens leftwards. */
+.fpop--end .fpop__panel {
+  left: auto;
+  right: 0;
+}
+
+.fpop__head {
+  display: none;
+}
+
+.fpop__group + .fpop__group {
+  margin-top: var(--space-gap-6);
+}
+
+/* The type row is already on the page; the panel repeats it only in the phone sheet. */
+.fpop__group--lead {
+  display: none;
+}
+
+.fpop__group--lead + .fpop__group {
+  margin-top: 0;
+}
+
+.fpop__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-gap-5);
+  margin-top: var(--space-gap-6);
+  padding-top: var(--space-gap-5);
+  border-top: 1px solid var(--color-border-default);
+}
+
+.fpop__clear {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text-heading);
+  font: inherit;
+  font-size: var(--type-small);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.fpop__show {
+  min-height: 44px;
+  padding: 0 var(--space-gap-6);
+  border: 0;
+  border-radius: var(--zy-radius-pill);
+  background: var(--color-surface-contrast);
+  color: var(--color-text-on-contrast);
+  font: inherit;
+  font-size: var(--type-small);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  .fpop {
+    position: static;
+  }
+
+  .fpop__scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    background: rgba(24, 24, 27, 0.4);
+  }
+
+  .fpop__panel {
+    position: fixed;
+    z-index: 91;
+    inset: auto 0 0 0;
+    top: auto;
+    width: auto;
+    max-height: 85vh;
+    max-height: 85dvh;
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-gap-6) var(--page-pad-sm) calc(var(--space-gap-5) + env(safe-area-inset-bottom));
+    border: 0;
+    border-radius: 24px 24px 0 0;
+    box-shadow: none;
+  }
+
+  .fpop__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: var(--space-gap-5);
+  }
+
+  .fpop__title {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: 26px;
+    line-height: 1;
+    text-transform: uppercase;
+    color: var(--color-text-heading);
+  }
+
+  .fpop__body {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .fpop__group--lead {
+    display: block;
+  }
+
+  .fpop__group--lead + .fpop__group {
+    margin-top: var(--space-gap-6);
+  }
+
+  .fpop__foot .fpop__clear {
+    display: none;
+  }
+
+  .fpop__show {
+    flex: 1;
+  }
+
+  /* In the sheet the chips wrap; on the page the rows scroll sideways. */
+  .fpop__panel .blog-filters__links,
+  .fpop__panel .blog-filters__links.tours-filters__links {
+    flex-wrap: wrap;
+    overflow: visible;
+    margin: 0;
+    padding: 0;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  html.fpop-sheet-open,
+  html.fpop-sheet-open body {
+    overflow: hidden;
+  }
 }
 
 /*

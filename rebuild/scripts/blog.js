@@ -1388,17 +1388,29 @@ function hubCard(post, messages) {
 </article>`;
 }
 
+// The topics a rider looks for; the posts keep all their tags, the filter offers these.
+const TOPIC_FILTERS = ["cafes", "stays", "charging", "water", "repairs", "climbs", "family", "safety"];
+
+const FILTER_ICON =
+  '<svg class="fpop__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.2" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2.2" stroke="currentColor" stroke-width="2"/></svg>';
+
 function renderFilterBar(messages, posts) {
   // Offer only values some post uses, so no button leads to an empty list.
   const used = (items, values) => items.filter((item) => item && values.has(item.id));
   const all = (pick) => new Set(posts.flatMap(pick));
   const countries = used(catalog.taxonomy.countries, all((post) => [post.country]));
+  const regions = used(catalog.taxonomy.regions, all((post) => [post.region]));
+  const tagsUsed = all((post) => post.tags || []);
+  const topics = TOPIC_FILTERS.map((id) => catalog.taxonomy.tags.find((tag) => tag && tag.id === id)).filter(
+    (tag) => tag && tagsUsed.has(tag.id)
+  );
+  // A group with one value filters nothing, so it waits until there is a second.
   const groups = [
-    countries.length > 1 ? ["country", countries, "blog.filters.country"] : null,
-    ["region", used(catalog.taxonomy.regions, all((post) => [post.region])), "blog.filters.region"],
     ["type", used(catalog.taxonomy.types, all((post) => [post.type])), "blog.filters.type"],
+    countries.length > 1 ? ["country", countries, "blog.filters.country"] : null,
+    regions.length > 1 ? ["region", regions, "blog.filters.region"] : null,
     ["act", used(catalog.taxonomy.activities, all((post) => post.activities || [])), "blog.filters.activity"],
-    ["topic", used(catalog.taxonomy.tags, all((post) => post.tags || [])), "blog.filters.topic"],
+    ["topic", topics, "blog.filters.topic"],
   ].filter((group) => group && group[1].length);
   const lang = messages.meta && messages.meta.locale === "sl" ? "sl" : "en";
   const chips = ([name, items]) =>
@@ -1409,18 +1421,27 @@ function renderFilterBar(messages, posts) {
           `<button type="button" class="blog-filters__btn" data-blog-filter="${name}" data-value="${esc(item.id)}" aria-pressed="false">${esc(labelOf(items, item.id, lang))}</button>`
       ),
     ].join("");
-  // One row of chips stays in view (the kind of story); the other groups open on request.
+  // One row of chips stays in view (the kind of story); the other groups sit in the Filters popup.
   const lead = groups.find((group) => group[0] === "type") || groups[0];
   const rest = groups.filter((group) => group !== lead);
   const leadHtml = `<div class="blog-filters__links" role="group" aria-label="${esc(t(messages, lead[2]))}">${chips(lead)}</div>`;
+  const show = (form) => esc(t(messages, `blog.filters.show.${form}`));
+  const total = posts.length;
   const restHtml = rest.length
-    ? `<button type="button" class="blog-filters__toggle" data-blog-filters-toggle aria-expanded="false" aria-controls="blog-filters-more">${esc(t(messages, "blog.filters.more"))}</button>
-    <div class="blog-filters__more" id="blog-filters-more" data-blog-filters-more hidden>${rest
-      .map(
-        (group) =>
-          `<div class="blog-filters__group"><p class="blog-filters__label">${esc(t(messages, group[2]))}</p><div class="blog-filters__links">${chips(group)}</div></div>`
-      )
-      .join("")}</div>`
+    ? `<div class="fpop" data-fpop data-show-one="${show("one")}" data-show-two="${show("two")}" data-show-few="${show("few")}" data-show-other="${show("other")}">
+      <button type="button" class="fpop__btn" data-fpop-open aria-haspopup="dialog" aria-expanded="false" aria-controls="blog-filters-pop">${FILTER_ICON}<span>${esc(t(messages, "blog.filters.button"))}</span><span class="fpop__count" data-fpop-count hidden></span></button>
+      <div class="fpop__scrim" data-fpop-scrim hidden></div>
+      <div class="fpop__panel" id="blog-filters-pop" role="dialog" aria-labelledby="blog-filters-pop-title" data-fpop-panel hidden>
+        <div class="fpop__head"><p class="fpop__title" id="blog-filters-pop-title">${esc(t(messages, "blog.filters.button"))}</p><button type="button" class="fpop__clear" data-fpop-clear>${esc(t(messages, "blog.filters.clear"))}</button></div>
+        <div class="fpop__body"><div class="fpop__group fpop__group--lead" role="group" aria-label="${esc(t(messages, lead[2]))}"><p class="blog-filters__label">${esc(t(messages, lead[2]))}</p><div class="blog-filters__links">${chips(lead)}</div></div>${rest
+          .map(
+            (group) =>
+              `<div class="fpop__group" role="group" aria-label="${esc(t(messages, group[2]))}"><p class="blog-filters__label">${esc(t(messages, group[2]))}</p><div class="blog-filters__links">${chips(group)}</div></div>`
+          )
+          .join("")}</div>
+        <div class="fpop__foot"><button type="button" class="fpop__clear" data-fpop-clear>${esc(t(messages, "blog.filters.clear"))}</button><button type="button" class="fpop__show" data-fpop-show>${show("other").replace("{n}", String(total))}</button></div>
+      </div>
+    </div>`
     : "";
   return `<div class="blog-filters" data-blog-filters>${leadHtml}${restHtml}</div>`;
 }

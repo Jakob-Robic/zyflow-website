@@ -602,7 +602,15 @@
       "remove": "Odstrani filter",
       "more": "Pokaži več poti",
       "countOne": "pot",
-      "countOther": "poti"
+      "countOther": "poti",
+      "button": "Filtri",
+      "reset": "Počisti",
+      "show": {
+        "one": "Pokaži {n} pot",
+        "two": "Pokaži {n} poti",
+        "few": "Pokaži {n} poti",
+        "other": "Pokaži {n} poti"
+      }
     },
     "viewCta": "Poglej pot",
     "empty": "Tukaj še ni poti. Nove dodajamo, ko na zemljevid dodamo več kolesarjem prijaznih krajev.",
@@ -921,7 +929,14 @@
       "activity": "Aktivnost",
       "topic": "Tema",
       "all": "Vse",
-      "more": "Več filtrov"
+      "button": "Filtri",
+      "clear": "Počisti",
+      "show": {
+        "one": "Pokaži {n} zgodbo",
+        "two": "Pokaži {n} zgodbi",
+        "few": "Pokaži {n} zgodbe",
+        "other": "Pokaži {n} zgodb"
+      }
     },
     "empty": "Nobena zgodba ne ustreza tem filtrom.",
     "comingSoon": "Članki v slovenščini še prihajajo.",

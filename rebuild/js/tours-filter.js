@@ -83,6 +83,7 @@
     var more = doc.querySelector("[data-tours-more]");
     var status = doc.querySelector("[data-tours-status]");
     var pageSize = Number(grid.getAttribute("data-page-size")) || 24;
+    var pop = doc.querySelector("[data-tours-filterbar] [data-fpop]");
 
     var valid = { type: [], country: [], region: [], kind: [], length: [] };
     typeButtons.forEach(function (btn) {
@@ -182,6 +183,17 @@
       });
       if (empty) empty.hidden = matching > 0;
       if (more) more.hidden = matching <= shown;
+      // The Filters popup (home.js): "Show N routes" and how many of its filters are on.
+      if (pop && typeof win.fpopShowLabel === "function") {
+        var show = pop.querySelector("[data-fpop-show]");
+        if (show) show.textContent = win.fpopShowLabel(pop, matching);
+        win.fpopSetCount(
+          pop,
+          GROUPS.filter(function (g) {
+            return g !== "type" && Boolean(state[g]);
+          }).length
+        );
+      }
       // The count is announced on a change, not when the page opens.
       if (status && announce !== false) {
         var one = status.getAttribute("data-one") || "route";

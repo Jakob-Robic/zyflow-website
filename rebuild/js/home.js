@@ -699,6 +699,75 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
 })();
 
 /**
+ * Filters popup (Journal and Routes): one Filters button opens a panel with the other
+ * groups. Under the button on wide screens, a sheet from the bottom on a phone. Chips
+ * apply as they are pressed (the page script owns them); "Show N" closes the panel.
+ * The page script keeps the count on the button and the number on "Show N" current.
+ */
+(function initFilterPopups() {
+  document.querySelectorAll("[data-fpop]").forEach((root) => {
+    const open = root.querySelector("[data-fpop-open]");
+    const panel = root.querySelector("[data-fpop-panel]");
+    const scrim = root.querySelector("[data-fpop-scrim]");
+    if (!open || !panel) return;
+    const phone = window.matchMedia("(max-width: 720px)");
+
+    function setOpen(on, { focus = true } = {}) {
+      panel.hidden = !on;
+      if (scrim) scrim.hidden = !on;
+      open.setAttribute("aria-expanded", on ? "true" : "false");
+      document.documentElement.classList.toggle("fpop-sheet-open", on && phone.matches);
+      if (on) {
+        const first = panel.querySelector(".is-active, button");
+        if (first) first.focus({ preventScroll: true });
+      } else if (focus) {
+        open.focus({ preventScroll: true });
+      }
+    }
+
+    open.addEventListener("click", () => setOpen(panel.hidden));
+    if (scrim) scrim.addEventListener("click", () => setOpen(false));
+    root.querySelectorAll("[data-fpop-show]").forEach((btn) => btn.addEventListener("click", () => setOpen(false)));
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !panel.hidden) setOpen(false);
+    });
+    // A click anywhere else closes the panel (the page stays as filtered).
+    document.addEventListener("click", (event) => {
+      if (!panel.hidden && !root.contains(event.target)) setOpen(false, { focus: false });
+    });
+    phone.addEventListener("change", () => {
+      if (!panel.hidden) setOpen(false, { focus: false });
+    });
+  });
+})();
+
+window.fpopShowLabel = fpopShowLabel;
+window.fpopSetCount = fpopSetCount;
+
+/** Fills "Show N stories" in the visitor's language: data-show-one/two/few/other hold "{n}". */
+function fpopShowLabel(root, n) {
+  const lang = document.documentElement.lang || "en";
+  let form = "other";
+  try {
+    form = new Intl.PluralRules(lang).select(n);
+  } catch (error) {
+    form = n === 1 ? "one" : "other";
+  }
+  const text = root.getAttribute(`data-show-${form}`) || root.getAttribute("data-show-other") || "{n}";
+  return text.replace("{n}", String(n));
+}
+
+/** The Filters button's own count: how many filters inside the panel are on (the lead row not counted). */
+function fpopSetCount(root, active) {
+  const count = root.querySelector("[data-fpop-count]");
+  const open = root.querySelector("[data-fpop-open]");
+  if (!count || !open) return;
+  count.hidden = active === 0;
+  count.textContent = active ? `· ${active}` : "";
+  open.classList.toggle("is-on", active > 0);
+}
+
+/**
  * Journal hub: filters (?country=&region=&type=&act=&topic=) and "Show more".
  * The page ships every story; the script keeps the first rows in view and the
  * button brings the next ones. No-JS visitors still see every card.
@@ -711,9 +780,9 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
   const cards = Array.from(document.querySelectorAll("[data-blog-card]"));
   const empty = document.querySelector("[data-blog-empty]");
   const more = document.querySelector("[data-blog-more]");
-  const toggle = bar.querySelector("[data-blog-filters-toggle]");
-  const panel = bar.querySelector("[data-blog-filters-more]");
+  const pop = bar.querySelector("[data-fpop]");
   const state = { country: "all", region: "all", type: "all", act: "all", topic: "all" };
+  // A shared link keeps working for every tag, also one the popup no longer lists (?topic=gear).
   const params = new URLSearchParams(window.location.search);
   for (const key of Object.keys(state)) {
     const value = params.get(key);
@@ -736,12 +805,6 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
       (state.act === "all" || listOf("data-activities").includes(state.act)) &&
       (state.topic === "all" || listOf("data-tags").includes(state.topic))
     );
-  }
-
-  function setPanel(open) {
-    if (!toggle || !panel) return;
-    panel.hidden = !open;
-    toggle.setAttribute("aria-expanded", open ? "true" : "false");
   }
 
   /** Returns the cards this pass brought into view. */
@@ -769,25 +832,34 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
       btn.classList.toggle("is-active", on);
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
+    if (pop) {
+      const show = pop.querySelector("[data-fpop-show]");
+      if (show) show.textContent = fpopShowLabel(pop, matched);
+      fpopSetCount(pop, Object.keys(state).filter((key) => key !== "type" && state[key] !== "all").length);
+    }
     return revealed;
   }
 
-  bar.addEventListener("click", (event) => {
-    if (toggle && event.target.closest("[data-blog-filters-toggle]")) {
-      setPanel(toggle.getAttribute("aria-expanded") !== "true");
-      return;
-    }
-    const btn = event.target.closest("[data-blog-filter]");
-    if (!btn || !bar.contains(btn)) return;
-    const group = btn.getAttribute("data-blog-filter");
-    if (!group || !Object.prototype.hasOwnProperty.call(state, group)) return;
-    state[group] = btn.getAttribute("data-value") || "all";
+  function syncUrl() {
     const next = new URLSearchParams();
     for (const key of Object.keys(state)) {
       if (state[key] && state[key] !== "all") next.set(key, state[key]);
     }
     const query = next.toString();
     history.replaceState(null, "", query ? `${window.location.pathname}?${query}` : window.location.pathname);
+  }
+
+  bar.addEventListener("click", (event) => {
+    if (event.target.closest("[data-fpop-clear]")) {
+      for (const key of Object.keys(state)) state[key] = "all";
+    } else {
+      const btn = event.target.closest("[data-blog-filter]");
+      if (!btn || !bar.contains(btn)) return;
+      const group = btn.getAttribute("data-blog-filter");
+      if (!group || !Object.prototype.hasOwnProperty.call(state, group)) return;
+      state[group] = btn.getAttribute("data-value") || "all";
+    }
+    syncUrl();
     if (more) limit = pageSize();
     apply();
   });
@@ -802,11 +874,6 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
     });
   }
 
-  // A filter chosen in a closed group (from a shared link) must be in view.
-  if (panel) {
-    const inPanel = Array.from(panel.querySelectorAll("[data-blog-filter]")).map((btn) => btn.getAttribute("data-blog-filter"));
-    setPanel(inPanel.some((group) => state[group] && state[group] !== "all"));
-  }
   apply();
 })();
 

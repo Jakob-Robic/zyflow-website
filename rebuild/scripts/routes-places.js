@@ -700,12 +700,12 @@ function renderFilterGroups(entries, lang) {
       })
       .join("");
     const all = `<button type="button" class="blog-filters__btn tours-chip is-active" data-tours-filter="${group}" data-value="" aria-pressed="true"><span data-i18n="tours.filter.all">All</span></button>`;
-    return `<div class="blog-filters__group tours-filters__group" role="group" aria-labelledby="tours-filter-${group}"${values.length < 2 ? " hidden" : ""}>
+    return `<div class="fpop__group tours-filters__group" role="group" aria-labelledby="tours-filter-${group}"${values.length < 2 ? " hidden" : ""}>
         <p class="blog-filters__label" id="tours-filter-${group}" data-i18n="${GROUP_LABEL_KEYS[group]}">${group}</p>
         <div class="blog-filters__links tours-filters__links">${all}${buttons}</div>
       </div>`;
   });
-  // The rows sit inside the hero's filter bar, after the type row.
+  // The rows sit in the Filters popup (sections/tours/hero.html).
   return groups.join("\n      ");
 }
 
