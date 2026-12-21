@@ -20,8 +20,9 @@ activities:
 tags:
   - repairs
 hero:
-  src: images/hero.jpg
-  alt: "Map of central Ljubljana with bike repair shops and self-service repair stations"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: A puncture is a job for a repair station. For anything else, phone a shop first."
   credit: Zyflow
   licence: own
 facts:
@@ -106,6 +107,8 @@ South-west of the centre, near Rožna dolina. OpenStreetMap lists Monday to Frid
 ## Self-service repair stations
 
 Our data also has public repair stations with tools and a pump around the city. They are on the map in Zyflow. Use them for a puncture or a loose bolt, and a shop for anything else.
+
+> A puncture is a job for a repair station. For anything else, phone a shop first.
 
 ## Riding out of Ljubljana
 

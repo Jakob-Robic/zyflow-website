@@ -20,8 +20,9 @@ activities:
 tags:
   - repairs
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid središča Ljubljane s kolesarskimi servisi in samopostrežnimi servisnimi postajami"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Predrta zračnica je za servisno postajo. Za vse drugo najprej pokliči servis."
   credit: Zyflow
   licence: own
 facts:
@@ -106,6 +107,8 @@ Jugozahodno od središča, pri Rožni dolini. OpenStreetMap navaja od ponedeljka
 ## Samopostrežne servisne postaje
 
 V naših podatkih so po mestu tudi javne servisne postaje z orodjem in tlačilko. Najdeš jih na zemljevidu v Zyflow. Uporabi jih za predrto zračnico ali zrahljan vijak, za vse drugo pa servis.
+
+> Predrta zračnica je za servisno postajo. Za vse drugo najprej pokliči servis.
 
 ## Iz Ljubljane na pot
 
