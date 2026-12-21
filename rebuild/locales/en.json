@@ -910,6 +910,7 @@
       "lede": "Guides to bike-friendly places, safer rides and what’s new in Zyflow."
     },
     "readStory": "Read story",
+    "showMore": "Show more",
     "readingTime": "{n} min read",
     "updated": "Updated",
     "journalName": "Journal",
@@ -919,7 +920,8 @@
       "type": "Type",
       "activity": "Activity",
       "topic": "Topic",
-      "all": "All"
+      "all": "All",
+      "more": "More filters"
     },
     "empty": "No stories match these filters.",
     "comingSoon": "Stories are on the way.",

@@ -698,7 +698,11 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
   }
 })();
 
-/** Journal hub filters (?country=&region=&type=&act=&topic=). No-JS visitors still see every card. */
+/**
+ * Journal hub: filters (?country=&region=&type=&act=&topic=) and "Show more".
+ * The page ships every story; the script keeps the first rows in view and the
+ * button brings the next ones. No-JS visitors still see every card.
+ */
 (function initBlogFilter() {
   const bar = document.querySelector("[data-blog-filters]");
   const grid = document.querySelector("[data-blog-grid]");
@@ -706,6 +710,9 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
 
   const cards = Array.from(document.querySelectorAll("[data-blog-card]"));
   const empty = document.querySelector("[data-blog-empty]");
+  const more = document.querySelector("[data-blog-more]");
+  const toggle = bar.querySelector("[data-blog-filters-toggle]");
+  const panel = bar.querySelector("[data-blog-filters-more]");
   const state = { country: "all", region: "all", type: "all", act: "all", topic: "all" };
   const params = new URLSearchParams(window.location.search);
   for (const key of Object.keys(state)) {
@@ -713,29 +720,63 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
     if (value) state[key] = value;
   }
 
+  // Whole rows at every width: two rows of four, three of three, six on a phone.
+  function pageSize() {
+    const columns = getComputedStyle(grid).gridTemplateColumns.split(" ").filter(Boolean).length;
+    return { 4: 8, 3: 9, 2: 8 }[columns] || 6;
+  }
+  let limit = more ? pageSize() : Infinity;
+
+  function matches(card) {
+    const listOf = (name) => (card.getAttribute(name) || "").split(/\s+/).filter(Boolean);
+    return (
+      (state.country === "all" || card.getAttribute("data-country") === state.country) &&
+      (state.region === "all" || card.getAttribute("data-region") === state.region) &&
+      (state.type === "all" || card.getAttribute("data-type") === state.type) &&
+      (state.act === "all" || listOf("data-activities").includes(state.act)) &&
+      (state.topic === "all" || listOf("data-tags").includes(state.topic))
+    );
+  }
+
+  function setPanel(open) {
+    if (!toggle || !panel) return;
+    panel.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  /** Returns the cards this pass brought into view. */
   function apply() {
-    let shown = 0;
+    let matched = 0;
+    let inGrid = 0;
+    const revealed = [];
     for (const card of cards) {
-      const listOf = (name) => (card.getAttribute(name) || "").split(/\s+/).filter(Boolean);
-      const ok =
-        (state.country === "all" || card.getAttribute("data-country") === state.country) &&
-        (state.region === "all" || card.getAttribute("data-region") === state.region) &&
-        (state.type === "all" || card.getAttribute("data-type") === state.type) &&
-        (state.act === "all" || listOf("data-activities").includes(state.act)) &&
-        (state.topic === "all" || listOf("data-tags").includes(state.topic));
-      card.hidden = !ok;
-      if (ok) shown += 1;
+      const ok = matches(card);
+      if (ok) matched += 1;
+      if (!grid.contains(card)) {
+        card.hidden = !ok;
+        continue;
+      }
+      if (ok) inGrid += 1;
+      const show = ok && inGrid <= limit;
+      if (show && card.hidden) revealed.push(card);
+      card.hidden = !show;
     }
-    if (empty) empty.hidden = shown !== 0;
+    if (empty) empty.hidden = matched !== 0;
+    if (more) more.hidden = inGrid <= limit;
     bar.querySelectorAll("[data-blog-filter]").forEach((btn) => {
       const group = btn.getAttribute("data-blog-filter");
       const on = (btn.getAttribute("data-value") || "all") === state[group];
       btn.classList.toggle("is-active", on);
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
+    return revealed;
   }
 
   bar.addEventListener("click", (event) => {
+    if (toggle && event.target.closest("[data-blog-filters-toggle]")) {
+      setPanel(toggle.getAttribute("aria-expanded") !== "true");
+      return;
+    }
     const btn = event.target.closest("[data-blog-filter]");
     if (!btn || !bar.contains(btn)) return;
     const group = btn.getAttribute("data-blog-filter");
@@ -747,9 +788,25 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
     }
     const query = next.toString();
     history.replaceState(null, "", query ? `${window.location.pathname}?${query}` : window.location.pathname);
+    if (more) limit = pageSize();
     apply();
   });
 
+  if (more) {
+    more.addEventListener("click", () => {
+      limit += pageSize();
+      const revealed = apply();
+      // Keyboard and screen-reader users carry on from the first new story.
+      const link = revealed.length ? revealed[0].querySelector("a[href]") : null;
+      if (link) link.focus({ preventScroll: true });
+    });
+  }
+
+  // A filter chosen in a closed group (from a shared link) must be in view.
+  if (panel) {
+    const inPanel = Array.from(panel.querySelectorAll("[data-blog-filter]")).map((btn) => btn.getAttribute("data-blog-filter"));
+    setPanel(inPanel.some((group) => state[group] && state[group] !== "all"));
+  }
   apply();
 })();
 

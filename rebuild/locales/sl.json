@@ -910,6 +910,7 @@
       "lede": "Vodniki po kolesarjem prijaznih krajih, nasveti za varnejše vožnje in novosti v Zyflowu."
     },
     "readStory": "Preberi zgodbo",
+    "showMore": "Pokaži več",
     "readingTime": "{n} min branja",
     "updated": "Posodobljeno",
     "journalName": "Dnevnik",
@@ -919,7 +920,8 @@
       "type": "Vrsta",
       "activity": "Aktivnost",
       "topic": "Tema",
-      "all": "Vse"
+      "all": "Vse",
+      "more": "Več filtrov"
     },
     "empty": "Nobena zgodba ne ustreza tem filtrom.",
     "comingSoon": "Članki v slovenščini še prihajajo.",

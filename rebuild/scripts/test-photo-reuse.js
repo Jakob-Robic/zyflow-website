@@ -33,7 +33,7 @@ const REPO = path.join(__dirname, "..", "..");
 /** Site-wide chrome inside <main>: the same on every page, not a page's content (the app banner, store badges, EU logos, the social video strip). */
 const CHROME = ".app-banner, .phone, .store-badge, .eu-logos, .social__videos";
 /** Cards and tiles: a photo inside one of these that links to another page of ours stands for that page. */
-const CARD = "article.tour-card, a.cat-card, a.hero__slide, figure.region-mosaic__cell, article.blog-story, article.blog-feature, article.journal__story";
+const CARD = "article.tour-card, a.cat-card, a.hero__slide, figure.region-mosaic__cell, article.blog-story, article.blog-card, article.blog-feature, article.journal__story";
 /**
  * The company pages share the brand's own photography (riders on alpine roads), chosen with the
  * designer; they are not town or route content. A photo shown only on these pages is allowed.
