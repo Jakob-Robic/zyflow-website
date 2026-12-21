@@ -712,7 +712,24 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
     if (!open || !panel) return;
     const phone = window.matchMedia("(max-width: 720px)");
 
+    // On a phone the sheet moves to the end of <body> while open, so no section's stacking
+    // or reveal animation can cover or carry it; it goes back into place when it closes.
+    const home = document.createComment("fpop");
+    root.insertBefore(home, panel);
+    function place(sheet) {
+      if (sheet && panel.parentElement !== document.body) {
+        if (scrim) document.body.appendChild(scrim);
+        document.body.appendChild(panel);
+        panel.classList.add("fpop__panel--sheet");
+      } else if (!sheet && panel.parentElement === document.body) {
+        if (scrim) root.insertBefore(scrim, home);
+        root.insertBefore(panel, home);
+        panel.classList.remove("fpop__panel--sheet");
+      }
+    }
+
     function setOpen(on, { focus = true } = {}) {
+      place(on && phone.matches);
       panel.hidden = !on;
       if (scrim) scrim.hidden = !on;
       open.setAttribute("aria-expanded", on ? "true" : "false");
@@ -727,13 +744,22 @@ document.querySelectorAll(".faq__q").forEach((btn) => {
 
     open.addEventListener("click", () => setOpen(panel.hidden));
     if (scrim) scrim.addEventListener("click", () => setOpen(false));
-    root.querySelectorAll("[data-fpop-show]").forEach((btn) => btn.addEventListener("click", () => setOpen(false)));
+    // "Show N" closes and brings the first results into view (a short list can leave the page scrolled past them).
+    root.querySelectorAll("[data-fpop-show]").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        setOpen(false);
+        const top = root.getBoundingClientRect().top;
+        if (top < 0 || top > window.innerHeight * 0.6) window.scrollTo({ top: window.scrollY + top - 120 });
+      })
+    );
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && !panel.hidden) setOpen(false);
     });
     // A click anywhere else closes the panel (the page stays as filtered).
     document.addEventListener("click", (event) => {
-      if (!panel.hidden && !root.contains(event.target)) setOpen(false, { focus: false });
+      if (panel.hidden || root.contains(event.target) || panel.contains(event.target)) return;
+      if (scrim && event.target === scrim) return;
+      setOpen(false, { focus: false });
     });
     phone.addEventListener("change", () => {
       if (!panel.hidden) setOpen(false, { focus: false });
@@ -781,6 +807,10 @@ function fpopSetCount(root, active) {
   const empty = document.querySelector("[data-blog-empty]");
   const more = document.querySelector("[data-blog-more]");
   const pop = bar.querySelector("[data-fpop]");
+  const popPanel = pop ? pop.querySelector("[data-fpop-panel]") : null;
+  // Every chip and Clear, also while the phone sheet sits at the end of <body>.
+  const inFilters = (node) => bar.contains(node) || (popPanel && popPanel.contains(node));
+  const chips = () => Array.from(document.querySelectorAll("[data-blog-filter]")).filter(inFilters);
   const state = { country: "all", region: "all", type: "all", act: "all", topic: "all" };
   // A shared link keeps working for every tag, also one the popup no longer lists (?topic=gear).
   const params = new URLSearchParams(window.location.search);
@@ -826,14 +856,14 @@ function fpopSetCount(root, active) {
     }
     if (empty) empty.hidden = matched !== 0;
     if (more) more.hidden = inGrid <= limit;
-    bar.querySelectorAll("[data-blog-filter]").forEach((btn) => {
+    chips().forEach((btn) => {
       const group = btn.getAttribute("data-blog-filter");
       const on = (btn.getAttribute("data-value") || "all") === state[group];
       btn.classList.toggle("is-active", on);
       btn.setAttribute("aria-pressed", on ? "true" : "false");
     });
     if (pop) {
-      const show = pop.querySelector("[data-fpop-show]");
+      const show = popPanel && popPanel.querySelector("[data-fpop-show]");
       if (show) show.textContent = fpopShowLabel(pop, matched);
       fpopSetCount(pop, Object.keys(state).filter((key) => key !== "type" && state[key] !== "all").length);
     }
@@ -849,12 +879,13 @@ function fpopSetCount(root, active) {
     history.replaceState(null, "", query ? `${window.location.pathname}?${query}` : window.location.pathname);
   }
 
-  bar.addEventListener("click", (event) => {
+  document.addEventListener("click", (event) => {
+    if (!inFilters(event.target)) return;
     if (event.target.closest("[data-fpop-clear]")) {
       for (const key of Object.keys(state)) state[key] = "all";
     } else {
       const btn = event.target.closest("[data-blog-filter]");
-      if (!btn || !bar.contains(btn)) return;
+      if (!btn) return;
       const group = btn.getAttribute("data-blog-filter");
       if (!group || !Object.prototype.hasOwnProperty.call(state, group)) return;
       state[group] = btn.getAttribute("data-value") || "all";

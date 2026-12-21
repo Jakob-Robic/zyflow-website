@@ -185,7 +185,8 @@
       if (more) more.hidden = matching <= shown;
       // The Filters popup (home.js): "Show N routes" and how many of its filters are on.
       if (pop && typeof win.fpopShowLabel === "function") {
-        var show = pop.querySelector("[data-fpop-show]");
+        var show = doc.getElementById("tours-filters-pop");
+        show = show && show.querySelector("[data-fpop-show]");
         if (show) show.textContent = win.fpopShowLabel(pop, matching);
         win.fpopSetCount(
           pop,

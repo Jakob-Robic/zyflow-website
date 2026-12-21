@@ -386,8 +386,39 @@
 }
 
 @media (max-width: 720px) {
+  /* One row: the types scroll sideways (fading at the edge), Filters stays at the end. */
+  .blog-filters,
+  .blog-filters.tours-filterbar {
+    flex-wrap: nowrap;
+    gap: var(--space-gap-3);
+  }
+
+  .blog-filters > .blog-filters__links,
+  .blog-filters.tours-filterbar > .blog-filters__links.tours-filters__links {
+    flex: 1 1 auto;
+    min-width: 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    margin: -2px 0 -2px -2px;
+    padding: 2px var(--space-gap-6) 2px 2px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+  }
+
+  .blog-filters > .blog-filters__links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .blog-filters > .blog-filters__links > .blog-filters__btn {
+    flex: none;
+    white-space: nowrap;
+  }
+
   .fpop {
     position: static;
+    flex: none;
   }
 
   .fpop__scrim {
@@ -465,6 +496,7 @@
   html.fpop-sheet-open body {
     overflow: hidden;
   }
+
 }
 
 /*
