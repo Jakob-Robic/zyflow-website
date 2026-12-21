@@ -20,8 +20,9 @@ tags:
   - planning
   - safety
 hero:
-  src: images/hero.jpg
-  alt: "Map of the Sava valley in Gorenjska with the campsites along the Sava Cycle Route"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Plan the night first, then the ride to it."
   credit: Zyflow
   licence: own
 facts:

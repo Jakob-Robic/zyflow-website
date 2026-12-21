@@ -19,8 +19,9 @@ tags:
   - planning
   - borders
 hero:
-  src: images/hero.jpg
-  alt: "Map of the bike bus links from Udine to Grado and from Trieste to Poreč"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: On FlixBus, an e-bike stays home. On the train, it rides."
   credit: Zyflow
   licence: own
 facts:

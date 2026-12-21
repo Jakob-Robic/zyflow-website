@@ -18,8 +18,9 @@ tags:
   - stays
   - safety
 hero:
-  src: images/hero.jpg
-  alt: "Map of Lake Bled and Žirovnica with the campsite and stays along the cycle routes"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Ask where to charge before you book, not at reception at nine in the evening."
   credit: Zyflow
   licence: own
 facts:

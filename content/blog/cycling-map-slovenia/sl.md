@@ -19,8 +19,9 @@ tags:
   - planning
   - cycle-paths
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Slovenije s Savsko, Dravsko kolesarsko potjo in Parenzano"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Drugi zemljevidi pokažejo, kje voziš. Naš pokaže, kje se ustaviš."
   credit: Zyflow
   licence: own
 facts:

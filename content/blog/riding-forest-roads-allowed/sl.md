@@ -19,8 +19,9 @@ tags:
   - safety
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid označenih makadamskih in gorskokolesarskih tur po gozdovih južno od Tržiča"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Gozdna cesta je tvoja. Pot je tvoja samo, če je označena."
   credit: Zyflow
   licence: own
 facts:

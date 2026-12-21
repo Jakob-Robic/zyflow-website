@@ -21,8 +21,9 @@ tags:
   - gear
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Map of the border crossings into Gorenjska from Italy and Austria at Rateče, Korensko sedlo and Ljubelj"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Measure from the bumper to the last pedal: past 1 m, the panel goes on."
   credit: Zyflow
   licence: own
 facts:

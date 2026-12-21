@@ -20,8 +20,9 @@ tags:
   - planning
   - safety
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid doline Save na Gorenjskem s kampi ob Savski kolesarski poti"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Najprej načrtuj noč, nato vožnjo do nje."
   credit: Zyflow
   licence: own
 facts:

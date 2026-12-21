@@ -20,8 +20,9 @@ tags:
   - charging
   - repairs
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Gorenjske od Kranja do Bleda z nastanitvami s kolesarnico ob poteh Ločanka in Blejčanka"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Kolesarnica potrebuje vrata, ki se zaklenejo, suh pod, nekaj vtičnic in red."
   credit: Zyflow
   licence: own
 facts:

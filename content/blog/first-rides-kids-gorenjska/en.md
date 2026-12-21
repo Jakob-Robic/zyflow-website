@@ -20,8 +20,9 @@ tags:
   - first-rides
   - safety
 hero:
-  src: images/hero.jpg
-  alt: "Map of Gorenjska with easy family loops at Križe near Tržič and the Sava valley path near Kranjska Gora"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: For children, count the climb before the kilometres."
   credit: Zyflow
   licence: own
 facts:

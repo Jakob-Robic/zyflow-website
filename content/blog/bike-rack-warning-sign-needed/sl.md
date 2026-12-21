@@ -21,8 +21,9 @@ tags:
   - gear
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid mejnih prehodov na Gorenjsko iz Italije in Avstrije pri Ratečah, na Korenskem sedlu in Ljubelju"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Izmeri od odbijača do zadnjega pedala: nad 1 m gre tabla gor."
   credit: Zyflow
   licence: own
 facts:

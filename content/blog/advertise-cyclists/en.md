@@ -20,8 +20,9 @@ tags:
   - cafes
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Map of Gorenjska with cafés and stays marked along the Ločanka and Prelaz Ljubelj routes"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Riders choose the stop before they set off. Be in the plan, not on the billboard."
   credit: Zyflow
   licence: own
 facts:

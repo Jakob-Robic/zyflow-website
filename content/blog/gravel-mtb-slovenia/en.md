@@ -19,8 +19,9 @@ tags:
   - gear
   - safety
 hero:
-  src: images/hero.jpg
-  alt: "Map of Slovenia with the marked mountain bike areas on Pohorje and around Kranjska Gora"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: In Slovenia the trail you may ride is the one with a bike sign. Choose the bike for those."
   credit: Zyflow
   licence: own
 facts:

@@ -19,8 +19,9 @@ tags:
   - weather
   - stays
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Slovenije od Kranjske Gore in Bleda do Bovca in obale pri Portorožu, kraji iz načrta sezone"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Obala je pripravljena aprila, doline maja, Alpe junija."
   credit: Zyflow
   licence: own
 facts:

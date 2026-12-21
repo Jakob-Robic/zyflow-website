@@ -19,8 +19,9 @@ tags:
   - planning
   - cycle-paths
 hero:
-  src: images/hero.jpg
-  alt: "Map of Slovenia with the Sava, Drava and Parenzana cycle routes drawn across it"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Other maps show where to ride. Ours shows where to stop."
   credit: Zyflow
   licence: own
 facts:

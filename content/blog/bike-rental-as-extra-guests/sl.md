@@ -19,8 +19,9 @@ tags:
   - repairs
   - charging
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid okolice Bleda z označenim hotelom, izposojo koles in potjo Blejčanka"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Preštej vtičnice, preden prešteješ kolesa."
   credit: Zyflow
   licence: own
 facts:

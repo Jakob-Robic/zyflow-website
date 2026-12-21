@@ -20,8 +20,9 @@ tags:
   - planning
   - stays
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid mreže poti okoli Tržiča s Prelazom Ljubelj, Dobrčo, Planino pod Košuto, Tržič–Jezersko, Udinim borštom in Rožnovensko potjo"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: En vir za poti, prikazan na strani vsakega partnerja."
   credit: Zyflow
   licence: own
 facts:

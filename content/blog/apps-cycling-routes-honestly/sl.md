@@ -20,8 +20,9 @@ tags:
   - planning
   - charging
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Gorenjske z izbranimi turami Zyflow okoli Kranja, Tržiča in Jezerskega"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Pot nariši v katerikoli aplikaciji. Postanke načrtuj, preden greš."
   credit: Zyflow
   licence: own
 facts:

@@ -20,8 +20,9 @@ tags:
   - stays
   - trains
 hero:
-  src: images/hero.jpg
-  alt: "Map of Slovenia's long cycle routes, from the Alps in Gorenjska to the Drava in the east"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Plan the route around the beds you can still get, not the other way round."
   credit: Zyflow
   licence: own
 facts:

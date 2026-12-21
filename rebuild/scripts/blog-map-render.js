@@ -8,7 +8,8 @@
  * optional "frame": {"center", "radiusKm"} frames a part of the routes, so posts sharing a route
  * still get their own image
  * and writes content/blog/<key>/images/hero.jpg (1800 x 1000). Posts whose hero is a
- * photo (hero.licence other than "own") are skipped.
+ * photo (hero.licence other than "own") or a statement cover (hero.src other than
+ * images/hero.jpg, see blog-cover-render.js) are skipped.
  *
  * Needs playwright-core and a Playwright Chromium; it is not a site dependency, so
  * point PLAYWRIGHT_CORE at an install, e.g.
@@ -57,7 +58,8 @@ function line(slug) {
 function isPhotoHero(key) {
   const md = fs.readFileSync(path.join(BLOG, key, "en.md"), "utf8");
   const hero = /\nhero:\n((?:  .*\n)+)/.exec(md);
-  return Boolean(hero && /licence:\s*(?!own\b)\S+/.test(hero[1]));
+  if (!hero) return false;
+  return /licence:\s*(?!own\b)\S+/.test(hero[1]) || !/src:\s*images\/hero\.jpg\b/.test(hero[1]);
 }
 
 const PAGE = `<!doctype html><html><head><meta charset="utf-8">

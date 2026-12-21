@@ -18,8 +18,9 @@ tags:
   - range
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Map of Bled and Lesce with the cycle routes towards Bohinj and Kranjska Gora"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Charge before the climb, not after it."
   credit: Zyflow
   licence: own
 facts:

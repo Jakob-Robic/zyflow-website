@@ -531,6 +531,16 @@ function heroCredit(hero, licenceLabel) {
   return `${credit} · ${licence}`;
 }
 
+// Square-cropped cards use the hero's optional square version (statement covers carry text).
+function cardImage(post) {
+  return publicImage(post.translationKey, (post.hero && post.hero.card) || post.hero.src);
+}
+
+// Statement covers sit on the page's own sand, so their frames get a hairline.
+function coverClass(post) {
+  return post.hero && post.hero.card ? " is-cover" : "";
+}
+
 function publicImage(translationKey, src) {
   return `./assets/images/blog/${translationKey}/${path.basename(src)}`;
 }
@@ -1082,6 +1092,11 @@ function validateRelations(posts, authors, taxonomy, errors, warnings, today) {
     )) {
       fail(problem);
     }
+    if (post.hero && post.hero.card !== undefined) {
+      const card = String(post.hero.card || "");
+      const abs = /^images\/[A-Za-z0-9._-]+$/.test(card) ? resolveInside(post.dir, card) : "";
+      if (!abs || !fs.existsSync(abs)) fail(`hero: card must be a file under images/ (${card})`);
+    }
     if (post.ogImage) {
       const abs = resolveInside(post.dir, post.ogImage);
       if (!abs || !fs.existsSync(abs)) fail("ogImage file does not exist");
@@ -1347,7 +1362,7 @@ function storyCard(post, messages) {
   const typeLabel = labelOf(catalog.taxonomy.types, post.type, post.lang);
   const where = placeLabel(post, post.lang);
   return `<article class="blog-story" ${cardData(post)}>
-  <a class="blog-story__media" href="./blog/${esc(post.slug)}.html"><img src="${esc(publicImage(post.translationKey, post.hero.src))}" alt="${esc(post.hero.alt)}" /></a>
+  <a class="blog-story__media${coverClass(post)}" href="./blog/${esc(post.slug)}.html"><img src="${esc(cardImage(post))}" alt="${esc(post.hero.alt)}" /></a>
   <div class="blog-story__body">
     <p class="blog-story__tag"><span class="motif" aria-hidden="true"></span><span>${esc(typeLabel)}</span></p>
     <h3 class="blog-story__title"><a href="./blog/${esc(post.slug)}.html">${esc(post.title)}</a></h3>
@@ -1431,7 +1446,7 @@ function renderBlogHub(locale, messages, options = {}) {
   const cards = posts.filter((post) => !feature || post.translationKey !== feature.translationKey);
   const featureHtml = feature
     ? `<article class="blog-feature" ${cardData(feature)}>
-        <a class="blog-feature__media" href="./blog/${esc(feature.slug)}.html"><img src="${esc(publicImage(feature.translationKey, feature.hero.src))}" alt="${esc(feature.hero.alt)}" /></a>
+        <a class="blog-feature__media${coverClass(feature)}" href="./blog/${esc(feature.slug)}.html"><img src="${esc(cardImage(feature))}" alt="${esc(feature.hero.alt)}" /></a>
         <div class="blog-feature__body">
           <p class="blog-feature__tag"><span class="motif" aria-hidden="true"></span><span>${esc(labelOf(catalog.taxonomy.types, feature.type, locale))}</span></p>
           <h2 class="blog-feature__title"><a href="./blog/${esc(feature.slug)}.html">${esc(feature.title)}</a></h2>
@@ -1572,7 +1587,7 @@ function renderBlogPost(page, locale, messages, options = {}) {
             <span>${esc(fill(messages, "blog.readingTime", { n: post.readingMinutes }))}</span>
           </p>
         </header>
-        <figure class="post-hero">
+        <figure class="post-hero${/(^|\/)cover-[a-z]{2}\.jpg$/.test(post.hero.src) ? " post-hero--cover" : ""}">
           <div class="tour-hero__media"><img src="${esc(publicImage(post.translationKey, post.hero.src))}" alt="${esc(post.hero.alt)}" /></div>
           <figcaption class="post-figure__credit">${heroCredit(post.hero, heroLicence)}</figcaption>
         </figure>
@@ -1624,7 +1639,7 @@ function renderHomeJournal(locale, messages) {
       const divider = index ? `<div class="journal__divider" aria-hidden="true"></div>` : "";
       const typeLabel = labelOf(catalog.taxonomy.types, post.type, locale);
       return `${divider}<article class="journal__story">
-        <img src="${esc(publicImage(post.translationKey, post.hero.src))}" alt="${esc(post.hero.alt)}" />
+        <img class="${coverClass(post).trim()}" src="${esc(cardImage(post))}" alt="${esc(post.hero.alt)}" />
         <div class="journal__story-body">
           <div class="journal__tag"><span class="motif" aria-hidden="true"></span><span>${esc(typeLabel)}</span></div>
           <h3><a href="./blog/${esc(post.slug)}.html">${esc(post.title)}</a></h3>

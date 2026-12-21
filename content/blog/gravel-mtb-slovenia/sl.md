@@ -19,8 +19,9 @@ tags:
   - gear
   - safety
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Slovenije z označenimi območji za gorsko kolesarjenje na Pohorju in okoli Kranjske Gore"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: V Sloveniji smeš voziti po poti s kolesarsko oznako. Za te poti izberi kolo."
   credit: Zyflow
   licence: own
 facts:

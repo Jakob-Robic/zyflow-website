@@ -17,8 +17,9 @@ tags:
   - charging
   - cafes
 hero:
-  src: images/hero.jpg
-  alt: "Map of the area around Bled with cafés and restaurants that offer e-bike charging along the Blejčanka route"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: The rider brings the charger. You provide the socket and a reason to stay an hour."
   credit: Zyflow
   licence: own
 facts:

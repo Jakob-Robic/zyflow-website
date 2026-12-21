@@ -17,8 +17,9 @@ tags:
   - charging
   - cafes
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid okolice Bleda s kavarnami in gostilnami, kjer lahko napolniš e-kolo, ob poti Blejčanka"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Polnilnik prinese kolesar. Ti mu daš vtičnico in razlog, da ostane eno uro."
   credit: Zyflow
   licence: own
 facts:

@@ -19,8 +19,9 @@ tags:
   - weather
   - stays
 hero:
-  src: images/hero.jpg
-  alt: "Map of Slovenia from Kranjska Gora and Bled to Bovec and the coast at Portorož, the places named in the season plan"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: The coast is ready in April, the valleys in May, the Alps in June."
   credit: Zyflow
   licence: own
 facts:

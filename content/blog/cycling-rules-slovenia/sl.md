@@ -20,8 +20,9 @@ tags:
   - planning
   - family
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid kolesarske poti ob Savi čez Gorenjsko od Kranjske Gore do Kranja"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Kolesarski pas, če obstaja, kolona, če ga ni."
   credit: Zyflow
   licence: own
 facts:

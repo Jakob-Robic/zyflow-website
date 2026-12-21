@@ -20,8 +20,9 @@ tags:
   - planning
   - charging
 hero:
-  src: images/hero.jpg
-  alt: "Map of Gorenjska with the featured Zyflow routes around Kranj, Tržič and Jezersko"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Plan the line in one app if you like. Plan the stops before you leave."
   credit: Zyflow
   licence: own
 facts:

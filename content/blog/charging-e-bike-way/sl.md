@@ -18,8 +18,9 @@ tags:
   - range
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Bleda in Lesc s kolesarskimi potmi proti Bohinju in Kranjski Gori"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Polni pred vzponom, ne po njem."
   credit: Zyflow
   licence: own
 facts:

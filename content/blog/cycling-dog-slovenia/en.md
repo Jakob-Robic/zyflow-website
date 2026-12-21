@@ -20,8 +20,9 @@ tags:
   - planning
   - weather
 hero:
-  src: images/hero.jpg
-  alt: "Map of Lake Bohinj and the Bohinj cycle route from Bohinjska Bistrica to Ukanc"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: A lead in the pocket, water for two, and the ride done before noon."
   credit: Zyflow
   licence: own
 facts:

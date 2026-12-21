@@ -19,8 +19,9 @@ tags:
   - stays
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Map of Bled and Kranj with the Blejčanka and Ločanka routes and the cafés and bike shops near a hotel"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: A good map answers one question: where can I go from here?"
   credit: Zyflow
   licence: own
 facts:
