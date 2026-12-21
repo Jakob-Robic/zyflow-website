@@ -432,7 +432,8 @@ function renderFacts(post, messages) {
   add("eat", facts.eat);
   add("sleep", facts.sleep);
   add("charge", facts.charge);
-  if (!rows.length) return "";
+  // A lone fact (a rules post's "Season: all year") is not worth a strip of its own.
+  if (rows.length < 2) return "";
   return `<aside class="post-facts"><dl>${rows.join("")}</dl></aside>`;
 }
 
@@ -487,11 +488,6 @@ function renderAppAside(messages) {
     <p class="tour-aside__note">${esc(t(messages, "guides.cta.note"))}</p>
   </div>
 </aside>`;
-}
-
-function renderHowWeMade(post, messages) {
-  if (!post.howWeMade) return "";
-  return `<aside class="post-note"><p class="post-note__label">${esc(t(messages, "blog.howWeMade"))}</p><p class="post-note__text">${esc(post.howWeMade)}</p></aside>`;
 }
 
 function authorVisible(author, locale) {
@@ -1358,11 +1354,12 @@ function cardData(post) {
   return `data-blog-card data-country="${esc(post.country)}" data-region="${esc(post.region)}" data-type="${esc(post.type)}" data-activities="${esc((post.activities || []).join(" "))}" data-tags="${esc((post.tags || []).join(" "))}"`;
 }
 
-function storyCard(post, messages) {
+// wide: the related-stories card, whose 16:10 picture takes the wide hero, not the square card.
+function storyCard(post, messages, { wide = false } = {}) {
   const typeLabel = labelOf(catalog.taxonomy.types, post.type, post.lang);
   const where = placeLabel(post, post.lang);
   return `<article class="blog-story" ${cardData(post)}>
-  <a class="blog-story__media${coverClass(post)}" href="./blog/${esc(post.slug)}.html"><img src="${esc(cardImage(post))}" alt="${esc(post.hero.alt)}" /></a>
+  <a class="blog-story__media${coverClass(post)}" href="./blog/${esc(post.slug)}.html"><img src="${esc(wide ? publicImage(post.translationKey, post.hero.src) : cardImage(post))}" alt="${esc(post.hero.alt)}" /></a>
   <div class="blog-story__body">
     <p class="blog-story__tag"><span class="motif" aria-hidden="true"></span><span>${esc(typeLabel)}</span></p>
     <h3 class="blog-story__title"><a href="./blog/${esc(post.slug)}.html">${esc(post.title)}</a></h3>
@@ -1509,7 +1506,7 @@ function renderPostList(posts, messages, title, more) {
   return `<section class="tour-more section post-more">
   <div class="container">
     <div class="tour-more__head"><h2 class="tour-more__title">${esc(title)}</h2>${link}</div>
-    <div class="blog-grid">${posts.map((post) => storyCard(post, messages)).join("\n")}</div>
+    <div class="blog-grid">${posts.map((post) => storyCard(post, messages, { wide: true })).join("\n")}</div>
   </div>
 </section>`;
 }
@@ -1599,7 +1596,7 @@ function renderBlogPost(page, locale, messages, options = {}) {
     <div class="container tour-body__layout">
       <div class="post-main">
         <div class="article__body">${parsed.html}</div>
-        <div class="post-end">${renderHowWeMade(post, messages)}${author ? renderAuthorBox(author, locale, messages, `./blog/author/${author.id}.html`) : ""}</div>
+        <div class="post-end">${author ? renderAuthorBox(author, locale, messages, `./blog/author/${author.id}.html`) : ""}</div>
       </div>
       ${renderAppAside(messages)}
     </div>
@@ -1699,7 +1696,7 @@ function renderStyleguide(messages, options = {}) {
   })}
   <div class="adventures__grid">${card}</div>
   ${renderFaq([{ q: "Where do I charge?", aHtml: "<p>Look for a café socket before the climb.</p>", aText: "" }], messages)}
-  <div class="post-end">${renderHowWeMade(sample, messages)}${renderAuthorBox(author, "en", messages, "/blog/author/jakob-robic")}</div>
+  <div class="post-end">${renderAuthorBox(author, "en", messages, "/blog/author/jakob-robic")}</div>
   ${renderAppCta(messages)}
 </section>`;
 }
