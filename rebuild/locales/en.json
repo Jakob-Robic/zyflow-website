@@ -62,7 +62,7 @@
       },
       "business": {
         "title": "For businesses: free listing and bike maps | Zyflow",
-        "description": "List your stay, café, restaurant or bike shop on the Zyflow cycling map for free. Live in 8 countries. The bike map for stays opens soon."
+        "description": "List your stay, café, restaurant or bike shop on the Zyflow cycling map for free. Live in 8 countries. Bike maps for stays start at €19 a month, billed yearly."
       },
       "press": {
         "title": "Press and investors | Zyflow",
@@ -190,7 +190,7 @@
       },
       "business-stays": {
         "title": "For stays: a cycling guide for your guests | Zyflow",
-        "description": "Give your guests rides from your door, coffee stops and bike repair nearby. The listing in the Zyflow app is free; a bike map for your website opens soon."
+        "description": "Give your guests rides from your door, coffee stops and bike repair nearby. Free listing in the Zyflow app; a bike map for your website from €19 a month."
       },
       "proto-business-places": {
         "title": "Zyflow for cafés, restaurants and bike shops",
@@ -219,6 +219,10 @@
       "business-faq": {
         "title": "FAQ for hotels, cafés and tourism boards | Zyflow",
         "description": "Short answers for stays, cafés, bike shops and tourism boards: listing your place, the bike map for your website, legal and support."
+      },
+      "business-pricing": {
+        "title": "Prices for hotels, hostels and campsites | Zyflow",
+        "description": "Bike map for your stay: Start, Plus and Pro, priced per place, plus VAT. 14 days free, cancel any time. The listing in the Zyflow app is free."
       }
     }
   },
@@ -1211,7 +1215,7 @@
       "items": [
         {
           "q": "What is free and what is paid?",
-          "a": "Your listing on the Zyflow map is free for every place. Stays can add a bike map for their own website; that is a paid plan, opening soon."
+          "a": "Your listing on the Zyflow map is free for every place. Stays can add a bike map for their own website; that is a paid plan from €19 a month, billed yearly."
         },
         {
           "q": "Is my place already on Zyflow?",
@@ -1359,7 +1363,7 @@
       "sub": "Rides from your door, coffee stops and bike repair along the way. On your website, at reception and in the Zyflow app.",
       "cta": "List your place",
       "micro0": "Free listing",
-      "micro1": "Bike map opening soon"
+      "micro1": "Bike map: 14 days free"
     },
     "day": {
       "title": "A guest’s day",
@@ -1429,8 +1433,8 @@
           "Map + list, place carousel, route card or full page",
           "A page of its own, QR codes and guest statistics"
         ],
-        "price": "Opening soon",
-        "cta": "Ask about it"
+        "price": "From €19 / month",
+        "cta": "See prices"
       }
     },
     "widgets": {
@@ -1509,7 +1513,7 @@
           "items": [
             {
               "q": "What does it cost?",
-              "a": "The listing is free. The bike map for your website is a paid plan, opening soon."
+              "a": "The listing is free. The bike map for your website starts at €19 a month, billed yearly. <a class=\"link\" href=\"./business/stays/pricing.html\">See prices</a>."
             },
             {
               "q": "Will this bring me more bookings?",
@@ -3123,5 +3127,95 @@
       "gtitle6": "Tourism boards",
       "none": "No question matches. <a class=\"link link--arrow\" href=\"./contact.html#message\">Ask us</a>"
     }
+  },
+  "businessPricing": {
+    "head": {
+      "eyebrow": "Zyflow for hotels, hostels and campsites",
+      "title": "Prices",
+      "sub": "Per place. 14 days free. Cancel any time.",
+      "crumb": "Prices"
+    },
+    "bill": {
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "save": "Save 50%",
+      "aria": "Billed yearly"
+    },
+    "perMonth": " / month",
+    "billedMonthly": "Billed monthly · + VAT",
+    "pill": "First 20 · launch price",
+    "tableAria": "Plans",
+    "included": "Included",
+    "seeAll": "See everything included",
+    "tiers": [
+      {
+        "who": "For guesthouses & apartments",
+        "billedYearly": "Billed yearly · €228 + VAT",
+        "cta": "Try Start free"
+      },
+      {
+        "who": "For hotels",
+        "billedYearly": "Billed yearly · €228 + VAT",
+        "cta": "Try Plus free"
+      },
+      {
+        "who": "For resorts & large hotels",
+        "billedYearly": "Billed yearly · €708 + VAT",
+        "cta": "Try Pro free"
+      }
+    ],
+    "values": {
+      "unl": "Unlimited",
+      "all4": "All 4",
+      "all11": "All 11",
+      "monthly": "Monthly totals",
+      "full": "Full",
+      "logo": "Logo",
+      "text": "Text",
+      "hide": "Can hide",
+      "yes": "Yes"
+    },
+    "rows": [
+      "Rides",
+      "Places on the map",
+      "Widgets, map page, reception QR",
+      "Languages",
+      "QR codes for rooms",
+      "Guest statistics",
+      "Zyflow credit",
+      "Own domain, setup call"
+    ],
+    "note": "Prices per place, plus VAT · Card · Several properties or a destination? <a class=\"link\" href=\"./contact.html#message\">Talk to us</a>",
+    "listing": {
+      "eyebrow": "In the Zyflow app",
+      "title": "Listing · Free",
+      "cta": "List your place"
+    },
+    "faq": {
+      "title": "Price questions",
+      "items": [
+        {
+          "q": "What happens after 14 days?",
+          "a": "Your plan starts and your card is charged. Cancel before then and you pay nothing. One trial per place."
+        },
+        {
+          "q": "What is First 20?",
+          "a": "The first 20 places get Plus for €228 a year instead of €348, with a setup call. The price stays as long as you do."
+        },
+        {
+          "q": "Can I change plan later?",
+          "a": "Yes, any time in the portal. The difference is settled on your next invoice."
+        },
+        {
+          "q": "What happens if I cancel?",
+          "a": "Your map runs to the end of the paid period, then pauses. Your setup stays 60 days, then it is deleted."
+        },
+        {
+          "q": "Do I get an invoice?",
+          "a": "Yes. Every payment has a VAT invoice in the portal."
+        }
+      ]
+    },
+    "terms": "<a class=\"link\" href=\"./legal-pages/terms.html#15-business-users-partner-portal-and-zyflow-for-businesses\">Terms for businesses</a>"
   }
 }
