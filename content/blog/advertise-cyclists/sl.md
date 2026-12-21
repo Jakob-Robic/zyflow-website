@@ -20,8 +20,9 @@ tags:
   - cafes
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Gorenjske s kavarnami in nastanitvami ob poteh Ločanka in Prelaz Ljubelj"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Kolesar postanek izbere, preden se odpelje. Bodi v njegovem načrtu, ne na jumbo plakatu."
   credit: Zyflow
   licence: own
 facts:

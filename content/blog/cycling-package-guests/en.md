@@ -19,8 +19,9 @@ tags:
   - stays
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Map of the Blejčanka loop from Kranj around Bled with a guesthouse marked at its start"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Build the package from what you can deliver every day, not from what sounds good on a brochure."
   credit: Zyflow
   licence: own
 facts:

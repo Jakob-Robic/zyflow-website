@@ -20,8 +20,9 @@ tags:
   - planning
   - weather
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Bohinjskega jezera in bohinjske kolesarske poti od Bohinjske Bistrice do Ukanca"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Povodec v žepu, voda za oba in tura končana pred poldnevom."
   credit: Zyflow
   licence: own
 facts:

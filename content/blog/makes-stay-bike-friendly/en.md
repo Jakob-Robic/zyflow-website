@@ -19,8 +19,9 @@ tags:
   - stays
   - charging
 hero:
-  src: images/hero.jpg
-  alt: "Map of Gorenjska around Bled and Kranj with bike-friendly stays marked along the Blejčanka route"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: The bike room is the first thing riders ask about and the hardest thing to fake."
   credit: Zyflow
   licence: own
 facts:

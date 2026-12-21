@@ -19,8 +19,9 @@ tags:
   - planning
   - borders
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid avtobusnih povezav za kolesa od Vidma do Gradeža in od Trsta do Poreča"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Na FlixBusu e-kolo ostane doma. Na vlaku se pelje."
   credit: Zyflow
   licence: own
 facts:

@@ -19,8 +19,9 @@ tags:
   - stays
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Slovenije z Avstrijo in Italijo okoli nje, kjer so označene države, v katerih delujejo znaki za kolesarjem prijazne nastanitve"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Znak je vreden toliko, kolikor preveri, in toliko, kolikor ga kolesarji vidijo."
   credit: Zyflow
   licence: own
 facts:

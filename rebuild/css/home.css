@@ -3194,3 +3194,9 @@ html[data-theme="light"] .testimonial__bg img {
     transition: none;
   }
 }
+
+/* Statement covers (sand on sand) get the brand hairline as their edge. */
+.journal__story > img.is-cover {
+  box-sizing: border-box;
+  border: 1px solid var(--color-border-default);
+}

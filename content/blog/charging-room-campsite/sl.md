@@ -18,8 +18,9 @@ tags:
   - stays
   - safety
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Blejskega jezera in Žirovnice s kampom in prenočišči ob kolesarskih poteh"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Kje polniti, vprašaj pred rezervacijo, ne ob devetih zvečer na recepciji."
   credit: Zyflow
   licence: own
 facts:

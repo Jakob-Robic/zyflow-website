@@ -20,8 +20,9 @@ tags:
   - stays
   - range
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Parenzane, razdeljene na tri dnevne etape od Milj do Poreča"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Načrtuj po urah na kolesu, vzpon pa naj dan skrajša."
   credit: Zyflow
   licence: own
 facts:

@@ -19,8 +19,9 @@ tags:
   - charging
   - climbs
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Gorenjske s krogom Blejčanka in Savsko kolesarsko potjo od Rateč proti Ljubljani"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Najprej seštej metre navzgor, šele nato se odloči. Sama razdalja ti tu pove malo."
   credit: Zyflow
   licence: own
 facts:

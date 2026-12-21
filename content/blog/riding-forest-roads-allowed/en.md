@@ -19,8 +19,9 @@ tags:
   - safety
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Map of the signed gravel and mountain bike loops through the forests south of Tržič"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: A forest road is yours to ride. A trail is yours only when it is marked."
   credit: Zyflow
   licence: own
 facts:

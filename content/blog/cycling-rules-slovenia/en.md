@@ -20,8 +20,9 @@ tags:
   - planning
   - family
 hero:
-  src: images/hero.jpg
-  alt: "Map of the Sava cycle route through Gorenjska from Kranjska Gora to Kranj"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Cycle lane if there is one, single file if there isn't."
   credit: Zyflow
   licence: own
 facts:

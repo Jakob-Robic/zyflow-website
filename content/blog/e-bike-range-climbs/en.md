@@ -18,8 +18,9 @@ tags:
   - climbs
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Map of the ride on Zyflow route data: E-bike range on climbs"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Count metres of climbing, not kilometres."
   credit: Zyflow
   licence: own
 facts:

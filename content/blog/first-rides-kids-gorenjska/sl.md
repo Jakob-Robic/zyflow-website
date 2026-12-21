@@ -20,8 +20,9 @@ tags:
   - first-rides
   - safety
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Gorenjske z lahkimi družinskimi turami v Križah pri Tržiču in potjo ob Savi pri Kranjski Gori"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Pri otrocih najprej štej vzpon, potem kilometre."
   credit: Zyflow
   licence: own
 facts:

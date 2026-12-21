@@ -20,8 +20,9 @@ tags:
   - stays
   - trains
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid poti Alpe Adria Radweg od Trbiža do Gradeža s prenočišči ob poti"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Brez torb na kolesu je klanec lažji, baterija pa zdrži dlje."
   credit: Zyflow
   licence: own
 facts:

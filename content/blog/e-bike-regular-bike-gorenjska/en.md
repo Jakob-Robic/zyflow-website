@@ -19,8 +19,9 @@ tags:
   - charging
   - climbs
 hero:
-  src: images/hero.jpg
-  alt: "Map of Gorenjska with the Blejčanka loop and the Sava Cycle Route from Rateče towards Ljubljana"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Count the metres up, then decide. Distance alone tells you little here."
   credit: Zyflow
   licence: own
 facts:

@@ -20,8 +20,9 @@ tags:
   - planning
   - stays
 hero:
-  src: images/hero.jpg
-  alt: "Map of the route network around Tržič with Prelaz Ljubelj, Dobrča, Planine pod Košuto, Tržič–Jezersko, Udin boršt and Rožnovenska pot"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: One source for the routes, shown on every partner's site."
   credit: Zyflow
   licence: own
 facts:

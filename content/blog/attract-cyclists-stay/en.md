@@ -19,8 +19,9 @@ tags:
   - stays
   - charging
 hero:
-  src: images/hero.jpg
-  alt: "Map of the area around Bled with a hotel, the Blejčanka loop and the cafés, repair and charging nearby"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Riders look for a safe place for the bike. Say what you have, and where it is."
   credit: Zyflow
   licence: own
 facts:

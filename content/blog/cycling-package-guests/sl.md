@@ -19,8 +19,9 @@ tags:
   - stays
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid kroga Blejčanka iz Kranja okoli Bleda z označeno nastanitvijo na začetku"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Paket sestavi iz tega, kar lahko ponudiš vsak dan, ne iz tega, kar lepo zveni v prospektu."
   credit: Zyflow
   licence: own
 facts:

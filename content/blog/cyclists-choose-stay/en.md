@@ -19,8 +19,9 @@ tags:
   - stays
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Map of Gorenjska from Kranjska Gora to Kranj with stays marked along the Rateče–Ljubljana cycle route"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: A rider picks a route, then looks for a bed that fits it."
   credit: Zyflow
   licence: own
 facts:

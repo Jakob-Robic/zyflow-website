@@ -20,8 +20,9 @@ tags:
   - stays
   - trains
 hero:
-  src: images/hero.jpg
-  alt: "Map of the Alpe Adria Radweg from Tarvisio to Grado with stays along the route"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: No bags on the bike means a lighter climb and a longer battery."
   credit: Zyflow
   licence: own
 facts:

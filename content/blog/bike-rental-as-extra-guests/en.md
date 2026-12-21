@@ -19,8 +19,9 @@ tags:
   - repairs
   - charging
 hero:
-  src: images/hero.jpg
-  alt: "Map of the area around Bled with a hotel, a bike rental shop and the Blejčanka route marked"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Count your sockets before you count your bikes."
   credit: Zyflow
   licence: own
 facts:

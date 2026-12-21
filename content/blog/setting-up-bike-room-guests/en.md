@@ -20,8 +20,9 @@ tags:
   - charging
   - repairs
 hero:
-  src: images/hero.jpg
-  alt: "Map of Gorenjska from Kranj to Bled with stays that have a bike room marked near the Ločanka and Blejčanka routes"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: A bike room needs a door that locks, a dry floor, a few sockets and some order."
   credit: Zyflow
   licence: own
 facts:

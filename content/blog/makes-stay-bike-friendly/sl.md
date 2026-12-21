@@ -19,8 +19,9 @@ tags:
   - stays
   - charging
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Gorenjske okoli Bleda in Kranja s kolesarjem prijaznimi nastanitvami ob poti Blejčanka"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Kolesarnica je prvo, po čemer kolesar vpraša."
   credit: Zyflow
   licence: own
 facts:

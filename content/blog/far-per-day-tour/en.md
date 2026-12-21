@@ -20,8 +20,9 @@ tags:
   - stays
   - range
 hero:
-  src: images/hero.jpg
-  alt: "Map of the Parenzana split into three daily stages from Muggia to Poreč"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: Plan by hours in the saddle, then let the climb shorten the day."
   credit: Zyflow
   licence: own
 facts:

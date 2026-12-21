@@ -19,8 +19,9 @@ tags:
   - stays
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Bleda in Kranja s potema Blejčanka in Ločanka ter kavarnami in kolesarskimi trgovinami blizu hotela"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Dober zemljevid odgovori na eno vprašanje: kam lahko grem od tu?"
   credit: Zyflow
   licence: own
 facts:

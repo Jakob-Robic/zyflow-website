@@ -20,8 +20,9 @@ tags:
   - stays
   - trains
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid dolgih kolesarskih poti po Sloveniji, od Alp na Gorenjskem do Drave na vzhodu"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Traso nariši okoli prenočišč, ki jih še dobiš, ne obratno."
   credit: Zyflow
   licence: own
 facts:

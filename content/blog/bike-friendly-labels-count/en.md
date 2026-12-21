@@ -19,8 +19,9 @@ tags:
   - stays
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Map of Slovenia with Austria and Italy around it, showing where the bike-friendly labels for stays are run"
+  src: images/cover-en.jpg
+  card: images/card-en.jpg
+  alt: "Zyflow Journal cover with the line: A label is only worth what it checks and where riders see it."
   credit: Zyflow
   licence: own
 facts:

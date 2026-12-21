@@ -353,3 +353,10 @@
     font-size: var(--type-h3);
   }
 }
+
+/* Statement covers (sand on sand) get the brand hairline as their edge. */
+.blog-feature__media.is-cover,
+.blog-story__media.is-cover {
+  box-sizing: border-box;
+  border: 1px solid var(--color-border-default);
+}

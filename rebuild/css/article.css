@@ -286,6 +286,19 @@
   background: var(--color-surface-2);
 }
 
+/* A statement cover (blog-cover-render.js) carries text, so it is never cropped:
+   the frame takes the image's own 9:5 shape at every width. */
+.post-hero--cover {
+  align-self: center;
+}
+
+.post-hero.post-hero--cover .tour-hero__media {
+  flex: none;
+  min-height: 0;
+  aspect-ratio: 9 / 5;
+  border: 1px solid var(--color-border-default);
+}
+
 .post-figure img {
   width: 100%;
   display: block;

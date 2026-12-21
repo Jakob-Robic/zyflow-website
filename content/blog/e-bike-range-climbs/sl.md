@@ -18,8 +18,9 @@ tags:
   - climbs
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid ture po podatkih Zyflow: Doseg e-kolesa v hribih"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Štej višinske metre, ne kilometre."
   credit: Zyflow
   licence: own
 facts:

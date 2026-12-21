@@ -19,8 +19,9 @@ tags:
   - stays
   - charging
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid okolice Bleda s hotelom, krogom Blejčanka ter kavarnami, servisom in polnjenjem v bližini"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Kolesarji iščejo varno mesto za kolo. Povej, kaj imaš in kje je."
   credit: Zyflow
   licence: own
 facts:

@@ -19,8 +19,9 @@ tags:
   - stays
   - planning
 hero:
-  src: images/hero.jpg
-  alt: "Zemljevid Gorenjske od Kranjske Gore do Kranja z nastanitvami ob kolesarski poti Rateče–Ljubljana"
+  src: images/cover-sl.jpg
+  card: images/card-sl.jpg
+  alt: "Naslovnica Dnevnika Zyflow z vrstico: Kolesar najprej izbere pot, potem poišče posteljo, ki se ji prilega."
   credit: Zyflow
   licence: own
 facts:
