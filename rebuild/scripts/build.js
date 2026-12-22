@@ -1202,6 +1202,7 @@ const BUSINESS_FAQ_SECTIONS = {
   "business-places": "businessPlaces.faq",
   "business-destinations": "businessDestinations.faq",
   "business-faq": "businessFaq.faq",
+  "business-pricing": "businessPricing.faq",
 };
 
 function faqPageLd(url, items) {
@@ -1283,6 +1284,14 @@ function homePath(locale) {
 }
 
 function businessSectionCrumbs(page, locale, messages) {
+  if (page.id === "business-pricing") {
+    return [
+      { name: getByPath(messages, "chrome.nav.links.home") || "Home", path: homePath(locale) },
+      { name: getByPath(messages, "chrome.nav.links.business") || "For businesses", path: localizedPath("/business", locale) },
+      { name: getByPath(messages, "businessStays.hero.crumb") || "Stays", path: localizedPath("/business/stays", locale) },
+      { name: getByPath(messages, "businessPricing.head.crumb") || "Prices", path: localizedPath(page.path, locale, page), current: true },
+    ];
+  }
   const section =
     page.id === "business-stays"
       ? getByPath(messages, "businessStays.hero.crumb")
@@ -1338,7 +1347,7 @@ function structuredData(page, locale, messages, html = "") {
     return { "@context": "https://schema.org", "@graph": graph };
   }
   if (BUSINESS_FAQ_SECTIONS[page.id]) {
-    if (page.id === "business-stays" || page.id === "business-places" || page.id === "business-destinations") {
+    if (page.id === "business-stays" || page.id === "business-places" || page.id === "business-destinations" || page.id === "business-pricing") {
       graph.push(crumbsLd(businessSectionCrumbs(page, locale, messages), SITE_ORIGIN, `${absoluteUrl(page.path, locale)}#breadcrumb`));
     }
     graph.push(webPageLd(page, locale, messages));
@@ -1761,6 +1770,7 @@ const SECTION_KEYS = {
   "business-places": ["businessPlaces", "business.final"],
   "business-destinations": ["businessDestinations"],
   "business-faq": ["businessFaq", "business.final"],
+  "business-pricing": ["businessPricing"],
   press: ["press"],
   legal: ["legal"],
 };

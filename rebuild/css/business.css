@@ -360,3 +360,72 @@ html[data-theme="dark"] .biz-cover { --biz-map-live: var(--color-surface-contras
   .biz-meta { flex-wrap: wrap; gap: 4px 16px; }
   .biz-meta .motif { display: none; }
 }
+
+/* ============ Prices for stays (/business/stays/pricing) ============
+   Approved on the B2B canvas page "9 · Website pricing" (21 Dec 2026). The table is the
+   portal's plan picker; on phones it becomes one card per plan. */
+.biz-price { padding-block: var(--space-gap-6) var(--section-pad-md); }
+.biz-price__head { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: var(--space-gap-7); margin-top: var(--space-gap-8); }
+.biz-price__title { font-family: var(--font-heading); font-weight: 400; text-transform: uppercase; font-size: var(--type-display); line-height: 0.95; margin: 0; }
+.biz-price__sub { margin: var(--space-gap-5) 0 0; font-size: var(--type-lead); line-height: var(--leading-lead); color: var(--color-text-body-muted); }
+.biz-price__bill { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-gap-4); }
+.biz-price__billbtn { min-height: 44px; padding: 0; border: 0; background: none; font: inherit; font-weight: 600; color: var(--color-text-body-muted); cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-gap-3); }
+.biz-price[data-billing="m"] [data-set-billing="m"],
+.biz-price[data-billing="y"] [data-set-billing="y"] { color: var(--color-text-body); }
+.biz-price__save { padding: 2px 10px; border-radius: 999px; background: var(--color-surface-2); font-size: var(--type-small); line-height: 1.4; color: var(--color-text-body); }
+.biz-price__switch { position: relative; min-height: 44px; padding: 0; border: 0; background: none; cursor: pointer; display: flex; align-items: center; }
+.biz-price__switch::before { content: ""; width: 48px; height: 28px; border-radius: 999px; background: var(--color-surface-contrast); display: block; }
+
+.biz-price__knob { position: absolute; top: 50%; left: 4px; width: 20px; height: 20px; margin-top: -10px; border-radius: 999px; background: var(--color-neutral-0); transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1); }
+.biz-price[data-billing="y"] .biz-price__knob { transform: translateX(20px); }
+@media (prefers-reduced-motion: reduce) { .biz-price__knob { transition: none; } }
+.biz-price[data-billing="y"] [data-bill="m"],
+.biz-price[data-billing="m"] [data-bill="y"] { display: none; }
+
+.biz-price__table { margin-top: var(--space-gap-8); display: grid; grid-template-columns: 28% repeat(3, minmax(0, 1fr)); }
+.biz-price__row { display: contents; }
+.biz-price__colhead { padding: var(--space-gap-6) var(--space-gap-3) var(--space-gap-7); text-align: center; border-radius: var(--zy-radius-lg) var(--zy-radius-lg) 0 0; }
+.biz-price__name { margin: 0; font-family: var(--font-heading); font-weight: 400; text-transform: uppercase; font-size: var(--type-h3); line-height: 1; }
+.biz-price__who { margin: var(--space-gap-3) 0 0; font-size: var(--type-small); color: var(--color-text-body-muted); }
+.biz-price__amount { margin: var(--space-gap-5) 0 0; line-height: 1; }
+.biz-price__was { margin-right: var(--space-gap-3); font-family: var(--font-heading); font-size: var(--type-h4); color: var(--zy-text-muted); }
+.biz-price__num { font-family: var(--font-heading); font-size: var(--type-h2); line-height: 1; }
+.biz-price__per { font-size: var(--type-small); color: var(--color-text-body-muted); }
+.biz-price__billed { margin: var(--space-gap-2) 0 0; font-size: var(--type-small); color: var(--color-text-body-muted); }
+.biz-price__pillrow { margin: var(--space-gap-5) 0 0; min-height: 26px; display: flex; align-items: center; justify-content: center; }
+.biz-price__pill { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; padding: 4px 12px; border-radius: 999px; background: var(--color-surface-contrast); color: var(--color-text-on-contrast); font-size: 12px; line-height: 16px; font-weight: 600; }
+.biz-price__dot { width: 8px; height: 8px; border-radius: 999px; background: var(--color-brand-accent-1); }
+.biz-price__cta { margin-top: var(--space-gap-6); white-space: nowrap; }
+.biz-price__label, .biz-price__cell { min-height: 56px; box-sizing: border-box; display: flex; align-items: center; }
+.biz-price__label { padding-right: var(--space-gap-4); }
+.biz-price__cell { justify-content: center; text-align: center; font-weight: 600; }
+.biz-price__row--first > * { border-top: 1px solid var(--color-border-default); }
+.biz-price__col--feat { background: var(--zy-surface-raised); border-left: 2px solid var(--color-surface-contrast); border-right: 2px solid var(--color-surface-contrast); }
+.biz-price__colhead.biz-price__col--feat { border-top: 2px solid var(--color-surface-contrast); }
+.biz-price__row--last .biz-price__col--feat { border-bottom: 2px solid var(--color-surface-contrast); border-radius: 0 0 var(--zy-radius-lg) var(--zy-radius-lg); }
+.biz-price__tick { width: 24px; height: 24px; border-radius: 999px; background: var(--color-brand-primary); color: var(--color-neutral-0); display: inline-flex; align-items: center; justify-content: center; }
+
+.biz-price__cards { display: none; }
+.biz-price__note { margin: var(--space-gap-7) 0 0; font-size: var(--type-small); color: var(--color-text-body-muted); }
+.biz-price__note .link { font-weight: 600; color: var(--color-text-body); }
+.biz-price__listing { margin-top: var(--space-gap-10); padding: var(--space-gap-7) var(--space-gap-8); border-radius: var(--zy-radius-lg); background: var(--color-surface-2); display: flex; align-items: center; justify-content: space-between; gap: var(--space-gap-6); flex-wrap: wrap; }
+.biz-price__listing .biz-eyebrow { margin: 0; }
+.biz-price__ltitle { margin: var(--space-gap-3) 0 0; font-family: var(--font-heading); text-transform: uppercase; font-size: var(--type-h3); line-height: 1; }
+.biz-price-faq { padding-top: 0; }
+.biz-price-faq__terms { margin: var(--space-gap-8) 0 0; text-align: center; font-size: var(--type-small); color: var(--color-text-body-muted); }
+
+@media (max-width: 800px) {
+  .biz-price__table { display: none; }
+  .biz-price__cards { display: flex; flex-direction: column; gap: var(--space-gap-5); margin-top: var(--space-gap-5); }
+  .biz-price__card { padding: var(--space-gap-6) var(--space-gap-5) var(--space-gap-4); border-radius: var(--zy-radius-lg); border: 1px solid var(--color-border-default); display: flex; flex-direction: column; }
+  .biz-price__card--feat { background: var(--zy-surface-raised); border: 2px solid var(--color-surface-contrast); }
+  .biz-price__card .biz-price__pillrow { justify-content: flex-start; min-height: 0; }
+  .biz-price__card .biz-price__cta { margin-top: var(--space-gap-6); }
+  .biz-price__list { margin: var(--space-gap-4) 0 0; }
+  .biz-price__list > div { display: flex; align-items: center; justify-content: space-between; gap: var(--space-gap-5); min-height: 40px; }
+  .biz-price__list > div[hidden] { display: none; }
+  .biz-price__list dd { margin: 0; font-weight: 600; text-align: right; }
+  .biz-price__more { align-self: flex-start; }
+  .biz-price__listing { padding: var(--space-gap-6) var(--space-gap-5); }
+  .biz-price__listing .btn { width: 100%; }
+}
