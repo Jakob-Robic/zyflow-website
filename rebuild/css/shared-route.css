@@ -87,9 +87,7 @@
 
 .sr-acts { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
 .sr-acts .sr-btn { height: 56px; }
-.sr-plan { display: flex; justify-content: center; align-items: baseline; gap: 10px; margin-top: 20px !important; }
-.sr-plan a { font: 500 15px/20px var(--zy-font-body); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--zy-text-tertiary); }
-.sr-plan span { font: 400 13px/16px var(--zy-font-mono); color: var(--zy-text-muted); }
+.sr-edit { display: none; }
 .sr-qr { display: none; }
 
 /* —— The ride, km by km —— */
@@ -237,7 +235,6 @@
 
 @media (min-width: 600px) {
   .sr-acts { flex-direction: row; }
-  .sr-plan { justify-content: flex-start; }
   .sr-gone .sr-h1, .sr-gone__top { max-width: none; }
 }
 
@@ -273,8 +270,12 @@
   .sr-strip > div { padding-left: 20px; }
   .sr-strip dd { font-size: 48px; line-height: 54px; }
   .sr-acts { gap: 12px; margin-top: 36px; }
+  .sr-acts { flex-wrap: wrap; }
   .sr-acts .sr-btn { height: 52px; }
-  .sr-plan { margin-top: 22px !important; }
+  /* The planner needs a computer: here it takes the green button from the app. */
+  .sr-edit { display: inline-flex; }
+  .page-ride .sr-open { border-color: var(--zy-border-control); background: none; color: inherit; }
+  .page-ride .sr-open:hover { border-color: var(--zy-text-muted); background: none; color: inherit; }
   .sr-qr { display: flex; align-items: center; gap: 16px; margin-top: auto; padding-top: 40px; }
   .sr-qr__code { flex: none; display: block; width: 84px; height: 84px; margin: -4px; }
   .sr-qr p { font: 400 13px/18px var(--zy-font-mono); letter-spacing: 0.04em; text-transform: uppercase; }

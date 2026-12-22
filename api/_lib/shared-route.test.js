@@ -8,6 +8,7 @@ const crypto = require('node:crypto');
 const os = require('node:os');
 const { clean, deleteRoute, gpx, gpxFilename, isId, loadRoute, renderPage } = require('./shared-route');
 const { fit, routeMap } = require('./route-map');
+const handler = require('../shared-route');
 
 const ID = 'AbCdEfGhIjKl12';
 const ride = (over = {}) => clean({
@@ -93,10 +94,50 @@ test('the key leaves the address before any other script runs', () => {
   assert.ok(page.indexOf('history.replaceState') > 0);
 });
 
-test('the planner is offered only for rides it can rebuild', () => {
-  assert.ok(renderPage(shell, ride(), ID).includes('data-planner'));
-  assert.ok(!renderPage(shell, ride({ ends_only: false }), ID).includes('data-planner'));
-  assert.ok(!renderPage(shell, ride({ end: undefined }), ID).includes('data-planner'));
+test('every ride opens in the planner, loops too', () => {
+  for (const r of [ride(), ride({ end: undefined }), ride({ ends_only: false })]) {
+    const page = renderPage(shell, r, ID);
+    assert.equal(page.match(/data-planner/g).length, 2);
+    assert.ok(page.includes(`href="https://navigate.zyflow.eu/ride/${ID}"`));
+  }
+});
+
+test('the planner gets the ride as JSON, and only what it needs', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'rides-'));
+  const before = { dir: process.env.SHARED_ROUTES_DIR, env: process.env.VERCEL_ENV };
+  process.env.SHARED_ROUTES_DIR = dir;
+  fs.writeFileSync(path.join(dir, `${ID}.json`), JSON.stringify({ ...ride(), key_hash: 'secret' }));
+  const get = async (id, origin) => {
+    const out = { headers: {} };
+    const res = {
+      setHeader: (k, v) => { out.headers[k.toLowerCase()] = v; },
+      status: (code) => { out.status = code; return res; },
+      json: (body) => { out.body = body; return res; },
+    };
+    await handler({ method: 'GET', headers: { origin }, query: { id, format: 'json' } }, res);
+    return out;
+  };
+  try {
+    process.env.VERCEL_ENV = 'production';
+    const ok = await get(ID, 'http://localhost:5173');
+    assert.equal(ok.status, 200);
+    assert.equal(ok.headers['access-control-allow-origin'], 'https://navigate.zyflow.eu');
+    assert.equal(ok.headers['cache-control'], 'private, no-store');
+    assert.match(ok.headers['x-robots-tag'], /noindex/);
+    assert.equal(ok.body.title, 'Bled to Bohinj');
+    assert.equal(ok.body.line.length, 3);
+    assert.deepEqual(Object.keys(ok.body.places[0]).sort(), ['id', 'km', 'lat', 'lng', 'name', 'type']);
+    assert.ok(!JSON.stringify(ok.body).includes('secret'));
+
+    delete process.env.VERCEL_ENV;
+    assert.equal((await get(ID, 'http://localhost:5173')).headers['access-control-allow-origin'], 'http://localhost:5173');
+    assert.equal((await get('ZZZZZZZZZZZZZZ', '')).status, 404);
+  } finally {
+    for (const [k, v] of [['SHARED_ROUTES_DIR', before.dir], ['VERCEL_ENV', before.env]]) {
+      if (v === undefined) delete process.env[k]; else process.env[k] = v;
+    }
+    fs.rmSync(dir, { recursive: true });
+  }
 });
 
 test('GPX has the whole line with heights, and a plain file name', () => {
@@ -127,11 +168,12 @@ test('without tiles the ride is still drawn, and marked incomplete', async () =>
   } finally { global.fetch = real; }
 });
 
-test('all three addresses reach their function', () => {
+test('every address reaches its function', () => {
   const { rewrites } = JSON.parse(fs.readFileSync(path.join(__dirname, '../../vercel.json'), 'utf8'));
   const to = (source) => rewrites.find((r) => r.source === source)?.destination;
   assert.match(to('/r/:id'), /^\/api\/shared-route\?/);
   assert.match(to('/r/:id/route.gpx'), /format=gpx/);
+  assert.match(to('/r/:id/ride.json'), /format=json/);
   assert.match(to('/r/:id/:image.png'), /^\/api\/shared-route-image\?/);
 });
 

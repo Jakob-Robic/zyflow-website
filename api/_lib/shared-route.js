@@ -140,15 +140,6 @@ function qrSvg(url) {
   return `<svg class="sr-qr__code" viewBox="-2 -2 ${n + 4} ${n + 4}" shape-rendering="crispEdges" role="img" aria-label="QR code for this ride"><rect x="-2" y="-2" width="${n + 4}" height="${n + 4}" fill="#F9F8F4"/><path d="${d}" fill="#18181B"/></svg>`;
 }
 
-function plannerUrl(route) {
-  // The planner can rebuild a ride from its two ends. It can't open a loop or a ride with
-  // places to pass yet, so those don't offer it.
-  if (!route.ends_only || !route.end) return '';
-  const at = (p) => `${p[1]},${p[0]}`;
-  const q = new URLSearchParams({ origin: at(route.line[0]), destination: at(route.line[route.line.length - 1]) });
-  return `${PLANNER}/?${q}`;
-}
-
 function strip(route) {
   const cell = (label, value, unit) => `<div><dt>${label}</dt><dd>${value}<i>${unit}</i></dd></div>`;
   return `<dl class="sr-strip">${cell('Distance', kmText(route.distance_m), 'km')}${cell('Ascent', mText(route.ascend_m), 'm')}${cell('Descent', mText(route.descend_m), 'm')}</dl>`;
@@ -197,7 +188,8 @@ function renderMain(route, id) {
     }).join('')}</ul></div>` : '';
   const has = (g) => route.places.some((p) => p.g === g);
   const lanes = GROUPS.filter((g) => has(g.id));
-  const planner = plannerUrl(route);
+  // Opens the ride in the planner: to look at signed out, to edit and keep signed in.
+  const edit = `<a class="sr-btn sr-btn--primary sr-edit" href="${PLANNER}/ride/${id}" data-planner>Edit this ride</a>`;
   const parts = [route.ele.length ? 'Elevation' : '', surfaces.length ? 'Surfaces' : ''].filter(Boolean).join(' · ');
   const client = {
     id, km, ele: route.ele, line: route.line.map((p) => [p[0], p[1]]), loop: !route.end,
@@ -206,7 +198,7 @@ function renderMain(route, id) {
   };
   return `<div class="sr-split${lanes.length ? '' : ' sr-split--no-places'}">
 <header class="sr-top"><a href="/" aria-label="Zyflow"><img class="sr-logo" src="/assets/design-system/logos/zyflow-wordmark.svg" width="88" height="28" alt="Zyflow"></a><a class="sr-btn sr-btn--ghost sr-btn--small sr-get" href="#get-app" data-get-app>Get the app</a></header>
-<div class="sr-pinbar" data-pinbar inert><a href="/" aria-label="Zyflow"><img class="sr-logo" src="/assets/design-system/logos/zyflow-wordmark.svg" width="77" height="24" alt="Zyflow"></a><p><b>${escapeHtml(route.title)}</b><span>${kmText(route.distance_m)} km · ${mText(route.ascend_m)} m up</span></p><a class="sr-btn sr-btn--primary sr-btn--small" href="#get-app" data-open-app>Open in the app</a></div>
+<div class="sr-pinbar" data-pinbar inert><a href="/" aria-label="Zyflow"><img class="sr-logo" src="/assets/design-system/logos/zyflow-wordmark.svg" width="77" height="24" alt="Zyflow"></a><p><b>${escapeHtml(route.title)}</b><span>${kmText(route.distance_m)} km · ${mText(route.ascend_m)} m up</span></p>${edit.replace('sr-edit', 'sr-btn--small sr-edit')}</div>
 <figure class="sr-map" data-map aria-label="Map of the ride"></figure>
 <div class="sr-col">
 <section class="sr-cover" data-cover>
@@ -214,8 +206,7 @@ function renderMain(route, id) {
     <p class="sr-eyebrow">${escapeHtml(eyebrow)}</p>
     <h1 class="sr-h1${route.title.length > 34 ? ' sr-h1--long' : ''}">${titleHtml(route)}</h1>
     ${strip(route)}
-    <div class="sr-acts"><a class="sr-btn sr-btn--primary" href="#get-app" data-open-app>Open in the app</a><a class="sr-btn sr-btn--ghost" href="/r/${id}/route.gpx" download data-gpx>${icon('download')}Download GPX</a></div>
-    ${planner ? `<p class="sr-plan"><a href="${escapeHtml(planner)}" data-planner>Edit in the web planner</a><span>needs sign-in</span></p>` : ''}
+    <div class="sr-acts">${edit}<a class="sr-btn sr-btn--primary sr-open" href="#get-app" data-open-app>Open in the app</a><a class="sr-btn sr-btn--ghost" href="/r/${id}/route.gpx" download data-gpx>${icon('download')}Download GPX</a></div>
   </div>
   <div class="sr-qr">${qrSvg(url)}<p>Scan to open<br>on your phone</p></div>
 </section>
@@ -276,9 +267,19 @@ ${pts.join('\n')}
 `;
 }
 
+/** The ride for the web planner (navigate.zyflow.eu/ride/<id>): only what it draws. */
+function rideJson(route) {
+  return {
+    title: route.title, start: route.start, end: route.end || null, bike: route.bike,
+    distance_m: route.distance_m, ascend_m: route.ascend_m, descend_m: route.descend_m,
+    surface: route.surface, line: route.line, expires_at: route.expires_at || null,
+    places: route.places.map((p) => ({ id: p.id, type: p.type, name: placeText(p).name, km: p.km, lat: p.lat, lng: p.lng })),
+  };
+}
+
 function gpxFilename(route) {
   const slug = route.title.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/đ/g, 'd').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   return `${slug.slice(0, 80) || 'zyflow-ride'}.gpx`;
 }
 
-module.exports = { BIKES, ownOrigin, isId, loadRoute, deleteRoute, clean, renderPage, renderMain, gpx, gpxFilename, kmText, mText, surfaceShares };
+module.exports = { BIKES, ownOrigin, isId, loadRoute, deleteRoute, clean, renderPage, renderMain, gpx, gpxFilename, rideJson, PLANNER, kmText, mText, surfaceShares };

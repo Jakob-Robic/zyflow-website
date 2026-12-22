@@ -3,10 +3,11 @@
 /**
  * GET /r/:id            the ride's page
  * GET /r/:id/route.gpx  the ride as GPX
+ * GET /r/:id/ride.json  the ride for the web planner
  * DELETE /r/:id {key}   ends the link, for the rider who has its key
  * (rewritten here in vercel.json; see _lib/shared-route.js)
  */
-const { deleteRoute, gpx, gpxFilename, loadRoute, ownOrigin, renderPage } = require('./_lib/shared-route');
+const { deleteRoute, gpx, gpxFilename, loadRoute, ownOrigin, PLANNER, renderPage, rideJson } = require('./_lib/shared-route');
 
 // Read afresh every time, so a deleted ride is gone at once.
 const FRESH = 'private, no-store';
@@ -31,6 +32,27 @@ function send(res, status, type, body, cache) {
   res.status(status).end(body);
 }
 
+/** Only the planner's own pages may read a ride from a browser (and local ones while developing). */
+function allowPlanner(req, res) {
+  const origin = String((req.headers && req.headers.origin) || '');
+  const local = process.env.VERCEL_ENV !== 'production' && /^http:\/\/localhost:\d+$/.test(origin);
+  res.setHeader('Vary', 'Origin');
+  res.setHeader('Access-Control-Allow-Origin', local ? origin : PLANNER);
+}
+
+async function sendJson(req, res, id) {
+  allowPlanner(req, res);
+  res.setHeader('Cache-Control', FRESH);
+  res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+  try {
+    const route = await loadRoute(id);
+    return route ? res.status(200).json(rideJson(route)) : res.status(404).json({ error: 'expired' });
+  } catch (e) {
+    console.error('shared-route json:', e instanceof Error ? e.message : 'failed');
+    return res.status(503).json({ error: 'unavailable' });
+  }
+}
+
 async function remove(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   try {
@@ -49,6 +71,7 @@ module.exports = async function handler(req, res) {
     return res.status(405).json({ error: 'Method not allowed' });
   }
   const { id, format } = req.query || {};
+  if (format === 'json') return sendJson(req, res, id);
   try {
     const route = await loadRoute(id);
     if (format === 'gpx') {
