@@ -37,10 +37,10 @@
 
   /** On a computer the app is on another device: show the ride's code to scan. */
   function showCode() {
-    var dialog = $(".sr-dialog");
+    var dialog = $(".sr-dialog--code");
     if (!dialog) {
       dialog = document.createElement("dialog");
-      dialog.className = "sr-dialog";
+      dialog.className = "sr-dialog sr-dialog--code";
       dialog.setAttribute("aria-label", "Open in the app");
       dialog.innerHTML = '<button type="button" class="sr-dialog__close" aria-label="Close">×</button><h2 class="sr-h2">Open in the app</h2>' +
         ($(".sr-qr__code") ? $(".sr-qr__code").outerHTML : "") + '<p>Scan it with your phone.</p>';
@@ -86,6 +86,64 @@
       track("shared_route_open_app");
       if (isPhone) openApp(id);
       else showCode();
+    });
+  }
+
+  /* —— Deleting the ride —— */
+
+  /** The key from the rider's own link, kept in this browser (see the head of shared-route.html). */
+  function rideKey(id, forget) {
+    var all = {};
+    try { all = JSON.parse(localStorage.getItem("zyflow-ride-keys") || "{}"); } catch (e) { /* none kept */ }
+    if (!forget) return window.zyRideKey || (all[id] && all[id].key) || "";
+    delete all[id];
+    try { localStorage.setItem("zyflow-ride-keys", JSON.stringify(all)); } catch (e) { /* none kept */ }
+  }
+
+  function showDeleted() {
+    var main = $("main");
+    $$(".sr-split, #sr-data, dialog.sr-dialog", document).forEach(function (el) { el.remove(); });
+    main.insertAdjacentHTML("afterbegin",
+      '<header class="sr-gone__top"><a href="/" aria-label="Zyflow"><img class="sr-logo" src="/assets/design-system/logos/zyflow-wordmark.svg" width="96" height="30" alt="Zyflow"></a></header>' +
+      '<section class="sr-gone"><p class="sr-eyebrow">Ride deleted</p><h1 class="sr-h1" tabindex="-1">This route <span>is gone</span></h1>' +
+      '<p class="sr-gone__lead">The link no longer works for anyone. You can ask for a new ride any time.</p>' +
+      '<div class="sr-acts"><a class="sr-btn sr-btn--primary" href="/tours">Browse routes</a><a class="sr-btn sr-btn--ghost" href="#get-app" data-get-app>Get the app</a></div></section>');
+    document.body.setAttribute("data-page", "expired");
+    document.title = "Ride deleted | Zyflow";
+    window.scrollTo(0, 0);
+    $(".sr-gone .sr-h1").focus({ preventScroll: true });
+  }
+
+  function initDelete(id) {
+    var open = $("[data-delete]"), key = rideKey(id), dialog = null;
+    if (!open || !key || typeof HTMLDialogElement !== "function") return;
+    open.hidden = false;
+    open.addEventListener("click", function () {
+      if (!dialog) {
+        dialog = document.createElement("dialog");
+        dialog.className = "sr-dialog sr-dialog--ask";
+        dialog.setAttribute("aria-labelledby", "sr-ask");
+        dialog.innerHTML = '<h2 class="sr-h2" id="sr-ask">Delete this ride?</h2><p>The link stops working for everyone.<br>This can’t be undone.</p>' +
+          '<p class="sr-dialog__error" role="alert" hidden>That didn’t work. Try again in a minute.</p>' +
+          '<button type="button" class="sr-btn sr-btn--danger" data-yes>Delete ride</button><button type="button" class="sr-btn sr-btn--ghost" data-app-modal-close autofocus>Keep it</button>';
+        document.body.appendChild(dialog);
+        initDialog(dialog);
+        $("[data-yes]", dialog).addEventListener("click", function () {
+          var yes = this, error = $(".sr-dialog__error", dialog);
+          yes.disabled = true;
+          error.hidden = true;
+          fetch("/r/" + id, { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ key: key }) })
+            .then(function (res) {
+              if (!res.ok) throw new Error(String(res.status));
+              rideKey(id, true);
+              track("shared_route_delete");
+              showDeleted();
+            })
+            .catch(function () { yes.disabled = false; error.hidden = false; });
+        });
+      }
+      $(".sr-dialog__error", dialog).hidden = true;
+      dialog.showModal();
     });
   }
 
@@ -500,5 +558,8 @@
 
   var data = $("#sr-data"), ride = data ? JSON.parse(data.textContent) : null;
   initActions(ride ? ride.id : "");
-  if (ride) init(ride);
+  if (ride) {
+    initDelete(ride.id);
+    init(ride);
+  }
 })();

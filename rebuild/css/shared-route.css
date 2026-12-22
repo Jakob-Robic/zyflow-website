@@ -146,7 +146,11 @@
 .sr-s--unknown { background: var(--sr-unknown); }
 
 /* —— Where to stop —— */
-.sr-stops { padding: 72px var(--sr-pad) 64px; }
+.sr-stops { padding: 72px var(--sr-pad) 0; }
+.sr-keep { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 56px var(--sr-pad) 64px; }
+/* 44 px to press, 20 px in the layout. */
+.sr-keep button { margin: -12px 0; padding: 12px 0; border: 0; background: none; color: inherit; font: 500 15px/20px var(--zy-font-body); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--zy-text-tertiary); white-space: nowrap; cursor: pointer; }
+.sr-keep button[hidden] { display: none; }
 .sr-cols { display: flex; flex-direction: column; gap: 48px; margin-top: 36px; }
 .sr-cols > div { display: contents; }
 .sr-group--charging { order: 1; }
@@ -187,7 +191,6 @@
 .sr-more .sr-i { width: 16px; height: 16px; }
 
 /* —— What is Zyflow, footer —— */
-.sr-split--no-places ~ .sr-zyflow { margin-top: 72px; }
 .sr-zyflow .section-divider, .sr-foot .section-divider { height: 40px; }
 /* The site gives the last section room above its big footer; this page's footer is one line. */
 .page-ride main > .sr-zyflow.sr-zyflow { padding-bottom: 0; background: var(--zy-surface-recessed); }
@@ -223,6 +226,14 @@
 .sr-dialog .sr-qr__code { width: 200px; height: 200px; margin: 24px auto; display: block; }
 .sr-dialog .sr-badges { justify-content: center; margin-top: 24px; }
 .sr-dialog__close { position: absolute; top: 12px; right: 12px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: none; color: inherit; font-size: 24px; line-height: 1; cursor: pointer; }
+
+.sr-dialog--ask p { margin-top: 12px !important; }
+.sr-dialog--ask .sr-btn { width: 100%; height: 52px; margin-top: 10px; }
+.sr-dialog--ask .sr-btn--danger { margin-top: 28px; }
+.sr-dialog--ask .sr-dialog__error { color: var(--zy-status-danger-ink); text-wrap: balance; }
+.sr-btn--danger { border: 0; background: var(--zy-status-danger); color: #fff; cursor: pointer; }
+.sr-btn--danger:disabled { opacity: 0.6; cursor: default; }
+.sr-gone .sr-h1:focus { outline: none; }
 
 @media (min-width: 600px) {
   .sr-acts { flex-direction: row; }
@@ -276,10 +287,10 @@
   .sr-surfaces ul { flex-flow: row wrap; justify-content: space-between; gap: 4px 20px; }
   .sr-surfaces li span { flex: none; }
   .sr-chart { margin-top: 32px; }
-  .sr-split--no-places .sr-ride { min-height: calc(100vh - 64px); padding-bottom: 72px; }
-  .sr-split--no-places ~ .sr-zyflow { margin-top: 0; }
+  .sr-split--no-places .sr-ride { min-height: calc(100vh - 244px); }
 
-  .sr-stops { padding: 56px var(--sr-pad) 96px; }
+  .sr-stops { padding: 56px var(--sr-pad) 0; }
+  .sr-keep { padding: 64px var(--sr-pad) 96px; }
   .sr-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
   .sr-cols > div { display: flex; flex-direction: column; gap: 40px; min-width: 0; }
   .sr-group { order: 0; }

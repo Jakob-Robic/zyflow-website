@@ -3,10 +3,13 @@
 /**
  * GET /r/:id            the ride's page
  * GET /r/:id/route.gpx  the ride as GPX
+ * DELETE /r/:id {key}   ends the link, for the rider who has its key
  * (rewritten here in vercel.json; see _lib/shared-route.js)
  */
-const { gpx, gpxFilename, loadRoute, ownOrigin, renderPage } = require('./_lib/shared-route');
+const { deleteRoute, gpx, gpxFilename, loadRoute, ownOrigin, renderPage } = require('./_lib/shared-route');
 
+// Read afresh every time, so a deleted ride is gone at once.
+const FRESH = 'private, no-store';
 const SHELL_PATH = '/shared-route';
 let shell = null;
 
@@ -28,9 +31,21 @@ function send(res, status, type, body, cache) {
   res.status(status).end(body);
 }
 
+async function remove(req, res) {
+  res.setHeader('Cache-Control', 'no-store');
+  try {
+    const result = await deleteRoute(req.query && req.query.id, req.body && req.body.key);
+    return result === 'wrong_key' ? res.status(403).json({ error: 'wrong_key' }) : res.status(200).json({ ok: true });
+  } catch (e) {
+    console.error('shared-route delete:', e instanceof Error ? e.message : 'failed');
+    return res.status(503).json({ error: 'unavailable' });
+  }
+}
+
 module.exports = async function handler(req, res) {
+  if (req.method === 'DELETE' && !(req.query && req.query.format)) return remove(req, res);
   if (req.method !== 'GET' && req.method !== 'HEAD') {
-    res.setHeader('Allow', 'GET, HEAD');
+    res.setHeader('Allow', 'GET, HEAD, DELETE');
     return res.status(405).json({ error: 'Method not allowed' });
   }
   const { id, format } = req.query || {};
@@ -39,11 +54,11 @@ module.exports = async function handler(req, res) {
     if (format === 'gpx') {
       if (!route) return send(res, 404, 'text/plain; charset=utf-8', 'This link has expired.', 'public, s-maxage=60');
       res.setHeader('Content-Disposition', `attachment; filename="${gpxFilename(route)}"`);
-      return send(res, 200, 'application/gpx+xml; charset=utf-8', gpx(route, id), 'public, max-age=0, s-maxage=3600');
+      return send(res, 200, 'application/gpx+xml; charset=utf-8', gpx(route, id), FRESH);
     }
     const html = await getShell(req);
     if (!route) return send(res, 404, 'text/html; charset=utf-8', html, 'public, max-age=0, s-maxage=60');
-    return send(res, 200, 'text/html; charset=utf-8', renderPage(html, route, id), 'public, max-age=0, s-maxage=3600');
+    return send(res, 200, 'text/html; charset=utf-8', renderPage(html, route, id), FRESH);
   } catch (e) {
     console.error('shared-route:', e instanceof Error ? e.message : 'failed');
     return send(res, 503, 'text/plain; charset=utf-8', 'This ride could not be loaded. Try again in a minute.', 'no-store');

@@ -199,6 +199,7 @@ const server = http.createServer(async (req, res) => {
       req.query = { id, image: sub.replace('.png', '') };
       return sharedRouteImage(req, wrapped);
     }
+    if (req.method === 'DELETE') req.body = await readBody(req);
     return sharedRoute(req, wrapped);
   }
 

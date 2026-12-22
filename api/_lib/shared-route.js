@@ -13,6 +13,7 @@
  * place is left out, never described as missing.
  */
 
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const qrcode = require('qrcode-generator');
@@ -20,6 +21,7 @@ const { getSupabase } = require('./supabase');
 const { escapeHtml } = require('./security');
 
 const ID_RE = /^[A-Za-z0-9]{14}$/;
+const KEY_RE = /^[A-Za-z0-9]{22}$/;
 const SITE = 'https://www.zyflow.eu';
 const PLANNER = 'https://navigate.zyflow.eu';
 
@@ -70,6 +72,26 @@ async function loadRoute(id) {
   const { data, error } = await getSupabase().rpc('shared_route_get', { p_id: id });
   if (error) throw new Error(`shared_route_get: ${error.message}`);
   return clean(data);
+}
+
+/**
+ * Deletes a ride for the rider whose link carried its key (after the #, so it never reaches a
+ * server until they press Delete ride). 'deleted', 'gone' (no such ride) or 'wrong_key'.
+ */
+async function deleteRoute(id, key) {
+  if (!isId(id)) return 'gone';
+  if (typeof key !== 'string' || !KEY_RE.test(key)) return 'wrong_key';
+  const hash = crypto.createHash('sha256').update(key).digest('hex');
+  if (process.env.SHARED_ROUTES_DIR && !process.env.VERCEL) {
+    const file = path.join(process.env.SHARED_ROUTES_DIR, `${id}.json`);
+    if (!fs.existsSync(file)) return 'gone';
+    if (JSON.parse(fs.readFileSync(file, 'utf8')).key_hash !== hash) return 'wrong_key';
+    fs.unlinkSync(file);
+    return 'deleted';
+  }
+  const { data, error } = await getSupabase().rpc('shared_route_delete', { p_id: id, p_key_hash: hash });
+  if (error) throw new Error(`shared_route_delete: ${error.message}`);
+  return data;
 }
 
 /** Where this deployment serves its own static files. */
@@ -203,9 +225,17 @@ ${parts ? `<section class="sr-ride" data-ride>
   ${surfaceBlock.replace('sr-surfaces', 'sr-surfaces sr-narrow')}
 </section>` : ''}
 ${lanes.length ? `<section class="sr-stops"><h2 class="sr-h2">Where to stop</h2><div class="sr-cols">${COLUMNS.map((ids) => `<div>${ids.map((i) => groupHtml(route, GROUPS.find((g) => g.id === i))).join('')}</div>`).join('')}</div></section>` : ''}
+${keepHtml(route)}
 </div>
 </div>
 <script type="application/json" id="sr-data">${JSON.stringify(client).replace(/</g, '\\u003c')}</script>`;
+}
+
+/** The end of the page: how long the link works, and, for the rider whose link it is, a way to end it now. */
+function keepHtml(route) {
+  const until = new Date(route.expires_at || NaN);
+  const day = Number.isNaN(until.getTime()) ? '' : until.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'Europe/Ljubljana' });
+  return `<div class="sr-keep">${day ? `<span class="sr-eyebrow">Link works until ${day}</span>` : ''}<button type="button" data-delete hidden>Delete ride</button></div>`;
 }
 
 /** Puts the ride into the built /shared-route page. */
@@ -251,4 +281,4 @@ function gpxFilename(route) {
   return `${slug.slice(0, 80) || 'zyflow-ride'}.gpx`;
 }
 
-module.exports = { BIKES, ownOrigin, isId, loadRoute, clean, renderPage, renderMain, gpx, gpxFilename, kmText, mText, surfaceShares };
+module.exports = { BIKES, ownOrigin, isId, loadRoute, deleteRoute, clean, renderPage, renderMain, gpx, gpxFilename, kmText, mText, surfaceShares };

@@ -4,7 +4,9 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { test } = require('node:test');
-const { clean, gpx, gpxFilename, isId, loadRoute, renderPage } = require('./shared-route');
+const crypto = require('node:crypto');
+const os = require('node:os');
+const { clean, deleteRoute, gpx, gpxFilename, isId, loadRoute, renderPage } = require('./shared-route');
 const { fit, routeMap } = require('./route-map');
 
 const ID = 'AbCdEfGhIjKl12';
@@ -49,6 +51,46 @@ test('missing places are left out, not reported as missing', () => {
   const html = renderPage(shell, ride({ places: [], counts: {} }), ID);
   assert.ok(!html.includes('Where to stop'));
   assert.doesNotMatch(html, /\bno (water|food|places)\b/i);
+});
+
+test('the page says until when the link works, and hides deleting from everyone without the key', () => {
+  const html = renderPage(shell, ride({ expires_at: '2027-01-21T11:54:59.7+00:00', key_hash: 'f'.repeat(64) }), ID);
+  assert.ok(html.includes('Link works until 21 January'));
+  assert.match(html, /<button type="button" data-delete hidden>/);
+  assert.ok(!html.includes('f'.repeat(64)));
+});
+
+test('only the right key deletes a ride, and then the link is dead at once', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'rides-'));
+  const key = 'k'.repeat(22);
+  const key_hash = crypto.createHash('sha256').update(key).digest('hex');
+  fs.writeFileSync(path.join(dir, `${ID}.json`), JSON.stringify({ ...ride(), key_hash }));
+  process.env.SHARED_ROUTES_DIR = dir;
+  try {
+    const handler = require('../shared-route');
+    const ask = async (method, body) => {
+      const out = { headers: {} };
+      const res = { setHeader: (k, v) => { out.headers[k] = v; }, status: (c) => { out.status = c; return res; }, json: (b) => { out.body = b; }, end: () => {} };
+      await handler({ method, query: { id: ID, ...(method === 'GET' ? { format: 'gpx' } : {}) }, body }, res);
+      return out;
+    };
+    for (const bad of [undefined, {}, { key: 'x'.repeat(22) }, { key: key_hash }, { key: [key] }]) assert.equal((await ask('DELETE', bad)).status, 403);
+    const before = await ask('GET');
+    assert.equal(before.status, 200);
+    assert.match(before.headers['Cache-Control'], /no-store/);
+    assert.equal((await ask('DELETE', { key })).status, 200);
+    assert.equal((await ask('GET')).status, 404);
+    assert.equal(await deleteRoute(ID, key), 'gone');
+  } finally {
+    delete process.env.SHARED_ROUTES_DIR;
+    fs.rmSync(dir, { recursive: true });
+  }
+});
+
+test('the key leaves the address before any other script runs', () => {
+  const page = fs.readFileSync(path.join(__dirname, '../../rebuild/pages/shared-route.html'), 'utf8');
+  assert.ok(page.indexOf('history.replaceState') < page.indexOf('<!-- rebuild-head -->'));
+  assert.ok(page.indexOf('history.replaceState') > 0);
 });
 
 test('the planner is offered only for rides it can rebuild', () => {

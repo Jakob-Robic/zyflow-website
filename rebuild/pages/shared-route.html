@@ -1,6 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <!-- The rider's own link ends in #k=<key>, which lets them delete the ride. Taken out of the
+         address before anything else runs, so it reaches no analytics and no shared address. -->
+    <script>
+      (function () {
+        var key = /(?:^#|&)k=([A-Za-z0-9]{22})$/.exec(location.hash), id = /^\/r\/([A-Za-z0-9]{14})$/.exec(location.pathname);
+        if (!key) return;
+        history.replaceState(history.state, "", location.pathname + location.search);
+        if (!id) return;
+        window.zyRideKey = key[1];
+        try {
+          var all = JSON.parse(localStorage.getItem("zyflow-ride-keys") || "{}"), now = Date.now();
+          for (var k in all) if (!(now - all[k].at < 31 * 864e5)) delete all[k];
+          all[id[1]] = { key: key[1], at: now };
+          localStorage.setItem("zyflow-ride-keys", JSON.stringify(all));
+        } catch (e) { /* private window: the key lasts as long as the page */ }
+      })();
+    </script>
     <!-- rebuild-head -->
   </head>
   <!--

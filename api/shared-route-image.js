@@ -93,8 +93,8 @@ module.exports = async function handler(req, res) {
     res.setHeader('Content-Type', 'image/png');
     // The assistant's card loads the map from its own sandboxed origin.
     res.setHeader('Cross-Origin-Resource-Policy', 'cross-origin');
-    // A saved ride never changes. A picture with a missing piece of map is retried soon.
-    res.setHeader('Cache-Control', map.complete ? 'public, max-age=3600, s-maxage=86400' : 'public, max-age=0, s-maxage=60');
+    // Short, so a deleted ride's picture goes soon too. A picture with a missing piece of map is retried soon.
+    res.setHeader('Cache-Control', map.complete ? 'public, max-age=600, s-maxage=600' : 'public, max-age=0, s-maxage=60');
     return res.status(200).end(png);
   } catch (e) {
     console.error('shared-route-image:', e instanceof Error ? e.message : 'failed');
