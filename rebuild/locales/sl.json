@@ -681,11 +681,11 @@
         "region": "Gorenjska, Slovenija",
         "title": "Dom pod Storžičem",
         "meta0": "18,1 km",
-        "meta1": "280 m",
+        "meta1": "650 m",
         "meta2": "Alpska",
         "body": "Koča pod Storžičem: gozdni vzponi, gorski zrak in jasen obrat pri Domu pod Storžičem.",
         "price": "18,1 km",
-        "unit": " · 280 m"
+        "unit": " · 650 m"
       },
       {
         "place": "Tržič → Ljubelj",
@@ -944,6 +944,7 @@
     "rss": "RSS",
     "explore": "Razišči",
     "facts": {
+      "ride": "Primer ture",
       "distance": "Razdalja",
       "climb": "Vzpon",
       "difficulty": "Težavnost",
@@ -1822,7 +1823,7 @@
     "k16-trzic-jezersko": {
       "crumbType": "Alpska",
       "titleHtml": "od tržiča do jezerskega s kolesom",
-      "lede": "Iz Tržiča čez sedlo ob meji na Jezersko, v eno smer, po mirnih gozdnih poteh.",
+      "lede": "Iz Tržiča čez sedlo ob meji na Jezersko, v eno smer, po mirnih gozdnih poteh. Visit Tržič zaradi podrtega drevja odsvetuje prehod. Pred odhodom preveri stanje poti.",
       "place": "tržič",
       "coords": "46,36° S, 14,31° V",
       "durationHtml": "1 <span>dan</span>",
@@ -1880,14 +1881,14 @@
       "gpxLabel": "Prenesi GPX",
       "metaTitle": "Dom pod Storžičem s kolesom: vzpon iz Tržiča | Zyflow",
       "metaDescription": "Iz Tržiča skozi Lom pod Storžičem in po dolini do Doma pod Storžičem. Po počitku pri koči se vrneš po isti poti. Odpri pot v aplikaciji Zyflow.",
-      "climb": "280 m",
+      "climb": "650 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
       "difficultyLabel": "Zahtevnost",
       "nextLabel": "Sezona",
       "nextValue": "apr. – okt.",
       "price": "18,1 km",
-      "unit": " · 280 m",
+      "unit": " · 650 m",
       "sections": [
         {
           "title": "Do Loma pod Storžičem",

@@ -681,11 +681,11 @@
         "region": "Gorenjska, Slovenia",
         "title": "Dom pod Storžičem",
         "meta0": "18.1 km",
-        "meta1": "280 m",
+        "meta1": "650 m",
         "meta2": "Alpine",
         "body": "A hut-day climb toward Storžič, forest gradients, mountain air and a clear turnaround at Dom pod Storžičem.",
         "price": "18.1 km",
-        "unit": " · 280 m"
+        "unit": " · 650 m"
       },
       {
         "place": "Tržič → Ljubelj",
@@ -944,6 +944,7 @@
     "rss": "RSS",
     "explore": "Explore",
     "facts": {
+      "ride": "Example ride",
       "distance": "Distance",
       "climb": "Climb",
       "difficulty": "Difficulty",
@@ -1822,7 +1823,7 @@
     "k16-trzic-jezersko": {
       "crumbType": "Alpine",
       "titleHtml": "tržič to jezersko by bike",
-      "lede": "From Tržič over a saddle by the border to Jezersko, one way, on quiet forest roads.",
+      "lede": "From Tržič over a saddle by the border to Jezersko, one way, on quiet forest roads. Visit Tržič advises against riding through because of fallen trees. Check the latest route notice before setting out.",
       "place": "tržič",
       "coords": "46.36° N, 14.31° E",
       "durationHtml": "1 <span>day</span>",
@@ -1880,14 +1881,14 @@
       "gpxLabel": "Download GPX",
       "metaTitle": "Dom pod Storžičem by bike: hut climb from Tržič | Zyflow",
       "metaDescription": "Ride from Tržič up the Lom valley, with Storžič ahead, to the mountain hut Dom pod Storžičem. Rest there, then roll back down the way you came.",
-      "climb": "280 m",
+      "climb": "650 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
       "difficultyLabel": "Difficulty",
       "nextLabel": "Best season",
       "nextValue": "Apr – Oct",
       "price": "18.1 km",
-      "unit": " · 280 m",
+      "unit": " · 650 m",
       "sections": [
         {
           "title": "To Lom pod Storžičem",
