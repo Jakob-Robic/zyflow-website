@@ -3,8 +3,8 @@ status: published
 translationKey: radovljica-bike-half-day
 slug: kolesarjenje-radovljica-pol-dneva
 title: Radovljica s kolesom za pol dneva
-seoTitle: "Kolesarjenje Radovljica: tri poldnevne ture"
-description: "Kolesarjenje v Radovljici za pol dneva: na jug do kovaške Krope, na zahod do Blejskega jezera ali na sever v Begunje, s postanki v starem jedru."
+seoTitle: "Trije poldnevni kolesarski izleti iz Radovljice"
+description: "Imaš le nekaj ur? Obišči kovačnice v Kropi, Blejsko jezero ali Begunje. Primerjaj poti in izberi postanek pred vrnitvijo."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

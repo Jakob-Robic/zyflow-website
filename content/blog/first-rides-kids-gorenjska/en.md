@@ -3,8 +3,8 @@ status: published
 translationKey: first-rides-kids-gorenjska
 slug: family-cycling-gorenjska
 title: First rides with kids in Gorenjska
-seoTitle: "Family cycling in Slovenia: first rides in Gorenjska"
-description: "Family cycling in Gorenjska: three easy first rides with children, from a 10 km loop at Križe to the Sava valley path, plus the rules for kids."
+seoTitle: "Three easy family bike rides in Gorenjska"
+description: "Try a 10 km loop from Križe or a gentle ride in the Sava valley. Compare three routes for a first cycling trip with children."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

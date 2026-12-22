@@ -3,8 +3,8 @@ status: published
 translationKey: planina-pod-kosuto-bike
 slug: planine-pod-kosuto-by-bike
 title: Planina pod Košuto by bike
-seoTitle: "Košuta cycling: Planine pod Košuto loop from Tržič"
-description: "Košuta cycling from Tržič: a 40 km mountain bike loop through Dovžanova soteska to the pastures of Pungrat, Šija and Kofce."
+seoTitle: "A day by mountain bike on the pastures below Košuta"
+description: "Follow a 40 km loop from Tržič through Dovžanova soteska. See how the ride links the pastures of Pungrat, Šija and Kofce."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

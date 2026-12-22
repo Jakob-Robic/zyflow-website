@@ -3,8 +3,8 @@ status: published
 translationKey: campsites-soca-valley
 slug: kampi-soca-kolesarji
 title: Kampi za kolesarje ob Soči
-seoTitle: "Kamp ob Soči za kolesarje: kampi od Trente do Tolmina"
-description: "Kampi za kolesarje v dolini Soče, od Trente in Bovca do Kobarida in Tolmina: kateri izposojajo kolesa in kateri navajajo polnjenje e-koles."
+seoTitle: "Kje kampirati na kolesarskem izletu ob Soči?"
+description: "Oglej si kampe v dolini Soče in primerjaj lokacije pri Bovcu, Kobaridu in Tolminu, preden določiš dolžino dnevnih etap."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

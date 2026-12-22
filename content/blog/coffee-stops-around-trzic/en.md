@@ -3,8 +3,8 @@ status: published
 translationKey: coffee-stops-around-trzic
 slug: coffee-stops-trzic
 title: Coffee stops around Tržič
-seoTitle: "Cafés in Tržič for cyclists: coffee and hut stops"
-description: "Cafés in Tržič and the stops on its rides: a café on the main square, terraces by the road, a gostilna with bike parking and two mountain huts."
+seoTitle: "Where to stop for coffee on a ride around Tržič"
+description: "Choose a café in town or a mountain hut on your climb. Match a coffee or lunch stop to the cycling route you plan to ride."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

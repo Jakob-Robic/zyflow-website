@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rental-as-extra-guests
 slug: izposoja-koles-za-goste
 title: Izposoja koles kot dodatna storitev
-seoTitle: "Izposoja koles za goste: lastna kolesa ali partner"
-description: "Izposoja koles za goste nastanitve: kdaj kupiti svoja kolesa, kdaj sodelovati z lokalno izposojo, kaj potrebujejo e-kolesa in katera pravila veljajo."
+seoTitle: "Naj hotel kupi kolesa ali sodeluje z izposojevalnico?"
+description: "Primerjaj skrb za lastna kolesa s sodelovanjem z lokalno izposojevalnico. Preveri, kdo skrbi za servis in prevzem koles."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

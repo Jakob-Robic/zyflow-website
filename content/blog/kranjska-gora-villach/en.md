@@ -3,8 +3,8 @@ status: published
 translationKey: kranjska-gora-villach
 slug: kranjska-gora-to-villach-by-bike
 title: Kranjska Gora to Villach by bike
-seoTitle: "Kranjska Gora to Villach by bike via Tarvisio"
-description: "Kranjska Gora to Villach by bike: about 52 km through Rateče and Tarvisio on old railway paths and the Alpe Adria Radweg, losing height most of the way."
+seoTitle: "How to cycle from Kranjska Gora to Villach"
+description: "Ride about 52 km via Rateče and Tarvisio on old railway paths and the Alpe Adria. Plan your stops and check return options."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

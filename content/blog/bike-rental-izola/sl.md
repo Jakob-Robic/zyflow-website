@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rental-izola
 slug: izposoja-koles-izola
 title: Izposoja koles v Izoli
-seoTitle: "Izposoja koles Izola: trgovine, e-kolesa in Parenzana"
-description: "Kje si v Izoli izposodiš kolo za Parenzano in obalo: kolesarska trgovina v mestu, trgovine v Kopru in izposoje v Portorožu in Piranu."
+seoTitle: "Kje v Izoli najeti kolo za Parenzano?"
+description: "Poišči izposojevalnice koles in e-koles v Izoli. Preveri, kaj vprašati pred najemom za vožnjo ob morju ali v zaledju."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

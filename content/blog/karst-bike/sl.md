@@ -3,8 +3,8 @@ status: published
 translationKey: karst-bike
 slug: kras-s-kolesom-sezana
 title: Kras s kolesom
-seoTitle: "Kras s kolesom: poti GEOMOB iz Sežane, jame in postanki"
-description: "Kras s kolesom iz Sežane: štiri kratke poti GEOMOB do Komna in vasi okoli njega, Jakobova pot skozi Tomaj in Dutovlje ter kje ješ in spiš."
+seoTitle: "Štirje krajši kolesarski izleti iz Sežane po Krasu"
+description: "Primerjaj štiri poti GEOMOB proti Komnu in okoliškim vasem. Poglej, kje se priključiš Jakobovi poti in kje si lahko oddahneš."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

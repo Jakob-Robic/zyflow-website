@@ -3,8 +3,8 @@ status: published
 translationKey: wild-camping-slovenia-rules
 slug: divje-kampiranje-slovenija
 title: "Divje kampiranje: kaj je dovoljeno"
-seoTitle: "Divje kampiranje v Sloveniji: pravila za kolesarje"
-description: "Divje kampiranje je v Sloveniji prepovedano, v Triglavskem narodnem parku šotor postaviš le v kampu. Kaj to pomeni na kolesarski turi in kje spiš."
+seoTitle: "Je v Sloveniji dovoljeno kampirati na divje?"
+description: "Preden postaviš šotor, preveri pravila za kampiranje v Sloveniji in v Triglavskem narodnem parku. Načrtuj prenočevanje ob poti."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

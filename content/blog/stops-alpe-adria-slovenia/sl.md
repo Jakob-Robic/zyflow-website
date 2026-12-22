@@ -3,8 +3,8 @@ status: published
 translationKey: stops-alpe-adria-slovenia
 slug: alpe-adria-postanki
 title: Postanki na Alpe Adria blizu Slovenije
-seoTitle: "Alpe Adria postanki blizu Slovenije: Beljak, Pontebba"
-description: "Alpe Adria postanki blizu Slovenije: kje ješ, spiš, polniš in popraviš kolo od Beljaka čez Trbiž do Pontebbe, kratko vožnjo od Kranjske Gore."
+seoTitle: "Kje se ustaviti na poti Alpe Adria blizu Slovenije?"
+description: "Na odseku od Beljaka skozi Trbiž do Tablje poišči prenočišče in kosilo. Preveri še, kje lahko napolniš ali popraviš kolo."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

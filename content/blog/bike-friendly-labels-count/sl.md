@@ -3,8 +3,8 @@ status: published
 translationKey: bike-friendly-labels-count
 slug: certifikat-kolesarjem-prijazno
 title: Znaki za kolesarjem prijazne nastanitve
-seoTitle: "Certifikat kolesarjem prijazno: Bett+Bike in drugi znaki"
-description: "Certifikat za kolesarjem prijazno nastanitev: kaj zahtevajo Bett+Bike, Albergabici in slovenski znak, kdo jih preverja in kdaj se splačajo."
+seoTitle: "Kateri znak za kolesarjem prijazno nastanitev izbrati?"
+description: "Primerjaj Bett+Bike in druge znake po stroških ter zahtevah za hrambo koles. Preveri tudi, kje bodo gostje opazili tvoj znak."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

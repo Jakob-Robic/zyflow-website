@@ -3,8 +3,8 @@ status: published
 translationKey: bike-repair-shops-ljubljana
 slug: kolesarski-servis-ljubljana
 title: Kolesarski servisi v Ljubljani
-seoTitle: "Kolesarski servis Ljubljana: delavnice blizu središča"
-description: "Kolesarski servisi v Ljubljani blizu središča: kdo popravi kolo ali e-kolo, delovni čas, kot je vpisan, in delavnica, kjer kolo popraviš sam."
+seoTitle: "Kje je kolesarski servis blizu središča Ljubljane?"
+description: "Poišči servis v bližini središča Ljubljane. Pred obiskom preveri, koga poklicati in kaj povedati o okvari svojega kolesa."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

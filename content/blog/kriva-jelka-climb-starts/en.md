@@ -3,8 +3,8 @@ status: published
 translationKey: kriva-jelka-climb-starts
 slug: kriva-jelka-cycling
 title: "Kriva jelka: where the climb starts"
-seoTitle: "Kriva jelka cycling: where the climb starts from Tržič"
-description: "Kriva jelka by bike from Tržič: 24 km through the villages under Udin boršt, with one short forest climb that starts past Strahinj."
+seoTitle: "Where does the climb to Kriva jelka start?"
+description: "Most of this 24 km ride winds through villages near Udin boršt. See where to leave the road for the short forest climb."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: planina-pod-kosuto-bike
 slug: planine-pod-kosuto-s-kolesom
 title: "S kolesom čez planine pod Košuto"
-seoTitle: "Planina pod Košuto s kolesom: krog iz Tržiča"
-description: "Planine pod Košuto s kolesom iz Tržiča: 40 km gorsko-kolesarskega kroga skozi Dovžanovo sotesko na Pungrat, Šijo in Kofce."
+seoTitle: "Z gorskim kolesom na planine pod Košuto"
+description: "Preveri, kako 40 km dolg krog iz Tržiča skozi Dovžanovo sotesko povezuje planine Pungrat, Šija in Kofce."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

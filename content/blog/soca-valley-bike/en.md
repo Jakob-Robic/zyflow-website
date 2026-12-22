@@ -3,8 +3,8 @@ status: published
 translationKey: soca-valley-bike
 slug: cycling-soca-valley
 title: The Soča valley by bike
-seoTitle: "Soča valley cycling: Bovec, Kobarid and Tolmin by bike"
-description: "Soča valley cycling from Bovec to Nova Gorica: the Bimobis road route through Kobarid and Tolmin, the flat river path to Solkan and where to stop."
+seoTitle: "Where to cycle in the Soča Valley from Bovec"
+description: "Compare rides through Kobarid and Tolmin with flatter riverside sections. See where the Bimobis route continues towards Nova Gorica."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

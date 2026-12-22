@@ -3,8 +3,8 @@ status: published
 translationKey: kamnik-bike
 slug: kamnik-s-kolesom
 title: Kamnik s kolesom
-seoTitle: "Kamnik s kolesom: Kamničanka in dolina Kamniške Bistrice"
-description: "Kamnik s kolesom: ravna, 70 km dolga Kamničanka iz Kranja skozi staro mestno jedro Kamnika, pot v dolino Kamniške Bistrice in kje se ustaviš."
+seoTitle: "Kam s kolesom v Kamniku in Kamniški Bistrici?"
+description: "Izberi 70 km dolg krog po Kamničanki iz Kranja ali se zapelji po dolini proti goram. Poišči postanek v Kamniku."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

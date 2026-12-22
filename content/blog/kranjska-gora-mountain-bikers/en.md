@@ -3,8 +3,8 @@ status: published
 translationKey: kranjska-gora-mountain-bikers
 slug: kranjska-gora-mtb-trails
 title: Kranjska Gora for mountain bikers
-seoTitle: "Kranjska Gora MTB trails: bike park and Karavanke"
-description: "Kranjska Gora MTB trails in one place: the bike park on Vitranc, the Drčev rut trail park, the Karavanke loops and the forest climbs."
+seoTitle: "Where to ride mountain bikes in Kranjska Gora"
+description: "Compare the Vitranc bike park, Drčev rut trails and Karavanke loops. Choose between lift access and a climb under your own power."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

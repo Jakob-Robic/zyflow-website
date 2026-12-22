@@ -3,8 +3,8 @@ status: published
 translationKey: ljubelj-lake-worthersee
 slug: ljubelj-to-worthersee-by-bike
 title: Over Ljubelj to Lake Wörthersee
-seoTitle: "Ljubelj to Wörthersee by bike: Tržič to Velden in 2 days"
-description: "Ljubelj to Wörthersee by bike: climb the old pass road from Tržič, drop to Ferlach and Klagenfurt, then ride the lake shore to Velden. About 61 km."
+seoTitle: "Two days by bike from Tržič to Lake Wörthersee"
+description: "Climb the old Ljubelj road and descend towards Ferlach and Klagenfurt. Plan your second day along the lake to Velden."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

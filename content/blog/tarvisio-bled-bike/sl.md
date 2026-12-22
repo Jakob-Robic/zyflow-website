@@ -3,8 +3,8 @@ status: published
 translationKey: tarvisio-bled-bike
 slug: iz-trbiza-na-bled-s-kolesom
 title: Iz Trbiža na Bled s kolesom
-seoTitle: "Iz Trbiža na Bled s kolesom: Kranjska Gora in Radovna"
-description: "Iz Trbiža na Bled s kolesom: okoli 53 km po Jakobovi poti, čez mejo pri Ratečah, skozi Kranjsko Goro in po dolini Radovne do jezera."
+seoTitle: "Kako iz Trbiža skozi Kranjsko Goro na Bled?"
+description: "Načrtuj približno 53 km dolgo vožnjo po Jakobovi poti. Prečkaj mejo pri Ratečah in nadaljuj skozi Kranjsko Goro proti Bledu."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

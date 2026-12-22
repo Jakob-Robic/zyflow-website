@@ -3,8 +3,8 @@ status: published
 translationKey: mountain-huts-ride
 slug: planinske-koce-s-kolesom
 title: Koče, do katerih prideš s kolesom
-seoTitle: "Koče s kolesom: planinske koče nad Tržičem"
-description: "Koče s kolesom: štiri planinske koče nad Tržičem, do katerih pripelješ po označenih poteh, z nadmorsko višino, dnevi odprtja in zahtevnostjo vzpona."
+seoTitle: "Štiri planinske koče nad Tržičem za izlet s kolesom"
+description: "Primerjaj vzpone do štirih koč nad Tržičem in preveri, kdaj so odprte. Izberi označeno kolesarsko pot in postanek za kosilo."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

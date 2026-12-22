@@ -3,8 +3,8 @@ status: published
 translationKey: high-passes-open
 slug: pass-open-vrsic-cycling
 title: When the high passes open
-seoTitle: "Is Vršič pass open? High passes for cyclists in Slovenia"
-description: "Is the Vršič pass open for cycling? What 2026 showed about Vršič and the Mangart road, why there is no fixed opening day, and where to check."
+seoTitle: "How to check if Vršič and Mangart are open to bikes"
+description: "Opening dates vary from year to year. See where to check road conditions and restrictions before setting out for either climb."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

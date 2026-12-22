@@ -3,8 +3,8 @@ status: published
 translationKey: ljubelj-lake-worthersee
 slug: ljubelj-vrbsko-jezero-s-kolesom
 title: Čez Ljubelj do Vrbskega jezera
-seoTitle: "Ljubelj in Vrbsko jezero s kolesom: 2 dni iz Tržiča"
-description: "Čez Ljubelj do Vrbskega jezera s kolesom: po stari cesti iz Tržiča na prelaz, v Borovlje in Celovec, nato ob jezeru do Vrbe. Okoli 61 km."
+seoTitle: "V dveh dneh s kolesom iz Tržiča do Vrbskega jezera"
+description: "Po stari cesti se povzpni na Ljubelj in se spusti proti Borovljam in Celovcu. Drugi dan načrtuj vožnjo ob jezeru do Vrbe."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

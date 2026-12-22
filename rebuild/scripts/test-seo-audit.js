@@ -121,7 +121,7 @@ test("no dash in any title, og:title or H1; every title reads 'X | Zyflow' in ab
     assert.ok(title.length <= 65, `${rel}: ${title.length} characters: ${title}`);
     assert.ok(words(h1Of(html)) <= 7, `${rel} H1: ${h1Of(html)}`);
   }
-  assert.equal(titleOf(read("index.html")), "Bike-friendly stays, cafés and chargers | Zyflow");
+  assert.equal(titleOf(read("index.html")), "Free cycling app for routes and bike stops | Zyflow");
   assert.equal(titleOf(read("press.html")), "Press and investors | Zyflow");
   assert.equal(h1Of(read("press.html")), "Zyflow press kit for bike-friendly places");
   assert.match(h1Of(read("legal-pages/privacy-policy.html")), /^Zyflow privacy policy$/);
@@ -424,4 +424,22 @@ test("Journal comparisons identify the sample ride and keep K21 consistent", () 
     assert.ok(article.includes("visit-trzic.com/sl/poti/kolesarske-poti/k21-dom-pod-storzicem"));
     assert.ok(article.includes("<dd>650 m</dd>"));
   }
+});
+
+test("every search result has distinct copy and town descriptions lead with local rides", () => {
+  const titles = new Map();
+  const descriptions = new Map();
+  for (const { rel, html } of indexable()) {
+    const title = titleOf(html);
+    const description = decode(html.match(/<meta name="description" content="([^"]*)"/)[1]);
+    for (const [seen, value] of [[titles, title], [descriptions, description]]) {
+      assert.ok(!seen.has(value), `${rel} repeats ${seen.get(value)}: ${value}`);
+      seen.set(value, rel);
+    }
+    if (/^(?:sl\/)?(?:cycling|kolesarjenje)\//.test(rel)) {
+      assert.doesNotMatch(description, /(?:Checked|Preverjeno) \d/i, rel);
+    }
+  }
+  assert.match(titleOf(read("cycling/bled.html")), /Bled.*Bohinj/);
+  assert.match(titleOf(read("sl/kolesarjenje/bled.html")), /na Bledu/);
 });

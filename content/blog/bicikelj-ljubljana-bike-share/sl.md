@@ -3,8 +3,8 @@ status: published
 translationKey: bicikelj-ljubljana-bike-share
 slug: bicikelj-postaje-kako-deluje
 title: "Bicikelj: postaje in kako deluje"
-seoTitle: "Bicikelj: postaje, prijava in cenik koles v Ljubljani"
-description: "Kako deluje ljubljanski Bicikelj: prijava na spletu, izposoja na postaji, brezplačna prva ura, cenik za naprej in varščina na kartici."
+seoTitle: "Kako si v Ljubljani izposoditi Bicikelj?"
+description: "Poišči najbližjo postajo in preveri, kako se registriraš, prevzameš in vrneš kolo ter koliko boš plačal za vožnjo."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

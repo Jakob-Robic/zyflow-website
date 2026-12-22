@@ -3,8 +3,8 @@ status: published
 translationKey: kriva-jelka-climb-starts
 slug: kriva-jelka-s-kolesom
 title: "Kriva jelka: kje se vzpon zares začne"
-seoTitle: "Kriva jelka s kolesom: kje se iz Tržiča začne vzpon"
-description: "Do Krive jelke s kolesom iz Tržiča: 24 km skozi vasi pod Udin borštom in en sam kratek gozdni vzpon, ki se začne za Strahinjem."
+seoTitle: "Kje se začne vzpon do Krive jelke?"
+description: "Večji del 24 km dolge ture vodi skozi vasi ob Udin borštu. Poglej, kje zaviješ s ceste na kratek gozdni vzpon."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

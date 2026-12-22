@@ -3,8 +3,8 @@ status: published
 translationKey: high-passes-open
 slug: prelaz-vrsic-odprt
 title: Kdaj se odprejo visoki prelazi
-seoTitle: "Je Vršič odprt? Visoki prelazi za kolesarje v Sloveniji"
-description: "Je Vršič odprt za kolesarje? Kaj je leto 2026 pokazalo na Vršiču in mangartski cesti, zakaj ni stalnega datuma odprtja in kje preveriš stanje."
+seoTitle: "Kako preveriti prevoznost Vršiča in Mangartske ceste?"
+description: "Datum odprtja se iz leta v leto spreminja. Poglej, kje pred vzponom preveriti razmere na cesti in omejitve za kolesarje."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

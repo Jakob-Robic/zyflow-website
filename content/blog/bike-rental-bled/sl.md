@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rental-bled
 slug: izposoja-koles-bled
 title: Izposoja koles na Bledu
-seoTitle: "Izposoja koles Bled: e-kolesa, agencije in hoteli"
-description: "Kje si na Bledu izposodiš kolo ali e-kolo: agencije s seznama turistične organizacije, hoteli, ki kolesa dajejo gostom, in sistem Gorenjska.bike."
+seoTitle: "Kje na Bledu najeti kolo ali e-kolo?"
+description: "Primerjaj ponudbo hotelov in izposojevalnic na Bledu. Pred rezervacijo preveri, ali imajo pravo velikost kolesa za tvoj izlet."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

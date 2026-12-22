@@ -3,8 +3,8 @@ status: published
 translationKey: bike-friendly-labels-count
 slug: bike-friendly-certification
 title: "Bike-friendly labels: which count"
-seoTitle: "Bike-friendly certification: Bett+Bike and others"
-description: "Bike-friendly certification for stays: what Bett+Bike, Albergabici and Slovenian labels ask for, who checks them, and how to judge if one is worth it."
+seoTitle: "Is bike-friendly certification worth it for your stay?"
+description: "Compare Bett+Bike and other labels by cost, bike storage requirements and where guests will see your certification."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

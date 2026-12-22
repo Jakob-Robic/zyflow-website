@@ -3,8 +3,8 @@ status: published
 translationKey: setting-up-bike-room-guests
 slug: bike-storage-for-guests
 title: Setting up a bike room for guests
-seoTitle: "Bike storage for guests: how to set up a bike room"
-description: "Bike storage for guests, step by step: a room that locks, space to work on a bike, sockets for e-bikes, a drying corner and a sign on your listing."
+seoTitle: "How to set up a bike room for hotel guests"
+description: "Turn a lockable room into bike storage. Plan space for repairs, charging and drying wet gear before your next guests arrive."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: prelaz-ljubelj
 slug: prelaz-ljubelj-s-kolesom
 title: Prelaz Ljubelj s kolesom
-seoTitle: "Prelaz Ljubelj s kolesom iz Tržiča: vzpon, promet, koča"
-description: "Na stari Ljubelj iz Tržiča: 26 km tja in nazaj, 900 m vzpona, 13 serpentin brez avtomobilov in koča na vrhu."
+seoTitle: "Kaj te čaka na stari cesti na prelaz Ljubelj?"
+description: "Iz Tržiča do prelaza in nazaj je 26 km. Poglej, kje se začne stara cesta, kako se lotiti 13 serpentin in kje si oddahniti."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-season-hosts
 slug: cycling-season-slovenia-hosts
 title: The cycling season for hosts
-seoTitle: "Cycling season in Slovenia: a monthly plan for hosts"
-description: "The cycling season in Slovenia for hosts: when riders come to the coast, the valleys and the Alps, how full summer gets and what to prepare."
+seoTitle: "When to welcome cycling guests in Slovenia"
+description: "Plan your cycling offer month by month. See when riders head to the coast, the valleys and the Alps and prepare for their arrival."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

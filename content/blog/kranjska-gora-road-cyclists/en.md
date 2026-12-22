@@ -3,8 +3,8 @@ status: published
 translationKey: kranjska-gora-road-cyclists
 slug: kranjska-gora-road-cycling
 title: Kranjska Gora for road cyclists
-seoTitle: "Kranjska Gora road cycling: Vršič and the valley"
-description: "Kranjska Gora road cycling: the climb to Vršič, three borders within reach and the long Sava Cycle Route down to Ljubljana."
+seoTitle: "Road cycling from Kranjska Gora to Vršič or the Sava"
+description: "Take on the climb to Vršič or follow the Sava towards Ljubljana. Compare the distance and effort before choosing a road ride."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

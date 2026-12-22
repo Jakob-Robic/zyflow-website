@@ -3,8 +3,8 @@ status: published
 translationKey: parenzana-getting-back-trieste
 slug: parenzana-povratek-trst
 title: "Parenzana: kako nazaj v Trst"
-seoTitle: "Parenzana povratek v Trst: avtobus ali trajekt"
-description: "Si Parenzano končal v Poreču? V Trst se vrneš z brezplačnim avtobusom Bike-Bus, s poletnim trajektom ali s kolesom. Dnevi, ure in kaj rezervirati."
+seoTitle: "Kako po Parenzani iz Poreča nazaj v Trst?"
+description: "Primerjaj kolesarski avtobus, poletni trajekt in vrnitev s kolesom. Pred odhodom preveri datume voženj in prostor za kolesa."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

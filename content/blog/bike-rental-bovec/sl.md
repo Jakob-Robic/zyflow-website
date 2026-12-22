@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rental-bovec
 slug: izposoja-koles-bovec
 title: Izposoja koles v Bovcu
-seoTitle: "Izposoja koles Bovec: gorska in e-kolesa v dolini Soče"
-description: "Kje si v Bovcu izposodiš gorsko kolo ali e-kolo: agencije s seznama turistične organizacije Dolina Soče, servis koles in kaj vprašati."
+seoTitle: "Kje v Bovcu najeti gorsko ali električno kolo?"
+description: "Načrtuješ izlet po dolini Soče? Poišči izposojevalnico v Bovcu in pred rezervacijo preveri, katero kolo ustreza tvoji poti."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

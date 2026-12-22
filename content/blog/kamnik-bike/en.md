@@ -3,8 +3,8 @@ status: published
 translationKey: kamnik-bike
 slug: kamnik-cycling
 title: Kamnik by bike
-seoTitle: "Kamnik cycling: Kamničanka and Kamniška Bistrica"
-description: "Kamnik cycling: the flat 70 km Kamničanka loop from Kranj through Kamnik's old town, the valley route to Kamniška Bistrica and where to stop."
+seoTitle: "Where to cycle around Kamnik and Kamniška Bistrica"
+description: "Choose the 70 km Kamničanka loop from Kranj or follow the valley towards the mountains. See where to stop in Kamnik."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

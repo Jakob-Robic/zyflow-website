@@ -3,8 +3,8 @@ status: published
 translationKey: attract-cyclists-stay
 slug: attract-cyclists-accommodation
 title: How to attract cyclists to your stay
-seoTitle: "Attract cyclists to your accommodation: what they need"
-description: "How to attract cyclists to your accommodation: the bike basics riders search for, how to show them, and rides from your door for your guests."
+seoTitle: "How to attract more cyclists to your accommodation"
+description: "Show riders where to store their bikes and where to ride from your door. See which details to include on your booking page."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

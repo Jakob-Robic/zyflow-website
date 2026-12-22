@@ -3,8 +3,8 @@ status: published
 translationKey: udin-borst-forest-rides-all
 slug: udin-borst-cycling
 title: "Udin boršt: forest rides for all"
-seoTitle: "Udin boršt cycling: four forest loops from Tržič"
-description: "Udin boršt cycling for every rider: a 10 km family loop, a 25 km gravel ride round the forest and a 763 m climb to Gozd, all from Tržič."
+seoTitle: "Which of four Udin boršt cycling loops suits you?"
+description: "Compare a 10 km family ride, gravel tracks and a climb to Gozd. See the distance and elevation of each loop before choosing."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

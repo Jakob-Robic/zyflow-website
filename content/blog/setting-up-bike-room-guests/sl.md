@@ -3,8 +3,8 @@ status: published
 translationKey: setting-up-bike-room-guests
 slug: kolesarnica-za-goste
 title: Kolesarnica za goste
-seoTitle: "Kolesarnica za goste: kako jo urediš v enem popoldnevu"
-description: "Kolesarnica za goste po korakih: prostor, ki se zaklene, mesto za popravila, vtičnice za e-kolesa, kot za sušenje in oznaka v tvojem vpisu."
+seoTitle: "Kako urediti kolesarnico za goste?"
+description: "V prostoru, ki ga lahko zakleneš, predvidi mesto za popravila, polnjenje baterij in sušenje mokre opreme. Preveri, kaj še potrebuješ."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

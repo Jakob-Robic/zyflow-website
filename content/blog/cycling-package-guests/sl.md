@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-package-guests
 slug: kolesarski-paket-nastanitev
 title: Kolesarski paket za goste
-seoTitle: "Kolesarski paket za nastanitev: kaj ponuditi gostom"
-description: "Kolesarski paket za goste hotela ali penziona: osnova, ki jo potrebuje vsak kolesar, dodatki po izbiri, ture izpred vrat in kako jih gost najde."
+seoTitle: "Kaj vključiti v kolesarski paket za goste?"
+description: "Gostom ponudi izlet od nastanitve in varno hrambo koles. Preveri, katere storitve vključiti v paket in katere ponuditi posebej."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

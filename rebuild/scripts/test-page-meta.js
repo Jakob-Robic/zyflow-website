@@ -493,7 +493,7 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.doesNotMatch(desc(slVirnik), /Kehnjak/);
 
   const slBlog = read("sl/blog.html");
-  assert.equal(title(slBlog), "Dnevnik | Zyflow");
+  assert.equal(title(slBlog), "Kolesarski izleti in nasveti za načrtovanje poti | Zyflow");
   assert.match(desc(slBlog), /kolesarjem prijaznih krajih/);
   assert.match(slBlog, /name="robots" content="noindex, nofollow"/);
 

@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-tourism-destinations
 slug: kolesarski-turizem-destinacija
 title: Kolesarski turizem za destinacije
-seoTitle: "Kolesarski turizem za destinacijo: poti objaviš enkrat"
-description: "Kolesarski turizem na destinaciji: mreža poti na enem zemljevidu, na straneh vseh partnerjev in v aplikaciji, kraji ob njej pa preverjeni."
+seoTitle: "Kako deliti kolesarske poti s turističnimi ponudniki?"
+description: "Združi poti na enem zemljevidu in ga deli z nastanitvami ter obiskovalci. Preveri, kako posodobiti podatke na straneh partnerjev."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

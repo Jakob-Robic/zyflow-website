@@ -3,8 +3,8 @@ status: published
 translationKey: pula-bike
 slug: pulj-s-kolesom
 title: Pulj s kolesom
-seoTitle: "Pulj s kolesom: konec poti EuroVelo 9, Arena in Kamenjak"
-description: "Pulj s kolesom: zadnjih 15 km poti EuroVelo 9 od Vodnjana, rimska Arena ob EuroVelo 8, trgovine s kolesi, voda in prenočišča blizu poti."
+seoTitle: "Kam s kolesom po prihodu v Pulj po poti EuroVelo 9?"
+description: "Prevozi zadnjih 15 km do Pulja in obišči Areno. Poglej, kje natočiti vodo, poiskati servis in nadaljevati proti Kamenjaku."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

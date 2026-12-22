@@ -3,8 +3,8 @@ status: published
 translationKey: advertise-cyclists
 slug: oglasevanje-kolesarjem
 title: Kje oglaševati kolesarjem
-seoTitle: "Oglaševanje kolesarjem: pet mest, kjer te res vidijo"
-description: "Oglaševanje kolesarjem brez velikega proračuna: aplikacije, v katerih načrtujejo, poti, ki jih vozijo, znaki, tvoja spletna stran in tvoja vrata."
+seoTitle: "Kje oglaševati ponudbo za kolesarje?"
+description: "Primerjaj pet mest, kjer kolesarji iščejo informacije pred izletom. Izberi, kje boš najprej predstavil svojo ponudbo."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

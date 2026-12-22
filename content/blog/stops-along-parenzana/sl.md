@@ -3,8 +3,8 @@ status: published
 translationKey: stops-along-parenzana
 slug: parenzana-postanki
 title: Postanki na Parenzani
-seoTitle: "Parenzana postanki: hrana, voda in servis do Poreča"
-description: "Postanki na Parenzani po kilometrih: kje ješ, spiš, natočiš vodo in popraviš kolo na stari železniški progi od Milj čez Koper in Buje do Poreča."
+seoTitle: "Kje na Parenzani jesti in natočiti vodo?"
+description: "Poišči postanke po kilometrih od Milj do Poreča. Izberi kraj za kosilo in preveri, kje lahko natočiš vodo ali poiščeš servis."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

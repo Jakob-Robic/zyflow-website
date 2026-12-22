@@ -3,8 +3,8 @@ status: published
 translationKey: grado-lagoon-bike
 slug: laguna-gradez-s-kolesom
 title: Gradež in laguna s kolesom
-seoTitle: "Gradež s kolesom: laguna, Oglej in konec poti Alpe Adria"
-description: "Gradež s kolesom po ravnih poteh: 12 km do Ogleja, cilj poti Alpe Adria, obalna pot in poleti ladje, ki peljejo tudi kolesa."
+seoTitle: "Lahki kolesarski izleti iz Gradeža do lagune"
+description: "Zapelji se 12 km do Ogleja ali sledi obali. Poglej, kje se konča pot Alpe Adria in na katere ladje lahko vzameš kolo."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

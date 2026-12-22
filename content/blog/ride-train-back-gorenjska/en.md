@@ -3,8 +3,8 @@ status: published
 translationKey: ride-train-back-gorenjska
 slug: bike-on-train-gorenjska
 title: Ride one way, train back in Gorenjska
-seoTitle: "Bike on the train in Slovenia: ride one way in Gorenjska"
-description: "In Gorenjska you can ride downhill along the Sava or up the Bohinj valley and take your bike on the train back. Which stations work, and what to check."
+seoTitle: "Where to cycle one way and return by train in Gorenjska"
+description: "Ride down the Sava or up the Bohinj valley. Pick your return station and check which trains take bikes before you set off."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

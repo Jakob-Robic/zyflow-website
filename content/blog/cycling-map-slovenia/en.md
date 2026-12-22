@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-map-slovenia
 slug: cycling-map-slovenia
 title: A cycling map of Slovenia
-seoTitle: "Cycling in Slovenia map: routes, towns and where to stop"
-description: "There is no single cycling map of Slovenia. Which map shows the state routes, which the long trails, and which the places to stop on the way."
+seoTitle: "Which cycling map should you use in Slovenia?"
+description: "Find maps for national cycle routes and long trails. See where to look for places to eat, stay or charge your e-bike along the way."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

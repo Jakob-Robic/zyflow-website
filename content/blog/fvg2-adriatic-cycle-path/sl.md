@@ -3,8 +3,8 @@ status: published
 translationKey: fvg2-adriatic-cycle-path
 slug: fvg2-jadranska-kolesarska-pot
 title: "Jadranska kolesarska pot od Trsta do Lignana"
-seoTitle: "Jadranska kolesarska pot: od Milj čez Trst do Lignana"
-description: "Jadranska kolesarska pot pelje 155 km ob Jadranu od Milj mimo Trsta, Gradeža in Ogleja do Lignana, z le okoli 170 m vzpona."
+seoTitle: "Po Jadranski kolesarski poti od Milj do Lignana"
+description: "Na 155 km dolgi poti se zapelji mimo Trsta, Gradeža in Ogleja. Izberi postanke in preveri, kaj si ogledati ob obali."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-regular-bike-gorenjska
 slug: e-kolo-ali-navadno-gorenjska
 title: E-kolo ali navadno za Gorenjsko
-seoTitle: "E-kolo ali navadno kolo: kaj izbrati za Gorenjsko"
-description: "E-kolo ali navadno kolo za Gorenjsko: vzponi na naših poteh, kje napolniš baterijo, kaj pravi zakon in katera tura je za katero kolo."
+seoTitle: "Ali za kolesarjenje po Gorenjski potrebuješ e-kolo?"
+description: "Primerjaj dolinske poti in gorske vzpone ter preveri možnosti polnjenja. Izberi kolo glede na traso in svojo pripravljenost."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

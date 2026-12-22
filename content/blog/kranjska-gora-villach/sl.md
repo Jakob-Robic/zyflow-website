@@ -3,8 +3,8 @@ status: published
 translationKey: kranjska-gora-villach
 slug: kranjska-gora-beljak-s-kolesom
 title: Iz Kranjske Gore v Beljak
-seoTitle: "Iz Kranjske Gore v Beljak s kolesom: čez Rateče"
-description: "Iz Kranjske Gore v Beljak s kolesom: okoli 52 km čez Rateče in Trbiž, po stari progi in poti Alpe Adria, večinoma navzdol. Kako nazaj."
+seoTitle: "Kako iz Kranjske Gore s kolesom v Beljak?"
+description: "Skozi Rateče in Trbiž te čaka okoli 52 km po starih železniških trasah in poti Alpe Adria. Preveri postanke in možnosti vrnitve."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

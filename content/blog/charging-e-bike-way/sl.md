@@ -3,8 +3,8 @@ status: published
 translationKey: charging-e-bike-way
 slug: polnjenje-e-kolesa-na-poti
 title: Kje napolniti e-kolo na poti
-seoTitle: "Polnjenje e-kolesa na poti: kje, kdaj in kako varno"
-description: "Polnjenje e-kolesa na dnevni turi: kdaj se ustaviti, kaj vzeti s seboj, kako vprašati v kavarni in kako polniti varno, po Boschevih nasvetih."
+seoTitle: "Kako napolniti e-kolo na enodnevnem izletu?"
+description: "Vzemi svoj polnilnik in načrtuj postanek pred vzponom. Preveri, kaj vprašati v lokalu in kako varno napolniti baterijo na poti."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: route-map-website
 slug: zemljevid-kolesarskih-poti-spletna-stran
 title: Zemljevid poti na tvoji spletni strani
-seoTitle: "Zemljevid kolesarskih poti za spletno stran nastanitve"
-description: "Zemljevid kolesarskih poti za tvojo spletno stran: kaj gost potrebuje, v kakšni obliki ga vstaviš, kaj preveriti glede piškotkov in jezikov."
+seoTitle: "Kako dodati kolesarski zemljevid na stran nastanitve?"
+description: "Gostom pokaži izlete od nastanitve in bližnje postanke. Primerjaj oblike zemljevidov, preveri piškotke in deli pot s kodo QR."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

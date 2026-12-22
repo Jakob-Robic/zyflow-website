@@ -3,8 +3,8 @@ status: published
 translationKey: grado-lagoon-bike
 slug: grado-cycling-lagoon
 title: Grado and its lagoon by bike
-seoTitle: "Grado cycling: the lagoon, Aquileia and Alpe Adria"
-description: "Grado cycling on flat routes: 12 km to Aquileia, the end of the Alpe Adria Radweg, the coast path and boats that carry bikes in summer."
+seoTitle: "Easy cycling routes from Grado to the lagoon"
+description: "Ride 12 km to Aquileia or follow the coast. See where the Alpe Adria ends and which boats can take you and your bike."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

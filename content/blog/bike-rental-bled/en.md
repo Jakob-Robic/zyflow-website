@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rental-bled
 slug: bike-rental-bled
 title: Bike rental in Bled
-seoTitle: "Bike rental in Bled: e-bikes, agencies and hotel rentals"
-description: "Where to rent a bike or e-bike in Bled: the agencies the tourist board lists, hotels that rent to guests, and the Gorenjska.bike share system."
+seoTitle: "Where to rent a bike or e-bike in Bled"
+description: "Compare hotel rentals and local hire shops around Lake Bled. Find out what to ask about bike sizes and availability before you book."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

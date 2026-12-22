@@ -3,8 +3,8 @@ status: published
 translationKey: villach-faaker-see-bike
 slug: villach-cycling-faaker-see
 title: Villach and Faaker See by bike
-seoTitle: "Villach cycling: the Rosentalweg out to the Faaker See"
-description: "Villach cycling on the Rosentalweg: 18 km from Villach past the Faaker See to St. Jakob im Rosental, with lake stops, camps and a castle ruin."
+seoTitle: "Cycling from Villach past Lake Faak on the Rosentalweg"
+description: "Ride 18 km from Villach past the Faaker See towards St. Jakob im Rosental. Choose a lakeside stop along the way."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

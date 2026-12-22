@@ -3,8 +3,8 @@ status: published
 translationKey: campsites-cyclists-sava
 slug: kampi-ob-savi-kolesarji
 title: Kampi za kolesarje ob Savi
-seoTitle: "Kamp ob Savi za kolesarje: od Bohinja do Ljubljane"
-description: "Kampi blizu savskih kolesarskih poti, od Gozd Martuljka in Bohinja prek Lesc in Radovljice do Medvod in Ljubljane, in kaj kateri ponuja kolesarjem."
+seoTitle: "Kje kampirati na kolesarski poti ob Savi?"
+description: "Primerjaj kampe med Bohinjem in Ljubljano. Izberi prenočišče glede na dolžino svoje etape in preveri dostop s kolesarske poti."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

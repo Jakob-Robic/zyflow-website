@@ -2,8 +2,8 @@
 status: published
 slug: train-to-slovenia-with-a-bike
 question: Can bikes go by train to Slovenia?
-seoTitle: "Train to Slovenia with a bike: tickets and reservations"
-description: Bikes ride Slovenian trains for €3. Coming from Austria, the EuroCity needs a bike reservation. What to book, where and when.
+seoTitle: "How to take a bike on the train to Slovenia"
+description: "Check bike fares and booking rules for trains in Slovenia and connections from Austria and Italy. See when your bike needs a reservation."
 answer: >-
   Yes, and your bike travels cheaply. In Slovenia, it is a €3 supplement, paid
   on board, on trains marked with a bike symbol. Direct trains reach Ljubljana

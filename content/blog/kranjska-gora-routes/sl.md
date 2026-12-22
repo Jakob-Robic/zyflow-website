@@ -3,8 +3,8 @@ status: published
 translationKey: kranjska-gora-routes
 slug: kolesarske-poti-kranjska-gora
 title: Kolesarske poti v Kranjski Gori
-seoTitle: "Kolesarske poti Kranjska Gora: zemljevid, MTB, bike park"
-description: "Kolesarske poti v Kranjski Gori, od ravne poti po dolini do gozdnih vzponov, gorskih poti in bike parka: katera tura je zate in kje se ustaviti."
+seoTitle: "Katero kolesarsko pot v Kranjski Gori izbrati?"
+description: "Poskusi 5,7 km dolgo pot proti Ratečam ali daljši krog iz Mojstrane. Na zemljevidu primerjaj dolinske poti in gorske izlete."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

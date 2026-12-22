@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-regular-bike-gorenjska
 slug: e-bike-or-regular-bike-gorenjska
 title: E-bike or regular bike for Gorenjska
-seoTitle: "E-bike or regular bike: choosing for Gorenjska"
-description: "E-bike or regular bike for Gorenjska: the climbs on our routes, where you can charge, what the law says and which rides suit which bike."
+seoTitle: "Do you need an e-bike to ride in Gorenjska?"
+description: "Compare valley rides and mountain climbs, then check charging options. Choose a bike that suits the route and your fitness."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

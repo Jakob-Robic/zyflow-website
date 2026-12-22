@@ -3,8 +3,8 @@ status: published
 translationKey: drinking-water-gorenjska
 slug: pitniki-gorenjska
 title: Pitna voda na Gorenjskem
-seoTitle: "Pitniki na Gorenjskem: kje kolesar natoči pitno vodo"
-description: "Kje na Gorenjskem natočiš vodo med vožnjo: pitniki ob Blejskem jezeru, v Kranjski Gori, Radovljici, Kranju in Bohinju ter kdaj delujejo."
+seoTitle: "Kje na Gorenjskem natočiti pitno vodo med vožnjo?"
+description: "Poišči pitnike ob Blejskem jezeru ter postanke za vodo v Kranjski Gori in Radovljici. Pred odhodom preveri, kje lahko napolniš bidon."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

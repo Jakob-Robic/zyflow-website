@@ -3,8 +3,8 @@ status: published
 translationKey: alpe-adria-drava-first-tour
 slug: alpe-adria-vs-drava
 title: Alpe-Adria or Drava for a first tour
-seoTitle: "Alpe Adria vs Drava: which cycle route for a first tour"
-description: "Alpe Adria vs Drava for your first cycle tour: length, climbing, the Tauern train, the way home and who each route suits, from our route data."
+seoTitle: "Alpe Adria or Drava for your first cycling tour?"
+description: "Compare the climbs, daily stages and return journey on two popular cycle routes. Choose the trip that fits your time and fitness."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

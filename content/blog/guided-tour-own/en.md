@@ -3,8 +3,8 @@ status: published
 translationKey: guided-tour-own
 slug: guided-cycling-tour-slovenia-or-own
 title: Guided tour or on your own
-seoTitle: "Guided cycling tour in Slovenia or on your own: choosing"
-description: "A guided cycling tour in Slovenia or one you plan yourself: what each leaves to you, what to ask an operator, and the pieces you book on your own."
+seoTitle: "Should you book a guided cycling tour in Slovenia?"
+description: "See what a tour operator organises and what you still need to plan. Compare a guided trip with arranging the ride yourself."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: wine-roads-brda-collio
 slug: brda-collio-cycling
 title: Wine roads of Brda and Collio
-seoTitle: "Brda and Collio cycling: wine roads over the border"
-description: "Brda and Collio by bike: 25 km of the Bimobis road route through the Slovenian wine hills, the Collio loops from Gorizia and where to eat on the way."
+seoTitle: "Cycling the wine roads of Brda and Collio"
+description: "Ride 25 km of the Bimobis route through Brda and compare loops across the Italian border. Choose a stop among the vineyards."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: cyclists-choose-stay
 slug: kako-kolesarji-iscejo-nastanitev
 title: Kako kolesarji iščejo prenočišče
-seoTitle: "Kako kolesarji iščejo nastanitev: kaj preverijo najprej"
-description: "Kako kolesarji iščejo nastanitev: najprej pot, nato filter za varno mesto za kolo, polnjenje in fotografije, poleti pa rezervirajo zgodaj."
+seoTitle: "Kaj kolesarji preverijo pred rezervacijo nastanitve?"
+description: "Kolesarji pogosto najprej izberejo pot. Pokaži, kako blizu je nastanitev ter kje lahko gostje varno shranijo kolo ali napolnijo baterijo."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

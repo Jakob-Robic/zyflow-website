@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-rules-slovenia
 slug: slovenia-road-rules-cyclists
 title: Slovenian road rules visitors miss
-seoTitle: "Slovenia cycling rules: helmet, lanes and kids"
-description: "Slovenia's cycling rules on the road: who wears a helmet, when the cycle lane is compulsory, riding in a group and when children may ride alone."
+seoTitle: "Cycling in Slovenia with children or in a group"
+description: "Find out who must wear a helmet, when to use a cycle lane and which road rules apply when riding with children or friends."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

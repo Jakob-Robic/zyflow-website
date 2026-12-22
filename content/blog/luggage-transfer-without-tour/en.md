@@ -3,8 +3,8 @@ status: published
 translationKey: luggage-transfer-without-tour
 slug: luggage-transfer-cycling
 title: Luggage transfer without a tour
-seoTitle: "Luggage transfer for cycling without a tour operator"
-description: "Hotel-to-hotel luggage transfer usually comes inside a tour package. How to ride light on your own: route shuttles, your hosts, or a base with day rides."
+seoTitle: "Luggage transfers for a self-guided bike tour"
+description: "Want to ride without heavy bags? Check which shuttles and accommodation providers can help move luggage between overnight stops."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

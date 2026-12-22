@@ -3,8 +3,8 @@ status: published
 translationKey: gorenjska-weekend
 slug: kolesarski-vikend-gorenjska
 title: Kolesarski vikend na Gorenjskem
-seoTitle: "Kolesarski vikend na Gorenjskem: dva dneva iz Kranja"
-description: "Kolesarski vikend na Gorenjskem z bazo v Kranju: v soboto na Bled, v nedeljo v Škofjo Loko, skupaj 143 km, in makadamska različica iz Tržiča."
+seoTitle: "Dva kolesarska izleta iz Kranja za en konec tedna"
+description: "V soboto na Bled, v nedeljo v Škofjo Loko. Načrtuj kolesarski konec tedna s 143 km na dveh krožnih poteh iz Kranja."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

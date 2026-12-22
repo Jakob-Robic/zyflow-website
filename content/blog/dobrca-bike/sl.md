@@ -3,8 +3,8 @@ status: published
 translationKey: dobrca-bike
 slug: dobrca-s-kolesom
 title: Dobrča s kolesom
-seoTitle: "Dobrča s kolesom iz Tržiča: gorenjski balkon in koča"
-description: "Na Dobrčo s kolesom iz Tržiča: 27 km po gorenjskem balkonu in po gozdni cesti do koče na 1.478 m, nato mimo dveh planin navzdol."
+seoTitle: "Kako zahteven je vzpon iz Tržiča na Dobrčo?"
+description: "Na 27 km dolgi turi po gorenjskem balkonu se povzpneš do koče na 1.478 m. Preveri potek vzpona in kdaj je koča odprta."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

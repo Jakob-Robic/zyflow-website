@@ -3,8 +3,8 @@ status: published
 translationKey: stays-bike-room-gorenjska
 slug: bike-friendly-stays-gorenjska
 title: Stays with a bike room in Gorenjska
-seoTitle: "Bike-friendly accommodation in Gorenjska, Slovenia"
-description: "Bike-friendly accommodation in Gorenjska where your bike sleeps safely: stays with secure storage or bikes allowed in the room, from Kranjska Gora to Krvavec."
+seoTitle: "Where to stay with secure bike storage in Gorenjska"
+description: "Compare stays with lockable bike rooms and places that allow a bike in your room. Check the storage arrangements before you book."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

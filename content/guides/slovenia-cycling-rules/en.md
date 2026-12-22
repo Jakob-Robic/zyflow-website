@@ -2,8 +2,8 @@
 status: published
 slug: slovenia-cycling-rules
 question: What are the cycling rules in Slovenia?
-seoTitle: "Cycling rules in Slovenia: helmet, lights, forest trails"
-description: Who needs a helmet, where you can ride in the forest and when your bike rack needs a warning panel. Checked against Slovenian law.
+seoTitle: "What are the cycling rules in Slovenia?"
+description: "Check who needs a helmet, when to use bike lights and where you can ride in forests. Travelling by car? Check the bike rack rules too."
 answer: >-
   Under 18, you wear a helmet. After dark, you need a white light in front, a
   red one behind, and reflectors. Take the cycle lane where there is one, and

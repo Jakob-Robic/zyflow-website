@@ -3,8 +3,8 @@ status: published
 translationKey: far-per-day-tour
 slug: koliko-km-na-dan-s-kolesom
 title: Koliko km na dan na turi
-seoTitle: "Koliko km na dan s kolesom: kako določiš etape ture"
-description: "Koliko kilometrov na dan prevoziš na večdnevni kolesarski turi: začni pri urah na kolesu, nato upoštevaj vzpon, prtljago in kraje, kjer lahko spiš."
+seoTitle: "Koliko kilometrov na dan načrtovati na kolesarski turi?"
+description: "Začni s časom, ki ga želiš preživeti na kolesu. Pred rezervacijo prenočišč upoštevaj še vzpone, prtljago in vreme."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

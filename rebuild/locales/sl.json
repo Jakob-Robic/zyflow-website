@@ -13,184 +13,184 @@
         "description": "Odprite ta kraj ali turo v aplikaciji Zyflow ali si brezplačno prenesite aplikacijo za iOS in Android."
       },
       "home": {
-        "title": "Kolesarjem prijazne nastanitve, kavarne in polnilnice | Zyflow",
-        "description": "Najdi kolesarjem prijazne nastanitve, kavarne, restavracije in polnilnice v 8 državah. Brezplačna aplikacija za kolesarje in e-kolesarje za iOS in Android."
+        "title": "Brezplačna aplikacija za kolesarske poti in postanke | Zyflow",
+        "description": "Poišči kolesarsko pot, nastanitev ali polnilnico za e-kolo v 8 državah. Brezplačno prenesi Zyflow za iOS ali Android."
       },
       "about": {
-        "title": "Ekipa za kolesarjem prijaznimi kraji | Zyflow",
-        "description": "Spoznaj ekipo za Zyflowom, aplikacijo za iskanje kolesarjem prijaznih nastanitev, kavarn, restavracij in polnilnic. Narejeno v Sloveniji, HERKO d.o.o."
+        "title": "Spoznaj ekipo kolesarske aplikacije Zyflow | Zyflow",
+        "description": "Spoznaj ekipo iz Slovenije, ki razvija Zyflow. Poglej, kako kolesarjem pomagamo najti prenočišče, postanek za kosilo ali polnilnico."
       },
       "tours": {
-        "title": "Kolesarske poti: Slovenija, Avstrija, Italija, Hrvaška | Zyflow",
-        "description": "Kolesarske poti v Sloveniji, Avstriji, Italiji in na Hrvaškem, s prenočišči, hrano in vodo ob poti. Odpri katerokoli pot v Zyflow."
+        "title": "Kolesarske poti v Sloveniji in sosednjih državah | Zyflow",
+        "description": "Primerjaj dolžino poti in višinske metre v Sloveniji, Avstriji, Italiji in na Hrvaškem. Poglej, kje se lahko ustaviš za kosilo ali prespiš."
       },
       "tour": {
         "title": "Kolesarske poti | Zyflow",
         "description": "Razišči kolesarske poti po Gorenjski in jih odpri v Zyflow."
       },
       "blog": {
-        "title": "Dnevnik | Zyflow",
-        "description": "Vodniki po kolesarjem prijaznih krajih, nasveti za varnejše vožnje in novosti ekipe Zyflow za kolesarje in e-kolesarje."
+        "title": "Kolesarski izleti in nasveti za načrtovanje poti | Zyflow",
+        "description": "Kam na kolesarski izlet in kje napolniti e-kolo? Primerjaj poti po dolžini in vzponu ter preberi nasvete o kolesarjem prijaznih krajih."
       },
       "guides": {
-        "title": "Vodniki: odgovori na kolesarska vprašanja | Zyflow",
-        "description": "Kratki, preverjeni odgovori na vprašanja kolesarjev in voznikov e-koles, s pravimi številkami in datumom zadnjega preverjanja."
+        "title": "Kako načrtovati kolesarske počitnice v Sloveniji | Zyflow",
+        "description": "Izberi primeren mesec in pot za kolesarjenje po Sloveniji. Preveri, kako s kolesom na vlak in katera pravila veljajo na poti."
       },
       "contact": {
-        "title": "Kontakt Zyflow: kraji, poti in partnerstva | Zyflow",
-        "description": "Piši na hello@zyflow.eu za vpis in partnerstva ali na support@zyflow.eu za pomoč v aplikaciji."
+        "title": "Pomoč pri uporabi aplikacije in stik z ekipo Zyflow | Zyflow",
+        "description": "Za pomoč pri uporabi aplikacije piši na support@zyflow.eu. Za vpis ponudbe, kolesarske poti ali sodelovanje piši na hello@zyflow.eu."
       },
       "legal": {
-        "title": "Pravno: zasebnost, piškotki in pogoji | Zyflow",
-        "description": "Politika zasebnosti, politika piškotkov, pogoji uporabe in podatki o družbi za Zyflow in upravljavca HERKO d.o.o., zbrani na enem mestu."
+        "title": "Zasebnost, piškotki in pogoji uporabe | Zyflow",
+        "description": "Preberi pogoje uporabe aplikacije Zyflow in preveri, kako obdelujemo osebne podatke, kako upravljati piškotke in kako stopiti v stik z nami."
       },
       "legal-privacy": {
         "title": "Politika zasebnosti aplikacije Zyflow | Zyflow",
-        "description": "Kako HERKO d.o.o. zbira, uporablja, hrani in varuje vaše osebne podatke, ko uporabljate aplikacijo in spletno stran Zyflow, ter katere pravice imate."
+        "description": "Preverite, katere osebne podatke HERKO d.o.o. zbira v aplikaciji in na spletni strani Zyflow, zakaj jih uporablja in kako uveljaviti svoje pravice."
       },
       "legal-cookies": {
         "title": "Politika piškotkov za zyflow.eu | Zyflow",
-        "description": "Kako Zyflow uporablja piškotke in podobne tehnologije na zyflow.eu, da danes uporabljamo le tehnično nujno shranjevanje, in kako ga upravljate."
+        "description": "Preverite, katere piškotke in podobne tehnologije uporablja spletna stran zyflow.eu, čemu služijo in kako jih upravljati v brskalniku."
       },
       "legal-terms": {
-        "title": "Pogoji uporabe aplikacije Zyflow | Zyflow",
-        "description": "Pogoji za uporabo Zyflowa: pravila uporabe, naročnine, odgovornost in pravne informacije, ki jih je dobro poznati pred uporabo aplikacije."
+        "title": "Pogoji uporabe aplikacije in storitev Zyflow | Zyflow",
+        "description": "Pred izbiro paketa preberite pravila uporabe aplikacije Zyflow. Preverite pogoje naročnine, odpovedi in odgovornosti uporabnikov."
       },
       "styleguide": {
         "title": "Slogovnik oblikovnega sistema | Zyflow",
         "description": "Internal design tokens and components for the Zyflow rebuild."
       },
       "business": {
-        "title": "Za podjetja: brezplačen vpis in kolesarski zemljevid | Zyflow",
-        "description": "Brezplačno vpiši nastanitev, kavarno, restavracijo ali kolesarsko trgovino. Na voljo v 8 državah. Zemljevid za nastanitve od 19 € na mesec pri letnem plačilu."
+        "title": "Brezplačno vpiši svoj lokal na kolesarski zemljevid | Zyflow",
+        "description": "Naj kolesarji med načrtovanjem poti najdejo tvojo nastanitev, kavarno, restavracijo ali servis. Vpis v aplikacijo Zyflow je brezplačen."
       },
       "press": {
-        "title": "Mediji in vlagatelji | Zyflow",
-        "description": "Dejstva, ekipa in kontakt za medije in vlagatelje. Zyflow kolesarjem pomaga najti kolesarjem prijazne kraje in tja kolesariti brez skrbi."
+        "title": "Zyflow za medije in vlagatelje | Zyflow",
+        "description": "Poišči podatke o podjetju in ekipi, ki razvija kolesarsko aplikacijo Zyflow. Za medijska vprašanja ali možnosti naložbe stopi v stik z nami."
       },
       "tour-blejcanka": {
-        "title": "Blejčanka: iz Kranja do Bleda s kolesom | Zyflow",
-        "description": "Iz Kranja čez Jamnik do Krope in Bleda, domov pa skozi staro jedro Radovljice: 79 km in 944 m vzpona. Odpri pot v aplikaciji Zyflow."
+        "title": "Po Blejčanki iz Kranja do Bleda in nazaj | Zyflow",
+        "description": "Zapelji se čez Jamnik in Kropo do Bleda. Na 79 km dolgem krogu z 944 m vzpona načrtuj še postanek v starem jedru Radovljice."
       },
       "tour-jezerjanka": {
-        "title": "Jezerjanka: iz Kranja na Jezersko s kolesom | Zyflow",
-        "description": "Ob Kokri iz Kranja po dolini navzgor do Jezerskega in njegovega jezera, nato nazaj navzdol: 76 km in 603 m vzpona. Odpri pot v aplikaciji Zyflow."
+        "title": "Po Jezerjanki iz Kranja na Jezersko | Zyflow",
+        "description": "Sledi Kokri do Planšarskega jezera in se spusti nazaj v Kranj. Na zemljevidu preveri potek 76 km dolge ture s 603 m vzpona."
       },
       "tour-jezerski-vrh": {
-        "title": "Jezerski vrh in Ankova planina s kolesom | Zyflow",
-        "description": "Jezerski vrh do Ankove planine z razgledom na Ravensko Kočno: 18,2 km in 457 m vzpona. Odpri pot v aplikaciji Zyflow."
+        "title": "S kolesom na Jezerski vrh in Ankovo planino | Zyflow",
+        "description": "Za razgled na Ravensko Kočno te čaka 18,2 km dolga tura s 457 m vzpona čez Jezerski vrh. Odpri pot v aplikaciji Zyflow."
       },
       "tour-k11-planine-pod-kosuto": {
-        "title": "Planine pod Košuto s kolesom: alpski dan iz Tržiča | Zyflow",
-        "description": "Iz Tržiča skozi Dovžanovo sotesko na planine pod Košuto: Pungrat, Šija in Kofce. Za to turo si vzemi cel dan. Odpri pot v aplikaciji Zyflow."
+        "title": "Z gorskim kolesom iz Tržiča do Kofc pod Košuto | Zyflow",
+        "description": "Za celodnevni izlet se iz Tržiča zapelji skozi Dovžanovo sotesko. Na zemljevidu preveri pot čez planine Pungrat, Šija in Kofce."
       },
       "tour-k16-trzic-jezersko": {
-        "title": "Od Tržiča do Jezerskega s kolesom po gozdnih cestah | Zyflow",
-        "description": "Iz Tržiča na sedlo ob avstrijski meji in navzdol na Spodnje Jezersko. Pot je enosmerna, zato povratek načrtuj vnaprej. Odpri pot v aplikaciji Zyflow."
+        "title": "Gozdna kolesarska pot iz Tržiča na Jezersko | Zyflow",
+        "description": "Visit Tržič zaradi podrtega drevja odsvetuje prehod. Pred načrtovanjem enosmerne ture preveri zadnje obvestilo in možnosti vrnitve."
       },
       "tour-k21-dom-pod-storzicem": {
-        "title": "Dom pod Storžičem s kolesom: vzpon iz Tržiča | Zyflow",
-        "description": "Iz Tržiča skozi Lom pod Storžičem in po dolini do Doma pod Storžičem. Po počitku pri koči se vrneš po isti poti. Odpri pot v aplikaciji Zyflow."
+        "title": "Iz Tržiča s kolesom do Doma pod Storžičem | Zyflow",
+        "description": "Skozi Lom pod Storžičem se do doma povzpneš za okoli 650 m. Oglej si višinski profil 18,1 km dolge ture z vrnitvijo po isti poti."
       },
       "tour-k35-prelaz-ljubelj": {
-        "title": "Prelaz Ljubelj s kolesom iz Tržiča (26 km, 900 m) | Zyflow",
-        "description": "Iz Tržiča skozi Podljubelj in po stari cesti, zaprti za promet, v trinajstih ovinkih na prelaz Ljubelj s kočo na vrhu. Odpri pot v aplikaciji Zyflow."
+        "title": "Iz Tržiča po stari cesti na prelaz Ljubelj | Zyflow",
+        "description": "Nad Podljubeljem te do prelaza čaka 13 serpentin. Oglej si vzpon in na 26 km dolgi turi načrtuj počitek pri koči na vrhu."
       },
       "tour-k42-roznovenska": {
-        "title": "Rožnovenska pot s kolesom: vasi južno od Tržiča | Zyflow",
-        "description": "Gozdne poti in mirne vasi južno od Tržiča, nato po oznakah Rožnovenske poti čez potok Strašnik in nazaj v mesto. Odpri pot v aplikaciji Zyflow."
+        "title": "Po Rožnovenski poti skozi vasi južno od Tržiča | Zyflow",
+        "description": "Iz Tržiča se zapelji po gozdnih poteh in skozi mirne vasi. Sledi oznakam Rožnovenske poti čez potok Strašnik in nazaj v mesto."
       },
       "tour-k43-dobrca": {
-        "title": "Dobrča s kolesom: alpska tura iz Tržiča | Zyflow",
-        "description": "Iz Tržiča po gorenjskem balkonu in po gozdni cesti do koče na Dobrči, s pogledom skoraj na vse strani. Domov mimo dveh planin. Odpri pot v aplikaciji Zyflow."
+        "title": "S kolesom iz Tržiča do Koče na Dobrči | Zyflow",
+        "description": "Po gorenjskem balkonu in gozdni cesti se povzpni do Koče na Dobrči. Poglej, kje se pot strmo dvigne in kako se vrneš mimo dveh planin."
       },
       "tour-k51-udin-borst": {
-        "title": "Udin boršt s kolesom: makadamski krog iz Tržiča | Zyflow",
-        "description": "Najprej okoli Udin boršta skozi Retnje, Duplje in Strahinj, z gorami za drevesi, nato po makadamu čez gozd in nazaj v Križe. Odpri pot v aplikaciji Zyflow."
+        "title": "Po makadamu okoli Udin boršta in skozi gozd | Zyflow",
+        "description": "Skozi Retnje, Duplje in Strahinj se zapelji do makadama skozi gozd. Na 25,3 km dolgem krogu te čaka 286 m vzpona."
       },
       "tour-k52-pot-treh-zvonov": {
-        "title": "Pot treh zvonov: lahek kolesarski krog iz Križ | Zyflow",
-        "description": "Najlažja tržiška tura: iz Križ v gozd Udin boršt, mimo vseh treh zvonov in čez travnike do stare lipe v Žiganji vasi. Odpri pot v aplikaciji Zyflow."
+        "title": "Družinski kolesarski izlet po Poti treh zvonov | Zyflow",
+        "description": "Iz Križ se zapelji v Udin boršt. Na 10 km dolgem krogu poišči vse tri zvonove in se čez travnike odpravi do stare lipe v Žiganji vasi."
       },
       "tour-k53-kriva-jelka": {
-        "title": "Kriva jelka s kolesom: makadam iz Tržiča | Zyflow",
-        "description": "Iz Tržiča skozi vasi ob robu Udin boršta, nato v gozd do Krive jelke, znane ukrivljene jelke, in domov skozi Križe. Odpri pot v aplikaciji Zyflow."
+        "title": "Po makadamu iz Tržiča do Krive jelke | Zyflow",
+        "description": "Na 24 km dolgi turi se skozi vasi ob Udin borštu zapelji do gozdnega vzpona. Poišči Krivo jelko in se vrni skozi Križe."
       },
       "tour-k55-gozd-udin-borst": {
-        "title": "Od Gozda do Udinega boršta s kolesom po makadamu | Zyflow",
-        "description": "Po makadamu iz Križ do zaselka Gozd pod Kriško goro, nato čez travnike in gozd ter skozi Udin boršt mimo Krive jelke domov. Odpri pot v aplikaciji Zyflow."
+        "title": "Iz Križ čez Gozd in Udin boršt po makadamu | Zyflow",
+        "description": "Vzpon do Gozda pod Kriško goro opravi na začetku ture. Na 26,9 km dolgem krogu s 763 m vzpona se vrni mimo Krive jelke."
       },
       "tour-kamnicanka": {
-        "title": "Kamničanka: iz Kranja do Kamnika s kolesom | Zyflow",
-        "description": "Kamničanka iz Kranja mimo Kamnika in Arboretuma Volčji Potok: 70 km in 254 m vzpona. Odpri pot v aplikaciji Zyflow."
+        "title": "Po Kamničanki iz Kranja do Kamnika in arboretuma | Zyflow",
+        "description": "Bi prevozil 70 km z le 254 m vzpona? Oglej si pot iz Kranja mimo starega mestnega jedra Kamnika in Arboretuma Volčji Potok."
       },
       "tour-ljubljancanka": {
-        "title": "Ljubljančanka: iz Kranja do Ljubljane s kolesom | Zyflow",
-        "description": "Ljubljančanka iz Kranja do Ljubljane mimo gradu Smlednik: 70 km in 460 m vzpona. Odpri pot v aplikaciji Zyflow."
+        "title": "Po Ljubljančanki iz Kranja do Ljubljane in nazaj | Zyflow",
+        "description": "Ob Savi in čez Topol nad Katarino se zapelji do Ljubljane. Na 70 km dolgem krogu s 460 m vzpona se vrni mimo gradu Smlednik."
       },
       "tour-locanka": {
-        "title": "Ločanka: iz Kranja do Škofje Loke s kolesom | Zyflow",
-        "description": "Iz Kranja čez Sedlo in Stari vrh do srednjeveške Škofje Loke in njenega gradu, nato nazaj v Kranj: 64 km in 930 m vzpona. Odpri pot v aplikaciji Zyflow."
+        "title": "Po Ločanki iz Kranja čez Stari vrh v Škofjo Loko | Zyflow",
+        "description": "Čez Sedlo in Stari vrh se zapelji do gradu v Škofji Loki. Oglej si višinski profil 64 km dolgega kroga z 930 m vzpona."
       },
       "tour-mali-vrh": {
-        "title": "Razgledišče Mali vrh s kolesom z Jezerskega | Zyflow",
-        "description": "Z Zgornjega Jezerskega do razgledišča pod Malim vrhom: 17,3 km in 596 m vzpona. Odpri pot v aplikaciji Zyflow."
+        "title": "Z Jezerskega s kolesom do razgledišča pod Malim vrhom | Zyflow",
+        "description": "Z Zgornjega Jezerskega se povzpni do razgledišča pod Malim vrhom. Na poti tja in nazaj te čaka 17,3 km in 596 m vzpona."
       },
       "tour-ravenska-kocna": {
-        "title": "Ravenska Kočna s kolesom do Štularjeve planine | Zyflow",
-        "description": "Ravenska Kočna mimo Planšarskega jezera do Štularjeve planine: 16,6 km in 408 m vzpona. Odpri pot v aplikaciji Zyflow."
+        "title": "Skozi Ravensko Kočno s kolesom na Štularjevo planino | Zyflow",
+        "description": "Mimo Planšarskega jezera se zapelji v Ravensko Kočno in naprej do Štularjeve planine. Na 16,6 km dolgi turi te čaka 408 m vzpona."
       },
       "tour-spodnji-virnik": {
         "title": "Spodnji Virnik in kamnolom lehnjaka s kolesom | Zyflow",
-        "description": "Kratka krožna tura na Jezerskem mimo kamnoloma lehnjaka do ekološke kmetije Spodnji Virnik: 9,4 km in 304 m vzpona. Odpri pot v aplikaciji Zyflow."
+        "description": "Na Jezerskem obišči kamnolom lehnjaka in se povzpni do ekološke kmetije Spodnji Virnik: 9,4 km in 304 m vzpona na krožni poti."
       },
       "tour-trzicanka": {
-        "title": "Tržičanka: iz Kranja do Tržiča s kolesom | Zyflow",
-        "description": "Iz Kranja skozi kanjon Kokre do starega obrtniškega Tržiča, domov pa po gorenjskem balkonu mimo gradu Kamen: 68 km. Odpri pot v aplikaciji Zyflow."
+        "title": "Po Tržičanki skozi kanjon Kokre do Tržiča | Zyflow",
+        "description": "Na 68 km dolgem krogu iz Kranja spoznaj kanjon Kokre in staro obrtniško mesto Tržič. Ob vrnitvi načrtuj postanek pri gradu Kamen."
       },
       "legal-pages-privacy-policy": {
         "title": "Politika zasebnosti aplikacije Zyflow | Zyflow",
-        "description": "Kako HERKO d.o.o. zbira, uporablja, hrani in varuje vaše osebne podatke, ko uporabljate aplikacijo in spletno stran Zyflow, ter katere pravice imate."
+        "description": "Preverite, katere osebne podatke HERKO d.o.o. zbira v aplikaciji in na spletni strani Zyflow, zakaj jih uporablja in kako uveljaviti svoje pravice."
       },
       "legal-pages-terms": {
-        "title": "Pogoji uporabe aplikacije Zyflow | Zyflow",
-        "description": "Pogoji za uporabo Zyflowa: pravila uporabe, naročnine, odgovornost in pravne informacije, ki jih je dobro poznati pred uporabo aplikacije."
+        "title": "Pogoji uporabe aplikacije in storitev Zyflow | Zyflow",
+        "description": "Pred izbiro paketa preberite pravila uporabe aplikacije Zyflow. Preverite pogoje naročnine, odpovedi in odgovornosti uporabnikov."
       },
       "legal-pages-cookie-policy": {
         "title": "Politika piškotkov za zyflow.eu | Zyflow",
-        "description": "Kako Zyflow uporablja piškotke in podobne tehnologije na zyflow.eu, da danes uporabljamo le tehnično nujno shranjevanje, in kako ga upravljate."
+        "description": "Preverite, katere piškotke in podobne tehnologije uporablja spletna stran zyflow.eu, čemu služijo in kako jih upravljati v brskalniku."
       },
       "legal-pages-photo-credits": {
-        "title": "Avtorji fotografij na straneh krajev in poti | Zyflow",
-        "description": "Kdo je avtor fotografij na Zyflowovih straneh krajev, poti in regij, pod katero licenco je uporabljena vsaka in kje je njen izvirnik."
+        "title": "Avtorji in licence fotografij v vodnikih | Zyflow",
+        "description": "Poiščite avtorja, povezavo do izvirnika in licenco fotografije, ki jo Zyflow uporablja v vodnikih po krajih, regijah in kolesarskih poteh."
       },
       "legal-pages-impressum": {
-        "title": "Impressum: podatki o družbi HERKO d.o.o. | Zyflow",
-        "description": "Pravno obvestilo za Zyflow: podatki o družbi HERKO d.o.o. iz Kranja, matična in davčna številka ter kontakt za organe in uporabnike."
+        "title": "Pravno obvestilo in podatki o družbi HERKO | Zyflow",
+        "description": "Poiščite sedež, registrske podatke in kontakt družbe HERKO d.o.o. iz Kranja, ki upravlja aplikacijo in spletno stran Zyflow."
       },
       "legal-pages-delete-account": {
-        "title": "Izbris računa Zyflow in vaših podatkov | Zyflow",
-        "description": "Izbrišite račun Zyflow v aplikaciji ali po e-pošti na legal@zyflow.eu in preberite, kaj se po izbrisu zgodi z vašimi podatki."
+        "title": "Kako izbrisati račun v aplikaciji Zyflow | Zyflow",
+        "description": "Račun lahko izbrišete v aplikaciji ali s sporočilom na legal@zyflow.eu. Preverite, kaj se po izbrisu zgodi z vašimi osebnimi podatki."
       },
       "legal-pages-izbris-racuna": {
-        "title": "Izbris računa Zyflow in vaših podatkov | Zyflow",
-        "description": "Izbrišite račun Zyflow v aplikaciji ali po e-pošti na legal@zyflow.eu in preberite, kaj se po izbrisu zgodi z vašimi podatki."
+        "title": "Kako izbrisati račun v aplikaciji Zyflow | Zyflow",
+        "description": "Račun lahko izbrišete v aplikaciji ali s sporočilom na legal@zyflow.eu. Preverite, kaj se po izbrisu zgodi z vašimi osebnimi podatki."
       },
       "e-plus-destinacije": {
-        "title": "Model E+ pametne podeželske destinacije | Zyflow",
-        "description": "Projekt LEADER: model E+ destinacije za e-kolesarjem prijazno podeželje v sedmih gorenjskih občinah. Sofinancira Evropska unija (EKSRP)."
+        "title": "Projekt E+ za e-kolesarje na Gorenjskem | Zyflow",
+        "description": "Spoznaj projekt E+ za razvoj e-kolesarjem prijaznega podeželja v sedmih gorenjskih občinah. Projekt LEADER sofinancira Evropska unija (EKSRP)."
       },
       "legal-pages-business-privacy": {
-        "title": "Besedilo o zasebnosti za vaše spletno mesto | Zyflow",
-        "description": "Odstavek o zasebnosti, ki ga lahko dodate na svoje spletno mesto: kaj zbira gradnik s kolesarskim zemljevidom Zyflow in zakaj."
+        "title": "Obvestilo o zasebnosti za kolesarski zemljevid | Zyflow",
+        "description": "Dodajate zemljevid Zyflow na spletno stran? Preverite, kaj zbira gradnik, in poiščite besedilo za svojo politiko zasebnosti."
       },
       "legal-pages-business-dpa": {
-        "title": "Obdelava podatkov za podjetja | Zyflow",
-        "description": "Kdaj Zyflow obdeluje osebne podatke za poslovne stranke in naša standardna pogodba o obdelavi po 28. členu GDPR."
+        "title": "Pogodba o obdelavi osebnih podatkov za podjetja | Zyflow",
+        "description": "Preverite, kdaj Zyflow obdeluje osebne podatke za vaše podjetje, in preberite pogodbo o obdelavi podatkov po 28. členu GDPR."
       },
       "business-stays": {
-        "title": "Za nastanitve: kolesarski vodnik za tvoje goste | Zyflow",
-        "description": "Ture od tvojih vrat, postanki za kavo in servis v bližini za tvoje goste. Vpis v Zyflow je brezplačen, kolesarski zemljevid za tvojo stran od 19 € na mesec."
+        "title": "Kolesarski zemljevid za hotele, apartmaje in kampe | Zyflow",
+        "description": "Gostom pokaži kolesarske poti od nastanitve do bližnjih postankov. Izberi brezplačen vpis v Zyflow ali preizkusi zemljevid za svojo spletno stran."
       },
       "proto-business-places": {
         "title": "Zyflow za kavarne, restavracije in kolesarske trgovine",
@@ -209,20 +209,20 @@
         "description": "Odgovori za nastanitve, kavarne, kolesarske trgovine in turistične organizacije o vpisu, kolesarskem zemljevidu, plačilu in podpori."
       },
       "business-places": {
-        "title": "Za kavarne, restavracije in kolesarske trgovine | Zyflow",
-        "description": "Kolesarji postanke za kavo, kosilo in servis izberejo v Zyflowu, še preden se odpravijo na pot. Svoj lokal brezplačno vpiši na kolesarski zemljevid."
+        "title": "Naj kolesarji najdejo tvoj lokal ali kolesarski servis | Zyflow",
+        "description": "Kolesarji že pred odhodom iščejo postanke za kosilo, kavo ali servis. Brezplačno dodaj svoj lokal ali trgovino na zemljevid Zyflow."
       },
       "business-destinations": {
-        "title": "Za turistične organizacije in mreže poti | Zyflow",
-        "description": "Kolesarske poti objavi enkrat. Pokaži jih na svoji strani, na straneh partnerjev in v aplikaciji Zyflow."
+        "title": "Objavi kolesarske poti za obiskovalce in hotele | Zyflow",
+        "description": "Pot objavi enkrat in jo prikaži na spletni strani destinacije, pri ponudnikih nastanitev in v aplikaciji Zyflow. Oglej si, kako deluje."
       },
       "business-faq": {
-        "title": "Pogosta vprašanja za hotele in turizem | Zyflow",
-        "description": "Kratki odgovori za nastanitve, kavarne, kolesarske trgovine in turistične organizacije: vpis, kolesarski zemljevid za spletno stran, pravno in podpora."
+        "title": "Kako vpisati podjetje in dodati kolesarski zemljevid | Zyflow",
+        "description": "Preveri, kaj vključuje brezplačen vpis, kako dodati kolesarski zemljevid na spletno stran in kje poiskati pomoč za svoje podjetje."
       },
       "business-pricing": {
-        "title": "Cene za hotele, hostle in kampe | Zyflow",
-        "description": "Kolesarski zemljevid za tvojo nastanitev: Start, Plus in Pro, za posamezen kraj, brez DDV. 14 dni brezplačno, odpoveš kadar koli. Vpis je brezplačen."
+        "title": "Cene kolesarskih zemljevidov za nastanitve | Zyflow",
+        "description": "Primerjaj pakete Start, Plus in Pro za svojo nastanitev. Zemljevid za spletno stran preizkusi brezplačno za 14 dni. Vpis v aplikacijo je brezplačen."
       }
     }
   },
@@ -968,7 +968,7 @@
       "android": "Prenesi v Google Play"
     },
     "authorStories": "Zgodbe",
-    "authorDescription": "Vodniki in zgodbe, ki jih piše {name}.",
+    "authorDescription": "Preberi vodnike, ki jih piše {name}. Primerjaj kolesarske izlete po Sloveniji, preveri vzpone in poišči postanke ob poti.",
     "licence": {
       "own": "Zyflow",
       "partner": "Uporabljeno z dovoljenjem",
@@ -1655,8 +1655,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Blejčanka: iz Kranja do Bleda s kolesom | Zyflow",
-      "metaDescription": "Iz Kranja čez Jamnik do Krope in Bleda, domov pa skozi staro jedro Radovljice: 79 km in 944 m vzpona. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Po Blejčanki iz Kranja do Bleda in nazaj | Zyflow",
+      "metaDescription": "Zapelji se čez Jamnik in Kropo do Bleda. Na 79 km dolgem krogu z 944 m vzpona načrtuj še postanek v starem jedru Radovljice.",
       "climb": "944 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -1703,8 +1703,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Jezerjanka: iz Kranja na Jezersko s kolesom | Zyflow",
-      "metaDescription": "Ob Kokri iz Kranja po dolini navzgor do Jezerskega in njegovega jezera, nato nazaj navzdol: 76 km in 603 m vzpona. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Po Jezerjanki iz Kranja na Jezersko | Zyflow",
+      "metaDescription": "Sledi Kokri do Planšarskega jezera in se spusti nazaj v Kranj. Na zemljevidu preveri potek 76 km dolge ture s 603 m vzpona.",
       "climb": "603 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -1751,8 +1751,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Jezerski vrh in Ankova planina s kolesom | Zyflow",
-      "metaDescription": "Jezerski vrh do Ankove planine z razgledom na Ravensko Kočno: 18,2 km in 457 m vzpona. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "S kolesom na Jezerski vrh in Ankovo planino | Zyflow",
+      "metaDescription": "Za razgled na Ravensko Kočno te čaka 18,2 km dolga tura s 457 m vzpona čez Jezerski vrh. Odpri pot v aplikaciji Zyflow.",
       "climb": "457 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -1795,8 +1795,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Planine pod Košuto s kolesom: alpski dan iz Tržiča | Zyflow",
-      "metaDescription": "Iz Tržiča skozi Dovžanovo sotesko na planine pod Košuto: Pungrat, Šija in Kofce. Za to turo si vzemi cel dan. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Z gorskim kolesom iz Tržiča do Kofc pod Košuto | Zyflow",
+      "metaDescription": "Za celodnevni izlet se iz Tržiča zapelji skozi Dovžanovo sotesko. Na zemljevidu preveri pot čez planine Pungrat, Šija in Kofce.",
       "climb": "1740 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -1839,8 +1839,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Od Tržiča do Jezerskega s kolesom po gozdnih cestah | Zyflow",
-      "metaDescription": "Iz Tržiča na sedlo ob avstrijski meji in navzdol na Spodnje Jezersko. Pot je enosmerna, zato povratek načrtuj vnaprej. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Gozdna kolesarska pot iz Tržiča na Jezersko | Zyflow",
+      "metaDescription": "Visit Tržič zaradi podrtega drevja odsvetuje prehod. Pred načrtovanjem enosmerne ture preveri zadnje obvestilo in možnosti vrnitve.",
       "climb": "1299 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -1883,8 +1883,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Dom pod Storžičem s kolesom: vzpon iz Tržiča | Zyflow",
-      "metaDescription": "Iz Tržiča skozi Lom pod Storžičem in po dolini do Doma pod Storžičem. Po počitku pri koči se vrneš po isti poti. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Iz Tržiča s kolesom do Doma pod Storžičem | Zyflow",
+      "metaDescription": "Skozi Lom pod Storžičem se do doma povzpneš za okoli 650 m. Oglej si višinski profil 18,1 km dolge ture z vrnitvijo po isti poti.",
       "climb": "650 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -1927,8 +1927,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Prelaz Ljubelj s kolesom iz Tržiča (26 km, 900 m) | Zyflow",
-      "metaDescription": "Iz Tržiča skozi Podljubelj in po stari cesti, zaprti za promet, v trinajstih ovinkih na prelaz Ljubelj s kočo na vrhu. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Iz Tržiča po stari cesti na prelaz Ljubelj | Zyflow",
+      "metaDescription": "Nad Podljubeljem te do prelaza čaka 13 serpentin. Oglej si vzpon in na 26 km dolgi turi načrtuj počitek pri koči na vrhu.",
       "climb": "900 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -1971,8 +1971,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Rožnovenska pot s kolesom: vasi južno od Tržiča | Zyflow",
-      "metaDescription": "Gozdne poti in mirne vasi južno od Tržiča, nato po oznakah Rožnovenske poti čez potok Strašnik in nazaj v mesto. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Po Rožnovenski poti skozi vasi južno od Tržiča | Zyflow",
+      "metaDescription": "Iz Tržiča se zapelji po gozdnih poteh in skozi mirne vasi. Sledi oznakam Rožnovenske poti čez potok Strašnik in nazaj v mesto.",
       "climb": "369 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2015,8 +2015,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Dobrča s kolesom: alpska tura iz Tržiča | Zyflow",
-      "metaDescription": "Iz Tržiča po gorenjskem balkonu in po gozdni cesti do koče na Dobrči, s pogledom skoraj na vse strani. Domov mimo dveh planin. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "S kolesom iz Tržiča do Koče na Dobrči | Zyflow",
+      "metaDescription": "Po gorenjskem balkonu in gozdni cesti se povzpni do Koče na Dobrči. Poglej, kje se pot strmo dvigne in kako se vrneš mimo dveh planin.",
       "climb": "1070 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2059,8 +2059,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Udin boršt s kolesom: makadamski krog iz Tržiča | Zyflow",
-      "metaDescription": "Najprej okoli Udin boršta skozi Retnje, Duplje in Strahinj, z gorami za drevesi, nato po makadamu čez gozd in nazaj v Križe. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Po makadamu okoli Udin boršta in skozi gozd | Zyflow",
+      "metaDescription": "Skozi Retnje, Duplje in Strahinj se zapelji do makadama skozi gozd. Na 25,3 km dolgem krogu te čaka 286 m vzpona.",
       "climb": "286 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2103,8 +2103,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Pot treh zvonov: lahek kolesarski krog iz Križ | Zyflow",
-      "metaDescription": "Najlažja tržiška tura: iz Križ v gozd Udin boršt, mimo vseh treh zvonov in čez travnike do stare lipe v Žiganji vasi. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Družinski kolesarski izlet po Poti treh zvonov | Zyflow",
+      "metaDescription": "Iz Križ se zapelji v Udin boršt. Na 10 km dolgem krogu poišči vse tri zvonove in se čez travnike odpravi do stare lipe v Žiganji vasi.",
       "climb": "144 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2147,8 +2147,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Kriva jelka s kolesom: makadam iz Tržiča | Zyflow",
-      "metaDescription": "Iz Tržiča skozi vasi ob robu Udin boršta, nato v gozd do Krive jelke, znane ukrivljene jelke, in domov skozi Križe. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Po makadamu iz Tržiča do Krive jelke | Zyflow",
+      "metaDescription": "Na 24 km dolgi turi se skozi vasi ob Udin borštu zapelji do gozdnega vzpona. Poišči Krivo jelko in se vrni skozi Križe.",
       "climb": "386 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2191,8 +2191,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Od Gozda do Udinega boršta s kolesom po makadamu | Zyflow",
-      "metaDescription": "Po makadamu iz Križ do zaselka Gozd pod Kriško goro, nato čez travnike in gozd ter skozi Udin boršt mimo Krive jelke domov. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Iz Križ čez Gozd in Udin boršt po makadamu | Zyflow",
+      "metaDescription": "Vzpon do Gozda pod Kriško goro opravi na začetku ture. Na 26,9 km dolgem krogu s 763 m vzpona se vrni mimo Krive jelke.",
       "climb": "763 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2235,8 +2235,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Kamničanka: iz Kranja do Kamnika s kolesom | Zyflow",
-      "metaDescription": "Kamničanka iz Kranja mimo Kamnika in Arboretuma Volčji Potok: 70 km in 254 m vzpona. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Po Kamničanki iz Kranja do Kamnika in arboretuma | Zyflow",
+      "metaDescription": "Bi prevozil 70 km z le 254 m vzpona? Oglej si pot iz Kranja mimo starega mestnega jedra Kamnika in Arboretuma Volčji Potok.",
       "climb": "254 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2283,8 +2283,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Ljubljančanka: iz Kranja do Ljubljane s kolesom | Zyflow",
-      "metaDescription": "Ljubljančanka iz Kranja do Ljubljane mimo gradu Smlednik: 70 km in 460 m vzpona. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Po Ljubljančanki iz Kranja do Ljubljane in nazaj | Zyflow",
+      "metaDescription": "Ob Savi in čez Topol nad Katarino se zapelji do Ljubljane. Na 70 km dolgem krogu s 460 m vzpona se vrni mimo gradu Smlednik.",
       "climb": "460 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2330,8 +2330,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Ločanka: iz Kranja do Škofje Loke s kolesom | Zyflow",
-      "metaDescription": "Iz Kranja čez Sedlo in Stari vrh do srednjeveške Škofje Loke in njenega gradu, nato nazaj v Kranj: 64 km in 930 m vzpona. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Po Ločanki iz Kranja čez Stari vrh v Škofjo Loko | Zyflow",
+      "metaDescription": "Čez Sedlo in Stari vrh se zapelji do gradu v Škofji Loki. Oglej si višinski profil 64 km dolgega kroga z 930 m vzpona.",
       "climb": "930 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2378,8 +2378,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Razgledišče Mali vrh s kolesom z Jezerskega | Zyflow",
-      "metaDescription": "Z Zgornjega Jezerskega do razgledišča pod Malim vrhom: 17,3 km in 596 m vzpona. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Z Jezerskega s kolesom do razgledišča pod Malim vrhom | Zyflow",
+      "metaDescription": "Z Zgornjega Jezerskega se povzpni do razgledišča pod Malim vrhom. Na poti tja in nazaj te čaka 17,3 km in 596 m vzpona.",
       "climb": "596 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2422,8 +2422,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Ravenska Kočna s kolesom do Štularjeve planine | Zyflow",
-      "metaDescription": "Ravenska Kočna mimo Planšarskega jezera do Štularjeve planine: 16,6 km in 408 m vzpona. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Skozi Ravensko Kočno s kolesom na Štularjevo planino | Zyflow",
+      "metaDescription": "Mimo Planšarskega jezera se zapelji v Ravensko Kočno in naprej do Štularjeve planine. Na 16,6 km dolgi turi te čaka 408 m vzpona.",
       "climb": "408 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2467,7 +2467,7 @@
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
       "metaTitle": "Spodnji Virnik in kamnolom lehnjaka s kolesom | Zyflow",
-      "metaDescription": "Kratka krožna tura na Jezerskem mimo kamnoloma lehnjaka do ekološke kmetije Spodnji Virnik: 9,4 km in 304 m vzpona. Odpri pot v aplikaciji Zyflow.",
+      "metaDescription": "Na Jezerskem obišči kamnolom lehnjaka in se povzpni do ekološke kmetije Spodnji Virnik: 9,4 km in 304 m vzpona na krožni poti.",
       "climb": "304 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2510,8 +2510,8 @@
       "cta": "Odpri v Zyflow",
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
-      "metaTitle": "Tržičanka: iz Kranja do Tržiča s kolesom | Zyflow",
-      "metaDescription": "Iz Kranja skozi kanjon Kokre do starega obrtniškega Tržiča, domov pa po gorenjskem balkonu mimo gradu Kamen: 68 km. Odpri pot v aplikaciji Zyflow.",
+      "metaTitle": "Po Tržičanki skozi kanjon Kokre do Tržiča | Zyflow",
+      "metaDescription": "Na 68 km dolgem krogu iz Kranja spoznaj kanjon Kokre in staro obrtniško mesto Tržič. Ob vrnitvi načrtuj postanek pri gradu Kamen.",
       "climb": "850 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",

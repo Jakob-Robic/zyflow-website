@@ -3,8 +3,8 @@ status: published
 translationKey: novo-mesto-bike
 slug: novo-mesto-cycling
 title: Novo mesto by bike
-seoTitle: "Novo mesto cycling: along the Krka to Otočec Castle"
-description: "Novo mesto cycling on the Spa Cycle Route: about 23 km along the Krka from Dolenjske Toplice to Otočec Castle, with water and charging notes."
+seoTitle: "Cycling along the Krka to Otočec Castle"
+description: "Follow the spa cycle route for about 23 km from Dolenjske Toplice through Novo mesto. Plan a riverside stop before the castle."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

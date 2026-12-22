@@ -3,8 +3,8 @@ status: published
 translationKey: alpe-adria-through-slovenia
 slug: alpe-adria-kolesarska-pot
 title: Alpe-Adria in Slovenija
-seoTitle: "Alpe Adria kolesarska pot: priključek iz Slovenije"
-description: "Kolesarska pot Alpe-Adria Slovenijo obide, v Trbižu je 18 km od Kranjske Gore. Kako prideš nanjo iz Slovenije in kako se ob morju vrneš."
+seoTitle: "Kako se iz Slovenije priključiti poti Alpe Adria?"
+description: "Pot ne prečka Slovenije, vodi pa skozi Trbiž, 18 km od Kranjske Gore. Preveri, kako do nje in kako se z obale vrniti domov."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

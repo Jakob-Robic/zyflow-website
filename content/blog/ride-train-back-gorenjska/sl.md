@@ -3,8 +3,8 @@ status: published
 translationKey: ride-train-back-gorenjska
 slug: kolo-na-vlaku-gorenjska
 title: Tja s kolesom, nazaj z vlakom
-seoTitle: "Kolo na vlaku: tja s kolesom, nazaj z vlakom"
-description: "Po Gorenjskem se lahko pelješ ob Savi navzdol ali po Bohinjski dolini navzgor, nazaj pa vzameš kolo na vlak. Katere postaje so prave in kaj preveriti."
+seoTitle: "Kam na Gorenjskem s kolesom in nazaj z vlakom?"
+description: "Zapelji se ob Savi ali proti Bohinju. Pred odhodom izberi postajo za vrnitev in preveri, na katere vlake lahko vzameš kolo."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

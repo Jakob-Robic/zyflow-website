@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-dog-slovenia
 slug: cycling-with-dog-slovenia
 title: Cycling with a dog in Slovenia
-seoTitle: "Cycling with a dog in Slovenia: rules, heat and trains"
-description: "Can you lead a dog while cycling in Slovenia? Check road rules, swimming spots at Lake Bohinj and requirements for dogs on trains."
+seoTitle: "Can you cycle with a dog in Slovenia?"
+description: "Check the rules for riding with a dog on a lead. Plan breaks in hot weather and find out what to bring if you take the train back."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

@@ -2,8 +2,8 @@
 status: published
 slug: slovenia-by-bike
 question: Can you tour Slovenia by bike?
-seoTitle: "Slovenia by bike: routes, regions and which map to use"
-description: Around the Alps, along an old railway or beside the Drava? Slovenia's long cycle routes, and which map to use.
+seoTitle: "How to plan a cycling holiday in Slovenia"
+description: "Ride around the Julian Alps, follow the Drava or take the old railway to the coast. Compare long routes and choose a map for your trip."
 answer: >-
   Yes, and the hard part is choosing. Circle the Julian Alps on Juliana Bike,
   follow an old railway to the sea on the Parenzana, or ride beside the Drava.

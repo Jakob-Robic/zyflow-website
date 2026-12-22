@@ -3,8 +3,8 @@ status: published
 translationKey: trzicanka-easy-loop
 slug: trzicanka-cycling-loop
 title: "Tržičanka: Kranj to Tržič and back"
-seoTitle: "Tržičanka cycling loop: Kranj to Tržič and the balcony"
-description: "Tržičanka is a 68 km loop from Kranj to Tržič and back along the Gorenjska balcony: how hard it really is and how to make it easier."
+seoTitle: "How difficult is the Tržičanka cycling loop?"
+description: "Follow the 68 km loop from Kranj to Tržič and back along the Gorenjska balcony. Check the climbs before choosing this ride."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

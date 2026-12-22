@@ -3,8 +3,8 @@ status: published
 translationKey: maribor-pohorje-bike
 slug: maribor-cycling-pohorje
 title: Maribor and Pohorje by bike
-seoTitle: "Maribor cycling: the Drava path and Pohorje above it"
-description: "Maribor cycling in two halves: the flat Drava Cycle Route through town, and Pohorje above it by cable car or on your own legs."
+seoTitle: "Should you ride the Drava or Pohorje in Maribor?"
+description: "Choose a flat ride through town or head up Pohorje. Compare the river path with a mountain ride and see when to use the cable car."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

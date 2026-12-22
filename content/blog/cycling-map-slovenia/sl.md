@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-map-slovenia
 slug: kolesarski-zemljevid-slovenije
 title: Kolesarski zemljevid Slovenije
-seoTitle: "Kolesarski zemljevid Slovenije: poti, kraji in postanki"
-description: "Enega samega kolesarskega zemljevida Slovenije ni. Kateri pokaže državne poti, kateri dolge poti in kateri kraje, kjer se ustaviš."
+seoTitle: "Kateri kolesarski zemljevid Slovenije izbrati?"
+description: "Poišči zemljevid državnih ali daljinskih kolesarskih poti. Preveri, kje najdeš lokale, prenočišča in polnilnice ob trasi."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

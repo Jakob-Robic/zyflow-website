@@ -3,8 +3,8 @@ status: published
 translationKey: charging-room-campsite
 slug: e-bike-battery-hotel-room
 title: Charging in your room or campsite
-seoTitle: "E-bike battery in a hotel room: charging where you stay"
-description: "Can you charge an e-bike battery in your hotel room or at a campsite? What to ask your host, where to charge, and the safety rules from Bosch."
+seoTitle: "Can you charge an e-bike battery in a hotel room?"
+description: "Ask your host before plugging in. Find out what to check at a hotel or campsite and how to arrange a suitable charging spot."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

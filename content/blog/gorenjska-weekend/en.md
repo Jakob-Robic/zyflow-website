@@ -3,8 +3,8 @@ status: published
 translationKey: gorenjska-weekend
 slug: cycling-weekend-gorenjska
 title: A cycling weekend in Gorenjska
-seoTitle: "Cycling weekend in Slovenia: two days in Gorenjska"
-description: "A cycling weekend in Slovenia from one base in Kranj: Lake Bled on day one, Škofja Loka on day two, 143 km in all, plus a gravel version from Tržič."
+seoTitle: "Two days of cycling in Gorenjska from Kranj"
+description: "Ride to Lake Bled on Saturday and Škofja Loka on Sunday. Plan a 143 km weekend with two loops from the same base in Kranj."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

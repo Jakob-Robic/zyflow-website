@@ -3,8 +3,8 @@ status: published
 translationKey: dom-pod-storzicem-climb-stop
 slug: dom-pod-storzicem-s-kolesom
 title: "Dom pod Storžičem: vzpon in postanek"
-seoTitle: "Dom pod Storžičem s kolesom: vzpon iz Tržiča po Lomu"
-description: "Dom pod Storžičem s kolesom: 18 km tja in nazaj iz Tržiča po Lomski dolini do koče na 1.123 m, s kosilom na vrhu."
+seoTitle: "Koliko časa vzame vzpon do Doma pod Storžičem?"
+description: "Za 18 km iz Tržiča do doma in nazaj računaj na približno dve uri vožnje. Poglej, kje se klanec zaostri in kdaj je dom odprt."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

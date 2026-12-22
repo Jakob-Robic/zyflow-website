@@ -3,8 +3,8 @@ status: published
 translationKey: route-map-website
 slug: cycling-map-for-website
 title: A route map on your website
-seoTitle: "Cycling map for your website: rides, stops and a QR code"
-description: "A cycling map for your website: what guests need from it, the formats it can take, what to check about cookies and languages, and how to set one up."
+seoTitle: "How to add a cycling map to your hotel website"
+description: "Show guests rides from your door and nearby stops. Compare map formats, check cookie settings and share a route with a QR code."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

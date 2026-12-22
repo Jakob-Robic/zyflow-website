@@ -3,8 +3,8 @@ status: published
 translationKey: blejcanka-loop-around-bled
 slug: blejcanka-bled-cycling-loop
 title: "Blejčanka: from Kranj around Lake Bled"
-seoTitle: "Bled cycling loop from Kranj: the Blejčanka day ride"
-description: "Blejčanka is a Bled cycling loop from Kranj: over Jamnik to Kropa, all the way round Lake Bled, then home through Radovljica's old town."
+seoTitle: "How to ride the Blejčanka loop from Kranj to Bled"
+description: "Allow a day for this 79 km loop via Jamnik, Kropa and Lake Bled. Check the climbs and choose a stop before returning through Radovljica."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

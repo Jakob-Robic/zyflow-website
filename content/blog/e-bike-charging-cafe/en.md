@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-charging-cafe
 slug: e-bike-charging-for-cafes
 title: E-bike charging at your café
-seoTitle: "E-bike charging for cafés: a socket riders plan around"
-description: "E-bike charging for cafés and restaurants: what riders bring, how long a coffee stop really charges, where the socket goes and how riders find it."
+seoTitle: "How to offer e-bike charging at your café"
+description: "See where to put a socket, what chargers riders bring and how much charge they can expect during a coffee stop."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

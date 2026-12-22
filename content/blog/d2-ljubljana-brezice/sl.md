@@ -3,8 +3,8 @@ status: published
 translationKey: d2-ljubljana-brezice
 slug: savska-pot-ljubljana-brezice
 title: Od Ljubljane do Brežic ob Savi
-seoTitle: "Savska pot od Ljubljane do Brežic s kolesom"
-description: "Savska kolesarska pot od Ljubljane do Brežic: 114 km, en vzpon čez Veliko Gobo, nato dolina Save. Kje jesti, spati, natočiti vodo in polniti."
+seoTitle: "Kako s kolesom iz Ljubljane do Brežic ob Savi?"
+description: "Na 114 km dolgi poti te čaka vzpon čez Veliko Gobo. Poglej, kje postane vožnja lažja in kje se ustaviti v dolini Save."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

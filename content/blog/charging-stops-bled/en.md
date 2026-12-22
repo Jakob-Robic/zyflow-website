@@ -3,8 +3,8 @@ status: published
 translationKey: charging-stops-bled
 slug: e-bike-charging-bled
 title: Charging stops around Bled
-seoTitle: "E-bike charging around Bled: sockets, stays and stops"
-description: "Where to charge an e-bike around Bled: a campsite at the lake, two free sockets at restaurants in Lesce and Moste, and a hotel in Žirovnica."
+seoTitle: "Where to charge your e-bike near Lake Bled"
+description: "Four places near Bled list e-bike charging. Two restaurants in Lesce and Moste list free sockets. Check access and bring your own charger."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

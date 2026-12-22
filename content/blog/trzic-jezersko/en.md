@@ -3,8 +3,8 @@ status: published
 translationKey: trzic-jezersko
 slug: trzic-to-jezersko-by-bike
 title: Tržič to Jezersko in one day
-seoTitle: "Tržič to Jezersko cycling: one-way forest ride"
-description: "Check the fallen-tree warning from Visit Tržič before planning this 28 km one-way mountain bike ride from Tržič to Spodnje Jezersko."
+seoTitle: "Can you ride the forest route from Tržič to Jezersko?"
+description: "Visit Tržič warned of fallen trees. Check the latest notice before attempting this 28 km ride and arrange transport for the return."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

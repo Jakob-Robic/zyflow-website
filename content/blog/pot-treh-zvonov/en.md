@@ -3,8 +3,8 @@ status: published
 translationKey: pot-treh-zvonov
 slug: pot-treh-zvonov-bike-loop
 title: "Pot treh zvonov: a half-day loop"
-seoTitle: "Pot treh zvonov by bike: easy 10 km loop from Križe"
-description: "Pot treh zvonov is an easy 10 km bike loop from Križe near Tržič, with 144 m of climbing, three bells to ring and views of Storžič."
+seoTitle: "Is Pot treh zvonov a good first family ride?"
+description: "The 10 km loop from Križe has 144 m of climbing and three bells to ring. Check the terrain before bringing the children."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

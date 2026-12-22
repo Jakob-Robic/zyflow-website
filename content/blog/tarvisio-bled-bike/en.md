@@ -3,8 +3,8 @@ status: published
 translationKey: tarvisio-bled-bike
 slug: tarvisio-to-bled-by-bike
 title: Tarvisio to Bled by bike
-seoTitle: "Tarvisio to Bled by bike: via Kranjska Gora"
-description: "Tarvisio to Bled by bike: about 53 km on the Jakobova pot, over the border at Rateče, through Kranjska Gora and up the Radovna valley to the lake."
+seoTitle: "Cycling from Tarvisio to Bled via Kranjska Gora"
+description: "Plan a ride of about 53 km on Jakobova pot. Cross at Rateče and follow the route through Kranjska Gora towards Bled."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

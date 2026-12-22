@@ -3,8 +3,8 @@ status: published
 translationKey: slovenia-istria-trip
 slug: slovenia-croatia-cycling-trip-istria
 title: Slovenia and Istria in one trip
-seoTitle: "Slovenia Croatia cycling trip: Koper to Poreč"
-description: "A Slovenia and Croatia cycling trip on the Parenzana: from Koper along the coast and over the border to Grožnjan, then across Istria to Poreč."
+seoTitle: "Cycling from Slovenia to Croatia on the Parenzana"
+description: "Leave Koper by the coast, cross into Croatia and climb towards Grožnjan. Plan where to stop before the descent to Poreč."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

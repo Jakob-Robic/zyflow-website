@@ -3,8 +3,8 @@ status: published
 translationKey: ptuj-haloze-bike
 slug: haloze-s-kolesom-ptuj
 title: Ptuj in Haloze s kolesom
-seoTitle: "Haloze s kolesom: Ptuj, Dravska pot in vinski griči"
-description: "Haloze in Ptuj s kolesom: Dravska kolesarska pot pod gradom, 24 km do Maribora, vzponi v haloške griče in kje na Ptuju ješ, spiš in popraviš kolo."
+seoTitle: "S Ptuja ob Dravi ali med vinograde Haloz?"
+description: "Zapelji se 24 km ob Dravi proti Mariboru ali se povzpni med vinograde Haloz. Primerjaj teren in izberi postanek na poti."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

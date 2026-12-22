@@ -3,8 +3,8 @@ status: published
 translationKey: first-rides-kids-gorenjska
 slug: kolesarjenje-z-otroki-gorenjska
 title: Prve kolesarske poti z otroki
-seoTitle: "Kolesarjenje z otroki na Gorenjskem: prve lahke ture"
-description: "Kolesarjenje z otroki na Gorenjskem: tri lahke prve ture, od 10 km kroga v Križah do poti ob Savi, in pravila, ki veljajo za otroke na kolesu."
+seoTitle: "Trije lahki kolesarski izleti z otroki na Gorenjskem"
+description: "Izberi 10 km dolg krog iz Križ ali vožnjo po dolini Save. Primerjaj tri lahke poti za prvi družinski izlet s kolesom."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: makes-stay-bike-friendly
 slug: bike-friendly-accommodation-criteria
 title: What makes a stay bike-friendly
-seoTitle: "Bike-friendly accommodation criteria: what riders need"
-description: "Bike-friendly accommodation criteria in plain words: a locked room for bikes, a place to dry kit, tools, a socket and ride tips from your door."
+seoTitle: "What makes a hotel bike-friendly?"
+description: "Start with secure storage and a place to dry wet kit. See which tools and charging facilities cyclists look for when booking."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: charging-room-campsite
 slug: polnjenje-e-kolesa-v-hotelu
 title: Baterija v sobi ali v kampu
-seoTitle: "Polnjenje e-kolesa v hotelu ali kampu: kje in kako varno"
-description: "Polnjenje e-kolesa v hotelski sobi ali v kampu: kaj vprašaš gostitelja, kje polniš in katera varnostna pravila za baterijo navaja Bosch."
+seoTitle: "Ali lahko baterijo e-kolesa polniš v hotelski sobi?"
+description: "Pred priklopom vprašaj gostitelja. Preveri, kako se v hotelu ali kampu dogovoriti za primerno mesto za polnjenje baterije."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

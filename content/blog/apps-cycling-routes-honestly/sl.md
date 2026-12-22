@@ -3,8 +3,8 @@ status: published
 translationKey: apps-cycling-routes-honestly
 slug: aplikacija-za-kolesarske-poti
 title: Aplikacije za kolesarske poti
-seoTitle: "Aplikacija za kolesarske poti: komoot, Strava, RWGPS"
-description: "Katera aplikacija za kolesarske poti je prava zate? Kaj komoot, Strava, Ride with GPS in Zyflow pravijo o sebi in za katero opravilo je katera."
+seoTitle: "Katero aplikacijo izbrati za kolesarjenje v Sloveniji?"
+description: "Primerjaj komoot, Stravo, Ride with GPS in Zyflow. Izberi aplikacijo za načrtovanje poti, beleženje vožnje ali iskanje postankov."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

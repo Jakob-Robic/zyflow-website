@@ -3,8 +3,8 @@ status: published
 translationKey: cyclists-choose-stay
 slug: how-cyclists-choose-accommodation
 title: How cyclists choose where to stay
-seoTitle: "How cyclists book accommodation: what they check first"
-description: "How cyclists book accommodation: they plan the route first, filter for a safe place for the bike, check charging and photos, and book early in summer."
+seoTitle: "What cyclists check before booking a stay"
+description: "Cyclists often pick a route before a hotel. Show how close you are to the ride and where guests can store or charge their bikes."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

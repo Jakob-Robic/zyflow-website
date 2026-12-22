@@ -3,8 +3,8 @@ status: published
 translationKey: bled-kranjska-gora-cyclists
 slug: bled-or-kranjska-gora-cycling
 title: Bled or Kranjska Gora for cyclists
-seoTitle: "Bled or Kranjska Gora for cycling: which base to choose"
-description: "Bled or Kranjska Gora as a cycling base: routes from the door, chargers, bike shops, water and stays in each, so you can choose by the riding."
+seoTitle: "Should you stay in Bled or Kranjska Gora for cycling?"
+description: "Compare lakeside rides, valley paths and climbs from both towns. Choose a base for the rides you want to do without driving first."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

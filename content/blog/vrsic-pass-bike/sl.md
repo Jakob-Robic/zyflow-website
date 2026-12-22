@@ -3,8 +3,8 @@ status: published
 translationKey: vrsic-pass-bike
 slug: vrsic-s-kolesom
 title: "Vršič s kolesom: kdaj in kako"
-seoTitle: "Vršič s kolesom: vzpon iz Kranjske Gore, koče in pravila"
-description: "Vršič s kolesom iz Kranjske Gore: 12,2 km in 24 serpentin do 1.611 m, koče ob poti, prometna pravila iz leta 2026 in spust v Trento."
+seoTitle: "Kako zahteven je vzpon na Vršič iz Kranjske Gore?"
+description: "Na 12,2 km dolgem vzponu te čaka 24 serpentin. Poišči koče ob poti in pred odhodom preveri prometne omejitve na prelazu."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: bled-kranjska-gora-cyclists
 slug: bled-ali-kranjska-gora-kolesarji
 title: Bled ali Kranjska Gora za kolesarje
-seoTitle: "Bled ali Kranjska Gora za kolesarje: kje se nastaniti"
-description: "Bled ali Kranjska Gora kot izhodišče za kolesarje: poti izpred vrat, polnilnice, servis, voda in prenočišča, da izbereš po turah, ki jih načrtuješ."
+seoTitle: "Bled ali Kranjska Gora za kolesarske počitnice?"
+description: "Primerjaj izlete ob jezeru, dolinske poti in vzpone iz obeh krajev. Izberi nastanitev, od koder se lahko na turo odpraviš kar s kolesom."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

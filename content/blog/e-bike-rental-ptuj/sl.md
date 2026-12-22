@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-rental-ptuj
 slug: najem-e-koles-ptuj
 title: Najem e-koles na Ptuju
-seoTitle: "Najem e-koles na Ptuju: Pecikl in celodnevna izposoja"
-description: "Kje na Ptuju najameš e-kolo: brezplačna mestna kolesa Pecikl, izposoja e-koles za cel dan z dostavo in kolesarske trgovine za servis."
+seoTitle: "Kje na Ptuju najeti e-kolo za ves dan?"
+description: "Za kratko mestno vožnjo ali daljši izlet? Primerjaj sistem Pecikl s celodnevnim najemom e-kolesa in možnostjo dostave."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-dog-slovenia
 slug: kolesarjenje-s-psom
 title: Na kolo s psom
-seoTitle: "Kolesarjenje s psom: povodec, vročina, vlak in pravila"
-description: "Ali smeš med kolesarjenjem voditi psa na povodcu in kaj velja za sprehod ob Bohinjskem jezeru ter vrnitev z vlakom?"
+seoTitle: "Ali lahko v Sloveniji kolesariš s psom na povodcu?"
+description: "Preveri pravila za vožnjo s psom v prometu. Načrtuj postanke v vročini in poglej, kaj potrebuješ za vrnitev s psom na vlaku."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

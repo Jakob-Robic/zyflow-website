@@ -3,8 +3,8 @@ status: published
 translationKey: charging-e-bike-way
 slug: e-bike-charging-on-the-ride
 title: Charging an e-bike on the way
-seoTitle: "E-bike charging in Slovenia: how to top up on a day ride"
-description: "E-bike charging in Slovenia on a day ride: when to stop, what to carry, how to ask at a café, and how to charge safely, from Bosch's own advice."
+seoTitle: "How to charge your e-bike on a day ride in Slovenia"
+description: "Bring your charger and plan a stop before the climb. Learn what to ask at a café and how to charge your battery safely on the road."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

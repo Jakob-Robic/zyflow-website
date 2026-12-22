@@ -3,8 +3,8 @@ status: published
 translationKey: prelaz-ljubelj
 slug: ljubelj-pass-by-bike
 title: Ljubelj pass by bike
-seoTitle: "Ljubelj pass by bike from Tržič: climb, traffic, hut"
-description: "The old Ljubelj pass road from Tržič: 26 km there and back, 900 m of climbing, 13 hairpins closed to cars and a hut at the top."
+seoTitle: "What to expect on the old Ljubelj pass climb"
+description: "Plan a 26 km return ride from Tržič. See where the old pass road begins, how to tackle its 13 hairpins and where to rest."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

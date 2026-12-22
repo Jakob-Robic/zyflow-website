@@ -3,8 +3,8 @@ status: published
 translationKey: read-climb-before-ride
 slug: elevation-profile-cycling
 title: Read the climb before you ride
-seoTitle: "Elevation profile for cycling: read the climb"
-description: "How to read an elevation profile for cycling: metres per kilometre, where the climb sits, the steepest kilometre, and why totals differ between apps."
+seoTitle: "How to read a cycling elevation profile"
+description: "Two rides of the same length can feel very different. Compare climbing per kilometre and spot the steepest section before you ride."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-season-hosts
 slug: kolesarska-sezona-ponudniki
 title: Kolesarska sezona za ponudnike
-seoTitle: "Kolesarska sezona v Sloveniji: načrt za ponudnike"
-description: "Kolesarska sezona v Sloveniji za ponudnike: kdaj kolesarji pridejo na obalo, v doline in v Alpe, kako polno je poleti in kaj pripraviš."
+seoTitle: "Kdaj pričakovati kolesarske goste v Sloveniji?"
+description: "Preveri, kdaj kolesarji obiščejo obalo, doline in Alpe. Ponudbo za goste načrtuj po mesecih glede na lego nastanitve."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

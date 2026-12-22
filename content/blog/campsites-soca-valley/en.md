@@ -3,8 +3,8 @@ status: published
 translationKey: campsites-soca-valley
 slug: campsites-soca-valley-cycling
 title: Campsites in the Soča valley
-seoTitle: "Soča valley campsites for cycling: Bovec to Tolmin"
-description: "Campsites for cyclists in the Soča valley, from Trenta and Bovec to Kobarid and Tolmin: which rent bikes and which list e-bike charging."
+seoTitle: "Where to camp on a Soča Valley cycling trip"
+description: "Find campsites along the Soča Valley and compare locations around Bovec, Kobarid and Tolmin before planning your daily rides."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

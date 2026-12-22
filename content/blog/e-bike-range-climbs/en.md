@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-range-climbs
 slug: e-bike-range-hills
 title: E-bike range on climbs
-seoTitle: "E-bike range on hills: what drains your battery"
-description: "Climbs drain an e-bike battery faster than any other part of a ride. What eats the range on a hill, and how to plan a day around it."
+seoTitle: "How much do climbs reduce your e-bike range?"
+description: "A flat route and a mountain ride can use very different amounts of power. Check the climbs and plan a charging stop before you need it."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

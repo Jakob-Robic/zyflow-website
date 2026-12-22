@@ -3,8 +3,8 @@ status: published
 translationKey: bikes-buses-flixbus-others
 slug: kolo-na-avtobusu
 title: Kolo na avtobusu
-seoTitle: "Kolo na avtobusu: FlixBus in avtobusi za kolesarje"
-description: "FlixBus kolo pelje na nekaterih vožnjah, rezervirano vnaprej, e-kolesa pa ne. Njegova pravila in sezonski avtobusi za kolesa na poteh Alpe-Adria in Parenzana."
+seoTitle: "Ali lahko na FlixBus vzameš kolo ali e-kolo?"
+description: "Preveri, katera kolesa sprejema FlixBus in kako rezerviraš prostor. Za e-kolo primerjaj še druge možnosti avtobusnega prevoza."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

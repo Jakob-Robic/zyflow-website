@@ -3,8 +3,8 @@ status: published
 translationKey: locanka
 slug: locanka-kolesarska-pot
 title: "Ločanka iz Kranja skozi Škofjo Loko"
-seoTitle: "Ločanka, kolesarska pot iz Kranja: izhodišče in čas"
-description: "Ločanka je 64 km dolga tura iz Kranja v Škofjo Loko in nazaj z 930 m vzpona: kje začneš, koliko časa vzame in kje se ustaviš."
+seoTitle: "Koliko časa potrebuješ za kolesarsko turo Ločanka?"
+description: "Na 64 km dolgem krogu iz Kranja skozi Škofjo Loko se nabere 930 m vzpona. Preveri izhodišče, čas vožnje in postanke."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

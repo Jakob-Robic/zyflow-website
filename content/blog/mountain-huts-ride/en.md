@@ -3,8 +3,8 @@ status: published
 translationKey: mountain-huts-ride
 slug: mountain-hut-by-bike-slovenia
 title: Mountain huts you can ride to
-seoTitle: "Mountain hut by bike in Slovenia: four huts above Tržič"
-description: "Mountain huts by bike in Slovenia: four huts above Tržič you can reach on signed routes, with their height, open days and how hard the climb is."
+seoTitle: "Four mountain huts you can reach by bike from Tržič"
+description: "Compare the climbs and opening days of four huts above Tržič. Choose a signed cycling route and plan a stop for lunch."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

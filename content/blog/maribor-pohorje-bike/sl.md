@@ -3,8 +3,8 @@ status: published
 translationKey: maribor-pohorje-bike
 slug: pohorje-s-kolesom-maribor
 title: Maribor in Pohorje s kolesom
-seoTitle: "Pohorje s kolesom: Dravska pot in vzpenjača"
-description: "Pohorje s kolesom in Maribor ob Dravi: ravna Dravska kolesarska pot skozi mesto, nad njim pa Pohorje, z vzpenjačo ali na lastnih nogah."
+seoTitle: "V Mariboru s kolesom ob Dravi ali na Pohorje?"
+description: "Primerjaj ravno pot ob Dravi skozi mesto z vzponom na Pohorje. Poglej, kdaj se je smiselno odpraviti na vrh z vzpenjačo."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

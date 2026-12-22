@@ -3,8 +3,8 @@ status: published
 translationKey: bike-repair-shops-ljubljana
 slug: bike-repair-ljubljana
 title: Bike repair shops in Ljubljana
-seoTitle: "Bike repair in Ljubljana: workshops near the centre"
-description: "Bike repair shops in Ljubljana close to the centre: who services bikes and e-bikes, opening hours as listed, and a do-it-yourself workshop."
+seoTitle: "Where to get a bike repaired in central Ljubljana"
+description: "Find bike workshops near Ljubljana city centre. Check who to call and what to ask before taking your bike in for a repair."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

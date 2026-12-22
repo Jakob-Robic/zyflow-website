@@ -3,8 +3,8 @@ status: published
 translationKey: riding-forest-roads-allowed
 slug: forest-riding-rules-slovenia
 title: "Riding forest roads: what's allowed"
-seoTitle: "Mountain biking rules in Slovenia: forest roads"
-description: "Mountain biking rules in Slovenia: which forest roads and trails you may ride, what a marked route means, and the stricter rules around Lake Bohinj."
+seoTitle: "Where can you ride a mountain bike in Slovenian forests?"
+description: "Learn how forest roads differ from logging tracks and footpaths. Check the signs and access rules before choosing a trail."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

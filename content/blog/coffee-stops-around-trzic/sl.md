@@ -3,8 +3,8 @@ status: published
 translationKey: coffee-stops-around-trzic
 slug: kava-ob-poti-trzic
 title: Kava ob poti okoli Tržiča
-seoTitle: "Kavarna v Tržiču za kolesarje: kava, gostilne in koče"
-description: "Kje na kavo v Tržiču in na kolesarskih poteh okoli njega: kavarna na glavnem trgu, terase ob cesti, gostilna s parkiriščem za kolesa in dve koči."
+seoTitle: "Kam na kavo med kolesarjenjem okoli Tržiča?"
+description: "Izberi kavarno v mestu, gostilno ob poti ali kočo na vzponu. Poišči postanek za kavo ali kosilo, ki se ujema s tvojo turo."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

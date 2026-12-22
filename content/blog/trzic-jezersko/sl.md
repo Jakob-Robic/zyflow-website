@@ -3,8 +3,8 @@ status: published
 translationKey: trzic-jezersko
 slug: trzic-jezersko-s-kolesom
 title: Iz Tržiča na Jezersko v enem dnevu
-seoTitle: "Iz Tržiča na Jezersko s kolesom: gozdna pot ob meji"
-description: "Visit Tržič opozarja na podrto drevje na poti iz Tržiča na Jezersko, zato pred 28 km dolgo enosmerno turo preveri prehodnost in uredi prevoz nazaj."
+seoTitle: "Je gozdna pot iz Tržiča na Jezersko prevozna?"
+description: "Visit Tržič je opozoril na podrto drevje. Pred 28 km dolgo enosmerno turo preveri najnovejše obvestilo in uredi prevoz za vrnitev."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

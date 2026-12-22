@@ -3,8 +3,8 @@ status: published
 translationKey: karst-bike
 slug: karst-cycling-sezana
 title: The Karst by bike
-seoTitle: "Karst cycling in Slovenia: Sežana loops, caves and stops"
-description: "Karst cycling from Sežana: four short GEOMOB routes to Komen and its villages, the Jakobova pot through Tomaj and Dutovlje, and where to eat and stay."
+seoTitle: "Four short cycling routes from Sežana on the Karst"
+description: "Compare four GEOMOB rides towards Komen and nearby villages. See where to join Jakobova pot and stop for a break."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

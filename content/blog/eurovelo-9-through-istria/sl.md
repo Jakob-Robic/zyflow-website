@@ -3,8 +3,8 @@ status: published
 translationKey: eurovelo-9-through-istria
 slug: eurovelo-9-istra-kolo
 title: EuroVelo 9 po Istri
-seoTitle: "EuroVelo 9 Istra: s kolesom od Buj do Pulja, 125 km"
-description: "EuroVelo 9 v Istri pelje po notranjosti od Buj do Pulja: 125 km, okoli 1.040 m vzpona in malo vode. Kako jo razdeliti in kje se ustaviti."
+seoTitle: "Kako načrtovati 125 km po poti EuroVelo 9 v Istri?"
+description: "Od Buj do Pulja te čaka okoli 1.040 m vzpona. Ker je ob poti malo vode, vnaprej poišči postanke za polnjenje bidona."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

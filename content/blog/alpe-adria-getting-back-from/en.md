@@ -3,8 +3,8 @@ status: published
 translationKey: alpe-adria-getting-back-from
 slug: alpe-adria-return-from-grado
 title: "Alpe-Adria: getting back from Grado"
-seoTitle: "Alpe Adria return from Grado: train, bus or shuttle"
-description: "Grado has no railway station. How to get back from the end of the Alpe-Adria: the BiciBus to Udine, the MICOTRA train, bike shuttles or the road to Slovenia."
+seoTitle: "How to get back from Grado after the Alpe Adria"
+description: "Grado has no train station. Compare the bike bus to Udine, train connections and shuttles for the journey home with your bike."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

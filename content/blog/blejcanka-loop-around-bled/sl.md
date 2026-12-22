@@ -3,8 +3,8 @@ status: published
 translationKey: blejcanka-loop-around-bled
 slug: blejcanka-krog-okoli-bleda
 title: "Blejčanka: krog okoli Bleda"
-seoTitle: "Blejčanka s kolesom: iz Kranja okoli Blejskega jezera"
-description: "Blejčanka je kolesarski krog iz Kranja čez Jamnik v Kropo, okoli celega Blejskega jezera in nazaj skozi staro Radovljico."
+seoTitle: "Kako prevoziti Blejčanko iz Kranja do Bleda?"
+description: "Za 79 km dolg krog čez Jamnik in Kropo do Bleda si vzemi dan. Preveri vzpone in izberi postanek pred vrnitvijo skozi Radovljico."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

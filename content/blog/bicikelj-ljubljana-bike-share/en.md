@@ -3,8 +3,8 @@ status: published
 translationKey: bicikelj-ljubljana-bike-share
 slug: ljubljana-bike-share-bicikelj
 title: "Bicikelj: Ljubljana's bike share"
-seoTitle: "Ljubljana bike share: how Bicikelj works and costs"
-description: "How Ljubljana's bike share Bicikelj works: registering online, renting at a station, the free first hour, the fees after it and the deposit."
+seoTitle: "How to use Bicikelj in Ljubljana and what it costs"
+description: "Find a station, register and borrow a city bike in Ljubljana. Check how the charges work before you take your first ride."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

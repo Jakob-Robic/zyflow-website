@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-rental-ptuj
 slug: e-bike-rental-ptuj
 title: E-bike rental in Ptuj
-seoTitle: "E-bike rental in Ptuj: Pecikl city bikes and day hire"
-description: "Where to rent an e-bike in Ptuj: the free Pecikl city bikes, a day-hire e-bike service that delivers, and the bike shops for repairs."
+seoTitle: "Where to rent an e-bike in Ptuj for a day"
+description: "Need a city bike or an e-bike for a longer trip? Compare the Pecikl scheme with day rentals and delivery options in Ptuj."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

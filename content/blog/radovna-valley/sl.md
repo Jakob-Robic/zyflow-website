@@ -3,8 +3,8 @@ status: published
 translationKey: radovna-valley
 slug: dolina-radovna-s-kolesom
 title: Dolina Radovna s kolesom
-seoTitle: "Kolesarska pot Radovna: iz Mojstrane po dolini na Bled"
-description: "Kolesarska pot po dolini Radovna: okoli 23 km iz Mojstrane čez Zgornjo Radovno na Bled, na robu Triglavskega narodnega parka, s postanki."
+seoTitle: "Kako s kolesom iz Mojstrane skozi Radovno na Bled?"
+description: "Za približno 23 km po dolini Radovne ob robu Triglavskega narodnega parka preveri potek poti in izberi postanke."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: gailtal-cycle-path
 slug: gailtal-cycle-path-villach
 title: The Gailtal cycle path to Villach
-seoTitle: "Gailtal cycle path: Kötschach-Mauthen to Villach by bike"
-description: "The Gailtal cycle path runs 85 km down the Gail valley from Kötschach-Mauthen to Villach, with only about 50 m of climbing. Stops, stays, charging."
+seoTitle: "How easy is the Gailtal cycle path to Villach?"
+description: "The 85 km ride from Kötschach-Mauthen to Villach has about 50 m of climbing. Check the route and choose your stops in the valley."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

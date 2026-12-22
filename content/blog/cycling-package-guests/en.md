@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-package-guests
 slug: cycling-package-hotel
 title: A cycling package for your guests
-seoTitle: "Cycling package for hotels: what to include and show"
-description: "A cycling package for hotel and guesthouse guests: the base every rider needs, extras to choose from, rides from your door and how guests find them."
+seoTitle: "What to include in a cycling package for hotel guests"
+description: "Give guests a ride from your door and a safe place for their bikes. Decide which services to include and which to offer as extras."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

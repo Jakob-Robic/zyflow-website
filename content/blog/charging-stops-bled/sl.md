@@ -3,8 +3,8 @@ status: published
 translationKey: charging-stops-bled
 slug: polnjenje-e-kolesa-bled
 title: Polnjenje e-koles okoli Bleda
-seoTitle: "Polnjenje e-kolesa na Bledu: kje priklopiš baterijo"
-description: "Kje napolniš e-kolo okoli Bleda: kamp ob jezeru, dve brezplačni vtičnici v gostilnah v Lescah in na Mostah ter hotel v Žirovnici."
+seoTitle: "Kje na Bledu in v okolici napolniti e-kolo?"
+description: "Primerjaj štiri postanke za polnjenje. Lokala v Lescah in Mostah navajata brezplačni vtičnici. Preveri dostop in vzemi svoj polnilnik."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

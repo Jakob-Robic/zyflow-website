@@ -3,8 +3,8 @@ status: published
 translationKey: gravel-mtb-slovenia
 slug: gravel-ali-gorsko-kolo
 title: Gravel ali gorsko kolo za Slovenijo
-seoTitle: "Gravel ali gorsko kolo: kaj vzeti za ture po Sloveniji"
-description: "Gravel ali gorsko kolo za Slovenijo? Kaj dovolijo pravila za gozd, kje je primerno katero kolo in katere označene poti zahtevajo polno vzmetenje."
+seoTitle: "Gravel ali gorsko kolo za izlete po Sloveniji?"
+description: "Primerjaj makadamske ceste in zahtevnejše poti. Preveri, kje je kolesarjenje dovoljeno, in izberi kolo za svoje izlete."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

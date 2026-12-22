@@ -3,8 +3,8 @@ status: published
 translationKey: dom-pod-storzicem-climb-stop
 slug: dom-pod-storzicem-by-bike
 title: "Dom pod Storžičem: climb and stop"
-seoTitle: "Storžič hut by bike: Dom pod Storžičem climb from Tržič"
-description: "The Storžič hut by bike: 18 km there and back from Tržič up the Lom valley to Dom pod Storžičem at 1,123 m, with lunch at the top."
+seoTitle: "How long is the ride to Dom pod Storžičem?"
+description: "Allow about two hours of riding for the 18 km return trip from Tržič. See where the climb gets steep and when to stop at the hut."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

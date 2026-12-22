@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rack-warning-sign-needed
 slug: bike-rack-warning-sign
 title: When your bike rack needs a sign
-seoTitle: "Slovenia bike rack sign: when your carrier needs a panel"
-description: "Driving to Slovenia with bikes on the back? When a bike rack needs a warning sign, how to measure overhang and what to check at the sides."
+seoTitle: "Does your bike rack need a warning sign in Slovenia?"
+description: "Check how far your bikes extend beyond the car and when to mark the load. See which rules to check before driving into Italy."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: kranjska-gora-mountain-bikers
 slug: kranjska-gora-gorsko-kolesarjenje
 title: Kranjska Gora za gorske kolesarje
-seoTitle: "Kranjska Gora, gorsko kolo: bike park in Karavanke"
-description: "Gorsko kolesarjenje v Kranjski Gori na enem mestu: bike park na Vitrancu, trail park Drčev rut, karavanške pentlje in gozdni vzponi."
+seoTitle: "Kam z gorskim kolesom v Kranjski Gori?"
+description: "Primerjaj bike park na Vitrancu, proge na Drčevem rutu in karavanške pentlje. Izberi vožnjo z žičnico ali vzpon na pedala."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

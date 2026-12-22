@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rental-bovec
 slug: bike-rental-bovec
 title: Bike rental in Bovec
-seoTitle: "Bike rental in Bovec: MTB and e-bike hire in Soča"
-description: "Where to rent a mountain bike or e-bike in Bovec: the agencies the Soča Valley tourist board lists, where to get a bike serviced, and what to ask."
+seoTitle: "Where to rent a mountain bike or e-bike in Bovec"
+description: "Planning a ride in the Soča Valley? Find rental options in Bovec and check which bike suits the terrain before you reserve."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

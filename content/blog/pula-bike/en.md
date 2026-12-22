@@ -3,8 +3,8 @@ status: published
 translationKey: pula-bike
 slug: pula-cycling
 title: Pula by bike
-seoTitle: "Pula cycling: the end of EuroVelo 9 and Kamenjak"
-description: "Pula cycling from the last 15 km of EuroVelo 9 to the Roman Arena by EuroVelo 8, with bike shops, water and where to sleep near the route."
+seoTitle: "Where to cycle in Pula after EuroVelo 9"
+description: "Follow the final 15 km into Pula and find the Roman Arena. See where to refill, get bike repairs and continue towards Kamenjak."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

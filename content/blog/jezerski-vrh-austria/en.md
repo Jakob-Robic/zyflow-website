@@ -3,8 +3,8 @@ status: published
 translationKey: jezerski-vrh-austria
 slug: jezerski-vrh-by-bike
 title: "Jezerski vrh: over into Austria"
-seoTitle: "Jezerski vrh by bike: the old border and Ankova"
-description: "Jezerski vrh by bike from Zgornje Jezersko: 18.2 km and 457 m to the old border crossing with Austria and on to Ankova planina."
+seoTitle: "Does the ride to Jezerski vrh cross into Austria?"
+description: "Follow the 18.2 km ride from Zgornje Jezersko to the old border crossing. See where to turn towards Ankova planina."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: read-climb-before-ride
 slug: profil-vzpona-kolesarjenje
 title: "Višinski profil: preberi ga prej"
-seoTitle: "Višinski profil za kolesarjenje: preberi vzpon pred turo"
-description: "Kako prebrati višinski profil za kolesarjenje: metri na kilometer, kje je vzpon, najstrmejši kilometer in zakaj se seštevki med aplikacijami razlikujejo."
+seoTitle: "Kako prebrati višinski profil kolesarske poti?"
+description: "Dve enako dolgi turi sta lahko različno zahtevni. Primerjaj višinske metre na kilometer in pred odhodom poišči najstrmejši odsek."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

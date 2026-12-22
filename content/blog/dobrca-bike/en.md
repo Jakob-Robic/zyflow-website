@@ -3,8 +3,8 @@ status: published
 translationKey: dobrca-bike
 slug: dobrca-by-bike
 title: Dobrča by bike
-seoTitle: "Dobrča cycling from Tržič: Gorenjska balcony and the hut"
-description: "Dobrča cycling from Tržič: 27 km along the Gorenjska balcony and up a forest road to the hut at 1,478 m, then down past two pastures."
+seoTitle: "How hard is the climb to Dobrča from Tržič?"
+description: "Follow the 27 km ride along the Gorenjska balcony to the hut at 1,478 m. Check the forest climb and opening times before you go."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

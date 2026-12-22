@@ -3,8 +3,8 @@ status: published
 translationKey: alpe-adria-through-slovenia
 slug: alpe-adria-cycle-path-slovenia
 title: The Alpe-Adria and Slovenia
-seoTitle: "Alpe Adria cycle path and Slovenia: where to join it"
-description: "The Alpe-Adria cycle path skips Slovenia, passing 18 km from Kranjska Gora at Tarvisio. How to ride in from Slovenia, and back out at the sea."
+seoTitle: "How to join the Alpe Adria cycle route from Slovenia"
+description: "The route skips Slovenia but passes through Tarvisio, 18 km from Kranjska Gora. See where to join and how to get back from the coast."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

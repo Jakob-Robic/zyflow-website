@@ -3,8 +3,8 @@ status: published
 translationKey: luggage-transfer-without-tour
 slug: prevoz-prtljage-kolesarji
 title: Prevoz prtljage brez agencije
-seoTitle: "Prevoz prtljage za kolesarje brez turistične agencije"
-description: "Prevoz prtljage od hotela do hotela je navadno del paketa agencije. Kako na turo brez torb sam: prevozi ob poti, gostitelji ali ena baza z enodnevnimi turami."
+seoTitle: "Kako urediti prevoz prtljage na samostojni turi?"
+description: "Želiš kolesariti brez težkih torb? Preveri, kaj lahko urediš s prevozniki in gostitelji za prevoz prtljage med prenočišči."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

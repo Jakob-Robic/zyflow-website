@@ -3,8 +3,8 @@ status: published
 translationKey: fvg2-adriatic-cycle-path
 slug: fvg2-adriatic-cycle-path-trieste-grado
 title: "The Adriatic cycle path, Trieste to Lignano"
-seoTitle: "Adriatic cycle path: Muggia, Trieste, Grado, Lignano"
-description: "The Adriatic cycle path runs 155 km along the Adriatic from Muggia past Trieste, Grado and Aquileia to Lignano, with only about 170 m of climbing."
+seoTitle: "Cycling the Adriatic coast from Muggia to Lignano"
+description: "Follow the 155 km route past Trieste, Grado and Aquileia. Choose where to break the journey and what to see along the coast."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: gostilnas-gorenjska-rides
 slug: gostilne-ob-kolesarskih-poteh-gorenjska
 title: Gostilne ob kolesarskih poteh
-seoTitle: "Gostilna za kolesarje na Gorenjskem: kje ob poti ješ"
-description: "Gostilne za kolesarje na Gorenjskem: družinske gostilne ob označenih poteh na Bledu, v Radovljici, Bohinju, Kranjski Gori in Cerkljah, z urami in razdaljami."
+seoTitle: "Kje na kolesarskem izletu po Gorenjski na kosilo?"
+description: "Poišči domače gostilne ob kolesarskih poteh na Bledu, v Radovljici, Bohinju in Kranjski Gori. Izberi postanek za kosilo ob svoji trasi."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

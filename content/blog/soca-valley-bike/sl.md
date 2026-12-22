@@ -3,8 +3,8 @@ status: published
 translationKey: soca-valley-bike
 slug: dolina-soce-s-kolesom
 title: Dolina Soče s kolesom
-seoTitle: "Dolina Soče s kolesom: Bovec, Kobarid, Tolmin in Solkan"
-description: "Dolina Soče s kolesom od Bovca do Nove Gorice: cesta Bimobis skozi Kobarid in Tolmin, ravna pot ob reki do Solkana in kje se ustaviš."
+seoTitle: "Kam s kolesom iz Bovca po dolini Soče?"
+description: "Primerjaj vožnjo skozi Kobarid in Tolmin z ravninskimi odseki ob reki. Poglej, kje pot Bimobis vodi proti Novi Gorici."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

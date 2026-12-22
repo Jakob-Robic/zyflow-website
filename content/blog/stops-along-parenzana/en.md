@@ -3,8 +3,8 @@ status: published
 translationKey: stops-along-parenzana
 slug: parenzana-where-to-eat
 title: Stops along the Parenzana
-seoTitle: "Parenzana where to eat: bike stops from Koper to Poreč"
-description: "Parenzana stops by kilometre: where to eat, sleep, refill and fix the bike on the old railway route from Muggia through Koper and Buje to Poreč."
+seoTitle: "Where to eat and refill on the Parenzana"
+description: "Find stops by kilometre along the railway trail from Muggia to Poreč. Plan lunch and check where to get water or bike repairs."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

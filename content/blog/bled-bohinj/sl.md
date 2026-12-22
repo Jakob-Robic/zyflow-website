@@ -3,8 +3,8 @@ status: published
 translationKey: bled-bohinj
 slug: bled-bohinj-kolesarska-steza
 title: "Z Bleda v Bohinj: steza ali cesta?"
-seoTitle: "Kolesarska steza Bled Bohinj: potek, zapore, cesta"
-description: "Nova kolesarska povezava Bled–Bohinj: okoli 28 km ob Savi Bohinjki, večinoma stran od avtomobilov. Kje pelje in kdaj še pride v poštev cesta."
+seoTitle: "Kako z Bleda do Bohinja po novi kolesarski poti?"
+description: "Poglej, kje poteka kolesarska povezava med Bledom in Bohinjem, kdaj pride v poštev cesta in kje pred odhodom preveriti zapore."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

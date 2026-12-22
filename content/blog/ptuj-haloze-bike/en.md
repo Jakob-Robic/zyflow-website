@@ -3,8 +3,8 @@ status: published
 translationKey: ptuj-haloze-bike
 slug: ptuj-cycling-haloze
 title: Ptuj and Haloze by bike
-seoTitle: "Ptuj cycling: the Drava route, Haloze hills and stops"
-description: "Ptuj cycling: the Drava route below the castle, 24 km upstream to Maribor, the climbs into the Haloze wine hills and where to eat, sleep and fix the bike."
+seoTitle: "Cycling from Ptuj along the Drava or into Haloze"
+description: "Ride 24 km upstream towards Maribor or climb into the vineyards of Haloze. Compare the terrain and choose a stop along the way."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

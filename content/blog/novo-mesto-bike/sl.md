@@ -3,8 +3,8 @@ status: published
 translationKey: novo-mesto-bike
 slug: novo-mesto-kolo
 title: Novo mesto s kolesom
-seoTitle: "Novo mesto s kolesom: ob Krki do gradu Otočec in nazaj"
-description: "Novo mesto s kolesom po Kolesarski poti med zdravilišči: okoli 23 km ob Krki od Dolenjskih Toplic do gradu Otočec, z nasveti za vodo in polnjenje."
+seoTitle: "S kolesom ob Krki skozi Novo mesto do gradu Otočec"
+description: "Iz Dolenjskih Toplic se po zdraviliški poti zapelji približno 23 km skozi Novo mesto. Na poti do gradu načrtuj postanek ob Krki."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

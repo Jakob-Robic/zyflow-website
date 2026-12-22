@@ -3,8 +3,8 @@ status: published
 translationKey: gostilnas-gorenjska-rides
 slug: where-to-eat-cycling-gorenjska
 title: Gostilnas on Gorenjska rides
-seoTitle: "Where to eat cycling Gorenjska: gostilnas by the route"
-description: "Where to eat cycling in Gorenjska: family gostilnas by the signed routes in Bled, Radovljica, Bohinj, Kranjska Gora and Cerklje, with hours and distances."
+seoTitle: "Where to stop for lunch on a ride in Gorenjska"
+description: "Find family-run inns near cycle routes in Bled, Radovljica, Bohinj and Kranjska Gora. Pick a lunch stop that fits your ride."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

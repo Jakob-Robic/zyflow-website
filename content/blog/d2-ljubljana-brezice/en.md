@@ -3,8 +3,8 @@ status: published
 translationKey: d2-ljubljana-brezice
 slug: sava-cycle-route-ljubljana-brezice
 title: Ljubljana to Brežice on the Sava route
-seoTitle: "Sava Cycle Route, Ljubljana to Brežice: the lower half"
-description: "The Sava Cycle Route from Ljubljana to Brežice: 114 km, one climb over Velika Goba, then the Sava valley. Where to eat, sleep, refill and charge."
+seoTitle: "How to ride from Ljubljana to Brežice along the Sava"
+description: "Plan the 114 km ride with a climb over Velika Goba. See where the road gets easier and where to take a break in the Sava valley."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

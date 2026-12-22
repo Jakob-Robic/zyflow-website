@@ -3,8 +3,8 @@ status: published
 translationKey: vrsic-pass-bike
 slug: vrsic-pass-cycling
 title: Vršič pass by bike
-seoTitle: "Vršič pass cycling: the climb from Kranjska Gora"
-description: "Vršič pass cycling from Kranjska Gora: 12.2 km and 24 hairpins to 1,611 m, the huts on the way, the 2026 traffic rules and the Trenta side."
+seoTitle: "How hard is the Vršič climb from Kranjska Gora?"
+description: "The north side climbs through 24 hairpins in 12.2 km. Find huts on the way and check traffic restrictions before your ride."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

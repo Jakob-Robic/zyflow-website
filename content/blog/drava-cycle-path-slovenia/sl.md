@@ -3,8 +3,8 @@ status: published
 translationKey: drava-cycle-path-slovenia
 slug: dravska-kolesarska-pot
 title: Dravska kolesarska pot v Sloveniji
-seoTitle: "Dravska kolesarska pot: od Dravograda do Ptuja in Ormoža"
-description: "Dravska kolesarska pot v Sloveniji: 147 km od Dravograda mimo Maribora in Ptuja do hrvaške meje, z enim pravim klancem, in kje se ustaviš."
+seoTitle: "Po Dravski kolesarski poti od Dravograda do Ormoža"
+description: "Sledi Dravi mimo Maribora in Ptuja proti hrvaški meji. Preveri, kje te čaka največji vzpon in kako razdeliti 147 km na etape."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

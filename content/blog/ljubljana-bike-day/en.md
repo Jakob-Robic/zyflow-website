@@ -3,8 +3,8 @@ status: published
 translationKey: ljubljana-bike-day
 slug: ljubljana-by-bike-day
 title: Ljubljana by bike in a day
-seoTitle: "Ljubljana by bike: a day on the signed city routes"
-description: "Ljubljana by bike in one day: the 33 km Pot spominov in tovarištva around the city, the Plečnik route through the centre and where to eat and fix the bike."
+seoTitle: "How to spend a day cycling around Ljubljana"
+description: "Ride the 33 km path around the city or follow Plečnik’s work through the centre. Pick a route that fits the time you have."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

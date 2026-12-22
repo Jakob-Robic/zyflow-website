@@ -3,8 +3,8 @@ status: published
 translationKey: wine-roads-brda-collio
 slug: brda-s-kolesom-collio
 title: Brda in Collio s kolesom
-seoTitle: "Brda s kolesom: vinske ceste in Collio"
-description: "Brda s kolesom: 25 km ceste Bimobis čez vinske griče, krožni poti v Collio iz Gorice in kje se ustaviš za kosilo ob vinogradih."
+seoTitle: "S kolesom po vinskih cestah Brd in Collia"
+description: "Prevozi 25 km poti Bimobis med briškimi griči in primerjaj krožne poti na italijanski strani. Izberi postanek med vinogradi."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

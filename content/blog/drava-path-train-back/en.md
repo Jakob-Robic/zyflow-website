@@ -3,8 +3,8 @@ status: published
 translationKey: drava-path-train-back
 slug: drava-cycle-path-train-back
 title: "Drava path: the train back"
-seoTitle: "Drava cycle path train back: stations Dravograd to Ormož"
-description: "Two railway lines follow the Drava cycle path in Slovenia. Which stations to use, how a one-way ride works, and the bike rules on the train."
+seoTitle: "How to return by train from the Drava cycle path"
+description: "Two railway lines follow the Drava in Slovenia. Pick a station for your return trip and check how to take your bike on board."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

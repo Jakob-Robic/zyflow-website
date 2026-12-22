@@ -3,8 +3,8 @@ status: published
 translationKey: drava-path-train-back
 slug: dravska-pot-z-vlakom-nazaj
 title: "Dravska pot: z vlakom nazaj"
-seoTitle: "Dravska kolesarska pot z vlakom: postaje do Ormoža"
-description: "Ob Dravski kolesarski poti v Sloveniji vozita dve progi. Katere postaje uporabiš, kako se pelješ v eno smer in kakšna so pravila za kolo na vlaku."
+seoTitle: "Kako z Dravske kolesarske poti nazaj z vlakom?"
+description: "Ob Dravi tečeta dve železniški progi. Izberi postajo za vrnitev in preveri, kako lahko na vlak vzameš tudi kolo."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

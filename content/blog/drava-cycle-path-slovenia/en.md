@@ -3,8 +3,8 @@ status: published
 translationKey: drava-cycle-path-slovenia
 slug: drava-cycle-path-slovenia
 title: The Drava cycle path in Slovenia
-seoTitle: "Drava cycle path Slovenia: Dravograd to Ptuj and Ormož"
-description: "The Drava cycle path in Slovenia: 147 km from Dravograd past Maribor and Ptuj to the Croatian border, with one real climb, and where to stop."
+seoTitle: "Riding the Drava cycle path from Dravograd to Ormož"
+description: "Follow the Drava past Maribor and Ptuj towards Croatia. See where the main climb comes and how to split the 147 km route."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: eurovelo-9-through-slovenia
 slug: eurovelo-9-slovenija-sentilj-celje
 title: EuroVelo 9 skozi Slovenijo
-seoTitle: "EuroVelo 9 Slovenija: od Šentilja čez Maribor do Celja"
-description: "EuroVelo 9 v Sloveniji od meje pri Šentilju skozi Maribor do Celja: 121 km in 390 m vzpona. Kje jesti, spati in natočiti vodo."
+seoTitle: "Kako prevoziti slovenski del poti EuroVelo 9?"
+description: "Na 121 km od Šentilja skozi Maribor do Celja se nabere 390 m vzpona. Izberi postanke in razdeli pot na etape."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

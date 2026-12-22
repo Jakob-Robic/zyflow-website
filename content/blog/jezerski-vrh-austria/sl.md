@@ -3,8 +3,8 @@ status: published
 translationKey: jezerski-vrh-austria
 slug: jezerski-vrh-s-kolesom
 title: "Jezerski vrh in Ankova planina"
-seoTitle: "Jezerski vrh s kolesom: do stare meje in Ankove planine"
-description: "Jezerski vrh s kolesom iz Zgornjega Jezerskega: 18,2 km in 457 m do nekdanjega mejnega prehoda z Avstrijo in naprej do Ankove planine."
+seoTitle: "Ali na poti na Jezerski vrh prečkaš mejo z Avstrijo?"
+description: "Sledi 18,2 km dolgi turi z Zgornjega Jezerskega do starega mejnega prehoda. Poglej, kje zaviješ proti Ankovi planini."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

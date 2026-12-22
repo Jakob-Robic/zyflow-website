@@ -3,8 +3,8 @@ status: published
 translationKey: gravel-mtb-slovenia
 slug: gravel-or-mtb-slovenia
 title: Gravel or MTB for Slovenia
-seoTitle: "Gravel in Slovenia or a mountain bike: which to bring"
-description: "Gravel in Slovenia or a mountain bike? What the forest rules allow, where each bike fits, and which marked routes ask for full suspension."
+seoTitle: "Gravel or mountain bike for a trip to Slovenia?"
+description: "Compare forest roads and technical trails. Check where cycling is allowed and pick a bike for the routes you want to ride."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

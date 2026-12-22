@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-rules-slovenia
 slug: kolesarska-pravila-na-cesti
 title: "Čelada, luči in pravila na cesti"
-seoTitle: "Kolesarska pravila na cesti: čelada, luči, otroci"
-description: "Kolesarska pravila na slovenskih cestah: kdo nosi čelado, kdaj je kolesarski pas obvezen, vožnja v skupini in kdaj otrok sme voziti sam."
+seoTitle: "Kako v Sloveniji kolesariti z otroki ali v skupini?"
+description: "Preveri, kdo mora nositi čelado, kdaj je obvezna uporaba kolesarske steze in kako voziti po cesti z otroki ali v skupini."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: kranjska-gora-routes
 slug: kranjska-gora-cycling
 title: "Kranjska Gora by bike: routes and map"
-seoTitle: "Kranjska Gora cycling: routes, map, MTB and bike park"
-description: "Kranjska Gora cycling, from the flat valley path to forest climbs, MTB routes and the bike park: which ride suits your day and where to stop."
+seoTitle: "Which cycling route in Kranjska Gora suits you?"
+description: "Try the 5.7 km path towards Rateče or a longer loop from Mojstrana. Compare valley rides and mountain trails on the cycling map."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

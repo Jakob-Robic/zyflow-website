@@ -3,8 +3,8 @@ status: published
 translationKey: alpe-adria-getting-back-from
 slug: alpe-adria-povratek-iz-gradeza
 title: "Alpe-Adria: kako nazaj iz Gradeža"
-seoTitle: "Alpe Adria povratek iz Gradeža: avtobus, vlak ali prevoz"
-description: "Gradež nima železniške postaje. Kako se s konca poti Alpe-Adria vrneš: z avtobusom BiciBus v Videm, z vlakom MICOTRA, s prevozom ali s kolesom v Slovenijo."
+seoTitle: "Kako se po poti Alpe Adria vrniti iz Gradeža?"
+description: "Gradež nima železniške postaje. Primerjaj kolesarski avtobus do Vidma, nadaljevanje z vlakom in druge možnosti prevoza kolesa."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: eurovelo-9-through-slovenia
 slug: eurovelo-9-slovenia-sentilj-celje
 title: EuroVelo 9 through Slovenia
-seoTitle: "EuroVelo 9 Slovenia: Šentilj to Celje by bike"
-description: "EuroVelo 9 in Slovenia from the Austrian border at Šentilj through Maribor to Celje: 121 km, 390 m of climbing. Where to eat, sleep and refill."
+seoTitle: "How to ride EuroVelo 9 through Slovenia"
+description: "Ride 121 km from Šentilj through Maribor to Celje with 390 m of climbing. Check where to stop and plan your stages."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

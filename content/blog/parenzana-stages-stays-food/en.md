@@ -3,8 +3,8 @@ status: published
 translationKey: parenzana-stages-stays-food
 slug: parenzana-bike-trail-stages
 title: "Parenzana: stages, stays, food"
-seoTitle: "Parenzana bike trail: stages, where to stay and eat"
-description: "The Parenzana bike trail from Muggia to Poreč: 118 km on an old railway, split into two or three days, with stays, food and repair along the line."
+seoTitle: "How to ride the Parenzana in two or three days"
+description: "Split the 118 km railway trail from Muggia to Poreč into daily stages. Find places for lunch and overnight stops along the way."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

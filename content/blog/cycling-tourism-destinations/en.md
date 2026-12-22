@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-tourism-destinations
 slug: cycling-tourism-destination
 title: Cycling tourism for destinations
-seoTitle: "Cycling tourism destination: publish your routes once"
-description: "Cycling tourism for a destination: put your route network on one map, on every partner's website and in an app, and keep the places along it checked."
+seoTitle: "How to share local cycling routes with tourism partners"
+description: "Put your routes on one map and share it with hotels, tourist offices and visitors. See how to keep partner websites up to date."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

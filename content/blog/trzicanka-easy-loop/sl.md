@@ -3,8 +3,8 @@ status: published
 translationKey: trzicanka-easy-loop
 slug: trzicanka-krog-s-kolesom
 title: "Tržičanka: krog iz Kranja v Tržič"
-seoTitle: "Tržičanka s kolesom: krog iz Kranja čez gorenjski balkon"
-description: "Tržičanka je 68 km dolg krog iz Kranja v Tržič in nazaj po gorenjskem balkonu: kako zahtevna je v resnici in kako si jo olajšaš."
+seoTitle: "Kako zahtevna je kolesarska tura Tržičanka?"
+description: "Iz Kranja do Tržiča in nazaj po gorenjskem balkonu je 68 km. Preveri, kje so vzponi in ali ti dolžina kroga ustreza."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

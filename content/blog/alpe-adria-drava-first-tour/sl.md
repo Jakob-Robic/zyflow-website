@@ -3,8 +3,8 @@ status: published
 translationKey: alpe-adria-drava-first-tour
 slug: alpe-adria-ali-drava
 title: Alpe-Adria ali Drava za prvo turo
-seoTitle: "Alpe Adria ali Drava: katera pot za prvo kolesarsko turo"
-description: "Alpe Adria ali Drava za tvojo prvo večdnevno turo: dolžina, vzpon, vlak skozi Ture, pot domov in komu je katera pot pisana na kožo."
+seoTitle: "Alpe Adria ali Drava za prvo večdnevno turo?"
+description: "Primerjaj vzpone, dolžino etap in možnosti za vrnitev. Izberi pot, ki ustreza tvoji pripravljenosti in času za izlet."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

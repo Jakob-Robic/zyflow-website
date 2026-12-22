@@ -3,8 +3,8 @@ status: published
 translationKey: stays-bike-room-gorenjska
 slug: nastanitve-kolesarnica-gorenjska
 title: Prenočišča s kolesarnico na Gorenjskem
-seoTitle: "Nastanitev za kolesarje na Gorenjskem: shramba koles"
-description: "Nastanitve za kolesarje na Gorenjskem, kjer kolo varno prespi: z zaklenjeno shrambo ali kolesom v sobi, od Kranjske Gore do Krvavca."
+seoTitle: "Kje na Gorenjskem prespati in varno shraniti kolo?"
+description: "Primerjaj nastanitve s kolesarnico in tiste, kjer smeš kolo vzeti v sobo. Pred rezervacijo preveri, kako je urejena hramba."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

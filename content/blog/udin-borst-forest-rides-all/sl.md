@@ -3,8 +3,8 @@ status: published
 translationKey: udin-borst-forest-rides-all
 slug: udin-borst-s-kolesom
 title: "Udin boršt: gozdne poti za vse"
-seoTitle: "Udin boršt s kolesom: štiri gozdne ture iz Tržiča"
-description: "Udin boršt s kolesom za vsakogar: 10 km družinska tura, 25 km makadama okoli gozda in 763 m vzpona do Gozda, vse s štartom v Tržiču."
+seoTitle: "Katero od štirih poti po Udin borštu izbrati?"
+description: "Primerjaj 10 km dolg družinski izlet, makadamske poti in vzpon do Gozda. Za vsak krog preveri dolžino in višinske metre."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

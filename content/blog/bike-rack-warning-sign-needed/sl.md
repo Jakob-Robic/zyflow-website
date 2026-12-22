@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rack-warning-sign-needed
 slug: opozorilna-tabla-nosilec-koles
 title: Kdaj nosilec koles potrebuje tablo
-seoTitle: "Opozorilna tabla za nosilec koles: kdaj jo potrebuješ"
-description: "Pri prevozu koles na osebnem avtu preveri zadnji in bočni previs, vidnost tablice in luči ter pravila za označitev tovora v Sloveniji in Italiji."
+seoTitle: "Kdaj potrebuješ opozorilno tablo za nosilec koles?"
+description: "Preveri, kako izmeriti previs koles in kdaj moraš označiti tovor v Sloveniji. Pred vožnjo v Italijo preveri še tamkajšnja pravila."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

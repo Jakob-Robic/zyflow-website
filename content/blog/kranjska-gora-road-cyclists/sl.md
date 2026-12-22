@@ -3,8 +3,8 @@ status: published
 translationKey: kranjska-gora-road-cyclists
 slug: kranjska-gora-cestno-kolesarjenje
 title: Kranjska Gora za cestne kolesarje
-seoTitle: "Kranjska Gora, cestno kolesarjenje: Vršič in dolina"
-description: "Cestno kolesarjenje v Kranjski Gori: vzpon na Vršič, tri države na dosegu in dolga Savska kolesarska pot navzdol do Ljubljane."
+seoTitle: "Kam s cestnim kolesom iz Kranjske Gore?"
+description: "Bi se povzpel na Vršič ali sledil Savi proti Ljubljani? Primerjaj dolžino in zahtevnost cestnih tur iz Kranjske Gore."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

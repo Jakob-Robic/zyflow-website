@@ -3,8 +3,8 @@ status: published
 translationKey: villach-faaker-see-bike
 slug: beljak-basko-jezero-kolo
 title: Beljak in Baško jezero s kolesom
-seoTitle: "Beljak s kolesom: po poti Rosentalweg do Baškega jezera"
-description: "Beljak s kolesom po poti Rosentalweg: 18 km od Beljaka mimo Baškega jezera do Šentjakoba v Rožu, s postanki ob jezeru, kampi in razvalino gradu."
+seoTitle: "Iz Beljaka mimo Baškega jezera po poti Rosentalweg"
+description: "Zapelji se 18 km iz Beljaka mimo Baškega jezera proti Šentjakobu v Rožu. Načrtuj postanek ob jezeru in preveri potek trase."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

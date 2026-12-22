@@ -3,8 +3,8 @@ status: published
 translationKey: advertise-cyclists
 slug: advertise-to-cyclists
 title: Where to advertise to cyclists
-seoTitle: "Advertise to cyclists: five places riders really look"
-description: "Where to advertise to cyclists without a big budget: the apps riders plan in, the routes they ride, labels, your own website and your front door."
+seoTitle: "Where to advertise to cyclists"
+description: "Reach riders while they plan their next trip. Compare five places to promote your business and decide where to list it first."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

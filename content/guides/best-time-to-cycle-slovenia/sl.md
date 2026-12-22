@@ -2,8 +2,8 @@
 status: published
 slug: kdaj-kolesariti-po-sloveniji
 question: Kdaj je najbolje kolesariti po Sloveniji?
-seoTitle: "Kdaj kolesariti po Sloveniji: meseci, vreme in gneča"
-description: Aprila na morje, junija v Alpe, septembra skoraj kamorkoli. Kolesarsko leto v Sloveniji po mesecih, s temperaturami in gnečo.
+seoTitle: "Kdaj je najboljši čas za kolesarjenje po Sloveniji?"
+description: "Aprila na obalo, junija v Alpe ali septembra skoraj kamorkoli. Primerjaj temperature in gnečo po mesecih ter izberi termin za izlet."
 answer: >-
   Najboljši so konec maja, junij in september. V Ljubljani je takrat čez dan v
   povprečju od 21 do 25 °C, maja in septembra pa v povprečju ni dneva nad 30

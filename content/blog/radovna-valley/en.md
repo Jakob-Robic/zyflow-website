@@ -3,8 +3,8 @@ status: published
 translationKey: radovna-valley
 slug: radovna-valley-by-bike
 title: Radovna valley by bike
-seoTitle: "Radovna valley by bike: Mojstrana to Bled, stops, tips"
-description: "The Radovna valley by bike: about 23 km from Mojstrana over Zgornja Radovna to Bled, on the edge of Triglav National Park, with where to stop."
+seoTitle: "How to cycle from Mojstrana to Bled via Radovna"
+description: "Plan about 23 km through the Radovna valley on the edge of Triglav National Park. Check the route and where to take a break."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

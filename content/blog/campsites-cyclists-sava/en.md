@@ -3,8 +3,8 @@ status: published
 translationKey: campsites-cyclists-sava
 slug: campsites-sava-cycling
 title: Campsites for cyclists on the Sava
-seoTitle: "Campsites on the Sava for cycling: Bohinj to Ljubljana"
-description: "Campsites close to the Sava cycle routes, from Gozd Martuljek and Bohinj via Lesce and Radovljica to Medvode and Ljubljana, with what each offers riders."
+seoTitle: "Where to camp on a cycling trip along the Sava"
+description: "Compare campsites between Bohinj and Ljubljana. Choose an overnight stop that fits your daily distance and check access from the route."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

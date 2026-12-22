@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-charging-cafe
 slug: polnilnica-za-e-kolesa-v-lokalu
 title: Polnilnica za e-kolesa v lokalu
-seoTitle: "Polnilnica za e-kolesa v lokalu: vtičnica za goste"
-description: "Polnilnica za e-kolesa v kavarni ali gostilni: kaj kolesar prinese s sabo, koliko se baterija napolni med postankom in kam postaviš vtičnico."
+seoTitle: "Kako gostom lokala ponuditi polnjenje e-koles?"
+description: "Poglej, kam namestiti vtičnico, kaj kolesarji prinesejo s seboj in koliko lahko napolnijo baterijo med postankom za kavo."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic

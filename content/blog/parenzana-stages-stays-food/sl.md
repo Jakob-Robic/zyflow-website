@@ -3,8 +3,8 @@ status: published
 translationKey: parenzana-stages-stays-food
 slug: parenzana-kolo-etape
 title: "Parenzana: etape, prenočišča, hrana"
-seoTitle: "Parenzana s kolesom: etape, prenočišča in kje jesti"
-description: "Parenzana s kolesom od Milj do Poreča: 118 km po stari železnici v dveh ali treh dneh, s prenočišči, hrano in servisom ob trasi."
+seoTitle: "Kako prevoziti Parenzano v dveh ali treh dneh?"
+description: "Razdeli 118 km dolgo traso stare železnice od Milj do Poreča na dnevne etape. Ob poti izberi postanke za kosilo in prenočevanje."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

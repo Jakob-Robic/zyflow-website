@@ -3,8 +3,8 @@ status: published
 translationKey: attract-cyclists-stay
 slug: kako-privabiti-kolesarje
 title: Kako privabiti kolesarje
-seoTitle: "Kako privabiti kolesarje v svojo nastanitev: kaj iščejo"
-description: "Kako privabiti kolesarje v svojo nastanitev: osnove za kolo, ki jih iščejo, kako jih pokažeš in ture izpred vrat za tvoje goste."
+seoTitle: "Kako v svojo nastanitev privabiti več kolesarjev?"
+description: "Pokaži gostom, kje lahko shranijo kolo in kam se lahko odpeljejo od nastanitve. Preveri, kaj vključiti v opis ponudbe."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

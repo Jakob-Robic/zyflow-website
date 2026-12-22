@@ -3,8 +3,8 @@ status: published
 translationKey: stops-alpe-adria-slovenia
 slug: alpe-adria-stops-slovenia
 title: Alpe-Adria stops near Slovenia
-seoTitle: "Alpe Adria stops near Slovenia: Villach to Pontebba"
-description: "Alpe Adria stops near Slovenia: where to eat, sleep, charge and fix the bike from Villach over Tarvisio to Pontebba, a short ride from Kranjska Gora."
+seoTitle: "Where to stop on the Alpe Adria near Slovenia"
+description: "Follow the ride from Villach through Tarvisio to Pontebba. Find a meal, a place to stay and charging or repair stops near the route."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

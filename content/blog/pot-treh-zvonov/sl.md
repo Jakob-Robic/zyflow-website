@@ -3,8 +3,8 @@ status: published
 translationKey: pot-treh-zvonov
 slug: pot-treh-zvonov-s-kolesom
 title: Pot treh zvonov s kolesom
-seoTitle: "Pot treh zvonov s kolesom: lahek krog iz Križ, 10 km"
-description: "Pot treh zvonov je lahek 10 km krog iz Križ pri Tržiču, s 144 m vzpona, tremi zvonovi in razgledom na Storžič."
+seoTitle: "Je Pot treh zvonov primerna za družinski izlet?"
+description: "Na 10 km dolgem krogu iz Križ te čaka 144 m vzpona in trije zvonovi. Preveri teren, preden se na pot odpraviš z otroki."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

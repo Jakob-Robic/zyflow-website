@@ -3,8 +3,8 @@ status: published
 translationKey: makes-stay-bike-friendly
 slug: kolesarjem-prijazna-nastanitev
 title: Kaj je kolesarjem prijazna nastanitev
-seoTitle: "Kolesarjem prijazna nastanitev: kaj kolesar rabi"
-description: "Kolesarjem prijazna nastanitev po korakih: zaklenjen prostor za kolesa, sušenje opreme, orodje, vtičnica za e-kolo in ture izpred vrat."
+seoTitle: "Kaj naredi nastanitev prijazno kolesarjem?"
+description: "Začni z varno hrambo koles in prostorom za sušenje opreme. Preveri, katera orodja in možnosti polnjenja zanimajo goste."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-range-climbs
 slug: doseg-e-kolesa-v-hribih
 title: Doseg e-kolesa v hribih
-seoTitle: "Doseg e-kolesa v hribih: kaj prazni baterijo na vzponih"
-description: "Na vzponih se baterija e-kolesa prazni hitreje kot kjerkoli drugje. Kaj ti v klancu pobere doseg in kako dan načrtuješ okoli tega."
+seoTitle: "Kako vzponi vplivajo na doseg e-kolesa?"
+description: "Enako dolgi turi po ravnini in v hribih lahko zahtevata različno veliko energije. Preveri vzpone in pravočasno načrtuj polnjenje."
 datePublished: 2026-12-20
 dateUpdated: 2026-12-22
 author: jakob-robic

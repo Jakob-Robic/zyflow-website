@@ -3,8 +3,8 @@ status: published
 translationKey: spa-cycle-route-d8
 slug: spa-cycle-route-slovenia
 title: The spa cycle route in two days
-seoTitle: "Spa cycle route Slovenia: Dolenjske Toplice to Rogaška"
-description: "The spa cycle route in Slovenia links four spa towns: 126 km from Dolenjske Toplice down the Krka and up the Sotla to Rogaška Slatina, in two days."
+seoTitle: "How to cycle between four Slovenian spa towns"
+description: "Follow 126 km from Dolenjske Toplice to Rogaška Slatina. Plan your stages along the Krka and Sotla and pick a spa stop."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

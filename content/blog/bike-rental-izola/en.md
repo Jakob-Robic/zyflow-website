@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rental-izola
 slug: rent-a-bike-izola
 title: Bike rental in Izola
-seoTitle: "Rent a bike in Izola: shops, e-bikes and the Parenzana"
-description: "Where to rent a bike in Izola for the Parenzana and the coast: a bike shop in town, shops in Koper and the rental places in Portorož and Piran."
+seoTitle: "Where to rent a bike in Izola for the Parenzana"
+description: "Find bike and e-bike rentals in Izola. Check what to ask the shop before choosing a bike for the coast or the hills inland."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

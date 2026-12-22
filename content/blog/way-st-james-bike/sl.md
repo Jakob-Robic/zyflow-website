@@ -3,8 +3,8 @@ status: published
 translationKey: way-st-james-bike
 slug: jakobova-pot-s-kolesom
 title: Jakobova pot s kolesom
-seoTitle: "Jakobova pot s kolesom: tri trase po Sloveniji"
-description: "Jakobova pot s kolesom so tri trase, ki se srečajo v Ljubljani. Glavna je 299 km od Brežic do Trsta. Kako jo razdeliš na dneve in kje spiš."
+seoTitle: "Katero traso Jakobove poti po Sloveniji izbrati za kolo?"
+description: "V Ljubljani se stikajo tri veje Jakobove poti. Primerjaj njihove dolžine in smeri ter izberi odsek za kolesarski izlet."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

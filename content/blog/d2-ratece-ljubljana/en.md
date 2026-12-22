@@ -3,8 +3,8 @@ status: published
 translationKey: d2-ratece-ljubljana
 slug: sava-cycle-route-ratece-ljubljana
 title: Rateče to Ljubljana on the Sava route
-seoTitle: "Sava Cycle Route in Slovenia: Rateče to Ljubljana"
-description: "The Sava Cycle Route from Rateče to Ljubljana: 96 km and 160 m of climbing, how to split it, where to stop and how to reach the start."
+seoTitle: "How to split the 96 km ride from Rateče to Ljubljana"
+description: "With just 160 m of climbing, the Sava Cycle Route is mostly downhill in this direction. Choose your stages and stops along the river."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

@@ -3,8 +3,8 @@ status: published
 translationKey: wild-camping-slovenia-rules
 slug: wild-camping-slovenia
 title: "Wild camping in Slovenia: the rules"
-seoTitle: "Wild camping in Slovenia: the rules for cycle tourists"
-description: "Wild camping is prohibited in Slovenia, and in Triglav National Park tents go only in campsites. What that means on a bike tour, and where to sleep instead."
+seoTitle: "Can you camp wild on a bike tour in Slovenia?"
+description: "Check camping rules before pitching a tent, including in Triglav National Park. See how to plan overnight stops along your route."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

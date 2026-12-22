@@ -2,8 +2,8 @@
 status: published
 slug: slovenija-s-kolesom
 question: Ali lahko Slovenijo raziščeš s kolesom?
-seoTitle: "Slovenija s kolesom: poti, pokrajine in zemljevidi"
-description: Okrog Julijcev, po stari železniški progi ali ob Dravi? Dolge kolesarske poti po Sloveniji in kateri zemljevid vzeti.
+seoTitle: "Kako načrtovati kolesarsko pot po Sloveniji"
+description: "Okrog Julijcev, ob Dravi ali po stari železniški progi do morja? Primerjaj daljinske kolesarske poti in izberi zemljevid za svoj izlet."
 answer: >-
   Da, težko je le izbrati. Obkroži Julijce po poti Juliana Bike, zapelji se po
   nekdanji železniški progi na Parenzani ali kolesari ob Dravi. Zraven je še

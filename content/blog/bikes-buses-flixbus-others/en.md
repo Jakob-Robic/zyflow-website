@@ -3,8 +3,8 @@ status: published
 translationKey: bikes-buses-flixbus-others
 slug: flixbus-bike-and-bike-buses
 title: "Bikes on buses: Flixbus and others"
-seoTitle: "FlixBus bike rules, e-bikes and bike buses near Slovenia"
-description: "FlixBus takes bikes on some trips, booked ahead, and no e-bikes. Its rules, plus the seasonal bike buses that serve the Alpe-Adria and the Parenzana."
+seoTitle: "Can you take your bike or e-bike on FlixBus?"
+description: "Check which bikes FlixBus accepts and how to book a space. Compare bike buses near Slovenia if you travel with an e-bike."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

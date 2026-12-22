@@ -3,8 +3,8 @@ status: published
 translationKey: riding-forest-roads-allowed
 slug: gozd-s-kolesom-pravila
 title: "S kolesom po gozdu: kaj smeš"
-seoTitle: "Vožnja s kolesom po gozdu: gozdne ceste, vlake in poti"
-description: "Vožnja s kolesom po gozdu: po katerih gozdnih cestah in poteh smeš, kaj pomeni označena pot in zakaj so pravila ob Bohinjskem jezeru strožja."
+seoTitle: "Kje v slovenskih gozdovih smeš voziti gorsko kolo?"
+description: "Preveri razliko med gozdno cesto, vlako in pešpotjo. Poglej, kaj pomenijo oznake in kako preveriti dovoljenost vožnje."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic

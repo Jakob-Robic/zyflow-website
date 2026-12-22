@@ -3,8 +3,8 @@ status: published
 translationKey: bled-bohinj
 slug: bled-to-bohinj-by-bike
 title: "Bled to Bohinj: path or road?"
-seoTitle: "Bled to Bohinj by bike: the new cycle path or the road"
-description: "Bled to Bohinj by bike: a new path of about 28 km runs along the Sava Bohinjka, mostly away from cars. Where it goes and when the road still counts."
+seoTitle: "Cycling from Bled to Bohinj on the new cycle path"
+description: "See where the cycle path runs, when you may need the road and how to check for closures before leaving Lake Bled."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

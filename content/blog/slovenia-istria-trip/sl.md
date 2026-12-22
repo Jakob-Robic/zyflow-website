@@ -3,8 +3,8 @@ status: published
 translationKey: slovenia-istria-trip
 slug: slovenija-istra-kolo
 title: Slovenija in Istra v enem izletu
-seoTitle: "Slovenija in Istra s kolesom: od Kopra do Poreča"
-description: "Slovenija in Istra s kolesom po Parenzani: iz Kopra ob obali in čez mejo do Grožnjana, nato čez Istro do Poreča, v dveh dneh."
+seoTitle: "Po Parenzani iz Slovenije na Hrvaško s kolesom"
+description: "Iz Kopra sledi obali, prečkaj mejo in se povzpni proti Grožnjanu. Pred spustom v Poreč izberi postanke na poti."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic

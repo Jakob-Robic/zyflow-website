@@ -2,8 +2,8 @@
 status: published
 slug: best-time-to-cycle-slovenia
 question: When should I cycle in Slovenia?
-seoTitle: "Best time to cycle in Slovenia: months, weather, crowds"
-description: April by the sea, June in the Alps, September almost anywhere. Cycling in Slovenia month by month, with real temperatures and crowds.
+seoTitle: "When is the best time to cycle in Slovenia?"
+description: "Try the coast in April, the Alps in June or most regions in September. Compare temperatures and crowds before you choose a month."
 answer: >-
   Come in late May, June or September. Days in Ljubljana then reach 21 to 25
   °C on average, and May and September have no days over 30 °C on average.

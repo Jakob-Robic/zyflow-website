@@ -3,8 +3,8 @@ status: published
 translationKey: guided-tour-own
 slug: kolesarski-izlet-agencija-ali-sam
 title: Z agencijo ali sam
-seoTitle: "Kolesarski izlet z agencijo ali sam: kako se odločiti"
-description: "Kolesarski izlet z agencijo ali ga načrtuješ sam: kaj ostane tebi, kaj vprašati organizatorja in kaj moraš rezervirati sam, če greš brez vodiča."
+seoTitle: "Na kolesarski izlet po Sloveniji z vodnikom ali sam?"
+description: "Preveri, kaj uredi agencija in kaj moraš načrtovati sam. Primerjaj voden izlet s turo v lastni organizaciji."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic

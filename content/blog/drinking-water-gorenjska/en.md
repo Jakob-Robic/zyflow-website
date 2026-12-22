@@ -3,8 +3,8 @@ status: published
 translationKey: drinking-water-gorenjska
 slug: drinking-water-gorenjska
 title: Drinking water in Gorenjska
-seoTitle: "Drinking water for cycling in Gorenjska: where to refill"
-description: "Where to refill bottles on a ride in Gorenjska: fountains around Lake Bled, water points in Kranjska Gora, Radovljica, Kranj and Bohinj, and when they run."
+seoTitle: "Where to refill your water bottle in Gorenjska"
+description: "Find drinking fountains around Lake Bled and water stops in Kranjska Gora and Radovljica. Plan your next refill before setting out."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic

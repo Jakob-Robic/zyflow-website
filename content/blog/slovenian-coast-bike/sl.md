@@ -3,8 +3,8 @@ status: published
 translationKey: slovenian-coast-bike
 slug: kolesarjenje-obala-koper-piran
 title: Obala s kolesom od Kopra do Pirana
-seoTitle: "Kolesarjenje ob obali: od Kopra do Pirana in Sečovelj"
-description: "Kolesarjenje ob obali od Kopra do Pirana: 29 km državne poti Koper–Sečovlje z 90 m vzpona, Parenzana ob morju in kje se ustaviš."
+seoTitle: "Kako s kolesom iz Kopra do Pirana in Sečovelj?"
+description: "Na 29 km dolgi obalni poti do Sečovelj se nabere okoli 90 m vzpona. Poglej, kje slediš Parenzani in kje zaviješ v Piran."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic

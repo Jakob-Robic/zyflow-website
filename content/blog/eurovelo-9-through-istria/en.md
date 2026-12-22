@@ -3,8 +3,8 @@ status: published
 translationKey: eurovelo-9-through-istria
 slug: eurovelo-9-istria-croatia
 title: EuroVelo 9 through Istria
-seoTitle: "EuroVelo 9 in Croatia: Istria by bike from Buje to Pula"
-description: "EuroVelo 9 in Croatia crosses inland Istria from Buje to Pula: 125 km, about 1,040 m of climbing, little water. How to split it and where to stop."
+seoTitle: "Planning the 125 km EuroVelo 9 ride across Istria"
+description: "Expect about 1,040 m of climbing between Buje and Pula. Water stops are scarce, so check where to refill and split your ride."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

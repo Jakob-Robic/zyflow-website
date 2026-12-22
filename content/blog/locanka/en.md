@@ -3,8 +3,8 @@ status: published
 translationKey: locanka
 slug: locanka-cycling-route
 title: "Ločanka from Kranj via Škofja Loka"
-seoTitle: "Ločanka cycling route from Kranj: start, time, stops"
-description: "Ločanka is a 64 km ride from Kranj to Škofja Loka and back, with 930 m of climbing: where it starts, how long it takes and where to stop."
+seoTitle: "How long does the Ločanka cycling loop take?"
+description: "The 64 km loop from Kranj via Škofja Loka includes 930 m of climbing. Check where to start, how long to allow and where to stop."
 datePublished: 2026-12-19
 dateUpdated: 2026-12-22
 author: jakob-robic

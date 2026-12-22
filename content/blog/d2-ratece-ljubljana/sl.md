@@ -3,8 +3,8 @@ status: published
 translationKey: d2-ratece-ljubljana
 slug: savska-pot-ratece-ljubljana
 title: Od Rateč do Ljubljane ob Savi
-seoTitle: "Savska kolesarska pot: od Rateč do Ljubljane ob Savi"
-description: "Savska kolesarska pot od Rateč do Ljubljane: 96 km in 160 m vzpona, kako jo razdeliti, kje se ustaviti in kako priti na start."
+seoTitle: "Kako razdeliti 96 km dolgo turo od Rateč do Ljubljane?"
+description: "V tej smeri te na Savski kolesarski poti čaka le 160 m vzpona. Izberi dolžino etap in postanke za počitek ob reki."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic

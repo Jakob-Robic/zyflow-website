@@ -3,8 +3,8 @@ status: published
 translationKey: parenzana-getting-back-trieste
 slug: parenzana-return-trieste
 title: "Parenzana: getting back to Trieste"
-seoTitle: "Parenzana return to Trieste: bike bus or ferry"
-description: "Finished the Parenzana in Poreč? The free Bike-Bus, the summer ferry and the ride back are the ways to Trieste. Days, times and what to book."
+seoTitle: "How to get back to Trieste after the Parenzana"
+description: "Finished in Poreč? Compare the bike bus, seasonal ferry and the ride back. Check dates and bike space before choosing your return."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic

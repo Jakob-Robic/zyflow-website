@@ -3,8 +3,8 @@ status: published
 translationKey: radovljica-bike-half-day
 slug: radovljica-cycling-half-day
 title: "Radovljica by bike: half a day"
-seoTitle: "Radovljica cycling: three half-day rides"
-description: "Radovljica cycling for half a day: south to the forges of Kropa, west to Lake Bled or north to Begunje, with stops in the old town."
+seoTitle: "Three half-day cycling trips from Radovljica"
+description: "Only have a few hours? Ride to the forges of Kropa, Lake Bled or Begunje. Compare the routes and plan a stop before heading back."
 datePublished: 2026-12-21
 dateUpdated: 2026-12-22
 author: jakob-robic
