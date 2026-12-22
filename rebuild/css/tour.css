@@ -172,6 +172,13 @@
   font: inherit;
 }
 
+/* Town and tour place pins. The kit's .zy-map-poi is position: relative and map-kit.css loads
+   after maplibre-gl.css, so pins stacked in the flow, each lower than the last. Two classes
+   win whatever the load order. */
+.zy-map-poi.maplibregl-marker {
+  position: absolute;
+}
+
 .tour-hero__map .maplibregl-ctrl-attrib {
   font-size: 10px;
 }
