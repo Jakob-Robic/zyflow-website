@@ -87,3 +87,8 @@ test('the brand book at /brand is unlisted: rewritten to the synced kit and serv
   assert.ok(cfg.redirects.some((r) => r.source === '/styleguide' && r.destination === '/brand'));
   assert.ok(fs.existsSync(path.join(__dirname, '..', '..', 'rebuild', 'assets', 'design-system', 'brand', 'index.html')));
 });
+
+test('the ride pictures ship with their renderer: Vercel leaves the .wasm out unless told', () => {
+  const file = loadVercel().functions['api/shared-route-image.js'].includeFiles;
+  assert.equal(path.join(__dirname, '..', '..', file), require.resolve('@resvg/resvg-wasm/index_bg.wasm'));
+});
