@@ -190,11 +190,12 @@ const server = http.createServer(async (req, res) => {
 
   // Rides planned in an AI assistant. Set SHARED_ROUTES_DIR to the folder the MCP server's
   // stand-in mode saves them in (mcp/.saved).
-  const ride = /^\/r\/([^/]+)(?:\/(route\.gpx|[a-z-]+\.png))?$/.exec(pathname);
+  const ride = /^\/r\/([^/]+)(?:\/(route\.gpx|ride\.json|[a-z-]+\.png))?$/.exec(pathname);
   if (ride) {
     const [, id, sub] = ride;
     if (!sub) req.query = { id };
     else if (sub === 'route.gpx') req.query = { id, format: 'gpx' };
+    else if (sub === 'ride.json') req.query = { id, format: 'json' };
     else {
       req.query = { id, image: sub.replace('.png', '') };
       return sharedRouteImage(req, wrapped);

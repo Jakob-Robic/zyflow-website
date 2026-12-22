@@ -375,6 +375,10 @@
       "destination": "/api/shared-route?id=:id&format=gpx"
     },
     {
+      "source": "/r/:id/ride.json",
+      "destination": "/api/shared-route?id=:id&format=json"
+    },
+    {
       "source": "/r/:id/:image.png",
       "destination": "/api/shared-route-image?id=:id&image=:image"
     },
