@@ -85,7 +85,7 @@ You do not have to choose the whole of one. Both lines pass through Villach: the
 
 ## When to go
 
-Our guide to [the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia) points to May and June, and to September, when the days are warm and the summer crowds have gone. That fits the Slovenian Drava well. For the Alpine part of the Alpe Adria, the best months are not confirmed yet; check the Tauern train timetable before you fix a date.
+Our guide to [the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia) points to May and June, and to September, when the days are warm and the summer crowds have gone. That fits the Slovenian Drava well. For the Alpine section, check high-road conditions and the Tauern train timetable before fixing your dates.
 
 ## The Zyflow habit
 

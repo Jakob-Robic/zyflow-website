@@ -59,7 +59,7 @@ Maribor cycling comes in two halves. Down by the river, the Drava Cycle Route ru
 
 - **The river ride.** The [Drava Cycle Route](/tours/drava-cycle-route) reaches Maribor at kilometre 65 of its 147 km and leaves for Ruše at kilometre 82, so the stretch through town and out to Ruše is about 17 km. It is the easy half.
 - **The mountain.** Pohorje is for mountain bikes and strong legs. The Bike Park Mariborsko Pohorje has its own trails and lifts; the Pohorje Cycling Transversal runs 75 km from Maribor to Slovenj Gradec and is rated very difficult.
-- **Getting to the hill.** A city bus goes to the foot of Pohorje, where the cable car starts. Whether the bus takes bikes is not confirmed yet.
+- **Getting to the hill.** A city bus goes to the foot of Pohorje, where the cable car starts. Check the bus operator’s bike policy first.
 - **Season.** May to September is the safe window. The bike park's opening dates change each year, so check visitpohorje.si before you go.
 - **E-bike.** Maribor has public chargers listed on our [Maribor page](/cycling/maribor). Where each one is and which plug it takes is in the app.
 
@@ -75,7 +75,7 @@ Leaving town, the route follows the Drava west. Around kilometre 79 Drava center
 
 ## Up Pohorje
 
-At the lower station of the Pohorje cable car, the far-left entrance is for cyclists. From the top station starts the Flow Line, a blue trail of about 5.2 km and about 702 m of height. The green Family Line, 2.4 km, starts at the mid-station. Riding the bike park needs a bike park ticket or a combined XL ticket; prices are on visitpohorje.si and not repeated here. Which trails take e-bikes is not confirmed yet; the operator says only that the Panorama Trail between Areh and Bolfenk suits e-bikes.
+At the lower station of the Pohorje cable car, the far-left entrance is for cyclists. From the top station starts the Flow Line, a blue trail of about 5.2 km and about 702 m of height. The green Family Line, 2.4 km, starts at the mid-station. Riding the bike park needs a bike park ticket or a combined XL ticket; prices are on visitpohorje.si and not repeated here. The operator specifically identifies the Panorama Trail between Areh and Bolfenk as suitable for e-bikes. Ask before riding other trails with assistance.
 
 Prefer to earn the height? Our data lists marked mountain bike loops on Pohorje, including Okoli pohorskih smučišč (23 km). Gravel or full suspension for these? Read [gravel or MTB for Slovenia](/blog/key:gravel-mtb-slovenia) first.
 

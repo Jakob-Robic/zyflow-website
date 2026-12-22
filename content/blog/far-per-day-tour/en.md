@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the official Alpe Adria Radweg figures, Bosch's range advice and Zyflow route data, and checked against them by Zyflow."
 ---
 
-Cycling tour distance per day is the number that decides everything else: how many nights you book, where you sleep and whether the trip is fun. There is no right number. A fit rider on a flat river path covers far more than a family with panniers in the hills. What works is a method: start from the hours you want to ride, then adjust for the climbing, the luggage and the places where you can actually sleep.
+To estimate how far to cycle each day on tour, multiply your usual loaded riding speed by the hours you want to spend moving. For example, four hours at 15 km/h gives 60 km before stops. Shorten the day for long climbs and adjust the finish to a place where you can sleep.
 
 ## Start from hours, not kilometres
 

@@ -60,13 +60,13 @@ Bike shop · Gorkijeva ulica 8, Izola · about 400 m from the centre · rental a
 
 Koloset is the one place in Izola where rental is confirmed: its website lists "Rent a bike" next to its servicing. OpenStreetMap also lists mountain bikes, e-bike service, parts and clothing. Opening hours in OpenStreetMap are Monday to Friday, 09:30 to 12:30 and 14:00 to 18:00, with no weekend hours listed.
 
-Which bikes it rents, whether e-bikes are among them and the prices are not confirmed yet. Call ahead in summer, and plan around the weekday hours: a weekend pick-up may not be possible.
+Ask for a quote for your preferred bike type, particularly for an e-bike. Call ahead in summer, and plan around the weekday hours: a weekend pick-up may not be possible.
 
 ## Ritoša
 
 Bike shop and service · Izola · about 1 km from the centre
 
-Ritoša is a bike shop in Izola, and the Portorož tourist board lists it for bike service. Whether it rents bikes is not confirmed yet. Its address differs between sources: OpenStreetMap gives Senčna ulica 4, the tourist board Kajuhova ulica 28. Check the map in Zyflow and phone before you go.
+Ritoša is a bike shop in Izola, and the Portorož tourist board lists it for bike service. Rental isn’t listed in the sources we checked. Its address differs between sources: OpenStreetMap gives Senčna ulica 4, the tourist board Kajuhova ulica 28. Check the map in Zyflow and phone before you go.
 
 OpenStreetMap lists hours on weekdays from 09:00 to 13:30 and 15:00 to 18:00, and on Saturday from 09:00 to 13:00.
 
@@ -74,7 +74,7 @@ OpenStreetMap lists hours on weekdays from 09:00 to 13:30 and 15:00 to 18:00, an
 
 Velocenter Koper · Funsports · Hotel Capris · about 5.5 km from Izola
 
-Koper is about 5.5 km east, along the coast. Velocenter Koper and Funsports are bike shops in our data. Whether they rent is not confirmed yet. Hotel Capris, by the railway station, lists bike rental and e-bike charging in our data, which helps if you arrive by train. Whether non-guests can rent is not confirmed yet. More on the town on [cycling in Koper](/cycling/koper).
+Koper is about 5.5 km east, along the coast. Velocenter Koper and Funsports are bike shops in our data. Treat these as shop contacts until they confirm rentals. Hotel Capris, by the railway station, lists bike rental and e-bike charging in our data, which helps if you arrive by train. Check whether the hotel rents to day visitors. More on the town on [cycling in Koper](/cycling/koper).
 
 ## In Portorož and Piran
 
@@ -98,9 +98,9 @@ More on the town on [cycling in Izola](/cycling/izola).
 
 ## Before you rent
 
-- Ask which bike suits the route you plan. Surfaces on the inland Parenzana are not confirmed yet in our data.
+- Ask which bike suits the route you plan. Check inland surfaces before choosing tyres.
 - Ask for lights if your route uses the old railway tunnels.
-- Ask what the shop needs as a deposit. That is not confirmed yet for any of the places here.
+- Ask what the shop needs as a deposit.
 - The coast is good for riding in April and October too, according to our Guide on [the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia). Summer is hot: start early.
 
 If you rent bikes on the coast, [list your place on Zyflow](/business/places).
@@ -109,7 +109,7 @@ If you rent bikes on the coast, [list your place on Zyflow](/business/places).
 ### Where can I rent a bike in Izola?
 Koloset on Gorkijeva ulica lists bike rental on its website. Other rental places are in Portorož and Piran, a short ride west on the Parenzana.
 ### Can I rent an e-bike in Izola?
-Whether Koloset rents e-bikes is not confirmed yet. E-bike Slovenija in Portorož is on the Portorož tourist board's rental list.
+Call Koloset to check e-bike availability. E-bike Slovenija in Portorož is on the Portorož tourist board's rental list.
 ### Is the Parenzana near Izola?
 Yes. Izola is on the Parenzana, about 18 km from its start in our route data.
 :::

@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o poteh in krajih ter s spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Iščeš postanke na Alpe Adria v Sloveniji? Najprej popravek: kolesarska pot Alpe Adria Radweg Slovenije ne prečka. Pelje 381 km od Salzburga do Gradeža, 234 km po Avstriji in 171 km po Italiji. Sloveniji je najbližje odsek od Beljaka čez mejo pri Podkloštru do Trbiža in naprej do Pontebbe, le kratko vožnjo od Rateč in Kranjske Gore. Tu so postanki na tem odseku po kilometrih, za vse, ki se nanj priključijo iz Slovenije ali peljejo mimo.
+Postanke na poti Alpe Adria blizu Slovenije poišči na italijanski strani meje v Trbižu. Glavna trasa iz Salzburga v Gradež poteka po Avstriji in Italiji. Če zaviješ proti Ratečam, lahko nato nadaljuješ po slovenski kolesarski poti do Kranjske Gore.
 
 Kilometri se štejejo od Salzburga. Razdalja pri vsakem kraju pove, koliko je oddaljen od poti. Kako do poti iz Kranjske Gore, preberi v [Iz Kranjske Gore v Beljak s kolesom](/blog/key:kranjska-gora-villach).
 

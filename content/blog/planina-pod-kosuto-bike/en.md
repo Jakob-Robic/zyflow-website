@@ -6,7 +6,7 @@ title: Planina pod Košuto by bike
 seoTitle: "Košuta cycling: Planine pod Košuto loop from Tržič"
 description: "Košuta cycling from Tržič: a 40 km mountain bike loop through Dovžanova soteska to the pastures of Pungrat, Šija and Kofce."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -55,7 +55,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Tržič's route notes and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
-Planine pod Košuto is the big mountain bike day from Tržič, and the answer to most searches for Košuta cycling. The loop runs 39.7 km out through the Dovžanova soteska gorge to Jelendol and Medvodje, climbs into the forest and links three pastures under the long Košuta ridge: Pungrat, Šija and Kofce. Visit Tržič calls it one of the most scenic mountain bike tours in Gorenjska. With well over 1,000 m of climbing, give it the whole day.
+Allow a full day for the Planine pod Košuto mountain bike loop from Tržič. Zyflow’s route measures 39.7 km with 1,740 m of climbing. Ride through the Dovžanova soteska gorge to Jelendol and Medvodje, then climb through the forest to three pastures beneath the Košuta ridge, Pungrat, Šija and Kofce.
 
 :::facts
 :::
@@ -93,14 +93,18 @@ At the bottom of the logging track turn left onto a forest road, past the turn f
 ## Where to stop
 
 - **Planina Pungrat.** Food in summer, according to Visit Tržič.
-- **Taborniški dom Šija.** The scout lodge near the highest point. Opening times are not confirmed yet.
-- **Dom na Kofcah and Planšarija Kofce.** On the Kofce pasture, before the descent. Opening months are not confirmed yet.
+- **Taborniški dom Šija.** The scout lodge near the highest point. Confirm meal times before riding up.
+- **Dom na Kofcah and Planšarija Kofce.** On the Kofce pasture, before the descent. Check seasonal opening dates.
 - **Brodar, Tržič.** A café near the start for before and after; more in our [coffee stops around Tržič](/blog/key:coffee-stops-around-trzic).
 
 Open the [Planine pod Košuto route](/tours/k11-planine-pod-kosuto) in Zyflow to keep the line in view in the forest. For a shorter alpine ride from Tržič, try the [Ljubelj pass](/tours/k35-prelaz-ljubelj); for a day that ends in the next valley, [Tržič to Jezersko](/tours/k16-trzic-jezersko).
 
 :::tour-cards k11-planine-pod-kosuto
 :::
+
+## Further reading
+
+- [Visit Tržič · Planine pod Košuto](https://visit-trzic.com/sl/poti/kolesarske-poti/k11-planine-pod-kosuto)
 
 :::faq
 ### How hard is the Planine pod Košuto loop?

@@ -6,7 +6,7 @@ title: "Blejčanka: krog okoli Bleda"
 seoTitle: "Blejčanka s kolesom: iz Kranja okoli Blejskega jezera"
 description: "Blejčanka je kolesarski krog iz Kranja čez Jamnik v Kropo, okoli celega Blejskega jezera in nazaj skozi staro Radovljico."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,8 +29,8 @@ hero:
 facts:
   distanceKm: 79
   climbM: 944
-  difficulty: intermediate
-  bestSeason: Apr–Oct
+  difficulty: srednje zahtevna
+  bestSeason: april–oktober
   eat: Bled in Radovljica
 sources:
   - kind: desk-checked
@@ -55,7 +55,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa poti Visit Kranj ter podatkov o poti in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-[Blejčanka](/sl/tours/blejcanka) je kolesarski krog okoli Bleda za tiste, ki začnejo v Kranju. Čez Jamnik se povzpne in spusti v kovaško Kropo, objame vso obalo Blejskega jezera in se vrne skozi staro jedro Radovljice. Naša stran poti navaja 79 km in 944 m vzpona, kar je največ med kranjskimi krogi. Tu izveš, kako poteka dan ter kje jesti in polniti baterijo.
+[Blejčanka](/sl/tours/blejcanka) je 79 km dolga krožna tura iz Kranja z 944 m vzpona. Čez Jamnik se spustiš v Kropo, obkrožiš Blejsko jezero in se skozi Radovljico vrneš v Kranj. Če želiš prevoziti le obalo jezera, izberi krajši izlet z izhodiščem na Bledu.
 
 :::facts
 :::
@@ -104,6 +104,10 @@ Odpiralni časi so z naših strani krajev, preverjeni 17. novembra 2026; v sezon
 
 :::tour-cards blejcanka trzicanka
 :::
+
+## Uporabne povezave
+
+- [Visit Kranj · Blejčanka](https://www.visitkranj.com/aktivni-oddih/kranjska-kolesarska-roza/blejcanka/)
 
 :::faq
 ### Ali se da s kolesom okoli Blejskega jezera?

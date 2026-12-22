@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow in spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Zdraviliška kolesarska pot poveže štiri zdraviliške kraje. Njen glavni del pelje 126 km od Dolenjskih Toplic po dolini Krke mimo Novega mesta in Kostanjevice na Krki do Brežic, nato pa zavije proti severu ob Sotli, mejni reki s Hrvaško, do Podčetrtka in Rogaške Slatine. Vzpona je le okoli 520 m, najvišja točka je 370 m pri Kunšperku. Če jo razdeliš v Brežicah, dobiš dva lahka dneva s toplicami na vsakem koncu.
+Za dvodnevno turo po Zdraviliški kolesarski poti primerjaj dolžino obeh etap in izberi prenočišče blizu trase. Njen glavni del pelje 126 km od Dolenjskih Toplic po dolini Krke mimo Novega mesta in Kostanjevice na Krki do Brežic, nato pa zavije proti severu ob Sotli, mejni reki s Hrvaško, do Podčetrtka in Rogaške Slatine. Vzpona je le okoli 520 m, najvišja točka je 370 m pri Kunšperku. Če jo razdeliš v Brežicah, dobiš dva lahka dneva s toplicami na vsakem koncu.
 
 :::facts
 :::

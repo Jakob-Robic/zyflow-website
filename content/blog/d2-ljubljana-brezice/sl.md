@@ -49,7 +49,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow in pravil Slovenskih železnic, Zyflow pa ga je preveril z njimi."
 ---
 
-Od Ljubljane do Brežic teče spodnja polovica Savske kolesarske poti: 114 km od Kamnice v občini Dol pri Ljubljani do Nove vasi pri Mokricah blizu Brežic, ob hrvaški meji. Za razliko od zgornje polovice ne gre ves čas navzdol. Če jo pelješ po toku, imaš en pravi vzpon, čez Veliko Gobo na 787 m, in skupaj okoli 760 m vzpona, potem pa te dolina Save pelje proti vzhodu skozi Litijo, Sevnico in Krško. V tem vodniku jo spremljamo v tej smeri: kje jesti pravočasno, kje natočiti vodo in kje prespati.
+Spodnji del Savske kolesarske poti meri 114 km od Kamnice pri Dolu pri Ljubljani do Nove vasi pri Mokricah blizu Brežic. Če začneš v središču Ljubljane, prištej še vožnjo do Kamnice. Za razliko od zgornje polovice ne gre ves čas navzdol. Če jo pelješ po toku, imaš en pravi vzpon, čez Veliko Gobo na 787 m, in skupaj okoli 760 m vzpona, potem pa te dolina Save pelje proti vzhodu skozi Litijo, Sevnico in Krško. V tem vodniku jo spremljamo v tej smeri: kje jesti pravočasno, kje natočiti vodo in kje prespati.
 
 :::facts
 :::

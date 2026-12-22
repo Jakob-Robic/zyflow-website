@@ -2,11 +2,11 @@
 status: published
 translationKey: locanka
 slug: locanka-kolesarska-pot
-title: "Ločanka: izhodišče, parkiranje, čas"
+title: "Ločanka iz Kranja skozi Škofjo Loko"
 seoTitle: "Ločanka, kolesarska pot iz Kranja: izhodišče in čas"
 description: "Ločanka je 64 km dolga tura iz Kranja v Škofjo Loko in nazaj z 930 m vzpona: kje začneš, koliko časa vzame in kje se ustaviš."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -28,8 +28,8 @@ hero:
 facts:
   distanceKm: 64
   climbM: 930
-  difficulty: intermediate
-  bestSeason: Apr–Oct
+  difficulty: srednje zahtevna
+  bestSeason: april–oktober
   eat: Staro mestno jedro Škofje Loke
 sources:
   - kind: desk-checked
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Kranj in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
-Kolesarska pot Ločanka je ena od tur Kranjske kolesarske rože: 64 km iz Kranja do Škofje Loke in nazaj, s 930 m vzpona. Za razliko od [Blejčanke](/sl/tours/blejcanka) je krajša, a na kilometer pelje bolj navkreber. Tu izveš, kje se začne, kje pustiš avto, koliko časa si vzameš in kje se najješ.
+Ločanka je 64 km dolg krog iz središča Kranja skozi Škofjo Loko z 930 m vzpona. Za vožnjo načrtuj štiri do pet ur in dodaj čas za kosilo v starem mestnem jedru Škofje Loke. Ločanka je 15 km krajša od [Blejčanke](/sl/tours/blejcanka), vendar imata skoraj enako skupno višino vzpona.
 
 :::facts
 :::
@@ -93,6 +93,10 @@ Preberi še: [Kolesarski vikend na Gorenjskem](/blog/key:gorenjska-weekend) in [
 
 :::tour-cards locanka
 :::
+
+## Uporabne povezave
+
+- [Visit Kranj · Ločanka](https://www.visitkranj.com/aktivni-oddih/kranjska-kolesarska-roza/locanka/)
 
 :::faq
 ### Kje se začne Ločanka?

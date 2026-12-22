@@ -52,7 +52,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o krajih in poteh, s strani Visit Ljubljana in Visit Kranj o poteh ter s spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Ljubljana s kolesom je za en dan preprosta: skozi mesto pelje štirinajst označenih poti, dve od njih ga sploh ne zapustita. Pot spominov in tovarištva obkroži mesto v 33 km, Plečnikova pot pa te 19 km vodi mimo arhitektovih mostov in trgov v središču. Tu je, kako ju sestaviš v en dan, kje ješ ob poti in kam, če želiš daljšo vožnjo iz mesta.
+Če imaš za Ljubljano le en dan, začni s kratkim odsekom skozi središče in se nato po eni od označenih povezav odpelji iz mesta. Pot spominov in tovarištva obkroži mesto v 33 km, Plečnikova pot pa te 19 km vodi mimo arhitektovih mostov in trgov v središču. Tu je, kako ju sestaviš v en dan, kje ješ ob poti in kam, če želiš daljšo vožnjo iz mesta.
 
 :::facts
 :::

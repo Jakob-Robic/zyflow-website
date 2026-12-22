@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani EuroVelo, podatkov Zyflow in pravil Slovenskih železnic, Zyflow pa ga je preveril z njimi."
 ---
 
-EuroVelo 9 v Sloveniji pride iz Avstrije pri Šentilju in pelje proti jugu skozi Maribor, Slovensko Bistrico in Rogaško Slatino do Celja. Ta del je dolg 121 km in ima le okoli 390 m vzpona: začneš na 271 m, najvišjo točko, 383 m, dosežeš v Belem Potoku pri Lembergu, končaš pa v Celju na 243 m. Vodnik opisuje vrisani del od Šentilja do Celja: kako ga razdeliti, kje jesti in zakaj s seboj vzeti vodo.
+Od Šentilja do Celja po poti EuroVelo 9 kolesariš skozi Maribor, Slovensko Bistrico in Rogaško Slatino. Ta del je dolg 121 km in ima le okoli 390 m vzpona: začneš na 271 m, najvišjo točko, 383 m, dosežeš v Belem Potoku pri Lembergu, končaš pa v Celju na 243 m. Vodnik opisuje vrisani del od Šentilja do Celja: kako ga razdeliti, kje jesti in zakaj s seboj vzeti vodo.
 
 :::facts
 :::

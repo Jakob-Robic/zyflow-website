@@ -6,7 +6,7 @@ title: Iz Kranjske Gore v Beljak
 seoTitle: "Iz Kranjske Gore v Beljak s kolesom: čez Rateče"
 description: "Iz Kranjske Gore v Beljak s kolesom: okoli 52 km čez Rateče in Trbiž, po stari progi in poti Alpe Adria, večinoma navzdol. Kako nazaj."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,7 +29,7 @@ hero:
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Ratece-Tarvisio_cycling_route,_border_crossing_near_Ratece.jpg"
 facts:
   distanceKm: 52
-  bestSeason: May–Sep
+  bestSeason: maj–september
   eat: Trbiž
 sources:
   - kind: desk-checked
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov poti turistične organizacije Kranjska Gora, ÖBB in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
-Tura Kranjska Gora–Beljak s kolesom pelje skozi tri države: po stari železniški progi do Rateč, čez mejo v Trbiž in nato po poti Alpe Adria Radweg proti severu do Beljaka ob Dravi. Tura je dolga okoli 52 km, po Ratečah pa večinoma izgubljaš višino, od 850 m do 501 m v Beljaku. Tu izveš, kako pot poteka in kako se vrneš.
+Iz Kranjske Gore do Beljaka kolesariš skozi tri države. Po nekdanji železniški progi se odpelješ do Rateč, nadaljuješ v italijanski Trbiž in tam zaviješ proti severu po poti Alpe Adria. Tura je dolga okoli 52 km, po Ratečah pa večinoma izgubljaš višino, od 850 m do 501 m v Beljaku. Tu izveš, kako pot poteka in kako se vrneš.
 
 :::facts
 :::
@@ -98,6 +98,11 @@ Južno od Beljaka so ruševine gradu Federaun 240 m od poti. V središče Beljak
 Odpri turo v Zyflow in na zemljevidu vidiš postanke, pitne vode in polnilnice v vseh treh državah.
 
 Preberi še: [Iz Trbiža na Bled s kolesom](/blog/key:tarvisio-bled-bike) in [Beljak in Baško jezero s kolesom](/blog/key:villach-faaker-see-bike).
+
+## Uporabne povezave
+
+- [Slovenske železnice · S kolesom na vlak](https://potniski.sz.si/dobro-je-vedeti/s-kolesom-na-vlak/)
+- [ÖBB · Prevoz koles v Avstriji](https://www.oebb.at/en/reiseplanung-services/im-zug/fahrradmitnahme)
 
 :::faq
 ### Koliko je s kolesom iz Kranjske Gore do Beljaka?

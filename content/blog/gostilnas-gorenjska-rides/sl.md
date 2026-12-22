@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o krajih in s spletnih strani gostiln, Zyflow pa ga je preveril z njimi."
 ---
 
-Gostilna za kolesarje na Gorenjskem je pogosto najboljši postanek dneva: družinska hiša s slovensko hrano, ki jo vodi že nekaj generacij. Na tem seznamu so gostilne blizu označenih poti na Bledu, v Radovljici, Bohinju, Kranjski Gori in Cerkljah, z oddaljenostjo od poti in delovnim časom. Vse so iz Zyflowovih podatkov o krajih, napisanih po spletnih straneh gostiln. Za ta seznam nismo jedli v vsaki, zato pred vožnjo preveri delovni čas.
+Za kosilo med kolesarjenjem po Gorenjskem izberi gostilno blizu trase in preveri, do kdaj strežejo hrano. Če se vračaš čez prelaz, upoštevaj še čas za vzpon po kosilu. Na tem seznamu so gostilne blizu označenih poti na Bledu, v Radovljici, Bohinju, Kranjski Gori in Cerkljah, z oddaljenostjo od poti in delovnim časom. Vse so iz Zyflowovih podatkov o krajih, napisanih po spletnih straneh gostiln. Za ta seznam nismo jedli v vsaki, zato pred vožnjo preveri delovni čas.
 
 Razdalje so merjene od najbližje označene poti. Pozimi se delovni čas lahko spremeni. Če iščeš kavo namesto kosila, preberi [kavarne okoli Tržiča](/blog/key:coffee-stops-around-trzic).
 

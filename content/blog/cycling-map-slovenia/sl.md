@@ -45,7 +45,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz gov.si, strani Slovenske turistične organizacije ter vodnikov in strani poti Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Iščeš kolesarski zemljevid Slovenije? Enega, ki bi znal vse, ni. Država riše mrežo oštevilčenih poti, Slovenska turistična organizacija opisuje dolge poti, aplikacija za navigacijo pa nariše tvojo traso. Česar nobeden ne pokaže dobro, je vse med startom in ciljem: kje ješ, spiš, natočiš vodo in popraviš kolo. Tu izveš, kateri zemljevid odpreš za katero opravilo.
+Za izbiro daljinske kolesarske povezave uporabi pregledni zemljevid Slovenije. Pred vožnjo odpri še podrobno traso, preveri višinski profil in označi postanke. Če boš brez signala, zemljevid in sled GPX shrani vnaprej.
 
 ## Državna mreža: kaj pomenijo table
 
@@ -53,7 +53,7 @@ Slovenija ima državno kolesarsko omrežje, opisano na gov.si: 8 daljinskih, 17 
 
 Oznake ti pomagajo slediti tablam, ne pa izbrati ture. Na naših straneh uporabljamo imena, zato je povezava od Rateč do Ljubljane pri nas [Savska kolesarska pot](/sl/tours/d2-ratece-ljubljana): 96 km in okoli 160 m vzpona, večinoma navzdol.
 
-Kaj narediš: z oznakami slediš tablam, z imeni načrtuješ.
+Z oznakami slediš tablam, z imeni načrtuješ.
 
 ## Dolge poti: turistična organizacija
 
@@ -65,7 +65,7 @@ Za ideje so dobre [kolesarske strani Slovenske turistične organizacije](https:/
 
 Organizacija ima tudi brošuro Kolesarjenje v Sloveniji v slovenščini, angleščini, nemščini in italijanščini. Naš vodnik [Slovenija s kolesom](/sl/vodniki/slovenija-s-kolesom) poti povzame na eni strani.
 
-Kaj narediš: pot izberi tu, nato jo odpri na zemljevidu, ki pokaže postanke.
+Pot izberi tu, nato jo odpri na zemljevidu, ki pokaže postanke.
 
 ## Zemljevid po krajih in regijah
 
@@ -73,13 +73,13 @@ Večina tur se začne v kraju, zato je tako urejen tudi naš [kolesarski zemljev
 
 Vsaka [stran poti](/sl/tours) pokaže traso, dolžino, vzpon ter prenočišča, hrano, vodo in servis ob njej, s kilometrom, kjer jih najdeš. Dravska pot ima na primer po naši trasi 147 km od Središča ob Dravi do Dravograda.
 
-Kaj narediš: začni v kraju, kjer spiš, in turo izberi z njegove strani.
+Začni v kraju, kjer spiš, in turo izberi z njegove strani.
 
 ## Glej vzpon, ne samo črte
 
 Črta na zemljevidu skrije klance. Savska pot ima v 96 km le okoli 160 m vzpona, Prelaz Ljubelj pa na 26 km tja in nazaj okoli 900 m. Vsaka stran poti navaja skupni vzpon in najvišjo točko, zato ju preveri, preden izbereš. Kako, pokaže zapis [preberi vzpon pred turo](/blog/key:read-climb-before-ride).
 
-Kaj narediš: poti primerjaj po metrih vzpona, ne le po kilometrih.
+Poti primerjaj po metrih vzpona, ne le po kilometrih.
 
 > Drugi zemljevidi pokažejo, kje voziš. Naš pokaže, kje se ustaviš.
 
@@ -93,7 +93,7 @@ Med vožnjo so isti kraji v aplikaciji Zyflow: kavarne, prenočišča, voda, ser
 
 Za samo traso je dobra katera koli dobra aplikacija za navigacijo. Najpogostejše smo pošteno primerjali v zapisu [aplikacije za kolesarske poti](/blog/key:apps-cycling-routes-honestly). Ko imaš zemljevid, se odloči še, [koliko km na dan](/blog/key:far-per-day-tour) boš prevozil.
 
-Kaj narediš: načrtuj doma na spletni strani, vozi z aplikacijo.
+Načrtuj doma na spletni strani, vozi z aplikacijo.
 
 :::app-cta
 :::

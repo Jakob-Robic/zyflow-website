@@ -52,7 +52,7 @@ Novo mesto cycling follows the Krka. The town sits in a tight bend of the river 
 
 ## Before you go
 
-- **The line.** The [Spa Cycle Route](/tours/spa-cycle-route-d8) is 126 km from Dolenjske Toplice to Rogaška Slatina with about 520 m of climbing. This ride uses its first 23 km. Our route data does not give the climb for this stretch alone, so it is not confirmed yet.
+- **The line.** The [Spa Cycle Route](/tours/spa-cycle-route-d8) is 126 km from Dolenjske Toplice to Rogaška Slatina with about 520 m of climbing. This ride uses its first 23 km. The ascent figure covers the longer route, so use the profile to isolate this section.
 - **Water.** Novo mesto has only three public water points in our data. All three are within 150 m of a signed route, so fill up each time you pass one.
 - **Charging.** There is no public e-bike charger in Novo mesto. The nearest in our data is at Ajdovo Zrno in Črnomelj, about 23 km away. Start with a full battery, and see [charging an e-bike on the way](/blog/key:charging-e-bike-way) for asking at cafés.
 - **Repairs.** Two bike shops, JB Center and Kolesa Smole. Their hours are in the app.

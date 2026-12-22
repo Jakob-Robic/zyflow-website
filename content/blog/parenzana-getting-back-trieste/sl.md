@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz uradne strani Parenzane, strani Liberty Lines in dežele Furlanije - Julijske krajine ter podatkov poti Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Parenzana in povratek v Trst: to vprašanje si v Poreču zastavi vsak kolesar. Pot se po 118 km konča ob morju, daleč od mesta, kjer se je začela. Nazaj prideš na tri načine, četrti je rezerviran prevoz: z brezplačnim avtobusom za kolesa ob koncu tedna, s trajektom sredi poletja ali s svojimi nogami. Kateri deluje, je odvisno od dneva in meseca, ko končaš.
+Za vrnitev s Parenzane iz Poreča v Trst preveri sezonski avtobus za kolesarje in poletne ladijske povezave. Če za tvoj datum ni odhoda s prostorom za kolo, rezerviraj zasebni prevoz ali si za povratek s kolesom prihrani dodatne dni.
 
 ## Ob koncu tedna z avtobusom Bike-Bus
 
@@ -60,7 +60,7 @@ Oddelek za turizem Istrske županije v okviru evropskega projekta vozi brezplač
 
 Leta 2025 je avtobus ustavil tudi v Noghere pri Miljah in v Plovaniji na hrvaški meji. Ali bo vozil leta 2027 in v katerih terminih, še ni potrjeno.
 
-Kaj narediš: končaj v soboto ali nedeljo, sedež rezerviraj skupaj z zadnjim prenočiščem in bodi v Poreču do poznega popoldneva.
+Končaj v soboto ali nedeljo, sedež rezerviraj skupaj z zadnjim prenočiščem in bodi v Poreču do poznega popoldneva.
 
 ## Sredi poletja s trajektom
 
@@ -68,7 +68,7 @@ Sredi poletja Bike-Bus počiva, takrat pa vozi hitri trajekt Liberty Lines. Leta
 
 Cene za kolo in števila mest stran Liberty Lines ne navaja; cene so v njihovi zloženki. Sezona 2027 še ni potrjena.
 
-Kaj narediš: julija in avgusta načrtuj konec ture na sredo ali konec tedna, trajekt in kolo pa rezerviraj, preden odrineš.
+Julija in avgusta načrtuj konec ture na sredo ali konec tedna, trajekt in kolo pa rezerviraj, preden odrineš.
 
 > Končaj ob koncu tedna in avtobus te počaka; končaj sredi tedna in pelješ sam.
 
@@ -79,13 +79,13 @@ Kaj narediš: julija in avgusta načrtuj konec ture na sredo ali konec tedna, tr
 - **Pol s kolesom, pol z ladjo.** Pelji se nazaj do slovenske obale, kjer je [Parenzana](/sl/tours/parenzana) skozi Piran, Izolo in Koper ravna, in v Piranu ujemi poletni trajekt.
 - **Z ladjo čez zaliv.** Iz Milj vozi celoletna ladja Trst–Milje, ki je del regionalnega javnega prevoza. Koliko koles sprejme, še ni potrjeno.
 
-Kaj narediš: če se pelješ nazaj, prespi v Portorožu ali Izoli in obalo prevozi zjutraj. Prenočišča na tem delu so v našem vodniku po [etapah Parenzane](/blog/key:parenzana-stages-stays-food).
+Če se pelješ nazaj, prespi v Portorožu ali Izoli in obalo prevozi zjutraj. Prenočišča na tem delu so v našem vodniku po [etapah Parenzane](/blog/key:parenzana-stages-stays-food).
 
 ## Rezerviraj prevoz
 
 Uradna stran Parenzane našteje prevozne službe, na primer Bike Center Poreč. Cene, ure in ali vozijo vse do Trsta, še niso potrjeni; vprašaj jih neposredno.
 
-Kaj narediš: med tednom zunaj sezone trajekta je rezerviran prevoz edini način nazaj, za katerega ne potrebuješ prostega dneva.
+Med tednom zunaj sezone trajekta je rezerviran prevoz edini način nazaj, za katerega ne potrebuješ prostega dneva.
 
 ## Kar ni trajalo
 

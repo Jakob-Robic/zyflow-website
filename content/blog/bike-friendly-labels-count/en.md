@@ -57,7 +57,7 @@ A certified guest house must meet seven minimum criteria: take cyclists for one 
 
 The check is real: after you apply, the regional Bett+Bike management contacts you and a trained inspector visits and goes through the criteria with you on site. Certified hosts get a listing in the Bett+Bike search, a point of interest for GPS devices and digital maps, entries in some German states' route planners and partner guides, and the sign.
 
-What the pages we read do not say: the fee, how long a certificate lasts, and whether hosts outside Germany can apply. All three are not confirmed yet; ask before you apply.
+What the pages we read do not say: the fee, how long a certificate lasts, and whether hosts outside Germany can apply. Check all three with the scheme before applying.
 
 What to do: read the seven criteria even if you never apply. They are the best free checklist we know of.
 
@@ -69,7 +69,7 @@ What to do: if you host riders who come through Friuli Venezia Giulia or plan to
 
 ## Slovenia's own sign
 
-In April 2016, the Slovenian Tourist Board published a call for a sign for hiking and cycling accommodation, awarded by the economic interest group Pohodništvo in kolesarjenje with the tourist board, under its own marketing standards. Whether the scheme still runs, and what its criteria are today, is not confirmed yet. We did not find current criteria on an official site.
+In April 2016, the Slovenian Tourist Board published a call for a sign for hiking and cycling accommodation, awarded by the economic interest group Pohodništvo in kolesarjenje with the tourist board, under its own marketing standards. We did not find current criteria on an official site.
 
 What to do: if you hold this sign, check that it is still valid before you put it on your website.
 
@@ -95,7 +95,7 @@ In Gorenjska, the E+ project, co-financed by the EU and led by Zyflow's maker HE
 ### What is Bett+Bike?
 A certificate for bike-friendly stays run by ADFC Bett+Bike Service GmbH, part of Germany's cycling club ADFC. Guest houses must meet seven minimum criteria and offer three extras, checked on site by an inspector.
 ### Is there a bike-friendly label in Slovenia?
-A sign for hiking and cycling accommodation was announced by the Slovenian Tourist Board in 2016. Whether it is still awarded is not confirmed yet.
+A sign for hiking and cycling accommodation was announced by the Slovenian Tourist Board in 2016. We couldn’t verify current applications or criteria.
 ### Does Zyflow certify places?
 No. Zyflow lists what a place offers riders, such as storage, charging and tools, and riders confirm that it still works.
 :::

@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Visit Ptuj, podatkov Zyflow o krajih in poteh ter s spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Haloze s kolesom so vzpon, Ptuj pa ravnina ob reki. Ptuj, ki mu pogosto rečejo najstarejše slovensko mesto, leži ob Dravi pod gradom, Dravska kolesarska pot pa ima v občini 17 km, do Maribora po toku navzgor pa je 24 km. Južno od mesta se dvigajo Haloze, vinski griči, ki so po besedah Visit Ptuj izziv za vse, ki radi premagujejo klance. Tu je ravna vožnja ob reki, kar vemo o haloških vzponih in kje se ustaviš na Ptuju.
+Za lažji izlet s Ptuja izberi Dravsko kolesarsko pot. Če želiš preizkusiti noge na kratkih klancih, zavij med vinograde v Halozah. Ptuj, ki mu pogosto rečejo najstarejše slovensko mesto, leži ob Dravi pod gradom, Dravska kolesarska pot pa ima v občini 17 km, do Maribora po toku navzgor pa je 24 km. Južno od mesta se dvigajo Haloze, vinski griči, ki so po besedah Visit Ptuj izziv za vse, ki radi premagujejo klance. Tu je ravna vožnja ob reki, kar vemo o haloških vzponih in kje se ustaviš na Ptuju.
 
 :::facts
 :::

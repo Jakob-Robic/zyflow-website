@@ -6,7 +6,7 @@ title: "Bled to Bohinj: path or road?"
 seoTitle: "Bled to Bohinj by bike: the new cycle path or the road"
 description: "Bled to Bohinj by bike: a new path of about 28 km runs along the Sava Bohinjka, mostly away from cars. Where it goes and when the road still counts."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -62,7 +62,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from official news on the new path, the Bohinj tourism site and Zyflow town pages, and checked against them by Zyflow."
 ---
 
-Riding from Bled to Bohinj by bike used to mean the main road. Since 15 July 2026 there is a new cycle path: about 20 km from Bled to Bohinjska Bistrica, joining the existing route to Lake Bohinj for about 28 km in all. Most of it is away from motor traffic and follows the Sava Bohinjka. So the short answer is the path. This guide covers where it runs, what was closed in its first summer, and the few times the road still comes into it.
+Take the cycle path from Bled to Bohinj. The first 20 km take you to Bohinjska Bistrica. For Lake Bohinj, continue another 8 km on the existing path. The section that opened on 15 July 2026 follows the Sava Bohinjka, mostly away from motor traffic. Check for local closures before setting out.
 
 :::facts
 :::
@@ -77,11 +77,11 @@ The road only comes back into it when part of the path is closed. In its first s
 
 ## Before you go
 
-- **Closures.** Check before you ride. In summer 2026 the section between Bohinjska Bela and Obrne was closed to everyone, cyclists included, for landslide repairs, with a signed detour; Bohinj's tourism site gave 31 August 2026 as the end. From 24 to 30 August 2026, the forest road Mokri log on the path was also closed for tree felling. Whether every section is open today is not confirmed yet.
-- **Surface.** The Bohinj tourism site says the route inside the Bohinj valley is fully paved and well marked. The surface of the new section from Bled is not confirmed yet.
+- **Closures.** Check before you ride. In summer 2026 the section between Bohinjska Bela and Obrne was closed to everyone, cyclists included, for landslide repairs, with a signed detour; Bohinj's tourism site gave 31 August 2026 as the end. From 24 to 30 August 2026, the forest road Mokri log on the path was also closed for tree felling. These historical notices don’t establish today’s conditions.
+- **Surface.** The Bohinj tourism site says the route inside the Bohinj valley is fully paved and well marked. Check the Bled section separately before choosing narrow road tyres.
 - **E-bike.** Central Bled has no public charger in our data; the closest are GALA IN in Lesce and the e-bike charging at Camping Bled (see Charging stops around Bled). Bohinj has three. Start with a full battery.
 - **Sharing the path.** Walkers use it too. Give way to other users, ride one behind the other in a group, and carry a bell and lights. Under 18, a helmet is required by law.
-- **Season.** Best months are not confirmed yet. The path opened in July; how it is kept in winter is not confirmed.
+- **Winter.** We couldn’t verify snow clearance on the new section.
 
 ## Bled to Bohinjska Bela
 
@@ -108,7 +108,7 @@ Riding on to Ukanc, at the far end of the lake, the same report says you are on 
 - **Gostišče Danica, Bohinjska Bistrica.** The restaurant at Camp Danica, open every day from 8:00 to 22:00, at the start of the 7 km to the lake.
 - **Slaščičarna Zima, Bled.** For cream cake before you leave, open every day from 8:00 to 21:00.
 
-Opening hours are from our town pages, checked on 17 November 2026. Bike parking at each place is not confirmed yet. For the full lists, see [Bled by bike](/cycling/bled) and [Bohinj by bike](/cycling/bohinj).
+Opening hours are from our town pages, checked on 17 November 2026. Bring a lock and check for racks when you arrive. For the full lists, see [Bled by bike](/cycling/bled) and [Bohinj by bike](/cycling/bohinj).
 
 Want a longer day? The signed [Bled and Bohinj cycle route](/tours/g2-lesce-most-na-soci) carries on from Bohinjska Bistrica up to Soriška planina and Sorica, 53 km and 1,020 m from Radovljica. Open Zyflow to see the chargers, water and places to eat along the valley.
 
@@ -116,6 +116,11 @@ Read next: [Charging stops around Bled](/blog/key:charging-stops-bled) and [Bike
 
 :::tour-cards blejcanka
 :::
+
+## Further reading
+
+- [Slovenian Tourist Board · Bled to Bohinj cycle route](https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/39047-one-of-slovenia-s-most-scenic-cycling-routes-now-links-lake-bled-and-lake-bohinj)
+- [Promet · Current road conditions](https://www.promet.si/)
 
 :::faq
 ### Is there a cycle path from Bled to Bohinj?

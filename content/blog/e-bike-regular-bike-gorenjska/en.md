@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow's route and place data and its rules guide, and checked against those sources by Zyflow."
 ---
 
-E-bike or regular bike for a trip to Slovenia's Gorenjska? The answer depends on the climbs you plan, and on where you can charge. The valley rides here are gentle, but the loops and passes that make Gorenjska worth the trip climb hard. This post sets out the numbers from our routes, where charging is easy and where it is not, and a simple way to choose.
+A regular bike works well for Gorenjska’s gentler valley rides. Consider an e-bike for repeated climbs or a group with mixed fitness, provided you can charge it between rides. Compare the ascent on your hardest day with the distance to the next reliable socket.
 
 ## Look at the climb, not the distance
 

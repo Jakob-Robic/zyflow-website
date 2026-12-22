@@ -85,7 +85,7 @@ What to do: write the rides on the rental card itself, with a phone number to ca
 
 ## Check the cover before the first rental
 
-Renting bikes to guests can change what your insurance needs to cover. We have not checked the rules for your business and cannot give advice on it: whether you need extra cover is not confirmed yet and depends on your policy.
+Renting bikes to guests can change what your insurance needs to cover. Check with your insurer whether the policy covers rental bikes and guests using them.
 
 What to do: ask your insurer before the first rental, and write down what the guest signs for.
 

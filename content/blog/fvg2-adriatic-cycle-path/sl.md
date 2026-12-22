@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o poti in krajih, Zyflow pa ga je preveril z njimi."
 ---
 
-Jadranska kolesarska pot, Ciclovia del Mare Adriatico, sledi jadranski strani Furlanije - Julijske krajine od Milj ob slovenski meji do Lignana Sabbiadoro. Dolga je 155 km in ima le okoli 170 m vzpona: začneš ob morju, se nad obalo pri Devinu dvigneš na 89 m in se spustiš do lagun Gradeža in Marana. Na poti so Trst, Miramar, Tržič (Monfalcone), Gradež in rimski Oglej. Tu izveš, kako jo razdeliti in kje se ustaviti.
+Jadranska kolesarska pot FVG2 se začne v Miljah ob slovenski meji in vodi po Furlaniji - Julijski krajini do Lignana Sabbiadora. Dolga je 155 km in ima le okoli 170 m vzpona: začneš ob morju, se nad obalo pri Devinu dvigneš na 89 m in se spustiš do lagun Gradeža in Marana. Na poti so Trst, Miramar, Tržič (Monfalcone), Gradež in rimski Oglej. Tu izveš, kako jo razdeliti in kje se ustaviti.
 
 :::facts
 :::

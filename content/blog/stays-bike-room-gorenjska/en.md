@@ -91,7 +91,7 @@ High on Krvavec, above Cerklje. It is the one stay in our data for Gorenjska tha
 
 Guesthouse · in the Škofja Loka hills · secure storage
 
-A gostilna with rooms, listed with secure bike storage. The exact address is not confirmed yet; find it on the map in Zyflow, and check its website, blegos.eu.
+A gostilna with rooms, listed with secure bike storage. Locate it on the Zyflow map and confirm the address at blegos.eu.
 
 ## What to ask when you book
 

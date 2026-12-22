@@ -54,13 +54,13 @@ Luggage transfer for cycling is the one thing a tour operator does that is hard 
 
 Long routes with their own office often list transport services. The official site of the Alpe Adria Radweg has a Services page with trains, bike buses and shuttles. Of all of them, only one names luggage: the Rossetto Bike Shuttle, based in Tarvisio, which offers bike and luggage transport along the route every day of the year, for up to 8 bikes. Prices and the exact stretch are not on the page; you book by email.
 
-The official Parenzana site lists transfer and transport services and Bike&Bed hosts. Whether any of them move bags between stays is not confirmed yet.
+The official Parenzana site lists transfer and transport services and Bike&Bed hosts. Ask specifically for hotel-to-hotel luggage service.
 
 What to do: on a long route, start with its official Services page, then email the service with your dates, stays and bag count.
 
 ## Ask your hosts
 
-When you book a stay, ask whether they can arrange a transfer of your bags to the next one. Whether a given host does this is not confirmed yet in our data, so ask before you book the next night, not after.
+When you book a stay, ask whether they can arrange a transfer of your bags to the next one. Get confirmation from the host before booking the next night.
 
 Pick your stays first, along the line. On each [route page](/tours), stays are listed with the kilometre where you find them, so you can see which nights are close to the route. On the [Drava route](/tours/drava-cycle-route), for example, Maribor and Ptuj have the most choice.
 
@@ -87,7 +87,7 @@ What to do: lay out everything before you pack, then take a third away.
 
 ## Getting home with the bags
 
-At the end of a one-way trip, the bike, the bags and you have to get back together. Bike buses and shuttles at the end of the Alpe-Adria and the Parenzana take bikes; whether each one takes luggage as well, and how much, is not confirmed yet. Ask when you book. Our posts on [getting back from Grado](/blog/key:alpe-adria-getting-back-from) and on [bikes on buses](/blog/key:bikes-buses-flixbus-others) list them.
+At the end of a one-way trip, the bike, the bags and you have to get back together. For Alpe Adria and Parenzana bike shuttles, confirm luggage allowances separately from bike spaces. Ask when you book. Our posts on [getting back from Grado](/blog/key:alpe-adria-getting-back-from) and on [bikes on buses](/blog/key:bikes-buses-flixbus-others) list them.
 
 ## Plan it in Zyflow
 

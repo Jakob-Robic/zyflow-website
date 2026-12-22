@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov blejske turistične organizacije ter podatkov o krajih in poteh v Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Pitniki na Gorenjskem so, le vedeti moraš, kje. Večina mest za vodo v naših podatkih je v središčih krajev in ob jezerih, ne na vzponih. Seznam gre od kraja do kraja, po tistih, skozi katere pelješ na glavnih poteh, in pove, kaj o posameznem vemo. Javni pitniki so v hladnih mesecih pogosto zaprti, zato preberi opombe o sezoni.
+Bidone na Gorenjskem napolni v dolini, še preden zaviješ na daljši vzpon. Večina mest za vodo v naših podatkih je v središčih krajev in ob jezerih, ne na vzponih. Seznam gre od kraja do kraja, po tistih, skozi katere pelješ na glavnih poteh, in pove, kaj o posameznem vemo. Javni pitniki so v hladnih mesecih pogosto zaprti, zato preberi opombe o sezoni.
 
 Pitnik v naših podatkih je javna pipa ali vodnjak v krajih Zyflow, večinoma iz OpenStreetMap. Ali je vsak označen kot pitna voda, še ni potrjeno, zato ob pipi poglej, ali je tabla.
 

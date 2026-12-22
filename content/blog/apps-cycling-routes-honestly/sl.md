@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz spletnih strani posameznih aplikacij, Zyflow pa ga je z njimi preveril; Zyflow je naša aplikacija, zato njen del beri s tem v mislih."
 ---
 
-Katera aplikacija za kolesarske poti je najboljša za Slovenijo? Odvisno od opravila: risanje poti, sledenje po korakih, beleženje vožnje ali vedenje, kje se ustaviti na poti. Nobena aplikacija ne trdi, da vse štiri dela najbolje. Tu je, kaj komoot, Strava, Ride with GPS in Zyflow pravijo na svojih spletnih straneh in za katero opravilo je katera. Zyflow delamo mi, zato smo se držali tega, kar vsako podjetje pove o sebi, in označili, česar nismo mogli potrditi.
+Za načrtovanje trase in navigacijo primerjaj komoot in Ride with GPS, za beleženje voženj Stravo, za iskanje postankov ob poti pa Zyflow. Primerjava temelji na opisih ponudnikov. Preden izbereš aplikacijo, preveri še, katere funkcije potrebuješ brez mobilnega signala.
 
 ## Kako smo primerjali
 

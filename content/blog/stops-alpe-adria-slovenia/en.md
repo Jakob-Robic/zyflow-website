@@ -35,7 +35,7 @@ sources:
   - kind: desk-checked
     note: "Checked against Zyflow route data for the Alpe Adria Radweg, Zyflow town data for Villach, Tarvisio and Malborghetto Valbruna, alpe-adria-radweg.com and each place's own website on 19 Dec 2026."
   - kind: app-data
-    note: "Alpe Adria Radweg: 381 km Salzburg–Grado, 234 km in Austria and 171 km in Italy, no kilometres in Slovenia; Villach km 191, Tarvisio km 225; stops, repair and chargers by kilometre, from Zyflow signed-route data checked 30 Nov 2026."
+    note: "Alpe Adria Radweg: 381 km Salzburg–Grado, no kilometres in Slovenia; Villach km 191, Tarvisio km 225; stops, repair and chargers by kilometre, from Zyflow signed-route data checked 30 Nov 2026."
   - kind: app-data
     note: "Places to eat and stay, opening hours, distances from the route, water, repair and charging from Zyflow town pages for Villach, Tarvisio and Malborghetto Valbruna, read 19 Dec 2026."
   - kind: notes
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow route and town data and the places' own websites, and checked against them by Zyflow."
 ---
 
-Searching for Alpe Adria stops in Slovenia? First, a correction: the Alpe Adria Radweg does not cross Slovenia. It runs 381 km from Salzburg to Grado, 234 km in Austria and 171 km in Italy. Its closest stretch to Slovenia is from Villach over the border at Arnoldstein to Tarvisio and on to Pontebba, a few kilometres from Rateče and Kranjska Gora. This list covers the stops on that stretch, by kilometre, for riders who join from Slovenia or pass close to it.
+For food, repairs or charging near the Slovenian border, look along the Alpe Adria Radweg between Villach, Arnoldstein, Tarvisio and Pontebba. The route itself stays in Austria and Italy. From Kranjska Gora, head through Rateče to join it in Tarvisio.
 
 Kilometres count from Salzburg. "Off" is how far the place is from the route line. To reach the route from Kranjska Gora, see [Kranjska Gora to Villach by bike](/blog/key:kranjska-gora-villach).
 
@@ -74,13 +74,13 @@ A short stop south of Villach, the ruins of Burg Federaun stand a few hundred me
 
 E-bike charging · km 218 · 796 m off
 
-The last charger on the Austrian side, about 7 km before Tarvisio. Whether you can charge without buying something is not confirmed yet. The route crosses into Italy a few kilometres after Arnoldstein.
+The last charger on the Austrian side, about 7 km before Tarvisio. Ask whether charging requires a purchase. The route crosses into Italy a few kilometres after Arnoldstein.
 
 ## Ex Posta and Ristorante Italia, Tarvisio
 
 Restaurants · km 225 · about 10 m off
 
-[Tarvisio](/cycling/italy/tarvisio) lies at 754 m, and its restaurants line the route through town. Ex Posta and Ristorante Italia are both about 10 m off, with Italian and regional food. Their opening hours are not confirmed yet. Il Ristorantino is 50 m away.
+[Tarvisio](/cycling/italy/tarvisio) lies at 754 m, and its restaurants line the route through town. Ex Posta and Ristorante Italia are both about 10 m off, with Italian and regional food. Check opening hours before a meal detour. Il Ristorantino is 50 m away.
 
 ## Adriatico Ristorante, Tarvisio
 
@@ -92,7 +92,7 @@ The one in Tarvisio with hours we could confirm: Italian food and seafood, every
 
 Hotel · km 233 · 137 m off
 
-The closest bed to the route in Tarvisio. B&B Al Sentiero di Charly and B&B Al Buondì are about 300 and 340 m off, and Hotel Il Cervo about 440 m. Whether they have a locked bike room is not confirmed yet.
+The closest bed to the route in Tarvisio. B&B Al Sentiero di Charly and B&B Al Buondì are about 300 and 340 m off, and Hotel Il Cervo about 440 m. Ask about overnight bike storage before booking.
 
 Tarvisio has one public repair station and a bike shop, Baldan Sport. Two public chargers are marked for bikes.
 

@@ -6,7 +6,7 @@ title: Polnjenje e-koles okoli Bleda
 seoTitle: "Polnjenje e-kolesa na Bledu: kje priklopiš baterijo"
 description: "Kje napolniš e-kolo okoli Bleda: kamp ob jezeru, dve brezplačni vtičnici v gostilnah v Lescah in na Mostah ter hotel v Žirovnici."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: spot-list
 hubLevel: guide
@@ -26,7 +26,7 @@ hero:
   licence: cc-by-sa-2.0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Lake_Bled_and_Castle_(50209049471).jpg"
 facts:
-  bestSeason: Apr–Oct
+  bestSeason: april–oktober
   charge: Lesce in Moste, vtičnici Schuko
 sources:
   - kind: desk-checked
@@ -47,9 +47,18 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov o krajih v Zyflow, Zyflow ga je preveril z njimi."
 ---
 
-Polnjenje e-kolesa na Bledu je težje, kot bi pričakoval glede na to, koliko kolesarjev je tu. V naših podatkih mesta za polnjenje niso ob jezeru, ampak na robu kraja: eno je v kampu na zahodnem koncu jezera, ostala so nekaj kilometrov vzhodno, v Lescah, na Mostah in v Žirovnici. Seznam je za vse, ki z e-kolesom krožijo okoli jezera ali vozijo [Blejčanko](/sl/tours/blejcanka), vsi kraji pa so iz Zyflowovih podatkov o krajih. Nobenega še nismo preverili na licu mesta, zato preberi opombe pri vsakem.
+Na Bledu polnjenje e-koles navaja Kamp Bled. Če tam ne prenočuješ, prej vprašaj za dovoljenje. Na [Blejčanki](/sl/tours/blejcanka) ali v bližini trase lahko preveriš še Gala In v Lescah in MANU v Mostah. Za obe restavraciji imamo podatek o brezplačni vtičnici Schuko. Vzemi svoj polnilnik in se pred prihodom dogovori za uporabo, saj lokacij nismo preverili na terenu.
 
 Razdalje so zračne, merjene od središča Bleda, zato je vožnja malo daljša.
+
+## Kje v okolici Bleda lahko priklopiš polnilnik?
+
+| Postanek | Po podatkih Zyflow | Kaj preveri pred potjo |
+| --- | --- | --- |
+| Gala In, Lesce | Brezplačna vtičnica Schuko | Odpiralni čas in ali je potrebno naročilo |
+| MANU, Moste | Brezplačna vtičnica Schuko | Ali bo vtičnica ob prihodu prosta |
+| Kamp Bled | Polnjenje v kampu | Dostop za dnevne obiskovalce in cena |
+| Trivrh, Žirovnica | Polnjenje in varna hramba | Ali je polnjenje na voljo samo gostom hotela |
 
 ## Kamp Bled
 
@@ -100,6 +109,10 @@ Naši podatki na samem bregu jezera ne kažejo javne polnilnice za e-kolesa. Bat
 V naših podatkih blizu Bleda še ni kavarne z vtičnico za kolesarje. Če zanjo veš, piši na support@zyflow.eu. Če je kraj tvoj, ga [dodaj v Zyflow](/sl/business/places).
 
 Preberi še: [Kje napolniti e-kolo na poti](/blog/key:charging-e-bike-way) in [Blejčanka: krog okoli Bleda](/blog/key:blejcanka-loop-around-bled).
+
+## Uporabne povezave
+
+- [Bosch · Vodnik za baterije in polnjenje e-koles (PDF v angleščini)](https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Akku_Guide/Akku_Guide/Bosch-eBike-Battery-Guide-EN-US.pdf)
 
 :::faq
 ### Kje lahko napolnim e-kolo na Bledu?

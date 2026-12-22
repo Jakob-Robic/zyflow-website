@@ -372,3 +372,56 @@ test("titles of 35 characters or more and descriptions of 110 to 160 on town, ro
     assert.ok(description.length >= 110 && description.length <= 160, `${rel}: description ${description.length} characters: ${description}`);
   }
 });
+
+test("contextual links resolve to public same-language pages and both legal hubs are reachable", () => {
+  const pages = new Map(indexable().map(({ html }) => {
+    const url = new URL(html.match(/<link rel="canonical" href="([^"]+)"/)[1]);
+    return [url.pathname, { html, lang: html.match(/<html lang="([^"]+)"/)[1] }];
+  }));
+  const linkedStories = new Set();
+  for (const [source, { html, lang }] of pages) {
+    assert.ok(!html.includes("<!-- RIDE_LINKS -->"), source);
+    const main = html.split("<main>")[1]?.split("</main>")[0] || "";
+    const block = main.match(/<section class="ride-links[^"]*">([\s\S]*?)<\/section>/)?.[1];
+    if (block) {
+      assert.match(block, /<a href="[^"]+">[^<]+<\/a>/);
+      for (const [, href] of block.matchAll(/<a href="([^"]+)"/g)) {
+        assert.notEqual(source, href);
+        assert.equal(pages.get(href)?.lang, lang, source + " → " + href);
+        assert.equal(main.split('href="' + href + '"').length, 2, source + " → " + href);
+        if (!source.includes("/blog/")) linkedStories.add(href);
+      }
+    }
+    if (/^\/(guides|sl\/vodniki)\//.test(source)) {
+      for (const [, href] of main.matchAll(/<a href="(\/[^"]*\/blog\/[^"]+|\/blog\/[^"]+)"/g)) {
+        assert.equal(pages.get(href)?.lang, lang, source + " → " + href);
+        linkedStories.add(href);
+      }
+    }
+  }
+  for (const prefix of ["", "/sl"]) {
+    const home = pages.get(prefix || "/").html;
+    assert.ok(home.includes('href="' + prefix + '/legal"'));
+    assert.match(home, /class="ride-links ride-links--compact"/);
+  }
+  const { getCatalog } = require("./blog");
+  for (const post of getCatalog().posts) {
+    if (post.status !== "published" || post.datePublished > "2026-12-28") continue;
+    const url = (post.lang === "sl" ? "/sl" : "") + "/blog/" + post.slug;
+    assert.ok(linkedStories.has(url), "No contextual link to " + url);
+  }
+});
+
+test("Journal comparisons identify the sample ride and keep K21 consistent", () => {
+  for (const [prefix, slug, label, climb] of [
+    ["", "kranjska-gora-cycling", "Example ride", "dom-pod-storzicem-by-bike"],
+    ["sl/", "kolesarske-poti-kranjska-gora", "Primer ture", "dom-pod-storzicem-s-kolesom"],
+  ]) {
+    const comparison = read(prefix + "blog/" + slug + ".html");
+    assert.ok(comparison.includes("<dt>" + label + "</dt>"));
+    assert.ok(comparison.includes('class="post-table"') && comparison.includes("<table>"));
+    const article = read(prefix + "blog/" + climb + ".html");
+    assert.ok(article.includes("visit-trzic.com/sl/poti/kolesarske-poti/k21-dom-pod-storzicem"));
+    assert.ok(article.includes("<dd>650 m</dd>"));
+  }
+});

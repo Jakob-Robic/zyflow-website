@@ -4,9 +4,9 @@ translationKey: trzic-jezersko
 slug: trzic-to-jezersko-by-bike
 title: Tržič to Jezersko in one day
 seoTitle: "Tržič to Jezersko cycling: one-way forest ride"
-description: "Tržič to Jezersko by mountain bike: 28 km one way on forest roads, a climb to about 1,560 m by the border, and a lift home to plan."
+description: "Check the fallen-tree warning from Visit Tržič before planning this 28 km one-way mountain bike ride from Tržič to Spodnje Jezersko."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -55,14 +55,12 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Tržič's route notes, our GPX of the route and Zyflow places, and checked against them by Zyflow."
 ---
 
-The Tržič to Jezersko cycling route takes you from one valley to the next on forest roads: 28 km one way, with a long climb to a saddle right by the Austrian border and a descent past the old Pečovnik guard post to Spodnje Jezersko. Visit Tržič lists it as a mountain bike route, very demanding in places. It ends in Jezersko, not back in Tržič, so the ride home is part of the plan.
+**Fallen trees on the route.** On 18 December 2026, [Visit Tržič](https://visit-trzic.com/sl/poti/kolesarske-poti/k16-trzic-jezersko) advised against riding this route. Choose another ride until you can confirm the way is clear.
+
+This is a demanding 28 km mountain bike ride from Tržič to Spodnje Jezersko. Forest roads climb towards the Austrian border before the descent past the old Pečovnik guard post. Arrange a lift home or an overnight stay before tackling this one-way route.
 
 :::facts
 :::
-
-## Check the route first
-
-Visit Tržič's page for this route says fallen trees make it hard to get through, and advises against riding it for now (read on 18 December 2026). When the route will be clear again is not confirmed yet. Read their page before you plan the day, and do not count on getting through until it no longer carries the warning.
 
 ## Before you go
 
@@ -89,14 +87,14 @@ Then comes just under 5 km of climbing on the road before you leave it. Look for
 
 You are now very close to the border. Follow the forest path that crosses the slope towards Pečovnik. Do not take the marked path down to the right towards Jezersko. You join a better track towards Dolga njiva, then turn right down to the remains of the Pečovnik guard post.
 
-A forest road starts there. It takes you past an old tufa quarry and down to Spodnje Jezersko, where the route ends at about 990 m. Lovska koča Stanič, a hunters' hut, sits by the route about 2 km after the top, and our data has a water point beside it. Whether it runs all season is not confirmed yet.
+A forest road starts there. It takes you past an old tufa quarry and down to Spodnje Jezersko, where the route ends at about 990 m. Lovska koča Stanič, a hunters' hut, sits by the route about 2 km after the top, and our data has a water point beside it. Carry enough water for the descent in case the tap is dry.
 
 ## Where to stop
 
-- **Brodar, Tržič.** A café a few minutes from the start, for before you go. Bike parking is not confirmed yet.
+- **Brodar, Tržič.** A café a few minutes from the start, for before you go.
 - **Dovžanova soteska.** The gorge at kilometre 3, with a viewpoint on the road. A sight, not a food stop.
-- **Gostišče Kanonir.** A restaurant with rooms, about 1.3 km from where the route ends. Opening times and bike parking are not confirmed yet.
-- **Kmetija Olipje.** A farm stay by the line on the last kilometre, if you want to sleep in Jezersko. Bike storage is not confirmed yet.
+- **Gostišče Kanonir.** A restaurant with rooms, about 1.3 km from where the route ends. Check meal times and bike parking before you arrive.
+- **Kmetija Olipje.** A farm stay by the line on the last kilometre, if you want to sleep in Jezersko. Confirm overnight bike storage when booking.
 
 Staying the night? The next day you can ride the [Jezerski vrh loop](/tours/jezerski-vrh) from Zgornje Jezersko: 18.2 km and 457 m to the old border crossing and Ankova planina. For a shorter climb from Tržič, the [Ljubelj pass](/tours/k35-prelaz-ljubelj) is 26 km there and back. More rides in the region are on [cycling in Gorenjska](/cycling/gorenjska).
 

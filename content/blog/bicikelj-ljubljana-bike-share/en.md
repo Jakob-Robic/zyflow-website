@@ -45,7 +45,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Ljubljana and the Slovenian Tourist Board, and checked against those sources by Zyflow."
 ---
 
-Ljubljana's bike share, Bicikelj (written BicikeLJ by the city), is the cheapest way to get around the centre on two wheels: the first hour of every ride is free. The catch is that you have to register online before your first ride, and there is a card deposit. This post walks through it step by step, using the city's own visitor pages, so you know what to expect before you stand at a terminal.
+Ljubljana's bike share, Bicikelj (written BicikeLJ by the city), includes the first hour of each ride free after registration. The catch is that you have to register online before your first ride, and there is a card deposit. This post walks through it step by step, using the city's own visitor pages, so you know what to expect before you stand at a terminal.
 
 ## Step 1: register online first
 
@@ -71,7 +71,7 @@ The stations are in and around the city centre. Each has a terminal that shows h
 4. Choose the number of the bike you want and confirm.
 5. Press the button on top of the stand to release the bike.
 
-Check the bike before you ride: brakes, tyres and the bell. A full list of stations is on bicikelj.si. How many stations there are, and whether the system runs all winter, are not confirmed yet.
+Check the bike before you ride: brakes, tyres and the bell. A full list of stations is on bicikelj.si. Check the station map for operating locations, especially in winter.
 
 ## Step 4: keep rides under an hour
 
@@ -96,7 +96,7 @@ If you have your own bike and it needs fixing, see [bike repair shops in Ljublja
 
 ## Riding further: e-bikes around Ljubljana
 
-Bicikelj is for the city. For the towns around it, there is bicikEL, an e-bike share for the Ljubljana urban region that started in September 2026. Its first municipalities include Medvode, Trzin, Komenda, Škofljica and Dol pri Ljubljani, and you rent through the Nomago app or the Urbana card. A yearly subscription costs 25 euros, according to the Slovenian Tourist Board. It links to e-bike rental in Ljubljana. Which stations it has in the city is not confirmed yet.
+Bicikelj is for the city. For the towns around it, there is bicikEL, an e-bike share for the Ljubljana urban region that started in September 2026. Its first municipalities include Medvode, Trzin, Komenda, Škofljica and Dol pri Ljubljani, and you rent through the Nomago app or the Urbana card. A yearly subscription costs 25 euros, according to the Slovenian Tourist Board. It links to e-bike rental in Ljubljana. Check the operator’s map for local stations.
 
 ## Plan the ride in Zyflow
 

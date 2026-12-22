@@ -2,11 +2,11 @@
 status: published
 translationKey: locanka
 slug: locanka-cycling-route
-title: "Ločanka: start, parking, how long"
+title: "Ločanka from Kranj via Škofja Loka"
 seoTitle: "Ločanka cycling route from Kranj: start, time, stops"
 description: "Ločanka is a 64 km ride from Kranj to Škofja Loka and back, with 930 m of climbing: where it starts, how long it takes and where to stop."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -50,18 +50,18 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Kranj's route notes and Zyflow route data, and checked against them by Zyflow."
 ---
 
-The Ločanka cycling route is a 64 km loop from Kranj to Škofja Loka and back, with 930 m of climbing. It is one of the rides in Kranj's route network, Kranjska kolesarska roža, and it climbs more for every kilometre than its neighbour [Blejčanka](/tours/blejcanka). This guide covers where Ločanka starts, where to park, how long to give it and where to stop for food.
+Allow four to five hours of riding plus stops for Ločanka, a 64 km loop from central Kranj via Škofja Loka. With 930 m of ascent, it has more climbing per kilometre than neighbouring [Blejčanka](/tours/blejcanka). Both belong to Kranj’s network of cycling loops, the Kranjska kolesarska roža.
 
 :::facts
 :::
 
 ## Before you go
 
-- **Start and finish.** The route starts and ends in the centre of Kranj. The exact start point and the best car park are not confirmed yet.
+- **Start and finish.** The route starts and ends in the centre of Kranj. Choose your meeting point and parking in advance as the route description doesn’t specify a car park.
 - **Time.** Give it the whole day. At an easy touring pace, 64 km with 930 m of climbing is four to five hours of riding before stops (our estimate, not timed yet).
 - **Bike.** The route is on roads, so a road bike, a gravel bike or an e-bike all work. On an e-bike, plan the battery for the long climb to Stari vrh.
 - **Season.** April to October. Stari vrh is a ski area, so expect cold air on the descent outside summer.
-- **Water and food.** Škofja Loka, about halfway, is the natural lunch stop. Water points on the climbs are not confirmed yet.
+- **Water and food.** Škofja Loka, about halfway, is the natural lunch stop. Fill your bottles in town before the climbs.
 
 ## Kranj to Sedlo
 
@@ -79,12 +79,12 @@ On an e-bike this is where the battery goes. Ride it in a low assist mode and ke
 
 After Stari vrh the route comes down to Škofja Loka, one of the best preserved medieval towns in Slovenia, with Loka Castle above the old centre. This is the place for a long lunch.
 
-Crngrob church and Visoko Manor are the other two sights on the route (which of them comes before Škofja Loka and which after is not confirmed yet). From Škofja Loka, quieter Gorenjska roads take you back to Kranj. For more rides in the region, see [cycling in Gorenjska](/cycling/gorenjska).
+Look for Crngrob church and Visoko Manor along the route. From Škofja Loka, quieter Gorenjska roads take you back to Kranj. For more rides in the region, see [cycling in Gorenjska](/cycling/gorenjska).
 
 ## Where to stop
 
-- **Škofja Loka old town.** Kavarna Homan and Kavarna Vahtnica are on the old square, and Gostilna Kašča and pr' Pepet are a short walk away. Bike parking at each is not confirmed yet.
-- **Crngrob.** A stop for the church, not for food. Whether there is water here is not confirmed yet.
+- **Škofja Loka old town.** Kavarna Homan and Kavarna Vahtnica are on the old square, and Gostilna Kašča and pr' Pepet are a short walk away. Bring a lock as we haven’t verified racks at these stops.
+- **Crngrob.** A stop for the church, not for food. Fill up before you arrive.
 - **Kranj, at the finish.** The old town has cafés and restaurants within a few minutes of the start, including Kavka kava bar and Stari Mayr.
 
 Open Ločanka in Zyflow to see these places on the map and to plan the battery for Stari vrh.
@@ -94,9 +94,13 @@ Read next: [A cycling weekend in Gorenjska](/blog/key:gorenjska-weekend) and [E-
 :::tour-cards locanka
 :::
 
+## Further reading
+
+- [Visit Kranj · Ločanka](https://www.visitkranj.com/aktivni-oddih/kranjska-kolesarska-roza/locanka/)
+
 :::faq
 ### Where does Ločanka start?
-In the centre of Kranj. The route crosses the Kokra canyon bridge and Delavski most before it leaves town. The exact start point is not confirmed yet.
+In the centre of Kranj. The route crosses the Kokra canyon bridge and Delavski most before it leaves town.
 ### How long does Ločanka take?
 Most riders should give it a full day. The 64 km and 930 m of climbing take four to five hours of riding at an easy pace, plus lunch in Škofja Loka.
 ### Is Ločanka hard?

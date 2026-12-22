@@ -53,7 +53,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov poti Visit Tržič, podatkov PZS o kočah v krajih Zyflow in strani Zyflow o poteh, Zyflow pa ga je preveril z njimi."
 ---
 
-Koče s kolesom? Nad Tržičem so štiri planinske koče na koncu označenih kolesarskih poti: Koča na Ljubelju ob stari prelaški cesti, Dom na Kofcah pod grebenom Košute, Koča na Dobrči na gorenjskem balkonu in Dom pod Storžičem v Lomski dolini. Vse štiri poti se začnejo v Tržiču in jih navaja Visit Tržič. Pri vsaki koči so nadmorska višina, dnevi odprtja po podatkih Planinske zveze Slovenije in kaj od tebe zahteva vzpon.
+Iz Tržiča lahko s kolesom obiščeš Kočo na Ljubelju, Dom na Kofcah, Kočo na Dobrči ali Dom pod Storžičem. Pred izbiro primerjaj skupni vzpon, podlago in čas vožnje. Če načrtuješ kosilo, preveri še, ali je koča na dan izleta odprta.
 
 Večina koč ni odprta vsak dan. Preden se odpraviš, preveri dneve odprtja spodaj: koča je navadno edini kraj za hrano na vrhu. Za kavo v mestu pred vožnjo preberi [kavarne okoli Tržiča](/blog/key:coffee-stops-around-trzic).
 

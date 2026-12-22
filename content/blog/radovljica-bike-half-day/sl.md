@@ -6,7 +6,7 @@ title: Radovljica s kolesom za pol dneva
 seoTitle: "Kolesarjenje Radovljica: tri poldnevne ture"
 description: "Kolesarjenje v Radovljici za pol dneva: na jug do kovaške Krope, na zahod do Blejskega jezera ali na sever v Begunje, s postanki v starem jedru."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -27,9 +27,10 @@ hero:
   licence: cc-by-sa-4.0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Radovljica_Gradi%C5%A1ka_pot_SW-Blick_auf_Save_und_Julische_Alpen_10042017_7432.jpg"
 facts:
+  exampleRide: Bled–Podblica
   distanceKm: 22
   climbM: 470
-  bestSeason: Apr–Oct
+  bestSeason: april–oktober
   eat: Staro jedro Radovljice in Kropa
 sources:
   - kind: desk-checked
@@ -56,7 +57,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov o poteh, krajih in mestih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Kolesarjenje v Radovljici se lepo izide v pol dneva. Radovljica stoji na terasi nad Savo nekaj kilometrov od Bleda, s srednjeveškim starim jedrom v središču, skozi njo pa pelje več označenih poti. S starega trga lahko pelješ na jug do kovaške Krope, na zahod do Blejskega jezera ali na sever pod Karavanke v Begunje. Tu so tri ture s postanki za vsako.
+Za poldnevni izlet iz Radovljice začni na starem mestnem trgu in izberi eno od označenih poti proti Savi ali Bledu. Radovljica stoji na terasi nad Savo nekaj kilometrov od Bleda, s srednjeveškim starim jedrom v središču, skozi njo pa pelje več označenih poti. S starega trga lahko pelješ na jug do kovaške Krope, na zahod do Blejskega jezera ali na sever pod Karavanke v Begunje. Tu so tri ture s postanki za vsako.
 
 :::facts
 :::
@@ -108,6 +109,10 @@ V Lescah je Slaščičarna Lincer 10 m od Savske kolesarske poti. Odpiralni čas
 
 :::tour-cards blejcanka k42-roznovenska
 :::
+
+## Uporabne povezave
+
+- [Radol’ca · Kolesarska vozlišča](https://www.radolca.si/sl/aktivnosti/kolesarjenje/kolesarska-vozlisca-radovljica)
 
 :::faq
 ### Kaj lahko iz Radovljice prevozim v pol dneva?

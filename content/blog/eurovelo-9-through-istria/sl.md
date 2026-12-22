@@ -51,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani EuroVelo in podatkov Zyflow o poti in krajih, Zyflow pa ga je preveril z njimi."
 ---
 
-EuroVelo 9 v Istri je zadnji del poti od Baltika do Jadrana, Istro pa prečka od severa proti jugu. Začneš v Bujah blizu slovenske meje, pelješ v notranjost skozi Grožnjan, Oprtalj in Buzet, za Pazinom zaviješ proti jugu in končaš ob morju v Pulju. Dolga je 125 km, z okoli 1.040 m vzpona in prav toliko spusta, zato je to razgibana tura, ne obalna pot. Tu izveš, kako jo razdeliti, kje zmanjka vode in kje se ustaviti.
+Istrski odsek poti EuroVelo 9 vodi iz Buj do Pulja po notranjosti polotoka. Začneš v Bujah blizu slovenske meje, pelješ v notranjost skozi Grožnjan, Oprtalj in Buzet, za Pazinom zaviješ proti jugu in končaš ob morju v Pulju. Dolga je 125 km, z okoli 1.040 m vzpona in prav toliko spusta, zato je to razgibana tura, ne obalna pot. Tu izveš, kako jo razdeliti, kje zmanjka vode in kje se ustaviti.
 
 :::facts
 :::

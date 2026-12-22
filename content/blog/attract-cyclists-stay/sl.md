@@ -25,7 +25,7 @@ hero:
   credit: Zyflow
   licence: own
 facts:
-  bestSeason: May–Jun, Sep
+  bestSeason: maj–junij, september
 sources:
   - kind: desk-checked
     note: "Preverjeno po živih straneh Zyflow /sl/business, /sl/business/stays in /sl/business/faq ter podatkih o krajih Zyflow, 19. 12. 2026."
@@ -43,7 +43,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz poslovnih strani in podatkov o krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Kako privabiti kolesarje v svojo nastanitev? Začni pri tem, kaj postelja naredi za kolo: varno mesto čez noč, vtičnico za baterijo, orodje za hitro popravilo in turo, ki se začne pred vrati. Če to ponujaš, je naloga, da to pokažeš tam, kjer kolesarji načrtujejo. Zapis je za hotele, gostišča, hostle in kampe. Vse, kar tu piše o Zyflow, je z naših [poslovnih strani za nastanitve](/sl/business/stays).
+Gostu že pred rezervacijo pokaži, kam bo čez noč zaklenil kolo, kje bo napolnil baterijo in na katero turo se lahko odpravi izpred vrat. V opisu nastanitve dodaj fotografijo kolesarnice in povej, ali je treba prostor rezervirati. Naše možnosti za predstavitev ponudbe najdeš na [strani za nastanitve](/sl/business/stays).
 
 ## Ponudi osnove za kolo
 

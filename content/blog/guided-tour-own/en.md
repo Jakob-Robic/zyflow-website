@@ -44,7 +44,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow's guides and route data, and checked against those sources by Zyflow."
 ---
 
-A guided cycling tour in Slovenia, or one you plan yourself? The question is less about the riding than about who does the work in between: the beds, the luggage, the way back and the day it rains. This post sets out what each choice leaves to you, what to ask a tour operator, and which pieces you book yourself if you go alone. We do not rate or list operators here, and no prices are quoted, because we have not checked them.
+Choose a guided cycling tour in Slovenia if you want help on the road and a set itinerary. Plan your own trip for flexibility over daily distances and where to stay. Either way, check who handles luggage, the journey home and changes when bad weather closes a route.
 
 ## Decide what to hand over
 

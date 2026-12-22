@@ -53,13 +53,13 @@ Brda and Collio cycling means riding one wine country split by a border: Brda on
 
 ## Before you go
 
-- **The route.** Bimobis is an international road route of 144 km, and 25 km of it run through Brda. It takes its name from a Slovenia–Italy cross-border project behind the Bike Alpe Adria route network. The climb over the Brda stretch is not confirmed yet, so read the profile in Zyflow before you set off.
+- **The route.** Bimobis is an international road route of 144 km, and 25 km of it run through Brda. It takes its name from a Slovenia–Italy cross-border project behind the Bike Alpe Adria route network. Read the profile for the Brda section before setting off as we couldn’t isolate its total ascent.
 - **Bike.** Bimobis is a road route, so a road bike, a gravel bike or an e-bike all work. The Collio loops from Gorizia include one marked for mountain bikes.
 - **Water.** Six of Brda's public water points are within 150 m of a signed route, so you can refill as you go.
 - **Repairs.** Brda has no public repair stand. The nearest bike shop is Cicli Buz in Gorizia, 8.4 km away. Carry a tube and a pump.
 - **E-bikes.** Brda has one public charger. Turistična kmetija Štanfel in Podsabotin lets cyclists charge and store e-bikes, so plan your top-up there.
 - **Border.** The ride crosses between Slovenia and Italy. Carry an ID card or passport.
-- **Season.** For Slovenia in general, our guide to [the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia) points to late May, June and September. The best months for Brda itself are not confirmed yet.
+- **Season.** For Slovenia in general, our guide to [the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia) points to late May, June and September. Check the local forecast for the vineyard roads.
 
 ## Podsabotin: where you enter Brda
 
@@ -78,7 +78,7 @@ Medana is the place to time your lunch. Two kitchens sit within 25 m of Bimobis 
 - **Ošterija Klinec.** A family inn since 1918, cooking seasonal local food with organic wine from its own cellar. Open Friday to Monday only.
 - **Vino Modana.** A wine bar and kitchen, mostly fish and shellfish, known for its mussels, with prosciutto, salami and local cheese.
 
-Close by, the Bužinel wine estate runs a restaurant 24 m from the route and sells its own wine. Opening hours for Vino Modana and Bužinel are not confirmed yet.
+Close by, the Bužinel wine estate runs a restaurant 24 m from the route and sells its own wine. Confirm opening hours at Vino Modana and Bužinel before visiting.
 
 ## Over to the Collio
 
@@ -104,7 +104,7 @@ For a flatter ride, Amare in bici n. 1 runs 33 km to Cormons with less than 100 
 - **Hotel Gredič.** Rooms inside Gredič castle, 780 m off.
 - **Turistična kmetija Breg.** A tourist farm on a hill above the Idrija river, 146 m from the local route La valle dello Judrio.
 
-Whether each place has a locked bike room is not confirmed yet. Ask when you book. For more around the area, see the [Brda town page](/cycling/brda). If the Karst is next on your list, read [the Karst by bike](/blog/key:karst-bike).
+Ask about locked bike storage when booking. Ask when you book. For more around the area, see the [Brda town page](/cycling/brda). If the Karst is next on your list, read [the Karst by bike](/blog/key:karst-bike).
 
 :::faq
 ### Can you cycle from Brda into the Collio?

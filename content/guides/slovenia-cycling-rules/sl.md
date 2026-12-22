@@ -78,6 +78,8 @@ Pred odhodom preveri luči: brez luči ali odsevnikov je globa 40 evrov. Brez
 čelade do 18. leta je 120 evrov, za otroka pa plača starš, skrbnik ali
 spremljevalec.
 
+[Prometna pravila za kolesarje in otroke](/sl/blog/kolesarska-pravila-na-cesti).
+
 ## Z električnim kolesom
 
 Ima pedala, motor do 0,25 kW in pomoč, ki se izklopi pri 25 km/h? Potem je po
@@ -90,6 +92,8 @@ kolesarje. Po gozdnih in javnih cestah smeš voziti. Po vlakah in drugih poteh
 le, če so označene za kolesarje. Neoznačene steze niso dovoljene, globa pa je
 od 300 do 600 evrov.
 
+[Kje lahko kolesariš v slovenskih gozdovih](/sl/blog/gozd-s-kolesom-pravila).
+
 ## Z nosilcem na avtu
 
 Pred odhodom vzemi v roke meter. V Sloveniji sme tovor segati do 1,5 m čez
@@ -101,5 +105,7 @@ luči, mora imeti svoje.
 Greš v Italijo? Vzemi večjo tablo. Tam jo potrebuje vsak tovor, ki sega čez
 zadnji del vozila: odsevno, veliko najmanj 2.500 cm², torej 50 × 50 cm, z
 rdeče-belimi progami. Brez nje je globa od 87 do 344 evrov.
+
+[Kdaj potrebuješ opozorilno tablo za nosilec koles](/sl/blog/opozorilna-tabla-nosilec-koles).
 
 To je povzetek, ne pravni nasvet.

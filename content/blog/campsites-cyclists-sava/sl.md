@@ -52,7 +52,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz spletnih strani kampov, Visit Ljubljana ter podatkov o krajih in poteh v Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Iščeš kamp ob Savi za kolesarski izlet? Skozi Gorenjsko vodita ob Savi dve kolesarski poti: [pot Rateče–Ljubljana](/sl/tours/d2-ratece-ljubljana) ob Savi Dolinki in naprej do Ljubljane ter [pot Lesce–Bohinj](/sl/tours/g2-lesce-most-na-soci) ob Savi Bohinjki. Seznam gre z vodo navzdol in zajema kampe iz naših podatkov, ki so blizu ene od teh tras, ter kaj kateri po svojih navedbah ponuja kolesarjem. Kilometri so izmerjeni na naših trasah, zato so približni.
+Kamp ob Savi izberi glede na dolino, po kateri kolesariš. Ob Savi Dolinki sledi [poti iz Rateč proti Ljubljani](/sl/tours/d2-ratece-ljubljana), ob Savi Bohinjki pa [poti iz Lesc v Bohinj](/sl/tours/g2-lesce-most-na-soci). Kampi so razvrščeni v smeri rečnega toka. Razdalje so približne in izmerjene po naših trasah.
 
 Kampiranje na divje je druga zgodba: preden ga načrtuješ, preberi [kampiranje na prostem v Sloveniji: pravila](/blog/key:wild-camping-slovenia-rules).
 

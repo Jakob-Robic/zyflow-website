@@ -62,7 +62,7 @@ Ledina is on the edge of the centre. Outdoor Galaxy is also on the tourist board
 
 Active Slovenia Travel · Industrijska cona 1 · Sunny Side Cycling · Mala vas 17
 
-Both are listed for rental in Bovec. Sunny Side Cycling is the one with cycling in its name. Which bikes each rents is not confirmed yet.
+Both are listed for rental in Bovec. Sunny Side Cycling is the one with cycling in its name. Ask which models and sizes are available on your date.
 
 ## In Čezsoča
 
@@ -74,7 +74,7 @@ Prijon Sport Center · Čezsoča 12b · Soča Experience · Čezsoča 129 · So�
 
 TOP Rafting · Žaga 151 · Hotel Boka · Žaga 156a
 
-Žaga is down the valley towards Kobarid, about 5 km from Bovec. TOP Rafting is on the tourist board's rental list, and our data lists bike rental at Hotel Boka next door. Whether Hotel Boka rents to non-guests is not confirmed yet.
+Žaga is down the valley towards Kobarid, about 5 km from Bovec. TOP Rafting is on the tourist board's rental list, and our data lists bike rental at Hotel Boka next door. Day visitors should check access with Hotel Boka.
 
 ## Down the valley: Kobarid and Tolmin
 

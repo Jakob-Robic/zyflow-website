@@ -6,7 +6,7 @@ title: "Tržičanka: krog iz Kranja v Tržič"
 seoTitle: "Tržičanka s kolesom: krog iz Kranja čez gorenjski balkon"
 description: "Tržičanka je 68 km dolg krog iz Kranja v Tržič in nazaj po gorenjskem balkonu: kako zahtevna je v resnici in kako si jo olajšaš."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,8 +29,8 @@ hero:
 facts:
   distanceKm: 68
   climbM: 850
-  difficulty: intermediate
-  bestSeason: Apr–Oct
+  difficulty: srednje zahtevna
+  bestSeason: april–oktober
   eat: Staro mestno jedro Tržiča
 sources:
   - kind: desk-checked
@@ -55,7 +55,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa poti Visit Kranj ter podatkov o poti in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-[Tržičanka](/sl/tours/trzicanka) je kranjski kolesarski krog, ki te pelje na sever, pod Karavanke. Iz Kranja gre 68 km do starega obrtniškega Tržiča in nazaj po gorenjskem balkonu, mimo Begunj in Brezij. Pogosto jo iščejo kot lahek krog. Ni lahka: naši podatki jo uvrščajo med srednje zahtevne, z 850 m vzpona. Tu izveš, kaj te čaka in kako si dan olajšaš.
+[Tržičanka](/sl/tours/trzicanka) je srednje zahteven krog iz Kranja do Tržiča in nazaj skozi Begunje in Brezje. V 68 km nabereš 850 m vzpona. Če iščeš lažjo vožnjo, pred odhodom preveri, kateri del kroga lahko izpustiš.
 
 :::facts
 :::
@@ -98,6 +98,10 @@ Odpri [pot Tržičanka](/sl/tours/trzicanka) v Zyflow, da imaš kavarno v Trži�
 
 :::tour-cards trzicanka k52-pot-treh-zvonov
 :::
+
+## Uporabne povezave
+
+- [Visit Kranj · Tržičanka](https://www.visitkranj.com/aktivni-oddih/kranjska-kolesarska-roza/trzicanka/)
 
 :::faq
 ### Je Tržičanka lahka tura?

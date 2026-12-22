@@ -45,7 +45,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Visit Novo mesto ter podatkov o poteh in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Novo mesto s kolesom pomeni vožnjo ob Krki. Mesto leži v ozkem okljuku reke na jugovzhodu Slovenije, skozenj pa pelje Kolesarska pot med zdravilišči, od Dolenjskih Toplic do Otočca, kjer lahko prespiš v gradu. Od začetka poti do gradu je po naši trasi okoli 23 km mirne vožnje z nekaj postanki ob vodi. Dve stvari moraš vedeti vnaprej: pitne vode je malo, javne polnilnice za e-kolo pa v mestu ni.
+Za izlet ob Krki skozi Novo mesto izberi odsek med Dolenjskimi Toplicami in Otočcem. Mesto leži v ozkem okljuku reke na jugovzhodu Slovenije, skozenj pa pelje Kolesarska pot med zdravilišči, od Dolenjskih Toplic do Otočca, kjer lahko prespiš v gradu. Od začetka poti do gradu je po naši trasi okoli 23 km mirne vožnje z nekaj postanki ob vodi. Dve stvari moraš vedeti vnaprej: pitne vode je malo, javne polnilnice za e-kolo pa v mestu ni.
 
 :::facts
 :::

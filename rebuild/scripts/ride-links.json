@@ -1,0 +1,81 @@
+{
+  "town-villach": [
+    [
+      "town-hermagor",
+      "Hermagor on the Gailtal Radweg",
+      "Šmohor ob kolesarski poti po Ziljski dolini"
+    ],
+    [
+      "town-klagenfurt",
+      "Klagenfurt via the Ossiacher See Radweg",
+      "v Celovec po kolesarski poti mimo Osojskega jezera"
+    ],
+    [
+      "town-poertschach",
+      "Pörtschach on the Wörthersee Radweg",
+      "Pörtschach ob Vrbskem jezeru"
+    ]
+  ],
+  "town-velden": [
+    [
+      "town-klagenfurt",
+      "Klagenfurt at the eastern end of the lake",
+      "Celovec na vzhodnem koncu jezera"
+    ]
+  ],
+  "blog-post-kranjska-gora-villach": [
+    [
+      "town-finkenstein",
+      "Finkenstein and Lake Faak",
+      "Bekštanj in Baško jezero"
+    ],
+    [
+      "town-velden",
+      "Velden on Lake Wörthersee",
+      "Vrba ob Vrbskem jezeru"
+    ],
+    [
+      "town-kranjska-gora",
+      "where to start in Kranjska Gora",
+      "izhodišča v Kranjski Gori"
+    ]
+  ],
+  "blog-post-charging-stops-bled": [
+    [
+      "town-bled",
+      "places to stop in Bled",
+      "postanki na Bledu"
+    ]
+  ],
+  "town-ljubljana": [
+    [
+      "signed-route-d2-ljubljana-brezice",
+      "Sava Cycle Route from Brežice towards Ljubljana",
+      "po Savski kolesarski poti iz Brežic proti Ljubljani"
+    ]
+  ],
+  "town-kranjska-gora": [
+    [
+      "town-bovec",
+      "cycling around Bovec beyond Vršič",
+      "kolesarjenje v Bovcu na drugi strani Vršiča"
+    ]
+  ],
+  "home": [
+    [
+      "region-gorenjska",
+      "Cycling in Gorenjska",
+      "Kolesarjenje po Gorenjski"
+    ],
+    [
+      "region-carinthia",
+      "Carinthian lakes by bike",
+      "S kolesom ob jezerih avstrijske Koroške"
+    ],
+    [
+      "guide-slovenia-by-bike",
+      "Plan a cycling trip in Slovenia",
+      "Načrtuj kolesarski izlet po Sloveniji"
+    ]
+  ]
+}

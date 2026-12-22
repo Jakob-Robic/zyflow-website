@@ -60,7 +60,7 @@ Ptuj cycling starts on the Drava. Ptuj, often called the oldest town in Slovenia
 - **Water.** Easy in town: 9 of Ptuj's 10 public water points are within 150 m of a signed route.
 - **Repairs.** Ptuj has two public repair stands and three bike shops: Velocenter Ptuj, Eurobike and Bike Ek.
 - **E-bikes.** Ptuj has four public chargers, one 24 m from the Drava route.
-- **Season.** The best months for Ptuj and the Haloze are not confirmed yet in our data. For Slovenia in general, see [the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia).
+- **Season.** Check conditions on the vineyard roads before choosing a date. For Slovenia in general, see [the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia).
 
 ## Ptuj on the Drava
 
@@ -76,9 +76,9 @@ To ride the whole river, read [the Drava cycle path in Slovenia](/blog/key:drava
 
 ## Into the Haloze
 
-The Haloze are the hills south of the Drava plain. Visit Ptuj lists several routes that reach them: an intermediate route among vineyards with views over the Haloze and Ptuj, and an intermediate route across the Ptuj plain to the edge of the Haloze. Their exact lines, distances and climbs are not confirmed yet in our data, so ask at the tourist office in Ptuj or check Visit Ptuj before you go.
+The Haloze are the hills south of the Drava plain. Visit Ptuj lists several routes that reach them: an intermediate route among vineyards with views over the Haloze and Ptuj, and an intermediate route across the Ptuj plain to the edge of the Haloze. Ask the Ptuj tourist office for the current route tracks and elevation profiles.
 
-What to look for up there, according to Visit Ptuj: the view from Donačka gora over the Drava plain, the Pohorje and the Karawanks, Štatenberg manor, and Haloze wines such as šipon, laški rizling and sauvignon. Try the haloška gibanica, the local layered pastry. Food stops and water in the Haloze are not confirmed yet in our data, so fill up in Ptuj.
+What to look for up there, according to Visit Ptuj: the view from Donačka gora over the Drava plain, the Pohorje and the Karawanks, Štatenberg manor, and Haloze wines such as šipon, laški rizling and sauvignon. Try the haloška gibanica, the local layered pastry. Stock up in Ptuj as we couldn’t verify food and water stops in the Haloze.
 
 ## Where to stop in Ptuj
 
@@ -94,7 +94,7 @@ What to look for up there, according to Visit Ptuj: the view from Donačka gora 
 - **Rooms and Apartments Šilak.** 7 m from the Drava route.
 - **Grand hotel Primus.** At Terme Ptuj, 66 m from the Jakobova pot, with thermal pools and saunas.
 
-Whether these places have a locked bike room is not confirmed yet. Ask when you book. If you ride on to the Pohorje, read [Maribor and Pohorje by bike](/blog/key:maribor-pohorje-bike).
+Confirm locked storage when booking. Ask when you book. If you ride on to the Pohorje, read [Maribor and Pohorje by bike](/blog/key:maribor-pohorje-bike).
 
 :::faq
 ### Is Ptuj good for cycling?

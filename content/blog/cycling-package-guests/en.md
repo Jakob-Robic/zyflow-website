@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the ADFC Bett+Bike criteria, the Zyflow for Businesses pages and Zyflow route data, and checked against them by Zyflow."
 ---
 
-A cycling package for hotel and guesthouse guests is a promise that the bike side of the stay is sorted: where the bike sleeps, where the kit dries, which ride to take tomorrow and what happens if something breaks. You do not need to invent it from scratch. The ADFC's Bett+Bike certificate in Germany lists the base and a menu of extras, and you can build your own package from it. Here is how to put one together and how to show it.
+A cycling package for hotel guests should tell riders where to store bikes, dry kit and get repairs, and include a route they can start from the door. Separate what the room rate covers from paid extras. Germany’s ADFC Bett+Bike criteria offer a useful starting checklist.
 
 ## Start with the base
 

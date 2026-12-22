@@ -58,7 +58,7 @@ A Slovenia and Croatia cycling trip fits into one weekend on the Parenzana, the 
 
 ## Before you go
 
-- **Bike.** A gravel, touring or trekking bike. The surface along the whole line is not confirmed yet, so check it in Zyflow before you go.
+- **Bike.** A gravel, touring or trekking bike. Check the surface of each section before choosing tyres.
 - **Papers.** You cross from Slovenia into Croatia near the Sečovlje salt pans. Carry an ID card or passport.
 - **Season.** April to June and September to October. The coast is good already in April; inland Istria is hot in July and August.
 - **E-bike.** Koper has chargers marked for bikes near the route. The last one we list on the Parenzana before Poreč is in Croatia, about 6 km before the high point near Grožnjan. Ask your stay in Grožnjan about charging when you book.
@@ -73,7 +73,7 @@ A Slovenia and Croatia cycling trip fits into one weekend on the Parenzana, the 
 
 **Up to Grožnjan.** The last part of the day climbs slowly to the high point of the Parenzana, 309 m near Grožnjan, about 62 km from Muggia. The grades are gentle because the trains needed them to be. A public repair stand is near the route around this point, and a charger about 6 km before the top.
 
-**Sleep in Grožnjan.** On our map, Villa San Vito, Rooms Sara and Villa Antica are about 200 m from the centre. Whether they store bikes is not confirmed yet, so ask when you book. For dinner, Konoba Pintur, Mama Maria and Taverna Bastia are all within about 200 m, and Cafe Vero is the coffee stop.
+**Sleep in Grožnjan.** On our map, Villa San Vito, Rooms Sara and Villa Antica are about 200 m from the centre. Ask about overnight bike storage when booking. For dinner, Konoba Pintur, Mama Maria and Taverna Bastia are all within about 200 m, and Cafe Vero is the coffee stop.
 
 ## Day 2: Grožnjan to Poreč, 56 km
 
@@ -91,7 +91,7 @@ A Slovenia and Croatia cycling trip fits into one weekend on the Parenzana, the 
 
 ## Getting back
 
-How to get back from Poreč to Slovenia with a bike is not confirmed yet. The simplest plan is to ride the Parenzana back the other way. Our post on [getting back to Trieste from the Parenzana](/blog/key:parenzana-getting-back-trieste) covers the options at the Italian end, and [stops along the Parenzana](/blog/key:stops-along-parenzana) lists more places on the line.
+Arrange bike transport back to Slovenia before leaving for Poreč. The simplest plan is to ride the Parenzana back the other way. Our post on [getting back to Trieste from the Parenzana](/blog/key:parenzana-getting-back-trieste) covers the options at the Italian end, and [stops along the Parenzana](/blog/key:stops-along-parenzana) lists more places on the line.
 
 The full route page is [the Parenzana](/tours/parenzana).
 

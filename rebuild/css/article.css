@@ -515,7 +515,17 @@
   margin: var(--space-gap-8) 0;
 }
 
-/* Tables: as in the legal texts. */
+/* Allow wide route comparisons to scroll inside the reading column. */
+.post-table {
+  overflow-x: auto;
+  margin-bottom: var(--space-gap-6);
+}
+
+.post-body .article__body .post-table table {
+  margin-bottom: 0;
+  min-width: 24rem;
+}
+
 .post-body .article__body table {
   width: 100%;
   margin: 0 0 var(--space-gap-6);

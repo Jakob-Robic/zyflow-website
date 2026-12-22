@@ -48,13 +48,13 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the campsites' own websites, the Soča Valley tourist board and Zyflow place data, and checked against those sources by Zyflow."
 ---
 
-Soča valley campsites are a good base for a cycling holiday here: you wake up by the river and start climbing straight from the tent. This list runs down the valley, from Trenta under the Vršič pass to Most na Soči, and picks the campsites in our data with something to say for cyclists. A few rent bikes or list e-bike charging. For most, bike facilities are not confirmed yet, so ask when you book. Wild camping is a different matter: read [wild camping in Slovenia: the rules](/blog/key:wild-camping-slovenia-rules).
+Soča valley campsites are a good base for a cycling holiday here: you wake up by the river and start climbing straight from the tent. This list runs down the valley, from Trenta under the Vršič pass to Most na Soči, and picks the campsites in our data with something to say for cyclists. A few rent bikes or list e-bike charging. Ask about bike facilities when booking as most listings lack detail. Wild camping is a different matter: read [wild camping in Slovenia: the rules](/blog/key:wild-camping-slovenia-rules).
 
 ## Trenta and the upper valley
 
 Camping Trenta pri Štruklju · Kamp Klin, Lepena · Kamp Korita and Kamp Jelinc, Soča
 
-The highest campsites in the valley, on the road down from Vršič. They make sense if you ride over the pass from Kranjska Gora and want to stop before Bovec: read [Vršič pass by bike](/blog/key:vrsic-pass-bike) first. Kamp Klin is at Lepena 1, and Kamp Korita and Kamp Jelinc are in the village of Soča. Opening months and anything for bikes are not confirmed yet for all four.
+The highest campsites in the valley, on the road down from Vršič. They make sense if you ride over the pass from Kranjska Gora and want to stop before Bovec: read [Vršič pass by bike](/blog/key:vrsic-pass-bike) first. Kamp Klin is at Lepena 1, and Kamp Korita and Kamp Jelinc are in the village of Soča. Check the season and bike facilities directly with your preferred site.
 
 ## Camp Bovec
 
@@ -66,38 +66,38 @@ The campsite says it is two minutes from Bovec's centre, with its shops, restaur
 
 Campsites · Vodenca, Bovec · south of the centre
 
-Two campsites side by side in Vodenca, below the town. Camp Vodenca lists pitches, places for motorhomes and apartments, and names cycling among its activities. Camp Liza is at Vodenca 4. Bike rental, storage and charging are not confirmed yet for either. From here, the agencies that rent bikes in Bovec and Čezsoča are a short ride away: see [bike rental in Bovec](/blog/key:bike-rental-bovec).
+Two campsites side by side in Vodenca, below the town. Camp Vodenca lists pitches, places for motorhomes and apartments, and names cycling among its activities. Camp Liza is at Vodenca 4. Ask both sites about rental, storage and charging. From here, the agencies that rent bikes in Bovec and Čezsoča are a short ride away: see [bike rental in Bovec](/blog/key:bike-rental-bovec).
 
 ## Prijon Sport Center, Čezsoča
 
 Campsite and outdoor centre · Čezsoča 12b · across the Soča from Bovec
 
-Our data lists a campsite here, and the Soča Valley tourist board lists Prijon Sport Center on its bicycle rental page. That lets you sleep and rent in one place. Which bikes it rents is not confirmed yet.
+Our data lists a campsite here, and the Soča Valley tourist board lists Prijon Sport Center on its bicycle rental page. That lets you sleep and rent in one place. Check models and sizes before arrival.
 
 ## Kamp Trnovo
 
 Campsite · Trnovo ob Soči 64 · between Bovec and Kobarid
 
-Trnovo is about halfway down the valley road between Bovec and Kobarid. Opening months and bike facilities are not confirmed yet. More on the area on [cycling in Kobarid](/cycling/kobarid).
+Trnovo is about halfway down the valley road between Bovec and Kobarid. Confirm opening dates and storage before planning an overnight stop. More on the area on [cycling in Kobarid](/cycling/kobarid).
 
 ## Eko Kamp Koren, Kobarid
 
 Campsite · Ladra 1b, Kobarid · above the Soča · bike rental · e-bike charging listed
 
-Koren describes itself as on wooded terraces directly above the Soča. Its website has a bike rental section, and our data, from Slovenia Outdoor, also lists e-bike charging. It is the campsite on this list with the most confirmed for riders. Prices for rental and charging are not confirmed yet.
+Koren describes itself as on wooded terraces directly above the Soča. Its website has a bike rental section, and our data, from Slovenia Outdoor, also lists e-bike charging. It is the campsite on this list with the most confirmed for riders. Ask for rental and charging rates when booking.
 
 ## Camp Siber and Camp Labrca, Tolmin
 
 Camp Siber · Poljubinj 92a, Tolmin · bike rental listed
 Camp Labrca · Volče 87c, Tolmin · bike rental and e-bike charging listed
 
-Near Tolmin, our data lists bike rental at Camp Siber, and bike rental and e-bike charging at Camp Labrca. Labrca's address is shared with Maya Team, which the tourist board lists on its bicycle rental page. Whether the bikes are e-bikes, and the prices, are not confirmed yet. Camp Gabrje is another campsite near Tolmin in our data, with no bike facilities confirmed. See [cycling in Tolmin](/cycling/tolmin).
+Near Tolmin, our data lists bike rental at Camp Siber, and bike rental and e-bike charging at Camp Labrca. Labrca's address is shared with Maya Team, which the tourist board lists on its bicycle rental page. Ask specifically for e-bike availability and prices. Camp Gabrje is another campsite near Tolmin in our data, with no bike facilities confirmed. See [cycling in Tolmin](/cycling/tolmin).
 
 ## Šotorišče Senca, Most na Soči
 
 Tent site · Modrejce 2g, Most na Soči
 
-At the southern end, near where the Soča meets the Idrijca. Opening months are not confirmed yet.
+At the southern end, near where the Soča meets the Idrijca. Verify dates before travelling outside summer.
 
 ## Charging, storage and what to ask
 
@@ -115,7 +115,7 @@ In our data, Eko Kamp Koren in Kobarid, and Camp Siber and Camp Labrca near Tolm
 ### Can I charge an e-bike at a campsite in the Soča valley?
 Eko Kamp Koren and Camp Labrca list e-bike charging in our data. Camp Bovec has free phone charging and paid electric hook-ups, but e-bike charging is not stated.
 ### When are campsites in Bovec open?
-Camp Bovec's 2026 prices run from 15 April to 30 September. For the other campsites, opening months are not confirmed yet.
+Camp Bovec's 2026 prices run from 15 April to 30 September. Contact other sites directly for opening dates.
 :::
 
 :::app-cta

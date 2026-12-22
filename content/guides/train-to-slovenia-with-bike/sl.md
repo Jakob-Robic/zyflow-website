@@ -77,9 +77,11 @@ Dobro je vedeti, še preden stopiš na peron:
 - Nagibni vlak ICS med Mariborom in Ljubljano koles ne prevaža.
 - Nadomestni avtobusi tudi ne.
 
+[Po Gorenjski s kolesom, nazaj z vlakom](/sl/blog/kolo-na-vlaku-gorenjska).
+
 ## V Avstrijo
 
-Iz Ljubljane vsak dan vozi šest direktnih vlakov v Beljak, trije v Gradec in
+Iz [Ljubljane](/sl/kolesarjenje/ljubljana) vsak dan vozi šest direktnih vlakov v [Beljak](/sl/kolesarjenje/avstrija/beljak), trije v Gradec in
 EuroCity na Dunaj.
 
 Na vlakih EuroCity, Railjet in Nightjet potrebuje kolo svojo vozovnico in

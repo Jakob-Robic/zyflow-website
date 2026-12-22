@@ -63,7 +63,7 @@ Ljubelj to Wörthersee by bike is a two-day crossing from Gorenjska into Austria
 - **Bike.** A mountain bike, a gravel bike with low gears or an e-MTB. Visit Tržič lists the Ljubelj climb as a mountain bike route, and part of it is gravel.
 - **Season.** April to October on the Slovenian side, as Visit Tržič gives for the climb. Bring a layer for the descent into Austria.
 - **Papers.** You cross the border at the pass. Carry an ID card or passport.
-- **Traffic.** A short stretch on the Slovenian side runs on the main road to the Ljubelj tunnel, which is very busy. How busy the Austrian descent to Ferlach is, and its surface, are not confirmed yet.
+- **Traffic.** A short stretch on the Slovenian side runs on the main road to the Ljubelj tunnel, which is very busy. Check the surface and traffic on the Austrian descent to Ferlach before going over the pass.
 - **E-bike.** Save the battery for the old pass road. Klagenfurt has public chargers marked for bikes, and Velden has two.
 - **Distances.** The pass to Ferlach is about 14 km, an estimate from the map. The other numbers come from the signed routes.
 
@@ -73,7 +73,7 @@ Ljubelj to Wörthersee by bike is a two-day crossing from Gorenjska into Austria
 
 Near the pass, on the Slovenian side, lies the memorial site of the southern camp of the Loibl pass concentration camp.
 
-**At the top.** Koča na Ljubelju, the hut at the pass, is the place to eat before you cross. Its opening times are not confirmed yet, so check before you leave Tržič. For a coffee before the climb, see our [coffee stops around Tržič](/blog/key:coffee-stops-around-trzic).
+**At the top.** Koča na Ljubelju, the hut at the pass, is the place to eat before you cross. Confirm opening hours before leaving Tržič. For a coffee before the climb, see our [coffee stops around Tržič](/blog/key:coffee-stops-around-trzic).
 
 **Down to Ferlach, about 14 km.** From the pass the road drops into Austria towards Ferlach in the Rosental. This descent is not on a signed cycle route on our map, so load the line in Zyflow and ride it with care.
 
@@ -87,12 +87,12 @@ Near the pass, on the Slovenian side, lies the memorial site of the southern cam
 
 **Velden.** At the west end of the lake, at 460 m, Velden is where the shore route ends. Schloss Velden stands 50 m from it. The Veldener Traumschiff, 10 m from the route, cooks regional food every day from 8:00 to 22:00, and Strandclub Velden is open every day from 9:00 to midnight. If you stay, Seeappartements Excelsior is 20 m from the route and the Tennis + Yacht Hotel, 30 m off, lists bike storage.
 
-**Back along the north shore.** To make a loop, return on the Wörthersee Radweg, which runs from Wernberg through Velden and [Pörtschach](/cycling/austria/poertschach) to Klagenfurt, 32 km in all with about 30 m of climbing. The distance from Velden back to Klagenfurt on it is not confirmed yet.
+**Back along the north shore.** To make a loop, return on the Wörthersee Radweg, which runs from Wernberg through Velden and [Pörtschach](/cycling/austria/poertschach) to Klagenfurt, 32 km in all with about 30 m of climbing. Plot the return from Velden to Klagenfurt separately.
 
 ## Getting home
 
 - **By train from Villach.** Villach is about 15 km from Velden, and six direct trains a day run from Villach to Ljubljana. Austrian regional trains take bikes when there is space; EuroCity trains need a bike reservation, €3 online. The [train guide](/guides/train-to-slovenia-with-a-bike) has the rules. Our post on [Villach and the Faaker See](/blog/key:villach-faaker-see-bike) covers that town.
-- **By bike.** Ride back over Ljubelj. From Ferlach the climb to the pass is the long one; its gradient on the Austrian side is not confirmed yet.
+- **By bike.** Ride back over Ljubelj. From Ferlach, check the gradient of the long Austrian ascent before committing to the return climb.
 - **Another pass.** [Jezerski vrh](/blog/key:jezerski-vrh-austria), further east, is another road over the Karawanks from Gorenjska.
 
 ## Where to stop

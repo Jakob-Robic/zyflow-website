@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o poti in krajih ter pravil ÖBB, Zyflow pa ga je preveril z njimi."
 ---
 
-Ziljska dolina s kolesom pomeni Gailtal Radweg, kolesarsko pot na avstrijskem Koroškem, ki sledi reki Zilji po toku od Kötschach-Mauthna do Beljaka. Dolga je 85 km in ima le okoli 50 m vzpona: začneš na 701 m, na najvišji točki poti, končaš pa v Beljaku na 489 m. Je ena najbolj položnih dolgih tur blizu slovenske meje, v Beljaku pa se priključi na poti ob Dravi in Alpe Adria. Tu izveš, kako jo prevoziti, kje se ustaviti in kje prespati.
+Ziljska kolesarska pot (Gailtal Radweg) sledi reki Zilji od Kötschach-Mauthna do Beljaka na avstrijskem Koroškem. Dolga je 85 km in ima le okoli 50 m vzpona: začneš na 701 m, na najvišji točki poti, končaš pa v Beljaku na 489 m. Je ena najbolj položnih dolgih tur blizu slovenske meje, v Beljaku pa se priključi na poti ob Dravi in Alpe Adria. Tu izveš, kako jo prevoziti, kje se ustaviti in kje prespati.
 
 :::facts
 :::

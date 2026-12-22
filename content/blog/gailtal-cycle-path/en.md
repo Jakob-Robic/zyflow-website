@@ -66,7 +66,7 @@ The Gailtal cycle path, the Gailtal Radweg, follows the Gail valley in Carinthia
 
 ## Getting to the start
 
-Villach is the easy end to reach: six direct trains a day run between Villach and Ljubljana. Austrian regional trains take bikes without a reservation when there is space; EuroCity and Railjet trains need a bike reservation. The [train guide](/guides/train-to-slovenia-with-a-bike) has the rules. Whether you can reach Kötschach-Mauthen by train or bus with a bike is not confirmed yet, so check before you plan a one-way ride. Many riders will start in Hermagor or simply ride up the valley first.
+Villach is the easy end to reach: six direct trains a day run between Villach and Ljubljana. Austrian regional trains take bikes without a reservation when there is space; EuroCity and Railjet trains need a bike reservation. The [train guide](/guides/train-to-slovenia-with-a-bike) has the rules. Confirm bike carriage to Kötschach-Mauthen before booking a one-way trip. Many riders will start in Hermagor or simply ride up the valley first.
 
 ## Kötschach-Mauthen to Hermagor
 

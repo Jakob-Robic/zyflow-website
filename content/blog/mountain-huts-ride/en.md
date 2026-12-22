@@ -71,7 +71,7 @@ Hut · 1,124 m · open Friday to Sunday and on holidays · 100 seats
 
 The lowest hut here and the shortest ride. [The Dom pod Storžičem route](/tours/k21-dom-pod-storzicem) goes from Tržič through Slap, Lom pod Storžičem and Grahovše into the Lom valley, 18.1 km there and back, and the last 2.6 km climb to the hut. You come back down the same way.
 
-On a weekday the hut is closed, so plan this one for a Friday or the weekend. More in [Dom pod Storžičem: climb and stop](/blog/key:dom-pod-storzicem-climb-stop).
+Plan for Friday to Sunday or a public holiday, and check opening hours before riding up. More in [Dom pod Storžičem: climb and stop](/blog/key:dom-pod-storzicem-climb-stop).
 
 ## Koča na Dobrči
 
@@ -87,7 +87,7 @@ Hut · 1,487 m · open Saturdays, Sundays and holidays · 70 seats
 
 The highest hut on the list and the hardest ride. [Planine pod Košuto](/tours/k11-planine-pod-kosuto) is a mountain bike tour from Tržič through Jelendol and Medvodje to the pastures under the Košuta ridge: Pungrat, Šija and Kofce. Visit Tržič rates it hard. Our route page gives 39.7 km with 1,740 m of climbing.
 
-The hut is open only at weekends and on holidays. Whether the dairy huts on the other pastures serve food is not confirmed yet. More in [Planina pod Košuto by bike](/blog/key:planina-pod-kosuto-bike).
+The hut is open only at weekends and on holidays. Pack food rather than counting on meals at the other dairy huts. More in [Planina pod Košuto by bike](/blog/key:planina-pod-kosuto-bike).
 
 ## Before you go
 
@@ -95,7 +95,7 @@ The hut is open only at weekends and on holidays. Whether the dairy huts on the 
 - **Bike.** Visit Tržič lists Ljubelj as a mountain bike route, and Planine pod Košuto as a mountain bike tour. Low gears or an e-MTB help on all four. Check each route's surface in Zyflow.
 - **E-bikes.** None of these huts lists charging in our data, so plan the battery for the round trip. Read [e-bike range on climbs](/blog/key:e-bike-range-climbs).
 - **Sharing.** Hikers use the same roads to the huts. Ride slowly on the bends.
-- **Water.** Fill up in Tržič. Water on the climbs is not confirmed yet.
+- **Water.** Fill up in Tržič. Fill your bottles in the valley before climbing.
 
 ## Outside Tržič
 

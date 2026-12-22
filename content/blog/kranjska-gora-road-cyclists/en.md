@@ -6,7 +6,7 @@ title: Kranjska Gora for road cyclists
 seoTitle: "Kranjska Gora road cycling: Vršič and the valley"
 description: "Kranjska Gora road cycling: the climb to Vršič, three borders within reach and the long Sava Cycle Route down to Ljubljana."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -27,6 +27,7 @@ hero:
   licence: cc-by-sa-4.0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Vrsic-Pass_15.JPG"
 facts:
+  exampleRide: Sava Cycle Route
   distanceKm: 96
   climbM: 160
   bestSeason: May–Sep
@@ -50,7 +51,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the Kranjska Gora tourist board's pages, the Ministry of Infrastructure's Vršič notice and Zyflow route data, and checked against them by Zyflow."
 ---
 
-Kranjska Gora road cycling is about three things: the climb to Vršič, the borders with Italy and Austria a few kilometres away, and the long, mostly downhill Sava Cycle Route to Ljubljana. The town sits at the top of the Upper Sava Valley, so almost every ride starts with a choice: up, over the border or down the valley. Here is what each one is like on a road bike.
+From Kranjska Gora, climb Vršič for hairpins, head west to Rateče for a cross-border ride or follow the Sava Cycle Route downhill towards Ljubljana. The last option takes you a long way from town, so plan your return first.
 
 :::facts
 :::
@@ -60,7 +61,7 @@ The numbers in the strip are for the Sava Cycle Route from Rateče to Ljubljana.
 ## Before you go
 
 - **Season.** May to September. Snow can still lie on April days at Rateče, and Vršič closes for part of the year in winter.
-- **Bike.** Everything below is on asphalt except short gravel links, which the text names. The tourist board lists a rental shop in town for regular and e-bikes; whether it rents road bikes is not confirmed yet.
+- **Bike.** Everything below is on asphalt except short gravel links, which the text names. The tourist board lists conventional bikes and e-bikes for hire. Reserve a road bike by model and size before travelling.
 - **Helmet.** The tourist board lists sports clothing and a helmet as mandatory on its cycling routes.
 - **Traffic.** The Vršič road and the main roads to the borders carry cars and motorbikes, especially on summer weekends.
 - **Stops and chargers.** Our [Kranjska Gora page](/cycling/kranjska-gora) lists the bike shops, water points and public e-bike chargers in the valley.
@@ -69,14 +70,14 @@ The numbers in the strip are for the Sava Cycle Route from Rateče to Ljubljana.
 
 From the centre the road climbs 12.2 km past Lake Jasna to the Vršič pass at 1,611 m, the highest road pass in Slovenia. There are 24 hairpins on the Kranjska Gora side, and the tourist board calls it the gold standard of Slovenian climbs. The road is narrow and steep in its higher part. Most riders come back the same way.
 
-From 15 June 2026 a new traffic regime applies on the pass, with barriers on both sides, and a free bus ran between Kranjska Gora and Bovec from 1 June to 30 September 2026. Whether the bus carries bikes is not confirmed yet. Our [Vršič pass guide](/blog/key:vrsic-pass-bike) covers the climb, the huts and the descent to Trenta.
+From 15 June 2026 a new traffic regime applies on the pass, with barriers on both sides, and a free bus ran between Kranjska Gora and Bovec from 1 June to 30 September 2026. Confirm bike carriage directly with the operator before relying on a bus. Our [Vršič pass guide](/blog/key:vrsic-pass-bike) covers the climb, the huts and the descent to Trenta.
 
 ## Over the border
 
 You are close to two borders and a third country.
 
 - **Italy.** The valley path reaches the Rateče border crossing, 22.5 km from Mojstrana and 847 m high. From there you can ride on to Tarvisio and Pontebba, or turn left just after the border for the Fusine Lakes. The tourist board's ride to the lakes is 11.5 km from Kranjska Gora, partly through the forest, with a steep kilometre up to the first lake. See [cycling around Tarvisio](/cycling/italy/tarvisio).
-- **Austria.** Three road passes cross the Karavanke from Austria into Gorenjska, and Korensko sedlo is the one above Kranjska Gora. The road starts in Podkoren. Its length and gradient are not confirmed yet in our sources. The motorway tunnel is closed to bikes.
+- **Austria.** Three road passes cross the Karavanke from Austria into Gorenjska, and Korensko sedlo is the one above Kranjska Gora. The road starts in Podkoren. Check the gradient on the profile before deciding on gears. The motorway tunnel is closed to bikes.
 - **Tromeja.** The point where the three countries meet is reached on forest roads, so it belongs to a mountain bike day; see [Kranjska Gora for mountain bikers](/blog/key:kranjska-gora-mountain-bikers).
 
 Riding through to Villach? Our [Kranjska Gora to Villach guide](/blog/key:kranjska-gora-villach) has the route through Tarvisio.
@@ -96,7 +97,12 @@ In Kranjska Gora the path joins the road for a while, and in Rateče you cross t
 - **Gostilna Mojmir, Rateče.** 20 m from the Sava Cycle Route, below the three-border peak; open 10:00 to 22:00 and closed on Wednesdays, according to our town page.
 - **Gostilna pri Martinu, Kranjska Gora.** In the centre, 10 m from a signed route.
 - **Gostilna Jožica, Gozd Martuljek.** A family inn since 1932, open every day from 12:00 to 21:30.
-- **Huts on Vršič.** Mihov dom, Koča na Gozdu and Erjavčeva koča are on the way up, and Tičarjev dom is at the top. Opening months are not confirmed yet.
+- **Huts on Vršič.** Mihov dom, Koča na Gozdu and Erjavčeva koča are on the way up, and Tičarjev dom is at the top. Check seasonal openings before planning a hut lunch.
+
+## Further reading
+
+- [Kranjska Gora · Route to Rateče](https://kranjska-gora.si/aktivnosti/kolesarska-pot-ratece)
+- [Promet · Current road conditions](https://www.promet.si/)
 
 :::faq
 ### Is Vršič a good road climb from Kranjska Gora?

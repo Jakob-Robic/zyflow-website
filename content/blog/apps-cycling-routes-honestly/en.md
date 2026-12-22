@@ -63,7 +63,7 @@ komoot's Premium page lists:
 - **Maps designed for your sport**, which you can switch between.
 - **The komoot map on Garmin devices.**
 
-The page does not show a price, and it does not spell out what you get without Premium, so what is free is not confirmed yet here.
+The page doesn’t distinguish free features from Premium or list a price.
 
 Fits: planning a line by sport and following it with voice navigation, including multi-day trips.
 
@@ -71,7 +71,7 @@ Fits: planning a line by sport and following it with voice navigation, including
 
 Strava's subscription page lists route suggestions made for you, drawing your own routes, and saving routes for offline use, alongside segment leaderboards, workout analysis and goals. The page we saw showed €5.00 a month or €59.99 a year for an individual subscription, with a 30-day trial.
 
-The page does not mention turn-by-turn navigation, so whether Strava offers it is not confirmed yet here. Which route features need the subscription and which are free is not clear from the text we read.
+Check turn-by-turn support for your device before relying on Strava for directions. Which route features need the subscription and which are free is not clear from the text we read.
 
 Fits: recording rides, following your training and riding routes other people use.
 

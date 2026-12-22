@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o krajih in poteh, s spletnih strani krajev in iz našega vodnika o sezoni, Zyflow pa ga je preveril z njimi."
 ---
 
-Dolina Soče s kolesom te pelje od Bovca pod Julijskimi Alpami do Nove Gorice ob italijanski meji. Označena cestna pot Bimobis ima 36 km skozi Kobarid in Tolmin, spodaj pa te ravna, 14 km dolga pot ob reki pripelje od Ložic do Solkana. Dolino smo razdelili na odseke, pri vsakem pa so postanki in to, kar načrtuješ pred vožnjo.
+Za kolesarjenje po dolini Soče najprej izberi odsek med Bovcem in Novo Gorico glede na podlago in promet. Označena cestna pot Bimobis ima 36 km skozi Kobarid in Tolmin, spodaj pa te ravna, 14 km dolga pot ob reki pripelje od Ložic do Solkana. Dolino smo razdelili na odseke, pri vsakem pa so postanki in to, kar načrtuješ pred vožnjo.
 
 :::facts
 :::

@@ -6,7 +6,7 @@ title: Dolina Radovna s kolesom
 seoTitle: "Kolesarska pot Radovna: iz Mojstrane po dolini na Bled"
 description: "Kolesarska pot po dolini Radovna: okoli 23 km iz Mojstrane čez Zgornjo Radovno na Bled, na robu Triglavskega narodnega parka, s postanki."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,8 +29,8 @@ hero:
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Radovna_Valley_(50209328657).jpg"
 facts:
   distanceKm: 23
-  difficulty: easy
-  bestSeason: May–Sep
+  difficulty: lahka
+  bestSeason: maj–september
   eat: Gostilna Pri planincu, Bled
 sources:
   - kind: desk-checked
@@ -55,7 +55,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani turističnih organizacij Bled in Kranjska Gora ter podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
-Kolesarska pot po dolini Radovna je miren prehod iz Zgornjesavske doline na Bled. Iz Mojstrane se vzpneš do Zgornje Radovne na 865 m in se spustiš po dolini med Mežaklo in Pokljuko do Gorij in Bleda, skupaj okoli 23 km. Dolina leži na robu Triglavskega narodnega parka, turistična organizacija Bled pa njeno kolesarsko pot opisuje kot primerno za družine.
+Iz Mojstrane do Bleda skozi dolino Radovne prevoziš približno 23 km. Iz Mojstrane se vzpneš do Zgornje Radovne na 865 m in se spustiš po dolini med Mežaklo in Pokljuko do Gorij in Bleda, skupaj okoli 23 km. Dolina leži na robu Triglavskega narodnega parka, turistična organizacija Bled pa njeno kolesarsko pot opisuje kot primerno za družine.
 
 :::facts
 :::
@@ -102,6 +102,10 @@ Preberi še: [Bled–Bohinj: steza ali cesta?](/blog/key:bled-bohinj) in [Prve k
 :::
 
 Odpri dolino Radovna v Zyflow in na zemljevidu vidiš pitne vode, domačije in postanke na Bledu.
+
+## Uporabne povezave
+
+- [Kranjska Gora · Kolesarska pot Radovna](https://kranjska-gora.si/aktivnosti/kolesarska-pot-radovna)
 
 :::faq
 ### Ali se da s kolesom skozi dolino Radovna?

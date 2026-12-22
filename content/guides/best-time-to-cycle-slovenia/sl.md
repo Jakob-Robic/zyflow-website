@@ -66,7 +66,7 @@ related: [slovenia-by-bike, slovenia-cycling-rules, train-to-slovenia-with-bike]
 ---
 ## April: začni na morju
 
-V Ratečah pri Kranjski Gori aprila sneg leži še 7 dni. V Portorožu je čez dan
+V Ratečah pri [Kranjski Gori](/sl/kolesarjenje/kranjska-gora) aprila sneg leži še 7 dni. V Portorožu je čez dan
 17 °C. Začni torej na Obali, gore pa prihrani za pozneje.
 
 ## Maj in junij: najlepši čas
@@ -81,11 +81,11 @@ junija ima približno tretjino manj nočitev kot avgusta.
 Ljubljana ima julija 8, avgusta pa 7 dni nad 30 °C. V Portorožu je julija čez
 dan v povprečju 28,8 °C. Kolesari zjutraj, popoldne pa skoči v vodo.
 
-Ne boš edini obiskovalec. Leta 2025 sta ta dva meseca v Bovcu prinesla 55 %
+Ne boš edini obiskovalec. Leta 2025 sta ta dva meseca v [Bovcu](/sl/kolesarjenje/bovec) prinesla 55 %
 vseh nočitev v letu, v Bohinju 45 % in na Bledu 37 %. Najprej rezerviraj
 posteljo, potem načrtuj pot.
 
-Greš čez Vršič? Leta 2026 so med Kranjsko Goro in Bovcem od 1. junija do 30.
+[Greš čez Vršič?](/sl/blog/prelaz-vrsic-odprt) Leta 2026 so med Kranjsko Goro in Bovcem od 1. junija do 30.
 septembra čez prelaz vozili brezplačni avtobusi, od 26. junija do 31. avgusta
 pogosteje.
 

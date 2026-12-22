@@ -61,7 +61,7 @@ The Drava cycle path in Slovenia follows the river from the Austrian border at D
 
 - **Direction.** Ride downstream, from Dravograd towards Ormož. Upstream, our data gives about 910 m of climbing; downstream about 710 m.
 - **The one climb.** The route's high point is 564 m at Lovrenc na Pohorju, between Podvelka and Ruše. The river runs lower, so expect a climb there whichever way you ride.
-- **From Austria.** The [Drauradweg](/tours/drauradweg-r1) comes down through Carinthia to Lavamünd, so the two make one long river ride. The exact link from Lavamünd to the Slovenian start is not confirmed yet by us.
+- **From Austria.** The [Drauradweg](/tours/drauradweg-r1) comes down through Carinthia to Lavamünd, so the two make one long river ride. Plot the connection from Lavamünd separately before setting out.
 - **Days.** Our estimate: two days for a fit rider, three with time for Maribor and Ptuj. Our post on [how far to ride per day](/blog/key:far-per-day-tour) helps you set your own pace.
 - **Season.** Our [best time to cycle guide](/guides/best-time-to-cycle-slovenia) suggests late May, June or September for Slovenia in general.
 
@@ -97,7 +97,7 @@ What to do: stay in Ptuj and ride the last stretch the next morning, with the tr
 - **Ptuj.** Rooms in a house from 1618 with a café (MuziKafe), Sobe Proštija around the parish church, and Rooms and Apartments Šilak near the river. Ptuj has three bike shops, two public repair stands and chargers near the route.
 - **Krapek, Ormož.** Pizza and grill on the last stretch.
 
-Opening hours are not confirmed yet for most of these; check them in Zyflow on the day.
+Check opening hours on the day as several listings lack times.
 
 :::faq
 ### How long is the Drava cycle path in Slovenia?

@@ -6,7 +6,7 @@ title: Kranjska Gora za cestne kolesarje
 seoTitle: "Kranjska Gora, cestno kolesarjenje: Vršič in dolina"
 description: "Cestno kolesarjenje v Kranjski Gori: vzpon na Vršič, tri države na dosegu in dolga Savska kolesarska pot navzdol do Ljubljane."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -27,9 +27,10 @@ hero:
   licence: cc-by-sa-4.0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Vrsic-Pass_15.JPG"
 facts:
+  exampleRide: Savska kolesarska pot
   distanceKm: 96
   climbM: 160
-  bestSeason: May–Sep
+  bestSeason: maj–september
   eat: Gostilna Mojmir, Rateče
 sources:
   - kind: desk-checked
@@ -50,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Turizma Kranjska Gora, obvestila Ministrstva za infrastrukturo o Vršiču in podatkov o poteh Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Cestno kolesarjenje v Kranjski Gori se vrti okoli treh stvari: vzpona na Vršič, meje z Italijo in Avstrijo le nekaj kilometrov stran in dolge, večinoma spustne Savske kolesarske poti do Ljubljane. Kranjska Gora leži na vrhu Zgornjesavske doline, zato se skoraj vsaka tura začne z izbiro: gor, čez mejo ali po dolini navzdol. Tu je opisano, kakšna je vsaka s cestnim kolesom.
+Če iz Kranjske Gore iščeš cestni vzpon, izberi Vršič. Za lažji dan se odpravi po dolini proti Ratečam. Kranjska Gora leži na vrhu Zgornjesavske doline, zato se skoraj vsaka tura začne z izbiro: gor, čez mejo ali po dolini navzdol. Tu je opisano, kakšna je vsaka s cestnim kolesom.
 
 :::facts
 :::
@@ -97,6 +98,11 @@ V Kranjski Gori se pot za nekaj časa priključi cesti, v Ratečah pa prečkaš 
 - **Gostilna pri Martinu, Kranjska Gora.** V središču, 10 m od označene poti.
 - **Gostilna Jožica, Gozd Martuljek.** Družinska gostilna od leta 1932, odprta vsak dan od 12.00 do 21.30.
 - **Koče na Vršiču.** Mihov dom, Koča na Gozdu in Erjavčeva koča so ob vzponu, Tičarjev dom pa na vrhu. Meseci odprtja še niso potrjeni.
+
+## Uporabne povezave
+
+- [Kranjska Gora · Kolesarska pot v Rateče](https://kranjska-gora.si/aktivnosti/kolesarska-pot-ratece)
+- [Promet · Aktualno stanje na cestah](https://www.promet.si/)
 
 :::faq
 ### Je Vršič dober cestni vzpon iz Kranjske Gore?

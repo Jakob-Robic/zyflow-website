@@ -45,7 +45,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from gov.si, the Slovenian Tourist Board's pages and Zyflow's own guides and route pages, and checked against them by Zyflow."
 ---
 
-Looking for a cycling in Slovenia map? There is no single one that does everything. The state draws the network of numbered routes, the Slovenian Tourist Board describes the long trails, and a routing app draws your line. What none of them shows well is the part between start and finish: where to eat, sleep, refill and fix the bike. Here is which map to open for which job.
+Use Slovenia’s state cycling map to match route numbers to roadside signs, the Slovenian Tourist Board’s maps to compare long-distance trails and a routing app to plan the day’s turns. Before you save the route, mark a water refill, a meal stop and somewhere to get a repair.
 
 ## The state network: what the signs mean
 

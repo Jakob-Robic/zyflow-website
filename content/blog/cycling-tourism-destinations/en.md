@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the Zyflow for Businesses pages, the E+ project page and Zyflow route data, and checked against them by Zyflow."
 ---
 
-Cycling tourism at a destination usually starts with routes: a tourist board, a club or a region draws them, signs them and puts them in a brochure. The hard part comes after. The routes often end up in PDFs, on a few websites and in no app, and the cafés, stays and chargers along them are listed nowhere in one place. Here is how a destination can publish its routes once, show them everywhere riders plan, and keep the places along them checked.
+Start a destination cycling map with one signed route. Publish its track, access points and places to eat, stay or charge along the way. Decide who updates those details when signs change or a business closes for the season, then use the same process for the next route.
 
 ## Name the real problem
 

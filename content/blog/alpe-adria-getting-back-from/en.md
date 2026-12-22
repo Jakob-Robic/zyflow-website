@@ -54,7 +54,7 @@ The Alpe-Adria return from Grado is the part to plan before you leave Salzburg o
 
 The BiciBus is a bus that carries bikes between Grado and Udine, with stops at Aquileia and Palmanova. In 2026 it ran from 25 April to 13 September, on Saturdays, Sundays and public holidays except 1 May, and every day in July and August. In Udine you change to the MICOTRA train to Villach.
 
-The official notice gives no times, prices or bike numbers for the bus; it points to the regional transport company, TPL FVG, for those. The 2027 season is not confirmed yet.
+The official notice gives no times, prices or bike numbers for the bus; it points to the regional transport company, TPL FVG, for those. Check the 2027 timetable before booking.
 
 What to do: if you finish on a weekend or in high summer, plan the BiciBus first and check its timetable on tplfvg.it before the last day.
 
@@ -82,7 +82,7 @@ If you came from Salzburg or Munich, a shuttle takes you and the bike back in on
 - **Touristik Partner Oberkofler:** the Alpe Adria transfer bus from Grado to Salzburg.
 - **Altenberger:** a bike shuttle from Trieste through Grado to Salzburg or Munich.
 
-Prices, departure times and minimum group sizes are not confirmed yet; each operator sets its own. A few also move luggage; see [luggage transfer without a tour](/blog/key:luggage-transfer-without-tour).
+Ask each operator for a quote, departure times and the minimum group size. A few also move luggage; see [luggage transfer without a tour](/blog/key:luggage-transfer-without-tour).
 
 What to do: book the shuttle when you book your last night in Grado, not on arrival.
 

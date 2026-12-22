@@ -4,7 +4,7 @@ translationKey: cycling-dog-slovenia
 slug: kolesarjenje-s-psom
 title: Na kolo s psom
 seoTitle: "Kolesarjenje s psom: povodec, vročina, vlak in pravila"
-description: "Kolesarjenje s psom v Sloveniji: kaj smo lahko potrdili o povodcu, jezerih, vlakih in poletni vročini in kaj je še odprto, preden se odpraviš."
+description: "Ali smeš med kolesarjenjem voditi psa na povodcu in kaj velja za sprehod ob Bohinjskem jezeru ter vrnitev z vlakom?"
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic
@@ -33,7 +33,7 @@ sources:
   - kind: municipality
     note: "Psi na povodcu, pospravljanje za njimi, kopanje le zunaj kopališč, prepoved kolesarjenja ob severni obali, prednost živine: Občina Bohinj, Pravila obnašanja v Bohinju 2026 (promet.bohinj.si), prebrano 19. 12. 2026."
   - kind: notes
-    note: "Živali niso dovoljene v bifejskem vagonu, na nadomestnih avtobusih prevoz domačih živali ni mogoč, psi vodniki in psi pomočniki brez nagobčnika in vozovnice: Slovenske železnice, Transport of domestic animals (potniski.sz.si/en/useful-information/transport-of-domestic-animals/), po indeksu iskalnika 19. 12. 2026; sama stran se nam ni naložila."
+    note: "ZPrCP, 92. člen, in Slovenske železnice, Prevoz hišnih ljubljenčkov (potniski.sz.si/dobro-je-vedeti/prevoz-hisnih-ljubljenckov/)."
   - kind: notes
     note: "Ljubljana ima julija povprečno 8 dni nad 30 °C in avgusta 7 (ARSO, podnebna povprečja 1981–2010), po vodniku Zyflow o najboljšem času za kolesarjenje, preverjenem 14. 12. 2026."
   - kind: notes
@@ -48,15 +48,11 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz bohinjskih pravil obnašanja, strani Slovenskih železnic o živalih in naših vodnikov, Zyflow pa ga je z njimi preveril; vrzeli so označene."
 ---
 
-Kolesarjenje s psom v Sloveniji je mogoče, a pravila so razpršena po več virih, nekaterih pa nismo mogli potrditi. Ali prometni zakon dovoli, da med vožnjo s kolesom vodiš psa na povodcu, še ni potrjeno. Potrdili pa smo, kaj velja okoli same vožnje: povodec in kopanje ob Bohinjskem jezeru, psi na vlaku in kako vroča so slovenska poletja. Tu je, kar vemo, in kaj preveriš pred odhodom.
+V Sloveniji med kolesarjenjem v cestnem prometu ne smeš voditi psa na povodcu. Zakon prepoveduje vodenje živali iz vozila ali z njim. Za izlet v Bohinj načrtuj sprehod s psom posebej in pred vrnitvijo preveri, ali izbrani vlak sprejme psa in kolo.
 
-## Začni s tem, kar je odprto
+## Ali je na kolesarski stezi drugače?
 
-V slovenskem zakonu smo iskali jasno pravilo o vožnji s kolesom, ko ob tebi teče pes na povodcu, a ga nismo mogli potrditi. Dokler ga ne potrdimo, ti ta zapis ne pove, ali je dovoljeno ali prepovedano. Še ni potrjeno.
-
-Vemo pa, da zate še vedno veljajo običajna pravila na cesti: vozi ob desnem robu, uporabi kolesarski pas, kjer je, in v skupini vozi v koloni. Pes, ki teče ob tebi, te na cesti razširi, zato je mirna kolesarska steza veliko boljši kraj za poskus kot glavna cesta. Osnove povzema zapis [čelada, luči in pravila na cesti](/blog/key:cycling-rules-slovenia).
-
-Kaj narediš: dokler pravilo ni potrjeno, se s psom izogibaj prometnim cestam, za skupne vožnje pa izbiraj kolesarske steze in gozdne ceste.
+Tudi na kolesarski stezi v cestnem prometu velja [92. člen Zakona o pravilih cestnega prometa](https://pisrs.si/pregledPredpisa?id=ZAKO5793). Če želiš psa peljati na sprehod, parkiraj kolo in nadaljuj peš. Za druge obveznosti kolesarjev preberi še [pravila o čeladi, lučeh in vožnji](/blog/key:cycling-rules-slovenia).
 
 ## V Bohinju pes na povodcu
 
@@ -67,9 +63,7 @@ Bohinjsko jezero je najjasnejši primer lokalnih pravil. Občinska pravila obna�
 - **Prednost ima živina.** Krave na cesti in pašnikih imajo prednost.
 - **Kolesarjenje je prepovedano** ob severni obali jezera, po vlakah in planinskih poteh.
 
-Vožnja po bohinjski kolesarski poti s kopanjem za psa vmes torej gre, krog okoli celega jezera s kolesom pa ne. Za vožnjo tam začni na naši strani [kolesarjenje v Bohinju](/sl/kolesarjenje/bohinj).
-
-Kaj narediš: povodec in vrečke imej s seboj na vsaki turi, tudi če pes večino poti presedi v prikolici.
+Za sprehod vzemi povodec in vrečke. Če načrtuješ še ločen kolesarski izlet, na strani [kolesarjenje v Bohinju](/sl/kolesarjenje/bohinj) preveri, kje poteka kolesarska pot.
 
 > Povodec v žepu, voda za oba in tura končana pred poldnevom.
 
@@ -77,25 +71,23 @@ Kaj narediš: povodec in vrečke imej s seboj na vsaki turi, tudi če pes večin
 
 Poletje je za pse na turi najtežji čas. Podnebna povprečja ARSO dajejo Ljubljani julija povprečno 8 dni nad 30 °C in avgusta 7. Naš vodnik o tem, [kdaj kolesariti po Sloveniji](/sl/vodniki/kdaj-kolesariti-po-sloveniji), za vrh poletja svetuje jutranje vožnje, s psom pa to velja še toliko bolj. Konec maja, junij in september so hladnejši.
 
-Kaj narediš: julija in avgusta vozi zgodaj, turo skrajšaj in načrtuj postanke v senci in z vodo. Kje na poti natočiš vodo, preveri pred odhodom; poglej [pitno vodo na Gorenjskem](/blog/key:drinking-water-gorenjska).
+Julija in avgusta vozi zgodaj, turo skrajšaj in načrtuj postanke v senci in z vodo. Kje na poti natočiš vodo, preveri pred odhodom; poglej [pitno vodo na Gorenjskem](/blog/key:drinking-water-gorenjska).
 
 ## S psom zunaj ceste
 
-Gozdne ceste so odprte za kolesa, neoznačene poti pa ne, ne glede na to, kaj si o njih misli pes. S psom zate velja isto kot brez njega. Gozdne ceste si deliš s pohodniki, gozdarskimi vozili in ponekod z živino, zato je pomembno, da se pes vrne, ko ga pokličeš. Kaj je dovoljeno, razloži zapis [s kolesom po gozdu](/blog/key:riding-forest-roads-allowed).
+Pred izletom preveri, kje je dovoljena vožnja in kje boš s psom lahko hodil peš. Oznaka kolesarske poti sama po sebi ne pomeni, da smeš med vožnjo voditi psa. Več o izbiri poti najdeš v zapisu [S kolesom po gozdu](/blog/key:riding-forest-roads-allowed).
 
 ## Nazaj z vlakom
 
-Vožnja v eno smer in vlak nazaj je dobra oblika dneva s psom, če vlak psa sprejme. Po strani Slovenskih železnic o domačih živalih, kot jo je zajel iskalnik, ko smo preverjali: živali v bifejskem vagonu niso dovoljene, na nadomestnih avtobusih pa prevoz domačih živali ni mogoč. Psi vodniki in psi pomočniki ne potrebujejo nagobčnika ne vozovnice. Cena vozovnice za psa in ali mora na slovenskih vlakih nositi nagobčnik, še ni potrjeno, zato pred načrtovanjem dneva vprašaj na postaji.
+[Slovenske železnice](https://potniski.sz.si/dobro-je-vedeti/prevoz-hisnih-ljubljenckov/) dovoljujejo brezplačen prevoz majhnih psov v naročju. Večji pes mora biti na povodcu, nositi nagobčnik in ležati na tleh. V notranjem prometu zanj plačaš polovico cene vozovnice za drugi razred potniškega vlaka. Sopotniki morajo soglašati z njegovo prisotnostjo. Če kdo nasprotuje, se obrni na sprevodnika.
 
-Kaj narediš: preden se odpraviš v eno smer, preveri, da te nazaj pelje vlak in ne nadomestni avtobus. Katere ture se ujamejo s katero progo, pokaže zapis [s kolesom na vlak](/blog/key:ride-train-back-gorenjska).
+Na nagibnih vlakih ICS psov nad 30 cm praviloma ne sprejmejo. Za pse vodnike, pomočnike in službene pse veljajo izjeme. Pri psih vodnikih in pomočnikih vozovnica in nagobčnik nista potrebna.
+
+Preden se odpraviš v eno smer, preveri, da te nazaj pelje vlak in ne nadomestni avtobus. Katere ture se ujamejo s katero progo, pokaže zapis [s kolesom na vlak](/blog/key:ride-train-back-gorenjska).
 
 ## Koče, kavarne in prenočišča
 
-Ali koča, kavarna ali prenočišče sprejme pse, odloči vsak kraj sam, naši podatki pa tega ne povedo. Šteje kot še ni potrjeno, zato vprašaj, preden greš.
-
-## Navada
-
-Turo s psom načrtuj kot kratko in z veliko postanki. Odpri pot v Zyflow, preveri, kje gre po glavnih cestah, in poglej kraje ob poti, da pred odhodom veš, kje so senca, voda in kavarna s teraso.
+Pri gostitelju preveri, ali sprejemajo pse, v katere prostore smejo in ali je potrebno doplačilo. Za povratek ločeno preveri še prevoz kolesa na izbranem vlaku.
 
 :::app-cta
 :::

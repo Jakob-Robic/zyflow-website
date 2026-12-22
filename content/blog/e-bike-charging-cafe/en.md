@@ -45,7 +45,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Bosch eBike's charging pages and the Zyflow for Businesses pages, and checked against them by Zyflow."
 ---
 
-E-bike charging is the simplest thing a café or restaurant can offer riders, and one riders can plan a stop around. You do not need a charging station or a contract. You need a socket, a safe place for the bike next to it, and a line on your listing that says riders can use it. Here is what riders bring, how much a stop really charges, and how to set it up.
+If you want cyclists to stop at your café for an e-bike top-up, tell them where the socket is, what it costs and whether they need to order food. Confirm that the charging area is suitable and agree how staff will manage access before advertising it.
 
 ## Riders bring their own charger
 

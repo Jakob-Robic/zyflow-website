@@ -53,7 +53,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow, strani Turizma Kranjska Gora in pravil Slovenskih železnic, Zyflow pa ga je preveril z njimi."
 ---
 
-Savska kolesarska pot je daljinska povezava ob Savi, njena zgornja polovica pa pelje od Rateč ob italijanski meji do Ljubljane. Dolga je 96 km in ima le okoli 160 m vzpona: začneš na 850 m, po prvem kilometru si na najvišji točki, 886 m, nato pa skoraj ves čas izgubljaš višino do Ljubljane na 312 m. Tu izveš, v katero smer jo pelji, v koliko dneh, kje se ustaviti in kako priti na start.
+Od Rateč do Ljubljane po zgornjem delu Savske kolesarske poti prevoziš 96 km in nabereš približno 160 m vzpona. Za lažjo vožnjo izberi smer iz Rateč, saj se dolina v tej smeri večinoma spušča.
 
 :::facts
 :::
@@ -108,6 +108,10 @@ Bi šel naprej? Spodnja polovica poti, od Ljubljane do Brežic, ima svoj vodnik:
 - **Kavarna Nebotičnik, Ljubljana.** Kava v 12. nadstropju na cilju.
 
 V aplikaciji Zyflow odpri pot, da vidiš vodo, servisna stojala in nastanitve ob trasi. Celotna stran poti je [Savska kolesarska pot, Rateče–Ljubljana](/sl/tours/d2-ratece-ljubljana).
+
+## Uporabne povezave
+
+- [Kranjska Gora · Kolesarska pot v Rateče](https://kranjska-gora.si/aktivnosti/kolesarska-pot-ratece)
 
 :::faq
 ### Kako dolga je Savska kolesarska pot od Rateč do Ljubljane?

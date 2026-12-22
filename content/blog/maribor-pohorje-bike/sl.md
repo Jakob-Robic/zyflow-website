@@ -29,7 +29,7 @@ hero:
   sourceUrl: "https://commons.wikimedia.org/wiki/File:2026-09-05_Maribor_04.jpg"
 facts:
   distanceKm: 17
-  bestSeason: May–Sep
+  bestSeason: maj–september
   eat: staro mestno jedro Maribora
 sources:
   - kind: desk-checked
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Visit Pohorje, Visit Maribor ter podatkov o poteh in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Pohorje s kolesom in Maribor ob Dravi sta dve različni turi, ki se začneta na istem mestu. Spodaj ob reki Dravska kolesarska pot ravno pelje skozi staro mestno jedro in naprej proti Rušam. Tik nad mestom se Pohorje dvigne čez 1.000 m, z bike parkom, označenimi gorskimi potmi in vzpenjačo, ki vozi tudi kolesarje. Tu sta obe polovici, s številkami z naših strani o poteh in od upravljavca na Pohorju.
+Iz Maribora se lahko po Dravski kolesarski poti odpelješ proti Rušam ali pa izbereš gorsko turo na Pohorje. Spodaj ob reki Dravska kolesarska pot ravno pelje skozi staro mestno jedro in naprej proti Rušam. Tik nad mestom se Pohorje dvigne čez 1.000 m, z bike parkom, označenimi gorskimi potmi in vzpenjačo, ki vozi tudi kolesarje. Tu sta obe polovici, s številkami z naših strani o poteh in od upravljavca na Pohorju.
 
 :::facts
 :::

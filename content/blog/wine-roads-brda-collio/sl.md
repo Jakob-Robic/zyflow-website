@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o krajih in poteh ter s spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Brda s kolesom so pol zgodbe: isti vinogradniški griči se čez mejo nadaljujejo v italijanski Collio. Označena cestna pot Bimobis te skozi Brda pelje 25 km, mimo Dobrovega in Medane, iz Gorice pa se v Collio vzpenjata dve krožni poti. Tukaj je, kod pelje pot, kje se ustaviš in kaj načrtuješ pred odhodom.
+Za čezmejni izlet med vinogradi poveži kolesarjenje po slovenskih Brdih z vožnjo po italijanskem Colliu. Označena cestna pot Bimobis te skozi Brda pelje 25 km, mimo Dobrovega in Medane, iz Gorice pa se v Collio vzpenjata dve krožni poti. Tukaj je, kod pelje pot, kje se ustaviš in kaj načrtuješ pred odhodom.
 
 :::facts
 :::

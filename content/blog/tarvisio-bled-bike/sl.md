@@ -51,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o poti in krajih ter strani Turizma Kranjska Gora, Zyflow pa ga je preveril z njimi."
 ---
 
-Iz Trbiža na Bled s kolesom je enodnevna obmejna tura iz Italije v Julijske Alpe. Pelješ po gorenjskem kraku Jakobove poti, kolesarske različice romarske poti: iz Trbiža mimo Bele Peči, čez mejo pri Ratečah, po dolinski poti do Kranjske Gore in Mojstrane, nato navzgor po mirni dolini Radovne in navzdol do Blejskega jezera. Na naši trasi je to okoli 53 km. Tu izveš, kako tura poteka, kje se ustaviti in kako razporediti baterijo.
+Od Trbiža do Bleda lahko v enem dnevu prekolesariš del gorenjskega kraka Jakobove poti. Pelješ po gorenjskem kraku Jakobove poti, kolesarske različice romarske poti: iz Trbiža mimo Bele Peči, čez mejo pri Ratečah, po dolinski poti do Kranjske Gore in Mojstrane, nato navzgor po mirni dolini Radovne in navzdol do Blejskega jezera. Na naši trasi je to okoli 53 km. Tu izveš, kako tura poteka, kje se ustaviti in kako razporediti baterijo.
 
 :::facts
 :::
@@ -100,6 +100,10 @@ Vožnja nazaj v Trbiž pomeni vzpon v drugi smeri, do meje na 847 m. Vlak nazaj 
 - **Penzion Kaps, Bled.** Mirna postelja blizu jezera.
 
 Celotna trasa je na strani [Jakobova pot, gorenjski krak](/sl/tours/jakobova-pot-gorenjska). Tura v drugo smer, iz Kranjske Gore v Beljak, ima svoj vodnik: [Iz Kranjske Gore v Beljak](/blog/key:kranjska-gora-villach).
+
+## Uporabne povezave
+
+- [Slovenske železnice · S kolesom na vlak](https://potniski.sz.si/dobro-je-vedeti/s-kolesom-na-vlak/)
 
 :::faq
 ### Koliko je iz Trbiža do Bleda s kolesom?

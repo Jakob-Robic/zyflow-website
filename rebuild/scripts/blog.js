@@ -7,7 +7,7 @@
 const fs = require("fs");
 const path = require("path");
 const YAML = require("yaml");
-const { Marked } = require("marked");
+const { Marked, Renderer } = require("marked");
 const { routeBySlug } = require("./routes");
 const { descriptionIssues, titleIssues, languageIssues } = require("./page-meta");
 
@@ -425,7 +425,9 @@ function renderFacts(post, messages) {
       `<div class="post-facts__item"><dt>${esc(t(messages, `blog.facts.${key}`))}</dt><dd>${esc(value)}</dd></div>`
     );
   };
-  if (facts.distanceKm != null && facts.distanceKm !== "") add("distance", `${facts.distanceKm} km`);
+  add("ride", facts.exampleRide);
+  const distance = post.lang === "sl" ? String(facts.distanceKm).replace(".", ",") : facts.distanceKm;
+  if (facts.distanceKm != null && facts.distanceKm !== "") add("distance", `${distance} km`);
   if (facts.climbM != null && facts.climbM !== "") add("climb", `${facts.climbM} m`);
   add("difficulty", facts.difficulty);
   add("season", facts.bestSeason);
@@ -640,6 +642,11 @@ function parseMarkdown(markdown, ctx) {
   marked.use({
     gfm: true,
     renderer: {
+      table(token) {
+        const label = ctx.post?.lang === "sl" ? "Primerjava" : "Comparison";
+        const table = Renderer.prototype.table.call(this, token);
+        return `<div class="post-table" role="region" aria-label="${label}" tabindex="0">${table}</div>`;
+      },
       html({ text }) {
         push(ctx.problems, "raw HTML is not allowed in the post body");
         return esc(text);
@@ -1616,6 +1623,7 @@ function renderBlogPost(page, locale, messages, options = {}) {
     <div class="container tour-body__layout">
       <div class="post-main">
         <div class="article__body">${parsed.html}</div>
+        <!-- RIDE_LINKS -->
         <div class="post-end">${author ? renderAuthorBox(author, locale, messages, `./blog/author/${author.id}.html`) : ""}</div>
       </div>
       ${renderAppAside(messages)}

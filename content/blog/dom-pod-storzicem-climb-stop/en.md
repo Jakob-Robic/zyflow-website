@@ -6,7 +6,7 @@ title: "Dom pod Storžičem: climb and stop"
 seoTitle: "Storžič hut by bike: Dom pod Storžičem climb from Tržič"
 description: "The Storžič hut by bike: 18 km there and back from Tržič up the Lom valley to Dom pod Storžičem at 1,123 m, with lunch at the top."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -32,12 +32,14 @@ facts:
   bestSeason: Apr–Oct
   eat: Dom pod Storžičem
 sources:
+  - kind: notes
+    note: "Opening days from the Alpine Association of Slovenia hut directory, checked 21 Dec 2026."
   - kind: desk-checked
     note: "Checked against Visit Tržič and Zyflow route and place data on 19 Dec 2026."
   - kind: municipality
     note: "Route line, 18 km, 2 hours, height difference 650 m, Tržič 515 m, the hut at 1,123 m, the last 2.6 km, the moraine, Turistična kmetija Rekar, the Grahovše start (5 km and 300 m less) and the nearby farms from Visit Tržič, route K21 Dom pod Storžičem, read 19 Dec 2026."
   - kind: app-data
-    note: "18.1 km and Apr–Oct from the Zyflow route page and our GPX of the route, read 19 Dec 2026; the GPX also gives about 640 m of climbing."
+    note: "18.1 km and Apr–Oct from the Zyflow route page and our GPX of the route, read 19 Dec 2026; the GPX also gives about 650 m of climbing."
   - kind: app-data
     note: "Dom pod Storžičem, the waterfall at Slap, Brodar and Grad Neuhaus from Zyflow places within 400 m of the line, read 19 Dec 2026."
 relatedTours:
@@ -54,7 +56,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Tržič's route notes and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
-The Storžič hut by bike is a short ride with one goal: Dom pod Storžičem, the mountain hut at 1,123 m under Storžič. From Tržič you climb into the Lom valley, ride through its wide upper part with the mountain ahead and finish on a forest road along a stream. After lunch at the hut you roll back the same way. It is 18 km there and back, with about 650 m of climbing.
+Allow about two hours of riding for the 18 km return trip from Tržič to Dom pod Storžičem. The climb gains about 650 m through the Lom valley, finishing on a forest road beside a stream. The hut sits at 1,123 m below Storžič. Check its opening hours if you plan to stop for lunch before descending the same way.
 
 :::facts
 :::
@@ -62,7 +64,7 @@ The Storžič hut by bike is a short ride with one goal: Dom pod Storžičem, th
 ## Before you go
 
 - **Start.** At the Tržič bus station. Tržič sits at 515 m.
-- **Numbers.** Visit Tržič gives 18 km, a height difference of 650 m and about two hours. Our GPX of the route agrees: 18.1 km and about 640 m of climbing.
+- **Numbers.** Visit Tržič gives 18 km, a height difference of 650 m and about two hours. Our GPX of the route agrees: 18.1 km and about 650 m of climbing.
 - **Bike.** Visit Tržič lists it as a mountain bike route. The lower part is on asphalt, the last stretch on a forest road, so a gravel bike with low gears, a mountain bike or an e-bike all work.
 - **Season.** April to October. Check the hut's opening times before you go, since that is where you eat.
 - **Shorter.** Start in Grahovše instead of Tržič and Visit Tržič says the ride is a lot easier: 5 km and 300 m of climbing less.
@@ -87,7 +89,7 @@ From here it is 2.6 km of climbing to the hut. This is where the climb really bi
 
 ## The stop and the way back
 
-The hut is the reason for the ride: a meal and a rest before the descent. Its opening times and whether it has a place for bikes are not confirmed yet.
+The hut is the reason for the ride: a meal and a rest before the descent. The [Alpine Association of Slovenia](https://pzs.si/koce/77/) lists Fridays, Saturdays, Sundays and public holidays. Call ahead about bike parking and meal service.
 
 You come back down the same way to Tržič. Keep your speed down on the forest road and watch for cars on the asphalt below Lom.
 
@@ -95,15 +97,19 @@ Want a longer day from the same valley? The [Planine pod Košuto loop](/tours/k1
 
 ## Where to stop
 
-- **Dom pod Storžičem.** The hut at the top, at 1,123 m. Opening times are not confirmed yet.
-- **Turistična kmetija Rekar.** A tourist farm off the route, left at the junction after Slaparska vas. Opening times are not confirmed yet.
-- **Farms listed nearby.** Visit Tržič lists Turistična kmetija Štorman, Pr' Tič, Pr' Hariž and Turistična kmetija Špan near the route. Opening times are not confirmed yet.
+- **Dom pod Storžičem.** The hut at the top, at 1,123 m.
+- **Turistična kmetija Rekar.** A tourist farm off the route, left at the junction after Slaparska vas. Check ahead for a farm visit.
+- **Farms listed nearby.** Visit Tržič lists Turistična kmetija Štorman, Pr' Tič, Pr' Hariž and Turistična kmetija Špan near the route.
 - **Brodar, Tržič.** A café near the start; see our [coffee stops around Tržič](/blog/key:coffee-stops-around-trzic).
 
 Open the [Dom pod Storžičem route](/tours/k21-dom-pod-storzicem) in Zyflow to keep the line and the hut on one map. More rides in the region are on [cycling in Gorenjska](/cycling/gorenjska).
 
 :::tour-cards k21-dom-pod-storzicem
 :::
+
+## Further reading
+
+- [Visit Tržič · Dom pod Storžičem](https://visit-trzic.com/sl/poti/kolesarske-poti/k21-dom-pod-storzicem)
 
 :::faq
 ### How long is the ride to Dom pod Storžičem?
@@ -113,7 +119,7 @@ In two places: the steep road from Slap up to Lom pod Storžičem, and the last 
 ### Can I make it shorter?
 Yes. Start in Grahovše; the ride is 5 km shorter and has 300 m less climbing.
 ### Can I eat at Dom pod Storžičem?
-It is a mountain hut that serves food, but its opening times are not confirmed yet. Check before you leave Tržič.
+It serves food. The posted opening days are Friday to Sunday and public holidays. Confirm kitchen hours before riding up. Check before you leave Tržič.
 :::
 
 :::app-cta

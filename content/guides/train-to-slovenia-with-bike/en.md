@@ -78,9 +78,11 @@ Good to know before you reach the platform:
 - The ICS tilting train between Maribor and Ljubljana takes no bikes.
 - Neither do replacement buses during track works.
 
+[Ride one way in Gorenjska and take the train back](/blog/bike-on-train-gorenjska).
+
 ## From Austria
 
-Six direct trains a day run from Villach to Ljubljana, three from Graz, and
+Six direct trains a day run from [Villach](/cycling/austria/villach) to [Ljubljana](/cycling/ljubljana), three from Graz, and
 one EuroCity from Vienna.
 
 For a EuroCity, Railjet or Nightjet, your bike needs its own ticket and a

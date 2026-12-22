@@ -6,7 +6,7 @@ title: E-bike range on climbs
 seoTitle: "E-bike range on hills: what drains your battery"
 description: "Climbs drain an e-bike battery faster than any other part of a ride. What eats the range on a hill, and how to plan a day around it."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Bosch eBike's range advice and Zyflow route data, and checked against them by Zyflow."
 ---
 
-E-bike range in the hills is the number you cannot read off the box. A battery that lasts all day on a flat valley road can run low halfway up a pass, because climbing is where the motor works hardest. Bosch puts the spread for its own system at anywhere from 24 km to 230 km on one charge, depending on how and where you ride. Here is what drains a battery on a climb, and what to do about each part.
+To estimate e-bike range on a climb, compare the height gain, assistance level and total load with a ride you’ve already done on the same battery. Bosch gives a range of 24 to 230 km for its own system. That spread makes a flat-road estimate a poor guide to a mountain pass.
 
 ## Count the climbing, not the kilometres
 
@@ -102,6 +102,10 @@ Read next: [Charging an e-bike on the way](/blog/key:charging-e-bike-way) and [R
 
 :::tour-cards k35-prelaz-ljubelj locanka k52-pot-treh-zvonov
 :::
+
+## Further reading
+
+- [Bosch · E-bike battery and charging guide (PDF)](https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Akku_Guide/Akku_Guide/Bosch-eBike-Battery-Guide-EN-US.pdf)
 
 :::app-cta
 :::

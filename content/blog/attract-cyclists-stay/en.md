@@ -43,7 +43,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow's business pages and place data, and checked against those sources by Zyflow."
 ---
 
-How do you attract cyclists to your accommodation? Start with what a bed does for the bike: somewhere safe to keep it overnight, a socket for the battery, tools for a quick fix, and a ride they can start from the door. If you offer those, the work is to make them visible where riders plan. This post is for hotels, guesthouses, hostels and campsites. Everything said here about Zyflow comes from our [business pages for stays](/business/stays).
+To attract cycling guests, show where they can lock a bike overnight, charge a battery, borrow tools and start a ride from your door. Include a photo of the storage area and say who can use it. These steps work for hotels, guesthouses, hostels and campsites. Zyflow listing options are on our [business pages for stays](/business/stays).
 
 ## Offer the bike basics
 

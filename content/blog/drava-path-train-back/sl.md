@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov SŽ o postajah, letaka Slovenskih železnic, našega vodnika o vlakih in podatkov poti Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Z vlakom nazaj je Dravska kolesarska pot najlažja za vožnjo v eno smer. Ob dolini v Sloveniji vozita dve progi: proga Maribor–Prevalje po Dravi navzgor do Dravograda in proga Pragersko–Ormož čez Ptuj. Tako se lahko pelješ s tokom reke, vlak pa te odpelje nazaj do avta ali postelje. Tu so postaje, trije načini, kako jih uporabiš, in pravila za kolo.
+Za povratek po Dravski kolesarski poti med Mariborom in Dravogradom preveri vlake na progi Maribor–Prevalje. Za odsek čez Ptuj poglej progo Pragersko–Ormož. Pred izbiro etape preveri še, ali izbrani vlak sprejema kolesa.
 
 Samo pot opisuje naš vodnik po [Dravski kolesarski poti v Sloveniji](/blog/key:drava-cycle-path-slovenia).
 
@@ -60,7 +60,7 @@ SŽ-Infrastruktura, upravljavec slovenskega omrežja, ob poti navaja te postaje:
 
 Med temi postajami so lahko še manjša postajališča; kako daleč je posamezna postaja od kolesarske poti, še ni potrjeno. Oboje preveri, preden računaš na postajo.
 
-Kaj narediš: najprej izberi postajo na koncu ture, nato vožnjo načrtuj do nje.
+Najprej izberi postajo na koncu ture, nato vožnjo načrtuj do nje.
 
 ## Od Dravograda navzdol
 
@@ -68,13 +68,13 @@ Klasičen dan v eno smer: zjutraj se z vlakom iz Maribora pelješ po dolini navz
 
 Bi raje krajše? Izstopi v Vuzenici ali Podvelki in začni tam. Ali končaj v Rušah in zadnji del do Maribora opravi z vlakom.
 
-Kaj narediš: vozi od zgornje postaje navzdol, vzpon naj opravi vlak.
+Vozi od zgornje postaje navzdol, vzpon naj opravi vlak.
 
 ## Ravni vzhod
 
 Od Maribora do Ptuja in Ormoža je pot ravna. Prevozi Maribor–Ptuj, okoli 25 km, ali naprej do Ormoža, še okoli 40 km, in se vrni z vlakom s Ptuja ali iz Ormoža. Proga pelje iz Ormoža čez Ptuj do Pragerskega na glavni progi proti Mariboru; ali tvoj vlak pelje do Maribora ali na Pragerskem prestopiš, še ni potrjeno, zato preveri vozni red.
 
-Kaj narediš: za družinski dan prevozi Maribor–Ptuj, poglej staro mesto in se vrni z vlakom. Če imaš e-kolo, ga napolni na Ptuju, kjer so ob poti javne polnilnice, ne računaj pa na polnjenje na vlaku.
+Za družinski dan prevozi Maribor–Ptuj, poglej staro mesto in se vrni z vlakom. Če imaš e-kolo, ga napolni na Ptuju, kjer so ob poti javne polnilnice, ne računaj pa na polnjenje na vlaku.
 
 > Vozi s tokom reke, nazaj gor naj te pelje vlak.
 
@@ -93,11 +93,16 @@ Po Slovenskih železnicah, kot jih povzema naš vodnik:
 - E-kolo lahko pelješ, izklopljeno in z originalno, nepoškodovano baterijo. Na vlaku ga ne moreš polniti.
 - Nadomestni avtobusi med deli na progi koles ne prevažajo.
 
-Kaj narediš: imej v mislih še en vlak in zvečer pred turo preveri, ali so na progi dela.
+Imej v mislih še en vlak in zvečer pred turo preveri, ali so na progi dela.
 
 ## Načrtuj v Zyflow
 
 V Zyflow odpri Dravsko pot, izberi, kje želiš končati, in poglej kavarne, vodo in servis na poti do te postaje. Nato vlak preveri na potniski.sz.si.
+
+## Uporabne povezave
+
+- [Slovenske železnice · S kolesom na vlak](https://potniski.sz.si/dobro-je-vedeti/s-kolesom-na-vlak/)
+- [ÖBB · Prevoz koles v Avstriji](https://www.oebb.at/en/reiseplanung-services/im-zug/fahrradmitnahme)
 
 :::app-cta
 :::

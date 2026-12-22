@@ -320,3 +320,17 @@ Once the first 12 are out. These make the Country filter appear and are where `b
 | 15 | Parenzana from Trieste to Poreč | Ride it | route-guide · guide | istria / porec · blog | cycle-paths, borders, water | parenzana bike trail |
 | 16 | Wine roads of Brda and Collio | Where to stop | spot-list · guide | primorska / brda · blog | wine, borders, food | brda collio cycling |
 | 17 | Alpe-Adria path from Tarvisio | Ride it | route-guide · guide | friuli-venezia-giulia / tarvisio · blog | cycle-paths, trains | alpe adria cycle path |
+
+### Contextual links outside the Journal
+
+Use the article's translationKey in rebuild/scripts/reading.json under one or more
+relevant parent page IDs without their final language suffix. Use at most three
+articles per parent, in editorial order. The build looks up the published title
+and public path separately in each language. Scheduling a post is safe.
+
+For a new story without a selection, the build tries the first relatedTours entry
+that also has a direct Markdown link in the article text and a free slot on the
+route page. Prefer explicit choices for destination, guide and business stories.
+A mention alone does not trigger a link. Use rebuild/scripts/ride-links.json for
+bilingual links to destinations, routes or guides. Run npm run test:rebuild after
+changing relationships.

@@ -6,7 +6,7 @@ title: "Udin boršt: forest rides for all"
 seoTitle: "Udin boršt cycling: four forest loops from Tržič"
 description: "Udin boršt cycling for every rider: a 10 km family loop, a 25 km gravel ride round the forest and a 763 m climb to Gozd, all from Tržič."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,6 +29,7 @@ hero:
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Udin_bor%C5%A1t.JPG"
   licenceUrl: "https://creativecommons.org/licenses/by-sa/2.5/si/deed.en"
 facts:
+  exampleRide: Udin boršt
   distanceKm: 25.3
   climbM: 286
   difficulty: intermediate
@@ -58,7 +59,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Tržič's route descriptions and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
-Udin boršt cycling works for almost every rider, because four signed loops from Tržič cross or circle the same low forest between Duplje, Strahinj and Tenetiše. The main loop around and across it is 25.3 km with 286 m of climbing. A family loop is 10 km, a ride to a famous fir is 24 km, and the hard one climbs 763 m to Gozd under Kriška gora first. Here is which one to pick and what each is like.
+Choose the 10 km loop from Križe for a first ride in Udin boršt, the 24 km route to Kriva jelka for a gentle forest climb or the 25.3 km main loop for a longer crossing with 286 m of ascent. For a harder day, the route via Gozd climbs 763 m.
 
 :::facts
 :::
@@ -67,7 +68,7 @@ Udin boršt cycling works for almost every rider, because four signed loops from
 
 Visit Tržič lists the season for these loops as April to October. All four start in the centre of Tržič, opposite the bus station, with public car parks around town. For a shorter ride, start and finish in Križe instead, at the car park by the cemetery or by the school.
 
-Most of the riding is on village roads and gravel forest roads, so a gravel bike, a mountain bike or an e-bike with wider tyres suits it best. A road bike will struggle on the gravel. Visit Tržič describes Udin boršt as a karst forest, and the forest roads cross it with no villages in between, so carry water. Where to refill on the way is not confirmed yet.
+Most of the riding is on village roads and gravel forest roads, so a gravel bike, a mountain bike or an e-bike with wider tyres suits it best. A road bike will struggle on the gravel. Visit Tržič describes Udin boršt as a karst forest, and the forest roads cross it with no villages in between, so carry water. Plan for the whole forest section without a refill.
 
 The forest roads are shared with walkers and forestry traffic. The route notes from Visit Tržič ask you to ride to suit the surface, choose another route when the ground is wet, not lock your wheels, keep to existing tracks and take your rubbish home. For what is allowed off the road, read [riding forest roads in Slovenia](/blog/key:riding-forest-roads-allowed).
 
@@ -110,14 +111,21 @@ From Gozd the route crosses a meadow and drops on a logging track that a hiking 
 
 ## Where to stop
 
-- **Zavetišče v Gozdu.** The mountain shelter in Gozd, on the Gozd – Udin boršt climb. Visit Tržič calls it the place to eat before the descent. Opening days are not confirmed yet.
-- **Gostilna Pri Bajdu.** A restaurant on the Zyflow map close to the Križe start. Opening hours and bike parking are not confirmed yet.
-- **Sobe Mojca.** Rooms near Križe in Zyflow, if you want to ride two loops on two days. Bike storage is not confirmed yet.
+- **Zavetišče v Gozdu.** The mountain shelter in Gozd, on the Gozd – Udin boršt climb. Visit Tržič calls it the place to eat before the descent. Check the opening days before climbing.
+- **Gostilna Pri Bajdu.** A restaurant on the Zyflow map close to the Križe start. Ask about hours and bike parking before setting off.
+- **Sobe Mojca.** Rooms near Križe in Zyflow, if you want to ride two loops on two days. Check overnight bike storage when booking.
 
 For coffee in town before or after, see our [coffee stops around Tržič](/blog/key:coffee-stops-around-trzic). For more rides in the region, start from [cycling in Gorenjska](/cycling/gorenjska).
 
 :::tour-cards k51-udin-borst k55-gozd-udin-borst k53-kriva-jelka k52-pot-treh-zvonov
 :::
+
+## Further reading
+
+- [Visit Tržič · Udin boršt](https://visit-trzic.com/sl/poti/kolesarske-poti/k51-udin-borst-s-kolesom-ob-vznozju-in-pogumno-cezenj)
+- [Visit Tržič · Pot treh zvonov](https://visit-trzic.com/sl/poti/kolesarske-poti/k52-lahkotno-kolesarjenje-po-poti-treh-zvonov)
+- [Visit Tržič · Kriva jelka](https://visit-trzic.com/sl/poti/kolesarske-poti/k53-na-udin-borst-do-krive-jelke)
+- [Visit Tržič · Gozd – Udin boršt](https://visit-trzic.com/sl/poti/kolesarske-poti/k55-gozd-udin-borst)
 
 :::faq
 ### Is Udin boršt good for cycling with children?

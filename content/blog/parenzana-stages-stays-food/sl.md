@@ -51,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov poti in krajev Zyflow, uradne strani Parenzane in Slovenske turistične organizacije, Zyflow pa ga je preveril po teh virih."
 ---
 
-Parenzana s kolesom sledi ozkotirni železnici, ki je med Trstom in Porečem vozila od leta 1902 do 1935. Naša trasa se začne ob morju pri Miljah, ob obali prečka Slovenijo, nato se počasi vzpne v Istro do najvišje točke, 309 m pri Grožnjanu, in se spusti v Poreč: 118 km in okoli 770 m vzpona. Slovenska turistična organizacija od samega Trsta šteje 130 km. Tu izveš, kako pot razdeliš na etape in kje na vsaki spiš in ješ.
+Parenzana je 118 km dolga kolesarska pot od Milj pri Trstu do Poreča po trasi nekdanje ozkotirne železnice. Naša trasa se začne ob morju pri Miljah, ob obali prečka Slovenijo, nato se počasi vzpne v Istro do najvišje točke, 309 m pri Grožnjanu, in se spusti v Poreč: 118 km in okoli 770 m vzpona. Slovenska turistična organizacija od samega Trsta šteje 130 km. Tu izveš, kako pot razdeliš na etape in kje na vsaki spiš in ješ.
 
 :::facts
 :::
@@ -74,7 +74,7 @@ Razdelitev je naš predlog, izmerjen na naši trasi:
 
 Pri treh dneh ti ostane čas za stara mesta [Koper](/sl/kolesarjenje/koper), [Izolo](/sl/kolesarjenje/izola) in [Piran](/sl/kolesarjenje/piran) ter za kopanje.
 
-Kaj narediš: z obloženim kolesom si vzemi tri dni, z e-kolesom zadostujeta dva.
+Z obloženim kolesom si vzemi tri dni, z e-kolesom zadostujeta dva.
 
 ## Slovenska obala: od Milj do Sečovelj
 

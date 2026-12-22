@@ -6,7 +6,7 @@ title: Dobrča s kolesom
 seoTitle: "Dobrča s kolesom iz Tržiča: gorenjski balkon in koča"
 description: "Na Dobrčo s kolesom iz Tržiča: 27 km po gorenjskem balkonu in po gozdni cesti do koče na 1.478 m, nato mimo dveh planin navzdol."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,8 +29,8 @@ hero:
 facts:
   distanceKm: 26.9
   climbM: 1070
-  difficulty: hard
-  bestSeason: Apr–Oct
+  difficulty: zahtevna
+  bestSeason: april–oktober
   eat: Koča na Dobrči
 sources:
   - kind: desk-checked
@@ -55,7 +55,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa poti Visit Tržič ter podatkov o poti in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-[Dobrča s kolesom](/sl/tours/k43-dobrca) iz Tržiča te pripelje do enega najširših razgledov na Gorenjskem. Pot gre skozi Bistrico pri Tržiču do Brezij pri Tržiču, po cesti ob gorenjskem balkonu, nato pa po gozdni cesti do koče na Dobrči na 1.478 m. Navzdol pelješ mimo Lešanske in Bistriške planine. Dolga je 26,9 km in skoraj vse delo je v enem dolgem vzponu.
+Na turi [iz Tržiča do Koče na Dobrči](/sl/tours/k43-dobrca) te čaka 26,9 km vožnje in več kot tisoč metrov vzpona. Najzahtevnejši del je dolg klanec po gozdni cesti do koče na 1.478 m. V dolino se vrneš mimo Lešanske in Bistriške planine.
 
 :::facts
 :::
@@ -63,7 +63,7 @@ howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa poti Visit 
 ## Preden greš
 
 - **Izhodišče.** Pri avtobusni postaji v Tržiču, na 515 m.
-- **Številke.** Naši podatki dajo 26,9 km in 1.070 m vzpona. Visit Tržič navaja 27 km in 1.250 višinskih metrov, kar morda vključuje tudi pot peš na vrh; kaj točno, še ni potrjeno. Računaj na okoli štiri ure.
+- **Številke.** Naši podatki dajo 26,9 km in 1.070 m vzpona. Visit Tržič navaja 27 km in 1.250 višinskih metrov. Razlog za razliko ni pojasnjen. Pri načrtovanju upoštevaj višjo oceno. Računaj na okoli štiri ure.
 - **Kolo.** Gorsko kolo ali gorsko e-kolo. V zgornjem delu je gozdna cesta slabša, spust pa se kmalu spremeni v vlako.
 - **Sezona.** Naša stran poti navaja april–oktober, Visit Tržič pa kot najprimernejši čas poletje.
 - **Zemljevidi.** Visit Tržič priporoča zemljevida PZS Karavanke, osrednji del (1 : 50.000) in Stol (1 : 25.000).
@@ -101,6 +101,10 @@ Odpri [pot na Dobrčo](/sl/tours/k43-dobrca) v Zyflow, da imaš traso na gozdnih
 
 :::tour-cards k43-dobrca k42-roznovenska
 :::
+
+## Uporabne povezave
+
+- [Visit Tržič · Dobrča](https://visit-trzic.com/sl/poti/kolesarske-poti/k43-dobrca)
 
 :::faq
 ### Kako zahtevna je Dobrča s kolesom?

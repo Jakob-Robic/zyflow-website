@@ -6,7 +6,7 @@ title: Slovenian road rules visitors miss
 seoTitle: "Slovenia cycling rules: helmet, lanes and kids"
 description: "Slovenia's cycling rules on the road: who wears a helmet, when the cycle lane is compulsory, riding in a group and when children may ride alone."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -44,7 +44,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the Slovenian traffic law as summarised in our rules guide and the AVP cycling leaflet, and checked against them by Zyflow."
 ---
 
-Slovenia's cycling rules are close to what you know from home, but a few catch visitors out: the cycle lane is not optional, riding two abreast is only for wide cycle paths, and children have clear age limits for riding alone on the road. Here are the rules that change how you ride, in the order you will meet them.
+Use the cycle lane where one is provided, check the rules for riding side by side and make sure younger riders meet Slovenia’s helmet and supervision requirements. These are the questions to settle before a group or family ride.
 
 Our [guide to cycling rules in Slovenia](/guides/slovenia-cycling-rules) has the short version with the law's article numbers, plus forest trails and bike racks. This post goes further into the road itself.
 
@@ -79,14 +79,14 @@ The AVP leaflet sets out the steps:
 - **Under 14 without the exam:** only with an adult aged 18 or over.
 - **Over 14:** may ride alone.
 
-Whether a foreign child's cycling certificate counts in Slovenia is not confirmed yet. Until it is, ride next to children under 14. For easy family rides, read [first rides with kids in Gorenjska](/blog/key:first-rides-kids-gorenjska).
+Check whether a visiting child’s cycling certificate is recognised before allowing them to ride independently. Until then, arrange adult supervision for riders under 14. For easy family rides, read [first rides with kids in Gorenjska](/blog/key:first-rides-kids-gorenjska).
 
 What to do: ride alongside children under 14 on any road with traffic.
 
 ## Lights, phones and a drink
 
 - **Lights:** after dark and in poor visibility you need a white light in front, a red one behind, and reflectors: red at the rear, yellow or orange on the pedals and wheels. Missing lights or reflectors cost €40.
-- **Phones and headphones:** the AVP advises against using a phone or headphones while riding, because they take your attention. Whether the law itself fines a cyclist for headphones is not confirmed yet.
+- **Phones and headphones:** the AVP advises against using a phone or headphones while riding, because they take your attention.
 - **Alcohol:** the limit for cyclists is 0.5 g/kg of blood, or 0.24 mg/l in breath. Plan the beer for after the last climb.
 
 What to do: carry small lights even on a day ride. Forest roads get dark early in autumn.
@@ -104,6 +104,10 @@ On forest roads and trails a different law applies. Read [riding forest roads: w
 Before a ride, look at the route and ask two questions: where does it run on a road without a cycle lane, and who in your group is under 14? Zyflow shows the signed routes and road closures before you leave, so you know which stretches are on busy roads.
 
 This is a summary, not legal advice.
+
+## Further reading
+
+- [Slovenian road traffic rules (ZPrCP)](https://pisrs.si/pregledPredpisa?id=ZAKO5793)
 
 :::faq
 ### Is a helmet compulsory for cyclists in Slovenia?

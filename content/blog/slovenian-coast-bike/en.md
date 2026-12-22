@@ -107,7 +107,7 @@ On the Challenge of Istria loop, Karjola cooks Istrian dishes 4 m from the route
 - **Avtokamp Strunjan.** A campsite in Strunjan Bay, 97 m from the coast route.
 - **Hotel Barbara, Fiesa.** A beach hotel 24 m from the coffee loop.
 
-Whether these places have a locked bike room is not confirmed yet. Ask when you book.
+Ask each host about locked bike storage before booking. Ask when you book.
 
 :::faq
 ### Can you cycle from Koper to Piran?

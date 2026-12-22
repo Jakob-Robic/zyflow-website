@@ -49,7 +49,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the Zyflow for Businesses pages, ADFC Bett+Bike's host page and Zyflow route data, and checked against them by Zyflow."
 ---
 
-If you want to advertise to cyclists, start where they make their choices, not where ads are cheapest. A rider decides on a coffee stop, a lunch or a bed while planning the ride, and then rides past everything else. The places that get chosen are the ones that show up in that plan with a clear reason: a bike rack, a socket, a pump. Here are five places to be seen, roughly in the order riders meet them.
+To reach cyclists planning a ride, show how far your business is from a signed route, when it’s open and what you offer riders. A café might list a bike rack and a socket. A guesthouse could show where bikes stay overnight. Use those details consistently across the five channels below.
 
 ## 1. In the apps riders plan with
 

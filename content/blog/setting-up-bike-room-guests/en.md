@@ -49,7 +49,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the ADFC Bett+Bike criteria, Bosch eBike's charging advice and the Zyflow for Businesses pages, and checked against them by Zyflow."
 ---
 
-Bike storage for guests is the one thing a cycling guest asks about before the room, the breakfast or the view. A rider needs the bike safe overnight, and an e-bike needs a socket too. A good bike room does not need a building project. It needs a door that locks, a dry floor, a few sockets and some order. Here is how to set one up in an afternoon, and how to tell riders it exists.
+Start a guest bike room with a dry, lockable space. Decide how many bikes fit, who holds the key and where guests can charge e-bikes. Photograph the room and publish the access arrangements so riders can check availability before they book.
 
 ## Choose a room that locks
 

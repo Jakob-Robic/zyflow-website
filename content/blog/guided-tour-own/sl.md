@@ -26,7 +26,7 @@ hero:
   credit: Zyflow
   licence: own
 facts:
-  bestSeason: May–Jun, Sep
+  bestSeason: maj–junij, september
 sources:
   - kind: desk-checked
     note: "Preverjeno po vodnikih Zyflow o sezoni, vlakih in pravilih za kolesarje (vsak je narejen po uradnih virih, kot so Slovenske železnice in slovenska zakonodaja) ter podatkih o poteh Zyflow, 19. 12. 2026."
@@ -44,7 +44,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz vodnikov in podatkov o poteh Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Kolesarski izlet z agencijo ali ga načrtuješ sam? Vprašanje ni toliko v sami vožnji kot v tem, kdo opravi delo vmes: prenočišča, prtljago, pot domov in dan, ko dežuje. Tu izveš, kaj ti pri vsaki izbiri ostane, kaj vprašati organizatorja in kaj moraš rezervirati sam, če greš brez agencije. Organizatorjev ne ocenjujemo in ne navajamo, cen pa ne pišemo, ker jih nismo preverili.
+Če želiš, da nekdo drug uskladi prenočišča, prevoz prtljage in povratek, primerjaj ponudbe agencij. Če želiš dolžino etap prilagajati sproti, preveri, katere storitve lahko rezerviraš samostojno.
 
 ## Odloči, kaj prepustiš drugim
 

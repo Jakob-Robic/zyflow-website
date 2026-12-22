@@ -30,7 +30,7 @@ hero:
 facts:
   distanceKm: 70
   climbM: 254
-  difficulty: easy
+  difficulty: lahka
   bestSeason: apr–okt
   eat: staro mestno jedro Kamnika
 sources:
@@ -52,7 +52,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov poti Visit Kranj, podatkov Zyflow o krajih in poteh ter s spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Kamnik s kolesom ponuja dve vrsti vožnje: ravno in navkreber. Kamničanka je 70 km dolg krog iz Kranja s samo 254 m vzpona, ki pelje skozi staro mestno jedro Kamnika, pot iz Mekinj pa se 12 km vzpenja proti Kamniški Bistrici in nihalki na Veliko planino. Kamnik leži pod Kamniško-Savinjskimi Alpami, kjer Kamniška Bistrica zapusti gore in priteče na ravnino severno od Ljubljane. Tu je, kako prevoziš obe poti in kje se ustaviš.
+Za daljšo, večinoma ravninsko vožnjo skozi Kamnik izberi Kamničanko, 70 km dolg krog iz Kranja z 254 m vzpona. Za krajšo vožnjo z več klanca se iz Mekinj odpravi na 12 km dolg vzpon proti Kamniški Bistrici.
 
 :::facts
 :::

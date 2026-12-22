@@ -60,7 +60,7 @@ Forest roads and public roads are open to you. Skid trails and other paths are o
 A gravel bike suits the forest roads and the long mixed routes. Some examples from our guides:
 
 - **Juliana Bike** is a 290 km loop around and across the Julian Alps.
-- **The Parenzana** follows an old railway line from Trieste to Poreč; its surface by stretch is not confirmed yet.
+- **The Parenzana** follows a former railway from Trieste to Poreč. Check individual sections for surface changes.
 - **Across the border**, the Villach tourist region lists a 28.5 km Gravel Route Lake Faak; see [Villach and Faaker See by bike](/blog/key:villach-faaker-see-bike).
 
 Our [routes page](/tours) also lets you filter for gravel rides.
@@ -76,7 +76,7 @@ Some marked routes are built for mountain bikes:
 - **Around Kranjska Gora**, the STKP and the Trans Karavanke give mountain bikers long days near the borders; see [Kranjska Gora for mountain bikers](/blog/key:kranjska-gora-mountain-bikers).
 - **The Pohorje Cycling Transversal**, 75 km from Maribor to Slovenj Gradec, is rated very difficult.
 
-Which of these a gravel bike could manage is not confirmed yet route by route. Ask locally or look at the line before you try.
+Check the roughest section of each route before choosing a gravel bike. Ask locally or look at the line before you try.
 
 **What to do:** if the trip includes a bike park or a marked mountain bike route, bring or hire a mountain bike.
 

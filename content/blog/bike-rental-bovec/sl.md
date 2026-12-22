@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov turistične organizacije Dolina Soče in krajev v Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Izposojo koles v Bovcu ponujajo agencije, ki na Soči vodijo tudi rafting in kajak. Turistična organizacija Dolina Soče jih navaja na eni strani in piše, da se izposojajo predvsem gorska kolesa in e-kolesa, kar ustreza dolini: vožnja je tu strma in pogosto po makadamu. Seznam smo uredili po krajih, da si kolo izposodiš blizu tam, kjer spiš. Cen, delovnega časa in vrste koles po agencijah na strani ni, zato vprašaj pred rezervacijo.
+V Bovcu si lahko gorsko kolo ali e-kolo izposodiš pri športnih agencijah, ki ponujajo tudi rafting in kajak. Če začenjaš drugje v dolini Soče, izberi ponudnika blizu izhodišča in se vnaprej dogovori za vračilo.
 
 ## V Bovcu
 

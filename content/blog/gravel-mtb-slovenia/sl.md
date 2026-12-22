@@ -25,7 +25,7 @@ hero:
   credit: Zyflow
   licence: own
 facts:
-  bestSeason: May–Jun, Sep
+  bestSeason: maj–junij, september
 sources:
   - kind: desk-checked
     note: "Preverjeno po pravilih za vožnjo v gozdu, kot jih povzema vodnik Zyflow Pravila za kolesarje, straneh Visit Pohorje (proge bike parka) in podatkih o poteh Zyflow, 19. 12. 2026."
@@ -45,7 +45,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz vodnika Zyflow o pravilih, strani Visit Pohorje in podatkov o poteh Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Gravel ali gorsko kolo za ture po Sloveniji? Odgovor se začne pri zakonu, ne pri kolesu. V Sloveniji smeš voziti po gozdnih cestah, po ozkih poteh pa le tam, kjer so označene za kolesa. To pravilo odloči velik del tega, kaj zmore gravel, in kje se gorsko kolo res splača. Tu so pravila, kje je primerno katero kolo in katere označene poti zahtevajo polno vzmetenje.
+Za dolge ture po utrjenih makadamskih cestah izberi gravel kolo. Na strmih in tehnično zahtevnih odsekih ti bosta širši plašč in vzmetenje gorskega kolesa olajšala vožnjo. Preden zaviješ z gozdne ceste, preveri, ali je na izbrani poti kolesarjenje dovoljeno.
 
 ## Najprej pravila za gozd
 

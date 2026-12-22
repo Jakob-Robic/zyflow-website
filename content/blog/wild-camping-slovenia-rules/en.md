@@ -61,7 +61,7 @@ What to do: treat any night outside a campsite or a booked bed as off the table.
 
 ## Who sets the rules
 
-Camping is also regulated by the municipalities, each with its own decree. Tolmin's decree on camping from 2021, for example, allows camping only in campsites. Fines and the details differ from one municipality to the next; the current amounts are not confirmed yet by us, and news reports give different figures.
+Camping is also regulated by the municipalities, each with its own decree. Tolmin's decree on camping from 2021, for example, allows camping only in campsites. Check the current municipal rules and penalties for the specific location.
 
 What to do: if you are unsure about a place, ask the local tourist office before you pitch anything.
 
@@ -71,7 +71,7 @@ What to do: if you are unsure about a place, ask the local tourist office before
 
 High in the mountains, the huts are the legal place to sleep. For huts in Triglav National Park the tourist board advises booking your bed in advance through the Alpine Association of Slovenia's reservation system. Whether you can reach a given hut by bike is a separate question: the park allows bikes only on designated paths and maintained forest trails.
 
-Whether a bivouac without a tent is allowed outside the park is not confirmed yet; the sources we read do not separate it from camping.
+The sources we checked don’t distinguish a tentless bivouac from camping outside the park. Check local rules before assuming an exemption.
 
 What to do: if a hut is your night, book it and check that the way up is open to bikes.
 

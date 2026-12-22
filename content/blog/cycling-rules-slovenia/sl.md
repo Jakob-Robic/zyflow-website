@@ -6,7 +6,7 @@ title: "Čelada, luči in pravila na cesti"
 seoTitle: "Kolesarska pravila na cesti: čelada, luči, otroci"
 description: "Kolesarska pravila na slovenskih cestah: kdo nosi čelado, kdaj je kolesarski pas obvezen, vožnja v skupini in kdaj otrok sme voziti sam."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -44,7 +44,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz prometnega zakona, kot ga povzema naš vodnik, in zloženke AVP za kolesarje, Zyflow pa ga je z njima preveril."
 ---
 
-Kolesarska pravila v Sloveniji poznaš večinoma že od doma, a nekaj jih kolesarje rado preseneti: kolesarski pas ni stvar izbire, vožnja drug ob drugem je dovoljena samo na dovolj širokih kolesarskih stezah, otroci pa imajo jasne starostne meje za samostojno vožnjo po cesti. Tu so pravila, ki spremenijo, kako voziš, po vrsti, kot jih srečaš.
+Kdaj moraš na kolesarsko stezo, kdo potrebuje čelado in kdaj smeta dva kolesarja voziti vštric? Pred družinskim izletom preveri še, ali otrok že sme samostojno na cesto in katero opremo potrebuje kolo za vrnitev po temi.
 
 Naš [vodnik o pravilih za kolesarje](/sl/vodniki/pravila-za-kolesarje) ima kratko različico s členi zakona, pa tudi gozdne poti in nosilce koles. Ta zapis gre globlje v samo cesto.
 
@@ -54,13 +54,13 @@ Kjer je kolesarski pas ali kolesarska steza, jo moraš uporabiti. Kjer je ni, vo
 
 Na dolgi označeni poti je to pomembno. [Kolesarska pot od Rateč do Ljubljane](/sl/tours/d2-ratece-ljubljana) menjava kolesarske steze in mirne ceste, zato ob vsaki menjavi glej znake.
 
-Kaj narediš: drži se pasu, tudi če se zdi cesta hitrejša, in vedno vozi v smeri prometa.
+Drži se pasu, tudi če se zdi cesta hitrejša, in vedno vozi v smeri prometa.
 
 ## Eden za drugim
 
 V skupini voziš v koloni. Drug ob drugem smeš le na kolesarski stezi, ki je dovolj široka za dva. Na ozki dolinski cesti to pomeni dolgo kolono, zato pusti presledke, da te avti lahko prehitevajo po delih.
 
-Kaj narediš: pred turo se dogovorite, kdo vodi, in ko pride avto od zadaj, zakliči »v kolono«.
+Pred turo se dogovorite, kdo vodi, in ko pride avto od zadaj, zakliči »v kolono«.
 
 > Kolesarski pas, če obstaja, kolona, če ga ni.
 
@@ -68,7 +68,7 @@ Kaj narediš: pred turo se dogovorite, kdo vodi, in ko pride avto od zadaj, zakl
 
 Vsi do 18. leta morajo nositi kolesarsko čelado, po zloženki AVP pa to velja tudi za otroke, ki se na kolesu vozijo kot potniki. Za odrasle ni obvezna, AVP pa jo priporoča na vsaki vožnji. Vožnja brez čelade pred 18. letom stane 120 €, pri otroku pa plača starš ali skrbnik.
 
-Kaj narediš: če najameš kolesa za najstnike, zraven zahtevaj čelade.
+Če najameš kolesa za najstnike, zraven zahtevaj čelade.
 
 ## Kdaj sme otrok voziti sam
 
@@ -81,7 +81,7 @@ Zloženka AVP pravila postavi po korakih:
 
 Ali v Sloveniji velja tudi tuje kolesarsko potrdilo, še ni potrjeno. Dokler ni, ob otrocih do 14. leta vozi zraven. Za lahke družinske ture preberi [prve kolesarske poti z otroki](/blog/key:first-rides-kids-gorenjska).
 
-Kaj narediš: na vsaki cesti s prometom vozi ob otrocih, mlajših od 14 let.
+Na vsaki cesti s prometom vozi ob otrocih, mlajših od 14 let.
 
 ## Luči, telefon in pijača
 
@@ -89,7 +89,7 @@ Kaj narediš: na vsaki cesti s prometom vozi ob otrocih, mlajših od 14 let.
 - **Telefon in slušalke:** AVP odsvetuje uporabo telefona ali slušalk med vožnjo, ker motijo pozornost. Ali zakon kolesarja za slušalke tudi kaznuje, še ni potrjeno.
 - **Alkohol:** meja za kolesarje je 0,5 g/kg v krvi ali 0,24 mg/l v izdihanem zraku. Pivo prihrani za po zadnjem vzponu.
 
-Kaj narediš: majhne luči imej s seboj tudi na dnevni turi. V gozdu se jeseni hitro stemni.
+Majhne luči imej s seboj tudi na dnevni turi. V gozdu se jeseni hitro stemni.
 
 ## E-kolo šteje kot kolo
 
@@ -104,6 +104,10 @@ Na gozdnih cestah in poteh velja drug zakon. Preden zapustiš asfalt, preberi [s
 Pred turo poglej pot in si zastavi dve vprašanji: kje teče po cesti brez kolesarskega pasu in kdo v skupini je mlajši od 14 let? Zyflow pred odhodom pokaže označene poti in zapore cest, zato veš, kateri deli so na prometnih cestah.
 
 To je povzetek, ne pravni nasvet.
+
+## Uporabne povezave
+
+- [Zakon o pravilih cestnega prometa (ZPrCP)](https://pisrs.si/pregledPredpisa?id=ZAKO5793)
 
 :::faq
 ### Je čelada za kolesarje v Sloveniji obvezna?

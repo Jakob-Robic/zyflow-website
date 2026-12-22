@@ -66,7 +66,7 @@ EuroVelo 9 in Slovenia enters the country from Austria at Šentilj and runs sout
 
 ## Getting there and back
 
-Coming from Austria by train, the direct trains from Graz to Ljubljana are one option; Austrian EuroCity trains need a bike reservation. Inside Slovenia a bike rides on trains marked with the bike symbol for €3, paid on board, but the ICS tilting train between Maribor and Ljubljana takes no bikes. The [train guide](/guides/train-to-slovenia-with-a-bike) has the full rules. Which trains from Celje carry bikes is not confirmed yet, so check the bike symbol before you plan the way home.
+Coming from Austria by train, the direct trains from Graz to Ljubljana are one option; Austrian EuroCity trains need a bike reservation. Inside Slovenia a bike rides on trains marked with the bike symbol for €3, paid on board, but the ICS tilting train between Maribor and Ljubljana takes no bikes. The [train guide](/guides/train-to-slovenia-with-a-bike) has the full rules. Look for the bike symbol on your chosen departure from Celje.
 
 ## Šentilj to Maribor
 

@@ -56,9 +56,9 @@ SŽ-Infrastruktura, which runs the Slovenian network, lists these stations along
 
 - **Maribor–Prevalje line:** Ruše, Podvelka, Vuhred, Vuzenica, Dravograd, then Prevalje in the Meža valley.
 - **Pragersko–Ormož line:** Kidričevo, Ptuj, Moškanjci, Ormož.
-- **Ormož–Središče line:** Središče, at the end of the cycle route. Whether passenger trains with bikes run on it is not confirmed yet.
+- **Ormož–Središče line:** Središče, at the end of the cycle route. Check for passenger services with bike spaces before relying on this connection.
 
-Smaller stops may exist between these stations; how far each one is from the cycle route is not confirmed yet. Check both before you rely on a stop.
+Plot the distance to the platform as well as the distance along the cycle route. Check both before you rely on a stop.
 
 What to do: pick the station at the end of your ride first, then plan the ride to reach it.
 
@@ -72,7 +72,7 @@ What to do: ride from the top station down, so the train does the climbing.
 
 ## Ride the flat east
 
-From Maribor to Ptuj and Ormož the route is flat. Ride Maribor to Ptuj, about 25 km, or on to Ormož, about 40 km further, and take the train back from Ptuj or Ormož. The line runs from Ormož through Ptuj to Pragersko, on the main line to Maribor; whether your train goes through to Maribor or you change at Pragersko is not confirmed yet, so check the timetable.
+From Maribor to Ptuj and Ormož the route is flat. Ride Maribor to Ptuj, about 25 km, or on to Ormož, about 40 km further, and take the train back from Ptuj or Ormož. From Ormož the line runs through Ptuj to Pragersko. Check the timetable for a direct train to Maribor or a change at Pragersko.
 
 What to do: on a family day, ride Maribor to Ptuj, see the old town and take the train back.
 
@@ -98,6 +98,11 @@ What to do: have a second train in mind, and check for track works the evening b
 ## Plan it in Zyflow
 
 Open the Drava route in Zyflow, choose where you want to finish, and see the cafés, water and repair on the way to that station. Then check the train on potniski.sz.si.
+
+## Further reading
+
+- [Slovenske železnice · Bikes on trains](https://potniski.sz.si/en/useful-information/take-your-bike-on-the-train/)
+- [ÖBB · Bikes on Austrian trains](https://www.oebb.at/en/reiseplanung-services/im-zug/fahrradmitnahme)
 
 :::app-cta
 :::

@@ -50,7 +50,7 @@ howWeMade: "Drafted with AI help from the Bled tourist board and Zyflow place an
 
 Drinking water on a cycling day in Slovenia is easier to find than you might think, if you know where the fountains are. In Gorenjska, most of the water points in our data sit in town centres and along the lake shores, not on the climbs. This list goes town by town, from the places you will pass on the main rides, and says what we know about each. Public fountains are often turned off in the cold months, so read the season notes.
 
-What a water point is in our data: a public tap or fountain mapped in Zyflow places, mostly from OpenStreetMap. Whether each one is marked as drinking water is not confirmed yet, so look for a sign at the tap.
+What a water point is in our data: a public tap or fountain mapped in Zyflow places, mostly from OpenStreetMap. Use taps marked for drinking water and ask locally if the sign is unclear.
 
 ## Bled
 
@@ -66,7 +66,7 @@ Town centre · on the Sava cycle route
 
 Kranjska Gora has several water points in the centre in our data, one within a few metres of the middle of the village, plus a trough on Borovška cesta. It is near the start of [the Rateče–Ljubljana cycle route](/tours/d2-ratece-ljubljana), so fill up here before the long descent along the Sava. For that ride, read [Sava Cycle Route: Rateče to Ljubljana](/blog/key:d2-ratece-ljubljana).
 
-Whether the fountains run in winter is not confirmed yet.
+Carry a reserve in winter in case the fountains are off.
 
 ## Radovljica
 
@@ -80,13 +80,13 @@ Bohinjska Bistrica and Ribčev Laz
 
 In Bohinjska Bistrica our data shows water points spread across the village, several within 500 m of the centre. At the lake, Ribčev Laz has a few more near the bridge. If you ride from Bled, [Bled to Bohinj: path or road?](/blog/key:bled-bohinj) helps you choose the way.
 
-Seasons are not confirmed yet. Expect some fountains to be off outside summer.
+Check seasonal availability. Expect some fountains to be off outside summer.
 
 ## Kranj and Škofja Loka
 
 Old towns · water near the centre
 
-Kranj has two water points within about 400 m of the old town in our data. In Škofja Loka there is the town fountain (Mestni vodnjak) on the square, but whether its water is meant for drinking is not confirmed yet. Use it to cool down, and refill at a café if there is no drinking-water sign.
+Kranj has two water points within about 400 m of the old town in our data. In Škofja Loka, check for a drinking-water sign at the Mestni vodnjak on the square before refilling. Use it to cool down, and refill at a café if there is no drinking-water sign.
 
 ## Jesenice
 

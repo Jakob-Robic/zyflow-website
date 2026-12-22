@@ -6,7 +6,7 @@ title: Charging an e-bike on the way
 seoTitle: "E-bike charging in Slovenia: how to top up on a day ride"
 description: "E-bike charging in Slovenia on a day ride: when to stop, what to carry, how to ask at a café, and how to charge safely, from Bosch's own advice."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Bosch eBike's battery advice and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
-E-bike charging in Slovenia on a day ride is less about finding a charger and more about deciding where to stop before you need one. Around Bled, for example, our place data shows only a few places to plug in, and they are restaurants, a campsite and a hotel rather than public charging posts. Most top-ups happen at a café, a restaurant or a stay with a socket and some patience. Here is how to plan the stop, what to carry and how to charge without risking the battery.
+Bring your own charger and plan a stop before you need it. Around Bled, two restaurants list standard sockets, while a campsite and hotel offer charging that may be limited to guests. Check access, socket type and opening hours before deciding how far to ride.
 
 ## Decide the stop before the climb
 
@@ -68,7 +68,7 @@ What to do: pack the charger in a pannier or backpack on any ride where you may 
 
 ## Ask, and give it time
 
-A café with a socket by the terrace can be the best charger on the route, but only if you ask. Whether you need to buy something, how many bikes can plug in at once and whether there is a fee all vary by place, and our data does not always say. When a listing does not say, treat it as not confirmed yet and ask at the bar.
+A café with a socket by the terrace can be the best charger on the route, but only if you ask. Whether you need to buy something, how many bikes can plug in at once and whether there is a fee all vary by place, and our data does not always say. If the listing omits the charging policy, ask at the bar before plugging in.
 
 How long you need depends on your charger and battery, so check the figures in your own charger's manual rather than guessing. Even a short top-up over lunch can turn a tight day into an easy one.
 
@@ -100,6 +100,10 @@ If you run a place on a cycle route, a socket and a sign can bring riders to you
 ## The habit
 
 Before you leave, open the route in Zyflow and turn on the battery plan. It shows the chargers along the line, and places with a charger are marked on the map, so you can choose the stop below the climb while you still have options.
+
+## Further reading
+
+- [Bosch · E-bike battery and charging guide (PDF)](https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Akku_Guide/Akku_Guide/Bosch-eBike-Battery-Guide-EN-US.pdf)
 
 :::app-cta
 :::

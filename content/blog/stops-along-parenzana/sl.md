@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o poteh in krajih ter s spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Iščeš postanke na Parenzani? Stara železniška proga pelje 118 km od Milj v Italiji skozi Koper, Izolo in Portorož do Poreča na Hrvaškem, s 770 m vzpona in najvišjo točko, 309 m, pri Grožnjanu na 62. kilometru. Tu so gostilne, prenočišča, servisne točke in polnilnice po kilometrih, iz naših podatkov o poti. Slovenski del je poln postankov. Hrvaški griči na sredini so v naših podatkih skopi, zato hrano tam načrtuj vnaprej.
+Na Parenzani si pred vzponom proti Grožnjanu izberi postanek za vodo in hrano. kilometru. Tu so gostilne, prenočišča, servisne točke in polnilnice po kilometrih, iz naših podatkov o poti. Slovenski del je poln postankov. Hrvaški griči na sredini so v naših podatkih skopi, zato hrano tam načrtuj vnaprej.
 
 Kilometri se štejejo od začetka v Miljah. Razdalja pri vsakem kraju pove, koliko je oddaljen od poti. Za etape in prenočišča za vsako noč preberi [Parenzana: etape, prenočišča in hrana](/blog/key:parenzana-stages-stays-food).
 

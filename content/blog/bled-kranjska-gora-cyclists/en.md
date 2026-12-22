@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow's town pages and guides, and checked against those sources by Zyflow."
 ---
 
-Bled or Kranjska Gora as a base for a cycling holiday? Both sit in Gorenjska on the Sava Cycle Route, and both have routes from the door. They suit different riders. Bled is the lake town where the valleys towards Bohinj and Ljubljana begin. Kranjska Gora sits at the top of the Upper Sava valley, near the borders with Austria and Italy, with more for mountain bikers and e-bike riders. Here is how they compare on our town pages.
+Choose Bled for rides around the lake and towards Bohinj. Choose Kranjska Gora for mountain bike trails, the upper Sava valley path and day trips across the Italian border. Both towns are on the Sava Cycle Route, so the best base depends on what you want to ride on your second day.
 
 ## What you ride from the door
 

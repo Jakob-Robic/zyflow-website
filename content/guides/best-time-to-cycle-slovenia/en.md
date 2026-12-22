@@ -66,7 +66,7 @@ related: [slovenia-by-bike, slovenia-cycling-rules, train-to-slovenia-with-bike]
 ---
 ## April: start by the sea
 
-Snow still lies on 7 days in April at Rateče, near Kranjska Gora. In Portorož,
+Snow still lies on 7 days in April at Rateče, near [Kranjska Gora](/cycling/kranjska-gora). In Portorož,
 the day reaches 17 °C. So begin on the coast and leave the mountains for
 later.
 
@@ -84,10 +84,10 @@ averages 28.8 °C by day in July. Ride in the morning and swim in the
 afternoon.
 
 You will have company. In 2025, these two months brought 55 % of the year's
-overnight stays in Bovec, 45 % in Bohinj and 37 % in Bled. Book your bed
+overnight stays in [Bovec](/cycling/bovec), 45 % in Bohinj and 37 % in Bled. Book your bed
 before you plan your route.
 
-Going over Vršič? In 2026, free buses crossed the pass between Kranjska Gora
+[Going over Vršič?](/blog/pass-open-vrsic-cycling) In 2026, free buses crossed the pass between Kranjska Gora
 and Bovec from 1 June to 30 September, with more of them from 26 June to 31
 August.
 

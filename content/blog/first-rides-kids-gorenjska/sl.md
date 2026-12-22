@@ -26,7 +26,7 @@ hero:
   credit: Zyflow
   licence: own
 facts:
-  bestSeason: Apr–Oct
+  bestSeason: april–oktober
 sources:
   - kind: desk-checked
     note: "Preverjeno z zloženko Javne agencije za varnost prometa (AVP) za kolesarje, opisi tur Visit Tržič in podatki o poteh v Zyflow, 19. 12. 2026."
@@ -51,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz zloženke AVP, opisov tur Visit Tržič in podatkov o poteh v Zyflow, Zyflow pa ga je z njimi preveril."
 ---
 
-Kolesarjenje z otroki na Gorenjskem je najlažje, če je prva tura kratka, dovolj ravna, da se med vožnjo pogovarjaš, in stran od prometa. Regija ima svoje velike vzpone, a tudi 10 km dolg krog v Križah s 144 m vzpona in pot ob Savi, ki skoraj ves čas pada. Tu izveš, kako izbereš prvo turo z otroki, tri ture za začetek in pravila, ki na slovenskih cestah veljajo za otroke.
+Za prvi družinski izlet na Gorenjskem lahko izbereš 10 km dolgo Pot treh zvonov iz Križ. Na krogu nabereš 144 m vzpona. Če otrok klance šele spoznava, izberi raven odsek v dolini, na katerem se lahko kadar koli obrnete.
 
 ## Najprej pravila za otroke
 
@@ -64,13 +64,13 @@ Slovenija ima za otroke na kolesu jasne starostne meje. Agencija za varnost prom
 
 Ali v Sloveniji velja tudi kolesarsko potrdilo iz tujine, še ni potrjeno, zato ob otrocih do 14. leta vozi zraven, kjer je promet. Druga pravila povzema zapis [čelada, luči in pravila na cesti](/blog/key:cycling-rules-slovenia).
 
-Kaj narediš: za vsakega otroka vzemi čelado in izberi ture, kjer so odseki po cesti kratki in mirni.
+Za vsakega otroka vzemi čelado in izberi ture, kjer so odseki po cesti kratki in mirni.
 
 ## Izbiraj po vzponu, ne po dolžini
 
 Za otroke je vzpon pomembnejši od kilometrov. Dolga ravna tura je lažja od kratke strme. Najprej poglej višinske metre: pod okoli 15 m na kilometer je položno. Nato poglej podlago: makadam s širšimi gumami ni težava, z majhnim cestnim kolesom je težje.
 
-Kaj narediš: za prvo turo izberi manj kot 150 m vzpona in manj kot 15 km, na polovici pa načrtuj postanek.
+Za prvo turo izberi manj kot 150 m vzpona in manj kot 15 km, na polovici pa načrtuj postanek.
 
 > Pri otrocih najprej štej vzpon, potem kilometre.
 
@@ -96,7 +96,7 @@ Za koga: za družino s prikolico, otroškim sedežem ali mlajšimi kolesarji, ki
 
 Nekateri priljubljeni kraji imajo svoja pravila. Okoli Bohinjskega jezera občinska pravila za leto 2026 prepovedujejo kolesarjenje ob severni obali, po vlakah in planinskih poteh, živini pa moraš dati prednost. Celega kroga okoli jezera s kolesom torej ne narediš.
 
-Kaj narediš: pred vožnjo ob jezeru preveri lokalna pravila na spletni strani turistične organizacije.
+Pred vožnjo ob jezeru preveri lokalna pravila na spletni strani turistične organizacije.
 
 ## Da bo dan uspel
 

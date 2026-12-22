@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the official Parenzana site, Liberty Lines and the Friuli Venezia Giulia region's pages and Zyflow route data, and checked against them by Zyflow."
 ---
 
-The Parenzana return to Trieste is the question every rider asks in Poreč. The trail ends by the sea after 118 km, far from where it started. You have three ways back, plus a booked transfer: a free bike bus on weekends, a ferry in high summer, or your own legs. Which one works depends on the day and the month you finish.
+Plan how to get back to Trieste before riding the Parenzana to Poreč. The trail ends by the sea after 118 km, far from where it started. You have three ways back, plus a booked transfer: a free bike bus on weekends, a ferry in high summer, or your own legs. Which one works depends on the day and the month you finish.
 
 ## Take the Bike-Bus on a weekend
 
@@ -58,7 +58,7 @@ Istria's tourism department runs a free Bike-Bus between Trieste and Poreč as p
 - **Only with a bike.** The service is for passengers with bicycles.
 - **Booking is mandatory,** through the bus company's special routes website linked from parenzana.net.
 
-In 2025 the bus also stopped at Noghere near Muggia and at Plovanija on the Croatian border. Whether it runs in 2027, and on which dates, is not confirmed yet.
+In 2025 the bus also stopped at Noghere near Muggia and at Plovanija on the Croatian border. Confirm operating dates for 2027 before relying on it.
 
 What to do: finish on a Saturday or Sunday, book the seat when you book your last night, and be in Poreč by late afternoon.
 
@@ -66,7 +66,7 @@ What to do: finish on a Saturday or Sunday, book the seat when you book your las
 
 The Bike-Bus pauses in high summer, and that is when the Liberty Lines fast ferry runs. In 2026 its Trieste–Istria season ran from 25 June to 31 August. Poreč was served on Wednesdays, Saturdays and Sundays, with a stop in Piran, and the boats have a space for bikes.
 
-The bike fare and how many bikes fit are not on Liberty Lines' page; its brochure has the prices. The 2027 season is not confirmed yet.
+The bike fare and how many bikes fit are not on Liberty Lines' page; its brochure has the prices. Check the 2027 sailing season with the operator.
 
 What to do: in July and August, plan to finish on a Wednesday or a weekend and book the ferry and the bike before you start.
 
@@ -77,13 +77,13 @@ What to do: in July and August, plan to finish on a Wednesday or a weekend and b
 With a free day, ride. Back up the Parenzana it is about 118 km to Muggia, with the climb to Grožnjan at 309 m now on the first day. Two easier ways:
 
 - **Half by bike, half by boat.** Ride back to the Slovenian coast, where the [Parenzana](/tours/parenzana) runs flat through Piran, Izola and Koper, and catch the summer ferry from Piran.
-- **The ferry across the bay.** From Muggia, the year-round Trieste–Muggia boat is part of the regional public transport. How many bikes it takes is not confirmed yet.
+- **The ferry across the bay.** From Muggia, the year-round Trieste–Muggia boat is part of the regional public transport. Reserve a bike space in advance if available.
 
 What to do: if you ride back, spend the night in Portorož or Izola and do the coast in the morning. Our guide to the [Parenzana stages](/blog/key:parenzana-stages-stays-food) has stays on that stretch.
 
 ## Book a transfer
 
-The official Parenzana site lists transfer and shuttle services, such as Bike Center Poreč. Prices, times and whether they go all the way to Trieste are not confirmed yet; ask them directly.
+The official Parenzana site lists transfer and shuttle services, such as Bike Center Poreč. Request a quote with pickup time and the exact drop-off point in Trieste.
 
 What to do: on a weekday outside the ferry season, a booked transfer is the one way back that does not need a free day.
 

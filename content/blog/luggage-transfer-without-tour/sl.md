@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz uradnih strani poti Alpe Adria Radweg in Parenzana, Boschevih nasvetov o dosegu in podatkov poti Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Prevoz prtljage za kolesarje je edina stvar, ki jo turistična agencija naredi in jo je težko ponoviti sam. Večino prevozov torb od hotela do hotela prodajo v paketu s sobami. Če se na pot odpraviš sam, imaš tri načine, kako pustiš torbe za sabo: prevoz ob poti, pomoč gostiteljev ali sploh brez selitve, z eno bazo in enodnevnimi turami. Tu izveš, kako vsak deluje okoli Slovenije.
+Če kolesariš brez agencije, za prevoz prtljage najprej preveri lokalne prevoznike ob trasi in vprašaj gostitelja, ali lahko uredi dostavo na naslednji naslov. Če prevoza ni, lahko več noči prespiš na istem mestu in od tam voziš dnevne kroge.
 
 ## Poglej seznam storitev na poti
 
@@ -56,7 +56,7 @@ Dolge poti s svojo pisarno pogosto navajajo prevozne storitve. Uradna stran poti
 
 Uradna stran Parenzane navaja prevozne službe in gostitelje Bike&Bed. Ali kdo od njih prevaža torbe med prenočišči, še ni potrjeno.
 
-Kaj narediš: na dolgi poti začni pri njeni uradni strani s storitvami, nato prevozniku pošlji datume, prenočišča in število torb.
+Na dolgi poti začni pri njeni uradni strani s storitvami, nato prevozniku pošlji datume, prenočišča in število torb.
 
 ## Vprašaj gostitelje
 
@@ -64,7 +64,7 @@ Ko rezerviraš prenočišče, vprašaj, ali ti lahko uredijo prevoz torb do nasl
 
 Najprej izberi prenočišča ob trasi. Na vsaki [strani poti](/sl/tours) so prenočišča navedena s kilometrom, kjer jih najdeš, zato vidiš, katere noči so blizu poti. Na [Dravski poti](/sl/tours/drava-cycle-route) imata na primer največ izbire Maribor in Ptuj.
 
-Kaj narediš: prenočišča in načrt za torbe uredi v istem e-sporočilu.
+Prenočišča in načrt za torbe uredi v istem e-sporočilu.
 
 > Brez torb na kolesu je klanec lažji, baterija pa zdrži dlje.
 
@@ -75,7 +75,7 @@ Najpreprostejši prevoz prtljage je, da je ne prevažaš. Tri ali štiri noči s
 - **Gorenjska:** ob Savi navzdol ali po Bohinjski dolini navzgor, nazaj z vlakom; več v zapisu o [kolesu na vlaku po Gorenjski](/blog/key:ride-train-back-gorenjska).
 - **Dravska dolina:** od Dravograda do Maribora ali od Maribora do Ptuja, nazaj z vlakom; več v zapisu [Dravska pot: z vlakom nazaj](/blog/key:drava-path-train-back).
 
-Kaj narediš: izberi bazo z železniško postajo v kraju in ture načrtuj tako, da se končajo na postaji.
+Izberi bazo z železniško postajo v kraju in ture načrtuj tako, da se končajo na postaji.
 
 ## Če nosiš sam, nosi malo
 
@@ -83,7 +83,7 @@ Kaj narediš: izberi bazo z železniško postajo v kraju in ture načrtuj tako, 
 
 Lažje torbe pomenijo tudi daljše dneve; poglej zapis [koliko km na dan na turi](/blog/key:far-per-day-tour).
 
-Kaj narediš: pred pakiranjem vse razloži po tleh, nato tretjino odstrani.
+Pred pakiranjem vse razloži po tleh, nato tretjino odstrani.
 
 ## Domov s torbami
 

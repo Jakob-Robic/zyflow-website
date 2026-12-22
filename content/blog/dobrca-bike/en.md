@@ -6,7 +6,7 @@ title: Dobrča by bike
 seoTitle: "Dobrča cycling from Tržič: Gorenjska balcony and the hut"
 description: "Dobrča cycling from Tržič: 27 km along the Gorenjska balcony and up a forest road to the hut at 1,478 m, then down past two pastures."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -33,6 +33,8 @@ facts:
   bestSeason: Apr–Oct
   eat: Koča na Dobrči
 sources:
+  - kind: notes
+    note: "Opening days from the Alpine Association of Slovenia hut directory, checked 21 Dec 2026."
   - kind: desk-checked
     note: "Checked against Visit Tržič and Zyflow route and place data on 19 Dec 2026."
   - kind: municipality
@@ -55,7 +57,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Tržič's route notes and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
-Dobrča cycling from Tržič (you may see it written Dobrca) takes you to one of the widest views in Gorenjska. The route runs out through Bistrica pri Tržiču to Brezje pri Tržiču, follows the road along the Gorenjska balcony and then climbs a forest road to the hut on Dobrča at 1,478 m. You come down past Lešanska planina and Bistriška planina. It is 26.9 km, and almost all the work is in one long climb.
+The 26.9 km mountain bike loop from Tržič to Dobrča packs most of its climbing into a single forest road ascent to Koča na Dobrči at 1,478 m. Ride through Bistrica pri Tržiču and Brezje pri Tržiču along the Gorenjska balcony, then return via Lešanska planina and Bistriška planina.
 
 :::facts
 :::
@@ -63,7 +65,7 @@ Dobrča cycling from Tržič (you may see it written Dobrca) takes you to one of
 ## Before you go
 
 - **Start.** At the Tržič bus station, at 515 m.
-- **Numbers.** Our route data gives 26.9 km and 1,070 m of climbing. Visit Tržič gives 27 km and 1,250 m, which may include the walk to the summit; it is not confirmed yet which. Allow about four hours.
+- **Numbers.** Our route data gives 26.9 km and 1,070 m of climbing. Visit Tržič lists 27 km and 1,250 m. The reason for the difference is unclear. Plan for the higher figure and allow about four hours.
 - **Bike.** A mountain bike or an e-MTB. The upper part of the forest road is rougher, and the descent soon turns into a logging track.
 - **Season.** Our route page lists April to October; Visit Tržič names summer as the best time.
 - **Maps.** Visit Tržič recommends the PZS maps Karavanke, central part (1:50,000) and Stol (1:25,000).
@@ -92,15 +94,19 @@ Here you choose. The harder descent to Ravne is a separate variant; it is not pa
 
 ## Where to stop
 
-- **Koča na Dobrči.** The hut at the top. Visit Tržič says it is known for friendly service and good food, and it won the Naj koča (best hut) title a few years ago. Opening times are not confirmed yet.
+- **Koča na Dobrči.** The hut at the top. Visit Tržič says it is known for friendly service and good food, and it won the Naj koča (best hut) title a few years ago. The [Alpine Association of Slovenia](https://pzs.si/koce/76/) lists Thursday to Sunday. Check before making a special trip.
 - **Blaška skala.** A viewpoint about 200 m off the line near Tržič.
-- **Tržič old town.** Before or after: Apolo and Laterna are cafés near the line, and Gostilna in pizzerija Detel'ca and Restavracija Firbc' Okn serve food. Opening times are not confirmed yet. See our [coffee stops around Tržič](/blog/key:coffee-stops-around-trzic).
+- **Tržič old town.** Before or after: Apolo and Laterna are cafés near the line, and Gostilna in pizzerija Detel'ca and Restavracija Firbc' Okn serve food. See our [coffee stops around Tržič](/blog/key:coffee-stops-around-trzic).
 - **Glamping Mountain Fairytale.** A place to stay about 300 m from the line near the start, marked bike-friendly in our data.
 
 Open the [Dobrča route](/tours/k43-dobrca) in Zyflow to keep the line in view on the forest roads. For an easier ride on the same balcony, the [Rožnovenska pot](/tours/k42-roznovenska) is 20.1 km with 369 m of climbing. Another hut ride from Tržič: [Dom pod Storžičem](/blog/key:dom-pod-storzicem-climb-stop).
 
 :::tour-cards k43-dobrca k42-roznovenska
 :::
+
+## Further reading
+
+- [Visit Tržič · Dobrča](https://visit-trzic.com/sl/poti/kolesarske-poti/k43-dobrca)
 
 :::faq
 ### How hard is the Dobrča ride by bike?

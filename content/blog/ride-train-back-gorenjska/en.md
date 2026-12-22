@@ -6,7 +6,7 @@ title: Ride one way, train back in Gorenjska
 seoTitle: "Bike on the train in Slovenia: ride one way in Gorenjska"
 description: "In Gorenjska you can ride downhill along the Sava or up the Bohinj valley and take your bike on the train back. Which stations work, and what to check."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Slovenske železnice's bike pages and Zyflow route data, and checked against them by Zyflow."
 ---
 
-Putting your bike on the train in Slovenia makes a one-way ride easy in Gorenjska: you ride the line you want, downhill or up a valley, and the train takes you back to the start. Two railway lines make this work, the Ljubljana–Jesenice line along the Sava and the Bohinj line from Jesenice through Bled. Here is how to pair each one with a signed cycle route.
+For a one-way ride along the Sava, look for a return train on the Ljubljana–Jesenice line. For Bled and the valley towards Bohinj, use the Bohinj line through Bled. Check that the specific departure takes bikes before choosing your finish station.
 
 For tickets, the bike supplement, folding bikes and trains from Austria or Italy, read our guide to [taking a bike on the train](/guides/train-to-slovenia-with-a-bike). This post only covers the rides.
 
@@ -55,7 +55,7 @@ For tickets, the bike supplement, folding bikes and trains from Austria or Italy
 
 The [Sava Cycle Route](/tours/d2-ratece-ljubljana) loses height almost all the way from Rateče to Ljubljana: 96 km with about 160 m of climbing. That makes it the easy direction to ride and the hard one to ride back.
 
-The route passes three towns with a station on the Ljubljana–Jesenice line: Jesenice, Kranj and Ljubljana. Lesce Bled is on the same line, between Jesenice and Kranj. How far each station is from the route is not confirmed yet.
+The route passes three towns with a station on the Ljubljana–Jesenice line: Jesenice, Kranj and Ljubljana. Lesce Bled is on the same line, between Jesenice and Kranj. Allow extra time for the connection from the cycle route to your chosen station.
 
 - **Jesenice to Kranj.** The route reaches Jesenice around kilometre 25 and Kranj around kilometre 65, so this is about 40 km of riding. Take the train to Jesenice in the morning, ride down, and catch a train back from Kranj.
 - **Jesenice to Ljubljana.** The full lower stretch, about 71 km, with Radovljica, Kranj and Medvode on the way. A long day on a road or gravel bike; on an e-bike, little of it is climbing.
@@ -99,6 +99,10 @@ What to do: start the day with a full battery, plan any charging stop on the rid
 Open the Sava Cycle Route or the Bled and Bohinj route in Zyflow before you go. You see the places to eat and the water points along the line, and on an e-bike the battery plan with chargers. Pick the station you want to finish at, then check the train times on potniski.sz.si.
 
 Read next: [Sava Cycle Route: Rateče to Ljubljana](/blog/key:d2-ratece-ljubljana) and [Bikes on buses: Flixbus and others](/blog/key:bikes-buses-flixbus-others).
+
+## Further reading
+
+- [Slovenske železnice · Bikes on trains](https://potniski.sz.si/en/useful-information/take-your-bike-on-the-train/)
 
 :::app-cta
 :::

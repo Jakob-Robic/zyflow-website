@@ -6,7 +6,7 @@ title: "Pot treh zvonov: a half-day loop"
 seoTitle: "Pot treh zvonov by bike: easy 10 km loop from Križe"
 description: "Pot treh zvonov is an easy 10 km bike loop from Križe near Tržič, with 144 m of climbing, three bells to ring and views of Storžič."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -51,14 +51,14 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Tržič's route notes and Zyflow route data, and checked against them by Zyflow."
 ---
 
-Pot treh zvonov, the path of three bells, is the easiest bike ride around Tržič: a 10 km loop from Križe with 144 m of climbing. It runs on forest roads through Udin boršt and across meadows below Senično, past three bells you can ring. It fits into half a day, and it is the one to choose with children or for a first ride.
+For a half-day ride near Tržič, start in Križe and follow Pot treh zvonov through Udin boršt and the meadows below Senično. The 10 km forest loop gains 144 m. Look for the second bell on the road to Novake, where the route notes say you can ring it.
 
 :::facts
 :::
 
 ## Before you go
 
-- **Start.** In Križe. Where to park in Križe is not confirmed yet.
+- **Start.** In Križe. Plan parking before driving to the village.
 - **Bike.** Much of the loop is on forest and gravel roads, so a gravel bike, a mountain bike or an e-bike is best. A child's bike with wide tyres is fine.
 - **Time.** Half a day with stops. The riding itself is short; the bells and the linden tree are the point.
 - **Season.** April to October. After rain, the forest roads in Udin boršt can be soft.
@@ -82,7 +82,7 @@ The last stretch runs through Novine into Žiganja vas. Stop at the hundred-year
 
 ## Good for families
 
-At 10 km and 144 m of climbing, this is the ride for children, a slow day or a first ride around Tržič. The longest climb, to the third bell, is long but not steep. Food and water on the route are not confirmed yet, so bring snacks and a bottle.
+At 10 km and 144 m of climbing, this is the ride for children, a slow day or a first ride around Tržič. The longest climb, to the third bell, is long but not steep. Pack snacks and water for the whole loop because we couldn’t verify refills.
 
 If the children want more next time, the Ljubelj pass is the next step up.
 
@@ -93,13 +93,17 @@ Read next: [First rides with kids in Gorenjska](/blog/key:first-rides-kids-goren
 :::tour-cards k52-pot-treh-zvonov
 :::
 
+## Further reading
+
+- [Visit Tržič · Pot treh zvonov](https://visit-trzic.com/sl/poti/kolesarske-poti/k52-lahkotno-kolesarjenje-po-poti-treh-zvonov)
+
 :::faq
 ### How long is Pot treh zvonov by bike?
 10 km with 144 m of climbing, as a loop from Križe near Tržič.
 ### Is Pot treh zvonov good for children?
 Yes. It is the shortest and easiest of the Tržič rides, mostly on quiet forest roads and village roads.
 ### Can I ring the bells?
-The route notes say you can ring the second bell, on the road to Novake. Whether the others can be rung is not confirmed yet.
+The route notes say you can ring the second bell, on the road to Novake. Check the signs at the other two.
 ### Do I need a mountain bike?
 No. A gravel bike or a bike with wide tyres is enough; the forest roads are not technical.
 :::

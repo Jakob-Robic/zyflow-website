@@ -52,7 +52,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov blejske turistične organizacije, Gorenjska.bike in krajev v Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Izposojo koles na Bledu večinoma ponujajo agencije za aktivnosti v kraju, nekaj hotelov pa kolesa daje svojim gostom. Blejska turistična organizacija vodi seznam, kdo izposoja kaj, mi pa smo ga uredili za kolesarje: navadna kolesa ali e-kolesa, v kraju ali malo stran. Cene določa vsak ponudnik sam, zato jih ne navajamo. Vprašaj ob rezervaciji.
+Na Bledu si lahko kolo izposodiš pri lokalnih športnih agencijah, kot gost pa tudi v nekaterih hotelih. Ob rezervaciji navedi velikost kolesa, vrsto ture in uro vračila. Za primerljivo ponudbo vprašaj še, ali cena vključuje čelado in ključavnico.
 
 Razdalje so zračne, merjene od središča Bleda.
 
@@ -117,6 +117,10 @@ Približno 500 m od središča je v naših podatkih servisna postaja s stojalom 
 - Več idej na strani [kolesarjenje na Bledu](/sl/kolesarjenje/bled).
 
 Če imaš nastanitev blizu Bleda in gostom izposojaš kolesa, [jo dodaj v Zyflow](/sl/business/stays).
+
+## Uporabne povezave
+
+- [Bled · Izposoja koles in e-koles](https://www.bled.si/sl/informacije/kako-po-bledu/2019100410144735/izposoja-koles-in-ekoles/)
 
 :::faq
 ### Kje si na Bledu izposodim e-kolo?

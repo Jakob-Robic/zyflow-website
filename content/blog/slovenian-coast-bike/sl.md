@@ -51,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o krajih in poteh, s spletnih strani krajev ter iz koprskih in portoroških vodnikov po poteh, Zyflow pa ga je preveril z njimi."
 ---
 
-Kolesarjenje ob obali je kratko, ravno in polno postankov. Državna pot od Kopra do Sečovelj je dolga 29 km in ima le 90 m vzpona, najvišja točka je 69 m v Jagodju nad Izolo. Ob njej Parenzana in EuroVelo 8 sledita morju skozi Koper, Izolo in Piran. V tem vodniku je pot od Kopra do Pirana, vzponi v zaledju, ki jih je vredno dodati, ter kje ješ, spiš in popraviš kolo.
+Med Koprom in Sečovljami lahko po večinoma ravni trasi povežeš izlet v Izolo z obiskom solin. Državna pot od Kopra do Sečovelj je dolga 29 km in ima le 90 m vzpona, najvišja točka je 69 m v Jagodju nad Izolo. Ob njej Parenzana in EuroVelo 8 sledita morju skozi Koper, Izolo in Piran. V tem vodniku je pot od Kopra do Pirana, vzponi v zaledju, ki jih je vredno dodati, ter kje ješ, spiš in popraviš kolo.
 
 :::facts
 :::

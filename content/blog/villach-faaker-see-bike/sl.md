@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani turistične regije Beljak ter podatkov o poteh in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Beljak s kolesom je preprost začetek: v mestu ob Dravi se srečajo tri dolge poti, Baško jezero pa leži tik zunaj, v občini Bekštanj. Najlažje do jezera prideš po poti Rosentalweg, ki od Beljaka do Šentjakoba v Rožu meri okoli 18 km, z le okoli 100 m vzpona. Od tega jih 13 km pelje skozi Bekštanj, občino ob jezeru. Tu je ta tura, s postanki, kampi in daljšimi krogi naokoli.
+Iz Beljaka proti Baškemu jezeru se odpravi po poti Rosentalweg. Najlažje do jezera prideš po poti Rosentalweg, ki od Beljaka do Šentjakoba v Rožu meri okoli 18 km, z le okoli 100 m vzpona. Od tega jih 13 km pelje skozi Bekštanj, občino ob jezeru. Tu je ta tura, s postanki, kampi in daljšimi krogi naokoli.
 
 :::facts
 :::

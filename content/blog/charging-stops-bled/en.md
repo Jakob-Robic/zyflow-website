@@ -6,7 +6,7 @@ title: Charging stops around Bled
 seoTitle: "E-bike charging around Bled: sockets, stays and stops"
 description: "Where to charge an e-bike around Bled: a campsite at the lake, two free sockets at restaurants in Lesce and Moste, and a hotel in Žirovnica."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: spot-list
 hubLevel: guide
@@ -47,9 +47,18 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow's place data, and checked against it by Zyflow."
 ---
 
-E-bike charging around Bled is thinner on the ground than the number of riders suggests. In our data, the places where you can plug in sit around the edge of town rather than on the lake shore: one at the campsite at the west end of the lake, the rest a few kilometres east in Lesce, Moste and Žirovnica. This list is for e-bike riders on a day around the lake or on [Blejčanka](/tours/blejcanka), and every place on it comes from Zyflow's own place data. Nothing here has been checked in person yet, so read the notes on each one.
+For a lunch stop with e-bike charging near Bled, try Gala In in Lesce or MANU in Moste. Both list free Schuko sockets, so bring your own charger. Camping Bled and Trivrh Outdoor Hotel also list charging, but check guest access first. We haven’t tested these sockets in person. If you’re riding [Blejčanka](/tours/blejcanka), check the detour before your battery runs low.
 
 Distances are straight-line from the centre of Bled, so the ride is a little longer.
+
+## Where can you plug in near Bled?
+
+| Stop | Listed charging option | Ask before you ride |
+| --- | --- | --- |
+| Gala In, Lesce | Free Schuko socket | Opening hours and whether you need to order |
+| MANU, Moste | Free Schuko socket | Socket availability during your stop |
+| Camping Bled | Charging at the campsite | Day visitor access and fees |
+| Trivrh, Žirovnica | Charging and secure storage | Whether you need a room booking |
 
 ## Camping Bled
 
@@ -57,7 +66,7 @@ Campsite · Kidričeva 10c, Bled · about 2.7 km from the centre · e-bike charg
 
 The campsite at the west end of the lake is the only place in Bled itself where our data lists e-bike charging. That makes it the obvious stop if you are staying there, or riding the lake loop and heading on towards Bohinj.
 
-Whether you can charge if you are not a guest is not confirmed yet. Where the sockets are, and whether there is a fee, are not confirmed yet either. Ask at reception before you count on it.
+Ask reception whether day visitors can plug in, where the sockets are and what it costs.
 
 In Zyflow, Camping Bled is on the map with its e-bike charging mark.
 
@@ -67,7 +76,7 @@ Restaurant, pizzeria and brewery · Hraška cesta 13, Lesce · about 3 km from t
 
 Gala In is listed in our data as a charging point with a standard Schuko socket, free to use, run with Atriva. A Schuko socket takes the charger that came with your e-bike, so bring the charger with you.
 
-Lesce is near the start of the [Bled and Bohinj cycle route](/tours/g2-lesce-most-na-soci), so a meal here while the battery charges is a sensible way to begin a day towards Bohinj. Opening hours, how many bikes can charge at once and whether you must eat to plug in are not confirmed yet.
+Lesce is near the start of the [Bled and Bohinj cycle route](/tours/g2-lesce-most-na-soci), so a meal here while the battery charges is a sensible way to begin a day towards Bohinj. Check the hours, socket availability and minimum order before making a detour.
 
 ## Restavracija in Lounge Bar MANU, Moste
 
@@ -75,7 +84,7 @@ Restaurant · Moste 101, Žirovnica · about 4.2 km from the centre · Schuko so
 
 MANU is the second free Schuko socket in our data near Bled. It also sits on the [Sava Cycle Route](/tours/d2-ratece-ljubljana), at about kilometre 38, so it works as a charging stop on a longer ride down the Sava towards Radovljica and Kranj.
 
-The same questions apply as at Gala In: opening hours, the number of sockets and whether you must order are not confirmed yet. Charging a battery takes time, so plan a proper meal rather than a quick coffee.
+Ask staff about access and any meal requirement. Charging a battery takes time, so plan a proper meal rather than a quick coffee.
 
 ## Trivrh Outdoor Hotel, Žirovnica
 
@@ -83,7 +92,7 @@ Hotel · Žirovnica 60b · about 4.4 km from the centre · e-bike charging, secu
 
 Trivrh is the furthest place on this list, but it is the one stay near Bled where our data lists e-bike charging together with secure storage. It is about 20 m from the Sava Cycle Route at kilometre 38, less than 10 km from Bled and Radovljica, and it rents e-bikes.
 
-It is a good base if you want to charge overnight and start on the Sava route in the morning. Whether riders who are not staying can charge is not confirmed yet.
+It is a good base if you want to charge overnight and start on the Sava route in the morning. Day visitors should check with the hotel first.
 
 ## Not a charger, but useful
 
@@ -93,7 +102,7 @@ About 500 m from the centre there is a bike repair station with a stand and tool
 
 Our data shows no public e-bike charger on the lake shore itself. Plan to charge before you reach Bled, or after you leave it:
 
-- On Blejčanka, Lesce lies between Bled and Radovljica. Whether the route passes Gala In is not confirmed yet, so check the map in the app.
+- On Blejčanka, Lesce lies between Bled and Radovljica. Check the detour to Gala In in the app.
 - Riding down the Sava, use MANU or Trivrh around kilometre 38.
 - Staying at the lake, ask your stay first. Our data only shows the stays that list e-bike charging.
 
@@ -101,13 +110,17 @@ Our data has no café near Bled with a socket for riders yet. If you know one, w
 
 Read next: [Charging an e-bike on the way](/blog/key:charging-e-bike-way) and [Blejčanka: a loop around Bled](/blog/key:blejcanka-loop-around-bled).
 
+## Further reading
+
+- [Bosch · E-bike battery and charging guide (PDF)](https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Akku_Guide/Akku_Guide/Bosch-eBike-Battery-Guide-EN-US.pdf)
+
 :::faq
 ### Where can I charge an e-bike in Bled?
 In our data, Camping Bled at the west end of the lake is the only place in Bled itself that lists e-bike charging. The nearest public sockets are at Gala In in Lesce and MANU in Moste, both a few kilometres east.
 ### Are the e-bike charging points near Bled free?
-Gala In and MANU are listed as free Schuko sockets. At Camping Bled and Trivrh, prices and access for non-guests are not confirmed yet.
+Gala In and MANU are listed as free Schuko sockets. Ask Camping Bled and Trivrh directly about fees and access for day visitors.
 ### Do I need my own charger?
-At Gala In and MANU, yes: they are listed as standard Schuko sockets, so you plug in the charger that came with your e-bike. At the campsite and the hotel, it is not confirmed yet.
+At Gala In and MANU, yes: they are listed as standard Schuko sockets, so you plug in the charger that came with your e-bike. The campsite and hotel don’t specify socket types in our records.
 :::
 
 :::app-cta

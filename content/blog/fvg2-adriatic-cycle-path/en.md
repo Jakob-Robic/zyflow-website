@@ -88,7 +88,7 @@ The last part runs through a string of small municipalities: Cervignano del Friu
 
 ## Getting back
 
-How to get back from Lignano with a bike is not confirmed yet, so plan it before you leave. You can ride back along the coast, or end the trip in Grado instead. For the Trieste end, our post on [getting back to Trieste from the Parenzana](/blog/key:parenzana-getting-back-trieste) covers the options there.
+Arrange bike transport from Lignano in advance. You can ride back along the coast, or end the trip in Grado instead. For the Trieste end, our post on [getting back to Trieste from the Parenzana](/blog/key:parenzana-getting-back-trieste) covers the options there.
 
 ## Where to stop
 

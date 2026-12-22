@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Zyflow za podjetja in podatkov o poteh Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Zemljevid kolesarskih poti na tvoji spletni strani odgovori na prvo vprašanje gosta s kolesom: kam lahko grem od tu? Seznam povezav na PDF-je turistične organizacije nanj ne odgovori. Zemljevid z dvema ali tremi turami izpred vrat, kavarnami in servisi ob njih ter datoteko, ki jo gost naloži na kolesarski računalnik, pa. Tu je, kaj potrebuje dober zemljevid, v kakšni obliki ga lahko vstaviš in kaj preveriš, preden ga objaviš.
+Na zemljevidu ob opisu nastanitve označi vhod, najbližji priključek na kolesarsko pot in smer do njega. Gostu povej tudi, koliko je med njima vožnje. Zemljevid z dvema ali tremi turami izpred vrat, kavarnami in servisi ob njih ter datoteko, ki jo gost naloži na kolesarski računalnik, pa. Tu je, kaj potrebuje dober zemljevid, v kakšni obliki ga lahko vstaviš in kaj preveriš, preden ga objaviš.
 
 ## Kaj gost potrebuje od zemljevida
 
@@ -63,7 +63,7 @@ Pomisli na gostov dan. Zyflowova stran za nastanitve ga opiše tako: na recepcij
 
 Zyflowov primer je hotel na Bledu. Njegov zemljevid pokaže Blejčanko, 79 km in 944 m vzpona, okoli hotela pa slaščičarno 500 m stran, servisno postajo za kolesa na 650 m, Blejski grad na 700 m, polnilnico na 3,4 km in kolesarsko trgovino na 3,9 km.
 
-Kaj narediš: zapiši svoje dve ali tri ture in pet krajev, po katerih gostje največkrat vprašajo.
+Zapiši svoje dve ali tri ture in pet krajev, po katerih gostje največkrat vprašajo.
 
 ## Izberi pravo obliko
 
@@ -71,7 +71,7 @@ Zemljevid ni nujno cela stran. Zyflowov kolesarski zemljevid za nastanitve ima �
 
 Nimaš spletne strani ali časa, da jo spreminjaš? Isti zemljevid ima tudi lastno stran in QR kode za recepcijo, sobe in mize. Koda odpre zemljevid v gostovem brskalniku, brez nameščanja aplikacije, en dotik pa turo prenese v Zyflow za navigacijo.
 
-Kaj narediš: odloči, kje na tvoji strani kolesar najprej pogleda, in tam uporabi najmanjšo obliko, ki mu odgovori.
+Odloči, kje na tvoji strani kolesar najprej pogleda, in tam uporabi najmanjšo obliko, ki mu odgovori.
 
 > Dober zemljevid odgovori na eno vprašanje: kam lahko grem od tu?
 
@@ -85,7 +85,7 @@ Ko je zemljevid na strani, štejejo tri stvari.
 
 **Podatki.** Kraji prihajajo iz OpenStreetMap in od Zyflowovih partnerjev, ekipa Zyflow pa jih preverja in dopolnjuje.
 
-Kaj narediš: vsakemu ponudniku zemljevidov postavi ista tri vprašanja, preden ga vstaviš.
+Vsakemu ponudniku zemljevidov postavi ista tri vprašanja, preden ga vstaviš.
 
 ## Pripravljeno v enem popoldnevu
 
@@ -95,7 +95,7 @@ Potem vidiš, kaj gostje odpirajo: oglede zemljevida, odprte ture in prenose GPX
 
 Kolesarski zemljevid za spletne strani je plačljiv paket, ki prihaja kmalu; vpis na zemljevid Zyflow ostaja brezplačen. Več na straneh [Zyflow za nastanitve](/sl/business/stays) in [pogosta vprašanja podjetij](/sl/business/faq).
 
-Kaj narediš: prevzemi svoje podjetje zdaj in pripravi ture kot datoteke GPX ali jih nariši na zemljevidu.
+Prevzemi svoje podjetje zdaj in pripravi ture kot datoteke GPX ali jih nariši na zemljevidu.
 
 ## Če si destinacija
 

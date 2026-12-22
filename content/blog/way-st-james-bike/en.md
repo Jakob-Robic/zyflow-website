@@ -67,7 +67,7 @@ Ridden end to end, the main line is the classic: east to west across the country
 
 ## Before you go
 
-- **Bike.** A touring or gravel bike with low gears. The surface for every stretch is not confirmed yet.
+- **Bike.** A touring or gravel bike with low gears. Check the surface by stage before choosing tyres.
 - **Days.** The main line is four comfortable days of 55 to 100 km. Our post on [how far to ride per day on tour](/blog/key:far-per-day-tour) helps you set your own pace.
 - **Water.** On the main line, fill up in Novo mesto: we list no public water points between Novo mesto and Ljubljana. After Ljubljana, Vrhnika, Logatec, Postojna and Sežana have them.
 - **E-bike.** On the main line the only charger near the route is at kilometre 291, past the Italian border. Plan to charge where you sleep and ask your host before you book.

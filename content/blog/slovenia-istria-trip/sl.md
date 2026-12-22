@@ -51,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o poteh, krajih in postankih, Zyflow pa ga je preveril z njimi."
 ---
 
-Slovenija in Istra s kolesom gresta v en vikend na Parenzani, kolesarski poti po stari ozkotirni železnici med Trstom in Porečem. Začneš v Kopru na slovenski obali, pelješ mimo Izole, Portoroža in Sečoveljskih solin na Hrvaško, prespiš v hribovskem mestecu Grožnjan in drugi dan se čez Istro spustiš do Poreča. To je okoli 100 km v dveh dneh. Ker je železnica vozila od 1902 do 1935, so nakloni položni, vsa Parenzana pa ima le okoli 770 m vzpona.
+Za vikend po slovenski obali in hrvaški Istri izberi Parenzano od Kopra proti Poreču. Začneš v Kopru na slovenski obali, pelješ mimo Izole, Portoroža in Sečoveljskih solin na Hrvaško, prespiš v hribovskem mestecu Grožnjan in drugi dan se čez Istro spustiš do Poreča. To je okoli 100 km v dveh dneh. Ker je železnica vozila od 1902 do 1935, so nakloni položni, vsa Parenzana pa ima le okoli 770 m vzpona.
 
 :::facts
 :::

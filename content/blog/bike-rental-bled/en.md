@@ -68,7 +68,7 @@ Polka Dot Cycling · Mamut Slovenija · pr1motours.com · Funturist · Altitude 
 
 These five agencies rent both regular bikes and e-bikes, according to the tourist board. For Gorenjska's climbs, an e-bike makes a longer day possible: the ride to Bohinj or the loop of [Blejčanka](/tours/blejcanka) both have real hills. If you are not sure which to take, read [e-bike or regular bike for Gorenjska](/blog/key:e-bike-regular-bike-gorenjska).
 
-Opening hours, bike sizes, whether a helmet and lock are included, and whether you can return the bike elsewhere are not confirmed yet. Ask each agency before you pay.
+Compare hours, frame sizes, helmet and lock hire and one-way returns. Ask each agency before you pay.
 
 ## 3glav adventures
 
@@ -80,13 +80,13 @@ Agency · regular bikes
 
 Hotel · Cankarjeva cesta 2, Bled · about 400 m from the centre · bike rental, luggage transfer
 
-Kompas Hotel Bled is the hotel nearest the centre where our data lists bike rental. It also lists luggage transfer, which helps if you are riding on to the next town. Whether non-guests can rent here is not confirmed yet.
+Kompas Hotel Bled is the hotel nearest the centre where our data lists bike rental. It also lists luggage transfer, which helps if you are riding on to the next town. Ask about day hire if you’re staying elsewhere.
 
 ## Ribno Alpine Resort
 
 Hotel · Izletniška 44, Bled · about 2.5 km from the centre · bike rental, luggage transfer
 
-Ribno sits south of the lake, by the Sava Bohinjka. Our data lists bike rental and luggage transfer. It is a quieter base if you want to start rides away from the lake traffic. Rental for non-guests is not confirmed yet.
+Ribno sits south of the lake, by the Sava Bohinjka. Our data lists bike rental and luggage transfer. It is a quieter base if you want to start rides away from the lake traffic. Check guest restrictions before travelling to Ribno.
 
 ## Trivrh Outdoor Hotel, Žirovnica
 
@@ -98,11 +98,11 @@ Trivrh rents e-bikes and lists charging and secure storage, so it works as a bas
 
 Bike share · ten municipalities in Gorenjska
 
-Gorenjska.bike is the regional bike share system. It joins ten municipalities, and its e-bikes were taken out of most stations for the winter on 30 November 2026, which ends their season. Whether there is a station in Bled, and the prices, are not confirmed yet. Check the station map on gorenjska.bike before you count on it.
+Gorenjska.bike is the regional bike share system. It joins ten municipalities, and its e-bikes were taken out of most stations for the winter on 30 November 2026, which ends their season. Check the station map and fares on gorenjska.bike before planning a pickup in Bled.
 
 ## Repairs nearby
 
-About 500 m from the centre there is a bike repair station with a stand and tools in our data. For a shop, the nearest in our data is Obris Šport in Radovljica, about 3.5 km away, a bike shop with repairs. Whether it rents bikes is not confirmed yet. More on the town on [cycling in Radovljica](/cycling/radovljica).
+About 500 m from the centre there is a bike repair station with a stand and tools in our data. For a shop, the nearest in our data is Obris Šport in Radovljica, about 3.5 km away, a bike shop with repairs. We found no rental listing for this shop. More on the town on [cycling in Radovljica](/cycling/radovljica).
 
 ## Before you rent
 
@@ -117,6 +117,10 @@ About 500 m from the centre there is a bike repair station with a stand and tool
 - More ideas on [cycling in Bled](/cycling/bled).
 
 If you run a stay near Bled and rent bikes to guests, [list it on Zyflow](/business/stays).
+
+## Further reading
+
+- [Bled · Bike and e-bike rental](https://www.bled.si/sl/informacije/kako-po-bledu/2019100410144735/izposoja-koles-in-ekoles/)
 
 :::faq
 ### Where can I rent an e-bike in Bled?

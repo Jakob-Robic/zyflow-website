@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Turistične skupnosti Istre ter podatkov o poteh in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Pulj s kolesom je začetek ali konec velike ture. Mesto je južni konec poti EuroVelo 9 v Istri, 125 km od Buj, ob obali pa skozenj pelje EuroVelo 8, okoli 150 m od rimske Arene. Tu so zadnjih 15 km poti EuroVelo 9 od Vodnjana do Pulja, vožnja po mestu ter kje se ustaviti, prespati in popraviti kolo.
+V Pulju se lahko z istrskega odseka poti EuroVelo 9 priključiš na obalno pot EuroVelo 8. Mesto je južni konec poti EuroVelo 9 v Istri, 125 km od Buj, ob obali pa skozenj pelje EuroVelo 8, okoli 150 m od rimske Arene. Tu so zadnjih 15 km poti EuroVelo 9 od Vodnjana do Pulja, vožnja po mestu ter kje se ustaviti, prespati in popraviti kolo.
 
 :::facts
 :::

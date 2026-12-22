@@ -90,9 +90,9 @@ The first 39 km are flat and busy. You reach Slovenia after 4 km, ride through K
 
 After the Croatian border the line turns inland and climbs slowly through the Buje area, 19 km of it, to Grožnjan at 309 m.
 
-**Stay and eat:** In Buje, Sergio is about 160 m off the Parenzana; the [Buje town page](/cycling/croatia/buje) lists more stays. Stays and food in Grožnjan and Motovun are not confirmed yet in our data; the official site lists Bike&Bed hosts and bike hotels along the line.
+**Stay and eat:** In Buje, Sergio is about 160 m off the Parenzana; the [Buje town page](/cycling/croatia/buje) lists more stays. For stays around Grožnjan and Motovun, consult the official list of Bike&Bed hosts and bike hotels, then check meal times directly.
 
-**Water:** refill on the coast. Water points in the Croatian part are not confirmed yet in our data.
+**Water:** refill on the coast. Carry a reserve through Croatia as we couldn’t verify refills.
 
 ## Down to Poreč
 

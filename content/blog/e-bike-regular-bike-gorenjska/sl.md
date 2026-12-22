@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov o poteh in krajih Zyflow ter vodnika o pravilih, Zyflow pa ga je preveril po teh virih."
 ---
 
-E-kolo ali navadno kolo za ture po Gorenjskem? Odgovor je odvisen od vzponov, ki jih načrtuješ, in od tega, kje lahko napolniš baterijo. Vožnje po dolinah so tu mile, krogi in prelazi, zaradi katerih se na Gorenjsko splača priti, pa se strmo vzpenjajo. Tu so številke z naših poti, kje je polnjenje preprosto in kje ne, ter enostaven način, kako izbrati.
+Za pretežno dolinsko vožnjo po Gorenjskem je navadno kolo dobra izbira, če ti ustreza dolžina ture. E-kolo pride posebej prav pri več zaporednih vzponih ali v skupini z različno kondicijo. Pred izbiro primerjaj višinska profila tur, ki ju želiš prevoziti.
 
 ## Glej vzpon, ne razdalje
 
