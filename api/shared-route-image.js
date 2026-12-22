@@ -2,8 +2,10 @@
 
 /**
  * GET /r/:id/share.png  1200 × 630, what a chat or a feed shows for the link
- * GET /r/:id/map.png    the ride's map, 300 × 400 at 2x (the assistant's card; the page without WebGL)
- * GET /r/:id/wide.png   the ride's map, 340 × 168 at 2x (the same card on a phone)
+ * GET /r/:id/map.png    the ride's map, 300 × 400 at 2x (the page without WebGL; the first assistant card)
+ * GET /r/:id/wide.png   the ride's map, 340 × 168 at 2x (the first assistant card on a phone)
+ * GET /r/:id/card.png   the ride's map, 256 × 264 at 2x (the assistant's card)
+ * GET /r/:id/strip.png  the ride's map, 340 × 124 at 2x (the same card on a phone)
  * (rewritten here in vercel.json; drawn in _notes/drawings-2026-12-22-shared-route/round-2)
  */
 const fs = require('fs');
@@ -64,6 +66,8 @@ const VIEWS = {
   share: { w: 480, h: 630, pad: { t: 56, r: 56, b: 60, l: 56 }, casing: 10, core: 6 },
   map: { w: 300, h: 400, pad: { t: 40, r: 36, b: 44, l: 36 } },
   wide: { w: 340, h: 168, pad: { t: 24, r: 36, b: 32, l: 36 }, casing: 7, core: 4 },
+  card: { w: 256, h: 264, pad: { t: 28, r: 40, b: 34, l: 40 } },
+  strip: { w: 340, h: 124, pad: { t: 18, r: 60, b: 32, l: 60 }, casing: 7, core: 4 },
 };
 
 module.exports = async function handler(req, res) {
