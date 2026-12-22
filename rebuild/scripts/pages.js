@@ -326,6 +326,16 @@ const PAGES = [
     indexable: false,
   },
   {
+    // The page around a ride planned in an AI assistant (/r/<id>, api/shared-route.js).
+    // As built it is the "link expired" page. English only: so is the assistants' server.
+    id: "sharedRoute",
+    file: "shared-route.html",
+    out: "shared-route.html",
+    path: "/shared-route",
+    indexable: false,
+    locales: ["en"],
+  },
+  {
     id: "404",
     file: "404.html",
     out: "404.html",

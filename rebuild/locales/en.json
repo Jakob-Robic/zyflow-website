@@ -12,6 +12,10 @@
         "title": "Open in the app | Zyflow",
         "description": "Open this place or ride in the Zyflow app, or get the app free on iOS and Android."
       },
+      "sharedRoute": {
+        "title": "This route is gone | Zyflow",
+        "description": "Shared routes are kept for a short time. Pick a cycling route on Zyflow, or get the free app for iOS and Android."
+      },
       "home": {
         "title": "Bike-friendly stays, cafés and chargers | Zyflow",
         "description": "Find bike-friendly stays, coffee stops, restaurants and chargers across 8 countries. Free app for cyclists and e-bike riders on iOS and Android."

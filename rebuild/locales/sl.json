@@ -12,6 +12,10 @@
         "title": "Odpri v aplikaciji | Zyflow",
         "description": "Odprite ta kraj ali turo v aplikaciji Zyflow ali si brezplačno prenesite aplikacijo za iOS in Android."
       },
+      "sharedRoute": {
+        "title": "Te poti ni več | Zyflow",
+        "description": "Deljene poti hranimo kratek čas. Izberi kolesarsko pot na Zyflow ali si prenesi brezplačno aplikacijo za iOS in Android."
+      },
       "home": {
         "title": "Kolesarjem prijazne nastanitve, kavarne in polnilnice | Zyflow",
         "description": "Najdi kolesarjem prijazne nastanitve, kavarne, restavracije in polnilnice v 8 državah. Brezplačna aplikacija za kolesarje in e-kolesarje za iOS in Android."

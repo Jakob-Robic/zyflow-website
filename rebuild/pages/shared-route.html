@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- The rider's own link ends in #k=<key>, which lets them delete the ride. Taken out of the
+         address before anything else runs, so it reaches no analytics and no shared address. -->
+    <script>
+      (function () {
+        var key = /(?:^#|&)k=([A-Za-z0-9]{22})$/.exec(location.hash), id = /^\/r\/([A-Za-z0-9]{14})$/.exec(location.pathname);
+        if (!key) return;
+        history.replaceState(history.state, "", location.pathname + location.search);
+        if (!id) return;
+        window.zyRideKey = key[1];
+        try {
+          var all = JSON.parse(localStorage.getItem("zyflow-ride-keys") || "{}"), now = Date.now();
+          for (var k in all) if (!(now - all[k].at < 31 * 864e5)) delete all[k];
+          all[id[1]] = { key: key[1], at: now };
+          localStorage.setItem("zyflow-ride-keys", JSON.stringify(all));
+        } catch (e) { /* private window: the key lasts as long as the page */ }
+      })();
+    </script>
+    <!-- rebuild-head -->
+  </head>
+  <!--
+    A ride planned in an AI assistant, opened by its link (/r/<id>). api/shared-route.js
+    replaces what is between the "ride" comments with the ride and serves the result.
+    As built, this page is what an expired or unknown link shows.
+  -->
+  <body class="page-ride" data-page="expired" data-nav="">
+    <main>
+      <!-- ride -->
+      <header class="sr-gone__top"><a href="/" aria-label="Zyflow"><img class="sr-logo" src="./assets/design-system/logos/zyflow-wordmark.svg" width="96" height="30" alt="Zyflow" /></a></header>
+      <section class="sr-gone">
+        <p class="sr-eyebrow">Link expired</p>
+        <h1 class="sr-h1">This route <span>is gone</span></h1>
+        <p class="sr-gone__lead">Shared routes are kept for a short time. Ask for the ride again, or pick one here.</p>
+        <div class="sr-acts">
+          <a class="sr-btn sr-btn--primary" href="./tours.html">Browse routes</a>
+          <a class="sr-btn sr-btn--ghost" href="#get-app" data-get-app>Get the app</a>
+        </div>
+      </section>
+      <!-- /ride -->
+      <section class="sr-zyflow" id="get-app">
+        <div class="section-divider section-divider--into-offset" aria-hidden="true">
+          <span class="section-divider__layer section-divider__layer--1"></span>
+          <span class="section-divider__layer section-divider__layer--2"></span>
+          <span class="section-divider__layer section-divider__layer--3"></span>
+        </div>
+        <div class="sr-zyflow__in">
+          <div>
+            <p class="sr-eyebrow">What is Zyflow</p>
+            <h2 class="sr-h2">The guidebook to <span>bike-friendly places</span></h2>
+          </div>
+          <div>
+            <p class="sr-zyflow__lead">Zyflow is a free app for finding bike-friendly places: stays, coffee stops, restaurants, chargers and bike services. Full lists, opening hours and the map are in the app.</p>
+            <div class="sr-badges">
+              <a class="store-badge" href="{{appStoreUrl}}" aria-label="Download on the App Store"><img src="./assets/images/stores/badge-app-store-en-dark.png" width="132" height="44" alt="Download on the App Store" /></a>
+              <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.jakob_robic.zyflowmobileapp" aria-label="Get it on Google Play"><img src="./assets/images/stores/badge-google-play-en-dark.png" width="132" height="44" alt="Get it on Google Play" /></a>
+            </div>
+            <p class="sr-eyebrow sr-zyflow__note">Free · iOS and Android · Made in Slovenia</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="sr-foot">
+      <div class="section-divider section-divider--into-footer" aria-hidden="true">
+        <span class="section-divider__layer section-divider__layer--1"></span>
+        <span class="section-divider__layer section-divider__layer--2"></span>
+        <span class="section-divider__layer section-divider__layer--3"></span>
+      </div>
+      <div class="sr-foot__in">
+        <a href="/" aria-label="Zyflow"><img class="sr-logo" src="./assets/design-system/logos/zyflow-wordmark.svg" width="96" height="30" alt="Zyflow" /></a>
+        <nav aria-label="Zyflow">
+          <a href="./tours.html">Routes</a>
+          <!-- towns:public -->
+          <a href="{{townsIndex}}">Cycling by town</a>
+          <!-- /towns:public -->
+          <a href="https://navigate.zyflow.eu">Route planner</a>
+          <a href="./legal-pages/privacy-policy.html">Privacy</a>
+          <a href="./legal-pages/terms.html">Terms</a>
+          <button type="button" data-cc="show-preferencesModal">Cookie preferences</button>
+        </nav>
+        <p>© 2026 Zyflow. Made by HERKO d.o.o., Slovenia.</p>
+      </div>
+    </footer>
+    <!-- include:components/app-modal.html -->
+    <script src="./js/shared-route.js" defer></script>
+  </body>
+</html>
