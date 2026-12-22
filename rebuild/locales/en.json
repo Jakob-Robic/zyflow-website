@@ -90,11 +90,11 @@
       },
       "tour-k21-dom-pod-storzicem": {
         "title": "Cycling from Tržič to Dom pod Storžičem | Zyflow",
-        "description": "Climb about 650 m through the Lom valley to the mountain hut and return the same way. Check the elevation profile for the 18.1 km ride."
+        "description": "Follow the Lom valley up to Dom pod Storžičem. Check the elevation profile, plan a break at the hut and ride back the same way."
       },
       "tour-k35-prelaz-ljubelj": {
         "title": "Ride the old Ljubelj pass road from Tržič | Zyflow",
-        "description": "Follow the old road above Podljubelj through 13 hairpins to the pass. See the climb and plan a stop at the hut on this 26 km return ride."
+        "description": "Follow the old road above Podljubelj through 13 hairpins to the pass. See where the climb starts and plan a stop at the hut."
       },
       "tour-k42-roznovenska": {
         "title": "Cycling the Rožnovenska route near Tržič | Zyflow",
@@ -105,20 +105,20 @@
         "description": "Take the forest road up to the mountain hut on Dobrča. Check the steep sections and follow the descent past two alpine pastures."
       },
       "tour-k51-udin-borst": {
-        "title": "Ride the 25 km Udin boršt gravel loop | Zyflow",
-        "description": "Ride through Retnje, Duplje and Strahinj before turning onto forest tracks. See the 25.3 km loop with 286 m of climbing."
+        "title": "Ride the Udin boršt gravel loop near Tržič | Zyflow",
+        "description": "Cycle through Retnje, Duplje and Strahinj before turning onto forest tracks. See where the gravel begins and how to get back to Križe."
       },
       "tour-k52-pot-treh-zvonov": {
         "title": "Pot treh zvonov family bike loop from Križe | Zyflow",
-        "description": "Follow a gentle 10 km loop through Udin boršt. Find all three bells and ride through meadows to the old lime tree in Žiganja vas."
+        "description": "Follow a gentle loop from Križe through Udin boršt. Find all three bells and ride through meadows to the old lime tree in Žiganja vas."
       },
       "tour-k53-kriva-jelka": {
         "title": "Gravel ride from Tržič to Kriva jelka | Zyflow",
-        "description": "Ride 24 km through the villages along Udin boršt. Follow the forest climb to the crooked fir and head back through Križe."
+        "description": "Ride through the villages along the edge of Udin boršt. Follow the forest climb to the crooked fir and head back through Križe."
       },
       "tour-k55-gozd-udin-borst": {
         "title": "Gravel loop from Križe via Gozd and Udin boršt | Zyflow",
-        "description": "Climb to Gozd below Kriška gora, then cross the meadows into Udin boršt. See where the 763 m of climbing falls on this 26.9 km loop."
+        "description": "Climb to Gozd below Kriška gora, then cross the meadows into Udin boršt. Check the descent and follow the loop past Kriva jelka."
       },
       "tour-kamnicanka": {
         "title": "Kamničanka cycle route from Kranj to Kamnik | Zyflow",
@@ -1884,7 +1884,7 @@
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
       "metaTitle": "Cycling from Tržič to Dom pod Storžičem | Zyflow",
-      "metaDescription": "Climb about 650 m through the Lom valley to the mountain hut and return the same way. Check the elevation profile for the 18.1 km ride.",
+      "metaDescription": "Follow the Lom valley up to Dom pod Storžičem. Check the elevation profile, plan a break at the hut and ride back the same way.",
       "climb": "650 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -1928,7 +1928,7 @@
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
       "metaTitle": "Ride the old Ljubelj pass road from Tržič | Zyflow",
-      "metaDescription": "Follow the old road above Podljubelj through 13 hairpins to the pass. See the climb and plan a stop at the hut on this 26 km return ride.",
+      "metaDescription": "Follow the old road above Podljubelj through 13 hairpins to the pass. See where the climb starts and plan a stop at the hut.",
       "climb": "900 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -2059,8 +2059,8 @@
       "cta": "Open in Zyflow",
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
-      "metaTitle": "Ride the 25 km Udin boršt gravel loop | Zyflow",
-      "metaDescription": "Ride through Retnje, Duplje and Strahinj before turning onto forest tracks. See the 25.3 km loop with 286 m of climbing.",
+      "metaTitle": "Ride the Udin boršt gravel loop near Tržič | Zyflow",
+      "metaDescription": "Cycle through Retnje, Duplje and Strahinj before turning onto forest tracks. See where the gravel begins and how to get back to Križe.",
       "climb": "286 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -2104,7 +2104,7 @@
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
       "metaTitle": "Pot treh zvonov family bike loop from Križe | Zyflow",
-      "metaDescription": "Follow a gentle 10 km loop through Udin boršt. Find all three bells and ride through meadows to the old lime tree in Žiganja vas.",
+      "metaDescription": "Follow a gentle loop from Križe through Udin boršt. Find all three bells and ride through meadows to the old lime tree in Žiganja vas.",
       "climb": "144 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -2148,7 +2148,7 @@
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
       "metaTitle": "Gravel ride from Tržič to Kriva jelka | Zyflow",
-      "metaDescription": "Ride 24 km through the villages along Udin boršt. Follow the forest climb to the crooked fir and head back through Križe.",
+      "metaDescription": "Ride through the villages along the edge of Udin boršt. Follow the forest climb to the crooked fir and head back through Križe.",
       "climb": "386 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",
@@ -2192,7 +2192,7 @@
       "ctaSecondary": "Get the app",
       "gpxLabel": "Download GPX",
       "metaTitle": "Gravel loop from Križe via Gozd and Udin boršt | Zyflow",
-      "metaDescription": "Climb to Gozd below Kriška gora, then cross the meadows into Udin boršt. See where the 763 m of climbing falls on this 26.9 km loop.",
+      "metaDescription": "Climb to Gozd below Kriška gora, then cross the meadows into Udin boršt. Check the descent and follow the loop past Kriva jelka.",
       "climb": "763 m",
       "climbLabel": "Elevation",
       "durationLabel": "Duration",

@@ -90,11 +90,11 @@
       },
       "tour-k21-dom-pod-storzicem": {
         "title": "Iz Tržiča s kolesom do Doma pod Storžičem | Zyflow",
-        "description": "Skozi Lom pod Storžičem se do doma povzpneš za okoli 650 m. Oglej si višinski profil 18,1 km dolge ture z vrnitvijo po isti poti."
+        "description": "Skozi Lom pod Storžičem se povzpni do planinskega doma. Oglej si višinski profil in načrtuj postanek pred spustom po isti poti."
       },
       "tour-k35-prelaz-ljubelj": {
         "title": "Iz Tržiča po stari cesti na prelaz Ljubelj | Zyflow",
-        "description": "Nad Podljubeljem te do prelaza čaka 13 serpentin. Oglej si vzpon in na 26 km dolgi turi načrtuj počitek pri koči na vrhu."
+        "description": "Nad Podljubeljem te do prelaza čaka 13 serpentin. Poglej, kje se začne vzpon po stari cesti in kje si lahko pri koči oddahneš."
       },
       "tour-k42-roznovenska": {
         "title": "Po Rožnovenski poti skozi vasi južno od Tržiča | Zyflow",
@@ -106,19 +106,19 @@
       },
       "tour-k51-udin-borst": {
         "title": "Po makadamu okoli Udin boršta in skozi gozd | Zyflow",
-        "description": "Skozi Retnje, Duplje in Strahinj se zapelji do makadama skozi gozd. Na 25,3 km dolgem krogu te čaka 286 m vzpona."
+        "description": "Skozi Retnje, Duplje in Strahinj se zapelji do Udin boršta. Na zemljevidu poglej, kje se začne makadam in kako se vrneš v Križe."
       },
       "tour-k52-pot-treh-zvonov": {
         "title": "Družinski kolesarski izlet po Poti treh zvonov | Zyflow",
-        "description": "Iz Križ se zapelji v Udin boršt. Na 10 km dolgem krogu poišči vse tri zvonove in se čez travnike odpravi do stare lipe v Žiganji vasi."
+        "description": "Iz Križ se zapelji v Udin boršt. Na krožni poti poišči vse tri zvonove in se čez travnike odpravi do stare lipe v Žiganji vasi."
       },
       "tour-k53-kriva-jelka": {
         "title": "Po makadamu iz Tržiča do Krive jelke | Zyflow",
-        "description": "Na 24 km dolgi turi se skozi vasi ob Udin borštu zapelji do gozdnega vzpona. Poišči Krivo jelko in se vrni skozi Križe."
+        "description": "Skozi vasi ob Udin borštu se zapelji do gozdnega vzpona. Poglej, kje najdeš Krivo jelko in kako se skozi Križe vrneš v Tržič."
       },
       "tour-k55-gozd-udin-borst": {
         "title": "Iz Križ čez Gozd in Udin boršt po makadamu | Zyflow",
-        "description": "Vzpon do Gozda pod Kriško goro opravi na začetku ture. Na 26,9 km dolgem krogu s 763 m vzpona se vrni mimo Krive jelke."
+        "description": "Vzpon do Gozda pod Kriško goro opravi na začetku ture. Oglej si spust čez travnike in vrnitev skozi Udin boršt mimo Krive jelke."
       },
       "tour-kamnicanka": {
         "title": "Po Kamničanki iz Kranja do Kamnika in arboretuma | Zyflow",
@@ -1884,7 +1884,7 @@
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
       "metaTitle": "Iz Tržiča s kolesom do Doma pod Storžičem | Zyflow",
-      "metaDescription": "Skozi Lom pod Storžičem se do doma povzpneš za okoli 650 m. Oglej si višinski profil 18,1 km dolge ture z vrnitvijo po isti poti.",
+      "metaDescription": "Skozi Lom pod Storžičem se povzpni do planinskega doma. Oglej si višinski profil in načrtuj postanek pred spustom po isti poti.",
       "climb": "650 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -1928,7 +1928,7 @@
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
       "metaTitle": "Iz Tržiča po stari cesti na prelaz Ljubelj | Zyflow",
-      "metaDescription": "Nad Podljubeljem te do prelaza čaka 13 serpentin. Oglej si vzpon in na 26 km dolgi turi načrtuj počitek pri koči na vrhu.",
+      "metaDescription": "Nad Podljubeljem te do prelaza čaka 13 serpentin. Poglej, kje se začne vzpon po stari cesti in kje si lahko pri koči oddahneš.",
       "climb": "900 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2060,7 +2060,7 @@
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
       "metaTitle": "Po makadamu okoli Udin boršta in skozi gozd | Zyflow",
-      "metaDescription": "Skozi Retnje, Duplje in Strahinj se zapelji do makadama skozi gozd. Na 25,3 km dolgem krogu te čaka 286 m vzpona.",
+      "metaDescription": "Skozi Retnje, Duplje in Strahinj se zapelji do Udin boršta. Na zemljevidu poglej, kje se začne makadam in kako se vrneš v Križe.",
       "climb": "286 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2104,7 +2104,7 @@
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
       "metaTitle": "Družinski kolesarski izlet po Poti treh zvonov | Zyflow",
-      "metaDescription": "Iz Križ se zapelji v Udin boršt. Na 10 km dolgem krogu poišči vse tri zvonove in se čez travnike odpravi do stare lipe v Žiganji vasi.",
+      "metaDescription": "Iz Križ se zapelji v Udin boršt. Na krožni poti poišči vse tri zvonove in se čez travnike odpravi do stare lipe v Žiganji vasi.",
       "climb": "144 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2148,7 +2148,7 @@
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
       "metaTitle": "Po makadamu iz Tržiča do Krive jelke | Zyflow",
-      "metaDescription": "Na 24 km dolgi turi se skozi vasi ob Udin borštu zapelji do gozdnega vzpona. Poišči Krivo jelko in se vrni skozi Križe.",
+      "metaDescription": "Skozi vasi ob Udin borštu se zapelji do gozdnega vzpona. Poglej, kje najdeš Krivo jelko in kako se skozi Križe vrneš v Tržič.",
       "climb": "386 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",
@@ -2192,7 +2192,7 @@
       "ctaSecondary": "Prenesi aplikacijo",
       "gpxLabel": "Prenesi GPX",
       "metaTitle": "Iz Križ čez Gozd in Udin boršt po makadamu | Zyflow",
-      "metaDescription": "Vzpon do Gozda pod Kriško goro opravi na začetku ture. Na 26,9 km dolgem krogu s 763 m vzpona se vrni mimo Krive jelke.",
+      "metaDescription": "Vzpon do Gozda pod Kriško goro opravi na začetku ture. Oglej si spust čez travnike in vrnitev skozi Udin boršt mimo Krive jelke.",
       "climb": "763 m",
       "climbLabel": "Višinci",
       "durationLabel": "Trajanje",

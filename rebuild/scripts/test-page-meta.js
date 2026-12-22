@@ -417,7 +417,7 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   const jezerski = read("tours/jezerski-vrh.html");
   assert.equal(
     desc(jezerski),
-    "Jezerski vrh to Ankova planina, a panorama above Ravenska Kočna: 18.2 km and 457 m of climbing. Open in Zyflow."
+    "Climb to Jezerski vrh and continue to Ankova planina for views over Ravenska Kočna. See the 18.2 km route with 457 m of climbing."
   );
   assert.equal(
     image(jezerski),
@@ -428,7 +428,7 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.equal(prop(jezerski, "og:image:type"), "image/jpeg");
   assert.equal(
     prop(jezerski, "og:image:alt"),
-    "Cover photo: Jezerski vrh to Ankova planina by bike"
+    "Cover photo: Cycling from Jezerski vrh to Ankova planina"
   );
   assert.equal(named(jezerski, "twitter:image:alt"), prop(jezerski, "og:image:alt"));
   assert.match(title(jezerski), /Jezerski vrh/);
@@ -458,7 +458,7 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   const legal = read("sl/legal.html");
   assert.equal(
     desc(legal),
-    "Politika zasebnosti, politika piškotkov, pogoji uporabe in podatki o družbi za Zyflow in upravljavca HERKO d.o.o., zbrani na enem mestu."
+    "Preberi pogoje uporabe aplikacije Zyflow in preveri, kako obdelujemo osebne podatke, kako upravljati piškotke in kako stopiti v stik z nami."
   );
   assert.equal(image(legal), `${SITE_ORIGIN}/assets/images/og/zyflow-sl.jpg`);
 
@@ -473,7 +473,7 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   assert.equal(image(slJezerski), image(jezerski));
   assert.equal(
     prop(slJezerski, "og:image:alt"),
-    "Naslovna fotografija: Jezerski vrh in Ankova planina s kolesom"
+    "Naslovna fotografija: S kolesom na Jezerski vrh in Ankovo planino"
   );
   assert.equal(named(slJezerski, "twitter:image:alt"), prop(slJezerski, "og:image:alt"));
 
@@ -485,7 +485,7 @@ test("built tour pages ship their own description, alt text, and 1200×630 image
   const slMali = read("sl/tours/mali-vrh.html");
   assert.match(
     desc(slMali),
-    /^Z Zgornjega Jezerskega do razgledišča pod Malim vrhom: 17,3 km in 596 m vzpona\./
+    /^Z Zgornjega Jezerskega se povzpni do razgledišča pod Malim vrhom\. Na poti tja in nazaj te čaka 17,3 km in 596 m vzpona\./
   );
   const slVirnik = read("sl/tours/spodnji-virnik.html");
   assert.equal(title(slVirnik), "Spodnji Virnik in kamnolom lehnjaka s kolesom | Zyflow");
