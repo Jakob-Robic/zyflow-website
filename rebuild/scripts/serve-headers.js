@@ -49,6 +49,8 @@ Module._load = function (request, parent, isMain) {
 const contact = require('../../api/contact');
 const waitlist = require('../../api/waitlist');
 const cspReport = require('../../api/csp-report');
+const sharedRoute = require('../../api/shared-route');
+const sharedRouteImage = require('../../api/shared-route-image');
 
 function matchesSource(source, pathname) {
   if (source === '/(.*)') return true;
@@ -186,6 +188,20 @@ const server = http.createServer(async (req, res) => {
     return;
   }
 
+  // Rides planned in an AI assistant. Set SHARED_ROUTES_DIR to the folder the MCP server's
+  // stand-in mode saves them in (mcp/.saved).
+  const ride = /^\/r\/([^/]+)(?:\/(route\.gpx|[a-z-]+\.png))?$/.exec(pathname);
+  if (ride) {
+    const [, id, sub] = ride;
+    if (!sub) req.query = { id };
+    else if (sub === 'route.gpx') req.query = { id, format: 'gpx' };
+    else {
+      req.query = { id, image: sub.replace('.png', '') };
+      return sharedRouteImage(req, wrapped);
+    }
+    return sharedRoute(req, wrapped);
+  }
+
   const file = resolveFile(rewritePath(pathname));
   if (!file) {
     res.statusCode = 404;
@@ -194,11 +210,13 @@ const server = http.createServer(async (req, res) => {
   }
   const ext = path.extname(file).toLowerCase();
   res.setHeader('Content-Type', TYPES[ext] || 'application/octet-stream');
+  // As in vercel.json: only the fonts may be loaded by other sites (the assistants' card does).
+  if (pathname.startsWith('/assets/design-system/fonts/')) res.setHeader('Access-Control-Allow-Origin', '*');
   res.end(fs.readFileSync(file));
 });
 
 if (require.main === module) {
-  server.listen(PORT, '127.0.0.1', () => {
+  server.listen(PORT, process.env.HOST || '127.0.0.1', () => {
     console.log(`serving ${path.relative(process.cwd(), DIST)} with vercel.json headers on http://127.0.0.1:${PORT}`);
     const sample = headersFor('/contact');
     console.log('sample /contact headers:', JSON.stringify(sample, null, 2));

@@ -90,6 +90,8 @@ function normalizePathname(pathname) {
   let next = String(pathname).split('?')[0].split('#')[0];
   if (!next.startsWith('/')) next = `/${next}`;
   if (next.length > 1 && next.endsWith('/')) next = next.slice(0, -1);
+  // A shared ride's link is all it takes to open it: count the page, not which ride.
+  if (/^\/r\/[^/]+$/.test(next)) return '/r';
   return clip(next, MAX_PATH_LENGTH) || '/';
 }
 
@@ -129,6 +131,8 @@ function hostOnly(value) {
 }
 
 function isHtmlPagePath(pathname) {
+  // GPX and pictures of a shared ride (/r/<id>/route.gpx).
+  if (/^\/r\/[^/]+\/./.test(String(pathname))) return false;
   const pathName = normalizePathname(pathname);
   if (STATIC_FILES.has(pathName)) return false;
   for (const prefix of STATIC_PREFIXES) {
