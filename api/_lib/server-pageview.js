@@ -177,7 +177,8 @@ function shouldCapture(request) {
 }
 
 function buildCapturePayload(request) {
-  const pathName = pathnameOf(request);
+  // A shared ride's address opens the ride, so only the kind of page is counted.
+  const pathName = pathnameOf(request).replace(/^\/r\/.*/, '/r');
   return {
     api_key: POSTHOG_PROJECT_KEY,
     event: EVENT_NAME,

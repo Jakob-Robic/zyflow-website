@@ -194,6 +194,13 @@ test('payload is allowlisted: constant anonymous id, no IP, geoip off', () => {
   assert.equal(serialized.includes('User-Agent') || serialized.includes('user-agent'), false);
 });
 
+test('a shared ride is counted without its address, which opens the ride', () => {
+  const payload = buildCapturePayload(page('https://www.zyflow.eu/r/AbCdEfGh123456', {}));
+  assert.equal(payload.properties.path, '/r');
+  assert.equal(JSON.stringify(payload).includes('AbCdEfGh123456'), false);
+  assert.equal(buildCapturePayload(page('https://www.zyflow.eu/routes', {})).properties.path, '/routes');
+});
+
 test('locale is en/sl/de from the path only', () => {
   assert.equal(localeFromPath('/'), 'en');
   assert.equal(localeFromPath('/tours'), 'en');
