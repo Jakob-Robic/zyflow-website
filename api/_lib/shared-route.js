@@ -41,7 +41,7 @@ const COLUMNS = [['charging', 'water', 'repair', 'stay'], ['food', 'see']];
 const KINDS = {
   charging_station: 'Charging station', water_point: 'Water point', spring: 'Spring',
   bicycle_repair: 'Repair stand', bike_repair: 'Repair stand', bicycle_shop: 'Bike shop',
-  cafe: 'Café', restaurant: 'Restaurant', food: 'Food', mountain_hut: 'Mountain hut', accommodation: 'Stay',
+  cafe: 'Café', restaurant: 'Restaurant', bar: 'Bar', food: 'Food', mountain_hut: 'Mountain hut', accommodation: 'Stay',
   viewpoint: 'Viewpoint', attraction: 'Sight', waterfall: 'Waterfall', museum: 'Museum', historic: 'Historic site',
 };
 
