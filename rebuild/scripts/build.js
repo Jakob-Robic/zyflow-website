@@ -1355,6 +1355,15 @@ function structuredData(page, locale, messages, html = "") {
     if (faq) graph.push(faq);
     return { "@context": "https://schema.org", "@graph": graph };
   }
+  if (page.id === "ai-help") {
+    const crumbs = [
+      { name: getByPath(messages, "chrome.nav.links.home") || "Home", path: homePath(locale) },
+      { name: getByPath(messages, "aiHelp.crumb") || "AI assistants", path: localizedPath(page.path, locale, page), current: true },
+    ];
+    graph.push(crumbsLd(crumbs, SITE_ORIGIN, `${absoluteUrl(page.path, locale)}#breadcrumb`));
+    graph.push(webPageLd(page, locale, messages));
+    return { "@context": "https://schema.org", "@graph": graph };
+  }
   if (page.id === "contact") {
     const contact = webPageLd(page, locale, messages, "ContactPage");
     contact.contactPoint = [
@@ -1765,6 +1774,7 @@ const SECTION_KEYS = {
   about: ["about"],
   tours: ["tours"],
   contact: ["contact"],
+  "ai-help": ["aiHelp"],
   business: ["business"],
   "business-stays": ["businessStays", "business.final"],
   "business-places": ["businessPlaces", "business.final"],
@@ -1981,7 +1991,7 @@ ${urls.join("\n")}
     llms.push("", "## Signed cycle routes", "National, regional and local signed routes, each with its length, climb, the towns it passes and the stops along it.", ...signedLines);
   }
   llms.push("", "## About");
-  for (const [pagePath, label] of [["/about", "About Zyflow"], ["/business", "For businesses"], ["/business/stays", "For hotels, hostels and campsites"], ["/press", "Press"], ["/contact", "Contact"]]) {
+  for (const [pagePath, label] of [["/about", "About Zyflow"], ["/ai", "Zyflow in ChatGPT and Claude"], ["/business", "For businesses"], ["/business/stays", "For hotels, hostels and campsites"], ["/press", "Press"], ["/contact", "Contact"]]) {
     if (has(pagePath)) llms.push(`- [${label}](${urlFor(pagePath)})`);
   }
   llms.push("", "## Optional", `- [Slovenian site](${SITE_ORIGIN}/sl)`, "");
