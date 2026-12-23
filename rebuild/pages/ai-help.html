@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- rebuild-head -->
+  </head>
+  <body class="page-ai-help">
+    <!-- include:components/announcement.html -->
+    <!-- include:components/nav.html -->
+    <!-- Help page for Zyflow in AI assistants, as approved on the "Zyflow website design" canvas (23 Dec 2026). The ride card and the ride's page are shown in English in both languages: that is how riders get them. -->
+    <main>
+      <!-- 1 · HERO: the site's page hero (crumbs, eyebrow h1, display line, lede, offer line + one green button). The picture is the exchange itself. -->
+      <section class="tour-hero section ai-hero" data-section="aiHelp.hero">
+        <div class="container">
+          <nav class="crumbs crumbs--hero" aria-label="Breadcrumb" data-i18n-aria-label="chrome.crumbLabel"><ol class="crumbs__list"><li class="crumbs__item"><a href="./index.html" data-i18n="chrome.nav.links.home">Home</a></li><li class="crumbs__item"><span class="motif" aria-hidden="true"></span><span aria-current="page" data-i18n="aiHelp.crumb">AI assistants</span></li></ol></nav>
+          <div class="tour-hero__panel ai-hero__panel">
+            <div class="tour-hero__copy">
+              <h1 class="tour-hero__h1" data-i18n="aiHelp.hero.h1">Zyflow in ChatGPT and Claude</h1>
+                <p class="tour-hero__title" data-i18n-html="aiHelp.hero.titleHtml">Plan a bike ride<br />by asking</p>
+                <p class="tour-hero__lede" data-i18n="aiHelp.hero.lede">Ask your assistant for a ride. Zyflow plans it and marks water, food, e-bike chargers and repair stands by kilometre.</p>
+              <div class="tour-hero__foot">
+                <p class="tour-hero__price"><span data-i18n="aiHelp.hero.free">Free</span><span data-i18n="aiHelp.hero.account"> · no account needed</span></p>
+                <div class="tour-hero__cta">
+                  <a class="btn btn--primary" href="#add" data-i18n="aiHelp.hero.cta">Add Zyflow</a>
+                </div>
+              </div>
+            </div>
+            <div class="ai-talk">
+              <div class="ai-talk__ask">
+                <p class="ai-eyebrow" data-i18n="aiHelp.hero.ask">You ask</p>
+                <p class="ai-talk__q" data-i18n="aiHelp.ask.items.0.q">Plan a 50 km bike loop from Ljubljana with a coffee stop about halfway.</p>
+              </div>
+              <div class="ai-talk__get">
+                <p class="ai-eyebrow" data-i18n="aiHelp.hero.get">You get</p>
+                <article class="ai-card ai-card--wide" lang="en"><figure><img src="./assets/images/ai/ride-card-map.jpg" width="504" height="516" alt="Map of the loop from Ljubljana"></figure><div class="ai-card__body"><p class="ai-card__kind">Touring bike · Loop</p><p class="ai-card__name">Loop from Ljubljana</p><dl><div><dt>Distance</dt><dd>46<i>km</i></dd></div><div><dt>Ascent</dt><dd>80<i>m</i></dd></div><div><dt>Descent</dt><dd>80<i>m</i></dd></div></dl><a class="ai-card__go" href="#ride-page">View route<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a></div></article><article class="ai-card ai-card--phone" lang="en"><figure><img src="./assets/images/ai/ride-card-map-phone.jpg" width="504" height="480" alt="Map of the loop from Ljubljana"><figcaption>© OpenStreetMap · © OpenMapTiles</figcaption></figure><div class="ai-card__body"><p class="ai-card__name">Loop from Ljubljana</p><p class="ai-card__figs"><span><b>46</b><i>km</i></span><span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" aria-hidden="true" viewBox="0 0 24 24" fill="none"> <path d="M22 7L14.1314 14.8686C13.7354 15.2646 13.5373 15.4627 13.309 15.5368C13.1082 15.6021 12.8918 15.6021 12.691 15.5368C12.4627 15.4627 12.2646 15.2646 11.8686 14.8686L9.13137 12.1314C8.73535 11.7354 8.53735 11.5373 8.30902 11.4632C8.10817 11.3979 7.89183 11.3979 7.69098 11.4632C7.46265 11.5373 7.26465 11.7354 6.86863 12.1314L2 17M22 14V7H15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </svg><b>80</b><i>m</i></span><span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" aria-hidden="true" viewBox="0 0 24 24" fill="none"> <path d="M22 17 L14.1314 9.1314 C13.7354 8.7354 13.5373 8.5373 13.309 8.4632 C13.1082 8.3979 12.8918 8.3979 12.691 8.4632 C12.4627 8.5373 12.2646 8.7354 11.8686 9.1314 L9.13137 11.8686 C8.73535 12.2646 8.53735 12.4627 8.30902 12.5368 C8.10817 12.6021 7.89183 12.6021 7.69098 12.5368 C7.46265 12.4627 7.26465 12.2646 6.86863 11.8686 L2 7 M22 10 V17 H15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </svg><b>80</b><i>m</i></span></p><a class="ai-card__go" href="#ride-page">View route<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a></div></article>
+              </div>
+              <p class="ai-strip"><span data-i18n="aiHelp.hero.facts.0">90% asphalt</span><span data-i18n="aiHelp.hero.facts.1">Coffee at km 20.8</span><span>Kavarna Studenec</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 · WHAT TO ASK: four real questions on hairlines, each one copyable. -->
+      <section class="section ai-ask" data-section="aiHelp.ask" id="ask">
+        <div class="container ai-two">
+          <div class="ai-two__left">
+            <h2 class="ai-h2" data-i18n-html="aiHelp.ask.titleHtml">Ask it<br />like this</h2>
+            <p class="ai-note" data-i18n="aiHelp.ask.note">Road, gravel, mountain and touring bikes.</p>
+          </div>
+          <ul class="ai-qs">
+            <li class="ai-q" data-ai-row><p class="ai-eyebrow" data-i18n="aiHelp.ask.items.0.kind">Round trip</p><p class="ai-q__text" data-ai-text data-i18n="aiHelp.ask.items.0.q">Plan a 50 km bike loop from Ljubljana with a coffee stop about halfway.</p><button type="button" class="btn btn--secondary btn--sm ai-copy" data-ai-copy><span class="ai-copy__a" data-i18n="aiHelp.copy">Copy</span><span class="ai-copy__b" aria-live="polite" data-i18n="aiHelp.copied">Copied</span></button></li>
+            <li class="ai-q" data-ai-row><p class="ai-eyebrow" data-i18n="aiHelp.ask.items.1.kind">A to B</p><p class="ai-q__text" data-ai-text data-i18n="aiHelp.ask.items.1.q">Plan a ride from Mojstrana to Bohinjska Bistrica and show me where I can refill water.</p><button type="button" class="btn btn--secondary btn--sm ai-copy" data-ai-copy><span class="ai-copy__a" data-i18n="aiHelp.copy">Copy</span><span class="ai-copy__b" aria-live="polite" data-i18n="aiHelp.copied">Copied</span></button></li>
+            <li class="ai-q" data-ai-row><p class="ai-eyebrow" data-i18n="aiHelp.ask.items.2.kind">Places near a town</p><p class="ai-q__text" data-ai-text data-i18n="aiHelp.ask.items.2.q">Where can I charge my e-bike near Bohinj?</p><button type="button" class="btn btn--secondary btn--sm ai-copy" data-ai-copy><span class="ai-copy__a" data-i18n="aiHelp.copy">Copy</span><span class="ai-copy__b" aria-live="polite" data-i18n="aiHelp.copied">Copied</span></button></li>
+            <li class="ai-q" data-ai-row><p class="ai-eyebrow" data-i18n="aiHelp.ask.items.3.kind">Known routes</p><p class="ai-q__text" data-ai-text data-i18n="aiHelp.ask.items.3.q">Which known cycling routes pass near Kranjska Gora?</p><button type="button" class="btn btn--secondary btn--sm ai-copy" data-ai-copy><span class="ai-copy__a" data-i18n="aiHelp.copy">Copy</span><span class="ai-copy__b" aria-live="polite" data-i18n="aiHelp.copied">Copied</span></button></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 3 · WHAT COMES BACK: a sand band between torn edges. The real ride page, and what is on it as a hairline table. -->
+      <section class="section ai-page" data-section="aiHelp.ride" id="ride-page">
+        <div class="section-divider section-divider--into-offset" aria-hidden="true"><span class="section-divider__layer section-divider__layer--1"></span><span class="section-divider__layer section-divider__layer--2"></span><span class="section-divider__layer section-divider__layer--3"></span></div>
+        <div class="ai-page__band">
+          <div class="container">
+            <h2 class="ai-h2" data-i18n-html="aiHelp.ride.titleHtml">The card opens<br />the ride’s own page</h2>
+            <figure class="ai-ride" lang="en">
+              <img class="ai-ride__map" src="./assets/images/ai/ride-page-map.jpg" width="1026" height="1366" alt="Map of the loop from Ljubljana with every stop on the route" />
+              <div class="ai-ride__credit">© OpenStreetMap · © OpenMapTiles</div>
+              <figcaption class="ai-ride__page">
+                <p class="ai-eyebrow">Touring bike · Slovenia</p>
+                <p class="ai-ride__name">Loop from Ljubljana</p>
+                <dl class="ai-figs"><div><dt>Distance</dt><dd>46<i>km</i></dd></div><div><dt>Ascent</dt><dd>80<i>m</i></dd></div><div><dt>Descent</dt><dd>80<i>m</i></dd></div></dl>
+                <p class="ai-ride__where">Where to stop</p>
+                <div class="ai-ride__cols">
+                  <div>
+                    <p class="ai-ride__kind">Water</p>
+                    <p class="ai-ride__kms"><span>Km</span><b>0</b><b>10</b><b>12</b><b>21</b><b>21</b><b>30</b><b>38</b><b>46</b></p>
+                    <p class="ai-ride__kind">E-bike charging</p>
+                    <ul class="ai-stops"><li><span class="ai-stop__km">Km 0</span><span class="ai-stop__name">Center Rog</span><span class="ai-stop__meta">Charging station · 380 m off route</span></li><li><span class="ai-stop__km">Km 44</span><span class="ai-stop__name">Kolesarnica Aškerčeva</span><span class="ai-stop__meta">Charging station · on the route</span></li></ul>
+                    <p class="ai-ride__kind ai-ride__wide">Repair</p>
+                    <ul class="ai-stops ai-ride__wide"><li><span class="ai-stop__km">Km 8</span><span class="ai-stop__name">Kolesarska trgovina in servis ProAdventure</span><span class="ai-stop__meta">Bike shop · on the route</span></li><li><span class="ai-stop__km">Km 10</span><span class="ai-stop__name">Bike repair station</span><span class="ai-stop__meta">Repair stand · on the route</span></li><li><span class="ai-stop__km">Km 42</span><span class="ai-stop__name">Extreme Vital</span><span class="ai-stop__meta">Bike shop · 40 m off route</span></li></ul>
+                  </div>
+                  <div>
+                    <p class="ai-ride__kind">Food</p>
+                    <ul class="ai-stops"><li class="ai-ride__wide"><span class="ai-stop__km">Km 8</span><span class="ai-stop__name">Kavarna in slaščičarna Valerie</span><span class="ai-stop__meta">Café · 40 m off route</span></li><li><span class="ai-stop__km">Km 21</span><span class="ai-stop__name">Kavarna Studenec</span><span class="ai-stop__meta">Café · on the route</span></li><li><span class="ai-stop__km">Km 24</span><span class="ai-stop__name">Pizzeria MM</span><span class="ai-stop__meta">Restaurant · 30 m off route</span></li><li><span class="ai-stop__km">Km 37</span><span class="ai-stop__name">Kašča Mrlačnik</span><span class="ai-stop__meta">Restaurant · 30 m off route</span></li><li class="ai-ride__wide"><span class="ai-stop__km">Km 44</span><span class="ai-stop__name">Gostilna Mirje</span><span class="ai-stop__meta">Restaurant · on the route</span></li></ul>
+                  </div>
+                </div>
+              </figcaption>
+            </figure>
+            <dl class="ai-facts">
+              <div><dt data-i18n="aiHelp.ride.facts.0.label">File</dt><dd data-i18n="aiHelp.ride.facts.0.value">GPX download</dd></div>
+              <div><dt data-i18n="aiHelp.ride.facts.1.label">Changes</dt><dd data-i18n="aiHelp.ride.facts.1.value">Edit this ride, in the planner</dd></div>
+              <div><dt data-i18n="aiHelp.ride.facts.2.label">On the road</dt><dd data-i18n="aiHelp.ride.facts.2.value">Open in the app</dd></div>
+              <div><dt data-i18n="aiHelp.ride.facts.3.label">Kept</dt><dd data-i18n="aiHelp.ride.facts.3.value">30 days, or until you delete it</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="section-divider section-divider--into-base" aria-hidden="true"><span class="section-divider__layer section-divider__layer--1"></span><span class="section-divider__layer section-divider__layer--2"></span><span class="section-divider__layer section-divider__layer--3"></span></div>
+      </section>
+
+      <!-- 4 · ADD IT: pick the assistant, four steps (the business page's numbered steps), and the address for other assistants. -->
+      <section class="section ai-add" data-section="aiHelp.add" id="add">
+        <div class="container ai-two">
+          <div class="ai-two__left">
+            <h2 class="ai-h2" data-i18n-html="aiHelp.add.titleHtml">Add Zyflow<br />in four steps</h2>
+            <div class="biz-switch ai-switch" role="group" aria-label="Assistant" data-i18n-aria-label="aiHelp.add.switchLabel">
+              <button type="button" class="biz-switch__opt is-on" data-ai-pick="chatgpt" aria-pressed="true">ChatGPT</button>
+              <button type="button" class="biz-switch__opt" data-ai-pick="claude" aria-pressed="false">Claude</button>
+            </div>
+          </div>
+          <div class="ai-add__right">
+            <ol class="biz-band__list ai-steps" data-ai-steps="chatgpt">
+              <li class="biz-step"><span class="biz-step__num" aria-hidden="true">1</span><h3 class="biz-step__title" data-i18n="aiHelp.add.openChatgpt">Open ChatGPT’s directory</h3></li>
+              <li class="biz-step"><span class="biz-step__num" aria-hidden="true">2</span><h3 class="biz-step__title" data-i18n="aiHelp.add.search">Search “Zyflow”</h3></li>
+              <li class="biz-step"><span class="biz-step__num" aria-hidden="true">3</span><h3 class="biz-step__title" data-i18n="aiHelp.add.add">Add it</h3></li>
+              <li class="biz-step"><span class="biz-step__num" aria-hidden="true">4</span><h3 class="biz-step__title" data-i18n="aiHelp.add.askRide">Ask for a ride</h3></li>
+            </ol>
+            <ol class="biz-band__list ai-steps" data-ai-steps="claude" hidden>
+              <li class="biz-step"><span class="biz-step__num" aria-hidden="true">1</span><h3 class="biz-step__title" data-i18n="aiHelp.add.openClaude">Open Claude’s directory</h3></li>
+              <li class="biz-step"><span class="biz-step__num" aria-hidden="true">2</span><h3 class="biz-step__title" data-i18n="aiHelp.add.search">Search “Zyflow”</h3></li>
+              <li class="biz-step"><span class="biz-step__num" aria-hidden="true">3</span><h3 class="biz-step__title" data-i18n="aiHelp.add.add">Add it</h3></li>
+              <li class="biz-step"><span class="biz-step__num" aria-hidden="true">4</span><h3 class="biz-step__title" data-i18n="aiHelp.add.askRide">Ask for a ride</h3></li>
+            </ol>
+            <div class="ai-other">
+              <p class="ai-eyebrow" data-i18n="aiHelp.add.other">Other assistants · Grok and more</p>
+              <div class="ai-addr" data-ai-row>
+                <code class="ai-addr__url" data-ai-text>https://mcp.zyflow.eu/mcp</code>
+                <button type="button" class="btn btn--secondary btn--sm ai-copy" data-ai-copy><span class="ai-copy__a" data-i18n="aiHelp.copyAddress">Copy address</span><span class="ai-copy__b" aria-live="polite" data-i18n="aiHelp.copied">Copied</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 · SHORT ANSWERS: the answer is the display word; one sentence beside it. -->
+      <section class="section ai-answers" data-section="aiHelp.answers" id="answers">
+        <div class="container ai-two">
+          <div class="ai-two__left">
+            <h2 class="ai-h2" data-i18n-html="aiHelp.answers.titleHtml">Short<br />answers</h2>
+          </div>
+          <div>
+            <dl class="ai-as">
+              <div><dt data-i18n="aiHelp.answers.items.0.q">Free</dt><dd data-i18n="aiHelp.answers.items.0.a">Planning a ride costs nothing.</dd></div>
+              <div><dt data-i18n="aiHelp.answers.items.1.q">No account</dt><dd data-i18n="aiHelp.answers.items.1.a">You plan without one. Editing and keeping a ride needs a free Zyflow account.</dd></div>
+              <div><dt data-i18n="aiHelp.answers.items.2.q">8 countries</dt><dd data-i18n="aiHelp.answers.items.2.a">Slovenia, Croatia, Austria, Italy, Germany, Switzerland, Hungary and Czechia. Elsewhere Zyflow says it doesn’t cover the place.</dd></div>
+              <div><dt data-i18n="aiHelp.answers.items.3.q">30 days</dt><dd data-i18n="aiHelp.answers.items.3.a">A ride’s page is kept that long. Anyone with the link can open it.</dd></div>
+              <div><dt data-i18n="aiHelp.answers.items.4.q">Delete ride</dt><dd data-i18n="aiHelp.answers.items.4.a">The link at the end of the ride’s page removes it sooner.</dd></div>
+            </dl>
+            <p class="ai-foot"><a class="link link--arrow" href="./legal-pages/privacy-policy.html#3-18-zyflow-in-ai-assistants" data-i18n-attr="href:aiHelp.answers.privacyHref" data-i18n="aiHelp.answers.privacy">Privacy policy, section 3.18</a><a class="link link--arrow" href="./contact.html" data-i18n="aiHelp.answers.contact">Contact us</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- include:components/footer.html -->
+    <script src="./js/home.js" defer></script>
+    <script src="./js/ai-help.js" defer></script>
+  </body>
+</html>

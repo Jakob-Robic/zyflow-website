@@ -227,6 +227,10 @@
       "business-pricing": {
         "title": "Cene za hotele, hostle in kampe | Zyflow",
         "description": "Kolesarski zemljevid za tvojo nastanitev: Start, Plus in Pro, za posamezen kraj, brez DDV. 14 dni brezplačno, odpoveš kadar koli. Vpis je brezplačen."
+      },
+      "ai-help": {
+        "title": "Kolesarske ture v ChatGPT in Claudu | Zyflow",
+        "description": "ChatGPT ali Clauda prosi za kolesarsko turo. Zyflow jo načrtuje z vodo, hrano, polnilnicami in točkami za popravilo po kilometrih. Brezplačno, brez računa."
       }
     }
   },
@@ -3221,5 +3225,106 @@
       ]
     },
     "terms": "<a class=\"link\" href=\"./legal-pages/terms.html#15-poslovni-uporabniki-partnerski-portal-in-zyflow-for-businesses\">Pogoji za podjetja</a>"
+  },
+  "aiHelp": {
+    "crumb": "Pomočniki UI",
+    "hero": {
+      "h1": "Zyflow v ChatGPT in Claudu",
+      "titleHtml": "Načrtuj turo<br />z enim vprašanjem",
+      "lede": "Pomočnika prosi za turo. Zyflow jo načrtuje in po kilometrih označi vodo, hrano, polnilnice za e-kolesa in točke za popravilo.",
+      "free": "Brezplačno",
+      "account": " · brez računa",
+      "cta": "Dodaj Zyflow",
+      "ask": "Vprašaš",
+      "get": "Dobiš",
+      "facts": [
+        "90 % asfalta",
+        "Kava na km 20,8"
+      ]
+    },
+    "ask": {
+      "items": [
+        {
+          "q": "Načrtuj 50-kilometrsko krožno kolesarsko turo iz Ljubljane s postankom za kavo približno na polovici.",
+          "kind": "Krožna tura"
+        },
+        {
+          "q": "Načrtuj kolesarsko turo od Mojstrane do Bohinjske Bistrice in pokaži, kje lahko natočim vodo.",
+          "kind": "Od A do B"
+        },
+        {
+          "q": "Kje lahko v bližini Bohinja napolnim e-kolo?",
+          "kind": "Točke ob kraju"
+        },
+        {
+          "q": "Katere znane kolesarske poti gredo mimo Kranjske Gore?",
+          "kind": "Znane poti"
+        }
+      ],
+      "titleHtml": "Vprašaj<br />na primer",
+      "note": "Cestna, gravel, gorska in treking kolesa."
+    },
+    "copy": "Kopiraj",
+    "copied": "Kopirano",
+    "copyAddress": "Kopiraj naslov",
+    "ride": {
+      "titleHtml": "Kartica odpre<br />stran tvoje ture",
+      "facts": [
+        {
+          "label": "Datoteka",
+          "value": "Prenos GPX"
+        },
+        {
+          "label": "Spremembe",
+          "value": "Uredi turo v načrtovalniku"
+        },
+        {
+          "label": "Na poti",
+          "value": "Odpri v aplikaciji"
+        },
+        {
+          "label": "Shranjeno",
+          "value": "30 dni ali dokler je ne izbrišeš"
+        }
+      ]
+    },
+    "add": {
+      "titleHtml": "Dodaj Zyflow<br />v štirih korakih",
+      "switchLabel": "Pomočnik",
+      "openChatgpt": "Odpri imenik v ChatGPT",
+      "openClaude": "Odpri imenik v Claudu",
+      "search": "Poišči »Zyflow«",
+      "add": "Dodaj ga",
+      "askRide": "Prosi za turo",
+      "other": "Drugi pomočniki · Grok in drugi"
+    },
+    "answers": {
+      "titleHtml": "Kratki<br />odgovori",
+      "items": [
+        {
+          "q": "Brezplačno",
+          "a": "Načrtovanje ture ne stane nič."
+        },
+        {
+          "q": "Brez računa",
+          "a": "Načrtuješ lahko brez njega. Za urejanje in shranjevanje ture potrebuješ brezplačen račun Zyflow."
+        },
+        {
+          "q": "8 držav",
+          "a": "Slovenija, Hrvaška, Avstrija, Italija, Nemčija, Švica, Madžarska in Češka. Drugje Zyflow pove, da kraja ne pokriva."
+        },
+        {
+          "q": "30 dni",
+          "a": "Toliko časa hranimo stran ture. Odpre jo lahko vsak, ki ima povezavo."
+        },
+        {
+          "q": "Izbris ture",
+          "a": "Prej jo izbrišeš s povezavo »Delete ride« na koncu njene strani."
+        }
+      ],
+      "privacy": "Politika zasebnosti, razdelek 3.18",
+      "contact": "Piši nam",
+      "privacyHref": "./legal-pages/privacy-policy.html#3-18-zyflow-v-pomocnikih-ui"
+    }
   }
 }

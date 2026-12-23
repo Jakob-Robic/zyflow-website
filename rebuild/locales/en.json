@@ -227,6 +227,10 @@
       "business-pricing": {
         "title": "Prices for hotels, hostels and campsites | Zyflow",
         "description": "Bike map for your stay: Start, Plus and Pro, priced per place, plus VAT. 14 days free, cancel any time. The listing in the Zyflow app is free."
+      },
+      "ai-help": {
+        "title": "Plan bike rides in ChatGPT and Claude | Zyflow",
+        "description": "Ask ChatGPT or Claude for a bike ride and get a route from Zyflow with water, food, e-bike chargers and repair stands by kilometre. Free, no account needed."
       }
     }
   },
@@ -3221,5 +3225,106 @@
       ]
     },
     "terms": "<a class=\"link\" href=\"./legal-pages/terms.html#15-business-users-partner-portal-and-zyflow-for-businesses\">Terms for businesses</a>"
+  },
+  "aiHelp": {
+    "crumb": "AI assistants",
+    "hero": {
+      "h1": "Zyflow in ChatGPT and Claude",
+      "titleHtml": "Plan a bike ride<br />by asking",
+      "lede": "Ask your assistant for a ride. Zyflow plans it and marks water, food, e-bike chargers and repair stands by kilometre.",
+      "free": "Free",
+      "account": " · no account needed",
+      "cta": "Add Zyflow",
+      "ask": "You ask",
+      "get": "You get",
+      "facts": [
+        "90% asphalt",
+        "Coffee at km 20.8"
+      ]
+    },
+    "ask": {
+      "items": [
+        {
+          "q": "Plan a 50 km bike loop from Ljubljana with a coffee stop about halfway.",
+          "kind": "Round trip"
+        },
+        {
+          "q": "Plan a ride from Mojstrana to Bohinjska Bistrica and show me where I can refill water.",
+          "kind": "A to B"
+        },
+        {
+          "q": "Where can I charge my e-bike near Bohinj?",
+          "kind": "Places near a town"
+        },
+        {
+          "q": "Which known cycling routes pass near Kranjska Gora?",
+          "kind": "Known routes"
+        }
+      ],
+      "titleHtml": "Ask it<br />like this",
+      "note": "Road, gravel, mountain and touring bikes."
+    },
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyAddress": "Copy address",
+    "ride": {
+      "titleHtml": "The card opens<br />the ride’s own page",
+      "facts": [
+        {
+          "label": "File",
+          "value": "GPX download"
+        },
+        {
+          "label": "Changes",
+          "value": "Edit this ride, in the planner"
+        },
+        {
+          "label": "On the road",
+          "value": "Open in the app"
+        },
+        {
+          "label": "Kept",
+          "value": "30 days, or until you delete it"
+        }
+      ]
+    },
+    "add": {
+      "titleHtml": "Add Zyflow<br />in four steps",
+      "switchLabel": "Assistant",
+      "openChatgpt": "Open ChatGPT’s directory",
+      "openClaude": "Open Claude’s directory",
+      "search": "Search “Zyflow”",
+      "add": "Add it",
+      "askRide": "Ask for a ride",
+      "other": "Other assistants · Grok and more"
+    },
+    "answers": {
+      "titleHtml": "Short<br />answers",
+      "items": [
+        {
+          "q": "Free",
+          "a": "Planning a ride costs nothing."
+        },
+        {
+          "q": "No account",
+          "a": "You plan without one. Editing and keeping a ride needs a free Zyflow account."
+        },
+        {
+          "q": "8 countries",
+          "a": "Slovenia, Croatia, Austria, Italy, Germany, Switzerland, Hungary and Czechia. Elsewhere Zyflow says it doesn’t cover the place."
+        },
+        {
+          "q": "30 days",
+          "a": "A ride’s page is kept that long. Anyone with the link can open it."
+        },
+        {
+          "q": "Delete ride",
+          "a": "The link at the end of the ride’s page removes it sooner."
+        }
+      ],
+      "privacy": "Privacy policy, section 3.18",
+      "contact": "Contact us",
+      "privacyHref": "./legal-pages/privacy-policy.html#3-18-zyflow-in-ai-assistants"
+    }
   }
 }
