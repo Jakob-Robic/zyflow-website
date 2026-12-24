@@ -3181,17 +3181,19 @@
       "logo": "Logotip",
       "text": "Besedilo",
       "hide": "Lahko skriješ",
-      "yes": "Da"
+      "yes": "Da",
+      "first20": "Prvih 20"
     },
     "rows": [
       "Ture",
       "Kraji na zemljevidu",
-      "Gradniki, stran zemljevida, QR na recepciji",
+      "Gradniki, stran za goste, QR na recepciji",
       "Jeziki",
       "QR kode za sobe",
       "Statistika gostov",
       "Oznaka Zyflow",
-      "Lastna domena, klic za nastavitev"
+      "Lastna domena",
+      "Klic za nastavitev"
     ],
     "note": "Cene za posamezen kraj, brez DDV · Kartica · Več nastanitev ali destinacija? <a class=\"link\" href=\"./contact.html#message\">Piši nam</a>",
     "listing": {
@@ -3212,7 +3214,7 @@
         },
         {
           "q": "Lahko pozneje zamenjam paket?",
-          "a": "Da, kadar koli v portalu. Razlika se obračuna na naslednjem računu."
+          "a": "Da, kadar koli v portalu. Za večji paket razliko plačaš še isti dan. Manjši paket se začne, ko se izteče plačani čas."
         },
         {
           "q": "Kaj se zgodi, če odpovem?",
