@@ -50,12 +50,91 @@
     security_storage: "granted",
     wait_for_update: 2000,
   });
-  /* Restore prior CookieConsent choice before GTM Init so GA4 can fire. */
+  /* cookie-answer:start
+     One cookie answer for all Zyflow sites (zyflow.eu, the partner portal, the planner).
+     Contract: _notes/b2b-build-maps/cookie-shared-spec.md. Keep this block the same on all three. */
+  (function (w, d) {
+    var NAME = "cc_cookie";
+    var REVISION = 2;
+    var SHARED = ".zyflow.eu";
+    /* The shared domain, only on zyflow.eu hosts. Never on localhost or previews. */
+    function domainFor(host) {
+      host = String(host || "").toLowerCase();
+      return host === "zyflow.eu" || host.slice(-SHARED.length) === SHARED ? SHARED : "";
+    }
+    /* Every cc_cookie value in a document.cookie string; null where it cannot be read. */
+    function readAll(cookieString) {
+      var out = [];
+      var parts = String(cookieString || "").split(";");
+      for (var i = 0; i < parts.length; i++) {
+        var part = parts[i].replace(/^\s+/, "");
+        if (part.indexOf(NAME + "=") !== 0) continue;
+        var value = null;
+        try {
+          value = JSON.parse(decodeURIComponent(part.slice(NAME.length + 1)));
+        } catch (e) {}
+        out.push(value && typeof value === "object" ? value : null);
+      }
+      return out;
+    }
+    function isFresh(value) {
+      return !!value && typeof value.revision === "number" && value.revision >= REVISION;
+    }
+    /* answer: the first value saved with the current revision, else null.
+       stale: true when an older (or unreadable) value is also there. */
+    function pick(cookieString) {
+      var all = readAll(cookieString);
+      var answer = null;
+      var stale = false;
+      for (var i = 0; i < all.length; i++) {
+        if (isFresh(all[i])) {
+          if (!answer) answer = all[i];
+        } else {
+          stale = true;
+        }
+      }
+      return { answer: answer, stale: stale };
+    }
+    /* Where an old answer can sit. "" means no Domain attribute. The old setup saved the
+       cookie with Domain=<this host>. The shared domain is cleared only when no current
+       answer exists, so a good answer is never removed. */
+    function staleTargets(host, hasAnswer) {
+      host = String(host || "").toLowerCase();
+      var shared = domainFor(host);
+      var targets = [""];
+      if (host.indexOf(".") !== -1 && "." + host !== shared) targets.push(host);
+      if (shared && !hasAnswer) targets.push(shared);
+      return targets;
+    }
+    /* Removes old answers and returns the current one (or null). Safe to call twice. */
+    function migrate() {
+      var found = pick(d.cookie);
+      if (found.stale) {
+        var targets = staleTargets(w.location.hostname, !!found.answer);
+        for (var i = 0; i < targets.length; i++) {
+          d.cookie =
+            NAME + "=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT" +
+            (targets[i] ? "; domain=" + targets[i] : "");
+        }
+      }
+      return found.answer;
+    }
+    w.ZyflowCookieAnswer = {
+      name: NAME,
+      revision: REVISION,
+      domainFor: domainFor,
+      pick: pick,
+      staleTargets: staleTargets,
+      migrate: migrate,
+    };
+  })(window, document);
+  /* cookie-answer:end */
+  /* Restore the saved cookie answer before GTM starts, so GA4 can fire.
+     Only an answer with the current revision counts; old ones are removed. */
   (function () {
     try {
-      var match = document.cookie.match(/(?:^|; )cc_cookie=([^;]*)/);
-      if (!match) return;
-      var cc = JSON.parse(decodeURIComponent(match[1]));
+      var cc = window.ZyflowCookieAnswer.migrate();
+      if (!cc) return;
       var cats = cc.categories || [];
       var analytics = cats.indexOf("analytics") !== -1;
       var ads = cats.indexOf("advertisement") !== -1;

@@ -82,6 +82,21 @@ function siteLocale() {
   return "en";
 }
 
+/**
+ * One answer for all Zyflow sites: same cookie name, revision and categories on
+ * zyflow.eu, the partner portal and the planner. The helper is defined inline in
+ * components/head.html (it also runs before GTM). Contract:
+ * _notes/b2b-build-maps/cookie-shared-spec.md.
+ */
+const cookieAnswer = window.ZyflowCookieAnswer;
+if (!cookieAnswer) {
+  throw new Error("cookieconsent-config.js needs the cookie-answer block of head.html");
+}
+// Old answers (saved per site) are removed before the library reads the cookie.
+cookieAnswer.migrate();
+// ".zyflow.eu" on zyflow.eu hosts; nothing on localhost and previews.
+const sharedCookieDomain = cookieAnswer.domainFor(location.hostname);
+
 const cookiePolicyPath = siteLocale() === "sl" ? "/sl/legal-pages/cookie-policy" : "/legal-pages/cookie-policy";
 const privacyPolicyPath = siteLocale() === "sl" ? "/sl/legal-pages/privacy-policy" : "/legal-pages/privacy-policy";
 
@@ -89,10 +104,11 @@ CookieConsent.run({
   mode: "opt-in",
   autoShow: true,
   hideFromBots: true,
-  revision: 1,
+  revision: cookieAnswer.revision,
 
   cookie: {
-    name: "cc_cookie",
+    name: cookieAnswer.name,
+    ...(sharedCookieDomain ? { domain: sharedCookieDomain } : {}),
     path: "/",
     sameSite: "Lax",
     expiresAfterDays: 182,
