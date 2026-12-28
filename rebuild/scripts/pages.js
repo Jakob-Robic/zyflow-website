@@ -74,6 +74,23 @@ function townsArePublic() {
 
 const TOWNS_ARE_PUBLIC = townsArePublic();
 
+/**
+ * The help page for Zyflow in AI assistants (/ai, /sl/ai). Off until the assistants' server is
+ * open to everyone: until then the address on the page answers nobody. While this is false the
+ * page is not built or listed anywhere. AI_HELP_PUBLIC=true|false overrides it for one build
+ * (local preview, tests). The line itself stays the switch for the launch.
+ */
+const AI_HELP_PUBLIC = false;
+
+function aiHelpIsPublic() {
+  const override = process.env.AI_HELP_PUBLIC;
+  if (override === "true" || override === "1") return true;
+  if (override === "false" || override === "0") return false;
+  return AI_HELP_PUBLIC;
+}
+
+const AI_HELP_IS_PUBLIC = aiHelpIsPublic();
+
 /** @typedef {{ id: string, file: string, out: string, path: string, indexable: boolean, locales?: string[], preloadHero?: boolean }} PageDef */
 
 /** @type {PageDef[]} */
@@ -118,6 +135,9 @@ const PAGES = [
   },
   ...(JOURNAL_IS_PUBLIC ? BLOG_PAGES.map((page) => ({ ...page, indexable: true })) : []),
   ...(GUIDES_ARE_PUBLIC ? GUIDE_PAGES : []),
+  ...(AI_HELP_IS_PUBLIC
+    ? [{ id: "ai-help", file: "ai-help.html", out: "ai.html", path: "/ai", indexable: true }]
+    : []),
   {
     id: "contact",
     file: "contact.html",
@@ -326,6 +346,16 @@ const PAGES = [
     indexable: false,
   },
   {
+    // The page around a ride planned in an AI assistant (/r/<id>, api/shared-route.js).
+    // As built it is the "link expired" page. English only: so is the assistants' server.
+    id: "sharedRoute",
+    file: "shared-route.html",
+    out: "shared-route.html",
+    path: "/shared-route",
+    indexable: false,
+    locales: ["en"],
+  },
+  {
     id: "404",
     file: "404.html",
     out: "404.html",
@@ -384,6 +414,8 @@ module.exports = {
   guidesArePublic,
   TOWNS_PUBLIC,
   TOWNS_ARE_PUBLIC,
+  AI_HELP_PUBLIC,
+  AI_HELP_IS_PUBLIC,
   PAGES,
   pageLocales,
   localizedPath,
