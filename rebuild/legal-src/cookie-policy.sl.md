@@ -48,6 +48,7 @@ Družba **Google** (Google Ireland Ltd.; matična družba Google LLC, ZDA) anali
 
 - Ob prvem obisku pasica ponuja možnosti **»Sprejmi vse«**, **»Zavrni vse«** in **»Uredi nastavitve«**. Zavrnitev je enako preprosta kot sprejem. Če pasico zaprete ali ne izberete ničesar, se uporabljajo samo nujni piškotki.
 - Privolitev lahko **kadar koli spremenite ali prekličete** prek povezave **»Nastavitve piškotkov«** v nogi vsake strani. Preklic ne vpliva na zakonitost obdelave pred preklicem. Ko privolitev prekličete, orodij ne nalagamo več in, kjer je tehnično mogoče, izbrišemo svoje analitične in trženjske piškotke.
+- Vaš odgovor velja za vsa spletna mesta Zyflow: zyflow.eu, partnerski portal (app.zyflow.eu) in načrtovalnik poti (navigate.zyflow.eu). Če ga na enem od njih spremenite ali prekličete, se spremeni tudi na drugih.
 - Vašo izbiro hranimo 182 dni in vas ponovno vprašamo, ko poteče ali ko dodamo nove piškotke ali namene.
 - Za dokazovanje privolitve hranimo zapis o njej (naključni identifikator privolitve, datum in čas, vaše izbire in različico politike). Ta zapis hranimo le toliko časa, kolikor je potrebno za dokazovanje vaše privolitve in za obrambo pravnih zahtevkov, nato ga izbrišemo.
 - Piškotke lahko blokirate ali izbrišete tudi v nastavitvah brskalnika; nekateri deli spletnega mesta takrat morda ne bodo delovali pravilno.

@@ -1371,7 +1371,7 @@
       "sub": "Rides from your door, coffee stops and bike repair along the way. On your website, at reception and in the Zyflow app.",
       "cta": "List your place",
       "micro0": "Free listing",
-      "micro1": "Bike map: 14 days free"
+      "micro1": "Bike map: free to build"
     },
     "day": {
       "title": "A guest’s day",
@@ -3181,17 +3181,19 @@
       "logo": "Logo",
       "text": "Text",
       "hide": "Can hide",
-      "yes": "Yes"
+      "yes": "Yes",
+      "first20": "First 20"
     },
     "rows": [
-      "Rides",
+      "Routes",
       "Places on the map",
-      "Widgets, map page, reception QR",
+      "Widgets, guest page, reception QR",
       "Languages",
       "QR codes for rooms",
       "Guest statistics",
       "Zyflow credit",
-      "Own domain, setup call"
+      "Own domain",
+      "Setup call"
     ],
     "note": "Prices per place, plus VAT · Card · Several properties or a destination? <a class=\"link\" href=\"./contact.html#message\">Talk to us</a>",
     "listing": {
@@ -3212,7 +3214,7 @@
         },
         {
           "q": "Can I change plan later?",
-          "a": "Yes, any time in the portal. The difference is settled on your next invoice."
+          "a": "Yes, any time in the portal. For a bigger plan you pay the difference the same day. A smaller plan starts when your paid time ends."
         },
         {
           "q": "What happens if I cancel?",
