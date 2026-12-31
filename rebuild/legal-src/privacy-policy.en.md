@@ -1,6 +1,6 @@
 # Zyflow privacy policy
 
-**Version:** 2.10 · **Effective date:** 23 December 2026 · Replaces version 2.9 of 26 November 2026
+**Version:** 2.11 · **Effective date:** 31 December 2026 · Replaces version 2.10 of 23 December 2026
 
 This Privacy Policy explains how HERKO d.o.o. processes personal data when you use the Zyflow mobile app (iOS and Android) and the Zyflow websites [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) and [navigate.zyflow.eu](https://navigate.zyflow.eu), and when you use Zyflow inside an AI assistant such as ChatGPT or Claude. It is written to meet the requirements of the EU General Data Protection Regulation (GDPR), the Slovenian Personal Data Protection Act (ZVOP-2) and the Slovenian Electronic Communications Act (ZEKom-2).
 
@@ -271,7 +271,7 @@ If you contact us, we process your email address, the content of your message an
 | Account, routes, location features, stamp book, bike passport, community sharing, maps/search/routing/weather, service emails | Contract, Art. 6(1)(b) |
 | Notifications about your rides, places and contributions (push and inbox) | Contract, Art. 6(1)(b) |
 | Connected services (Strava, Garmin, Wahoo, Hammerhead, Ride with GPS, Suunto), only if you connect them | Contract, Art. 6(1)(b) |
-| Place reports and submissions, crash monitoring, security and rate limiting, Stay22 links, support | Legitimate interest, Art. 6(1)(f) |
+| Place reports and submissions, records of our team's work, crash monitoring, security and rate limiting, Stay22 links, support | Legitimate interest, Art. 6(1)(f) |
 | Anonymous usage statistics (PostHog without identifier, daily counts) | Legitimate interest, Art. 6(1)(f) |
 | Zyflow in AI assistants (answers, saved rides, limits, counts, error reports) | Legitimate interest, Art. 6(1)(f) |
 | Product analytics (PostHog) | Consent, Art. 6(1)(a) |
@@ -339,6 +339,7 @@ If you connect Strava, Garmin, Wahoo, Hammerhead, Ride with GPS or Suunto (3.15)
 | Shared community routes, their photos and map images | The shared route and its photos are deleted when you remove the route or delete your account; its map images are removed from file storage on request within 30 days, and automatically when you delete your account (see section 9) |
 | Bike passport and bike photos | Until you delete your account; a bike photo is deleted from file storage when you remove it or delete your account (see section 9) |
 | Place reports and missing-place submissions | Until you delete your account; approved places remain in the places database without any link to you |
+| Record of what our team did for places and business accounts (for example an approved place, a changed plan or an invite, with the name or email of the invited person) | 12 months, also if that person deletes their account |
 | Stamps and stamp visits (place, level, date and time, distance and GPS accuracy) | Until you delete your account |
 | Stamps from your rides (place, level, date and time of the stop, distance) | Until you delete your account; they stay when you disconnect Strava |
 | Progress of reading your rides for stamps (counts and a date; no rides or places) | Until you delete your account |
