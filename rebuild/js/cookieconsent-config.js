@@ -37,7 +37,19 @@ function ensureGa4Config() {
   gtag("config", id);
 }
 
+/**
+ * Google's own off switch. Without it, a Google Analytics that is already running answers a
+ * withdrawal with cookieless pings: later clicks and leaving the page would still be sent.
+ */
+function switchGa4() {
+  const id =
+    window.ZYFLOW_ANALYTICS && window.ZYFLOW_ANALYTICS.ga4MeasurementId;
+  if (id) window[`ga-disable-${id}`] = !analyticsGranted();
+}
+
 function updateGtagConsent() {
+  // Before the update below: Google Analytics reacts to that one at once.
+  switchGa4();
   gtag("consent", "update", {
     [SERVICE_ANALYTICS_STORAGE]: analyticsGranted() ? "granted" : "denied",
     [SERVICE_AD_STORAGE]: CookieConsent.acceptedService(
@@ -59,9 +71,62 @@ function updateGtagConsent() {
       ? "granted"
       : "denied",
   });
+  // The answer is in the queue above; only now may Tag Manager load.
+  if (analyticsGranted() || advertisingGranted()) window.ZyflowTagManager.load();
   // If GTM's Google Tag stayed blocked after consent, load GA4 directly.
-  window.setTimeout(ensureGa4Config, 750);
+  window.ZyflowTagManager.whenReady(() => window.setTimeout(ensureGa4Config, 750));
+  if (window.ZyflowAnalytics) window.ZyflowAnalytics.setAdConsent(advertisingGranted());
   syncPosthogConsent();
+  clearLeftovers();
+}
+
+function advertisingGranted() {
+  return CookieConsent.acceptedCategory(CAT_ADVERTISEMENT);
+}
+
+/** What the tools keep in the browser, per category. Cookies and storage keys alike. */
+const LEFTOVERS = {
+  [CAT_ANALYTICS]: /^(ph_|__ph_)/,
+  [CAT_ADVERTISEMENT]: /^(__obref$|__oppref$|_fbp$|_fbc$|oaiq|lastExternalReferrer)/,
+};
+
+/**
+ * After a No or a withdrawal, removes what the tools left behind. The banner's autoClear
+ * only knows cookies, and a tool that was running can write once more while the page
+ * closes, so this also runs on every later page with a No.
+ */
+function clearLeftovers() {
+  // Meta's pixel reports clicks by itself, so a running one must be told. It is never told
+  // "grant" again on this page: it keeps the clicks made during the No and would send them
+  // all. After a new Yes it starts afresh on the next page. OpenAI's pixel is not told: it
+  // remembers a refusal for good, and GTM already sends it nothing without this category.
+  if (!advertisingGranted() && typeof window.fbq === "function") {
+    window.fbq("consent", "revoke");
+  }
+
+  const domains = ["", location.hostname, sharedCookieDomain].filter(
+    (domain, i, all) => i === 0 || (domain && all.indexOf(domain) === i)
+  );
+  for (const category of [CAT_ANALYTICS, CAT_ADVERTISEMENT]) {
+    if (CookieConsent.acceptedCategory(category)) continue;
+    const pattern = LEFTOVERS[category];
+    for (const part of document.cookie.split(/;\s*/)) {
+      const name = part.split("=")[0];
+      if (!pattern.test(name)) continue;
+      for (const domain of domains) {
+        document.cookie = `${name}=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT${domain ? `; domain=${domain}` : ""}`;
+      }
+    }
+    for (const store of ["localStorage", "sessionStorage"]) {
+      try {
+        Object.keys(window[store])
+          .filter((key) => pattern.test(key))
+          .forEach((key) => window[store].removeItem(key));
+      } catch (_) {
+        // Storage is blocked: nothing is stored there either.
+      }
+    }
+  }
 }
 
 function syncPosthogConsent() {
@@ -85,7 +150,7 @@ function siteLocale() {
 /**
  * One answer for all Zyflow sites: same cookie name, revision and categories on
  * zyflow.eu, the partner portal and the planner. The helper is defined inline in
- * components/head.html (it also runs before GTM). Contract:
+ * components/head.html (it also decides whether GTM may load early). Contract:
  * _notes/b2b-build-maps/cookie-shared-spec.md.
  */
 const cookieAnswer = window.ZyflowCookieAnswer;
@@ -168,7 +233,8 @@ CookieConsent.run({
           { name: /^_fbp/ },
           { name: /^_fbc/ },
           { name: /^fr$/ },
-          { name: "oppref" },
+          { name: "__obref" },
+          { name: "__oppref" },
         ],
       },
       services: {

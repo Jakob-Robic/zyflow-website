@@ -4,7 +4,14 @@
 (function () {
   var OPPREF_KEY = "zyflow_oppref";
 
+  var adConsent = false;
+
+  /**
+   * Only once Tag Manager was allowed. GTM replays everything already in the queue when it
+   * loads, so a click made before the Yes must not be kept.
+   */
   function dataLayerPush(payload) {
+    if (!window.ZyflowTagManager || !window.ZyflowTagManager.isRequested()) return;
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push(payload);
   }
@@ -16,9 +23,17 @@
     return "evt_" + Date.now() + "_" + Math.random().toString(16).slice(2);
   }
 
-  /** Preserve ChatGPT Ads click reference across navigation. */
-  function captureOppref() {
+  /**
+   * Preserve ChatGPT Ads click reference across navigation, only while advertising is
+   * accepted. Called by the cookie banner with every answer.
+   */
+  function setAdConsent(allowed) {
+    adConsent = allowed;
     try {
+      if (!allowed) {
+        sessionStorage.removeItem(OPPREF_KEY);
+        return;
+      }
       var params = new URLSearchParams(window.location.search);
       var oppref = params.get("oppref");
       if (oppref) {
@@ -30,6 +45,7 @@
   }
 
   function getOppref() {
+    if (!adConsent) return "";
     try {
       var params = new URLSearchParams(window.location.search);
       return params.get("oppref") || sessionStorage.getItem(OPPREF_KEY) || "";
@@ -565,7 +581,6 @@
     initNewsletterForm();
   }
 
-  captureOppref();
   initAppDownloadTracking();
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", bootForms);
@@ -579,5 +594,6 @@
     pushAppCtaClick: pushAppCtaClick,
     pushAppStoreClick: pushAppStoreClick,
     getOppref: getOppref,
+    setAdConsent: setAdConsent,
   };
 })();

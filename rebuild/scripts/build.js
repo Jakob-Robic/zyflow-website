@@ -2012,16 +2012,10 @@ Sitemap: ${SITE_ORIGIN}/sitemap.xml
 }
 
 function injectAnalyticsBoot(html) {
-  const noscript = resolveIncludes(
-    "<!-- include:components/gtm-noscript.html -->"
-  );
   const boot = resolveIncludes(
     "<!-- include:components/analytics-boot.html -->"
   );
 
-  if (!html.includes("googletagmanager.com/ns.html")) {
-    html = html.replace(/<body([^>]*)>/i, `<body$1>\n${noscript}`);
-  }
   if (!html.includes("cookieconsent-config.js")) {
     html = html.replace(/<\/body>/i, `${boot}\n  </body>`);
   }
