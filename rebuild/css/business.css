@@ -158,6 +158,9 @@ html[data-theme="dark"] .biz-cover { --biz-map-live: var(--color-surface-contras
 .biz-hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-gap-4) var(--space-gap-6); }
 .biz-hero__micro { margin: 0; display: flex; align-items: center; gap: var(--space-gap-3); color: #fff; font-size: var(--type-small); }
 .biz-hero__micro .motif { background: currentColor; }
+/* On a phone the longer Slovenian line wraps: keep the first part whole and the triangle its size. */
+.biz-hero__micro > span:first-child { white-space: nowrap; }
+.biz-hero__micro .motif { flex: none; }
 .biz-hero__scene { position: absolute; right: var(--space-gap-11); bottom: 0; z-index: 1; }
 .biz-hero__phone.phone--banner { position: relative; left: auto; top: auto; width: 280px; transform: rotate(4deg); margin-bottom: -120px; }
 .biz-hero__polaroid { position: absolute; width: max-content; right: 250px; bottom: 72px; transform: rotate(-5deg); z-index: 3; }

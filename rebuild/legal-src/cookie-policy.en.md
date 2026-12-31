@@ -48,6 +48,7 @@ Google Tag Manager itself only loads the tags above, and only after you consent.
 
 - When you first visit, the banner offers **"Accept all"**, **"Reject all"** and **"Manage preferences"**. Rejecting is as easy as accepting. If you close the banner or do nothing, only necessary cookies are used.
 - You can **change or withdraw your consent at any time** via the **"Cookie settings"** link in the footer of every page. Withdrawal does not affect the lawfulness of processing before it. When you withdraw consent, we stop loading the tools and delete our own analytics and marketing cookies where technically possible.
+- Your answer counts for all Zyflow sites: zyflow.eu, the partner portal (app.zyflow.eu) and the planner (navigate.zyflow.eu). If you change or withdraw it on one of them, it changes on the others too.
 - We store your choice for 182 days and ask again when it expires or when we add new cookies or purposes.
 - We keep a record of your consent (a random consent ID, date and time, your choices and the policy version) to be able to prove it. We keep this record only as long as necessary to prove your consent and to defend legal claims, and then delete it.
 - You can also block or delete cookies in your browser settings; some parts of the site may then not work properly.

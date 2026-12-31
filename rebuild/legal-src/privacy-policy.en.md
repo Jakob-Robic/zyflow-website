@@ -1,8 +1,8 @@
 # Zyflow privacy policy
 
-**Version:** 2.9 · **Effective date:** 26 November 2026 · Replaces version 2.8 of 26 November 2026
+**Version:** 2.10 · **Effective date:** 23 December 2026 · Replaces version 2.9 of 26 November 2026
 
-This Privacy Policy explains how HERKO d.o.o. processes personal data when you use the Zyflow mobile app (iOS and Android) and the Zyflow websites [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) and [navigate.zyflow.eu](https://navigate.zyflow.eu). It is written to meet the requirements of the EU General Data Protection Regulation (GDPR), the Slovenian Personal Data Protection Act (ZVOP-2) and the Slovenian Electronic Communications Act (ZEKom-2).
+This Privacy Policy explains how HERKO d.o.o. processes personal data when you use the Zyflow mobile app (iOS and Android) and the Zyflow websites [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) and [navigate.zyflow.eu](https://navigate.zyflow.eu), and when you use Zyflow inside an AI assistant such as ChatGPT or Claude. It is written to meet the requirements of the EU General Data Protection Regulation (GDPR), the Slovenian Personal Data Protection Act (ZVOP-2) and the Slovenian Electronic Communications Act (ZEKom-2).
 
 ## 1. Who is responsible (controller)
 
@@ -226,11 +226,37 @@ The first two groups are part of the service you use. News & offers are sent onl
 
 Please note that your stamps are a record of the places you have visited and when, including places where you stopped on rides recorded with Strava.
 
-### 3.18 Support and privacy requests
+### 3.18 Zyflow in AI assistants
+
+You can use Zyflow inside an AI assistant such as ChatGPT or Claude. You need no Zyflow account for this, and we do not connect it to one.
+
+**What we receive.** When the assistant asks Zyflow something for you, it sends us only what the question needs: for example the start and end of a ride, a town, the type of bike, a distance or the kind of place you are looking for. We do not receive your chat, your name or your email address. If you type a home address as the start, the assistant may pass it on to us; the name of a town or a well-known place is enough. The assistant may also send technical details with a question. We use only the assistant's name and, from ChatGPT, a random-looking ID that does not tell us who you are.
+
+**What we do with it.** We use it to answer the question. To answer the same question faster, we keep the question and the answer for up to 24 hours, without any link to you. We do not use your questions for advertising or to train AI models.
+
+**Limits.** To stop misuse, we count how many questions come from the same source. For this we turn the IP address, or the ID from ChatGPT, into an unreadable code. The code stays only in the server's working memory, for about a day at most, and is not saved.
+
+**Statistics and errors.** We count which function was used, by which assistant, how long it took and whether it worked. If something breaks, we get an error report that says which part of our software failed. Neither contains your question, a place, your IP address or an ID.
+
+**Saved rides.** When you ask an AI assistant (for example ChatGPT or Claude) to plan a ride with Zyflow, we save the ride so that its link works: the start and end, the route line, distance, elevation and surfaces, and the places along the way. We save no name, account or email with it.
+
+Anyone who has the link can open the ride. The link works for 30 days, then we delete the ride. You can delete it earlier with "Delete ride" at the end of its page. Pictures of the map may stay visible for a short time after that, and we cannot take back what others have already saved or what the assistant shows in your chat.
+
+The link you get from the assistant contains a key that lets you delete the ride. When you open it, your browser stores the key on your device and removes it from the address, so you can share the page's address safely. If you copy the link straight from the chat, the other person can delete the ride too. We store only a fingerprint of the key. This storage is strictly necessary for the function you use; it is removed when you delete the ride or clear your browser's data.
+
+**The assistant itself.** The company behind the assistant (for example OpenAI or Anthropic) processes your chat under its own privacy policy and decides itself what it keeps. We have no access to your chat and cannot delete anything there.
+
+**Your choices.** You can delete a ride on its page, and you can remove Zyflow in the assistant's settings at any time. For questions or requests, write to [legal@zyflow.eu](mailto:legal@zyflow.eu). Because we save no name with a ride, please send us its link.
+
+**Purpose:** to answer the questions you ask through the assistant, to show you the ride you asked for, and to keep the service secure and working.
+
+**Legal basis:** legitimate interest in providing the answer or ride you asked for and in a secure, stable service (Art. 6(1)(f) GDPR).
+
+### 3.19 Support and privacy requests
 
 If you contact us, we process your email address, the content of your message and our reply to handle your request. **Legal basis:** legitimate interest (Art. 6(1)(f) GDPR) or, for privacy requests, our legal obligation (Art. 6(1)(c) GDPR).
 
-### 3.19 What we do not do
+### 3.20 What we do not do
 
 - We do not sell your personal data.
 - We do not show third-party advertising in the app and do not use advertising IDs.
@@ -247,6 +273,7 @@ If you contact us, we process your email address, the content of your message an
 | Connected services (Strava, Garmin, Wahoo, Hammerhead, Ride with GPS, Suunto), only if you connect them | Contract, Art. 6(1)(b) |
 | Place reports and submissions, crash monitoring, security and rate limiting, Stay22 links, support | Legitimate interest, Art. 6(1)(f) |
 | Anonymous usage statistics (PostHog without identifier, daily counts) | Legitimate interest, Art. 6(1)(f) |
+| Zyflow in AI assistants (answers, saved rides, limits, counts, error reports) | Legitimate interest, Art. 6(1)(f) |
 | Product analytics (PostHog) | Consent, Art. 6(1)(a) |
 | Marketing emails, news and offers notifications, website cookies and pixels (when introduced) | Consent, Art. 6(1)(a) (and ZEKom-2 for cookies and marketing emails) |
 | Answering rights requests, accounting and legal obligations | Legal obligation, Art. 6(1)(c) |
@@ -262,9 +289,9 @@ We use the following service providers. Processors act only on our instructions 
 | Supabase, Inc. (processor) | Database, authentication, file storage, backend functions | All app data described above | EU (Ireland, eu-west-1); US parent company: see section 6 |
 | Brevo (Sendinblue SAS, France) (processor) | Contact store and email delivery | Email, full name, user ID, mailing-list membership (only with your consent), email content | Company based in France (EU); safeguards for any transfer outside the EU/EEA: see section 6 |
 | Expo (650 Industries, Inc.) (processor) | Push notification delivery, only if you allow notifications | Push token, notification title and text, notification ID | USA; see section 6 |
-| PostHog (EU cloud) (processor) | Product analytics and anonymous usage statistics | With consent: user ID, app events, device/app info; anonymous statistics: app events and device/app info without any identifier; IP discarded | EU |
-| Sentry (Functional Software, Inc.), EU data region (processor) | Crash and performance monitoring | User ID, IP address, device and error data | EU storage; US company: see section 6 |
-| Vercel, Inc. (processor) | Hosting of our websites | IP address, technical request data | Global network incl. USA: see section 6 |
+| PostHog (EU cloud) (processor) | Product analytics and anonymous usage statistics | With consent: user ID, app events, device/app info; anonymous statistics: app events and device/app info without any identifier; IP discarded; Zyflow in AI assistants: function used, assistant, duration and result, without any identifier | EU |
+| Sentry (Functional Software, Inc.), EU data region (processor) | Crash and performance monitoring | User ID, IP address, device and error data; Zyflow in AI assistants: technical error data only | EU storage; US company: see section 6 |
+| Vercel, Inc. (processor) | Hosting of our websites and of the server for AI assistants | IP address, technical request data; for AI assistants also the question and the answer | Global network incl. USA: see section 6 |
 | Apple / Google (separate controllers) | Sign in with Apple / Google (if you choose it) | Sign-in data, email, name, profile picture link (Google) | Entities in the EU and the USA: see section 6 |
 | Apple (Apple Push Notification service) / Google (Firebase Cloud Messaging) | Delivering push notifications to your phone, only if you allow them | Push token, notification title and text | Entities in the EU and the USA: see section 6 |
 | MapTiler AG | Map tiles | IP address, map area | Company based in Switzerland; see section 6 |
@@ -284,6 +311,7 @@ We use the following service providers. Processors act only on our instructions 
 | SRAM, LLC (Hammerhead) (independent controller) | Sending routes to Karoo, importing rides, only if you connect Hammerhead | Hammerhead user ID, access token; routes you send | USA; see section 6 |
 | Ride with GPS, Inc. (independent controller) | Importing and sending routes and rides, only if you connect Ride with GPS | Ride with GPS user ID, access token; routes you send or import | USA; see section 6 |
 | Suunto Oy and its group companies (independent controller) | Sending routes to your Suunto watch, only if you connect Suunto | Suunto username, access token; routes you send | Finland (EU); Suunto's group companies include entities in China: see section 6 |
+| The company behind your AI assistant, for example OpenAI or Anthropic (independent controller) | Shows you Zyflow's answers, only if you use Zyflow in its assistant | The answer to your question, with the ride and its link | See the provider's own privacy policy and section 6 |
 
 **Other users:** see community sharing (3.4), place reports (3.5) and the stamp book (3.17).
 
@@ -326,6 +354,10 @@ If you connect Strava, Garmin, Wahoo, Hammerhead, Ride with GPS or Suunto (3.15)
 | Crash and performance reports (Sentry) | Up to 90 days |
 | Search rate-limit data (IP address and counters) | Only as long as needed to prevent abuse; regularly deleted |
 | Search cache (search text, no link to you) | 24 hours |
+| Rides planned with an AI assistant | 30 days, or until you delete the ride on its page. Copies in database backups: at most 4 weeks longer |
+| Questions from AI assistants and their answers (no link to you) | Up to 24 hours |
+| Codes for limits on questions from AI assistants | Only in working memory, about a day at most |
+| Counts of questions from AI assistants (PostHog, no identifier) | 12 months |
 | Server and hosting logs (Supabase, Vercel) | Up to 30 days |
 | Database backups | Encrypted weekly copies of our database on our own backup server (Contabo, Germany): we keep the last 4, so at most 4 weeks. Automatic daily backups at Supabase: 7 days. Data from a deleted account is gone from all backups within 4 weeks |
 | Support and privacy-request correspondence | As long as needed to handle your request and, afterwards, for a limited period to document it and to defend legal claims |

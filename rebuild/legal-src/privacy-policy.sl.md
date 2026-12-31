@@ -1,8 +1,8 @@
 # Politika zasebnosti Zyflow
 
-**Različica:** 2.9 · **Datum začetka veljavnosti:** 26. 11. 2026 · Nadomešča različico 2.8 z dne 26. 11. 2026
+**Različica:** 2.10 · **Datum začetka veljavnosti:** 23. 12. 2026 · Nadomešča različico 2.9 z dne 26. 11. 2026
 
-Ta politika zasebnosti pojasnjuje, kako družba HERKO d.o.o. obdeluje osebne podatke, ko uporabljate mobilno aplikacijo Zyflow (iOS in Android) ter spletna mesta [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) in [navigate.zyflow.eu](https://navigate.zyflow.eu). Pripravljena je v skladu s Splošno uredbo o varstvu podatkov (GDPR, v nadaljevanju: Splošna uredba), Zakonom o varstvu osebnih podatkov (ZVOP-2) in Zakonom o elektronskih komunikacijah (ZEKom-2).
+Ta politika zasebnosti pojasnjuje, kako družba HERKO d.o.o. obdeluje osebne podatke, ko uporabljate mobilno aplikacijo Zyflow (iOS in Android) ter spletna mesta [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) in [navigate.zyflow.eu](https://navigate.zyflow.eu) in ko Zyflow uporabljate v pomočniku UI, na primer v ChatGPT ali Claudu. Pripravljena je v skladu s Splošno uredbo o varstvu podatkov (GDPR, v nadaljevanju: Splošna uredba), Zakonom o varstvu osebnih podatkov (ZVOP-2) in Zakonom o elektronskih komunikacijah (ZEKom-2).
 
 ## 1. Upravljavec osebnih podatkov
 
@@ -226,11 +226,37 @@ Prvi dve skupini sta del storitve, ki jo uporabljate. Novice in ponudbe pošilja
 
 Upoštevajte, da so vaši žigi zapis krajev, ki ste jih obiskali, in časa obiska, tudi krajev, kjer ste se ustavili med vožnjami, posnetimi s Stravo.
 
-### 3.18 Podpora in zahteve v zvezi z varstvom podatkov
+### 3.18 Zyflow v pomočnikih UI
+
+Zyflow lahko uporabljate v pomočniku UI, na primer v ChatGPT ali Claudu. Za to ne potrebujete računa Zyflow in uporabe z njim ne povezujemo.
+
+**Kaj prejmemo.** Ko pomočnik za vas nekaj vpraša Zyflow, nam pošlje le to, kar vprašanje potrebuje: na primer začetek in konec vožnje, kraj, vrsto kolesa, razdaljo ali vrsto točke, ki jo iščete. Vašega klepeta, imena in e-naslova ne prejmemo. Če za začetek vpišete domači naslov, nam ga lahko pomočnik posreduje; dovolj je ime kraja ali znane točke. Pomočnik lahko z vprašanjem pošlje tudi tehnične podatke. Od teh uporabimo le ime pomočnika in, pri ChatGPT, naključno oznako, ki nam ne pove, kdo ste.
+
+**Kaj s tem naredimo.** Podatke uporabimo za odgovor na vprašanje. Da na enako vprašanje odgovorimo hitreje, vprašanje in odgovor hranimo do 24 ur, brez povezave z vami. Vaših vprašanj ne uporabljamo za oglaševanje ali za učenje modelov UI.
+
+**Omejitve.** Da preprečimo zlorabe, štejemo, koliko vprašanj pride iz istega vira. Za to naslov IP ali oznako iz ChatGPT spremenimo v neberljivo kodo. Koda ostane le v delovnem pomnilniku strežnika, največ približno en dan, in se ne shrani.
+
+**Statistika in napake.** Štejemo, katera funkcija je bila uporabljena, v katerem pomočniku, koliko časa je trajala in ali je delovala. Če se kaj pokvari, dobimo poročilo o napaki, ki pove, kateri del naše programske opreme ni deloval. Nobeno od tega ne vsebuje vašega vprašanja, kraja, naslova IP ali oznake.
+
+**Shranjene vožnje.** Ko pomočnika UI (na primer ChatGPT ali Claude) prosite, naj z Zyflowom načrtuje vožnjo, vožnjo shranimo, da njena povezava deluje: začetek in konec, črto poti, razdaljo, višinsko razliko in podlago ter kraje ob poti. Zraven ne shranimo imena, računa ali e-naslova.
+
+Vožnjo lahko odpre vsak, ki ima povezavo. Povezava deluje 30 dni, nato vožnjo izbrišemo. Prej jo lahko izbrišete z gumbom »Delete ride« na koncu njene strani. Slike zemljevida so lahko še kratek čas vidne. Ne moremo pa umakniti tega, kar so drugi že shranili ali kar pomočnik prikaže v vašem klepetu.
+
+Povezava, ki jo dobite od pomočnika, vsebuje ključ, s katerim lahko vožnjo izbrišete. Ko jo odprete, brskalnik ključ shrani v vaši napravi in ga odstrani iz naslova, zato lahko naslov strani varno delite. Če povezavo kopirate neposredno iz klepeta, lahko vožnjo izbriše tudi druga oseba. Pri nas shranimo samo prstni odtis ključa. Ta shramba je nujno potrebna za funkcijo, ki jo uporabljate; odstrani se, ko vožnjo izbrišete ali počistite podatke brskalnika.
+
+**Pomočnik sam.** Podjetje, ki upravlja pomočnika (na primer OpenAI ali Anthropic), vaš klepet obdeluje po svoji politiki zasebnosti in samo odloča, kaj hrani. Do vašega klepeta nimamo dostopa in tam ne moremo ničesar izbrisati.
+
+**Vaše možnosti.** Vožnjo lahko izbrišete na njeni strani, Zyflow pa lahko kadar koli odstranite v nastavitvah pomočnika. Za vprašanja in zahteve pišite na [legal@zyflow.eu](mailto:legal@zyflow.eu). Ker z vožnjo ne shranimo imena, nam pošljite njeno povezavo.
+
+**Namen:** odgovoriti na vprašanja, ki jih postavite prek pomočnika, prikazati vožnjo, za katero ste prosili, ter ohraniti varno in delujočo storitev.
+
+**Pravna podlaga:** zakoniti interes, da vam zagotovimo odgovor ali vožnjo, za katero ste prosili, ter varno in stabilno storitev (točka (f) prvega odstavka 6. člena Splošne uredbe).
+
+### 3.19 Podpora in zahteve v zvezi z varstvom podatkov
 
 Če nam pišete, obdelujemo vaš e-naslov, vsebino sporočila in naš odgovor, da obravnavamo vašo zahtevo. **Pravna podlaga:** zakoniti interes (točka (f) prvega odstavka 6. člena Splošne uredbe), pri zahtevah za uveljavljanje pravic pa izpolnjevanje naše zakonske obveznosti (točka (c) prvega odstavka 6. člena Splošne uredbe).
 
-### 3.19 Česa ne počnemo
+### 3.20 Česa ne počnemo
 
 - Vaših osebnih podatkov ne prodajamo.
 - V aplikaciji ne prikazujemo oglasov tretjih oseb in ne uporabljamo oglasnih identifikatorjev.
@@ -247,6 +273,7 @@ Upoštevajte, da so vaši žigi zapis krajev, ki ste jih obiskali, in časa obis
 | Povezane storitve (Strava, Garmin, Wahoo, Hammerhead, Ride with GPS, Suunto), le če jih povežete | Pogodba, točka (b) prvega odstavka 6. člena |
 | Prijave in predlogi krajev, spremljanje napak, varnost in omejevanje zahtev, povezave Stay22, podpora | Zakoniti interes, točka (f) 6(1) |
 | Anonimna statistika uporabe (PostHog brez identifikatorja, dnevni seštevki) | Zakoniti interes, točka (f) 6(1) |
+| Zyflow v pomočnikih UI (odgovori, shranjene vožnje, omejitve, štetje, poročila o napakah) | Zakoniti interes, točka (f) 6(1) |
 | Analitika uporabe (PostHog) | Privolitev, točka (a) 6(1) |
 | Trženjska e-pošta, obvestila o novicah in ponudbah, piškotki in sledilne kode na spletnem mestu (ko bodo uvedeni) | Privolitev, točka (a) 6(1) (za piškotke in trženjsko e-pošto tudi ZEKom-2) |
 | Odgovarjanje na zahteve za uveljavljanje pravic, računovodske in druge zakonske obveznosti | Zakonska obveznost, točka (c) 6(1) |
@@ -262,9 +289,9 @@ Uporabljamo naslednje ponudnike storitev. Obdelovalci podatke obdelujejo samo po
 | Supabase, Inc. (obdelovalec) | Podatkovna baza, avtentikacija, hramba datotek, zaledne funkcije | Vsi zgoraj opisani podatki aplikacije | EU (Irska, eu-west-1); matična družba v ZDA: glej točko 6 |
 | Brevo (Sendinblue SAS, Francija) (obdelovalec) | Hramba kontaktov in pošiljanje e-pošte | E-naslov, ime in priimek, identifikator uporabnika, članstvo na poštnem seznamu (le s privolitvijo), vsebina sporočil | Družba s sedežem v Franciji (EU); zaščitni ukrepi ob morebitnem prenosu zunaj EU/EGP: glej točko 6 |
 | Expo (650 Industries, Inc.) (obdelovalec) | Dostava potisnih obvestil, le če obvestila dovolite | Žeton za potisna obvestila, naslov in besedilo obvestila, identifikator obvestila | ZDA; glej točko 6 |
-| PostHog (oblak v EU) (obdelovalec) | Analitika uporabe in anonimna statistika uporabe | S privolitvijo: identifikator uporabnika, dogodki v aplikaciji, podatki o napravi/aplikaciji; anonimna statistika: dogodki v aplikaciji in podatki o napravi/aplikaciji brez identifikatorja; naslov IP se ne shrani | EU |
-| Sentry (Functional Software, Inc.), hramba v EU (obdelovalec) | Spremljanje napak in delovanja | Identifikator uporabnika, naslov IP, podatki o napravi in napaki | Hramba v EU; družba iz ZDA: glej točko 6 |
-| Vercel, Inc. (obdelovalec) | Gostovanje naših spletnih mest | Naslov IP, tehnični podatki o zahtevi | Globalno omrežje, vključno z ZDA: glej točko 6 |
+| PostHog (oblak v EU) (obdelovalec) | Analitika uporabe in anonimna statistika uporabe | S privolitvijo: identifikator uporabnika, dogodki v aplikaciji, podatki o napravi/aplikaciji; anonimna statistika: dogodki v aplikaciji in podatki o napravi/aplikaciji brez identifikatorja; naslov IP se ne shrani; Zyflow v pomočnikih UI: uporabljena funkcija, pomočnik, trajanje in izid, brez identifikatorja | EU |
+| Sentry (Functional Software, Inc.), hramba v EU (obdelovalec) | Spremljanje napak in delovanja | Identifikator uporabnika, naslov IP, podatki o napravi in napaki; Zyflow v pomočnikih UI: samo tehnični podatki o napaki | Hramba v EU; družba iz ZDA: glej točko 6 |
+| Vercel, Inc. (obdelovalec) | Gostovanje naših spletnih mest in strežnika za pomočnike UI | Naslov IP, tehnični podatki o zahtevi; pri pomočnikih UI tudi vprašanje in odgovor | Globalno omrežje, vključno z ZDA: glej točko 6 |
 | Apple / Google (samostojna upravljavca) | Prijava z Apple / Google (če jo izberete) | Podatki za prijavo, e-naslov, ime, povezava do profilne slike (Google) | Subjekti v EU in ZDA: glej točko 6 |
 | Apple (Apple Push Notification service) / Google (Firebase Cloud Messaging) | Dostava potisnih obvestil v vaš telefon, le če jih dovolite | Žeton za potisna obvestila, naslov in besedilo obvestila | Subjekti v EU in ZDA: glej točko 6 |
 | MapTiler AG | Zemljevidne ploščice | Naslov IP, območje zemljevida | Družba s sedežem v Švici; glej točko 6 |
@@ -284,6 +311,7 @@ Uporabljamo naslednje ponudnike storitev. Obdelovalci podatke obdelujejo samo po
 | SRAM, LLC (Hammerhead) (samostojni upravljavec) | Pošiljanje poti v Karoo, uvoz voženj, le če povežete Hammerhead | Uporabniški ID pri Hammerheadu, žeton za dostop; poslane poti | ZDA; glejte 6. razdelek |
 | Ride with GPS, Inc. (samostojni upravljavec) | Uvoz in pošiljanje poti in voženj, le če povežete Ride with GPS | Uporabniški ID pri Ride with GPS, žeton za dostop; poslane ali uvožene poti | ZDA; glejte 6. razdelek |
 | Suunto Oy in povezane družbe (samostojni upravljavec) | Pošiljanje poti v uro Suunto, le če povežete Suunto | Uporabniško ime pri Suunto, žeton za dostop; poslane poti | Finska (EU); med povezanimi družbami Suunto so tudi družbe na Kitajskem: glejte 6. razdelek |
+| Podjetje, ki upravlja vašega pomočnika UI, na primer OpenAI ali Anthropic (samostojni upravljavec) | Prikaz odgovorov Zyflow, samo če Zyflow uporabljate v njegovem pomočniku | Odgovor na vaše vprašanje z vožnjo in njeno povezavo | Glejte politiko zasebnosti ponudnika in točko 6 |
 
 **Drugi uporabniki:** glej deljenje poti s skupnostjo (točka 3.4), prijave krajev (točka 3.5) in knjižico žigov (točka 3.17).
 
@@ -326,6 +354,10 @@ Podatki aplikacije so shranjeni v EU (Irska). Nekateri uporabniki imajo sedež v
 | Poročila o napakah in delovanju (Sentry) | Do 90 dni |
 | Podatki za omejevanje iskalnih zahtev (naslov IP in števci) | Le toliko časa, kolikor je potrebno za preprečevanje zlorab; redno se brišejo |
 | Predpomnilnik iskanja (iskalni niz brez povezave z vami) | 24 ur |
+| Vožnje, načrtovane s pomočnikom UI | 30 dni ali dokler vožnje ne izbrišete na njeni strani. Kopije v varnostnih kopijah podatkovne baze: največ 4 tedne dlje |
+| Vprašanja pomočnikov UI in odgovori nanje (brez povezave z vami) | Do 24 ur |
+| Kode za omejevanje vprašanj pomočnikov UI | Samo v delovnem pomnilniku, največ približno en dan |
+| Štetje vprašanj pomočnikov UI (PostHog, brez identifikatorja) | 12 mesecev |
 | Dnevniki strežnikov in gostovanja (Supabase, Vercel) | Do 30 dni |
 | Varnostne kopije podatkovne baze | Šifrirane tedenske kopije naše podatkovne baze na našem strežniku za varnostne kopije (Contabo, Nemčija): hranimo zadnje 4, torej največ 4 tedne. Samodejne dnevne varnostne kopije pri ponudniku Supabase: 7 dni. Podatki izbrisanega računa so v 4 tednih odstranjeni iz vseh varnostnih kopij |
 | Korespondenca s podporo in v zvezi z zahtevami za uveljavljanje pravic | Toliko časa, kolikor je potrebno za obravnavo vaše zahteve, nato omejen čas za dokumentiranje in uveljavljanje oziroma obrambo pravnih zahtevkov |
