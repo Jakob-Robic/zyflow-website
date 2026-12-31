@@ -3,8 +3,8 @@ status: published
 translationKey: gailtal-cycle-path
 slug: ziljska-dolina-kolo-beljak
 title: Ziljska dolina s kolesom do Beljaka
-seoTitle: "Ziljska dolina s kolesom: od Kötschach do Beljaka"
-description: "Kolesarska pot po Ziljski dolini pelje 85 km od Kötschach-Mauthna do Beljaka, z le okoli 50 m vzpona. Postanki, prenočišča in polnjenje."
+seoTitle: "Kako zahtevna je Ziljska kolesarska pot do Beljaka?"
+description: "Na 85 km dolgi poti od kraja Kötschach-Mauthen do Beljaka je okoli 50 m vzpona. Preveri traso in izberi postanke v dolini."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o poti in krajih ter pravil ÖBB, Zyflow pa ga je preveril z njimi."
 ---
 
-Ziljska dolina s kolesom pomeni Gailtal Radweg, kolesarsko pot na avstrijskem Koroškem, ki sledi reki Zilji po toku od Kötschach-Mauthna do Beljaka. Dolga je 85 km in ima le okoli 50 m vzpona: začneš na 701 m, na najvišji točki poti, končaš pa v Beljaku na 489 m. Je ena najbolj položnih dolgih tur blizu slovenske meje, v Beljaku pa se priključi na poti ob Dravi in Alpe Adria. Tu izveš, kako jo prevoziti, kje se ustaviti in kje prespati.
+Ziljska kolesarska pot (Gailtal Radweg) sledi reki Zilji od Kötschach-Mauthna do Beljaka na avstrijskem Koroškem. Dolga je 85 km in ima le okoli 50 m vzpona: začneš na 701 m, na najvišji točki poti, končaš pa v Beljaku na 489 m. Je ena najbolj položnih dolgih tur blizu slovenske meje, v Beljaku pa se priključi na poti ob Dravi in Alpe Adria. Tu izveš, kako jo prevoziti, kje se ustaviti in kje prespati.
 
 :::facts
 :::
@@ -78,7 +78,7 @@ Skozi Dellach pelješ v Kirchbach, ki ima 13 km poti. Gasthof Michal je 13 m od 
 
 ## Dva kroga iz Šmohorja
 
-Če ostaneš čez noč, ima Šmohor dve kratki turi. Presseggersee Radweg je 14 km dolg krog okoli jezera z okoli 30 m vzpona. Lake & Mountain Resort Pressegger See, okoli 110 m od tega kroga, ima shrambo za kolesa. Weissensee-Radweg pride iz Gitschtala, 13 km in skoraj po ravnem. Obe sta na strani kraja Šmohor.
+Če ostaneš čez noč, ima Šmohor dve kratki turi. Presseggersee Radweg je 14 km dolg krog okoli jezera z okoli 30 m vzpona. Lake & Mountain Resort Pressegger See, okoli 110 m od tega kroga, ima shrambo za kolesa. Weissensee-Radweg pride iz Gitschtala, 13 km in skoraj po ravnem. Obe najdeš na strani o kolesarjenju v Šmohorju.
 
 ## Od Šmohorja do Beljaka
 

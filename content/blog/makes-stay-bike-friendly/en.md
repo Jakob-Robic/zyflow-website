@@ -3,8 +3,8 @@ status: published
 translationKey: makes-stay-bike-friendly
 slug: bike-friendly-accommodation-criteria
 title: What makes a stay bike-friendly
-seoTitle: "Bike-friendly accommodation criteria: what riders need"
-description: "Bike-friendly accommodation criteria in plain words: a locked room for bikes, a place to dry kit, tools, a socket and ride tips from your door."
+seoTitle: "What makes a hotel bike-friendly?"
+description: "Start with secure storage and a place to dry wet kit. See which tools and charging facilities cyclists look for when booking."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic
@@ -49,7 +49,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the ADFC Bett+Bike criteria, Bosch eBike's charging advice and the Zyflow for Businesses pages, and checked against them by Zyflow."
 ---
 
-Bike-friendly accommodation criteria fit on one page. A rider arriving at your door after 80 km wants three things before anything else: somewhere safe for the bike, somewhere to dry the kit, and a way to fix or charge the bike for tomorrow. Everything else is a bonus. Here is what counts, where the common standards come from, and what to do about each part.
+Bike-friendly accommodation starts with secure overnight storage, somewhere to dry wet kit and access to basic repairs. E-bike riders also need to know where charging is allowed. Here’s how to compare your facilities with published standards and describe them accurately to guests.
 
 ## Start with what riders check
 

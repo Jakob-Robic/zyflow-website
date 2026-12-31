@@ -3,8 +3,8 @@ status: published
 translationKey: d2-ratece-ljubljana
 slug: sava-cycle-route-ratece-ljubljana
 title: Rateče to Ljubljana on the Sava route
-seoTitle: "Sava Cycle Route in Slovenia: Rateče to Ljubljana"
-description: "The Sava Cycle Route from Rateče to Ljubljana: 96 km and 160 m of climbing, how to split it, where to stop and how to reach the start."
+seoTitle: "How to split the 96 km ride from Rateče to Ljubljana"
+description: "With just 160 m of climbing, the Sava Cycle Route is mostly downhill in this direction. Choose your stages and stops along the river."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic
@@ -62,7 +62,7 @@ The Sava Cycle Route is the long-distance route along the Sava in Slovenia, and 
 
 - **Direction.** Ride it downstream, from Rateče to Ljubljana. The other way you climb about 710 m over the same distance.
 - **One day or two.** 96 km downhill is a long but steady day on a road or touring bike. With luggage, children or a slow lunch, split it in two: the first half ends around Žirovnica or Radovljica, between kilometres 37 and 56.
-- **Bike.** In the upper valley you ride a path; the surface for the rest of the way is not confirmed yet. A touring, gravel or road bike with wider tyres is the safe choice.
+- **Bike.** The upper valley follows a path. Check surfaces farther downstream before choosing tyres. A touring, gravel or road bike with wider tyres is the safe choice.
 - **Season.** May to September. Snow can still lie at Rateče in April, and June and September are the calmer months in the valley.
 - **E-bike.** You will use little battery downhill. There are two chargers marked for bikes: near Mojstrana at kilometre 19 and in Ljubljana at kilometre 92.
 - **Rules.** Riding on roads in Slovenia comes with a few rules of its own; the [cycling rules guide](/guides/slovenia-cycling-rules) has them in one place.
@@ -71,7 +71,7 @@ The Sava Cycle Route is the long-distance route along the Sava in Slovenia, and 
 
 The route ends in Ljubljana, so most riders start there and travel up. Jesenice, at kilometre 25 of the route, has a railway station on the line from Ljubljana. In Slovenia a bike rides on trains marked with the bike symbol for a €3 supplement, paid on board. There are no bike reservations, and staff can turn you away when the train is full, so avoid the weekday rush between 6:00 and 8:00 and between 14:00 and 16:00. The [train guide](/guides/train-to-slovenia-with-a-bike) has the details, and the post on [bikes on Slovenian trains](/blog/key:ride-train-back-gorenjska) covers the way back from other Gorenjska rides.
 
-From Jesenice you ride the first 25 km in reverse, uphill, to Rateče. Bus connections with a bike to Kranjska Gora or Rateče are not confirmed yet.
+From Jesenice you ride the first 25 km in reverse, uphill, to Rateče. Confirm bike carriage before booking a bus to Kranjska Gora or Rateče.
 
 ## Rateče to Jesenice: the valley path
 
@@ -109,6 +109,10 @@ Want to keep going? The lower half of the route, from Ljubljana to Brežice, has
 
 Open the route in Zyflow to see the water points, repair stands and stays along the line: the full route page is [Sava Cycle Route, Rateče to Ljubljana](/tours/d2-ratece-ljubljana).
 
+## Further reading
+
+- [Kranjska Gora · Route to Rateče](https://kranjska-gora.si/aktivnosti/kolesarska-pot-ratece)
+
 :::faq
 ### How long is the Sava Cycle Route from Rateče to Ljubljana?
 About 96 km, with about 160 m of climbing and 710 m of descent. It is the upper half of the Sava Cycle Route.
@@ -117,7 +121,7 @@ From Rateče to Ljubljana, yes, almost all of it. The high point, 886 m, comes a
 ### Can I ride it in one day?
 Yes, if you are used to 100 km days. With luggage or children, split it in Žirovnica or Radovljica.
 ### How do I get to Rateče with a bike?
-Take a train with the bike symbol from Ljubljana to Jesenice and ride the 25 km up the valley. Bus options with a bike are not confirmed yet.
+Take a train with the bike symbol from Ljubljana to Jesenice and ride the 25 km up the valley. Check with the bus operator before planning to bring a bike.
 :::
 
 :::app-cta

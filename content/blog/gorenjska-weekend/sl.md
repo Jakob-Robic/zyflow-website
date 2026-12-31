@@ -3,10 +3,10 @@ status: published
 translationKey: gorenjska-weekend
 slug: kolesarski-vikend-gorenjska
 title: Kolesarski vikend na Gorenjskem
-seoTitle: "Kolesarski vikend na Gorenjskem: dva dneva iz Kranja"
-description: "Kolesarski vikend na Gorenjskem z bazo v Kranju: v soboto na Bled, v nedeljo v Škofjo Loko, skupaj 143 km, in makadamska različica iz Tržiča."
+seoTitle: "Dva kolesarska izleta iz Kranja za en konec tedna"
+description: "V soboto na Bled, v nedeljo v Škofjo Loko. Načrtuj kolesarski konec tedna s 143 km na dveh krožnih poteh iz Kranja."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: itinerary
 hubLevel: guide
@@ -29,8 +29,8 @@ hero:
 facts:
   distanceKm: 143
   climbM: 1874
-  difficulty: intermediate
-  bestSeason: Apr–Oct
+  difficulty: srednje zahtevna
+  bestSeason: april–oktober
   sleep: Kranj, dve noči
   eat: Bled in Škofja Loka
 sources:
@@ -57,7 +57,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov Visit Kranj in Visit Tržič ter podatkov Zyflow o poteh in krajih, Zyflow ga je preveril z njimi."
 ---
 
-Za kolesarski vikend na Gorenjskem ne rabiš selitve: dve noči spiš v Kranju in iz središča prevoziš dva kroga. V soboto Blejčanko do Blejskega jezera, v nedeljo Ločanko do Škofje Loke. Skupaj je to 143 km in okoli 1.870 m vzpona, po cestah, z dolgim postankom za kosilo vsak dan. Če ti je bolj všeč makadam, je na koncu krajša različica iz Tržiča.
+Za dve krožni turi z istim izhodiščem prespi v Kranju. V soboto prevozi 79 km dolgo Blejčanko do Blejskega jezera, v nedeljo pa 64 km dolgo Ločanko skozi Škofjo Loko. Skupaj je to 143 km in 1.874 m vzpona.
 
 :::facts
 :::
@@ -115,6 +115,11 @@ Preberi še: [Prenočišča s kolesarnico na Gorenjskem](/blog/key:stays-bike-ro
 
 :::tour-cards blejcanka locanka k35-prelaz-ljubelj k52-pot-treh-zvonov
 :::
+
+## Uporabne povezave
+
+- [Visit Kranj · Blejčanka](https://www.visitkranj.com/aktivni-oddih/kranjska-kolesarska-roza/blejcanka/)
+- [Visit Kranj · Ločanka](https://www.visitkranj.com/aktivni-oddih/kranjska-kolesarska-roza/locanka/)
 
 :::faq
 ### Kje spati za kolesarski vikend na Gorenjskem?

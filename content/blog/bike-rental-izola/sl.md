@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rental-izola
 slug: izposoja-koles-izola
 title: Izposoja koles v Izoli
-seoTitle: "Izposoja koles Izola: trgovine, e-kolesa in Parenzana"
-description: "Kje si v Izoli izposodiš kolo za Parenzano in obalo: kolesarska trgovina v mestu, trgovine v Kopru in izposoje v Portorožu in Piranu."
+seoTitle: "Kje v Izoli najeti kolo za Parenzano?"
+description: "Poišči izposojevalnice koles in e-koles v Izoli. Preveri, kaj vprašati pred najemom za vožnjo ob morju ali v zaledju."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Koloset, turistične organizacije Portorož ter krajev in poti v Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Iščeš, kje je v Izoli izposoja koles? Mesto leži na [Parenzani](/sl/tours/parenzana), nekdanji železniški progi, ki je danes kolesarska pot, v naših podatkih približno 18 km od njenega začetka. Z izposojenim kolesom si v nekaj minutah na poti brez avtomobilov. V sami Izoli je izposoje malo: le ena kolesarska trgovina jo navaja na svoji spletni strani. Koper, Portorož in Piran, vsi blizu, ponudijo več. Tu je, kar smo našli, kraj za krajem, in kaj še ni potrjeno.
+Za vožnjo po [Parenzani](/sl/tours/parenzana) iz Izole najprej preveri razpoložljivost koles v mestu. Med pregledanimi trgovinami v Izoli le ena na spletni strani izrecno omenja izposojo. Če nima prave velikosti, preveri še ponudbo v Kopru, Portorožu in Piranu.
 
 Razdalje so zračne, merjene od središča Izole.
 

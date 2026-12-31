@@ -1,4 +1,6 @@
 {
+  "seoTitle": "Kolesarske poti v Šmohorju od doline do planin | Zyflow",
+  "seoDescription": "Ravno po dolini ali več kot 1.000 m navzgor do planin. Na zemljevidu poišči postanke za kosilo, pitno vodo in nastanitve ob poti.",
   "status": "published",
   "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native Slovenian reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it. 2026-12-11: route codes replaced by names.",
   "lede": "Ravno po dolini ali več kot 1.000 m navzgor do planin.",

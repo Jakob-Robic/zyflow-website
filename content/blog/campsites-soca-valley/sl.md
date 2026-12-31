@@ -3,8 +3,8 @@ status: published
 translationKey: campsites-soca-valley
 slug: kampi-soca-kolesarji
 title: Kampi za kolesarje ob Soči
-seoTitle: "Kamp ob Soči za kolesarje: kampi od Trente do Tolmina"
-description: "Kampi za kolesarje v dolini Soče, od Trente in Bovca do Kobarida in Tolmina: kateri izposojajo kolesa in kateri navajajo polnjenje e-koles."
+seoTitle: "Kje kampirati na kolesarskem izletu ob Soči?"
+description: "Oglej si kampe v dolini Soče in primerjaj lokacije pri Bovcu, Kobaridu in Tolminu, preden določiš dolžino dnevnih etap."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz spletnih strani kampov, turistične organizacije Dolina Soče in podatkov o krajih v Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Kamp ob Soči je dobro izhodišče za kolesarske počitnice: zbudiš se ob reki in se iz šotora takoj začneš vzpenjati. Seznam gre po dolini navzdol, od Trente pod Vršičem do Mosta na Soči, in zajema kampe iz naših podatkov, ki imajo kolesarjem kaj povedati. Nekateri izposojajo kolesa ali navajajo polnjenje e-koles. Pri večini ponudba za kolesarje še ni potrjena, zato vprašaj ob rezervaciji. Kampiranje na divje je druga zgodba: preberi [kampiranje na prostem v Sloveniji: pravila](/blog/key:wild-camping-slovenia-rules).
+Od Trente do Mosta na Soči lahko izbiraš med kampi ob različnih odsekih doline. Če potrebuješ izposojo kolesa ali vtičnico za polnjenje baterije, to preveri ob rezervaciji, saj le nekateri kampi te storitve izrecno navajajo. Za prenočevanje zunaj kampov preveri [pravila kampiranja v Sloveniji](/blog/key:wild-camping-slovenia-rules).
 
 ## Trenta in zgornja dolina
 

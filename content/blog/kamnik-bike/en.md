@@ -3,8 +3,8 @@ status: published
 translationKey: kamnik-bike
 slug: kamnik-cycling
 title: Kamnik by bike
-seoTitle: "Kamnik cycling: Kamničanka and Kamniška Bistrica"
-description: "Kamnik cycling: the flat 70 km Kamničanka loop from Kranj through Kamnik's old town, the valley route to Kamniška Bistrica and where to stop."
+seoTitle: "Where to cycle around Kamnik and Kamniška Bistrica"
+description: "Choose the 70 km Kamničanka loop from Kranj or follow the valley towards the mountains. See where to stop in Kamnik."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -102,7 +102,7 @@ The Ursuline monastery at Mekinje is 80 m from the route. At kilometre 4, Pri pl
 - **Kamp Resnik.** A family campsite 90 m from the Jakobova pot, close enough to ride into town, open from May to September.
 - **Terme Snovik.** A thermal spa in the Tuhinj valley, 921 m from the Jakobova pot, for a rest day.
 
-Whether these places have a locked bike room is not confirmed yet. For a weekend, combine Kamnik with Kranj's other loops in [a cycling weekend in Gorenjska](/blog/key:gorenjska-weekend), or ride on to the capital with [Ljubljana by bike in a day](/blog/key:ljubljana-bike-day).
+Ask about locked storage before booking. For a weekend, combine Kamnik with Kranj's other loops in [a cycling weekend in Gorenjska](/blog/key:gorenjska-weekend), or ride on to the capital with [Ljubljana by bike in a day](/blog/key:ljubljana-bike-day).
 
 :::tour-cards kamnicanka
 :::

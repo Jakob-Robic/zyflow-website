@@ -3,10 +3,10 @@ status: published
 translationKey: kranjska-gora-mountain-bikers
 slug: kranjska-gora-mtb-trails
 title: Kranjska Gora for mountain bikers
-seoTitle: "Kranjska Gora MTB trails: bike park and Karavanke"
-description: "Kranjska Gora MTB trails in one place: the bike park on Vitranc, the Drčev rut trail park, the Karavanke loops and the forest climbs."
+seoTitle: "Where to ride mountain bikes in Kranjska Gora"
+description: "Compare the Vitranc bike park, Drčev rut trails and Karavanke loops. Choose between lift access and a climb under your own power."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -27,6 +27,7 @@ hero:
   licence: cc0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranjska_Gora-2736049.jpg"
 facts:
+  exampleRide: Tromeja
   distanceKm: 26.7
   climbM: 713
   bestSeason: May–Sep
@@ -50,7 +51,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the Kranjska Gora tourist board's activity pages and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
-Kranjska Gora MTB trails come in three kinds: lift-served descents in the bike park above the town, short all-mountain loops in the Drčev rut trail park by Lake Jasna, and long forest-road climbs into the Karavanke with Austria on the other side of the ridge. This guide sorts them by the ride you want. For the valley path and family rides, see our [Kranjska Gora routes guide](/blog/key:kranjska-gora-routes).
+Choose the bike park above Kranjska Gora for lift-served descents, Drčev rut by Lake Jasna for short all-mountain loops or the Karavanke for long forest-road climbs. For the valley path and family rides, see our [Kranjska Gora routes guide](/blog/key:kranjska-gora-routes).
 
 :::facts
 :::
@@ -113,6 +114,10 @@ Five signed loops start at the tourist information centre. The two in the Karava
 - **Mojčin dom.** On top of Vitranc above the bike park.
 
 Our [Kranjska Gora page](/cycling/kranjska-gora) shows every stay, bike shop, water point and charger on one map. Open it in Zyflow before you ride.
+
+## Further reading
+
+- [Kranjska Gora · Karavanke mountain bike loops](https://kranjska-gora.si/aktivnosti/karavanske-kolesarske-pentlje)
 
 :::faq
 ### Does Kranjska Gora have a bike park?

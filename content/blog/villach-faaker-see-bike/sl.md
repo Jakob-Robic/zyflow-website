@@ -3,8 +3,8 @@ status: published
 translationKey: villach-faaker-see-bike
 slug: beljak-basko-jezero-kolo
 title: Beljak in Baško jezero s kolesom
-seoTitle: "Beljak s kolesom: po poti Rosentalweg do Baškega jezera"
-description: "Beljak s kolesom po poti Rosentalweg: 18 km od Beljaka mimo Baškega jezera do Šentjakoba v Rožu, s postanki ob jezeru, kampi in razvalino gradu."
+seoTitle: "Iz Beljaka mimo Baškega jezera po poti Rosentalweg"
+description: "Zapelji se 18 km iz Beljaka mimo Baškega jezera proti Šentjakobu v Rožu. Načrtuj postanek ob jezeru in preveri potek trase."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic
@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani turistične regije Beljak ter podatkov o poteh in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Beljak s kolesom je preprost začetek: v mestu ob Dravi se srečajo tri dolge poti, Baško jezero pa leži tik zunaj, v občini Bekštanj. Najlažje do jezera prideš po poti Rosentalweg, ki od Beljaka do Šentjakoba v Rožu meri okoli 18 km, z le okoli 100 m vzpona. Od tega jih 13 km pelje skozi Bekštanj, občino ob jezeru. Tu je ta tura, s postanki, kampi in daljšimi krogi naokoli.
+Iz Beljaka do Baškega jezera najlažje prideš po poti Rosentalweg, ki od Beljaka do Šentjakoba v Rožu meri okoli 18 km, z le okoli 100 m vzpona. Od tega jih 13 km pelje skozi Bekštanj, občino ob jezeru. Tu je ta tura, s postanki, kampi in daljšimi krogi naokoli.
 
 :::facts
 :::

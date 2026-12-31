@@ -3,10 +3,10 @@ status: published
 translationKey: riding-forest-roads-allowed
 slug: forest-riding-rules-slovenia
 title: "Riding forest roads: what's allowed"
-seoTitle: "Mountain biking rules in Slovenia: forest roads"
-description: "Mountain biking rules in Slovenia: which forest roads and trails you may ride, what a marked route means, and the stricter rules around Lake Bohinj."
+seoTitle: "Where can you ride a mountain bike in Slovenian forests?"
+description: "Learn how forest roads differ from logging tracks and footpaths. Check the signs and access rules before choosing a trail."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the Forest Act as summarised in our rules guide, Bohinj's rules of conduct and Visit Tržič's route notes, and checked against them by Zyflow."
 ---
 
-The mountain biking rules in Slovenia start with one law: the Forest Act. It lets you ride forest roads and public roads, but trails only when they are marked for bikes. That narrow singletrack dropping off the forest road is off limits unless a sign says otherwise, and the fine is €300 to €600. Here is how to tell what you may ride, and where local rules go further.
+On a forest ride in Slovenia, stick to open forest roads, public roads and trails explicitly marked for cycling. A worn track or a line on a routing app alone doesn’t establish permission. Check local restrictions and park signs before leaving the road.
 
 Our [guide to cycling rules in Slovenia](/guides/slovenia-cycling-rules) has the short answer. This post is about reading the forest on the day.
 
@@ -80,7 +80,7 @@ Some places add their own rules on top of the law. Bohinj is the clearest case. 
 - **Share the gravel:** the Bohinj cycling route and the unpaved roads are also used by farm machinery.
 - **Give way to cattle.**
 
-For the rules inside the rest of Triglav National Park, we have not checked the park's own rules yet, so they are not confirmed yet here. Ask at a park information centre before you ride there.
+Other parts of Triglav National Park may have additional restrictions. Ask at a park information centre before you ride there.
 
 What to do: before you ride in a new valley, read the local rules at the tourist office or on its website. In Bohinj, start at our page on [cycling in Bohinj](/cycling/bohinj).
 
@@ -107,6 +107,10 @@ Forest roads suit a gravel bike or a hardtail; marked descents on logging tracks
 Plan the forest part before the ride, not at the junction. Open the route in Zyflow, check that the line stays on forest roads or marked trails, and save it offline: in a deep valley you may have no signal when you need to decide.
 
 This is a summary, not legal advice.
+
+## Further reading
+
+- [Slovenian Forest Act](https://pisrs.si/pregledPredpisa?id=ZAKO270)
 
 :::faq
 ### Can I ride a mountain bike on any trail in Slovenia?

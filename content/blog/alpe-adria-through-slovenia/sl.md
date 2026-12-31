@@ -3,8 +3,8 @@ status: published
 translationKey: alpe-adria-through-slovenia
 slug: alpe-adria-kolesarska-pot
 title: Alpe-Adria in Slovenija
-seoTitle: "Alpe Adria kolesarska pot: priključek iz Slovenije"
-description: "Kolesarska pot Alpe-Adria Slovenijo obide, v Trbižu je 18 km od Kranjske Gore. Kako prideš nanjo iz Slovenije in kako se ob morju vrneš."
+seoTitle: "Kako se iz Slovenije priključiti poti Alpe Adria?"
+description: "Pot ne prečka Slovenije, vodi pa skozi Trbiž, 18 km od Kranjske Gore. Preveri, kako do nje in kako se z obale vrniti domov."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic
@@ -51,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz uradne strani poti Alpe Adria Radweg, podatkov poti Zyflow in našega vodnika o vlakih, Zyflow pa ga je preveril po teh virih."
 ---
 
-Kolesarska pot Alpe-Adria ne pelje skozi Slovenijo. Alpe Adria Radweg gre iz Salzburga čez Alpe do Beljaka, pri Trbižu v Italijo in skozi Furlanijo do Gradeža ob morju. Na naši trasi je 234 km poti v Avstriji in 171 km v Italiji, v Sloveniji pa nič. A gre zelo blizu: Trbiž je od Kranjske Gore oddaljen le okoli 18 km. Tu izveš, kako se nanjo priključiš iz Slovenije in kako se na drugem koncu vrneš domov.
+Kolesarska pot Alpe Adria iz Salzburga v Gradež poteka po Avstriji in Italiji. Če želiš turo podaljšati v Slovenijo, v Trbižu zavij proti Ratečam in Kranjski Gori.
 
 :::facts
 :::
@@ -78,7 +78,7 @@ V Trbižu se na [Alpe Adria Radweg](/sl/tours/alpe-adria-radweg) lahko obrneš v
 - **Na jug do Gradeža.** Po naši trasi okoli 160 km skozi Malborghetto, Pontebbo, Venzone, Videm in Oglej. Stran o Trbižu za Ciclovio Alpe Adria navaja 170 km. Uradna stran svojih 415 km razdeli na 8 etap, vsaka ima okoli 50 km, torej so to pri tem tempu približno trije dnevi.
 - **Na sever do Beljaka.** Okoli 34 km, spustiš se do 501 m. Zapis [Kranjska Gora–Beljak](/blog/key:kranjska-gora-villach) to opiše kot enodnevno turo.
 
-Kaj narediš: začni v Kranjski Gori, prvi dan se pripelji do Trbiža in že si na poti Alpe-Adria, ne da bi kolo kam nalagal.
+Začni v Kranjski Gori, prvi dan se pripelji do Trbiža in že si na poti Alpe-Adria, ne da bi kolo kam nalagal.
 
 ## Iz Gradeža nazaj v Slovenijo
 
@@ -96,7 +96,7 @@ Vlake in prevoze iz Gradeža opisuje zapis [kako nazaj iz Gradeža](/blog/key:al
 - **MICOTRA, Videm–Beljak.** Vlak vozi ob poti in ustavi v Trbižu (Boscoverde), Ukvah (Ugovizza-Valbruna), Pontebbi, Carnii, Venzoneju in Huminu. Po navedbah uradne strani je rezervacija mesta za kolo obvezna.
 - **Trst–Ljubljana.** Vlaki vozijo vse leto s prestopom na Opčinah; Trenitalia o kolesih na tej povezavi ne piše nič, zato vprašaj pred potjo.
 
-Kaj narediš: mesta za kolo na vlakih EuroCity in MICOTRA rezerviraj, preden se odpraviš.
+Mesta za kolo na vlakih EuroCity in MICOTRA rezerviraj, preden se odpraviš.
 
 ## Kje se ustaviš blizu meje
 
@@ -105,6 +105,10 @@ Daljši seznam med Beljakom, Trbižem in Pontebbo je v zapisu [postanki na poti 
 - **Trbiž.** Hotel Raibl, 140 m od poti; restavracije so kar ob poti skozi mesto.
 - **Beljak.** [Stran o Beljaku](/sl/kolesarjenje/avstrija/beljak) ima prenočišča in kolesarske trgovine blizu poti in Drave.
 - **Gradež.** Več restavracij je manj kot 20 m od zadnjih kilometrov poti; poglej [stran o Gradežu](/sl/kolesarjenje/italija/gradez).
+
+## Uporabne povezave
+
+- [ÖBB · Prevoz koles v Avstriji](https://www.oebb.at/en/reiseplanung-services/im-zug/fahrradmitnahme)
 
 :::faq
 ### Ali kolesarska pot Alpe-Adria pelje skozi Slovenijo?

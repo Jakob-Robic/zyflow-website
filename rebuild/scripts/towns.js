@@ -45,9 +45,8 @@ const TEXT = {
     hubTitle: "Cycling in Slovenia, town by town",
     hubLede:
       "Pick a town and plan the ride before you leave: the signed routes through it, where to sleep and eat, and where to refill.",
-    hubSeoTitle: "Cycling in Slovenia by town: routes and stops | Zyflow",
-    hubSeoDescription: (n) =>
-      `Cycling in Slovenia, town by town: signed cycle routes, places to stay and eat, water, repair and e-bike charging. ${n === 1 ? "1 town" : `${n} towns`} so far.`,
+    hubSeoTitle: "Cycling routes in Slovenia by town | Zyflow",
+    hubSeoDescription: () => "Compare cycling routes across Slovenia. Pick a town to see where to stay, refill your water bottle or charge an e-bike before the next climb.",
     hubQuals: (towns) => [
       towns.length === 1 ? "1 town so far" : `${towns.length} towns`,
       // A route that runs through several towns is one route.
@@ -61,22 +60,7 @@ const TEXT = {
     home: "Home",
     title: (t) => `${t.name} <br />by bike`,
     seoTitle: (t) => fitTitle([`Cycling in ${t.name}: routes, places to stay and eat`, `Cycling in ${t.name}: routes, stays and food`, `Cycling in ${t.name}`]),
-    seoDescription: (t) => {
-      const codes = riderNames(t.routes.filter((r) => r.code && r.level === "National route"), "en", 2).map((name) => (/ to /.test(name) ? `the route from ${name}` : /^EuroVelo/.test(name) ? name : `the ${name}`));
-      const date = longDate(t.checked, "en");
-      if (!t.counts.routes) {
-        return fitDescription(`${t.slug}:seo`, [
-          `${t.name} by bike: where to sleep and eat, water, repair and e-bike charging, and the sights nearby. Checked ${date}.`,
-          `Cycling in ${t.name}: places to stay and eat, water, bike repair and the sights worth a stop. Checked ${date}.`,
-        ]);
-      }
-      return fitDescription(`${t.slug}:seo`, [
-        codes.length ? `Cycling in ${t.name}: ride ${listAnd(codes)} from town, then find a bed, a meal, water and bike repair close to the signs. Checked ${date}.` : "",
-        `Plan a ride from ${t.name} on the signed routes through town, with places to stay and eat, water and repair on the way. Checked ${date}.`,
-        `${t.name} by bike: the signed routes through town, where to sleep and eat close to them, water and repair. Checked ${date}.`,
-        `Cycling in ${t.name}: signed routes, places to stay and eat, water and repair. Checked ${date}.`,
-      ]);
-    },
+    seoDescription: (t) => `Plan a cycling trip in ${t.name}. Use the map to find places to stay, stop for lunch and get help with bike repairs along the way.`,
     lede: (t) =>
       variant(`${t.slug}:lede`, [
         `Ride from ${t.name} knowing where to sleep, eat and refill on the way.`,
@@ -282,9 +266,8 @@ const TEXT = {
     hubTitle: "Kolesarjenje po Sloveniji, kraj za krajem",
     hubLede:
       "Izberi kraj in vožnjo načrtuj pred odhodom: označene poti skozi kraj, kje prespati in jesti ter kje natočiti vodo.",
-    hubSeoTitle: "Kolesarjenje po Sloveniji po krajih: poti in postanki | Zyflow",
-    hubSeoDescription: (n) =>
-      `Kolesarjenje po Sloveniji, kraj za krajem: označene kolesarske poti, nastanitve, kje jesti, pitna voda, servis in polnilnice za e-kolesa. ${slPl(n, ["kraj", "kraja", "kraji", "krajev"])} za zdaj.`,
+    hubSeoTitle: "Kolesarske poti po Sloveniji po krajih | Zyflow",
+    hubSeoDescription: () => "Izberi kraj v Sloveniji in primerjaj kolesarske poti na zemljevidu. Poišči nastanitev, pitno vodo ali polnilnico za e-kolo ob poti.",
     hubQuals: (towns) => [
       slPl(towns.length, ["kraj", "kraja", "kraji", "krajev"]),
       slPl(new Set(towns.flatMap((town) => town.routes.map((r) => r.id || `${r.code}|${r.name}`))).size, ["označena pot", "označeni poti", "označene poti", "označenih poti"]),
@@ -301,22 +284,7 @@ const TEXT = {
     home: "Domov",
     title: (t) => `${t.name} <br />s kolesom`,
     seoTitle: (t) => fitTitle([`Kolesarjenje ${loc(t)}: poti, nastanitve, kje jesti`, `Kolesarjenje ${loc(t)}: poti in nastanitve`, `Kolesarjenje ${loc(t)}`]),
-    seoDescription: (t) => {
-      const codes = riderNames(t.routes.filter((r) => r.code && r.levelKey === "National route"), "sl", 2).map((name) => (name.startsWith("od ") ? `pot ${name}` : name));
-      const date = longDate(t.checked, "sl");
-      if (!t.counts.routes) {
-        return fitDescription(`${t.slug}:seo`, [
-          `Kolesarjenje ${loc(t)}: nastanitve, hrana, pitna voda, servis in polnjenje e-koles ter znamenitosti v bližini. Preverjeno ${date}.`,
-          `${cap(loc(t))} s kolesom: kje prespati in jesti, kje natočiti vodo, servis in znamenitosti za postanek. Preverjeno ${date}.`,
-        ]);
-      }
-      return fitDescription(`${t.slug}:seo`, [
-        codes.length ? `Kolesarjenje ${loc(t)}: ${listAndSl(codes)} ${codes.length > 1 ? "vodita" : "vodi"} skozi kraj, blizu oznak pa najdeš posteljo, hrano, vodo in servis. Preverjeno ${date}.` : "",
-        `Načrtuj vožnjo ${loc(t)} po označenih poteh, z nastanitvami, hrano, pitno vodo in servisom ob poti. Preverjeno ${date}.`,
-        `${cap(loc(t))} s kolesom: označene poti skozi kraj, kje prespati in jesti blizu njih, voda in servis. Preverjeno ${date}.`,
-        `Kolesarjenje ${loc(t)}: označene poti, nastanitve, hrana, pitna voda in servis. Preverjeno ${date}.`,
-      ]);
-    },
+    seoDescription: (t) => `Načrtuj kolesarski izlet ${loc(t)}. Na zemljevidu preveri, kje lahko prespiš, se ustaviš za kosilo ali poiščeš kolesarski servis.`,
     lede: (t) =>
       variant(`${t.slug}:lede`, [
         `Kolesari ${loc(t)} in vnaprej poglej, kje prespati, jesti in natočiti vodo.`,
@@ -1086,8 +1054,8 @@ const COUNTRY_HUB = {
     eyebrow: "cycling by town",
     title: (name) => `Towns in ${name} by bike`,
     lede: (name) => `Pick a town in ${name} and plan the ride before you leave: the signed routes through it, where to sleep and eat, and where to refill.`,
-    seoTitle: (name) => `Cycling in ${name} by town: routes and stops | Zyflow`,
-    seoDescription: (name, id, n) => `Cycling in ${name}, town by town: signed cycle routes, places to stay and eat, water, repair and e-bike charging. ${n === 1 ? "1 town" : `${n} towns`} so far.`,
+    seoTitle: (name) => `Cycling routes and towns to visit in ${name} | Zyflow`,
+    seoDescription: (name) => `Planning a cycling trip in ${name}? Compare towns on the map and choose a route with places to stay, eat and refill your water bottle.`,
     abroadTitle: "Across the border",
     countryMeta: (n) => (n === 1 ? "1 town" : `${n} towns`),
     viewCountry: "View towns",
@@ -1108,8 +1076,8 @@ const COUNTRY_HUB = {
     eyebrow: "kolesarjenje po krajih",
     title: (name, id) => `Kraji ${SL_IN_COUNTRY[id] || `v državi ${name}`} s kolesom`,
     lede: (name, id) => `Izberi kraj ${SL_IN_COUNTRY[id] || ""} in vožnjo načrtuj pred odhodom: označene poti skozi kraj, kje prespati in jesti ter kje natočiti vodo.`.replace("  ", " "),
-    seoTitle: (name, id) => `Kolesarjenje ${SL_IN_COUNTRY[id] || ""} po krajih: poti in postanki | Zyflow`.replace("  ", " "),
-    seoDescription: (name, id, n) => `Kolesarjenje ${SL_IN_COUNTRY[id] || ""}, kraj za krajem: označene kolesarske poti, nastanitve, kje jesti, pitna voda, servis in polnilnice za e-kolesa. ${slPl(n, ["kraj", "kraja", "kraji", "krajev"])} za zdaj.`.replace("  ", " "),
+    seoTitle: (name, id) => `Kolesarske poti in kraji ${SL_IN_COUNTRY[id]} | Zyflow`,
+    seoDescription: (name, id) => `Načrtuješ kolesarski izlet ${SL_IN_COUNTRY[id]}? Na zemljevidu primerjaj kraje in izberi pot s postanki za kosilo, pitno vodo in prenočišče.`,
     abroadTitle: "Čez mejo",
     countryMeta: (n) => slPl(n, ["kraj", "kraja", "kraji", "krajev"]),
     viewCountry: "Poglej kraje",
@@ -1207,8 +1175,8 @@ function townPages() {
         langSwitch,
         alternates,
         seo: {
-          title: TEXT[lang].seoTitle(localTown(town, lang)),
-          // A written description wins where the generated one runs past 160 characters (long town names).
+          title: town.text[lang]?.seoTitle || TEXT[lang].seoTitle(localTown(town, lang)),
+          // Use local ride details when supplied by the editor.
           description: (town.text[lang] && town.text[lang].seoDescription) || TEXT[lang].seoDescription(localTown(town, lang)),
           // A 1200×630 crop of the hero photo (or the first sight photo), written by the build.
           ...(townOgSource(town) ? { ogImage: `/assets/images/og/towns/${town.slug}.jpg` } : {}),

@@ -3,8 +3,8 @@ status: published
 translationKey: route-map-website
 slug: cycling-map-for-website
 title: A route map on your website
-seoTitle: "Cycling map for your website: rides, stops and a QR code"
-description: "A cycling map for your website: what guests need from it, the formats it can take, what to check about cookies and languages, and how to set one up."
+seoTitle: "How to add a cycling map to your hotel website"
+description: "Show guests rides from your door and nearby stops. Compare map formats, check cookie settings and share a route with a QR code."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the Zyflow for Businesses pages and Zyflow route data, and checked against them by Zyflow."
 ---
 
-A cycling map for your website answers the first question a riding guest has: where can I go from here? A list of links to tourist board PDFs does not answer it. A map with two or three rides from your door, the cafés and bike shops along them and a file the guest can load onto a bike computer does. Here is what a good map needs, the forms it can take and what to check before you put one on your site.
+A useful cycling map for your website shows two or three rides from your door, where to stop for food or repairs and how to download the track to a bike computer. Put the start point, distance and climbing beside each route so guests can choose before they arrive.
 
 ## What a guest needs from the map
 

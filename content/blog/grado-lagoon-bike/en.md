@@ -3,8 +3,8 @@ status: published
 translationKey: grado-lagoon-bike
 slug: grado-cycling-lagoon
 title: Grado and its lagoon by bike
-seoTitle: "Grado cycling: the lagoon, Aquileia and Alpe Adria"
-description: "Grado cycling on flat routes: 12 km to Aquileia, the end of the Alpe Adria Radweg, the coast path and boats that carry bikes in summer."
+seoTitle: "Easy cycling routes from Grado to the lagoon"
+description: "Ride 12 km to Aquileia or follow the coast. See where the Alpe Adria ends and which boats can take you and your bike."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic
@@ -53,8 +53,8 @@ Grado cycling is flat. The town sits at 2 m above sea level between the lagoon a
 ## Before you go
 
 - **The line.** Amare in bici n. 9 is a 12 km route from Aquileia to Grado, with no climbing, on our [Grado page](/cycling/italy/grado). The Grado tourist site also lists route 13, Grado–Aquileia–Gradisca d'Isonzo, at 44 km, and route 4 through the Aquileia countryside at 58 km.
-- **Who it suits.** No climbing makes it a good first ride with children or on a hired bike. Traffic on the route is not confirmed yet.
-- **Rental.** The Grado tourist site lists BikeandGo at Tenuta Primero, Mauro Bike and Speedy-Bike. Their prices are not confirmed yet.
+- **Who it suits.** No climbing makes it a good first ride with children or on a hired bike. Check traffic conditions before riding.
+- **Rental.** The Grado tourist site lists BikeandGo at Tenuta Primero, Mauro Bike and Speedy-Bike. Ask for rates when booking.
 - **E-bike.** Grado has public chargers marked for bikes in our data.
 - **Season.** Not confirmed yet for the riding. The boats that carry bikes run from May to September.
 
@@ -92,7 +92,7 @@ From May to September, boats to Trieste, Lignano and Aquileia take one bike per 
 ### Where does the Alpe Adria cycle route end?
 In Grado, on the Adriatic. Its length is 381 km on our data; local sites give 410 to 425 km.
 ### Is cycling in Grado suitable for children?
-The routes are flat. Traffic on each stretch is not confirmed yet, so check the line in the app first.
+The routes are flat. Check for stretches shared with traffic before riding with children.
 :::
 
 :::app-cta

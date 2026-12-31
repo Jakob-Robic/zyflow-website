@@ -3,10 +3,10 @@ status: published
 translationKey: charging-e-bike-way
 slug: polnjenje-e-kolesa-na-poti
 title: Kje napolniti e-kolo na poti
-seoTitle: "Polnjenje e-kolesa na poti: kje, kdaj in kako varno"
-description: "Polnjenje e-kolesa na dnevni turi: kdaj se ustaviti, kaj vzeti s seboj, kako vprašati v kavarni in kako polniti varno, po Boschevih nasvetih."
+seoTitle: "Kako napolniti e-kolo na enodnevnem izletu?"
+description: "Vzemi svoj polnilnik in načrtuj postanek pred vzponom. Preveri, kaj vprašati v lokalu in kako varno napolniti baterijo na poti."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz Boschevih nasvetov za baterije ter podatkov o poteh in krajih v Zyflow, Zyflow pa ga je z njimi preveril."
 ---
 
-Polnjenje e-kolesa na dnevni turi ni toliko iskanje polnilnice kot odločitev, kje se ustaviš, preden jo potrebuješ. Okoli Bleda na primer naši podatki kažejo le nekaj krajev, kjer lahko priklopiš kolo, pa še to so gostilne, kamp in hotel, ne javne polnilnice. Večina polnjenja se zgodi v kavarni, gostilni ali prenočišču z vtičnico in nekaj potrpljenja. Tu izveš, kako načrtuješ postanek, kaj vzameš s seboj in kako polniš, ne da bi tvegal baterijo.
+Če na turi potrebuješ dodatno polnjenje e-kolesa, se pred odhodom dogovori za postanek ob kosilu. Vprašaj, kakšno vtičnico imajo in koliko časa jo lahko uporabljaš. Za navadno vtičnico vzemi svoj polnilnik.
 
 ## Postanek določi pred vzponom
 
@@ -54,7 +54,7 @@ Polniš pred težkim delom, ne po njem. Vzpon bateriji vzame veliko več kot rav
 
 Vzemi [turo Prelaz Ljubelj](/sl/tours/k35-prelaz-ljubelj): 26 km tja in nazaj in 900 m vzpona, skoraj ves na poti navzgor. Baterijo želiš polno spodaj v Tržiču, ne pri koči na vrhu.
 
-Kaj narediš: poglej višinski profil, poišči najdaljši vzpon in izberi postanek v zadnjem kraju pred njim.
+Poglej višinski profil, poišči najdaljši vzpon in izberi postanek v zadnjem kraju pred njim.
 
 > Polni pred vzponom, ne po njem.
 
@@ -64,7 +64,7 @@ Večina krajev, kjer lahko polniš, ti da vtičnico, ne polnilnika. Pri Bledu im
 
 Bosch prosi, da njegove baterije polniš samo z originalnimi Boschevimi polnilniki, ker so usklajeni z baterijo. Ista logika velja za druge znamke: uporabi polnilnik, narejen za tvoje kolo.
 
-Kaj narediš: na vsaki turi, kjer boš morda dopolnjeval baterijo, spravi polnilnik v torbo ali nahrbtnik. Njegovo težo primerjaj z dosegom, ki ti ga prinese.
+Na vsaki turi, kjer boš morda dopolnjeval baterijo, spravi polnilnik v torbo ali nahrbtnik. Njegovo težo primerjaj z dosegom, ki ti ga prinese.
 
 ## Vprašaj in si vzemi čas
 
@@ -72,7 +72,7 @@ Kavarna z vtičnico ob terasi je lahko najboljša polnilnica na poti, a samo, č
 
 Koliko časa potrebuješ, je odvisno od polnilnika in baterije, zato številke poišči v navodilih svojega polnilnika, namesto da ugibaš. Že kratko polnjenje med kosilom lahko tesen dan spremeni v lahkega.
 
-Kaj narediš: vprašaj, preden naročiš, najprej priklopi, potem jej. Kolo imej med polnjenjem na očeh.
+Vprašaj, preden naročiš, najprej priklopi, potem jej. Kolo imej med polnjenjem na očeh.
 
 ## Polni varno
 
@@ -85,13 +85,13 @@ Boschevi nasveti za baterije so kratki in veljajo na poti enako kot doma:
 
 Na terasi kavarne to pomeni, da v dežju ne polniš in da kolesa ne pustiš priklopljenega, medtem ko greš peš do razgledne točke.
 
-Kaj narediš: izberi pokrit kotiček, ostani v bližini in odklopi, preden odideš.
+Izberi pokrit kotiček, ostani v bližini in odklopi, preden odideš.
 
 ## Porabi manj
 
 Najcenejše polnjenje je tisto, ki ga ne potrebuješ. Boschevi nasveti o dosegu vedno kažejo v isto smer: nižja stopnja pomoči, enakomerna kadenca, prava prestava v klancu in gume, napolnjene do največjega dovoljenega tlaka, raztegnejo baterijo. Na mrzel dan pričakuj manj.
 
-Kaj narediš: po ravnini vozi v najnižji stopnji, ki ti še ustreza, najvišjo pa prihrani za najstrmejši del vzpona.
+Po ravnini vozi v najnižji stopnji, ki ti še ustreza, najvišjo pa prihrani za najstrmejši del vzpona.
 
 ## Za lastnike kavarn in prenočišč
 
@@ -100,6 +100,10 @@ Kaj narediš: po ravnini vozi v najnižji stopnji, ki ti še ustreza, najvišjo 
 ## Navada
 
 Pred odhodom odpri pot v Zyflow in vklopi načrt baterije. Pokaže polnilnice ob poti, kraji s polnilnikom pa so na zemljevidu označeni, zato postanek pod vzponom izbereš, ko imaš še izbiro.
+
+## Uporabne povezave
+
+- [Bosch · Vodnik za baterije in polnjenje e-koles (PDF v angleščini)](https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Akku_Guide/Akku_Guide/Bosch-eBike-Battery-Guide-EN-US.pdf)
 
 :::app-cta
 :::

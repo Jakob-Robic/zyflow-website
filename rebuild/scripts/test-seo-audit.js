@@ -121,7 +121,7 @@ test("no dash in any title, og:title or H1; every title reads 'X | Zyflow' in ab
     assert.ok(title.length <= 65, `${rel}: ${title.length} characters: ${title}`);
     assert.ok(words(h1Of(html)) <= 7, `${rel} H1: ${h1Of(html)}`);
   }
-  assert.equal(titleOf(read("index.html")), "Bike-friendly stays, cafés and chargers | Zyflow");
+  assert.equal(titleOf(read("index.html")), "Free cycling app for routes and bike stops | Zyflow");
   assert.equal(titleOf(read("press.html")), "Press and investors | Zyflow");
   assert.equal(h1Of(read("press.html")), "Zyflow press kit for bike-friendly places");
   assert.match(h1Of(read("legal-pages/privacy-policy.html")), /^Zyflow privacy policy$/);
@@ -371,4 +371,75 @@ test("titles of 35 characters or more and descriptions of 110 to 160 on town, ro
     assert.ok(title.length >= 35, `${rel}: title ${title.length} characters: ${title}`);
     assert.ok(description.length >= 110 && description.length <= 160, `${rel}: description ${description.length} characters: ${description}`);
   }
+});
+
+test("contextual links resolve to public same-language pages and both legal hubs are reachable", () => {
+  const pages = new Map(indexable().map(({ html }) => {
+    const url = new URL(html.match(/<link rel="canonical" href="([^"]+)"/)[1]);
+    return [url.pathname, { html, lang: html.match(/<html lang="([^"]+)"/)[1] }];
+  }));
+  const linkedStories = new Set();
+  for (const [source, { html, lang }] of pages) {
+    assert.ok(!html.includes("<!-- RIDE_LINKS -->"), source);
+    const main = html.split("<main>")[1]?.split("</main>")[0] || "";
+    const block = main.match(/<section class="ride-links[^"]*">([\s\S]*?)<\/section>/)?.[1];
+    if (block) {
+      assert.match(block, /<a href="[^"]+">[^<]+<\/a>/);
+      for (const [, href] of block.matchAll(/<a href="([^"]+)"/g)) {
+        assert.notEqual(source, href);
+        assert.equal(pages.get(href)?.lang, lang, source + " → " + href);
+        assert.equal(main.split('href="' + href + '"').length, 2, source + " → " + href);
+        if (!source.includes("/blog/")) linkedStories.add(href);
+      }
+    }
+    if (/^\/(guides|sl\/vodniki)\//.test(source)) {
+      for (const [, href] of main.matchAll(/<a href="(\/[^"]*\/blog\/[^"]+|\/blog\/[^"]+)"/g)) {
+        assert.equal(pages.get(href)?.lang, lang, source + " → " + href);
+        linkedStories.add(href);
+      }
+    }
+  }
+  for (const prefix of ["", "/sl"]) {
+    const home = pages.get(prefix || "/").html;
+    assert.ok(home.includes('href="' + prefix + '/legal"'));
+    assert.match(home, /class="ride-links ride-links--compact"/);
+  }
+  const { getCatalog } = require("./blog");
+  for (const post of getCatalog().posts) {
+    if (post.status !== "published" || post.datePublished > "2026-12-28") continue;
+    const url = (post.lang === "sl" ? "/sl" : "") + "/blog/" + post.slug;
+    assert.ok(linkedStories.has(url), "No contextual link to " + url);
+  }
+});
+
+test("Journal comparisons identify the sample ride and keep K21 consistent", () => {
+  for (const [prefix, slug, label, climb] of [
+    ["", "kranjska-gora-cycling", "Example ride", "dom-pod-storzicem-by-bike"],
+    ["sl/", "kolesarske-poti-kranjska-gora", "Primer ture", "dom-pod-storzicem-s-kolesom"],
+  ]) {
+    const comparison = read(prefix + "blog/" + slug + ".html");
+    assert.ok(comparison.includes("<dt>" + label + "</dt>"));
+    assert.ok(comparison.includes('class="post-table"') && comparison.includes("<table>"));
+    const article = read(prefix + "blog/" + climb + ".html");
+    assert.ok(article.includes("visit-trzic.com/sl/poti/kolesarske-poti/k21-dom-pod-storzicem"));
+    assert.ok(article.includes("<dd>650 m</dd>"));
+  }
+});
+
+test("every search result has distinct copy and town descriptions lead with local rides", () => {
+  const titles = new Map();
+  const descriptions = new Map();
+  for (const { rel, html } of indexable()) {
+    const title = titleOf(html);
+    const description = decode(html.match(/<meta name="description" content="([^"]*)"/)[1]);
+    for (const [seen, value] of [[titles, title], [descriptions, description]]) {
+      assert.ok(!seen.has(value), `${rel} repeats ${seen.get(value)}: ${value}`);
+      seen.set(value, rel);
+    }
+    if (/^(?:sl\/)?(?:cycling|kolesarjenje)\//.test(rel)) {
+      assert.doesNotMatch(description, /(?:Checked|Preverjeno) \d/i, rel);
+    }
+  }
+  assert.match(titleOf(read("cycling/bled.html")), /Bled.*Bohinj/);
+  assert.match(titleOf(read("sl/kolesarjenje/bled.html")), /na Bledu/);
 });

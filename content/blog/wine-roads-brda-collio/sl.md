@@ -3,8 +3,8 @@ status: published
 translationKey: wine-roads-brda-collio
 slug: brda-s-kolesom-collio
 title: Brda in Collio s kolesom
-seoTitle: "Brda s kolesom: vinske ceste in Collio"
-description: "Brda s kolesom: 25 km ceste Bimobis čez vinske griče, krožni poti v Collio iz Gorice in kje se ustaviš za kosilo ob vinogradih."
+seoTitle: "S kolesom po vinskih cestah Brd in Collia"
+description: "Prevozi 25 km poti Bimobis med briškimi griči in primerjaj krožne poti na italijanski strani. Izberi postanek med vinogradi."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o krajih in poteh ter s spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Brda s kolesom so pol zgodbe: isti vinogradniški griči se čez mejo nadaljujejo v italijanski Collio. Označena cestna pot Bimobis te skozi Brda pelje 25 km, mimo Dobrovega in Medane, iz Gorice pa se v Collio vzpenjata dve krožni poti. Tukaj je, kod pelje pot, kje se ustaviš in kaj načrtuješ pred odhodom.
+Za čezmejni izlet med vinogradi poveži kolesarjenje po slovenskih Brdih z vožnjo po italijanskem Colliu. Označena cestna pot Bimobis te skozi Brda pelje 25 km, mimo Dobrovega in Medane, iz Gorice pa se v Collio vzpenjata dve krožni poti. Tukaj je, kod pelje pot, kje se ustaviš in kaj načrtuješ pred odhodom.
 
 :::facts
 :::

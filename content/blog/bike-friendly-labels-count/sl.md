@@ -3,8 +3,8 @@ status: published
 translationKey: bike-friendly-labels-count
 slug: certifikat-kolesarjem-prijazno
 title: Znaki za kolesarjem prijazne nastanitve
-seoTitle: "Certifikat kolesarjem prijazno: Bett+Bike in drugi znaki"
-description: "Certifikat za kolesarjem prijazno nastanitev: kaj zahtevajo Bett+Bike, Albergabici in slovenski znak, kdo jih preverja in kdaj se splačajo."
+seoTitle: "Kateri znak za kolesarjem prijazno nastanitev izbrati?"
+description: "Primerjaj Bett+Bike in druge znake po stroških ter zahtevah za hrambo koles. Preveri tudi, kje bodo gostje opazili tvoj znak."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic
@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Bett+Bike, Albergabici in Slovenske turistične organizacije ter strani Zyflow za podjetja, Zyflow pa ga je preveril po teh virih."
 ---
 
-Certifikat kolesarjem prijazno zveni preprosto: dobiš znak, dobiš kolesarje. V resnici je znakov več, vodijo jih različne organizacije v različnih državah in zahtevajo različne stvari. Preden plačaš ali izpolniš obrazec, je dobro vedeti, kaj kateri zahteva, kdo ga preverja in kje ga kolesarji vidijo. Tu je, kar smo našli na straneh samih znakov, in kratek preizkus, s katerim presodiš katerikoli znak.
+Kako izbrati znak za kolesarjem prijazno nastanitev? Primerjaj zahteve za hrambo koles in opremo, stroške pridobitve znaka ter to, kje bodo gostje našli tvojo nastanitev.
 
 ## Bett+Bike, znak nemškega kolesarskega kluba
 
@@ -59,19 +59,19 @@ Preverjanje je pravo: ko se prijaviš, te pokliče regionalno vodstvo Bett+Bike,
 
 Česar strani, ki smo jih prebrali, ne povedo: cene, kako dolgo certifikat velja in ali se lahko prijavijo gostitelji zunaj Nemčije. Vse troje še ni potrjeno; vprašaj, preden se prijaviš.
 
-Kaj narediš: preberi sedem kriterijev, tudi če se nikoli ne prijaviš. So najboljši brezplačen kontrolni seznam, kar jih poznamo.
+Preberi sedem kriterijev, tudi če se nikoli ne prijaviš. So najboljši brezplačen kontrolni seznam, kar jih poznamo.
 
 ## Albergabici v Italiji
 
 Albergabici je projekt FIAB, italijanske zveze za kolesarjenje in okolje, vodijo pa ga prostovoljci. Vpisi pokrivajo italijanske regije in opisujejo storitve, kot sta zaprt, pokrit in varen prostor za kolesa ter orodje za vzdrževanje. Stran, ki smo jo prebrali, ne navaja formalnih kriterijev ne cene; nastanitve se pridružijo prek strani "Diventa Albergabici".
 
-Kaj narediš: če gostiš kolesarje, ki prihajajo prek Furlanije - Julijske krajine ali načrtujejo ture čez mejo, poglej, kako se tam opisujejo italijanske nastanitve. Več o tem območju je na strani [kolesarjenje v Furlaniji - Julijski krajini](/sl/kolesarjenje/italija/furlanija-julijska-krajina).
+Če gostiš kolesarje, ki prihajajo prek Furlanije - Julijske krajine ali načrtujejo ture čez mejo, poglej, kako se tam opisujejo italijanske nastanitve. Več o tem območju je na strani [kolesarjenje v Furlaniji - Julijski krajini](/sl/kolesarjenje/italija/furlanija-julijska-krajina).
 
 ## Slovenski znak
 
 Aprila 2016 je Slovenska turistična organizacija objavila poziv za znak pohodniškega in kolesarskega nastanitvenega obrata, ki ga po svojih trženjskih standardih podeljuje gospodarsko interesno združenje Pohodništvo in kolesarjenje v sodelovanju s STO. Ali shema še deluje in kakšni so danes njeni kriteriji, še ni potrjeno. Aktualnih kriterijev na uradni strani nismo našli.
 
-Kaj narediš: če imaš ta znak, preveri, ali še velja, preden ga objaviš na svoji strani.
+Če imaš ta znak, preveri, ali še velja, preden ga objaviš na svoji strani.
 
 ## Kako presodiš katerikoli znak
 

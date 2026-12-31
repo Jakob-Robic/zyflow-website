@@ -2,11 +2,11 @@
 status: published
 translationKey: jezerski-vrh-austria
 slug: jezerski-vrh-s-kolesom
-title: Čez Jezerski vrh v Avstrijo
-seoTitle: "Jezerski vrh s kolesom: do stare meje in Ankove planine"
-description: "Jezerski vrh s kolesom iz Zgornjega Jezerskega: 18,2 km in 457 m do nekdanjega mejnega prehoda z Avstrijo in naprej do Ankove planine."
+title: "Jezerski vrh in Ankova planina"
+seoTitle: "Ali na poti na Jezerski vrh prečkaš mejo z Avstrijo?"
+description: "Sledi 18,2 km dolgi turi z Zgornjega Jezerskega do starega mejnega prehoda. Poglej, kje zaviješ proti Ankovi planini."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -30,8 +30,8 @@ hero:
 facts:
   distanceKm: 18.2
   climbM: 457
-  difficulty: intermediate
-  bestSeason: Apr–Oct
+  difficulty: srednje zahtevna
+  bestSeason: april–oktober
   eat: Seebergstüberl na meji
 sources:
   - kind: desk-checked
@@ -57,7 +57,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa poti TIC Jezersko ter podatkov o poti in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Jezerski vrh s kolesom je vzpon iz Zgornjega Jezerskega na sedlo na meji z Avstrijo, kjer še stoji nekdanji mejni prehod. Jezerski krog je dolg 18,2 km s 457 m vzpona: po cesti do meje, kratek strm vzpon ob njej do Ankove planine in nazaj mimo cerkve sv. Andreja in Planšarskega jezera. Tu izveš, kako poteka vožnja in kaj moraš vedeti, če želiš naprej v Avstrijo.
+Iz Zgornjega Jezerskega se na Jezerski vrh in Ankovo planino povzpneš po 18,2 km dolgi krožni trasi s 457 m vzpona. Pri nekdanjem mejnem prehodu zaviješ proti planini in se mimo Planšarskega jezera vrneš na izhodišče. Spust v Avstrijo je ločena možnost.
 
 :::facts
 :::
@@ -103,6 +103,10 @@ Ostajaš za vikend? Dodaj [Ravensko Kočno](/sl/tours/ravenska-kocna) ali [Mali 
 
 :::tour-cards jezerski-vrh ravenska-kocna
 :::
+
+## Uporabne povezave
+
+- [TIC Jezersko / jezersko.info · Jezerski vrh in Ankova planina](https://www.jezersko.info/jezerska-kolesarska-pot.html)
 
 :::faq
 ### Kako zahteven je Jezerski vrh s kolesom?

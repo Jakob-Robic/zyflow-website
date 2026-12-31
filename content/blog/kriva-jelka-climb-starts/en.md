@@ -3,10 +3,10 @@ status: published
 translationKey: kriva-jelka-climb-starts
 slug: kriva-jelka-cycling
 title: "Kriva jelka: where the climb starts"
-seoTitle: "Kriva jelka cycling: where the climb starts from Tržič"
-description: "Kriva jelka by bike from Tržič: 24 km through the villages under Udin boršt, with one short forest climb that starts past Strahinj."
+seoTitle: "Where does the climb to Kriva jelka start?"
+description: "Most of this 24 km ride winds through villages near Udin boršt. See where to leave the road for the short forest climb."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -56,7 +56,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Tržič's route notes and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
-Kriva jelka cycling from Tržič is mostly a flat ride through villages, with one short climb into the forest. The route runs 24 km from Tržič along the edge of Udin boršt to Strahinj, turns into the woods to the crooked fir called Kriva jelka and comes back through Žiganja vas and Križe. Most riders ask where the climb really starts. It starts at the end of the asphalt past Strahinj, and the part that counts is 3.4 km of gentle forest road.
+The climb to Kriva jelka starts where the asphalt ends beyond Strahinj. Follow the forest road uphill for 3.4 km to the crooked fir. The rest of the 24 km loop from Tržič is mostly flat, skirting Udin boršt on the way out and returning through Žiganja vas and Križe.
 
 :::facts
 :::
@@ -94,14 +94,18 @@ Want more of the same forest? The [Udin boršt loop](/tours/k51-udin-borst) cros
 ## Where to stop
 
 - **The pond past Strahinj.** A 50 m detour off the route, with no services, a place to rest before the forest.
-- **Gostišče Smuk, Križe.** About 170 m from the line, on the way home. Opening hours are not confirmed yet.
-- **Rokovnjaški tabor.** Listed as a place to stay about 140 m from the line, near the forest. Whether it serves riders during the day is not confirmed yet.
+- **Gostišče Smuk, Križe.** About 170 m from the line, on the way home. Check the hours on the day.
+- **Rokovnjaški tabor.** Listed as a place to stay about 140 m from the line, near the forest. Ask before planning a daytime stop here.
 - **Brodar, Tržič.** A café about 200 m from the start, for before or after. See our [coffee stops around Tržič](/blog/key:coffee-stops-around-trzic) for more.
 
 There is no food or water in the forest itself, so fill your bottle in Tržič. Open the [Kriva jelka route](/tours/k53-kriva-jelka) in Zyflow to see the turns off the main road and the stops on one map. More rides in the region are on [cycling in Gorenjska](/cycling/gorenjska).
 
 :::tour-cards k53-kriva-jelka k51-udin-borst
 :::
+
+## Further reading
+
+- [Visit Tržič · Kriva jelka](https://visit-trzic.com/sl/poti/kolesarske-poti/k53-na-udin-borst-do-krive-jelke)
 
 :::faq
 ### Where does the climb to Kriva jelka start?

@@ -3,8 +3,8 @@ status: published
 translationKey: stays-bike-room-gorenjska
 slug: nastanitve-kolesarnica-gorenjska
 title: Prenočišča s kolesarnico na Gorenjskem
-seoTitle: "Nastanitev za kolesarje na Gorenjskem: shramba koles"
-description: "Nastanitve za kolesarje na Gorenjskem, kjer kolo varno prespi: z zaklenjeno shrambo ali kolesom v sobi, od Kranjske Gore do Krvavca."
+seoTitle: "Kje na Gorenjskem prespati in varno shraniti kolo?"
+description: "Primerjaj nastanitve s kolesarnico in tiste, kjer smeš kolo vzeti v sobo. Pred rezervacijo preveri, kako je urejena hramba."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic
@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov o krajih v Zyflow in spletnih strani nastanitev, Zyflow pa ga je preveril po teh virih."
 ---
 
-Nastanitev za kolesarje na Gorenjskem lahko pomeni marsikaj. Večina kolesarjev pa potrebuje nekaj preprostega: varno mesto za kolo čez noč. Seznam zajema gorenjske nastanitve, kjer naši podatki kažejo prav to, bodisi varno shrambo za kolesa bodisi kolo v sobi. Večina teh podatkov je iz baze Slovenia Outdoor, nobene nastanitve pa še nismo preverili na licu mesta, zato podrobnosti potrdi ob rezervaciji.
+Če potrebuješ kolesarnico na Gorenjskem, pred rezervacijo vprašaj, ali lahko kolo čez noč zakleneš v zaprtem prostoru in kdo ima ključ. Pri e-kolesu preveri še možnost polnjenja. Večina kolesarjev pa potrebuje nekaj preprostega: varno mesto za kolo čez noč. Seznam zajema gorenjske nastanitve, kjer naši podatki kažejo prav to, bodisi varno shrambo za kolesa bodisi kolo v sobi. Večina teh podatkov je iz baze Slovenia Outdoor, nobene nastanitve pa še nismo preverili na licu mesta, zato podrobnosti potrdi ob rezervaciji.
 
 Kaj pomenijo oznake: **varna shramba** je zaklenjen prostor ali lopa za kolesa, **kolo v sobi** pa pomeni, da kolo vzameš s sabo v sobo. Nobena ne pove, koliko koles je prostora.
 

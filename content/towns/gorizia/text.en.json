@@ -1,4 +1,6 @@
 {
+  "seoTitle": "Cycling from Gorizia on the Pedemontana | Zyflow",
+  "seoDescription": "Start the Pedemontana here, or ride out to Cormons and Gradisca. Plan your ride on the map and find bike-friendly places to eat and sleep along the way.",
   "status": "published",
   "_note": "Drafted 2026-11-30 from data.json and _eu_facts.json by scripts/content-engine/eu/draft_texts_eu.py, then read by hand. Needs a read by someone who knows the town (and a native English reader) before publishing. 2026-11-30: rewritten by hand in the story style Jakob approved on 2026-11-30 (samples in PR 117): same facts and fields, wording only. Do not regenerate over it.",
   "lede": "Start the Pedemontana here, or ride out to Cormons and Gradisca.",

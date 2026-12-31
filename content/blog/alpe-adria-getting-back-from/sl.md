@@ -3,8 +3,8 @@ status: published
 translationKey: alpe-adria-getting-back-from
 slug: alpe-adria-povratek-iz-gradeza
 title: "Alpe-Adria: kako nazaj iz Gradeža"
-seoTitle: "Alpe Adria povratek iz Gradeža: avtobus, vlak ali prevoz"
-description: "Gradež nima železniške postaje. Kako se s konca poti Alpe-Adria vrneš: z avtobusom BiciBus v Videm, z vlakom MICOTRA, s prevozom ali s kolesom v Slovenijo."
+seoTitle: "Kako se po poti Alpe Adria vrniti iz Gradeža?"
+description: "Gradež nima železniške postaje. Primerjaj kolesarski avtobus do Vidma, nadaljevanje z vlakom in druge možnosti prevoza kolesa."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic
@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz uradne strani poti Alpe Adria Radweg, našega vodnika o vlakih in podatkov poti Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Povratek s poti Alpe-Adria iz Gradeža je del, ki ga načrtuješ, še preden odrineš iz Salzburga ali Trbiža. Gradež nima železniške postaje: najbližji sta Červinjan (Cervignano del Friuli), okoli 20 km stran, in Tržič (Monfalcone), okoli 24 km, piše na uradni strani poti. Pot domov se torej začne z avtobusom, kolesom ali prevozom. Tu so štiri možnosti in dnevi, ko vsaka deluje.
+V Gradežu ni železniške postaje. Za vrnitev z vlakom s poti Alpe Adria moraš najprej do Červinjana (Cervignano del Friuli), približno 20 km stran, ali do Tržiča (Monfalcone), približno 24 km stran. Še pred odhodom preveri, na katerem vlaku bo prostor za kolo.
 
 ## Z avtobusom BiciBus v Videm
 
@@ -56,7 +56,7 @@ BiciBus je avtobus, ki med Gradežem in Vidmom prevaža tudi kolesa, z vmesnima 
 
 Uradno obvestilo ne navaja ur, cen ali števila mest za kolesa; za to napoti na regionalnega prevoznika TPL FVG. Sezona 2027 še ni potrjena.
 
-Kaj narediš: če končaš ob koncu tedna ali sredi poletja, najprej načrtuj BiciBus in vozni red na tplfvg.it preveri pred zadnjim dnem.
+Če končaš ob koncu tedna ali sredi poletja, najprej načrtuj BiciBus in vozni red na tplfvg.it preveri pred zadnjim dnem.
 
 ## S kolesom v Červinjan na vlak MICOTRA
 
@@ -69,7 +69,7 @@ Dve pravili z uradne strani:
 - **Rezervacija mesta za kolo je obvezna.** Obrazec je na strani z voznim redom družbe Ferrovie Udine Cividale.
 - **Vozovnico** za čezmejno vožnjo lahko kupiš na vlaku, z gotovino ali kartico, brez doplačila.
 
-Kaj narediš: mesto za kolo rezerviraj, takoj ko veš, kateri dan končaš; vlak iz Červinjana ob koncu tedna ti prihrani prestop v Vidmu.
+Mesto za kolo rezerviraj, takoj ko veš, kateri dan končaš; vlak iz Červinjana ob koncu tedna ti prihrani prestop v Vidmu.
 
 > Gradež nima postaje, zato se pot domov začne z avtobusom, kolesom ali prevozom.
 
@@ -84,7 +84,7 @@ Kaj narediš: mesto za kolo rezerviraj, takoj ko veš, kateri dan končaš; vlak
 
 Cene, ure odhodov in najmanjše število potnikov še niso potrjeni; vsak prevoznik jih določa sam. Nekateri peljejo tudi prtljago, več v zapisu [prevoz prtljage brez agencije](/blog/key:luggage-transfer-without-tour).
 
-Kaj narediš: prevoz rezerviraj, ko rezerviraš zadnjo noč v Gradežu, ne šele ob prihodu.
+Prevoz rezerviraj, ko rezerviraš zadnjo noč v Gradežu, ne šele ob prihodu.
 
 ## Domov čez Slovenijo
 
@@ -93,7 +93,7 @@ V Slovenijo se vrneš na dva načina:
 - **Z vlakom iz Beljaka.** Z avtobusom BiciBus in vlakom MICOTRA do Beljaka, nato z enim od neposrednih vlakov v Ljubljano. Na vlaku EuroCity potrebuje kolo rezervacijo pri ÖBB, na slovenskih vlakih pa plačaš 3 € doplačila brez rezervacije. Podrobnosti so v vodniku [s kolesom z vlakom](/sl/vodniki/s-kolesom-z-vlakom).
 - **S kolesom ob obali.** Iz Gradeža po poti [Ciclovia del Mare Adriatico](/sl/tours/fvg2-ciclovia-del-mare-adriatico) do Trsta, po naši trasi okoli 53 km, in naprej do Milj, kjer te [Parenzana](/sl/tours/parenzana) po 4 km pripelje v Slovenijo. Ta krog opisuje zapis [Alpe-Adria in Slovenija](/blog/key:alpe-adria-through-slovenia).
 
-Kaj narediš: če imaš še en dan, ga prevozi. Če ne, je vlak iz Beljaka najbolj neposredna pot.
+Če imaš še en dan, ga prevozi. Če ne, je vlak iz Beljaka najbolj neposredna pot.
 
 ## Zadnji dan načrtuj v Zyflow
 

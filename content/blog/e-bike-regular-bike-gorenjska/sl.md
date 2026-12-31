@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-regular-bike-gorenjska
 slug: e-kolo-ali-navadno-gorenjska
 title: E-kolo ali navadno za Gorenjsko
-seoTitle: "E-kolo ali navadno kolo: kaj izbrati za Gorenjsko"
-description: "E-kolo ali navadno kolo za Gorenjsko: vzponi na naših poteh, kje napolniš baterijo, kaj pravi zakon in katera tura je za katero kolo."
+seoTitle: "Ali za kolesarjenje po Gorenjski potrebuješ e-kolo?"
+description: "Primerjaj dolinske poti in gorske vzpone ter preveri možnosti polnjenja. Izberi kolo glede na traso in svojo pripravljenost."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic
@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov o poteh in krajih Zyflow ter vodnika o pravilih, Zyflow pa ga je preveril po teh virih."
 ---
 
-E-kolo ali navadno kolo za ture po Gorenjskem? Odgovor je odvisen od vzponov, ki jih načrtuješ, in od tega, kje lahko napolniš baterijo. Vožnje po dolinah so tu mile, krogi in prelazi, zaradi katerih se na Gorenjsko splača priti, pa se strmo vzpenjajo. Tu so številke z naših poti, kje je polnjenje preprosto in kje ne, ter enostaven način, kako izbrati.
+Za pretežno dolinsko vožnjo po Gorenjskem je navadno kolo dobra izbira, če ti ustreza dolžina ture. E-kolo pride posebej prav pri več zaporednih vzponih ali v skupini z različno kondicijo. Pred izbiro primerjaj višinska profila tur, ki ju želiš prevoziti.
 
 ## Glej vzpon, ne razdalje
 

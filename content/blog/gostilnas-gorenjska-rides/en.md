@@ -3,8 +3,8 @@ status: published
 translationKey: gostilnas-gorenjska-rides
 slug: where-to-eat-cycling-gorenjska
 title: Gostilnas on Gorenjska rides
-seoTitle: "Where to eat cycling Gorenjska: gostilnas by the route"
-description: "Where to eat cycling in Gorenjska: family gostilnas by the signed routes in Bled, Radovljica, Bohinj, Kranjska Gora and Cerklje, with hours and distances."
+seoTitle: "Where to stop for lunch on a ride in Gorenjska"
+description: "Find family-run inns near cycle routes in Bled, Radovljica, Bohinj and Kranjska Gora. Pick a lunch stop that fits your ride."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow town data and the gostilnas' own websites, and checked against them by Zyflow."
 ---
 
-Where to eat cycling in Gorenjska? Look for a gostilna: a family inn with Slovenian food, often in the same house for generations. This list picks gostilnas close to the signed routes in Bled, Radovljica, Bohinj, Kranjska Gora and Cerklje, with how far each is from the route and when it opens. All of them come from Zyflow's town data, written from each inn's own website. We have not eaten at each one for this list, so check the hours before you ride.
+Where should you stop for lunch on a ride in Gorenjska? Look for a gostilna: a family inn with Slovenian food, often in the same house for generations. This list picks gostilnas close to the signed routes in Bled, Radovljica, Bohinj, Kranjska Gora and Cerklje, with how far each is from the route and when it opens. All of them come from Zyflow's town data, written from each inn's own website. We have not eaten at each one for this list, so check the hours before you ride.
 
 Distances are from the nearest signed route. Opening hours can change in winter. For coffee rather than lunch, see [coffee stops around Tržič](/blog/key:coffee-stops-around-trzic).
 
@@ -74,7 +74,7 @@ A family-run inn near Rateče, right by the start of the Sava cycle route, the [
 
 Gostilna with rooms · town centre · 14 m from the Slovenian touring cycle route
 
-A Slovenian inn in the centre of [Kranjska Gora](/cycling/kranjska-gora), 400 m from the ski slope, with rooms and a room for groups by the fire. Its opening hours are not confirmed yet in our data.
+A Slovenian inn in the centre of [Kranjska Gora](/cycling/kranjska-gora), 400 m from the ski slope, with rooms and a room for groups by the fire. Check the hours before a detour.
 
 ## Gostilna Jožica, Gozd Martuljek
 
@@ -98,7 +98,7 @@ An inn and pizzeria with pizza from a bread oven, local dishes and rooms upstair
 
 Restaurant with rooms · old village centre · 383 m from the Bohinj cycle route
 
-A stone and timber house from 1828 serving Bohinj cheese and home cooking, with rooms and an apartment. Its opening hours are not confirmed yet in our data.
+A stone and timber house from 1828 serving Bohinj cheese and home cooking, with rooms and an apartment. Call ahead for meal times.
 
 ## Gostilna pod Krvavcem, Cerklje
 
@@ -109,7 +109,7 @@ A family inn since 1958, three generations on, with a seasonal menu built on loc
 ## Before you go
 
 - **Hours.** Opening times differ, from 8:00 at Štrud'l to noon at Lectar and Jožica. Pri Martinu, Planšar and Pod Krvavcem have no confirmed hours in our data, so phone ahead.
-- **Bike parking.** Whether each gostilna has bike racks is not confirmed yet. Bring a lock.
+- **Bike parking.** Bring a lock as we haven’t verified racks at every inn.
 - **Water.** Refill before you sit down; see [drinking water in Gorenjska](/blog/key:drinking-water-gorenjska) for the public taps.
 
 Own a gostilna by a route? [Add your place to Zyflow](/business/places) so riders find it on the map.

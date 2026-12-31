@@ -3,10 +3,10 @@ status: published
 translationKey: kranjska-gora-mountain-bikers
 slug: kranjska-gora-gorsko-kolesarjenje
 title: Kranjska Gora za gorske kolesarje
-seoTitle: "Kranjska Gora, gorsko kolo: bike park in Karavanke"
-description: "Gorsko kolesarjenje v Kranjski Gori na enem mestu: bike park na Vitrancu, trail park Drčev rut, karavanške pentlje in gozdni vzponi."
+seoTitle: "Kam z gorskim kolesom v Kranjski Gori?"
+description: "Primerjaj bike park na Vitrancu, proge na Drčevem rutu in karavanške pentlje. Izberi vožnjo z žičnico ali vzpon na pedala."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -27,9 +27,10 @@ hero:
   licence: cc0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranjska_Gora-2736049.jpg"
 facts:
+  exampleRide: Tromeja
   distanceKm: 26.7
   climbM: 713
-  bestSeason: May–Sep
+  bestSeason: maj–september
   eat: Mojčin dom na Vitrancu
 sources:
   - kind: desk-checked
@@ -50,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Turizma Kranjska Gora ter podatkov o poteh in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Gorsko kolesarjenje v Kranjski Gori ima tri obraze: spuste z žičnico v bike parku nad krajem, kratke all-mountain kroge v trail parku Drčev rut pri jezeru Jasna in dolge vzpone po gozdnih cestah v Karavanke, za katerimi je že Avstrija. Tu so razvrščeni po tem, kakšen dan si želiš. Za dolinsko pot in družinske vožnje poglej naš [vodnik po poteh okoli Kranjske Gore](/blog/key:kranjska-gora-routes).
+Za spuste z žičnico izberi Bike Park Kranjska Gora, za krajše kroge po enoslednicah Drčev rut pri Jasni, za daljše vzpone po gozdnih cestah pa Karavanke. Dolinske in družinske izlete najdeš v [vodniku po kolesarskih poteh okoli Kranjske Gore](/blog/key:kranjska-gora-routes).
 
 :::facts
 :::
@@ -113,6 +114,10 @@ Pet označenih krogov se začne pri turistično-informacijskem centru. Prava gor
 - **Mojčin dom.** Na vrhu Vitranca, nad bike parkom.
 
 Na strani [Kranjska Gora](/sl/kolesarjenje/kranjska-gora) so vsa prenočišča, trgovine s kolesi, pitniki in polnilnice na enem zemljevidu. Pred vožnjo jih odpri v Zyflow.
+
+## Uporabne povezave
+
+- [Kranjska Gora · Karavanške kolesarske pentlje](https://kranjska-gora.si/aktivnosti/karavanske-kolesarske-pentlje)
 
 :::faq
 ### Ima Kranjska Gora bike park?

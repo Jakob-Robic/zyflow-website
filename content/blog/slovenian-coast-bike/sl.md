@@ -3,8 +3,8 @@ status: published
 translationKey: slovenian-coast-bike
 slug: kolesarjenje-obala-koper-piran
 title: Obala s kolesom od Kopra do Pirana
-seoTitle: "Kolesarjenje ob obali: od Kopra do Pirana in Sečovelj"
-description: "Kolesarjenje ob obali od Kopra do Pirana: 29 km državne poti Koper–Sečovlje z 90 m vzpona, Parenzana ob morju in kje se ustaviš."
+seoTitle: "Kako s kolesom iz Kopra do Pirana in Sečovelj?"
+description: "Na 29 km dolgi obalni poti do Sečovelj se nabere okoli 90 m vzpona. Poglej, kje slediš Parenzani in kje zaviješ v Piran."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -51,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o krajih in poteh, s spletnih strani krajev ter iz koprskih in portoroških vodnikov po poteh, Zyflow pa ga je preveril z njimi."
 ---
 
-Kolesarjenje ob obali je kratko, ravno in polno postankov. Državna pot od Kopra do Sečovelj je dolga 29 km in ima le 90 m vzpona, najvišja točka je 69 m v Jagodju nad Izolo. Ob njej Parenzana in EuroVelo 8 sledita morju skozi Koper, Izolo in Piran. V tem vodniku je pot od Kopra do Pirana, vzponi v zaledju, ki jih je vredno dodati, ter kje ješ, spiš in popraviš kolo.
+Med Koprom in Sečovljami lahko po večinoma ravni trasi povežeš izlet v Izolo z obiskom solin. Državna pot od Kopra do Sečovelj je dolga 29 km in ima le 90 m vzpona, najvišja točka je 69 m v Jagodju nad Izolo. Ob njej Parenzana in EuroVelo 8 sledita morju skozi Koper, Izolo in Piran. V tem vodniku je pot od Kopra do Pirana, vzponi v zaledju, ki jih je vredno dodati, ter kje ješ, spiš in popraviš kolo.
 
 :::facts
 :::

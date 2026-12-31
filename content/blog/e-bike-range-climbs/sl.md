@@ -3,10 +3,10 @@ status: published
 translationKey: e-bike-range-climbs
 slug: doseg-e-kolesa-v-hribih
 title: Doseg e-kolesa v hribih
-seoTitle: "Doseg e-kolesa v hribih: kaj prazni baterijo na vzponih"
-description: "Na vzponih se baterija e-kolesa prazni hitreje kot kjerkoli drugje. Kaj ti v klancu pobere doseg in kako dan načrtuješ okoli tega."
+seoTitle: "Kako vzponi vplivajo na doseg e-kolesa?"
+description: "Enako dolgi turi po ravnini in v hribih lahko zahtevata različno veliko energije. Preveri vzpone in pravočasno načrtuj polnjenje."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz Boschevih nasvetov o dosegu in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
-Doseg e-kolesa v hribih je številka, ki je ne prebereš na škatli. Baterija, ki na ravni cesti po dolini zdrži ves dan, lahko sredi prelaza že zmanjkuje, ker motor v klancu dela največ. Bosch za svoj sistem navaja, da z enim polnjenjem prevoziš od 24 do 230 km, odvisno od tega, kako in kje voziš. Tu izveš, kaj v klancu prazni baterijo in kaj narediš glede vsakega dela.
+Doseg e-kolesa v hribih najlažje oceniš po porabi na podobnem vzponu. Primerjaj višinske metre, stopnjo pomoči in težo prtljage. Bosch za svoj sistem navaja razpon od 24 do 230 km na polnjenje, zato ti sama dolžina ture o dosegu pove zelo malo.
 
 ## Štej višinske metre, ne kilometre
 
@@ -64,7 +64,7 @@ Tri naše poti na Gorenjskem kažejo, kako različno je to lahko:
 
 Ljubelj je za polovico krajši od Ločanke, vzpona pa ima skoraj enako. Na kilometer ti bo pobral več baterije kot obe drugi poti.
 
-Kaj narediš: pred vožnjo preveri skupni vzpon in kje na poti je. Najbolj načrtuj klanec na koncu, ko je baterija že bolj prazna.
+Pred vožnjo preveri skupni vzpon in kje na poti je. Najbolj načrtuj klanec na koncu, ko je baterija že bolj prazna.
 
 > Štej višinske metre, ne kilometre.
 
@@ -74,7 +74,7 @@ Bosch opozarja, da kolesar, ki vozi v načinu Turbo, prazni baterijo hitreje kot
 
 Prestave so enako pomembne kot način. Bosch svetuje nizko prestavo za speljevanje in klance ter enakomerno vrtenje pedal: njegove strani kot učinkovito navajajo 60 do 80 oziroma 60 do 90 obratov na minuto. Dolgi odseki s skoraj enako hitrostjo porabijo manj kot ustavljanje in speljevanje.
 
-Kaj narediš: v klanec vozi v najnižjem načinu, v katerem še držiš enakomerno kadenco, prestavljaj zgodaj, najvišji način pa prihrani za najstrmejše dele.
+V klanec vozi v najnižjem načinu, v katerem še držiš enakomerno kadenco, prestavljaj zgodaj, najvišji način pa prihrani za najstrmejše dele.
 
 ## Manj prtljage, trše pnevmatike
 
@@ -82,13 +82,13 @@ Teža te ovira na vsakem metru vzpona. Bosch pravi, da težji kolesar prazni bat
 
 Druga polovica so pnevmatike. Bosch za največji doseg priporoča vožnjo z največjim dovoljenim tlakom in opozarja, da mehke pnevmatike in groba podlaga porabijo več baterije. Prelaz Ljubelj pokaže, zakaj: del poti je makadam in Visit Tržič jo navaja kot gorskokolesarsko pot, zato grobe pnevmatike na sipki podlagi strmemu klancu še dodajo.
 
-Kaj narediš: dan prej napolni pnevmatike do največjega tlaka, ki je napisan na pnevmatiki, in doma pusti, česar ne boš rabil.
+Dan prej napolni pnevmatike do največjega tlaka, ki je napisan na pnevmatiki, in doma pusti, česar ne boš rabil.
 
 ## Pazi na mraz
 
 Hladna baterija da manj. Boschev center za pomoč pravi, da zmogljivost baterije ob nižji temperaturi začasno pade, zato isti klanec zgodaj spomladi ali pozno jeseni vzame več baterije kot poleti.
 
-Kaj narediš: v hladnih dneh začni s polno baterijo in računaj na manjši doseg kot na isti poti poleti. Šteje tudi veter: Bosch čelni veter navaja kot še en vzrok za hitrejše praznjenje.
+V hladnih dneh začni s polno baterijo in računaj na manjši doseg kot na isti poti poleti. Šteje tudi veter: Bosch čelni veter navaja kot še en vzrok za hitrejše praznjenje.
 
 ## Najprej polnilnice, potem klanec
 
@@ -102,6 +102,10 @@ Preberi še: [Kje napolniti e-kolo na poti](/blog/key:charging-e-bike-way) in [V
 
 :::tour-cards k35-prelaz-ljubelj locanka k52-pot-treh-zvonov
 :::
+
+## Uporabne povezave
+
+- [Bosch · Vodnik za baterije in polnjenje e-koles (PDF v angleščini)](https://www.bosch-ebike.com/fileadmin/EBC/Service/Downloads/Akku_Guide/Akku_Guide/Bosch-eBike-Battery-Guide-EN-US.pdf)
 
 :::app-cta
 :::

@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-rental-ptuj
 slug: najem-e-koles-ptuj
 title: Najem e-koles na Ptuju
-seoTitle: "Najem e-koles na Ptuju: Pecikl in celodnevna izposoja"
-description: "Kje na Ptuju najameš e-kolo: brezplačna mestna kolesa Pecikl, izposoja e-koles za cel dan z dostavo in kolesarske trgovine za servis."
+seoTitle: "Kje na Ptuju najeti e-kolo za ves dan?"
+description: "Za kratko mestno vožnjo ali daljši izlet? Primerjaj sistem Pecikl s celodnevnim najemom e-kolesa in možnostjo dostave."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Visit Ptuj ter krajev in poti v Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Najem e-koles na Ptuju je mogoč na dva načina. Za kratke vožnje po mestu je tu Pecikl, brezplačni sistem mestnih koles, med katerimi so tudi e-kolesa. Za cel dan med vinogradi ali ob Dravi pa je tu izposoja, ki e-kolesa odda za ves dan in ti jih lahko tudi pripelje. Visit Ptuj navaja oboje. Tu je, kako kaj deluje, koliko stane, kjer to vemo, in kje ti kolo popravijo.
+Za kratke vožnje po Ptuju preveri, ali je na bližnji postaji sistema Pecikl na voljo e-kolo. Če želiš cel dan kolesariti po Halozah ali ob Dravi, pri izposojevalcu preveri dnevni najem, doseg baterije in uro vračila.
 
 ## Pecikl: mestna kolesa
 

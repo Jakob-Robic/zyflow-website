@@ -3,10 +3,10 @@ status: published
 translationKey: kranjska-gora-routes
 slug: kolesarske-poti-kranjska-gora
 title: Kolesarske poti v Kranjski Gori
-seoTitle: "Kolesarske poti Kranjska Gora: zemljevid, MTB, bike park"
-description: "Kolesarske poti v Kranjski Gori, od ravne poti po dolini do gozdnih vzponov, gorskih poti in bike parka: katera tura je zate in kje se ustaviti."
+seoTitle: "Katero kolesarsko pot v Kranjski Gori izbrati?"
+description: "Poskusi 5,7 km dolgo pot proti Ratečam ali daljši krog iz Mojstrane. Na zemljevidu primerjaj dolinske poti in gorske izlete."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,10 +29,11 @@ hero:
   licence: cc-by-sa-4.0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_Center.jpg"
 facts:
+  exampleRide: Krog iz Mojstrane
   distanceKm: 47.7
   climbM: 310
-  difficulty: easy
-  bestSeason: May–Sep
+  difficulty: lahka
+  bestSeason: maj–september
   eat: Gostilna pri Martinu
 sources:
   - kind: desk-checked
@@ -55,17 +56,27 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov poti turistične organizacije Kranjska Gora in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
-Kolesarske poti v Kranjski Gori se začnejo na lahki poti po stari železniški progi, od tam pa se vzpnejo v stranske doline, na gozdne ceste in po progah bike parka. Kraj leži na vrhu Zgornjesavske doline, blizu Avstrije in Italije, zato v enem dnevu prevoziš tri države. Tu so poti razvrščene po tem, kakšen dan si želiš, z zemljevidom in postanki za vsako.
+Za lažji izlet iz Kranjske Gore izberi pot po nekdanji železniški progi proti Ratečam. Za strmejšo turo primerjaj vzpon na Vršič z gozdnimi cestami v Karavankah. Na [zemljevidu Kranjske Gore](/sl/kolesarjenje/kranjska-gora) si lahko ob trasah ogledaš tudi postanke in prenočišča.
 
 :::facts
 :::
+
+## Katero pot izbrati?
+
+| Pot | Dolžina | Kaj te čaka |
+| --- | --- | --- |
+| Proti Ratečam | 5,7 km | Ravna asfaltirana pot, ki jo deliš s pešci |
+| Krog iz Mojstrane | 47,7 km | 310 m vzpona v treh do petih urah |
+| Dolina Vrata | 23,6 km | Do Aljaževega doma in nazaj po isti poti |
+| Krma in Radovna | 22,7 km | Čez Kosmačev preval do Zasipske planine |
+
+Samo pri krogu iz Mojstrane je všteta tudi vrnitev. Pri drugih poteh prištej čas za pot nazaj.
 
 ## Preden greš
 
 - **Sezona.** Od maja do septembra. V Ratečah aprila še kakšen dan leži sneg, september pa je mirnejši, s toplimi dnevi.
 - **Kolo.** Za pot po dolini je primerno vsako kolo. Za gozdne ceste vzemi gravel ali gorsko kolo. Turistična organizacija navaja izposojo navadnih in električnih koles v Kranjski Gori; ime in cene še niso potrjeni.
 - **Čelada.** Na straneh turistične organizacije sta športna oblačila in kolesarska čelada navedena kot obvezna oprema.
-- **Zemljevid.** Na naši [strani o Kranjski Gori](/sl/kolesarjenje/kranjska-gora) so označene poti, nastanitve in postanki na enem zemljevidu. Ali je tiskan zemljevid brezplačen v turističnih uradih, še ni potrjeno.
 - **Voda in polnjenje.** Javne pitne vode in polnilnice za e-kolesa so ob dolini. Najbližjo najdeš v aplikaciji.
 
 ## Pot po dolini
@@ -105,6 +116,11 @@ Greš čez mejo? Tura do [Beljaka](/sl/kolesarjenje/avstrija/beljak) pelje skozi
 Odpri Kranjsko Goro v Zyflow in na zemljevidu vidiš vse nastanitve, postanke, pitne vode in polnilnice.
 
 Preberi še: [Kranjska Gora za gorske kolesarje](/blog/key:kranjska-gora-mountain-bikers) in [Vršič s kolesom: kdaj in kako](/blog/key:vrsic-pass-bike).
+
+## Uporabne povezave
+
+- [Kranjska Gora · Kolesarska pot v Rateče](https://kranjska-gora.si/aktivnosti/kolesarska-pot-ratece)
+- [Kranjska Gora · Karavanške kolesarske pentlje](https://kranjska-gora.si/aktivnosti/karavanske-kolesarske-pentlje)
 
 :::faq
 ### Ali ima Kranjska Gora kolesarsko pot?

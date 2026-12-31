@@ -3,10 +3,10 @@ status: published
 translationKey: dom-pod-storzicem-climb-stop
 slug: dom-pod-storzicem-s-kolesom
 title: "Dom pod Storžičem: vzpon in postanek"
-seoTitle: "Dom pod Storžičem s kolesom: vzpon iz Tržiča po Lomu"
-description: "Dom pod Storžičem s kolesom: 18 km tja in nazaj iz Tržiča po Lomski dolini do koče na 1.123 m, s kosilom na vrhu."
+seoTitle: "Koliko časa vzame vzpon do Doma pod Storžičem?"
+description: "Za 18 km iz Tržiča do doma in nazaj računaj na približno dve uri vožnje. Poglej, kje se klanec zaostri in kdaj je dom odprt."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,7 +29,7 @@ hero:
 facts:
   distanceKm: 18.1
   climbM: 650
-  bestSeason: Apr–Oct
+  bestSeason: april–oktober
   eat: Dom pod Storžičem
 sources:
   - kind: desk-checked
@@ -37,7 +37,7 @@ sources:
   - kind: municipality
     note: "Potek, 18 km, 2 uri, višinska razlika 650 m, Tržič 515 m, dom na 1.123 m, zadnjih 2,6 km, morena, Turistična kmetija Rekar, izhodišče v Grahovšah (5 km in 300 m manj) in bližnje kmetije po Visit Tržič, pot K21 Dom pod Storžičem, prebrano 19. 12. 2026."
   - kind: app-data
-    note: "18,1 km in april–oktober s strani poti na Zyflow in iz našega GPX, prebrano 19. 12. 2026; GPX da tudi okoli 640 m vzpona."
+    note: "18,1 km in april–oktober s strani poti na Zyflow in iz našega GPX, prebrano 19. 12. 2026; GPX da tudi okoli 650 m vzpona."
   - kind: app-data
     note: "Dom pod Storžičem, slap na Slapu, Brodar in Grad Neuhaus iz krajev Zyflow do 400 m od poti, prebrano 19. 12. 2026."
 relatedTours:
@@ -54,7 +54,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa poti Visit Tržič ter podatkov o poti in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Dom pod Storžičem s kolesom je kratka tura z enim samim ciljem: planinskim domom na 1.123 m pod Storžičem. Iz Tržiča se vzpneš v Lomsko dolino, prevoziš njen široki zgornji del z goro pred sabo in končaš na gozdni cesti ob potoku. Po kosilu v domu se po isti poti spustiš nazaj. Tja in nazaj je 18 km, z okoli 650 m vzpona.
+Iz Tržiča do Doma pod Storžičem in nazaj je 18,1 km s približno 650 m vzpona. Za vožnjo po Lomski dolini računaj okoli dve uri. Če želiš pri domu na 1.123 m še kosilo, preveri odpiralni čas in prištej čas za postanek.
 
 :::facts
 :::
@@ -62,7 +62,7 @@ Dom pod Storžičem s kolesom je kratka tura z enim samim ciljem: planinskim dom
 ## Preden greš
 
 - **Izhodišče.** Pri avtobusni postaji v Tržiču, na 515 m.
-- **Številke.** Visit Tržič navaja 18 km, 650 m višinske razlike in okoli dve uri. Naš GPX se ujema: 18,1 km in okoli 640 m vzpona.
+- **Številke.** Visit Tržič navaja 18 km, 650 m višinske razlike in okoli dve uri. Naš GPX se ujema: 18,1 km in okoli 650 m vzpona.
 - **Kolo.** Visit Tržič jo vodi kot gorsko-kolesarsko pot. Spodnji del je asfalt, zadnji del gozdna cesta, zato je primerno gravel kolo z lahkimi prestavami, gorsko kolo ali e-kolo.
 - **Sezona.** Od aprila do oktobra. Pred odhodom preveri, kdaj je dom odprt, ker boš tam jedel.
 - **Krajše.** Če začneš v Grahovšah namesto v Tržiču, je tura po Visit Tržič precej lažja: 5 km in 300 m vzpona manj.
@@ -104,6 +104,10 @@ Odpri [pot do Doma pod Storžičem](/sl/tours/k21-dom-pod-storzicem) v Zyflow, d
 
 :::tour-cards k21-dom-pod-storzicem
 :::
+
+## Uporabne povezave
+
+- [Visit Tržič · Dom pod Storžičem](https://visit-trzic.com/sl/poti/kolesarske-poti/k21-dom-pod-storzicem)
 
 :::faq
 ### Kako dolga je tura do Doma pod Storžičem?

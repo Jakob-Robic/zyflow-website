@@ -3,10 +3,10 @@ status: published
 translationKey: high-passes-open
 slug: prelaz-vrsic-odprt
 title: Kdaj se odprejo visoki prelazi
-seoTitle: "Je Vršič odprt? Visoki prelazi za kolesarje v Sloveniji"
-description: "Je Vršič odprt za kolesarje? Kaj je leto 2026 pokazalo na Vršiču in mangartski cesti, zakaj ni stalnega datuma odprtja in kje preveriš stanje."
+seoTitle: "Kako preveriti prevoznost Vršiča in Mangartske ceste?"
+description: "Datum odprtja se iz leta v leto spreminja. Poglej, kje pred vzponom preveriti razmere na cesti in omejitve za kolesarje."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -26,7 +26,7 @@ hero:
   licence: cc-by-sa-4.0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Mangart_Road_Winter_1.jpg"
 facts:
-  bestSeason: Jun–Sep
+  bestSeason: junij–september
 sources:
   - kind: desk-checked
     note: "Preverjeno z obvestili Direkcije RS za infrastrukturo (DRSI) na gov.si, obvestili turistične organizacije Dolina Soče in vodnikom Zyflow o najboljšem času za kolesarjenje, 19. 12. 2026."
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz obvestil DRSI, obvestil Doline Soče in našega vodnika o najboljšem času za kolesarjenje, Zyflow pa ga je z njimi preveril."
 ---
 
-Je Vršič odprt? Visoki prelazi v Sloveniji nimajo stalnega dneva, ko se odprejo za kolesarje. Odprejo se, ko to dopuščata sneg in dela na cesti, sredi poletja pa se lahko za dan spet zaprejo. Leto 2026 je dober vodnik: visoke ceste načrtuj od junija do septembra, stanje pa preveri v tednu, ko greš. Tu izveš, kaj se je leta 2026 dogajalo na Vršiču in mangartski cesti in kje pogledaš pred odhodom.
+Je Vršič danes odprt? Pred odhodom preveri [aktualne zapore na Promet.si](https://www.promet.si/) za cesto med Kranjsko Goro in Trento. Odprtje je odvisno od snega in del na cesti. Spodnji primeri z Vršiča in mangartske ceste opisujejo sezono 2026.
 
 ## Stalnega dneva odprtja ni
 
@@ -58,7 +58,7 @@ Uradnega datuma odprtja za Vršič ali druge visoke prelaze nismo našli, zato v
 
 Naš vodnik o tem, [kdaj kolesariti po Sloveniji](/sl/vodniki/kdaj-kolesariti-po-sloveniji), pove preprosto: visoke ceste prihrani za junij.
 
-Kaj narediš: visoki prelaz načrtuj od junija do septembra, pred tem pa imej za rezervo turo po dolini.
+Visoki prelaz načrtuj od junija do septembra, pred tem pa imej za rezervo turo po dolini.
 
 > Prelaze načrtuj za poletje, cesto pa preveri v tednu, ko greš.
 
@@ -72,7 +72,7 @@ Vršič povezuje [Kranjsko Goro](/sl/kolesarjenje/kranjska-gora) s Trento in dol
 
 Obvestila DRSI kolesarjev ne omenjajo, zato kako zapornice obravnavajo kolesa, še ni potrjeno. Pozimi se prelaz lahko zapre: decembra 2022 se je.
 
-Kaj narediš: pred turo na Vršič preveri zapore na promet.si in obvestila DRSI o režimu v sezoni na gov.si. Sam vzpon opiše zapis [Vršič s kolesom](/blog/key:vrsic-pass-bike).
+Pred turo na Vršič preveri zapore na promet.si in obvestila DRSI o režimu v sezoni na gov.si. Sam vzpon opiše zapis [Vršič s kolesom](/blog/key:vrsic-pass-bike).
 
 ## Mangartska cesta
 
@@ -80,13 +80,13 @@ Mangartska cesta se nad Bovcem vzpenja proti Mangartskemu sedlu. Leta 2026 so jo
 
 Okoljsko takso na cesti plačajo motorna vozila, kolesarji in pohodniki gredo brezplačno. Konec julija 2026 je požar na Planji cesto za del dneva zaprl, nato pa so jo spet odprli.
 
-Kaj narediš: pred odhodom preveri novice Doline Soče o mangartski cesti in računaj, da se boš obrnil pod vrhom. Za več tur iz Bovca poglej stran [kolesarjenje v Bovcu](/sl/kolesarjenje/bovec) in zapis [dolina Soče s kolesom](/blog/key:soca-valley-bike).
+Pred odhodom preveri novice Doline Soče o mangartski cesti in računaj, da se boš obrnil pod vrhom. Za več tur iz Bovca poglej stran [kolesarjenje v Bovcu](/sl/kolesarjenje/bovec) in zapis [dolina Soče s kolesom](/blog/key:soca-valley-bike).
 
 ## Ljubelj in nižji prelazi
 
 Ni vsak vzpon na mejo visok prelaz. Staro cesto čez Ljubelj nad Tržičem Visit Tržič navaja za april do oktober, zato se odpre prej kot Vršič. Vzpon opisuje naš vodnik [Ljubelj s kolesom](/blog/key:prelaz-ljubelj). Ali se glavne ceste čez druge prelaze, na primer Korensko sedlo ali Predel, pozimi zapirajo, tu še ni potrjeno; pred vožnjo čez mejo preveri promet.si.
 
-Kaj narediš: na začetku sezone izberi Ljubelj ali turo po dolini, Vršič in Mangart pa pusti za poletje.
+Na začetku sezone izberi Ljubelj ali turo po dolini, Vršič in Mangart pa pusti za poletje.
 
 ## Kje preveriš
 
@@ -97,6 +97,10 @@ Kaj narediš: na začetku sezone izberi Ljubelj ali turo po dolini, Vršič in M
 ## Navada
 
 Prelaz preveri večer pred turo, ne teden prej. Nato odpri turo v Zyflow: pred odhodom pokaže zapore cest, zato zaprt prelaz postane spremenjen načrt doma, ne obrat na pol poti. Preveri tudi profil vzpona: [višinski profil, preberi ga prej](/blog/key:read-climb-before-ride).
+
+## Uporabne povezave
+
+- [Prometni režim na Vršiču za leto 2026](https://www.gov.si/novice/2026-05-28-nov-prometni-rezim-na-prelazu-vrsic-v-sezoni-2026-in-zagotovitev-brezplacnega-javnega-prevoza/)
 
 :::app-cta
 :::

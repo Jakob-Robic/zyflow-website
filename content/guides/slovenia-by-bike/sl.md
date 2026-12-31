@@ -2,8 +2,8 @@
 status: published
 slug: slovenija-s-kolesom
 question: Ali lahko Slovenijo raziščeš s kolesom?
-seoTitle: "Slovenija s kolesom: poti, pokrajine in zemljevidi"
-description: Okrog Julijcev, po stari železniški progi ali ob Dravi? Dolge kolesarske poti po Sloveniji in kateri zemljevid vzeti.
+seoTitle: "Kako načrtovati kolesarsko pot po Sloveniji"
+description: "Okrog Julijcev, ob Dravi ali po stari železniški progi do morja? Primerjaj daljinske kolesarske poti in izberi zemljevid za svoj izlet."
 answer: >-
   Da, težko je le izbrati. Obkroži Julijce po poti Juliana Bike, zapelji se po
   nekdanji železniški progi na Parenzani ali kolesari ob Dravi. Zraven je še
@@ -67,9 +67,9 @@ related: [slovenia-cycling-rules, train-to-slovenia-with-bike, best-time-to-cycl
 ## Za ljubitelje gora
 
 Imaš teden dni in dobre noge? Juliana Bike je 290 km dolga krožna pot okrog in
-čez Julijce.
+čez [Julijce](/sl/kolesarjenje/julijske-alpe).
 
-Imaš en dan? Zapelji se od Blejskega do Bohinjskega jezera. Skoraj 28 km dolgo
+Imaš en dan? Zapelji se [od Blejskega do Bohinjskega jezera](/sl/blog/bled-bohinj-kolesarska-steza). Skoraj 28 km dolgo
 kolesarsko povezavo so odprli julija 2026. Skozi Bohinjsko Belo poteka po
 vaški cesti, zato tam pazi na avtomobile.
 
@@ -78,13 +78,15 @@ Slovenj Gradca, in je zelo zahtevna.
 
 ## Za reke, vino in morje
 
-Dravska kolesarska pot je lahka: 145 km v Sloveniji, od Koroške mimo Maribora
+[Dravska kolesarska pot](/sl/tours/drava-cycle-route) je lahka: 145 km v Sloveniji, od Koroške mimo Maribora
 in Ptuja do Ormoža.
 
-Na zahodu se slovenski del poti Trans Dinarica začne v dolini Soče in te čez
-Brda in Vipavsko dolino pripelje na Kras.
+Na vzhodu lahko slediš poti EuroVelo 9 iz Šentilja do [Celja](/sl/kolesarjenje/celje).
 
-Ob morju kolesariš tam, kjer je nekoč vozil vlak. Parenzana sledi nekdanji
+Na zahodu se slovenski del poti Trans Dinarica začne v dolini Soče in te čez
+[Brda](/sl/kolesarjenje/brda) in Vipavsko dolino pripelje na Kras.
+
+Ob morju kolesariš tam, kjer je nekoč vozil vlak. [Parenzana](/sl/tours/parenzana) sledi nekdanji
 železnici od Trsta do Poreča, v Sloveniji od Kopra do Sečoveljskih solin.
 
 ## Kateri zemljevid vzeti

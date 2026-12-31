@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rental-bovec
 slug: izposoja-koles-bovec
 title: Izposoja koles v Bovcu
-seoTitle: "Izposoja koles Bovec: gorska in e-kolesa v dolini Soče"
-description: "Kje si v Bovcu izposodiš gorsko kolo ali e-kolo: agencije s seznama turistične organizacije Dolina Soče, servis koles in kaj vprašati."
+seoTitle: "Kje v Bovcu najeti gorsko ali električno kolo?"
+description: "Načrtuješ izlet po dolini Soče? Poišči izposojevalnico v Bovcu in pred rezervacijo preveri, katero kolo ustreza tvoji poti."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov turistične organizacije Dolina Soče in krajev v Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Izposojo koles v Bovcu ponujajo agencije, ki na Soči vodijo tudi rafting in kajak. Turistična organizacija Dolina Soče jih navaja na eni strani in piše, da se izposojajo predvsem gorska kolesa in e-kolesa, kar ustreza dolini: vožnja je tu strma in pogosto po makadamu. Seznam smo uredili po krajih, da si kolo izposodiš blizu tam, kjer spiš. Cen, delovnega časa in vrste koles po agencijah na strani ni, zato vprašaj pred rezervacijo.
+V Bovcu si lahko gorsko kolo ali e-kolo izposodiš pri športnih agencijah, ki ponujajo tudi rafting in kajak. Če začenjaš drugje v dolini Soče, izberi ponudnika blizu izhodišča in se vnaprej dogovori za vračilo.
 
 ## V Bovcu
 

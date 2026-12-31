@@ -2,11 +2,11 @@
 status: published
 translationKey: planina-pod-kosuto-bike
 slug: planine-pod-kosuto-s-kolesom
-title: Planina pod Košuto s kolesom
-seoTitle: "Planina pod Košuto s kolesom: krog iz Tržiča"
-description: "Planine pod Košuto s kolesom iz Tržiča: 40 km gorsko-kolesarskega kroga skozi Dovžanovo sotesko na Pungrat, Šijo in Kofce."
+title: "S kolesom čez planine pod Košuto"
+seoTitle: "Z gorskim kolesom na planine pod Košuto"
+description: "Preveri, kako 40 km dolg krog iz Tržiča skozi Dovžanovo sotesko povezuje planine Pungrat, Šija in Kofce."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,8 +29,8 @@ hero:
 facts:
   distanceKm: 39.7
   climbM: 1740
-  difficulty: hard
-  bestSeason: Apr–Oct
+  difficulty: zahtevna
+  bestSeason: april–oktober
   eat: Pungrat, Šija in Kofce
 sources:
   - kind: desk-checked
@@ -55,7 +55,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa poti Visit Tržič ter podatkov o poti in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Planine pod Košuto so veliki gorsko-kolesarski dan iz Tržiča. Krog je dolg 39,7 km: skozi Dovžanovo sotesko do Jelendola in Medvodja, nato v gozd in čez tri planine pod dolgim grebenom Košute, Pungrat, Šijo in Kofce. Visit Tržič ga uvršča med najlepše in najbolj razgledne kolesarske ture na Gorenjskem. Z več kot tisoč metri vzpona si zanj vzemi cel dan.
+Za krog čez planine pod Košuto si vzemi ves dan. Iz Tržiča skozi Dovžanovo sotesko do Jelendola in Medvodja ter čez Pungrat, Šijo in Kofce prevoziš 39,7 km. Naša sled pokaže približno 1.740 m skupnega vzpona, zato je tura primerna za dobro pripravljene gorske kolesarje.
 
 :::facts
 :::
@@ -101,6 +101,10 @@ Odpri [pot Planine pod Košuto](/sl/tours/k11-planine-pod-kosuto) v Zyflow, da i
 
 :::tour-cards k11-planine-pod-kosuto
 :::
+
+## Uporabne povezave
+
+- [Visit Tržič · Planine pod Košuto](https://visit-trzic.com/sl/poti/kolesarske-poti/k11-planine-pod-kosuto)
 
 :::faq
 ### Kako zahteven je krog Planine pod Košuto?

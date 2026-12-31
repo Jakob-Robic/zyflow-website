@@ -3,10 +3,10 @@ status: published
 translationKey: high-passes-open
 slug: pass-open-vrsic-cycling
 title: When the high passes open
-seoTitle: "Is Vršič pass open? High passes for cyclists in Slovenia"
-description: "Is the Vršič pass open for cycling? What 2026 showed about Vršič and the Mangart road, why there is no fixed opening day, and where to check."
+seoTitle: "How to check if Vršič and Mangart are open to bikes"
+description: "Opening dates vary from year to year. See where to check road conditions and restrictions before setting out for either climb."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from DRSI notices, Soča Valley tourist board notices and our guide on the best time to cycle, and checked against them by Zyflow."
 ---
 
-Is the Vršič pass open? There is no fixed day when Slovenia's high passes open for cycling. They open when the snow and the road works allow, and they can close again for a day in the middle of summer. What 2026 showed is a useful guide: plan the high roads for June to September, and check the road the week you ride. Here is what happened on Vršič and the Mangart road in 2026, and where to look before you go.
+Check [Slovenia’s traffic information centre](https://www.promet.si/en) for closures on Vršič and the Mangart road before you ride. There’s no fixed opening date. June to September is a useful planning window, but snow and roadworks can interrupt access even in summer. The 2026 examples below show why it pays to check again on the day.
 
 ## No fixed opening day
 
@@ -67,10 +67,10 @@ What to do: plan a high pass for June to September, and keep a valley ride as th
 The Vršič pass links [Kranjska Gora](/cycling/kranjska-gora) with Trenta and the Soča valley, and in 2026 it changed:
 
 - **New traffic regime from 15 June 2026.** Barriers went up on the pass road. The Slovenian Infrastructure Agency (DRSI) said passing through them is free and not time-limited, and there was no parking at the top in the 2026 season.
-- **Free buses across the pass.** From 1 June to 30 September 2026 a free bus ran between Kranjska Gora and Bovec, with more of them from 26 June to 31 August. Whether the bus carries bikes is not confirmed yet.
+- **Free buses across the pass.** From 1 June to 30 September 2026 a free bus ran between Kranjska Gora and Bovec, with more of them from 26 June to 31 August. Confirm bike carriage before relying on the bus.
 - **A summer closure.** For asphalting, the road was fully closed from 4:00 on 24 August to 6:00 on 25 August 2026, with traffic sent through Italy over Predel and Rateče. The DRSI notice did not say whether cyclists could pass.
 
-The DRSI notices do not mention cyclists, so how the barriers treat bikes is not confirmed yet. In winter the pass can close: it did in December 2022.
+The DRSI notices don’t specify how cyclists should pass the barriers. Follow the signs on site. In winter the pass can close: it did in December 2022.
 
 What to do: before a Vršič ride, check promet.si for closures, and gov.si for DRSI notices about the season's regime. Our post on [Vršič by bike](/blog/key:vrsic-pass-bike) covers the climb itself.
 
@@ -84,7 +84,7 @@ What to do: check the Soča Valley tourist board's news for the Mangart road bef
 
 ## Ljubelj and the lower passes
 
-Not every border climb is a high pass. The old Ljubelj road above Tržič is a ride Visit Tržič lists for April to October, so it opens up earlier than Vršič. Our guide to [the Ljubelj pass by bike](/blog/key:prelaz-ljubelj) has the climb. Whether the main roads over other passes, such as Korensko sedlo or Predel, close in winter is not confirmed yet here; check promet.si before a cross-border ride.
+Not every border climb is a high pass. The old Ljubelj road above Tržič is a ride Visit Tržič lists for April to October, so it opens up earlier than Vršič. Our guide to [the Ljubelj pass by bike](/blog/key:prelaz-ljubelj) has the climb. Check promet.si for conditions on Korensko sedlo or Predel before crossing the border in winter.
 
 What to do: early in the season, pick Ljubelj or a valley route, and leave Vršič and Mangart for summer.
 
@@ -97,6 +97,10 @@ What to do: early in the season, pick Ljubelj or a valley route, and leave Vrši
 ## The habit
 
 Check the pass on the evening before the ride, not a week ahead. Then open the route in Zyflow: it shows road closures before you leave, so a closed pass becomes a changed plan at home rather than a turnaround halfway up. Check the climb's profile too: [read the climb before you ride](/blog/key:read-climb-before-ride).
+
+## Further reading
+
+- [Vršič traffic arrangements for 2026](https://www.gov.si/novice/2026-05-28-nov-prometni-rezim-na-prelazu-vrsic-v-sezoni-2026-in-zagotovitev-brezplacnega-javnega-prevoza/)
 
 :::app-cta
 :::

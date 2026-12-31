@@ -3,8 +3,8 @@ status: published
 translationKey: bicikelj-ljubljana-bike-share
 slug: bicikelj-postaje-kako-deluje
 title: "Bicikelj: postaje in kako deluje"
-seoTitle: "Bicikelj: postaje, prijava in cenik koles v Ljubljani"
-description: "Kako deluje ljubljanski Bicikelj: prijava na spletu, izposoja na postaji, brezplačna prva ura, cenik za naprej in varščina na kartici."
+seoTitle: "Kako si v Ljubljani izposoditi Bicikelj?"
+description: "Poišči najbližjo postajo in preveri, kako se registriraš, prevzameš in vrneš kolo ter koliko boš plačal za vožnjo."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -45,7 +45,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Visit Ljubljana in Slovenske turistične organizacije, Zyflow pa ga je preveril po teh virih."
 ---
 
-Bicikelj, ki ga mesto piše BicikeLJ, je najcenejši način, da središče Ljubljane prevoziš s kolesom: prva ura vsake izposoje je brezplačna. Pred prvo vožnjo pa se moraš prijaviti na spletu, na kartici pa ti zadržijo varščino. Spodaj je po korakih opisano, kako deluje, kje so postaje in koliko stane, po mestnih straneh za obiskovalce, da veš, kaj te čaka, preden stopiš do terminala.
+Za kratko vožnjo po Ljubljani si lahko kolo izposodiš na eni postaji sistema BicikeLJ in ga vrneš na drugi. Pred odhodom preveri, ali je na izhodišču prosto kolo in pri cilju prazno stojalo.
 
 ## 1. korak: najprej se prijavi na spletu
 

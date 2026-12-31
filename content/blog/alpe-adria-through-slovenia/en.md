@@ -3,8 +3,8 @@ status: published
 translationKey: alpe-adria-through-slovenia
 slug: alpe-adria-cycle-path-slovenia
 title: The Alpe-Adria and Slovenia
-seoTitle: "Alpe Adria cycle path and Slovenia: where to join it"
-description: "The Alpe-Adria cycle path skips Slovenia, passing 18 km from Kranjska Gora at Tarvisio. How to ride in from Slovenia, and back out at the sea."
+seoTitle: "How to join the Alpe Adria cycle route from Slovenia"
+description: "The route skips Slovenia but passes through Tarvisio, 18 km from Kranjska Gora. See where to join and how to get back from the coast."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic
@@ -34,7 +34,7 @@ sources:
   - kind: desk-checked
     note: "Checked against the official Alpe Adria Radweg site (alpe-adria-radweg.com: route page, MICOTRA, services, winter closure notice of 19 Nov 2026), the Zyflow guide Train to Slovenia with a bike and Zyflow route data on 19 Dec 2026."
   - kind: app-data
-    note: "381 km, 1,470 m of climbing, 234 km in Austria and 171 km in Italy, towns by kilometre (Villach km 191, Tarvisio km 225, Grado km 384) from the Zyflow Alpe Adria Radweg page, data checked 30 Nov 2026."
+    note: "381 km, 1,470 m of climbing, towns by kilometre (Villach km 191, Tarvisio km 225, Grado km 384) from the Zyflow Alpe Adria Radweg page, data checked 30 Nov 2026."
   - kind: app-data
     note: "Kranjska Gora to Tarvisio about 18 km on the valley path and the Jakobova pot line, heights of Rateče (850 m) and Tarvisio (754 m), from the Zyflow Kranjska Gora to Villach post and the Jakobova pot Gorenjska route page. Grado at km 60 of the Ciclovia del Mare Adriatico from Muggia, from the Zyflow route page."
   - kind: notes
@@ -51,17 +51,17 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the official Alpe Adria Radweg site, Zyflow route data and our train guide, and checked against them by Zyflow."
 ---
 
-The Alpe-Adria cycle path does not run through Slovenia. The Alpe Adria Radweg goes from Salzburg over the Alps to Villach, into Italy at Tarvisio and down through Friuli to Grado on the sea. On our line of the route, 234 km are in Austria and 171 km in Italy, none in Slovenia. But it passes close: Tarvisio is about 18 km from Kranjska Gora. Here is how to join it from Slovenia, and how to come back into Slovenia at the other end.
+The Alpe Adria Radweg runs through Austria and Italy, bypassing Slovenia. To join it from Slovenia, ride about 18 km from Kranjska Gora through Rateče to Tarvisio. From there you can head north to Villach or follow the route south through Friuli to Grado.
 
 :::facts
 :::
 
 ## Before you go
 
-- **Length.** Our line of the route measures 381 km with about 1,470 m of climbing. The official site gives 415 km in 8 stages and about 30 hours of riding. The difference is where the line starts and ends and which variants are counted.
+- **Length.** Our line of the route measures 381 km with about 1,470 m of climbing. The official site gives 415 km in 8 stages and about 30 hours of riding. Use the distances from the track you intend to follow when booking overnight stops.
 - **The Tauern tunnel.** Between Böckstein and Mallnitz you take the train through the tunnel; the route's official site describes this as part of the route.
 - **Season.** The Italian stretch from Tarvisio to Venzone closes every winter. The official site announced the closure from 20 November 2026 and will give the reopening date from April 2027. Venzone to Grado stays open all year.
-- **Bike.** The surface for each stage is not confirmed yet by us; check it on the official map before you pick tyres.
+- **Bike.** Check the surface of each stage on the official map before choosing tyres.
 
 ## Where it comes closest: Tarvisio
 
@@ -105,6 +105,10 @@ For a fuller list between Villach, Tarvisio and Pontebba, see [stops on the Alpe
 - **Tarvisio.** Hotel Raibl, 140 m from the route; restaurants line the route through town.
 - **Villach.** The [Villach town page](/cycling/austria/villach) lists stays and bike shops near the route and the Drava.
 - **Grado.** Several restaurants within 20 m of the route's last kilometres; see the [Grado town page](/cycling/italy/grado).
+
+## Further reading
+
+- [ÖBB · Bikes on Austrian trains](https://www.oebb.at/en/reiseplanung-services/im-zug/fahrradmitnahme)
 
 :::faq
 ### Does the Alpe-Adria cycle path go through Slovenia?

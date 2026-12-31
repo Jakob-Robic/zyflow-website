@@ -3,8 +3,8 @@ status: published
 translationKey: bled-kranjska-gora-cyclists
 slug: bled-ali-kranjska-gora-kolesarji
 title: Bled ali Kranjska Gora za kolesarje
-seoTitle: "Bled ali Kranjska Gora za kolesarje: kje se nastaniti"
-description: "Bled ali Kranjska Gora kot izhodišče za kolesarje: poti izpred vrat, polnilnice, servis, voda in prenočišča, da izbereš po turah, ki jih načrtuješ."
+seoTitle: "Bled ali Kranjska Gora za kolesarske počitnice?"
+description: "Primerjaj izlete ob jezeru, dolinske poti in vzpone iz obeh krajev. Izberi nastanitev, od koder se lahko na turo odpraviš kar s kolesom."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic
@@ -26,7 +26,7 @@ hero:
   licence: cc-by-sa-3.0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Bled1a.jpg"
 facts:
-  bestSeason: Jun, Sep
+  bestSeason: junij, september
   charge: Kranjska Gora; na Bledu ne
 sources:
   - kind: desk-checked
@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani o krajih in vodnikov Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Bled ali Kranjska Gora kot izhodišče za kolesarske počitnice? Oba kraja sta na Gorenjskem ob Savski kolesarski poti in oba imata poti izpred vrat. Primerna pa sta za različne kolesarje. Bled je jezerski kraj, kjer se začneta dolini proti Bohinju in Ljubljani. Kranjska Gora leži na vrhu Zgornjesavske doline, blizu meje z Avstrijo in Italijo, in ponuja več gorskim kolesarjem in voznikom e-koles. Tu je primerjava po naših straneh o krajih.
+Za izlete proti Bohinju in Radovljici izberi Bled. Za vožnjo po nekdanji železniški progi do Rateč, skok v Italijo ali vzpon na Vršič je priročnejša Kranjska Gora. Obe izhodišči ležita ob Savski kolesarski poti.
 
 ## Kaj pelješ izpred vrat
 

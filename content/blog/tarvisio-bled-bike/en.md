@@ -3,8 +3,8 @@ status: published
 translationKey: tarvisio-bled-bike
 slug: tarvisio-to-bled-by-bike
 title: Tarvisio to Bled by bike
-seoTitle: "Tarvisio to Bled by bike: via Kranjska Gora"
-description: "Tarvisio to Bled by bike: about 53 km on the Jakobova pot, over the border at Rateče, through Kranjska Gora and up the Radovna valley to the lake."
+seoTitle: "Cycling from Tarvisio to Bled via Kranjska Gora"
+description: "Plan a ride of about 53 km on Jakobova pot. Cross at Rateče and follow the route through Kranjska Gora towards Bled."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -59,8 +59,8 @@ Tarvisio to Bled by bike is a one-day border ride from Italy into the Julian Alp
 ## Before you go
 
 - **Line.** The whole ride follows the Gorenjska arm of the Jakobova pot, so you can ride it on one line. Load it in Zyflow: the turns in Tarvisio and in Mojstrana matter.
-- **Distance.** About 53 km from Tarvisio to Bled, measured on our route line. The total climb is not confirmed yet; the high point is Zgornja Radovna at 865 m.
-- **Bike.** A gravel, touring or road bike with wider tyres. The surface of every stretch is not confirmed yet; the Kranjska Gora valley is a path on an old railway line.
+- **Distance.** About 53 km from Tarvisio to Bled, measured on our route line. The route tops out at Zgornja Radovna at 865 m. Check cumulative ascent separately on the profile.
+- **Bike.** A gravel, touring or road bike with wider tyres. The Kranjska Gora valley follows an old railway path. Check surface changes outside the valley.
 - **Season.** May to September. Snow can still lie at Rateče in April.
 - **E-bike.** Tarvisio has two public chargers, and there is one near Mojstrana, about 31 km into the ride. Bled has none close to this line, so arrive with some battery left. Our post on [charging stops around Bled](/blog/key:charging-stops-bled) lists where to plug in once you arrive.
 - **Papers.** You cross from Italy into Slovenia. Carry an ID card or passport.
@@ -89,7 +89,7 @@ At the end of the valley you reach Gorje and then [Bled](/cycling/bled), about 5
 
 ## Getting back
 
-Riding back to Tarvisio means the climb in the other direction, up to the border at 847 m. A train back with a bike is not confirmed yet for this ride; our post on [bikes on Slovenian trains](/blog/key:ride-train-back-gorenjska) explains the rules in Slovenia. If you are heading on, the Jakobova pot carries on past Radovljica and Kranj to Ljubljana.
+Riding back to Tarvisio means the climb in the other direction, up to the border at 847 m. Confirm bike carriage on every leg of the return trip. See [bikes on Slovenian trains](/blog/key:ride-train-back-gorenjska) for the Slovenian section. If you are heading on, the Jakobova pot carries on past Radovljica and Kranj to Ljubljana.
 
 ## Where to stop
 
@@ -100,6 +100,10 @@ Riding back to Tarvisio means the climb in the other direction, up to the border
 - **Penzion Kaps, Bled.** A quiet bed near the lake.
 
 The full line is on the [Jakobova pot, Gorenjska arm](/tours/jakobova-pot-gorenjska) page. The ride the other way, from Kranjska Gora to Villach, has its own guide: [Kranjska Gora to Villach](/blog/key:kranjska-gora-villach).
+
+## Further reading
+
+- [Slovenske železnice · Bikes on trains](https://potniski.sz.si/en/useful-information/take-your-bike-on-the-train/)
 
 :::faq
 ### How far is Tarvisio from Bled by bike?

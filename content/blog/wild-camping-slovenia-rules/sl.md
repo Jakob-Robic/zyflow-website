@@ -3,8 +3,8 @@ status: published
 translationKey: wild-camping-slovenia-rules
 slug: divje-kampiranje-slovenija
 title: "Divje kampiranje: kaj je dovoljeno"
-seoTitle: "Divje kampiranje v Sloveniji: pravila za kolesarje"
-description: "Divje kampiranje je v Sloveniji prepovedano, v Triglavskem narodnem parku šotor postaviš le v kampu. Kaj to pomeni na kolesarski turi in kje spiš."
+seoTitle: "Je v Sloveniji dovoljeno kampirati na divje?"
+description: "Preden postaviš šotor, preveri pravila za kampiranje v Sloveniji in v Triglavskem narodnem parku. Načrtuj prenočevanje ob poti."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic
@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Slovenske turistične organizacije, občinskega odloka o kampiranju in podatkov krajev Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Divje kampiranje v Sloveniji ni dovoljeno. Slovenska turistična organizacija to pove v enem stavku: v Sloveniji je divje kampiranje prepovedano. V Triglavskem narodnem parku šotor in prikolica sodita le v urejen kamp. Na kolesarski turi to pomeni, da vsako noč načrtuješ okoli kampa, koče ali sobe. Tu izveš, kaj pravila pravijo, kdo jih določa in kje spiš namesto tega.
+Slovenska turistična organizacija opozarja, da je divje kampiranje v Sloveniji prepovedano. V Triglavskem narodnem parku za šotor ali prikolico izberi urejen kamp. Na večdnevni kolesarski poti preveri še, ali kamp na dan tvojega prihoda obratuje in do kdaj sprejema goste.
 
 ## Kaj pravijo uradni viri
 
@@ -57,13 +57,13 @@ Slovenska turistična organizacija to opiše na dveh straneh:
 - **Po vsej Sloveniji:** divje kampiranje je prepovedano. Namesto tega predlaga kampe, glamping ali postajališča za avtodome.
 - **V Triglavskem narodnem parku:** šotori in prikolice v naravi niso dovoljeni, kampiranje je dovoljeno le v urejenih kampih.
 
-Kaj narediš: vsako noč zunaj kampa ali rezervirane postelje črtaj iz načrta.
+Vsako noč zunaj kampa ali rezervirane postelje črtaj iz načrta.
 
 ## Kdo določa pravila
 
 Kampiranje urejajo tudi občine, vsaka s svojim odlokom. Odlok o taborjenju in kampiranju v Občini Tolmin iz leta 2021 na primer kampiranje dovoli le v kampih. Globe in podrobnosti se od občine do občine razlikujejo; trenutnih zneskov še nismo potrdili, novice pa navajajo različne številke.
 
-Kaj narediš: če nisi prepričan, vprašaj lokalni turistični informacijski center, preden karkoli postaviš.
+Če nisi prepričan, vprašaj lokalni turistični informacijski center, preden karkoli postaviš.
 
 > Najprej načrtuj noč, nato vožnjo do nje.
 
@@ -73,7 +73,7 @@ Visoko v gorah so koče zakonit kraj za spanje. Za koče v Triglavskem narodnem 
 
 Ali je bivakiranje brez šotora zunaj parka dovoljeno, še ni potrjeno; viri, ki smo jih prebrali, ga ne ločijo od kampiranja.
 
-Kaj narediš: če je tvoja noč v koči, jo rezerviraj in preveri, da je pot gor odprta za kolesa.
+Če je tvoja noč v koči, jo rezerviraj in preveri, da je pot gor odprta za kolesa.
 
 ## Kje spiš namesto tega
 
@@ -86,7 +86,7 @@ Kampi so blizu več kolesarskih poti. Nekaj jih je na naših straneh krajev:
 
 Celotne sezname najdeš v zapisih [kampi ob Savi](/blog/key:campsites-cyclists-sava) in [kampi v dolini Soče](/blog/key:campsites-soca-valley). Strani krajev [Kranjska Gora](/sl/kolesarjenje/kranjska-gora), [Radovljica](/sl/kolesarjenje/radovljica) in [Bovec](/sl/kolesarjenje/bovec) jih pokažejo na zemljevidu.
 
-Kaj narediš: najprej izberi kampe, nato med njimi razreži dnevne etape.
+Najprej izberi kampe, nato med njimi razreži dnevne etape.
 
 ## Vožnja v naravi
 

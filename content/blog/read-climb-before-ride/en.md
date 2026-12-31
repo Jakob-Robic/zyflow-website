@@ -3,10 +3,10 @@ status: published
 translationKey: read-climb-before-ride
 slug: elevation-profile-cycling
 title: Read the climb before you ride
-seoTitle: "Elevation profile for cycling: read the climb"
-description: "How to read an elevation profile for cycling: metres per kilometre, where the climb sits, the steepest kilometre, and why totals differ between apps."
+seoTitle: "How to read a cycling elevation profile"
+description: "Two rides of the same length can feel very different. Compare climbing per kilometre and spot the steepest section before you ride."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -51,7 +51,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow route pages and our own reading of the routes' GPX files, and checked against them by Zyflow."
 ---
 
-An elevation profile for cycling tells you more than the total climb printed under the route name. Two rides with the same distance and a similar total can feel completely different, depending on how steep the climb gets and where it sits. Here is how to read a profile in four steps, using three routes from Tržič that are almost the same length.
+Read an elevation profile in four steps. Compare climbing per kilometre, find where the longest climb starts, check the steepest kilometre and allow for differences between elevation estimates. Three similar-length rides from Tržič show how those checks can change your choice.
 
 ## Divide the climb by the distance
 
@@ -109,6 +109,12 @@ Before any new ride, do the four steps in a minute: climb divided by distance, w
 
 :::tour-cards k35-prelaz-ljubelj k55-gozd-udin-borst k51-udin-borst
 :::
+
+## Further reading
+
+- [Visit Tržič · Udin boršt](https://visit-trzic.com/sl/poti/kolesarske-poti/k51-udin-borst-s-kolesom-ob-vznozju-in-pogumno-cezenj)
+- [Visit Tržič · Gozd – Udin boršt](https://visit-trzic.com/sl/poti/kolesarske-poti/k55-gozd-udin-borst)
+- [Visit Tržič · Prelaz Ljubelj](https://visit-trzic.com/sl/poti/kolesarske-poti/k35-prelaz-ljubelj)
 
 :::app-cta
 :::

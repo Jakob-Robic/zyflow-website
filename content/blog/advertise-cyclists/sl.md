@@ -3,8 +3,8 @@ status: published
 translationKey: advertise-cyclists
 slug: oglasevanje-kolesarjem
 title: Kje oglaševati kolesarjem
-seoTitle: "Oglaševanje kolesarjem: pet mest, kjer te res vidijo"
-description: "Oglaševanje kolesarjem brez velikega proračuna: aplikacije, v katerih načrtujejo, poti, ki jih vozijo, znaki, tvoja spletna stran in tvoja vrata."
+seoTitle: "Kje oglaševati ponudbo za kolesarje?"
+description: "Primerjaj pet mest, kjer kolesarji iščejo informacije pred izletom. Izberi, kje boš najprej predstavil svojo ponudbo."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic
@@ -49,7 +49,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Zyflow za podjetja, strani ADFC Bett+Bike za gostitelje in podatkov o poteh Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Če razmišljaš o oglaševanju kolesarjem, začni tam, kjer se kolesar odloča, ne tam, kjer je oglas najcenejši. Kolesar si kavo, kosilo ali posteljo izbere, ko načrtuje turo, potem pa se pelje mimo vsega drugega. Izbrani so kraji, ki se v tem načrtu pokažejo z jasnim razlogom: stojalo za kolo, vtičnica, tlačilka. Tu je pet mest, kjer te kolesar vidi, približno v vrstnem redu, kot jih sreča.
+Če želiš doseči kolesarje na poti, pokaži, koliko morajo zaviti s trase do tvojega lokala, kdaj je odprt in kje lahko pustijo kolo. Za ponudnika prenočišč je pomemben še podatek o varni hrambi čez noč.
 
 ## 1. V aplikacijah, kjer načrtujejo
 
@@ -57,7 +57,7 @@ Kolesarji dnevne ture in daljša potovanja načrtujejo v aplikacijah, doma na ra
 
 V Zyflowu te kolesarji najdejo na tri načine: z iskanjem ("kava", "servis koles" ali tvoje ime), ob poti, ki so jo izbrali, in s filtri, kot so polnjenje, servis in kolesarjem prijazno. Tvoje podjetje je verjetno že na zemljevidu, ker večina krajev pride iz odprtih zemljevidnih podatkov. Prevzem je brezplačen, kolesarske osnove, ki jih dodaš, pa so tisto, kar te pripelje v rezultate filtrov. Več na strani [Zyflow za podjetja](/sl/business).
 
-Kaj narediš: poišči svoje podjetje v Zyflowu, ga prevzemi in izpolni kolesarske osnove: kje stojijo kolesa, polnjenje, voda, tlačilka in orodje.
+Poišči svoje podjetje v Zyflowu, ga prevzemi in izpolni kolesarske osnove: kje stojijo kolesa, polnjenje, voda, tlačilka in orodje.
 
 ## 2. Na poteh, ki jih vozijo
 
@@ -65,13 +65,13 @@ Kolesarji sledijo potem, ki jih objavljajo turistične organizacije in regije. L
 
 Zyflow sodeluje tudi s turističnimi organizacijami, ki objavljajo svoje mreže poti: na spletni strani vsakega partnerja se lahko pokaže pot, ki se začne pred njegovimi vrati. Več na strani [Zyflow za destinacije](/sl/business/destinations). Pogled destinacije opisujemo v članku [kolesarski turizem za destinacije](/blog/key:cycling-tourism-destinations).
 
-Kaj narediš: preveri, katere označene ali objavljene poti peljejo nekaj kilometrov od tebe, in na lokalni turistični organizaciji vprašaj, kako se kraji uvrstijo ob njih.
+Preveri, katere označene ali objavljene poti peljejo nekaj kilometrov od tebe, in na lokalni turistični organizaciji vprašaj, kako se kraji uvrstijo ob njih.
 
 ## 3. V znakih, ki jim zaupajo
 
 Kolesar, ki pozna kakšen znak, ga lahko išče. V Nemčiji je to na primer ADFC-jev Bett+Bike za nastanitve. Po njegovi strani za gostitelje certificirani dobijo vpis v iskalnik nastanitev, točko za naprave GPS in digitalne zemljevide, vpis v načrtovalnike poti nekaterih nemških dežel in v vodnike partnerjev ter sam znak. Kriteriji so strogi, cene pa na straneh, ki smo jih prebrali, niso navedene. Ali se ti znak splača, je vprašanje članka [znaki za kolesarjem prijazne nastanitve](/blog/key:bike-friendly-labels-count).
 
-Kaj narediš: najprej preberi kriterije. Če jih že izpolnjuješ, se prijavi; če ne, jih uporabi kot kontrolni seznam.
+Najprej preberi kriterije. Če jih že izpolnjuješ, se prijavi; če ne, jih uporabi kot kontrolni seznam.
 
 ## 4. Na spletni strani in na recepciji
 
@@ -79,7 +79,7 @@ Kolesar, ki tvoje ime že pozna, preveri tvojo spletno stran. Če o kolesih ne p
 
 Za nastanitve Zyflow odpira kolesarski zemljevid za tvojo spletno stran, s tvojimi turami in kraji v bližini ter QR kodami za recepcijo in sobe. To je plačljiv paket, ki prihaja kmalu; vpis ostaja brezplačen. Več v članku [zemljevid poti na tvoji spletni strani](/blog/key:route-map-website).
 
-Kaj narediš: to zimo na svojo stran dodaj stran o kolesarjenju, tudi preprosto.
+To zimo na svojo stran dodaj stran o kolesarjenju, tudi preprosto.
 
 > Kolesar postanek izbere, preden se odpelje. Bodi v njegovem načrtu, ne na jumbo plakatu.
 
@@ -87,7 +87,7 @@ Kaj narediš: to zimo na svojo stran dodaj stran o kolesarjenju, tudi preprosto.
 
 Zadnje mesto je tisto, ki ga kolesar vidi s sedeža. Stojalo pri vratih, napis, da se e-kolo lahko napolni, tlačilka pri vhodu: to mimoidočemu kolesarju pove, naj se ustavi. Kolesar, ki se ustavi pri tebi, v Zyflowu zbere tudi tvoj žig, kolesarji pa potrdijo, da kraj še obstaja in deluje.
 
-Kaj narediš: stojalo postavi tja, kjer se vidi s ceste, in na majhnem napisu ob njem povej, kaj ponujaš.
+Stojalo postavi tja, kjer se vidi s ceste, in na majhnem napisu ob njem povej, kaj ponujaš.
 
 ## Kaj lahko izpustiš
 

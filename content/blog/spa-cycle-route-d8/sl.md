@@ -3,8 +3,8 @@ status: published
 translationKey: spa-cycle-route-d8
 slug: d8-zdraviliska-kolesarska-pot
 title: Zdraviliška kolesarska pot v dveh dneh
-seoTitle: "Zdraviliška kolesarska pot: od Toplic do Rogaške"
-description: "Zdraviliška kolesarska pot poveže štiri zdraviliške kraje: 126 km od Dolenjskih Toplic ob Krki in Sotli do Rogaške Slatine, v dveh dneh."
+seoTitle: "Kako s kolesom povezati štiri zdraviliške kraje?"
+description: "Od Dolenjskih Toplic do Rogaške Slatine je 126 km. Razdeli pot ob Krki in Sotli na etape in izberi zdravilišče za postanek."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow in spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Zdraviliška kolesarska pot poveže štiri zdraviliške kraje. Njen glavni del pelje 126 km od Dolenjskih Toplic po dolini Krke mimo Novega mesta in Kostanjevice na Krki do Brežic, nato pa zavije proti severu ob Sotli, mejni reki s Hrvaško, do Podčetrtka in Rogaške Slatine. Vzpona je le okoli 520 m, najvišja točka je 370 m pri Kunšperku. Če jo razdeliš v Brežicah, dobiš dva lahka dneva s toplicami na vsakem koncu.
+Za dvodnevno turo po Zdraviliški kolesarski poti primerjaj dolžino obeh etap in izberi prenočišče blizu trase. Njen glavni del pelje 126 km od Dolenjskih Toplic po dolini Krke mimo Novega mesta in Kostanjevice na Krki do Brežic, nato pa zavije proti severu ob Sotli, mejni reki s Hrvaško, do Podčetrtka in Rogaške Slatine. Vzpona je le okoli 520 m, najvišja točka je 370 m pri Kunšperku. Če jo razdeliš v Brežicah, dobiš dva lahka dneva s toplicami na vsakem koncu.
 
 :::facts
 :::

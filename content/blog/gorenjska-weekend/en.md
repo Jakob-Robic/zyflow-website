@@ -3,10 +3,10 @@ status: published
 translationKey: gorenjska-weekend
 slug: cycling-weekend-gorenjska
 title: A cycling weekend in Gorenjska
-seoTitle: "Cycling weekend in Slovenia: two days in Gorenjska"
-description: "A cycling weekend in Slovenia from one base in Kranj: Lake Bled on day one, Škofja Loka on day two, 143 km in all, plus a gravel version from Tržič."
+seoTitle: "Two days of cycling in Gorenjska from Kranj"
+description: "Ride to Lake Bled on Saturday and Škofja Loka on Sunday. Plan a 143 km weekend with two loops from the same base in Kranj."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: itinerary
 hubLevel: guide
@@ -57,17 +57,17 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Kranj and Visit Tržič route notes and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
-This cycling weekend in Slovenia keeps one bed for two nights and gives you two full days in Gorenjska, the alpine north of the country. You sleep in Kranj and ride two loops from its centre: Blejčanka to Lake Bled on Saturday, Ločanka to Škofja Loka on Sunday. That is 143 km and about 1,870 m of climbing in all, on roads, with a long lunch stop each day. If you would rather ride gravel, there is a shorter version from Tržič at the end.
+Base yourself in Kranj for two nights and ride two road loops from the centre. Saturday’s Blejčanka reaches Lake Bled and Sunday’s Ločanka takes you to Škofja Loka. Together they cover 143 km with about 1,870 m of climbing. For a shorter weekend on gravel, see the Tržič option below.
 
 :::facts
 :::
 
 ## Before you go
 
-- **Base.** Kranj. Both loops start and finish in the centre, so you unpack once. The exact start point and the best car park are not confirmed yet.
-- **Where to sleep.** Our data has Cukrarna hostel Kranj, Actum Hotel and Hotel Creina within a few hundred metres of the centre. Bike storage at each is not confirmed yet, so ask when you book.
+- **Base.** Kranj. Both loops start and finish in the centre, so you unpack once. Choose parking near your starting point before driving into town.
+- **Where to sleep.** Our data has Cukrarna hostel Kranj, Actum Hotel and Hotel Creina within a few hundred metres of the centre. Ask about overnight bike storage when you book.
 - **Bike.** A road bike, a gravel bike or an e-bike. Both days are on roads.
-- **Repairs.** AHA, a bike shop with a service, is about 600 m from the centre of Kranj in our data. Its opening hours are not confirmed yet.
+- **Repairs.** AHA, a bike shop with a service, is about 600 m from the centre of Kranj in our data. Check the hours before setting off.
 - **Season.** April to October for both routes.
 - **E-bike.** Each day is more than 900 m of climbing. Charge fully every night; where you can charge on the way is covered under each day.
 
@@ -75,7 +75,7 @@ This cycling weekend in Slovenia keeps one bed for two nights and gives you two 
 
 **79 km · 944 m · full day.** Visit Kranj calls Blejčanka probably one of the most beautiful links in its route network. Our Bled town page gives it as 76 km, so expect a little under 80.
 
-**Over Jamnik to Kropa.** You leave Kranj and the road climbs early towards Jamnik. After a few kilometres the view opens to the Karawanks and the Kamnik Alps. Then you drop into Kropa, a centre of decorative ironwork since the 14th century. Gostilna Pri Jarmu is in Kropa in our data; its opening times are not confirmed yet.
+**Over Jamnik to Kropa.** You leave Kranj and the road climbs early towards Jamnik. After a few kilometres the view opens to the Karawanks and the Kamnik Alps. Then you drop into Kropa, a centre of decorative ironwork since the 14th century. In Kropa, check whether Gostilna Pri Jarmu is serving when you expect to arrive.
 
 **Bled.** The route meets the lake with the castle on its cliff above. This is the long stop of the day. Slaščičarna Zima is open every day from 8:00 to 21:00 for the cream cake Bled is known for, and Špica sits on the shore, open every day from 9:00 to midnight. Bled has no public e-bike charger in our data.
 
@@ -91,7 +91,7 @@ This cycling weekend in Slovenia keeps one bed for two nights and gives you two 
 
 **Škofja Loka and back.** The route comes down to Škofja Loka, a medieval town with its castle above the old centre. Kavarna Homan and Kavarna Vahtnica are on the old square, and Gostilna Kašča and pr' Pepet are a short walk away. Quieter Gorenjska roads take you back to Kranj, where Kavka kava bar and Stari Mayr are close to the finish.
 
-Bike parking at the places named on both days is not confirmed yet.
+Bring a lock for both days as we couldn’t verify bike racks at the stops.
 
 ## The gravel version from Tržič
 
@@ -115,6 +115,11 @@ Read next: [Stays with a bike room in Gorenjska](/blog/key:stays-bike-room-goren
 
 :::tour-cards blejcanka locanka k35-prelaz-ljubelj k52-pot-treh-zvonov
 :::
+
+## Further reading
+
+- [Visit Kranj · Blejčanka](https://www.visitkranj.com/aktivni-oddih/kranjska-kolesarska-roza/blejcanka/)
+- [Visit Kranj · Ločanka](https://www.visitkranj.com/aktivni-oddih/kranjska-kolesarska-roza/locanka/)
 
 :::faq
 ### Where should I stay for a cycling weekend in Gorenjska?

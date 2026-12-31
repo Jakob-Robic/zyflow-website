@@ -3,8 +3,8 @@ status: published
 translationKey: villach-faaker-see-bike
 slug: villach-cycling-faaker-see
 title: Villach and Faaker See by bike
-seoTitle: "Villach cycling: the Rosentalweg out to the Faaker See"
-description: "Villach cycling on the Rosentalweg: 18 km from Villach past the Faaker See to St. Jakob im Rosental, with lake stops, camps and a castle ruin."
+seoTitle: "Cycling from Villach past Lake Faak on the Rosentalweg"
+description: "Ride 18 km from Villach past the Faaker See towards St. Jakob im Rosental. Choose a lakeside stop along the way."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic
@@ -55,7 +55,7 @@ Villach cycling is easy to start: three long routes meet in town on the Drava, a
 
 ## Before you go
 
-- **The line.** The Rosentalweg is a regional route on our [Villach page](/cycling/austria/villach): 18 km from Villach to St. Jakob im Rosental, about 100 m of climbing. A separate Faaker See Radweg also runs near the lake; its length is not confirmed yet.
+- **The line.** The Rosentalweg is a regional route on our [Villach page](/cycling/austria/villach): 18 km from Villach to St. Jakob im Rosental, about 100 m of climbing. The separate Faaker See Radweg runs near the lake. Measure it separately if you add it to your route.
 - **Longer options.** The Villach tourist region lists a Gravel Route Lake Faak of 28.5 km and a Three lakes tour of 96.9 km for road bikes, linking the Ossiacher See, Wörthersee and Faaker See. It marks some routes as closed out of season, so check before you ride.
 - **E-bike.** Villach has public chargers marked for bikes. Finkenstein has none in our data; the nearest is in Villach, about 7 km away.
 - **Papers.** Coming over from Slovenia? You cross a border, so carry your ID.
@@ -69,7 +69,7 @@ Villach lies at 501 m on the Drava. The Alpe Adria Radweg reaches town at kilome
 
 Finkenstein lies on the Faaker See at 662 m. The Rosentalweg runs through it for 13 km, and three stops sit right on it: the Kirchenwirt, about 20 m off, with regional food and tables outside; Mykonos, about 30 m off, open every day from 12:00 to midnight; and Guiseppe's Pizzeria, open from 17:00 on Tuesday to Thursday and from noon on Friday to Sunday.
 
-For a swim, Strandcamping Gruber is about 150 m from the route and Anderwald about 190 m. Whether non-guests can use their beaches is not confirmed yet.
+For a swim, Strandcamping Gruber is about 150 m from the route and Anderwald about 190 m. Check beach access before visiting as a day guest.
 
 ## The castle ruin and the loops
 
@@ -93,7 +93,7 @@ Our [Finkenstein page](/cycling/austria/finkenstein) lists water points and the 
 
 :::faq
 ### How far is the Faaker See from Villach by bike?
-The Rosentalweg runs 18 km from Villach to St. Jakob im Rosental, 13 km of it through Finkenstein on the Faaker See. The exact distance to the first beach is not confirmed yet.
+The Rosentalweg runs 18 km from Villach to St. Jakob im Rosental, 13 km of it through Finkenstein on the Faaker See. Plot the detour to your chosen beach separately.
 ### Is there a cycle path around the Faaker See?
 The Villach tourist region lists a 28.5 km Gravel Route Lake Faak, and a Faaker See Radweg appears on our map. Check opening before you go.
 ### Can I charge an e-bike at the Faaker See?

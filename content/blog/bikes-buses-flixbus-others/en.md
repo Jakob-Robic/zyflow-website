@@ -3,8 +3,8 @@ status: published
 translationKey: bikes-buses-flixbus-others
 slug: flixbus-bike-and-bike-buses
 title: "Bikes on buses: Flixbus and others"
-seoTitle: "FlixBus bike rules, e-bikes and bike buses near Slovenia"
-description: "FlixBus takes bikes on some trips, booked ahead, and no e-bikes. Its rules, plus the seasonal bike buses that serve the Alpe-Adria and the Parenzana."
+seoTitle: "Can you take your bike or e-bike on FlixBus?"
+description: "Check which bikes FlixBus accepts and how to book a space. Compare bike buses near Slovenia if you travel with an e-bike."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic
@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from FlixBus's own bike page, the official Alpe Adria Radweg and Parenzana sites and our train guide, and checked against them by Zyflow."
 ---
 
-A FlixBus bike place is possible on some trips, if you book it with your ticket, and never for an e-bike. That rules out the long-distance coach for many riders coming to Slovenia, and leaves the train and a few seasonal bike buses near the borders. Here are FlixBus's own rules, the bike buses that serve the long routes around Slovenia, and what we could not confirm.
+You can reserve a bicycle space on selected FlixBus departures when buying your ticket. FlixBus excludes e-bikes. That rules out the long-distance coach for many riders coming to Slovenia, and leaves the train and a few seasonal bike buses near the borders. Here are FlixBus's own rules, the bike buses that serve the long routes around Slovenia, and what we could not confirm.
 
 ## FlixBus: book the bike with the ticket
 
@@ -72,13 +72,13 @@ Near Slovenia, a few buses are made for riders. They run in seasons, so check th
 
 - **BiciBus, Udine–Grado.** On the [Alpe Adria Radweg](/tours/alpe-adria-radweg), with stops at Palmanova and Aquileia. In 2026 it ran from 25 April to 13 September, on weekends and holidays, and every day in July and August. Our post on [getting back from Grado](/blog/key:alpe-adria-getting-back-from) links it with the MICOTRA train.
 - **Bike-Bus, Trieste–Poreč.** Free, for passengers with bikes, booking required. In 2026 it ran on weekends and holidays from 28 March to 26 July and from 5 September to 1 November, leaving Trieste at 14:00 and Poreč at 18:00. It is the easy way back from the [Parenzana](/tours/parenzana); see [getting back to Trieste](/blog/key:parenzana-getting-back-trieste).
-- **Shuttles from Grado to Austria.** The Alpe-Adria's official site lists bike buses to Villach, Salzburg and Munich, such as Bacher-Reisen and Rudigier-Reisen. Prices are not confirmed yet.
+- **Shuttles from Grado to Austria.** The Alpe-Adria's official site lists bike buses to Villach, Salzburg and Munich, such as Bacher-Reisen and Rudigier-Reisen. Check the fare for your departure.
 
 What to do: plan your last day to match the bus, not the other way round.
 
 ## Slovenian regional buses: ask first
 
-Whether Slovenian intercity and regional buses take bikes in the luggage hold is not confirmed yet. Arriva Slovenia's English help pages, which we read, say nothing about bikes. Ask the operator before you count on a bus, and have the train as your plan.
+Don’t assume a Slovenian intercity or regional bus will accept a bike in the luggage hold. Arriva Slovenia's English help pages, which we read, say nothing about bikes. Ask the operator before you count on a bus, and have the train as your plan.
 
 What to do: for a bus inside Slovenia, email or phone the operator the day before.
 

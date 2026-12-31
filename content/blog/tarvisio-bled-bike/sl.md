@@ -3,8 +3,8 @@ status: published
 translationKey: tarvisio-bled-bike
 slug: iz-trbiza-na-bled-s-kolesom
 title: Iz Trbiža na Bled s kolesom
-seoTitle: "Iz Trbiža na Bled s kolesom: Kranjska Gora in Radovna"
-description: "Iz Trbiža na Bled s kolesom: okoli 53 km po Jakobovi poti, čez mejo pri Ratečah, skozi Kranjsko Goro in po dolini Radovne do jezera."
+seoTitle: "Kako iz Trbiža skozi Kranjsko Goro na Bled?"
+description: "Načrtuj približno 53 km dolgo vožnjo po Jakobovi poti. Prečkaj mejo pri Ratečah in nadaljuj skozi Kranjsko Goro proti Bledu."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -51,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o poti in krajih ter strani Turizma Kranjska Gora, Zyflow pa ga je preveril z njimi."
 ---
 
-Iz Trbiža na Bled s kolesom je enodnevna obmejna tura iz Italije v Julijske Alpe. Pelješ po gorenjskem kraku Jakobove poti, kolesarske različice romarske poti: iz Trbiža mimo Bele Peči, čez mejo pri Ratečah, po dolinski poti do Kranjske Gore in Mojstrane, nato navzgor po mirni dolini Radovne in navzdol do Blejskega jezera. Na naši trasi je to okoli 53 km. Tu izveš, kako tura poteka, kje se ustaviti in kako razporediti baterijo.
+Od Trbiža do Bleda lahko prekolesariš v enem dnevu. Pelješ po gorenjskem kraku Jakobove poti, kolesarske različice romarske poti: iz Trbiža mimo Bele Peči, čez mejo pri Ratečah, po dolinski poti do Kranjske Gore in Mojstrane, nato navzgor po mirni dolini Radovne in navzdol do Blejskega jezera. Na naši trasi je to okoli 53 km. Tu izveš, kako tura poteka, kje se ustaviti in kako razporediti baterijo.
 
 :::facts
 :::
@@ -100,6 +100,10 @@ Vožnja nazaj v Trbiž pomeni vzpon v drugi smeri, do meje na 847 m. Vlak nazaj 
 - **Penzion Kaps, Bled.** Mirna postelja blizu jezera.
 
 Celotna trasa je na strani [Jakobova pot, gorenjski krak](/sl/tours/jakobova-pot-gorenjska). Tura v drugo smer, iz Kranjske Gore v Beljak, ima svoj vodnik: [Iz Kranjske Gore v Beljak](/blog/key:kranjska-gora-villach).
+
+## Uporabne povezave
+
+- [Slovenske železnice · S kolesom na vlak](https://potniski.sz.si/dobro-je-vedeti/s-kolesom-na-vlak/)
 
 :::faq
 ### Koliko je iz Trbiža do Bleda s kolesom?

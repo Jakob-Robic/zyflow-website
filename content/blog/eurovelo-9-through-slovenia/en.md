@@ -3,8 +3,8 @@ status: published
 translationKey: eurovelo-9-through-slovenia
 slug: eurovelo-9-slovenia-sentilj-celje
 title: EuroVelo 9 through Slovenia
-seoTitle: "EuroVelo 9 Slovenia: Šentilj to Celje by bike"
-description: "EuroVelo 9 in Slovenia from the Austrian border at Šentilj through Maribor to Celje: 121 km, 390 m of climbing. Where to eat, sleep and refill."
+seoTitle: "How to ride EuroVelo 9 through Slovenia"
+description: "Ride 121 km from Šentilj through Maribor to Celje with 390 m of climbing. Check where to stop and plan your stages."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic
@@ -66,7 +66,7 @@ EuroVelo 9 in Slovenia enters the country from Austria at Šentilj and runs sout
 
 ## Getting there and back
 
-Coming from Austria by train, the direct trains from Graz to Ljubljana are one option; Austrian EuroCity trains need a bike reservation. Inside Slovenia a bike rides on trains marked with the bike symbol for €3, paid on board, but the ICS tilting train between Maribor and Ljubljana takes no bikes. The [train guide](/guides/train-to-slovenia-with-a-bike) has the full rules. Which trains from Celje carry bikes is not confirmed yet, so check the bike symbol before you plan the way home.
+Coming from Austria by train, the direct trains from Graz to Ljubljana are one option; Austrian EuroCity trains need a bike reservation. Inside Slovenia a bike rides on trains marked with the bike symbol for €3, paid on board, but the ICS tilting train between Maribor and Ljubljana takes no bikes. The [train guide](/guides/train-to-slovenia-with-a-bike) has the full rules. Look for the bike symbol on your chosen departure from Celje.
 
 ## Šentilj to Maribor
 

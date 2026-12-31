@@ -3,10 +3,10 @@ status: published
 translationKey: udin-borst-forest-rides-all
 slug: udin-borst-s-kolesom
 title: "Udin boršt: gozdne poti za vse"
-seoTitle: "Udin boršt s kolesom: štiri gozdne ture iz Tržiča"
-description: "Udin boršt s kolesom za vsakogar: 10 km družinska tura, 25 km makadama okoli gozda in 763 m vzpona do Gozda, vse s štartom v Tržiču."
+seoTitle: "Katero od štirih poti po Udin borštu izbrati?"
+description: "Primerjaj 10 km dolg družinski izlet, makadamske poti in vzpon do Gozda. Za vsak krog preveri dolžino in višinske metre."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,10 +29,11 @@ hero:
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Udin_bor%C5%A1t.JPG"
   licenceUrl: "https://creativecommons.org/licenses/by-sa/2.5/si/deed.en"
 facts:
+  exampleRide: Udin boršt
   distanceKm: 25.3
   climbM: 286
-  difficulty: intermediate
-  bestSeason: Apr–Oct
+  difficulty: srednje zahtevna
+  bestSeason: april–oktober
   eat: Zavetišče v Gozdu
 sources:
   - kind: desk-checked
@@ -58,7 +59,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov tur Visit Tržič ter podatkov o poteh in krajih v Zyflow, Zyflow pa ga je z njimi preveril."
 ---
 
-Udin boršt s kolesom je primeren skoraj za vsakogar, saj štiri označene ture iz Tržiča prečkajo ali obkrožijo isti nizki gozd med Dupljami, Strahinjem in Tenetišami. Glavna tura okoli gozda in čezenj ima 25,3 km in 286 m vzpona. Družinska ima 10 km, tura do znamenite jelke 24 km, najtežja pa se najprej vzpne 763 m do Gozda pod Kriško goro. Tu izveš, katero izbrati in kakšna je katera.
+Za krajši izlet po Udin borštu izberi Pot treh zvonov iz Križ, za daljšo vožnjo pa primerjaj štiri označene trase skozi gozd in ob njegovem robu. Glavna tura okoli gozda in čezenj ima 25,3 km in 286 m vzpona. Družinska ima 10 km, tura do znamenite jelke 24 km, najtežja pa se najprej vzpne 763 m do Gozda pod Kriško goro. Tu izveš, katero izbrati in kakšna je katera.
 
 :::facts
 :::
@@ -118,6 +119,13 @@ Za kavo v mestu pred turo ali po njej poglej [kavarne okoli Tržiča](/blog/key:
 
 :::tour-cards k51-udin-borst k55-gozd-udin-borst k53-kriva-jelka k52-pot-treh-zvonov
 :::
+
+## Uporabne povezave
+
+- [Visit Tržič · Udin boršt - s kolesom ob vznožju in pogumno čezenj](https://visit-trzic.com/sl/poti/kolesarske-poti/k51-udin-borst-s-kolesom-ob-vznozju-in-pogumno-cezenj)
+- [Visit Tržič · Lahkotno kolesarjenje po Poti treh zvonov](https://visit-trzic.com/sl/poti/kolesarske-poti/k52-lahkotno-kolesarjenje-po-poti-treh-zvonov)
+- [Visit Tržič · Na Udin boršt do Krive jelke](https://visit-trzic.com/sl/poti/kolesarske-poti/k53-na-udin-borst-do-krive-jelke)
+- [Visit Tržič · Gozd - Udin boršt](https://visit-trzic.com/sl/poti/kolesarske-poti/k55-gozd-udin-borst)
 
 :::faq
 ### Je Udin boršt primeren za kolesarjenje z otroki?

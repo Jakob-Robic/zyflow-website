@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-tourism-destinations
 slug: kolesarski-turizem-destinacija
 title: Kolesarski turizem za destinacije
-seoTitle: "Kolesarski turizem za destinacijo: poti objaviš enkrat"
-description: "Kolesarski turizem na destinaciji: mreža poti na enem zemljevidu, na straneh vseh partnerjev in v aplikaciji, kraji ob njej pa preverjeni."
+seoTitle: "Kako deliti kolesarske poti s turističnimi ponudniki?"
+description: "Združi poti na enem zemljevidu in ga deli z nastanitvami ter obiskovalci. Preveri, kako posodobiti podatke na straneh partnerjev."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic
@@ -50,13 +50,13 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Zyflow za podjetja, strani projekta E+ in podatkov o poteh Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Kolesarski turizem na destinaciji se navadno začne s potmi: turistična organizacija, klub ali regija jih nariše, označi in natisne v prospekt. Težji del pride potem. Poti pogosto končajo v PDF-jih, na nekaj spletnih straneh in v nobeni aplikaciji, kavarne, nastanitve in polnilnice ob njih pa niso nikjer zbrane na enem mestu. Tu je, kako destinacija poti objavi enkrat, jih pokaže povsod, kjer kolesarji načrtujejo, in kraje ob njih ohrani preverjene.
+Začni s tremi podatki, ki jih kolesar potrebuje za izbiro ture po tvoji destinaciji. Kje se pot začne, komu je primerna in kje se lahko ustavi? Nato poveži opise poti z lokalnimi ponudniki in določi, kdo bo posodabljal podatke o zaporah in odpiralnih časih.
 
 ## Poimenuj pravi problem
 
 Projekt razvoja podeželja na Gorenjskem to pove naravnost. V opisu piše, da polnilnice, nastanitve in druge točke za e-kolesarje obstajajo, vendar niso celovito evidentirane, povezane ali preverjene po enotnih kriterijih, informacije so razpršene, lokalni ponudniki pa nimajo skupne platforme.
 
-Kaj narediš: zapiši, kje so tvoje poti danes, v prospektih, na katerih straneh in v katerih aplikacijah, in kdo jih kje posodablja.
+Zapiši, kje so tvoje poti danes, v prospektih, na katerih straneh in v katerih aplikacijah, in kdo jih kje posodablja.
 
 ## Objavi enkrat, pokaži povsod
 
@@ -73,7 +73,7 @@ Primer na Zyflowovi strani za destinacije je mreža šestih gorenjskih poti s st
 
 Kolesar katerokoli odpre v spletnem načrtovalniku ali v aplikaciji, jo shrani, spremeni ali pošlje na kolesarski računalnik. Eno od njih vidiš na [strani poti Prelaz Ljubelj](/sl/tours/k35-prelaz-ljubelj), druge v regiji pa na strani [kolesarjenje na Gorenjskem](/sl/kolesarjenje/gorenjska).
 
-Kaj narediš: zberi poti kot datoteke GPX ali KML ali pa bodi pripravljen, da jih narišeš na zemljevidu.
+Zberi poti kot datoteke GPX ali KML ali pa bodi pripravljen, da jih narišeš na zemljevidu.
 
 > En vir za poti, prikazan na strani vsakega partnerja.
 
@@ -83,19 +83,19 @@ Poti destinacije delujejo najbolje, ko jih pokažejo tudi nastanitve in kavarne 
 
 Glede cene je Zyflowova stran jasna v eni točki: cene na nastanitev ni. Destinacija dobi eno ponudbo za vse svoje nastanitve, na povpraševanje. Številke ti ne moremo dati. Pogled nastanitve opisujemo v članku [zemljevid poti na tvoji spletni strani](/blog/key:route-map-website).
 
-Kaj narediš: naštej nastanitve, ki naj kažejo tvoje poti, in pri vsaki zapiši, katera pot se začne najbližje.
+Naštej nastanitve, ki naj kažejo tvoje poti, in pri vsaki zapiši, katera pot se začne najbližje.
 
 ## Podatki ostanejo tvoji
 
 Pri vsaki platformi za poti se pojavijo ista tri vprašanja in Zyflow nanje odgovori med pogostimi vprašanji. Vse pravice do poti, fotografij in besedil, ki jih dodaš, obdržiš in jih lahko kadarkoli odstraniš. Poti lahko uvoziš kot GPX ali KML ali jih narišeš; dolžino, vzpon, podlago in čas vožnje izračuna sistem. Vsak zemljevid navaja OpenStreetMap, pripomočki pa delujejo v do 11 jezikih.
 
-Kaj narediš: ta tri vprašanja pisno postavi vsakemu ponudniku.
+Ta tri vprašanja pisno postavi vsakemu ponudniku.
 
 ## Preveri kraje ob poteh
 
 Poti pripeljejo kolesarje, kraji jih zadržijo. Projekt E+ na Gorenjskem gradi prav to: kriterije za "točke E+" (polnilnice, nastanitve, gostinske obrate, servise in varna parkirišča), terenski popis, usposabljanje lokalnih ponudnikov in digitalni zemljevid preverjenih točk. Poteka od oktobra 2026 do septembra 2028 v sedmih občinah: Cerklje na Gorenjskem, Jezersko, Kranj, Naklo, Preddvor, Šenčur in Tržič, in želi vključiti najmanj 30 lokalnih ponudnikov. Vodilni partner je HERKO, ki izdeluje Zyflow. Vse o projektu je na [strani projekta E+](/e-plus-destinacije).
 
-Kaj narediš: določi, kaj na tvoji destinaciji pomeni "kolesarjem prijazno", in to zapiši, preden začneš šteti kraje.
+Določi, kaj na tvoji destinaciji pomeni "kolesarjem prijazno", in to zapiši, preden začneš šteti kraje.
 
 ## Od prvega klica do objave
 

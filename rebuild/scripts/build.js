@@ -1465,7 +1465,7 @@ function buildHead(page, locale, messages) {
   if (page.blogKind === "author") {
     const author = getCatalog().authors.get(page.authorId);
     if (author) {
-      title = `${author.name} | Zyflow`;
+      title = locale === "sl" ? `${author.name} in kolesarski vodniki | Zyflow` : `Cycling guides by ${author.name} | Zyflow`;
       const template = getByPath(messages, "blog.authorDescription") || "";
       description = template
         ? template.replace("{name}", author.name)
@@ -2200,6 +2200,11 @@ function injectRedirectTarget(html, page, locale) {
   return html.replaceAll("{{redirectTo}}", dest);
 }
 
+const { createRideLinks } = require("./ride-links");
+const renderRideLinks = createRideLinks({
+  pages: PAGES, pageLocales, hrefForPage, posts: getCatalog().posts, escapeHtml,
+});
+
 function buildPage(page, locale, messages) {
   const sourcePath = path.join(PAGES_DIR, page.file);
   if (!fs.existsSync(sourcePath)) {
@@ -2228,6 +2233,7 @@ function buildPage(page, locale, messages) {
   html = stampTourCoverAlts(html, locale, messages);
   html = rewriteAssetPaths(html);
   html = rewriteInternalLinks(html, locale);
+  html = renderRideLinks(html, page, locale);
   html = injectLangSwitcher(html, page, locale);
   html = injectFooterLang(html, page, locale, messages);
   html = injectDocumentHead(html, page, locale, messages);

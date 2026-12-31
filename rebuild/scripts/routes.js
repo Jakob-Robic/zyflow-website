@@ -139,7 +139,7 @@ const ROUTES = [
       "k43-dobrca"
     ],
     "distanceKm": "18.1",
-    "elevationM": "280"
+    "elevationM": "650"
   },
   {
     "id": "tour-k35-prelaz-ljubelj",

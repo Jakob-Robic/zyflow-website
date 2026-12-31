@@ -3,8 +3,8 @@ status: published
 translationKey: ljubljana-bike-day
 slug: ljubljana-by-bike-day
 title: Ljubljana by bike in a day
-seoTitle: "Ljubljana by bike: a day on the signed city routes"
-description: "Ljubljana by bike in one day: the 33 km Pot spominov in tovarištva around the city, the Plečnik route through the centre and where to eat and fix the bike."
+seoTitle: "How to spend a day cycling around Ljubljana"
+description: "Ride the 33 km path around the city or follow Plečnik’s work through the centre. Pick a route that fits the time you have."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -74,7 +74,7 @@ Coffee first: Le Petit Cafe on Trg francoske revolucije is 25 m from the route a
 
 ## Midday: the centre and the castle
 
-The national touring route (STKP) runs through the centre. Prešeren Square is right on it, the Triple Bridge 19 m away and Ljubljana Castle on its hill 86 m off. The National Gallery is 95 m from the same route. Leave the bike locked below if you walk up to the castle; whether there is bike parking at the top is not confirmed yet.
+The national touring route (STKP) runs through the centre. Prešeren Square is right on it, the Triple Bridge 19 m away and Ljubljana Castle on its hill 86 m off. The National Gallery is 95 m from the same route. If you walk up to the castle, lock the bike below as we couldn’t verify parking at the top.
 
 For lunch near the route, Tokyo Piknik makes its own ramen noodles 41 m from the STKP and stays open until midnight. El Patrón serves tacos 7 m from it. Kavarnica Špica, on Gruberjevo nabrežje by the Ljubljanica, is 212 m from the Jakobova pot.
 

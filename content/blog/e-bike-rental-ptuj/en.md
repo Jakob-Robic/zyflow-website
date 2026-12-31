@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-rental-ptuj
 slug: e-bike-rental-ptuj
 title: E-bike rental in Ptuj
-seoTitle: "E-bike rental in Ptuj: Pecikl city bikes and day hire"
-description: "Where to rent an e-bike in Ptuj: the free Pecikl city bikes, a day-hire e-bike service that delivers, and the bike shops for repairs."
+seoTitle: "Where to rent an e-bike in Ptuj for a day"
+description: "Need a city bike or an e-bike for a longer trip? Compare the Pecikl scheme with day rentals and delivery options in Ptuj."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -54,7 +54,7 @@ Bike share · free rental · 1 euro registration · regular bikes and e-bikes
 
 Pecikl is Ptuj's city bike system, in the colours of the town's coat of arms. Visit Ptuj says it has 24 regular bikes and 16 e-bikes, that the rental itself is free and that you pay a registration fee of 1 euro. Most of the bikes are available all year.
 
-How it works, according to Visit Ptuj: you register, then log in at the terminal with your username and password. The rental is run through an app, which also shows how many bikes are at each station. The ride ends when you push the bike back into a dock. The name of the app, any time limit and how to register as a visitor are not confirmed yet.
+How it works, according to Visit Ptuj: you register, then log in at the terminal with your username and password. The rental is run through an app, which also shows how many bikes are at each station. The ride ends when you push the bike back into a dock. Check visitor registration and ride limits before choosing the city system.
 
 Stations listed by Visit Ptuj:
 
@@ -75,11 +75,11 @@ E-bike rental · Osojnikova cesta 3, Ptuj · city and mountain e-bikes · delive
 
 Alfa Točka rents e-bikes: city e-bikes and mountain e-bikes for adults and for children aged 10 and over, plus child seats for children up to 4, according to Visit Ptuj. It can deliver the bikes to a place you agree on, and arrange van transport for people and bikes.
 
-That makes it the option for a day in the hills south of Ptuj or on the Drava route. Prices, opening times and the season are not confirmed yet. Book ahead through their website, rentaebike.si.
+That makes it the option for a day in the hills south of Ptuj or on the Drava route. Ask for rates and opening dates when reserving. Book ahead through their website, rentaebike.si.
 
 ## Bike shops for repairs
 
-Our data has three bike shops within about 500 m of the old town. Whether any of them rents bikes is not confirmed yet.
+Our data has three bike shops within about 500 m of the old town. Treat them as shop contacts unless they confirm rentals.
 
 - **Velocenter Ptuj**, Vinarski trg 6: bike shop with repairs. OpenStreetMap lists Monday to Friday from 08:00 to 19:00 and Sunday from 08:00 to 12:00, with no Saturday hours; check before you go.
 - **Bike Ek**, near the old town: bike shop, website bikeek.si.

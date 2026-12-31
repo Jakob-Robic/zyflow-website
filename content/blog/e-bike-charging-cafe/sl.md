@@ -3,8 +3,8 @@ status: published
 translationKey: e-bike-charging-cafe
 slug: polnilnica-za-e-kolesa-v-lokalu
 title: Polnilnica za e-kolesa v lokalu
-seoTitle: "Polnilnica za e-kolesa v lokalu: vtičnica za goste"
-description: "Polnilnica za e-kolesa v kavarni ali gostilni: kaj kolesar prinese s sabo, koliko se baterija napolni med postankom in kam postaviš vtičnico."
+seoTitle: "Kako gostom lokala ponuditi polnjenje e-koles?"
+description: "Poglej, kam namestiti vtičnico, kaj kolesarji prinesejo s seboj in koliko lahko napolnijo baterijo med postankom za kavo."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic
@@ -45,7 +45,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz Boschevih strani o polnjenju in strani Zyflow za podjetja, Zyflow pa ga je preveril po teh virih."
 ---
 
-Polnilnica za e-kolesa je najpreprostejša stvar, ki jo kavarna ali gostilna lahko ponudi kolesarjem, in postanek, okoli katerega kolesar lahko načrtuje dan. Ne potrebuješ polnilne postaje ne pogodbe. Potrebuješ vtičnico, varno mesto za kolo zraven in vrstico v vpisu, da jo kolesarji lahko uporabijo. Tu je, kaj kolesar prinese, koliko se baterija res napolni in kako vse skupaj urediš.
+Za polnjenje e-koles v lokalu gostu že pred prihodom povej, kakšno vtičnico lahko uporabi, ali potrebuje svoj polnilnik in koliko stane polnjenje. Ne potrebuješ polnilne postaje ne pogodbe. Potrebuješ vtičnico, varno mesto za kolo zraven in vrstico v vpisu, da jo kolesarji lahko uporabijo. Tu je, kaj kolesar prinese, koliko se baterija res napolni in kako vse skupaj urediš.
 
 ## Polnilnik ima kolesar s sabo
 
@@ -53,7 +53,7 @@ Baterija e-kolesa se polni s polnilnikom, ki je narejen zanjo. Bosch na primer s
 
 Zate je to poceni: nobene posebne opreme, nič za vzdrževanje. Kolesar potrebuje navadno stensko vtičnico, ki jo doseže s kolesom ali z mize, kamor lahko odloži baterijo.
 
-Kaj narediš: poišči eno ali dve vtičnici ob terasi ali vhodu, ki ju kolesar lahko uporabi, ne da bi kabel vlekel čez prehod.
+Poišči eno ali dve vtičnici ob terasi ali vhodu, ki ju kolesar lahko uporabi, ne da bi kabel vlekel čez prehod.
 
 ## Ob kavi se napolni manj, kot upaš
 
@@ -61,7 +61,7 @@ Bodi pošten glede številk. Z Boschevim standardnim polnilnikom 4 A se baterija
 
 Dvajset minut ob kavi doda malo, dolgo kosilo precej več. To dela zate: kolesar, ki potrebuje pravo polnjenje, ima razlog, da ostane na kosilu.
 
-Kaj narediš: če strežeš kosila, to napiši zraven polnjenja v svojem vpisu. Kolesar, ki načrtuje polnjenje, tako izbere postanek, kjer lahko uro sedi.
+Če strežeš kosila, to napiši zraven polnjenja v svojem vpisu. Kolesar, ki načrtuje polnjenje, tako izbere postanek, kjer lahko uro sedi.
 
 > Polnilnik prinese kolesar. Ti mu daš vtičnico in razlog, da ostane eno uro.
 
@@ -71,13 +71,13 @@ Bosch kolesarjem svetuje polnjenje v suhem prostoru z delujočim javljalnikom di
 
 Če kolesar baterijo sname, je polica v notranjosti blizu točilnega pulta dobra rešitev, saj jo osebje ves čas vidi. Če se baterija polni na kolesu, mora kolo stati blizu vtičnice, na suhem in ne na poti.
 
-Kaj narediš: izberi eno mesto, suho in na očeh osebja, in kolesarju povej, kje je, ko vpraša.
+Izberi eno mesto, suho in na očeh osebja, in kolesarju povej, kje je, ko vpraša.
 
 ## Odloči, kdo jo lahko uporablja
 
 Nekateri polnjenje ponudijo vsakomur, ki se ustavi, drugi samo gostom. Oboje je pošteno. V Zyflowu te korak s kolesarskimi osnovami vpraša po polnjenju in drugih storitvah, pri vsaki pa izbereš "samo naši gostje" ali "vsak kolesar". Ali boš elektriko zaračunal, je tvoja odločitev; cene ti ne predlagamo.
 
-Kaj narediš: napiši eno jasno pravilo, na primer "brezplačno za goste, vprašaj za pultom", in iste besede uporabi v vpisu in pri vratih.
+Napiši eno jasno pravilo, na primer "brezplačno za goste, vprašaj za pultom", in iste besede uporabi v vpisu in pri vratih.
 
 ## Poskrbi, da te kolesarji najdejo
 
@@ -85,7 +85,7 @@ V Zyflowu te kolesarji najdejo na tri načine: z iskanjem, ob poti, ki so jo izb
 
 Če si ob znani poti, jo omeni. Kavarna pri Bledu je blizu Blejčanke, 79 km dolgega kroga s 944 m vzpona, ki ga najdeš na [strani poti](/sl/tours/blejcanka). Kaj kolesarji na tem območju že najdejo, preberi v članku [polnjenje e-koles okoli Bleda](/blog/key:charging-stops-bled), zakaj je polnilnica pred klancem tako pomembna, pa v članku [doseg e-kolesa v hribih](/blog/key:e-bike-range-climbs). Več krajev okoli jezera je na strani [kolesarjenje na Bledu](/sl/kolesarjenje/bled).
 
-Kaj narediš: dodaj svoj lokal, v kolesarskih osnovah označi polnjenje in dodaj fotografijo vtičnice s kolesom zraven.
+Dodaj svoj lokal, v kolesarskih osnovah označi polnjenje in dodaj fotografijo vtičnice s kolesom zraven.
 
 :::faq
 ### Ali moram kupiti polnilnik za e-kolesa?

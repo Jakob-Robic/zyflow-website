@@ -3,8 +3,8 @@ status: published
 translationKey: bike-repair-shops-ljubljana
 slug: kolesarski-servis-ljubljana
 title: Kolesarski servisi v Ljubljani
-seoTitle: "Kolesarski servis Ljubljana: delavnice blizu središča"
-description: "Kolesarski servisi v Ljubljani blizu središča: kdo popravi kolo ali e-kolo, delovni čas, kot je vpisan, in delavnica, kjer kolo popraviš sam."
+seoTitle: "Kje je kolesarski servis blizu središča Ljubljane?"
+description: "Poišči servis v bližini središča Ljubljane. Pred obiskom preveri, koga poklicati in kaj povedati o okvari svojega kolesa."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov o krajih v Zyflow, ki so večinoma iz OpenStreetMap, Zyflow pa ga je preveril po njih."
 ---
 
-Iščeš kolesarski servis v Ljubljani? Kolesarskih trgovin je v mestu veliko, več jih je le kratko vožnjo od starega mesta. Seznam zajema tiste, ki so v naših podatkih najbližje središču, poleg njih pa še delavnico, kjer kolo popraviš sam, in servis za e-kolesa. Delovni čas je tak, kot je vpisan v OpenStreetMap, ki ga urejajo prostovoljci, zato pokliči, preden se odpelješ tja s pokvarjenim kolesom, sploh poleti.
+Če se ti v središču Ljubljane pokvari kolo, najprej pokliči najbližji servis in vprašaj, ali lahko popravilo opravijo še danes. Pri e-kolesu povej tudi znamko pogona. Spodaj so ločeno navedeni servisi, samopostrežna delavnica in možnosti za električna kolesa. Urnike iz OpenStreetMap preveri pri servisu.
 
 Razdalje so zračne, merjene od Prešernovega trga.
 

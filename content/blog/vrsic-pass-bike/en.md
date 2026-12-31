@@ -3,10 +3,10 @@ status: published
 translationKey: vrsic-pass-bike
 slug: vrsic-pass-cycling
 title: Vršič pass by bike
-seoTitle: "Vršič pass cycling: the climb from Kranjska Gora"
-description: "Vršič pass cycling from Kranjska Gora: 12.2 km and 24 hairpins to 1,611 m, the huts on the way, the 2026 traffic rules and the Trenta side."
+seoTitle: "How hard is the Vršič climb from Kranjska Gora?"
+description: "The north side climbs through 24 hairpins in 12.2 km. Find huts on the way and check traffic restrictions before your ride."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the Kranjska Gora tourist board's pages, the Ministry of Infrastructure's Vršič notices and Zyflow place data, and checked against them by Zyflow."
 ---
 
-Vršič pass cycling (often spelled Vrsic) means the climb from Kranjska Gora to 1,611 m, the highest road pass in Slovenia. The tourist board measures the ride at 12.2 km from the town, with 24 hairpins on the Kranjska Gora side. On the other side, 26 more hairpins drop to Trenta and the Soča. Here is how the climb goes, where to stop, and what changed on the pass in 2026.
+From Kranjska Gora, the climb to Vršič Pass covers 12.2 km and 24 hairpins. The summit sits at 1,611 m above sea level. If you continue over the pass, another 26 hairpins descend towards Trenta and the Soča valley.
 
 :::facts
 :::
@@ -61,7 +61,7 @@ Vršič pass cycling (often spelled Vrsic) means the climb from Kranjska Gora to
 - **Traffic.** The whole climb is on a paved road shared with cars and motorbikes, and the tourist board says the top can be busy in the morning in summer. It is narrow and steep in its higher part.
 - **Bike.** A road bike with low gears, or an e-bike. The tourist board lists a rental shop in Kranjska Gora for regular and e-bikes. It also lists sports clothing and a helmet as mandatory.
 - **Layers.** At the top you are above 1,600 m. Pack a jacket for the descent.
-- **Read the climb.** The height gain over 12.2 km is not confirmed yet in our sources; open the climb in Zyflow to see the profile before you go. Our guide to [reading a climb before you ride](/blog/key:read-climb-before-ride) explains what to look for.
+- **Read the climb.** The 1,611 m figure is the altitude at the top. Open the climb in Zyflow to see the height gained from your starting point. Our guide to [reading a climb before you ride](/blog/key:read-climb-before-ride) explains what to look for.
 
 ## Kranjska Gora to Lake Jasna
 
@@ -81,11 +81,11 @@ Most riders turn here and come back the same way. On the descent, watch for cars
 
 The road carries on over the pass to Log in Trenta, with 26 hairpins on the Primorska side. Trenta belongs to the municipality of Bovec. If you ride over, plan the way back: it is a long climb in the other direction.
 
-In the 2026 season a free bus ran across the pass between Kranjska Gora and Bovec from 1 June to 30 September. Whether it carried bikes is not confirmed yet, and the dates for 2027 are not confirmed yet either. Bovec has public e-bike chargers but no repair point in our data; see [cycling around Bovec](/cycling/bovec).
+In the 2026 season a free bus ran across the pass between Kranjska Gora and Bovec from 1 June to 30 September. Check the 2027 timetable and bike policy before relying on this connection. Bovec has public e-bike chargers but no repair point in our data; see [cycling around Bovec](/cycling/bovec).
 
 ## The 2026 traffic rules
 
-The Ministry of Infrastructure put a new traffic regime in place on 15 June 2026. Barriers stand on the Kranjska Gora side after Lake Jasna and on the Trenta side before the turn to the Soča source. Through traffic is free. From 1 September 2026 there is new parking at the top, free until the end of 2026, and entry to it is only possible while spaces are free. For riders this means the same road, but fewer cars stopping at the top. Rules for 2027 are not confirmed yet.
+The Ministry of Infrastructure put a new traffic regime in place on 15 June 2026. Barriers stand on the Kranjska Gora side after Lake Jasna and on the Trenta side before the turn to the Soča source. Through traffic is free. From 1 September 2026 there is new parking at the top, free until the end of 2026, and entry to it is only possible while spaces are free. For riders this means the same road, but fewer cars stopping at the top. Check local notices for any 2027 changes.
 
 ## Where to stop
 
@@ -94,7 +94,12 @@ The Ministry of Infrastructure put a new traffic regime in place on 15 June 2026
 - **Erjavčeva koča, 1,515 m.** Near the top, close to Tonkina koča.
 - **Tičarjev dom, 1,620 m.** On the pass itself.
 
-Opening months for all the huts are not confirmed yet; check before you go. For the other road rides in the valley, see [Kranjska Gora for road cyclists](/blog/key:kranjska-gora-road-cyclists) and our [Kranjska Gora page](/cycling/kranjska-gora).
+Check which huts are open for your dates. For the other road rides in the valley, see [Kranjska Gora for road cyclists](/blog/key:kranjska-gora-road-cyclists) and our [Kranjska Gora page](/cycling/kranjska-gora).
+
+## Further reading
+
+- [Vršič traffic arrangements for 2026](https://www.gov.si/novice/2026-05-28-nov-prometni-rezim-na-prelazu-vrsic-v-sezoni-2026-in-zagotovitev-brezplacnega-javnega-prevoza/)
+- [Promet · Current road conditions](https://www.promet.si/)
 
 :::faq
 ### How long is the Vršič climb by bike?

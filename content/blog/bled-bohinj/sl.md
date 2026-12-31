@@ -3,10 +3,10 @@ status: published
 translationKey: bled-bohinj
 slug: bled-bohinj-kolesarska-steza
 title: "Z Bleda v Bohinj: steza ali cesta?"
-seoTitle: "Kolesarska steza Bled Bohinj: potek, zapore, cesta"
-description: "Nova kolesarska povezava Bled–Bohinj: okoli 28 km ob Savi Bohinjki, večinoma stran od avtomobilov. Kje pelje in kdaj še pride v poštev cesta."
+seoTitle: "Kako z Bleda do Bohinja po novi kolesarski poti?"
+description: "Poglej, kje poteka kolesarska povezava med Bledom in Bohinjem, kdaj pride v poštev cesta in kje pred odhodom preveriti zapore."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,7 +29,7 @@ hero:
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Selo_pri_Bledu_Slovenia_-_Sava_Bohinjka.jpg"
 facts:
   distanceKm: 28
-  difficulty: easy
+  difficulty: lahka
   eat: Gostilnica Štrud'l, Bohinjska Bistrica
   charge: Tri javne polnilnice v Bohinju; GALA IN v Lescah pri Bledu
 sources:
@@ -62,7 +62,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz uradnih novic o novi povezavi, turistične strani Bohinja in Zyflow strani krajev, Zyflow ga je preveril z njimi."
 ---
 
-Z Bleda v Bohinj si s kolesom včasih moral po glavni cesti. Od 15. julija 2026 je tu nova kolesarska steza Bled–Bohinj: okoli 20 km od Bleda do Bohinjske Bistrice, skupaj z obstoječo potjo do Bohinjskega jezera pa okoli 28 km. Večinoma pelje stran od avtomobilov, ob Savi Bohinjki. Kratek odgovor je torej steza. Tu izveš, kje pelje, kaj je bilo prvo poletje zaprto in kdaj še prideš na cesto.
+Z Bleda do Bohinjske Bistrice je po kolesarski poti približno 20 km, do Bohinjskega jezera pa skupno okoli 28 km. Novi odsek ob Savi Bohinjki so odprli 15. julija 2026. Večino poti kolesariš ločeno od avtomobilov, na posameznih odsekih pa še vedno zapelješ na cesto.
 
 :::facts
 :::
@@ -116,6 +116,11 @@ Preberi še: [Polnjenje e-koles okoli Bleda](/blog/key:charging-stops-bled) in [
 
 :::tour-cards blejcanka
 :::
+
+## Uporabne povezave
+
+- [Slovenska turistična organizacija · Kolesarska povezava Bled–Bohinj](https://www.slovenia.info/en/press-centre/news-of-the-tourism-press-agency/39047-one-of-slovenia-s-most-scenic-cycling-routes-now-links-lake-bled-and-lake-bohinj)
+- [Promet · Aktualno stanje na cestah](https://www.promet.si/)
 
 :::faq
 ### Ali obstaja kolesarska steza z Bleda v Bohinj?

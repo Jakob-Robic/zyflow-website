@@ -3,8 +3,8 @@ status: published
 translationKey: coffee-stops-around-trzic
 slug: kava-ob-poti-trzic
 title: Kava ob poti okoli Tržiča
-seoTitle: "Kavarna v Tržiču za kolesarje: kava, gostilne in koče"
-description: "Kje na kavo v Tržiču in na kolesarskih poteh okoli njega: kavarna na glavnem trgu, terase ob cesti, gostilna s parkiriščem za kolesa in dve koči."
+seoTitle: "Kam na kavo med kolesarjenjem okoli Tržiča?"
+description: "Izberi kavarno v mestu, gostilno ob poti ali kočo na vzponu. Poišči postanek za kavo ali kosilo, ki se ujema s tvojo turo."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic
@@ -56,7 +56,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov o krajih v Zyflow, Visit Tržič in Visit Kranj, Zyflow pa ga je preveril po teh virih."
 ---
 
-Iščeš kavarno v Tržiču za postanek na kolesu? Tržič je majhen kraj in mest za kavo je malo, pa še ta so razpršena: ena kavarna na glavnem trgu, dve ob cesti iz mesta, gostilna južno od mesta in planinski koči na vrhu vzponov. Seznam je za vse, ki vozijo [Tržičanko](/sl/tours/trzicanka), 68 km dolg krog iz Kranja, in tržiške poti, ki se vzpenjajo proti Karavankam. Vsi kraji so iz Zyflowovih podatkov o krajih. Delovni čas je tak, kot ga navajata OpenStreetMap ali Planinska zveza, zato ga pred vožnjo preveri.
+Za kavo pred vzponom iz Tržiča se ustavi na glavnem trgu. Če voziš [Tržičanko](/sl/tours/trzicanka), 68 km dolg krog iz Kranja, lahko izbereš tudi postanek ob cesti iz mesta. Za ture v Karavanke sta med predlogi še dve planinski koči. Urnike iz OpenStreetMap in virov Planinske zveze Slovenije pred odhodom preveri pri ponudnikih.
 
 Razdalje so zračne, merjene od Trga svobode.
 

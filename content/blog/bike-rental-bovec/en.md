@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rental-bovec
 slug: bike-rental-bovec
 title: Bike rental in Bovec
-seoTitle: "Bike rental in Bovec: MTB and e-bike hire in Soča"
-description: "Where to rent a mountain bike or e-bike in Bovec: the agencies the Soča Valley tourist board lists, where to get a bike serviced, and what to ask."
+seoTitle: "Where to rent a mountain bike or e-bike in Bovec"
+description: "Planning a ride in the Soča Valley? Find rental options in Bovec and check which bike suits the terrain before you reserve."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -62,7 +62,7 @@ Ledina is on the edge of the centre. Outdoor Galaxy is also on the tourist board
 
 Active Slovenia Travel · Industrijska cona 1 · Sunny Side Cycling · Mala vas 17
 
-Both are listed for rental in Bovec. Sunny Side Cycling is the one with cycling in its name. Which bikes each rents is not confirmed yet.
+Both are listed for rental in Bovec. Sunny Side Cycling is the one with cycling in its name. Ask which models and sizes are available on your date.
 
 ## In Čezsoča
 
@@ -74,7 +74,7 @@ Prijon Sport Center · Čezsoča 12b · Soča Experience · Čezsoča 129 · So�
 
 TOP Rafting · Žaga 151 · Hotel Boka · Žaga 156a
 
-Žaga is down the valley towards Kobarid, about 5 km from Bovec. TOP Rafting is on the tourist board's rental list, and our data lists bike rental at Hotel Boka next door. Whether Hotel Boka rents to non-guests is not confirmed yet.
+Žaga is down the valley towards Kobarid, about 5 km from Bovec. TOP Rafting is on the tourist board's rental list, and our data lists bike rental at Hotel Boka next door. Day visitors should check access with Hotel Boka.
 
 ## Down the valley: Kobarid and Tolmin
 

@@ -3,8 +3,8 @@ status: published
 translationKey: kamnik-bike
 slug: kamnik-s-kolesom
 title: Kamnik s kolesom
-seoTitle: "Kamnik s kolesom: Kamničanka in dolina Kamniške Bistrice"
-description: "Kamnik s kolesom: ravna, 70 km dolga Kamničanka iz Kranja skozi staro mestno jedro Kamnika, pot v dolino Kamniške Bistrice in kje se ustaviš."
+seoTitle: "Kam s kolesom v Kamniku in Kamniški Bistrici?"
+description: "Izberi 70 km dolg krog po Kamničanki iz Kranja ali se zapelji po dolini proti goram. Poišči postanek v Kamniku."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -30,7 +30,7 @@ hero:
 facts:
   distanceKm: 70
   climbM: 254
-  difficulty: easy
+  difficulty: lahka
   bestSeason: apr–okt
   eat: staro mestno jedro Kamnika
 sources:
@@ -52,7 +52,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisov poti Visit Kranj, podatkov Zyflow o krajih in poteh ter s spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Kamnik s kolesom ponuja dve vrsti vožnje: ravno in navkreber. Kamničanka je 70 km dolg krog iz Kranja s samo 254 m vzpona, ki pelje skozi staro mestno jedro Kamnika, pot iz Mekinj pa se 12 km vzpenja proti Kamniški Bistrici in nihalki na Veliko planino. Kamnik leži pod Kamniško-Savinjskimi Alpami, kjer Kamniška Bistrica zapusti gore in priteče na ravnino severno od Ljubljane. Tu je, kako prevoziš obe poti in kje se ustaviš.
+Za daljšo, večinoma ravninsko vožnjo skozi Kamnik izberi Kamničanko, 70 km dolg krog iz Kranja z 254 m vzpona. Za krajšo vožnjo z več klanca se iz Mekinj odpravi na 12 km dolg vzpon proti Kamniški Bistrici.
 
 :::facts
 :::

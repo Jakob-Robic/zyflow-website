@@ -3,8 +3,8 @@ status: published
 translationKey: bike-rental-as-extra-guests
 slug: bike-rental-for-hotel-guests
 title: Bike rental as an extra for guests
-seoTitle: "Bike rental for hotel guests: own fleet or partner"
-description: "Bike rental for hotel guests: when to buy your own bikes, when to work with a local shop, what e-bikes need and the rules your guests ride by."
+seoTitle: "Should your hotel buy bikes or partner with a rental?"
+description: "Compare the work of maintaining your own bikes with arranging rentals through a local shop. Decide what suits your guests and staff."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic
@@ -85,7 +85,7 @@ What to do: write the rides on the rental card itself, with a phone number to ca
 
 ## Check the cover before the first rental
 
-Renting bikes to guests can change what your insurance needs to cover. We have not checked the rules for your business and cannot give advice on it: whether you need extra cover is not confirmed yet and depends on your policy.
+Renting bikes to guests can change what your insurance needs to cover. Check with your insurer whether the policy covers rental bikes and guests using them.
 
 What to do: ask your insurer before the first rental, and write down what the guest signs for.
 

@@ -3,10 +3,10 @@ status: published
 translationKey: prelaz-ljubelj
 slug: ljubelj-pass-by-bike
 title: Ljubelj pass by bike
-seoTitle: "Ljubelj pass by bike from Tržič: climb, traffic, hut"
-description: "The old Ljubelj pass road from Tržič: 26 km there and back, 900 m of climbing, 13 hairpins closed to cars and a hut at the top."
+seoTitle: "What to expect on the old Ljubelj pass climb"
+description: "Plan a 26 km return ride from Tržič. See where the old pass road begins, how to tackle its 13 hairpins and where to rest."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -53,7 +53,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Tržič's route notes and Zyflow route data, and checked against them by Zyflow."
 ---
 
-The Ljubelj pass by bike is a climb from Tržič to the old pass road on the border with Austria: 26 km there and back with 900 m of climbing. The last part follows the old road with its 13 hairpins, closed to cars, to the hut at the top. Here is how the climb goes, where the traffic is and what to know before you go.
+The ride from Tržič to Ljubelj Pass and back covers 26 km with 900 m of climbing. The last stretch follows the old pass road to the hut on the Austrian border. Its 13 hairpins are closed to cars, but the approach shares the road with traffic.
 
 :::facts
 :::
@@ -80,13 +80,13 @@ On an e-bike, this is the part to save the battery for.
 
 ## The hut and the way down
 
-At the top, Koča na Ljubelju is where you rest and eat. Its opening times are not confirmed yet. You are on the border here: the pass road carries on into Austria, but this route turns back.
+At the top, Koča na Ljubelju is where you rest and eat. Confirm the hut’s opening hours before you ride. You are on the border here: the pass road carries on into Austria, but this route turns back.
 
 You come down the same way: partly on the main road and partly on side roads to Lajb, then on the local road back to Tržič.
 
 ## Where to stop
 
-- **Koča na Ljubelju.** The hut at the top and the reason to time the ride for lunch. Opening months and bike parking are not confirmed yet.
+- **Koča na Ljubelju.** The hut at the top and the reason to time the ride for lunch. Ask about seasonal opening and bike parking.
 - **Tržič.** Cafés in the old town, close to the start, for before or after. Brodar is a few minutes from the bus station.
 
 Open the ride in Zyflow to follow the turns off the main road and to see the hut on the map.
@@ -95,6 +95,10 @@ Read next: [Over Ljubelj to Lake Wörthersee](/blog/key:ljubelj-lake-worthersee)
 
 :::tour-cards k35-prelaz-ljubelj
 :::
+
+## Further reading
+
+- [Visit Tržič · Prelaz Ljubelj](https://visit-trzic.com/sl/poti/kolesarske-poti/k35-prelaz-ljubelj)
 
 :::faq
 ### Can you cycle over the Ljubelj pass?

@@ -3,8 +3,8 @@ status: published
 translationKey: slovenian-coast-bike
 slug: slovenian-coast-cycling
 title: The Slovenian coast by bike
-seoTitle: "Slovenian coast cycling: Koper to Piran and Sečovlje"
-description: "Slovenian coast cycling from Koper to Piran: the 29 km Koper–Sečovlje route with 90 m of climbing, the Parenzana beside the sea and where to stop."
+seoTitle: "How to cycle from Koper to Piran and Sečovlje"
+description: "The 29 km coastal ride to Sečovlje includes about 90 m of climbing. See where to follow the Parenzana and turn off for Piran."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -107,7 +107,7 @@ On the Challenge of Istria loop, Karjola cooks Istrian dishes 4 m from the route
 - **Avtokamp Strunjan.** A campsite in Strunjan Bay, 97 m from the coast route.
 - **Hotel Barbara, Fiesa.** A beach hotel 24 m from the coffee loop.
 
-Whether these places have a locked bike room is not confirmed yet. Ask when you book.
+Ask each host about locked bike storage before booking. Ask when you book.
 
 :::faq
 ### Can you cycle from Koper to Piran?

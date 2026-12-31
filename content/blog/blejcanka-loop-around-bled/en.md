@@ -3,10 +3,10 @@ status: published
 translationKey: blejcanka-loop-around-bled
 slug: blejcanka-bled-cycling-loop
 title: "Blejčanka: from Kranj around Lake Bled"
-seoTitle: "Bled cycling loop from Kranj: the Blejčanka day ride"
-description: "Blejčanka is a Bled cycling loop from Kranj: over Jamnik to Kropa, all the way round Lake Bled, then home through Radovljica's old town."
+seoTitle: "How to ride the Blejčanka loop from Kranj to Bled"
+description: "Allow a day for this 79 km loop via Jamnik, Kropa and Lake Bled. Check the climbs and choose a stop before returning through Radovljica."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -55,7 +55,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Visit Kranj's route notes and Zyflow route and town data, and checked against them by Zyflow."
 ---
 
-[Blejčanka](/tours/blejcanka) is the Bled cycling loop for riders who start in Kranj. It climbs over Jamnik to the iron-forging village of Kropa, rides all the way round Lake Bled and comes home through the old town of Radovljica. Our route page gives 79 km and 944 m of climbing, the longest of the Kranj loops. Here is how the day goes, and where to eat and charge on the way.
+[Blejčanka](/tours/blejcanka) is a full day from Kranj with 79 km of riding and 944 m of climbing. The circuit around Lake Bled is just one part of the day. First you climb over Jamnik and descend to the ironworking village of Kropa. After the lake you return through Radovljica’s old town.
 
 :::facts
 :::
@@ -78,7 +78,7 @@ The descent drops into Kropa, a centre of decorative ironwork since the 14th cen
 
 From Kropa you ride on to Lancovo, where the Sava Dolinka and the Sava Bohinjka meet, then climb to Bodešče and reach Bled with views ahead.
 
-At Bled the route follows the whole shore of the lake, with the island in the middle and the castle on its cliff above. This is the natural place for a long stop. If you only want to ride round the lake, the distance of the shore road is not confirmed yet in our sources; open it in Zyflow to measure it.
+At Bled the route follows the whole shore of the lake, with the island in the middle and the castle on its cliff above. This is the natural place for a long stop. For a shorter ride, start in Bled and plot just the lakeside section in Zyflow.
 
 ## Radovljica and home
 
@@ -105,9 +105,13 @@ Hours are from our town pages, checked 17 November 2026; check again in season. 
 :::tour-cards blejcanka trzicanka
 :::
 
+## Further reading
+
+- [Visit Kranj · Blejčanka](https://www.visitkranj.com/aktivni-oddih/kranjska-kolesarska-roza/blejcanka/)
+
 :::faq
 ### Is there a cycling loop around Lake Bled?
-Yes, you can ride the whole shore. Blejčanka includes it as part of a 79 km day from Kranj; the length of the shore road on its own is not confirmed yet in our sources.
+Yes, you can ride the whole shore. The 79 km figure includes the outward and return legs between Kranj and Bled.
 ### How hard is Blejčanka?
 It is rated intermediate: 79 km with 944 m of climbing. The first climb, over Jamnik, comes early.
 ### Where can I charge an e-bike on the Bled loop?

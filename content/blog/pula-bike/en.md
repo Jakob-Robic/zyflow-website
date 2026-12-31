@@ -3,8 +3,8 @@ status: published
 translationKey: pula-bike
 slug: pula-cycling
 title: Pula by bike
-seoTitle: "Pula cycling: the end of EuroVelo 9 and Kamenjak"
-description: "Pula cycling from the last 15 km of EuroVelo 9 to the Roman Arena by EuroVelo 8, with bike shops, water and where to sleep near the route."
+seoTitle: "Where to cycle in Pula after EuroVelo 9"
+description: "Follow the final 15 km into Pula and find the Roman Arena. See where to refill, get bike repairs and continue towards Kamenjak."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic
@@ -56,12 +56,12 @@ Pula cycling starts or ends with a big ride. The city is the southern end of Eur
 - **The line.** On our [EuroVelo 9 in Istria](/tours/eurovelo-9-istria) page, Vodnjan comes at kilometre 110 and the route finishes in Pula at kilometre 125. If you ride the whole route from Buje, you have about 1,040 m of climbing behind you, over a high point of 436 m near Pazin. Our post on [EuroVelo 9 through Istria](/blog/key:eurovelo-9-through-istria) covers the full ride.
 - **The terrain.** The Istria Tourist Board says South Istria has the less difficult bike sections. Pula itself sits at 30 m.
 - **Water.** Pula has 11 public water points in our data, but only three are within 150 m of a signed route. Fill up when you can.
-- **E-bike.** One public charger in Pula is marked for bikes. Its plug type is not confirmed yet.
+- **E-bike.** One public charger in Pula is marked for bikes. Check connector compatibility before relying on it.
 - **Season.** Not confirmed yet for this ride.
 
 ## Vodnjan to Pula on EuroVelo 9
 
-The last stretch runs south from Vodnjan, where the tourist board counts over 120 km of marked trails among the olive groves. Stancija Guran, a stay in Vodnjan, is about 270 m from the route at kilometre 111. The final 4 km lie inside Pula. The climb on this stretch alone is not confirmed yet.
+The last stretch runs south from Vodnjan, where the tourist board counts over 120 km of marked trails among the olive groves. Stancija Guran, a stay in Vodnjan, is about 270 m from the route at kilometre 111. The final 4 km lie inside Pula. Read the profile for your chosen stretch separately.
 
 ## Around the Arena on EuroVelo 8
 
@@ -69,9 +69,9 @@ In town you ride EuroVelo 8, which runs for 11 km through Pula. The Roman past i
 
 ## Out to Kamenjak and Brijuni
 
-South of Pula, the tourist board names Cape Kamenjak in Premantura, a protected landscape, as a starting point for cyclists, with rides through Medulin. Rules for bikes inside the protected area are not confirmed yet; read the signs at the entrance.
+South of Pula, the tourist board names Cape Kamenjak in Premantura, a protected landscape, as a starting point for cyclists, with rides through Medulin. Check the signs at the entrance before riding in the protected area.
 
-Great Brijun has its own 13 km local route in our data, almost flat. How you reach the island with a bike is not confirmed yet. Further north, the local route A three thousand year history runs 38 km from Bale to Vodnjan with about 170 m of climbing.
+Great Brijun has its own 13 km local route in our data, almost flat. Confirm bike carriage with the boat operator before planning an island ride. Further north, the local route A three thousand year history runs 38 km from Bale to Vodnjan with about 170 m of climbing.
 
 ## Bike shops and repairs
 

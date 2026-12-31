@@ -2,8 +2,8 @@
 status: published
 slug: s-kolesom-z-vlakom
 question: Kako vzeti kolo na vlak?
-seoTitle: "S kolesom z vlakom: doma, v Avstrijo in Italijo"
-description: Na vlakih SŽ kolo potuje za 3 €. Na EuroCity vlakih v Avstrijo potrebuješ rezervacijo zanj. Kaj rezervirati, kje in kdaj.
+seoTitle: "Kako s kolesom na vlak v Sloveniji in čez mejo"
+description: "Preveri cene prevoza koles na vlakih po Sloveniji ter povezave z Avstrijo in Italijo. Poglej, kdaj moraš rezervirati prostor za kolo."
 answer: >-
   Poišči vlak s simbolom kolesa, naloži kolo in osebju na vlaku plačaj 3 €
   doplačila. Greš čez mejo? Iz Ljubljane vozijo direktni vlaki v Beljak,
@@ -77,9 +77,11 @@ Dobro je vedeti, še preden stopiš na peron:
 - Nagibni vlak ICS med Mariborom in Ljubljano koles ne prevaža.
 - Nadomestni avtobusi tudi ne.
 
+[Po Gorenjski s kolesom, nazaj z vlakom](/sl/blog/kolo-na-vlaku-gorenjska).
+
 ## V Avstrijo
 
-Iz Ljubljane vsak dan vozi šest direktnih vlakov v Beljak, trije v Gradec in
+Iz [Ljubljane](/sl/kolesarjenje/ljubljana) vsak dan vozi šest direktnih vlakov v [Beljak](/sl/kolesarjenje/avstrija/beljak), trije v Gradec in
 EuroCity na Dunaj.
 
 Na vlakih EuroCity, Railjet in Nightjet potrebuje kolo svojo vozovnico in

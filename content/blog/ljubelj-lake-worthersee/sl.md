@@ -3,8 +3,8 @@ status: published
 translationKey: ljubelj-lake-worthersee
 slug: ljubelj-vrbsko-jezero-s-kolesom
 title: Čez Ljubelj do Vrbskega jezera
-seoTitle: "Ljubelj in Vrbsko jezero s kolesom: 2 dni iz Tržiča"
-description: "Čez Ljubelj do Vrbskega jezera s kolesom: po stari cesti iz Tržiča na prelaz, v Borovlje in Celovec, nato ob jezeru do Vrbe. Okoli 61 km."
+seoTitle: "V dveh dneh s kolesom iz Tržiča do Vrbskega jezera"
+description: "Po stari cesti se povzpni na Ljubelj in se spusti proti Borovljam in Celovcu. Drugi dan načrtuj vožnjo ob jezeru do Vrbe."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic
@@ -53,7 +53,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Tržič, podatkov Zyflow o krajih in poteh ter vodnika Zyflow o vlaku, Zyflow pa ga je preveril z njimi."
 ---
 
-Čez Ljubelj do Vrbskega jezera s kolesom je dvodnevni prehod z Gorenjske na avstrijsko Koroško. Iz Tržiča se vzpneš po stari ljubeljski cesti, zaprti za avtomobile, prečkaš Karavanke, se spustiš v Borovlje (Ferlach) in po poti Loiblweg pripelješ v Celovec ob jezeru. Drugi dan slediš južni obali Vrbskega jezera do Vrbe (Velden). Skupaj je okoli 61 km, skoraj vse težko delo, okoli 900 m vzpona, pa je v prvih 13 km.
+Za kolesarjenje iz Tržiča čez Ljubelj do Vrbskega jezera na avstrijskem Koroškem si vzemi dva dni. Iz Tržiča se vzpneš po stari ljubeljski cesti, zaprti za avtomobile, prečkaš Karavanke, se spustiš v Borovlje (Ferlach) in po poti Loiblweg pripelješ v Celovec ob jezeru. Drugi dan slediš južni obali Vrbskega jezera do Vrbe (Velden). Skupaj je okoli 61 km, skoraj vse težko delo, okoli 900 m vzpona, pa je v prvih 13 km.
 
 :::facts
 :::

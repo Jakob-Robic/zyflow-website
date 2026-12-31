@@ -3,8 +3,8 @@ status: published
 translationKey: soca-valley-bike
 slug: cycling-soca-valley
 title: The Soča valley by bike
-seoTitle: "Soča valley cycling: Bovec, Kobarid and Tolmin by bike"
-description: "Soča valley cycling from Bovec to Nova Gorica: the Bimobis road route through Kobarid and Tolmin, the flat river path to Solkan and where to stop."
+seoTitle: "Where to cycle in the Soča Valley from Bovec"
+description: "Compare rides through Kobarid and Tolmin with flatter riverside sections. See where the Bimobis route continues towards Nova Gorica."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -60,7 +60,7 @@ Soča valley cycling follows the river from Bovec in the Julian Alps down to Nov
 - **Water.** Easy. Kobarid has 13 public water points and Tolmin 14 within 150 m of a signed route.
 - **Repairs.** Bovec has no public repair stand. Positive Sport in Kobarid is the nearest bike shop, 12.6 km down the valley. Tolmin has two shops, VEB Company and Špica Šport Tolmin.
 - **E-bikes.** Bovec and Kobarid each have five public chargers, Tolmin two.
-- **Distance.** The 36 km in the data strip are the Bimobis kilometres inside Kobarid and Tolmin. The road from Bovec to Kobarid is not a signed route in our data, and its length is not confirmed yet.
+- **Distance.** The 36 km in the data strip are the Bimobis kilometres inside Kobarid and Tolmin. Plot the Bovec–Kobarid road separately as our map doesn’t show it as a signed route.
 
 ## Bovec: the top of the valley
 

@@ -3,8 +3,8 @@ status: published
 translationKey: first-rides-kids-gorenjska
 slug: family-cycling-gorenjska
 title: First rides with kids in Gorenjska
-seoTitle: "Family cycling in Slovenia: first rides in Gorenjska"
-description: "Family cycling in Gorenjska: three easy first rides with children, from a 10 km loop at Križe to the Sava valley path, plus the rules for kids."
+seoTitle: "Three easy family bike rides in Gorenjska"
+description: "Try a 10 km loop from Križe or a gentle ride in the Sava valley. Compare three routes for a first cycling trip with children."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic
@@ -62,7 +62,7 @@ Slovenia sets clear ages for children on bikes. The Traffic Safety Agency (AVP) 
 - **Under 14 without the exam:** only with an adult aged 18 or over.
 - **Helmets:** every rider under 18 must wear one, and so must children riding as passengers on a bike.
 
-Whether a visiting child's cycling certificate from home counts here is not confirmed yet, so ride next to children under 14 whenever there is traffic. Our post on [Slovenian road rules](/blog/key:cycling-rules-slovenia) covers the rest.
+Verify recognition of a foreign cycling certificate before allowing a visiting child under 14 to ride independently in traffic. Our post on [Slovenian road rules](/blog/key:cycling-rules-slovenia) covers the rest.
 
 What to do: pack a helmet for every child, and plan rides where the road stretches are short and quiet.
 
@@ -88,7 +88,7 @@ Good for: older children and teenagers on gravel or mountain bikes. See [Udin bo
 
 ## Ride 3: down the Sava valley
 
-The [Rateče to Ljubljana cycle route](/tours/d2-ratece-ljubljana) runs 96 km along the Sava, downhill nearly all the way after the first kilometre. You do not ride all of it with children. Pick a short stretch near [Kranjska Gora](/cycling/kranjska-gora), ride with the valley, and turn back while everyone still has legs, or arrange a pick-up at the far end. How much of each stretch is separate from traffic is not confirmed yet, so check the line in the app before you choose. Our post on [Kranjska Gora by bike](/blog/key:kranjska-gora-routes) describes the valley path.
+The [Rateče to Ljubljana cycle route](/tours/d2-ratece-ljubljana) runs 96 km along the Sava, downhill nearly all the way after the first kilometre. You do not ride all of it with children. Pick a short stretch near [Kranjska Gora](/cycling/kranjska-gora), ride with the valley, and turn back while everyone still has legs, or arrange a pick-up at the far end. Check every road crossing and shared section before choosing a family ride. Our post on [Kranjska Gora by bike](/blog/key:kranjska-gora-routes) describes the valley path.
 
 Good for: a family with a trailer, a child seat or young riders who are not yet ready for climbs.
 

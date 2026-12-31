@@ -3,10 +3,10 @@ status: published
 translationKey: trzic-jezersko
 slug: trzic-jezersko-s-kolesom
 title: Iz Tržiča na Jezersko v enem dnevu
-seoTitle: "Iz Tržiča na Jezersko s kolesom: gozdna pot ob meji"
-description: "S Tržiča na Jezersko z gorskim kolesom: 28 km v eno smer po gozdnih cestah, vzpon do okoli 1.560 m ob meji in prevoz domov."
+seoTitle: "Je gozdna pot iz Tržiča na Jezersko prevozna?"
+description: "Visit Tržič je opozoril na podrto drevje. Pred 28 km dolgo enosmerno turo preveri najnovejše obvestilo in uredi prevoz za vrnitev."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -28,8 +28,8 @@ hero:
 facts:
   distanceKm: 28
   climbM: 1299
-  difficulty: hard
-  bestSeason: Apr–Oct
+  difficulty: zahtevna
+  bestSeason: april–oktober
   eat: Gostišče Kanonir, blizu cilja
 sources:
   - kind: desk-checked
@@ -55,14 +55,14 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Tržič, našega GPX poti in Zyflow krajev, Zyflow ga je preveril z njimi."
 ---
 
-Pot Tržič–Jezersko s kolesom te iz ene doline pripelje v drugo po gozdnih cestah: 28 km v eno smer, z dolgim vzponom na sedlo tik ob avstrijski meji in spustom mimo ostankov karavle Pečovnik na Spodnje Jezersko. Visit Tržič jo vodi kot gorsko-kolesarsko pot, mestoma zelo zahtevno. Konča se na Jezerskem, ne v Tržiču, zato je pot domov del načrta.
+**Pozor, podrto drevje na poti.** Ob preverjanju 18. decembra 2026 je [Visit Tržič](https://visit-trzic.com/sl/poti/kolesarske-poti/k16-trzic-jezersko) odsvetoval prehod. Pred načrtovanjem preveri aktualno obvestilo. Dokler opozorilo velja, izberi drugo turo.
 
 :::facts
 :::
 
-## Najprej preveri pot
+## Kam vodi pot na Jezersko?
 
-Visit Tržič na strani te poti piše, da je zaradi podrtega drevja trenutno težko prehodna, in prehod odsvetuje (prebrano 18. decembra 2026). Kdaj bo pot spet prosta, še ni potrjeno. Preden načrtuješ dan, preberi njihovo stran in ne računaj, da prideš skozi, dokler opozorilo ne izgine.
+Zahtevna gorskokolesarska pot iz Tržiča do Spodnjega Jezerskega meri 28 km v eno smer. Po gozdnih cestah se vzpneš do sedla ob avstrijski meji in se mimo ostankov karavle Pečovnik spustiš na Jezersko. Za vrnitev v Tržič si vnaprej uredi prevoz.
 
 ## Preden greš
 
@@ -109,7 +109,7 @@ Preberi še: [Čez Jezerski vrh v Avstrijo](/blog/key:jezerski-vrh-austria) in [
 
 :::faq
 ### Ali se da s kolesom iz Tržiča na Jezersko?
-Da, z gorskim kolesom, a Visit Tržič trenutno odsvetuje prehod, ker pot zapira podrto drevje. Pred odhodom preveri njihovo stran.
+Visit Tržič je ob preverjanju 18. decembra 2026 prehod odsvetoval zaradi podrtega drevja. Pred odhodom preveri zadnje obvestilo o prehodnosti poti.
 ### Kako dolga je tura Tržič–Jezersko?
 Okoli 28 km v eno smer. Visit Tržič navaja 1.100 m vzpona in okoli tri ure in pol, naš GPX izmeri 1.299 m.
 ### Kako se vrnem v Tržič?

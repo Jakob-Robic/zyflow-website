@@ -3,10 +3,10 @@ status: published
 translationKey: jezerski-vrh-austria
 slug: jezerski-vrh-by-bike
 title: "Jezerski vrh: over into Austria"
-seoTitle: "Jezerski vrh by bike: the old border and Ankova"
-description: "Jezerski vrh by bike from Zgornje Jezersko: 18.2 km and 457 m to the old border crossing with Austria and on to Ankova planina."
+seoTitle: "Does the ride to Jezerski vrh cross into Austria?"
+description: "Follow the 18.2 km ride from Zgornje Jezersko to the old border crossing. See where to turn towards Ankova planina."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -57,7 +57,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from TIC Jezersko's route notes and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
-Jezerski vrh by bike is the climb from Zgornje Jezersko to the saddle on the Austrian border, where the old crossing still stands. The Jezersko loop goes 18.2 km with 457 m of climbing: up the road to the border, a short steep climb beside it to Ankova planina, and back down past St Andrew's church and Planšarsko jezero. Here is how the ride goes, and what to know if you want to carry on into Austria.
+The 18.2 km Jezerski vrh loop reaches the old Austrian border crossing and returns to Zgornje Jezersko without continuing into Austria. Allow for 457 m of climbing, including the short, steep section to Ankova planina. The descent passes St Andrew’s church and Planšarsko jezero.
 
 :::facts
 :::
@@ -74,13 +74,13 @@ Jezerski vrh by bike is the climb from Zgornje Jezersko to the saddle on the Aus
 
 You leave Zgornje Jezersko and pass Jezerska slatina early on. The road up to the border is the one road cyclists come for: a steady climb on asphalt. On the way up there is a viewpoint with a panorama board, a good place to stop.
 
-At the top is the former border crossing, with the Slovenian and the Austrian border buildings still standing. Seebergstüberl, a restaurant right by the crossing, is in our places. Its opening times are not confirmed yet.
+At the top is the former border crossing, with the Slovenian and the Austrian border buildings still standing. Seebergstüberl, a restaurant right by the crossing, is in our places. Check the hours before planning lunch here.
 
 ## Over into Austria
 
 Jezerski vrh is one of three road passes that cross the Karavanke between Austria and Gorenjska; the others are Ljubelj and Korensko sedlo. The road carries on over the saddle and down the Austrian side.
 
-The loop does not. Where the road goes on into Austria, the Jezersko route turns left between the two border buildings. If you do ride down the other side, remember that every metre you descend is a metre to climb back, unless you plan a different way home. Our Austrian-side information for this pass is not confirmed yet: distances, gradients and stops beyond the border are not in our sources. For a cross-border day that is covered, see [over Ljubelj to Lake Wörthersee](/blog/key:ljubelj-lake-worthersee).
+The loop does not. Where the road goes on into Austria, the Jezersko route turns left between the two border buildings. If you do ride down the other side, remember that every metre you descend is a metre to climb back, unless you plan a different way home. The distances, gradients and stops below cover only the Slovenian side of the pass. For a cross-border day that is covered, see [over Ljubelj to Lake Wörthersee](/blog/key:ljubelj-lake-worthersee).
 
 ## Ankova planina
 
@@ -94,15 +94,21 @@ Jenkova kasarna, an ethnographic museum, is also right by the line.
 
 ## Where to stop
 
-- **Seebergstüberl.** At the old crossing on the saddle. Opening times are not confirmed yet.
-- **Šenkova domačija.** A tourist farm on the way back, with a campsite; marked bike-friendly in our data. Opening times are not confirmed yet.
+Check opening hours before choosing a lunch stop, particularly at the border.
+
+- **Seebergstüberl.** At the old crossing on the saddle.
+- **Šenkova domačija.** A tourist farm on the way back, with a campsite; marked bike-friendly in our data.
 - **Gostišče Jezersko.** By Planšarsko jezero, near the end. A public e-bike charger and a repair stand are next to it.
-- **Kočna.** An inn and pizzeria in Zgornje Jezersko, by the start. Opening times are not confirmed yet.
+- **Kočna.** An inn and pizzeria in Zgornje Jezersko, by the start.
 
 Staying for a weekend? Pair it with the [Ravenska Kočna ride](/tours/ravenska-kocna) or [Mali vrh](/tours/mali-vrh). Coming from Tržič, [Tržič to Jezersko](/blog/key:trzic-jezersko) crosses on forest roads, and from Kranj the [Jezerjanka](/tours/jezerjanka) loop is 76 km with 603 m of climbing. More in [cycling in Gorenjska](/cycling/gorenjska).
 
 :::tour-cards jezerski-vrh ravenska-kocna
 :::
+
+## Further reading
+
+- [TIC Jezersko / jezersko.info · Jezerski vrh – Ankova planina](https://www.jezersko.info/jezerska-kolesarska-pot.html)
 
 :::faq
 ### How hard is Jezerski vrh by bike?
@@ -110,7 +116,7 @@ The Jezersko loop is 18.2 km with 457 m of climbing, rated intermediate. The roa
 ### Can I cycle from Jezersko into Austria?
 Yes. Jezerski vrh is one of three road passes over the Karavanke, and the road carries on into Austria. The signed Jezersko loop turns at the old border crossing.
 ### Is there food at Jezerski vrh?
-Seebergstüberl is a restaurant at the old crossing. Its opening times are not confirmed yet.
+Seebergstüberl is a restaurant at the old crossing.
 ### Can I charge an e-bike in Jezersko?
 Yes. There is a public charger by Gostišče Jezersko at Planšarsko jezero, at the end of the loop.
 :::

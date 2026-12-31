@@ -3,8 +3,8 @@ status: published
 translationKey: advertise-cyclists
 slug: advertise-to-cyclists
 title: Where to advertise to cyclists
-seoTitle: "Advertise to cyclists: five places riders really look"
-description: "Where to advertise to cyclists without a big budget: the apps riders plan in, the routes they ride, labels, your own website and your front door."
+seoTitle: "Where to advertise to cyclists"
+description: "Reach riders while they plan their next trip. Compare five places to promote your business and decide where to list it first."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic
@@ -49,7 +49,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the Zyflow for Businesses pages, ADFC Bett+Bike's host page and Zyflow route data, and checked against them by Zyflow."
 ---
 
-If you want to advertise to cyclists, start where they make their choices, not where ads are cheapest. A rider decides on a coffee stop, a lunch or a bed while planning the ride, and then rides past everything else. The places that get chosen are the ones that show up in that plan with a clear reason: a bike rack, a socket, a pump. Here are five places to be seen, roughly in the order riders meet them.
+To reach cyclists planning a ride, show how far your business is from a signed route, when it’s open and what you offer riders. A café might list a bike rack and a socket. A guesthouse could show where bikes stay overnight. Use those details consistently across the five channels below.
 
 ## 1. In the apps riders plan with
 

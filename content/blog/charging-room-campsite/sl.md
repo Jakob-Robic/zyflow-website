@@ -3,8 +3,8 @@ status: published
 translationKey: charging-room-campsite
 slug: polnjenje-e-kolesa-v-hotelu
 title: Baterija v sobi ali v kampu
-seoTitle: "Polnjenje e-kolesa v hotelu ali kampu: kje in kako varno"
-description: "Polnjenje e-kolesa v hotelski sobi ali v kampu: kaj vprašaš gostitelja, kje polniš in katera varnostna pravila za baterijo navaja Bosch."
+seoTitle: "Ali lahko baterijo e-kolesa polniš v hotelski sobi?"
+description: "Pred priklopom vprašaj gostitelja. Preveri, kako se v hotelu ali kampu dogovoriti za primerno mesto za polnjenje baterije."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic
@@ -44,7 +44,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz Boschevih nasvetov za baterije, strani Zyflow za prenočišča in podatkov o krajih v Zyflow, Zyflow pa ga je z njimi preveril."
 ---
 
-Ali je polnjenje e-kolesa v hotelski sobi dovoljeno? To je odvisno od gostitelja in sobe: nekatera prenočišča imajo kolesarnico z vtičnicami, nekateri gostitelji pa raje vidijo, da polniš tam, kjer oni določijo. V kampu se vprašanje spet spremeni, ker elektrika na parceli še ni varen kraj za polnjenje. Tu izveš, kaj vprašaš pred rezervacijo in kako polniš tam, kjer spiš, brez tveganja.
+Baterijo e-kolesa v hotelski sobi polni le z dovoljenjem gostitelja. Že ob rezervaciji vprašaj, kje je predvideno polnjenje, ali je vtičnica dostopna ponoči in ali moraš prinesti svoj polnilnik. V kampu ta vprašanja naslovi na recepcijo.
 
 ## Vprašaj pred rezervacijo
 
@@ -56,7 +56,7 @@ Kadar opis tega ne pove, vprašaj. Tri vprašanja zadoščajo:
 - Če ne, ali lahko baterijo polnim v sobi?
 - V kampu: ali imate pokrit prostor z vtičnico in ali je elektrika na parceli vključena?
 
-Kaj narediš: vprašanja zapiši v sporočilo ob rezervaciji, da imaš odgovor ob prihodu črno na belem.
+Vprašanja zapiši v sporočilo ob rezervaciji, da imaš odgovor ob prihodu črno na belem.
 
 > Kje polniti, vprašaj pred rezervacijo, ne ob devetih zvečer na recepciji.
 
@@ -71,7 +71,7 @@ Boschevi nasveti za baterije določajo, kje naj se baterija polni, in se berejo 
 
 Na tleh, stran od postelje in zaves, blizu vrat, je smiselno mesto v sobi. Tega Bosch ne predpisuje, zato je to naš nasvet, ne njihov.
 
-Kaj narediš: polni zgodaj zvečer, ko se tuširaš in počivaš, in odklopi pred večerjo.
+Polni zgodaj zvečer, ko se tuširaš in počivaš, in odklopi pred večerjo.
 
 ## V kampu
 
@@ -79,7 +79,7 @@ Kamp doda vreme. Bosch zahteva suh prostor, zato vtičnica na parceli na prostem
 
 Pomembna je tudi vročina. Bosch svetuje, da baterijo varuješ pred močnim soncem in kolo v vročih dneh parkiraš v senci, zato ga ne puščaj vse popoldne na soncu. Za kampe na daljši turi poglej [kampe za kolesarje ob Savi](/blog/key:campsites-cyclists-sava).
 
-Kaj narediš: v kampu vprašaj, kje polnijo kolesarji z e-kolesi, in polni pod streho.
+V kampu vprašaj, kje polnijo kolesarji z e-kolesi, in polni pod streho.
 
 ## Na poti z baterijo
 
@@ -87,7 +87,7 @@ Kaj narediš: v kampu vprašaj, kje polnijo kolesarji z e-kolesi, in polni pod s
 
 Med potovanji Bosch za hrambo baterije svetuje napolnjenost od 30 do 60 %, v zračnem prostoru z javljalnikom dima, pri 0 do 20 °C.
 
-Kaj narediš: prispej s tretjino baterije in jo napolni prvi večer, ko razpakiraš.
+Prispej s tretjino baterije in jo napolni prvi večer, ko razpakiraš.
 
 ## Za gostitelje
 

@@ -3,8 +3,8 @@ status: published
 translationKey: karst-bike
 slug: karst-cycling-sezana
 title: The Karst by bike
-seoTitle: "Karst cycling in Slovenia: Sežana loops, caves and stops"
-description: "Karst cycling from Sežana: four short GEOMOB routes to Komen and its villages, the Jakobova pot through Tomaj and Dutovlje, and where to eat and stay."
+seoTitle: "Four short cycling routes from Sežana on the Karst"
+description: "Compare four GEOMOB rides towards Komen and nearby villages. See where to join Jakobova pot and stop for a break."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -60,7 +60,7 @@ Karst cycling in Slovenia means quiet roads between stone villages, teran vineya
 - **Water.** Fill up whenever you pass water. Only 7 of Sežana's public water points are within 150 m of a signed route.
 - **Repairs.** Sežana has five public repair stands and three bike shops: AP Bike, Core Riding and Mathitech Bike Center Sežana. AP Bike is about 250 m from the end of the GEOMOB routes in town.
 - **E-bikes.** Sežana has eight public chargers. One is 188 m from where the GEOMOB routes reach town.
-- **Season.** The best months for the Karst are not confirmed yet in our data. For Slovenia in general, see [the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia).
+- **Season.** Check the forecast and opening dates of your planned stops before choosing a weekend. For Slovenia in general, see [the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia).
 
 ## The four GEOMOB routes
 
@@ -81,7 +81,7 @@ In Dutovlje, Gostilna Ukmar is 61 m from the route: home cooking, game, grill an
 
 ## Caves and detours
 
-The Karst is best underground. Vilenica Cave near Lokev, one of the oldest show caves in Europe, is 5 km from the GEOMOB route to Komen. The Karst Living Museum, a nature trail that explains the karst landscape, is 1.3 km from the same route. Jama Malanca and Golokratna Cave are 2.9 km and 3.4 km away. Opening times for the caves are not confirmed yet, so check before you ride.
+The Karst is best underground. Vilenica Cave near Lokev, one of the oldest show caves in Europe, is 5 km from the GEOMOB route to Komen. The Karst Living Museum, a nature trail that explains the karst landscape, is 1.3 km from the same route. Jama Malanca and Golokratna Cave are 2.9 km and 3.4 km away. Check cave visiting times before setting off.
 
 ## Where to stop
 
@@ -98,7 +98,7 @@ The Karst is best underground. Vilenica Cave near Lokev, one of the oldest show 
 - **Hotel Grahor, Sežana.** A garni hotel with 16 rooms, about 830 m from the Komen route.
 - **Brajda, Štorje.** A farm with a campsite of 20 pitches, 5 km from Sežana.
 
-Whether these places have a locked bike room is not confirmed yet. Ask when you book.
+Confirm locked bike storage directly with the host. Ask when you book.
 
 ## On to the sea or Brda
 

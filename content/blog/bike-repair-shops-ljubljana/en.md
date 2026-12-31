@@ -3,8 +3,8 @@ status: published
 translationKey: bike-repair-shops-ljubljana
 slug: bike-repair-ljubljana
 title: Bike repair shops in Ljubljana
-seoTitle: "Bike repair in Ljubljana: workshops near the centre"
-description: "Bike repair shops in Ljubljana close to the centre: who services bikes and e-bikes, opening hours as listed, and a do-it-yourself workshop."
+seoTitle: "Where to get a bike repaired in central Ljubljana"
+description: "Find bike workshops near Ljubljana city centre. Check who to call and what to ask before taking your bike in for a repair."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -78,13 +78,13 @@ A workshop where you fix your own bike with their tools. OpenStreetMap lists it 
 
 Bike shop · Poljanski nasip 42 · about 1.2 km from the centre
 
-On the Ljubljanica embankment east of the centre. OpenStreetMap lists split hours: Monday and Wednesday from 09:00 to 12:00 and 16:00 to 19:00, Tuesday and Thursday from 09:00 to 15:00, Friday from 09:00 to 12:00. Website fixie.si. Whether it services all types of bike is not confirmed yet.
+On the Ljubljanica embankment east of the centre. OpenStreetMap lists split hours: Monday and Wednesday from 09:00 to 12:00 and 16:00 to 19:00, Tuesday and Thursday from 09:00 to 15:00, Friday from 09:00 to 12:00. Website fixie.si. Check that the mechanic handles your bike type.
 
 ## Servis Podhod
 
 Repair · near the railway station · about 1.1 km from the centre
 
-Listed with repairs in our data, near the station underpass, so worth knowing if you arrive by train with a problem. Opening hours are not confirmed yet, and the entry was last checked in July 2023.
+Listed with repairs in our data, near the station underpass, so worth knowing if you arrive by train with a problem. This entry dates from July 2023, so call before setting off.
 
 ## Loose Cycles
 

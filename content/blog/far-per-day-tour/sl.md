@@ -3,8 +3,8 @@ status: published
 translationKey: far-per-day-tour
 slug: koliko-km-na-dan-s-kolesom
 title: Koliko km na dan na turi
-seoTitle: "Koliko km na dan s kolesom: kako določiš etape ture"
-description: "Koliko kilometrov na dan prevoziš na večdnevni kolesarski turi: začni pri urah na kolesu, nato upoštevaj vzpon, prtljago in kraje, kjer lahko spiš."
+seoTitle: "Koliko kilometrov na dan načrtovati na kolesarski turi?"
+description: "Začni s časom, ki ga želiš preživeti na kolesu. Pred rezervacijo prenočišč upoštevaj še vzpone, prtljago in vreme."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic
@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz uradnih podatkov poti Alpe Adria Radweg, Boschevih nasvetov o dosegu in podatkov poti Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Koliko km na dan s kolesom prevoziš na turi, je številka, ki odloči vse drugo: koliko noči rezerviraš, kje spiš in ali bo potovanje v užitek. Prave številke ni. Dobro pripravljen kolesar na ravni poti ob reki prevozi veliko več kot družina s torbami v hribih. Deluje pa metoda: začni pri urah, ki jih želiš preživeti na kolesu, nato upoštevaj vzpon, prtljago in kraje, kjer res lahko prespiš.
+Dnevno razdaljo oceni tako, da ure dejanske vožnje pomnožiš s povprečno hitrostjo na podobni turi. Če s prtljago voziš 15 km/h in želiš poganjati štiri ure, je to 60 km. Čas za kosilo, oglede in odmore prištej posebej.
 
 ## Začni pri urah, ne pri kilometrih
 
@@ -54,7 +54,7 @@ Odloči se, koliko ur na dan želiš kolesariti, brez kosila in kave. To pomnož
 
 Za primerjavo: uradna stran poti Alpe Adria Radweg za svojih 415 km navaja okoli 30 ur vožnje v 8 etapah. To je okoli 14 km na uro vožnje in okoli 50 km na etapo. Gre za oceno ene poti, ki po najvišji točki v Mallnitzu večinoma izgublja višino, ne za pravilo za vsako turo.
 
-Kaj narediš: doma prevozi en dan z obloženim kolesom, zapiši povprečno hitrost in računaj s svojo številko.
+Doma prevozi en dan z obloženim kolesom, zapiši povprečno hitrost in računaj s svojo številko.
 
 ## Odštej za vzpon
 
@@ -66,7 +66,7 @@ Kilometri skrijejo klance. Primerjaj tri poti na našem zemljevidu:
 
 Savski dan je dolg, a lahek; na Parenzani je dan z vzponom krajši. Kako to vidiš na profilu, pokaže zapis [preberi vzpon pred turo](/blog/key:read-climb-before-ride).
 
-Kaj narediš: velik klanec daj na kratek dan in zgodaj, ravnino pa prihrani za dolg dan.
+Velik klanec daj na kratek dan in zgodaj, ravnino pa prihrani za dolg dan.
 
 > Načrtuj po urah na kolesu, vzpon pa naj dan skrajša.
 
@@ -76,19 +76,19 @@ Kilometer, kjer bi se rad ustavil, ti nič ne pomaga, če tam nihče ne oddaja p
 
 Na Parenzani je naravna delitev Milje–Grožnjan in Grožnjan–Poreč ali trije dnevi z nočitvijo v Portorožu. Obe možnosti pokaže zapis o [etapah Parenzane](/blog/key:parenzana-stages-stays-food). Na [Dravski poti](/sl/tours/drava-cycle-route) imata največ prenočišč blizu trase Maribor in Ptuj, zato sta očitni postaji za noč.
 
-Kaj narediš: odpri stran poti, poglej, kje ob njej so prenočišča, in etape razreži tam.
+Odpri stran poti, poglej, kje ob njej so prenočišča, in etape razreži tam.
 
 ## Manj prtljage, več kilometrov
 
 Torbe te upočasnijo na vsakem klancu, težko kolo pa te prej utrudi. Če želiš daljše dneve brez dodatnega treninga, nosi manj. Nekateri prtljago pošljejo naprej; več v zapisu [prevoz prtljage brez agencije](/blog/key:luggage-transfer-without-tour).
 
-Kaj narediš: obloženo kolo pred potjo enkrat stehtaj in odstrani, česar na poskusni vožnji nisi uporabil.
+Obloženo kolo pred potjo enkrat stehtaj in odstrani, česar na poskusni vožnji nisi uporabil.
 
 ## Na e-kolesu načrtuj baterijo
 
 Na e-kolesu je meja pogosto baterija, ne noge. Bosch za svoj sistem navaja doseg od 24 do 230 km na eno polnjenje, odvisno od stopnje pomoči, vzpona, teže in mraza. Zakaj, razloži zapis o [dosegu e-kolesa v klancih](/blog/key:e-bike-range-climbs).
 
-Kaj narediš: preštej vzpon na vsaki etapi, vsak dan začni s polno baterijo in vedi, kje so polnilnice na poti. V Zyflow jih načrt baterije pokaže ob tvoji poti.
+Preštej vzpon na vsaki etapi, vsak dan začni s polno baterijo in vedi, kje so polnilnice na poti. V Zyflow jih načrt baterije pokaže ob tvoji poti.
 
 ## Pusti prostor v načrtu
 

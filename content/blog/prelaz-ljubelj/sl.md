@@ -3,10 +3,10 @@ status: published
 translationKey: prelaz-ljubelj
 slug: prelaz-ljubelj-s-kolesom
 title: Prelaz Ljubelj s kolesom
-seoTitle: "Prelaz Ljubelj s kolesom iz Tržiča: vzpon, promet, koča"
-description: "Na stari Ljubelj iz Tržiča: 26 km tja in nazaj, 900 m vzpona, 13 serpentin brez avtomobilov in koča na vrhu."
+seoTitle: "Kaj te čaka na stari cesti na prelaz Ljubelj?"
+description: "Iz Tržiča do prelaza in nazaj je 26 km. Poglej, kje se začne stara cesta, kako se lotiti 13 serpentin in kje si oddahniti."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -30,8 +30,8 @@ hero:
 facts:
   distanceKm: 26
   climbM: 900
-  difficulty: intermediate
-  bestSeason: Apr–Oct
+  difficulty: srednje zahtevna
+  bestSeason: april–oktober
   eat: Koča na Ljubelju
 sources:
   - kind: desk-checked
@@ -53,7 +53,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa Visit Tržič in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
-Na prelaz Ljubelj s kolesom greš iz Tržiča: 26 km tja in nazaj, 900 m vzpona. Zadnji del pelje po stari cesti s 13 serpentinami, zaprti za avtomobile, do koče na meji z Avstrijo. Tu izveš, kje je promet, kje je strmo in kaj vzeti s seboj.
+Iz Tržiča do Koče na Ljubelju in nazaj prevoziš 26 km in nabereš 900 m vzpona. Zadnji del vzpona vodi po stari ljubeljski cesti s 13 serpentinami do prelaza na avstrijski meji. Ta odsek je zaprt za avtomobile.
 
 :::facts
 :::
@@ -95,6 +95,10 @@ Preberi še: [Čez Ljubelj do Vrbskega jezera](/blog/key:ljubelj-lake-worthersee
 
 :::tour-cards k35-prelaz-ljubelj
 :::
+
+## Uporabne povezave
+
+- [Visit Tržič · Prelaz Ljubelj](https://visit-trzic.com/sl/poti/kolesarske-poti/k35-prelaz-ljubelj)
 
 :::faq
 ### Ali se da s kolesom čez prelaz Ljubelj?

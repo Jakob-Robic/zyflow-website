@@ -3,8 +3,8 @@ status: published
 translationKey: setting-up-bike-room-guests
 slug: kolesarnica-za-goste
 title: Kolesarnica za goste
-seoTitle: "Kolesarnica za goste: kako jo urediš v enem popoldnevu"
-description: "Kolesarnica za goste po korakih: prostor, ki se zaklene, mesto za popravila, vtičnice za e-kolesa, kot za sušenje in oznaka v tvojem vpisu."
+seoTitle: "Kako urediti kolesarnico za goste?"
+description: "V prostoru, ki ga lahko zakleneš, predvidi mesto za popravila, polnjenje baterij in sušenje mokre opreme. Preveri, kaj še potrebuješ."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic
@@ -49,7 +49,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz kriterijev ADFC Bett+Bike, Boschevih nasvetov za polnjenje in strani Zyflow za podjetja, Zyflow pa ga je preveril po teh virih."
 ---
 
-Kolesarnica za goste je prvo, po čemer kolesar vpraša, še preden ga zanimajo soba, zajtrk ali razgled. Kolo mora čez noč na varno, e-kolo pa potrebuje še vtičnico. Za dobro kolesarnico ne potrebuješ gradbenega projekta. Potrebuješ vrata, ki se zaklenejo, suh pod, nekaj vtičnic in red. Tako jo urediš v enem popoldnevu in tako kolesarjem poveš, da jo imaš.
+Pri urejanju kolesarnice preveri, ali lahko gost brez dvigovanja pripelje težko e-kolo od vhoda do stojala, ga zaklene in zjutraj odpelje brez pomoči osebja. Kolo mora čez noč na varno, e-kolo pa potrebuje še vtičnico. Za dobro kolesarnico ne potrebuješ gradbenega projekta. Potrebuješ vrata, ki se zaklenejo, suh pod, nekaj vtičnic in red. Tako jo urediš v enem popoldnevu in tako kolesarjem poveš, da jo imaš.
 
 ## Izberi prostor, ki se zaklene
 
@@ -57,13 +57,13 @@ Nemški kolesarski klub ADFC med minimalne kriterije za certifikat Bett+Bike št
 
 Izogni se skupnemu hodniku ali odprtemu parkirišču: ne eno ne drugo se ne zaklene.
 
-Kaj narediš: izberi prostor, namesti dobro ključavnico in določi, kako gost pride noter, ko recepcija zapre: s ključem, s kodo ali prek zaposlenega.
+Izberi prostor, namesti dobro ključavnico in določi, kako gost pride noter, ko recepcija zapre: s ključem, s kodo ali prek zaposlenega.
 
 ## Vsakemu kolesu svoje mesto
 
 Urejen prostor je varen prostor. Kolesa, naslonjena drugo na drugo, si opraskajo okvirje in zapletejo pedala. Kavlji na steni ali talno stojalo jih ločijo, gost pa vzame svoje kolo, ne da bi premikal tri druga. Pusti prazen pas tal, kjer lahko kdo obrne kolo in zakrpa zračnico.
 
-Kaj narediš: preštej, koliko koles prinese tvoj najbolj poln vikend, in za toliko koles namesti stojala ali kavlje, z dovolj prostora za hojo vmes.
+Preštej, koliko koles prinese tvoj najbolj poln vikend, in za toliko koles namesti stojala ali kavlje, z dovolj prostora za hojo vmes.
 
 ## Vtičnice za e-kolesa
 
@@ -71,7 +71,7 @@ Kolesarji baterije polnijo s svojimi polnilniki. Bosch svojim kolesarjem svetuje
 
 Bett+Bike polnjenje e-koles šteje za dodatno storitev, eno od več, med katerimi certificirana hiša izbira. Kako polnjenje urediš v lokalu, preberi v članku [polnilnica za e-kolesa v lokalu](/blog/key:e-bike-charging-cafe).
 
-Kaj narediš: ob stojala postavi razdelilnik ali dva, preveri, ali ima prostor javljalnik dima, in ga spomladi in jeseni ogrevaj nad ničlo.
+Ob stojala postavi razdelilnik ali dva, preveri, ali ima prostor javljalnik dima, in ga spomladi in jeseni ogrevaj nad ničlo.
 
 > Kolesarnica potrebuje vrata, ki se zaklenejo, suh pod, nekaj vtičnic in red.
 
@@ -81,7 +81,7 @@ Na polico v istem prostoru postavi stoječo tlačilko za oba tipa ventilov, osno
 
 Mokra oblačila potrebujejo svoje mesto. Bett+Bike prostor za sušenje šteje med minimalne kriterije. Če je kolesarnica ogrevana, zadošča drog ali vrv ob eni steni; če ni, uporabi kotlovnico ali pralnico.
 
-Kaj narediš: napolni polico, obesi številko servisa in določi, kje se čez noč sušijo čevlji in jakne.
+Napolni polico, obesi številko servisa in določi, kje se čez noč sušijo čevlji in jakne.
 
 ## Povej kolesarjem, preden rezervirajo
 
@@ -89,7 +89,7 @@ Kolesarnica ti pomaga le, če kolesarji vedo zanjo. Vpis v Zyflow je brezplačen
 
 Na strani [Zyflow za nastanitve](/sl/business/stays) dodaš svoje podjetje in vidiš, kako bo deloval kolesarski zemljevid za tvojo spletno stran. Če je tvoja hiša ob znani poti, jo omeni: nastanitev blizu Kranja lahko kolesarje usmeri na [Ločanko](/sl/tours/locanka), 64 km dolg krog iz Kranja s 930 m vzpona, stran [kolesarjenje na Gorenjskem](/sl/kolesarjenje/gorenjska) pa pokaže še druge poti v bližini. Celoten seznam, kaj kolesarji preverijo, je v članku [kaj je kolesarjem prijazna nastanitev](/blog/key:makes-stay-bike-friendly).
 
-Kaj narediš: kolesarnico fotografiraj tako, da se vidijo stojala, vtičnice in orodje, in fotografije dodaj v svoj vpis.
+Kolesarnico fotografiraj tako, da se vidijo stojala, vtičnice in orodje, in fotografije dodaj v svoj vpis.
 
 :::faq
 ### Kako velika mora biti kolesarnica?

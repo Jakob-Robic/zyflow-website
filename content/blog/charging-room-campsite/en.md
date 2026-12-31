@@ -3,8 +3,8 @@ status: published
 translationKey: charging-room-campsite
 slug: e-bike-battery-hotel-room
 title: Charging in your room or campsite
-seoTitle: "E-bike battery in a hotel room: charging where you stay"
-description: "Can you charge an e-bike battery in your hotel room or at a campsite? What to ask your host, where to charge, and the safety rules from Bosch."
+seoTitle: "Can you charge an e-bike battery in a hotel room?"
+description: "Ask your host before plugging in. Find out what to check at a hotel or campsite and how to arrange a suitable charging spot."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic
@@ -44,7 +44,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Bosch eBike's battery advice, the Zyflow for stays page and Zyflow place data, and checked against them by Zyflow."
 ---
 
-Can you charge an e-bike battery in your hotel room? That depends on your host and on the room: some stays have a bike room with sockets, and some hosts would rather you charge where they choose. At a campsite the question changes again, because power at the pitch is not the same as a safe place to charge. Here is what to ask before you book, and how to charge where you sleep without taking risks.
+Ask your host before charging an e-bike battery in a hotel room or at a campsite. Confirm where charging is allowed, whether a socket will be available when you arrive and whether you need your own charger. A pitch with power may still lack a dry charging area.
 
 ## Ask before you book
 

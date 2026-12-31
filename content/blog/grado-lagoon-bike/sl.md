@@ -3,8 +3,8 @@ status: published
 translationKey: grado-lagoon-bike
 slug: laguna-gradez-s-kolesom
 title: Gradež in laguna s kolesom
-seoTitle: "Gradež s kolesom: laguna, Oglej in konec poti Alpe Adria"
-description: "Gradež s kolesom po ravnih poteh: 12 km do Ogleja, cilj poti Alpe Adria, obalna pot in poleti ladje, ki peljejo tudi kolesa."
+seoTitle: "Lahki kolesarski izleti iz Gradeža do lagune"
+description: "Zapelji se 12 km do Ogleja ali sledi obali. Poglej, kje se konča pot Alpe Adria in na katere ladje lahko vzameš kolo."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic
@@ -45,7 +45,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz turistične strani Gradeža ter podatkov o poteh in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Gradež in laguna s kolesom sta ravninska vožnja. Mesto leži na 2 m nadmorske višine ob laguni in Jadranu, kratka pot iz Ogleja pa do njega pelje 12 km, brez enega metra vzpona. V Gradežu se konča tudi pot Alpe Adria iz Salzburga, skozi mesto pa peljeta še dve obalni poti. Tu so vožnja iz Ogleja, cilj dolge poti in ladje, ki te poleti s kolesom vred odpeljejo naprej.
+Za kratek izlet ob laguni izberi približno 12 km dolgo ravninsko vožnjo iz Ogleja v Gradež. Mesto leži na 2 m nadmorske višine ob laguni in Jadranu, na poti iz Ogleja pa ni niti metra vzpona. V Gradežu se konča tudi pot Alpe Adria iz Salzburga, skozi mesto pa peljeta še dve obalni poti. Tu so vožnja iz Ogleja, cilj dolge poti in ladje, ki te poleti s kolesom vred odpeljejo naprej.
 
 :::facts
 :::

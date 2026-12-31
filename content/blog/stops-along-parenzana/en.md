@@ -3,8 +3,8 @@ status: published
 translationKey: stops-along-parenzana
 slug: parenzana-where-to-eat
 title: Stops along the Parenzana
-seoTitle: "Parenzana where to eat: bike stops from Koper to Poreč"
-description: "Parenzana stops by kilometre: where to eat, sleep, refill and fix the bike on the old railway route from Muggia through Koper and Buje to Poreč."
+seoTitle: "Where to eat and refill on the Parenzana"
+description: "Find stops by kilometre along the railway trail from Muggia to Poreč. Plan lunch and check where to get water or bike repairs."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow route and town data and the places' own websites, and checked against them by Zyflow."
 ---
 
-Looking for where to eat on the Parenzana? The old railway route runs 118 km from Muggia in Italy through Koper, Izola and Portorož in Slovenia to Poreč in Croatia, with 770 m of climbing and its high point, 309 m, near Grožnjan at kilometre 62. This list gives the food stops, beds, repair points and chargers by kilometre, from our route data. The Slovenian stretch is dense with stops. The Croatian hills in the middle are thin in our data, so plan food there in advance.
+Where should you stop for food on the Parenzana? The old railway route runs 118 km from Muggia in Italy through Koper, Izola and Portorož in Slovenia to Poreč in Croatia, with 770 m of climbing and its high point, 309 m, near Grožnjan at kilometre 62. This list gives the food stops, beds, repair points and chargers by kilometre, from our route data. The Slovenian stretch is dense with stops. The Croatian hills in the middle are thin in our data, so plan food there in advance.
 
 Kilometres count from the start in Muggia. "Off" is how far the place is from the route line. For the stages and where to sleep each night, see [Parenzana: stages, stays and food](/blog/key:parenzana-stages-stays-food).
 
@@ -72,7 +72,7 @@ Before you get here, Koper has the route's first services: a repair stand and a 
 
 Restaurants · km 21 · about 230–280 m off
 
-Two choices in [Izola](/cycling/izola). Gostilnica Gušt serves pizza, pasta and Italian food every day from 11:00 to 22:00. Casa della Pizza makes its dough on a sourdough starter and lets it rise for 48 hours; it is closed on Mondays. Caffe bar Oljka is close by for a quick coffee, its hours not confirmed yet. Two bike shops, Koloset and Ritoša, are within 450 m of the route here.
+Two choices in [Izola](/cycling/izola). Gostilnica Gušt serves pizza, pasta and Italian food every day from 11:00 to 22:00. Casa della Pizza makes its dough on a sourdough starter and lets it rise for 48 hours; it is closed on Mondays. Caffe bar Oljka is nearby for a quick coffee if open. Two bike shops, Koloset and Ritoša, are within 450 m of the route here.
 
 ## Avtokamp Strunjan
 
@@ -88,7 +88,7 @@ Cacao on the seafront has ice cream, cakes and coffee. A kilometre further, Bike
 
 ## Sergio, Buje
 
-Restaurant · about 160 m off the Parenzana · hours not confirmed yet
+Restaurant · about 160 m off the Parenzana · check hours before visiting
 
 The Parenzana runs 19 km through [Buje](/cycling/croatia/buje). Sergio is the one restaurant in our data close to the route there. Buje has no public repair point, so carry a tube: the nearest bike shop is Ritoša in Izola, 12 km back. Two public chargers in Buje are marked for bikes.
 
@@ -96,7 +96,7 @@ The Parenzana runs 19 km through [Buje](/cycling/croatia/buje). Sergio is the on
 
 High point · km 62 · 309 m
 
-This is the top of the route. Our data has a repair stand 5 m from the route at km 60 and a charger 444 m off at km 56. Food and beds on the stretch from Grožnjan to Vižinada are not confirmed yet in our data. Fill your bottles and carry food before you leave Buje.
+This is the top of the route. Our data has a repair stand 5 m from the route at km 60 and a charger 444 m off at km 56. Arrange food and accommodation in advance between Grožnjan and Vižinada as our listings are incomplete. Fill your bottles and carry food before you leave Buje.
 
 ## Bike & gift shop Parenzana
 
@@ -112,7 +112,7 @@ You finish in [Poreč](/cycling/croatia/porec). Birikin serves pizza every day a
 
 ## Water on the Parenzana
 
-Our data lists public water points along the route: 8 in Koper, 4 in Izola and 6 in Piran. In Buje, seven public water points are within 150 m of a signed route. In the hills past Grožnjan, refills are not confirmed yet.
+Our data lists public water points along the route: 8 in Koper, 4 in Izola and 6 in Piran. In Buje, seven public water points are within 150 m of a signed route. Fill your bottles before leaving Grožnjan for the hills.
 
 Getting back to the start is its own question. Read [Parenzana: getting back to Trieste](/blog/key:parenzana-getting-back-trieste) before you set off, and see the [Parenzana route page](/tours/parenzana) for the line.
 

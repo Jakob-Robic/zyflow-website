@@ -3,8 +3,8 @@ status: published
 translationKey: cyclists-choose-stay
 slug: how-cyclists-choose-accommodation
 title: How cyclists choose where to stay
-seoTitle: "How cyclists book accommodation: what they check first"
-description: "How cyclists book accommodation: they plan the route first, filter for a safe place for the bike, check charging and photos, and book early in summer."
+seoTitle: "What cyclists check before booking a stay"
+description: "Cyclists often pick a route before a hotel. Show how close you are to the ride and where guests can store or charge their bikes."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic
@@ -49,7 +49,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the Zyflow for Businesses pages, ADFC Bett+Bike's criteria and our Guide's ARSO and SURS figures, and checked against them by Zyflow."
 ---
 
-How cyclists book accommodation starts in a different place from a beach holiday. Riders in Zyflow plan the route first and the stops second, so the bed has to fit the route. We have no survey numbers on this, so this post sticks to what we can show: how riders search in Zyflow, what a published bike-friendly standard asks for, and when the busy months are. Here is what riders check, in the order they check it.
+To check whether your accommodation suits a cycle tour, trace the detour from the route, confirm secure overnight storage and check the earliest breakfast time. Hosts can make those decisions easier by putting all three details on the listing. This guide draws on Zyflow’s search tools and published bike-friendly standards. We haven’t surveyed guests about booking preferences.
 
 ## They plan the route first
 

@@ -3,8 +3,8 @@ status: published
 translationKey: eurovelo-9-through-istria
 slug: eurovelo-9-istria-croatia
 title: EuroVelo 9 through Istria
-seoTitle: "EuroVelo 9 in Croatia: Istria by bike from Buje to Pula"
-description: "EuroVelo 9 in Croatia crosses inland Istria from Buje to Pula: 125 km, about 1,040 m of climbing, little water. How to split it and where to stop."
+seoTitle: "Planning the 125 km EuroVelo 9 ride across Istria"
+description: "Expect about 1,040 m of climbing between Buje and Pula. Water stops are scarce, so check where to refill and split your ride."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic
@@ -60,7 +60,7 @@ EuroVelo 9 in Croatia is the last part of the Baltic–Adriatic route, and it cr
 
 - **The whole route.** EuroVelo 9 is 2,050 km long and crosses six countries: Poland, Czechia, Austria, Slovenia, Italy and Croatia. Istria is its finish. The Slovenian part has its own guide: [EuroVelo 9 through Slovenia](/blog/key:eurovelo-9-through-slovenia).
 - **Two days.** 125 km of hills is a long day. Most riders will want two: Buje to Buzet, about 45 km, then Buzet to Pula, about 80 km.
-- **Bike.** A road, gravel or touring bike with low gears. The surface on every stretch is not confirmed yet, so check it in Zyflow before you go.
+- **Bike.** A road, gravel or touring bike with low gears. Check the surface by stage before choosing tyres.
 - **Water.** This is the main thing to plan. Buje and Oprtalj have public water points close to the route, Buzet has one, and then there are none listed until Vodnjan, near the end. Carry two full bottles from Buzet.
 - **Season.** April to June and September to October. Inland Istria in July and August is hot, and the middle of the route has little water.
 - **E-bike.** Chargers marked for bikes are only at Buje, around kilometre 11, and in Pula. Start full and plan the climbs.
@@ -101,7 +101,7 @@ You can ride the route the other way, from Pula to Buje, and end near the Sloven
 - **Stancija Guran, Vodnjan.** A quieter last night before Pula.
 - **Pula.** Crazy House Hostel, Scaletta and Amfiteatar are all within about 220 m of the finish; TurboSport is the bike shop.
 
-How to get back north from Pula with a bike is not confirmed yet. Plan it before you leave.
+Arrange bike transport north from Pula before committing to a one-way ride. Plan it before you leave.
 
 The full route page, with the line, the water points and the stays, is [EuroVelo 9 in Istria](/tours/eurovelo-9-istria).
 

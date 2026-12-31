@@ -3,8 +3,8 @@ status: published
 translationKey: spa-cycle-route-d8
 slug: spa-cycle-route-slovenia
 title: The spa cycle route in two days
-seoTitle: "Spa cycle route Slovenia: Dolenjske Toplice to Rogaška"
-description: "The spa cycle route in Slovenia links four spa towns: 126 km from Dolenjske Toplice down the Krka and up the Sotla to Rogaška Slatina, in two days."
+seoTitle: "How to cycle between four Slovenian spa towns"
+description: "Follow 126 km from Dolenjske Toplice to Rogaška Slatina. Plan your stages along the Krka and Sotla and pick a spa stop."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow route data and the places' own websites, and checked against them by Zyflow."
 ---
 
-The spa cycle route in Slovenia, the Zdraviliška kolesarska pot, links four spa towns. Its main stretch runs 126 km from Dolenjske Toplice down the Krka valley past Novo mesto and Kostanjevica na Krki to Brežice, then turns north along the Sotla, the Croatian border river, to Podčetrtek and Rogaška Slatina. It climbs only about 520 m, with the high point at 370 m by Kunšperk. Split at Brežice, it makes two easy days with a spa at each end.
+Split Slovenia’s Spa Cycle Route at Brežice for a two-day ride from Dolenjske Toplice to Rogaška Slatina. The 126 km route gains about 520 m. Follow the Krka past Novo mesto and Kostanjevica na Krki, then turn north along the Sotla towards Podčetrtek. The high point is 370 m near Kunšperk.
 
 :::facts
 :::

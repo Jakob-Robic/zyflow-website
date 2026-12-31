@@ -2,8 +2,8 @@
 status: published
 slug: slovenia-cycling-rules
 question: What are the cycling rules in Slovenia?
-seoTitle: "Cycling rules in Slovenia: helmet, lights, forest trails"
-description: Who needs a helmet, where you can ride in the forest and when your bike rack needs a warning panel. Checked against Slovenian law.
+seoTitle: "What are the cycling rules in Slovenia?"
+description: "Check who needs a helmet, when to use bike lights and where you can ride in forests. Travelling by car? Check the bike rack rules too."
 answer: >-
   Under 18, you wear a helmet. After dark, you need a white light in front, a
   red one behind, and reflectors. Take the cycle lane where there is one, and
@@ -79,6 +79,8 @@ Check your lights before you set off: missing lights or reflectors cost €40.
 Riding under 18 without a helmet costs €120, and for a child it is the parent
 or guardian who pays.
 
+[Road rules for cyclists and children](/blog/slovenia-road-rules-cyclists).
+
 ## Bringing an e-bike
 
 Does it have pedals, a motor of up to 0.25 kW and assistance that stops at 25
@@ -91,6 +93,8 @@ marking first. Forest roads and public roads are open to you. Skid trails and
 other paths are open only when they are marked for bikes. Unmarked singletrack
 is off limits, and the fine is €300 to €600.
 
+[Where to ride in Slovenian forests](/blog/forest-riding-rules-slovenia).
+
 ## Driving here with a bike rack
 
 Take out a tape measure before you leave. In Slovenia, a load may stick out up
@@ -102,5 +106,7 @@ its own.
 Coming through Italy? Pack the bigger panel. There, any load sticking out at
 the back needs a reflective one of at least 2,500 cm², which is 50 × 50 cm,
 with red and white stripes. Forget it and the fine is €87 to €344.
+
+[When a rear bike rack needs a warning sign](/blog/bike-rack-warning-sign).
 
 This is a summary, not legal advice.

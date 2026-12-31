@@ -3,8 +3,8 @@ status: published
 translationKey: d2-ljubljana-brezice
 slug: sava-cycle-route-ljubljana-brezice
 title: Ljubljana to Brežice on the Sava route
-seoTitle: "Sava Cycle Route, Ljubljana to Brežice: the lower half"
-description: "The Sava Cycle Route from Ljubljana to Brežice: 114 km, one climb over Velika Goba, then the Sava valley. Where to eat, sleep, refill and charge."
+seoTitle: "How to ride from Ljubljana to Brežice along the Sava"
+description: "Plan the 114 km ride with a climb over Velika Goba. See where the road gets easier and where to take a break in the Sava valley."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic
@@ -49,7 +49,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow route data and the Slovenske železnice bike rules, and checked against them by Zyflow."
 ---
 
-The Sava Cycle Route from Ljubljana to Brežice is the lower half of the Sava Cycle Route: 114 km from Kamnica in Dol pri Ljubljani to Nova vas pri Mokricah near Brežice, by the Croatian border. Unlike the upper half, it is not all downhill. Ridden downstream it has one real climb, over Velika Goba at 787 m, and about 760 m of climbing in all, before the Sava valley carries you east through Litija, Sevnica and Krško. This guide follows it in that direction and tells you where to eat early, where to refill and where to sleep.
+The lower section of the Sava Cycle Route covers 114 km from Kamnica in Dol pri Ljubljani to Nova vas pri Mokricah near Brežice, by the Croatian border. Unlike the upper half, it is not all downhill. Ridden downstream it has one real climb, over Velika Goba at 787 m, and about 760 m of climbing in all, before the Sava valley carries you east through Litija, Sevnica and Krško. This guide follows it in that direction and tells you where to eat early, where to refill and where to sleep.
 
 :::facts
 :::
@@ -71,7 +71,7 @@ Litija has the longest share of the route, 31 km, and with it the climb. Fill yo
 
 ## Over Velika Goba
 
-From Litija the route climbs to its high point, 787 m on Velika Goba, about 36 km from the start. The exact gradients are not confirmed yet, so read the elevation profile in Zyflow before you go, and on an e-bike keep battery for this part. Our post on [e-bike range on climbs](/blog/key:e-bike-range-climbs) explains how much a climb like this takes.
+From Litija the route climbs to its high point, 787 m on Velika Goba, about 36 km from the start. Check the elevation profile before setting off and save battery for this section if you’re on an e-bike. Our post on [e-bike range on climbs](/blog/key:e-bike-range-climbs) explains how much a climb like this takes.
 
 After the top you come down through Zagorje ob Savi to the Sava at Radeče, about 58 km from the start.
 
@@ -89,7 +89,7 @@ The last 17 km belong to [Brežice](/cycling/brezice). Gostilna pension Les, a f
 
 ## Getting back
 
-Ride back the same way, or take the train. A bike rides on Slovenian trains marked with the bike symbol for €3, paid on board, with no reservations. Which trains from Brežice, Krško or Sevnica carry bikes is not confirmed yet, so check the bike symbol in the Slovenske železnice timetable. The [train guide](/guides/train-to-slovenia-with-a-bike) has the rules.
+Ride back the same way, or take the train. A bike rides on Slovenian trains marked with the bike symbol for €3, paid on board, with no reservations. Look for the bike symbol on individual departures from Brežice, Krško or Sevnica in the Slovenske železnice timetable. The [train guide](/guides/train-to-slovenia-with-a-bike) has the rules.
 
 From Brežice you can also carry on along the Krka on the [spa cycle route](/blog/key:spa-cycle-route-d8), or turn west on the [Way of St James by bike](/blog/key:way-st-james-bike), which also starts near Brežice.
 

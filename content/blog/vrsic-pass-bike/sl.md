@@ -3,10 +3,10 @@ status: published
 translationKey: vrsic-pass-bike
 slug: vrsic-s-kolesom
 title: "Vršič s kolesom: kdaj in kako"
-seoTitle: "Vršič s kolesom: vzpon iz Kranjske Gore, koče in pravila"
-description: "Vršič s kolesom iz Kranjske Gore: 12,2 km in 24 serpentin do 1.611 m, koče ob poti, prometna pravila iz leta 2026 in spust v Trento."
+seoTitle: "Kako zahteven je vzpon na Vršič iz Kranjske Gore?"
+description: "Na 12,2 km dolgem vzponu te čaka 24 serpentin. Poišči koče ob poti in pred odhodom preveri prometne omejitve na prelazu."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Turizma Kranjska Gora, obvestil Ministrstva za infrastrukturo o Vršiču in podatkov o krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Vršič s kolesom pomeni vzpon iz Kranjske Gore na 1.611 m, najvišji cestni prelaz v Sloveniji. Turizem Kranjska Gora tura meri 12,2 km od kraja, s 24 serpentinami na kranjskogorski strani. Na drugi strani se 26 serpentin spusti v Trento in k Soči. Tu izveš, kako poteka vzpon, kje se ustaviti in kaj se je na prelazu spremenilo leta 2026.
+Vzpon iz Kranjske Gore na Vršič po podatkih Turizma Kranjska Gora meri 12,2 km. Do prelaza na 1.611 m prevoziš 24 serpentin, ob spustu proti Trenti pa še 26. Pred odhodom preveri [stanje na cesti čez prelaz](https://www.promet.si/).
 
 :::facts
 :::
@@ -95,6 +95,10 @@ Ministrstvo za infrastrukturo je 15. junija 2026 uvedlo nov prometni režim. Zap
 - **Tičarjev dom, 1.620 m.** Na samem prelazu.
 
 Meseci odprtja vseh koč še niso potrjeni, zato jih preveri pred odhodom. Druge cestne ture v dolini opisuje [Kranjska Gora za cestne kolesarje](/blog/key:kranjska-gora-road-cyclists), vse postanke pa najdeš na strani [Kranjska Gora](/sl/kolesarjenje/kranjska-gora).
+
+## Uporabne povezave
+
+- [Prometni režim na Vršiču za leto 2026](https://www.gov.si/novice/2026-05-28-nov-prometni-rezim-na-prelazu-vrsic-v-sezoni-2026-in-zagotovitev-brezplacnega-javnega-prevoza/)
 
 :::faq
 ### Kako dolg je vzpon na Vršič s kolesom?

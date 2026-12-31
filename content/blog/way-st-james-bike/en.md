@@ -3,8 +3,8 @@ status: published
 translationKey: way-st-james-bike
 slug: camino-slovenia-by-bike
 title: The Way of St James by bike
-seoTitle: "Camino Slovenia by bike: the Jakobova pot cycle routes"
-description: "The Camino in Slovenia by bike: three Jakobova pot cycle lines meet in Ljubljana. The main line is 299 km from Brežice to Trieste. How to ride it."
+seoTitle: "Which Camino route should you cycle in Slovenia?"
+description: "Three branches of Jakobova pot meet in Ljubljana. Compare their distances and directions to choose your section of the Camino."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic
@@ -67,7 +67,7 @@ Ridden end to end, the main line is the classic: east to west across the country
 
 ## Before you go
 
-- **Bike.** A touring or gravel bike with low gears. The surface for every stretch is not confirmed yet.
+- **Bike.** A touring or gravel bike with low gears. Check the surface by stage before choosing tyres.
 - **Days.** The main line is four comfortable days of 55 to 100 km. Our post on [how far to ride per day on tour](/blog/key:far-per-day-tour) helps you set your own pace.
 - **Water.** On the main line, fill up in Novo mesto: we list no public water points between Novo mesto and Ljubljana. After Ljubljana, Vrhnika, Logatec, Postojna and Sežana have them.
 - **E-bike.** On the main line the only charger near the route is at kilometre 291, past the Italian border. Plan to charge where you sleep and ask your host before you book.

@@ -3,8 +3,8 @@ status: published
 translationKey: alpe-adria-drava-first-tour
 slug: alpe-adria-vs-drava
 title: Alpe-Adria or Drava for a first tour
-seoTitle: "Alpe Adria vs Drava: which cycle route for a first tour"
-description: "Alpe Adria vs Drava for your first cycle tour: length, climbing, the Tauern train, the way home and who each route suits, from our route data."
+seoTitle: "Alpe Adria or Drava for your first cycling tour?"
+description: "Compare the climbs, daily stages and return journey on two popular cycle routes. Choose the trip that fits your time and fitness."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic
@@ -85,7 +85,7 @@ You do not have to choose the whole of one. Both lines pass through Villach: the
 
 ## When to go
 
-Our guide to [the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia) points to May and June, and to September, when the days are warm and the summer crowds have gone. That fits the Slovenian Drava well. For the Alpine part of the Alpe Adria, the best months are not confirmed yet; check the Tauern train timetable before you fix a date.
+Our guide to [the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia) points to May and June, and to September, when the days are warm and the summer crowds have gone. That fits the Slovenian Drava well. For the Alpine section, check high-road conditions and the Tauern train timetable before fixing your dates.
 
 ## The Zyflow habit
 

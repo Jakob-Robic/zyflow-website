@@ -3,10 +3,10 @@ status: published
 translationKey: radovljica-bike-half-day
 slug: radovljica-cycling-half-day
 title: "Radovljica by bike: half a day"
-seoTitle: "Radovljica cycling: three half-day rides"
-description: "Radovljica cycling for half a day: south to the forges of Kropa, west to Lake Bled or north to Begunje, with stops in the old town."
+seoTitle: "Three half-day cycling trips from Radovljica"
+description: "Only have a few hours? Ride to the forges of Kropa, Lake Bled or Begunje. Compare the routes and plan a stop before heading back."
 datePublished: 2026-12-21
-dateUpdated: 2026-12-21
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -27,6 +27,7 @@ hero:
   licence: cc-by-sa-4.0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Radovljica_Gradi%C5%A1ka_pot_SW-Blick_auf_Save_und_Julische_Alpen_10042017_7432.jpg"
 facts:
+  exampleRide: Bled–Podblica
   distanceKm: 22
   climbM: 470
   bestSeason: Apr–Oct
@@ -56,7 +57,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from Zyflow route, town and place data, and checked against them by Zyflow."
 ---
 
-Radovljica cycling works well in half a day. The town sits on a terrace above the Sava a few kilometres from Bled, with a medieval old town at its centre, and several signed routes cross here. From the old square you can ride south to the forges of Kropa, west to Lake Bled or north under the Karavanke to Begunje. Here are the three rides, with the stops for each.
+With half a day in Radovljica, start at the old square and pick one destination. Ride south to Kropa for the historic forges, west to Lake Bled for a lakeside stop or north to Begunje for views of the Karavanke.
 
 :::facts
 :::
@@ -66,7 +67,7 @@ The numbers in the strip are for the local route from Bled to Podblica, the line
 ## Before you go
 
 - **Getting here.** Lesce, with the Lesce-Bled railway station, belongs to Radovljica. 1A Adventure Hostel is 200 m from the station and rents bikes.
-- **Bike rental.** Our town page lists bike rental at 1A Adventure Hostel, Camping Šobec, Sport Hotel Manca and Hotel Krek. Camping Šobec also stores and repairs bikes. Prices are not confirmed yet.
+- **Bike rental.** Our town page lists bike rental at 1A Adventure Hostel, Camping Šobec, Sport Hotel Manca and Hotel Krek. Camping Šobec also stores and repairs bikes. Check current prices before booking.
 - **Repairs and charging.** The one repair point in town is a bike shop, Obris Šport. On an e-bike there are two public chargers.
 - **Water.** Most public water points in town are within 150 m of a signed route.
 - **Season.** April to October.
@@ -93,7 +94,7 @@ Begunje and the villages under Dobrča and Begunjščica belong to Radovljica to
 - **Trans Karavanke**, a regional mountain bike route, runs 12 km through the municipality and passes 70 m from the ruins of Kamen Castle.
 - **The local route from Slovenski Javornik to Tržič** runs 7 km through Radovljica and passes 90 m from the Museum of Hostages in Begunje. The whole route is 24 km with 210 m of climbing, its high point at Hudi Graben, 698 m.
 
-Gostilna Avsenik is the inn in Begunje. Its opening times are not confirmed yet. Want a longer day from here? The [Rožnovenska pot](/tours/k42-roznovenska) from Tržič passes Brezje pri Tržiču, 20.1 km with 369 m.
+Gostilna Avsenik is the inn in Begunje. Check the hours on the day. Want a longer day from here? The [Rožnovenska pot](/tours/k42-roznovenska) from Tržič passes Brezje pri Tržiču, 20.1 km with 369 m.
 
 ## Back in the old town
 
@@ -108,6 +109,10 @@ In Lesce, Slaščičarna Lincer is a pastry shop 10 m from the Sava Cycle Route.
 
 :::tour-cards blejcanka k42-roznovenska
 :::
+
+## Further reading
+
+- [Radol’ca · Cycling junctions](https://www.radolca.si/sl/aktivnosti/kolesarjenje/kolesarska-vozlisca-radovljica)
 
 :::faq
 ### What can I ride from Radovljica in half a day?

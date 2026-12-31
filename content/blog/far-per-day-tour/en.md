@@ -3,8 +3,8 @@ status: published
 translationKey: far-per-day-tour
 slug: cycling-tour-distance-per-day
 title: How far per day on tour
-seoTitle: "Cycling tour distance per day: how to set your stages"
-description: "How far to ride per day on a cycling tour: start from hours in the saddle, then adjust for climbing, luggage and where you can sleep."
+seoTitle: "How far should you cycle each day on tour?"
+description: "Start with hours in the saddle. Adjust your daily distance for hills, luggage and weather before booking each overnight stop."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic
@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the official Alpe Adria Radweg figures, Bosch's range advice and Zyflow route data, and checked against them by Zyflow."
 ---
 
-Cycling tour distance per day is the number that decides everything else: how many nights you book, where you sleep and whether the trip is fun. There is no right number. A fit rider on a flat river path covers far more than a family with panniers in the hills. What works is a method: start from the hours you want to ride, then adjust for the climbing, the luggage and the places where you can actually sleep.
+To estimate how far to cycle each day on tour, multiply your usual loaded riding speed by the hours you want to spend moving. For example, four hours at 15 km/h gives 60 km before stops. Shorten the day for long climbs and adjust the finish to a place where you can sleep.
 
 ## Start from hours, not kilometres
 

@@ -3,8 +3,8 @@ status: published
 translationKey: guided-tour-own
 slug: kolesarski-izlet-agencija-ali-sam
 title: Z agencijo ali sam
-seoTitle: "Kolesarski izlet z agencijo ali sam: kako se odločiti"
-description: "Kolesarski izlet z agencijo ali ga načrtuješ sam: kaj ostane tebi, kaj vprašati organizatorja in kaj moraš rezervirati sam, če greš brez vodiča."
+seoTitle: "Na kolesarski izlet po Sloveniji z vodnikom ali sam?"
+description: "Preveri, kaj uredi agencija in kaj moraš načrtovati sam. Primerjaj voden izlet s turo v lastni organizaciji."
 datePublished: 2026-12-27
 dateUpdated: 2026-12-27
 author: jakob-robic
@@ -26,7 +26,7 @@ hero:
   credit: Zyflow
   licence: own
 facts:
-  bestSeason: May–Jun, Sep
+  bestSeason: maj–junij, september
 sources:
   - kind: desk-checked
     note: "Preverjeno po vodnikih Zyflow o sezoni, vlakih in pravilih za kolesarje (vsak je narejen po uradnih virih, kot so Slovenske železnice in slovenska zakonodaja) ter podatkih o poteh Zyflow, 19. 12. 2026."
@@ -44,7 +44,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz vodnikov in podatkov o poteh Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Kolesarski izlet z agencijo ali ga načrtuješ sam? Vprašanje ni toliko v sami vožnji kot v tem, kdo opravi delo vmes: prenočišča, prtljago, pot domov in dan, ko dežuje. Tu izveš, kaj ti pri vsaki izbiri ostane, kaj vprašati organizatorja in kaj moraš rezervirati sam, če greš brez agencije. Organizatorjev ne ocenjujemo in ne navajamo, cen pa ne pišemo, ker jih nismo preverili.
+Če želiš, da nekdo drug uskladi prenočišča, prevoz prtljage in povratek, primerjaj ponudbe agencij. Če želiš dolžino etap prilagajati sproti, preveri, katere storitve lahko rezerviraš samostojno.
 
 ## Odloči, kaj prepustiš drugim
 

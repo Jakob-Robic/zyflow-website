@@ -3,8 +3,8 @@ status: published
 translationKey: ljubljana-bike-day
 slug: ljubljana-s-kolesom-v-enem-dnevu
 title: Ljubljana s kolesom v enem dnevu
-seoTitle: "Ljubljana s kolesom: en dan po označenih mestnih poteh"
-description: "Ljubljana s kolesom v enem dnevu: 33 km Poti spominov in tovarištva okoli mesta, Plečnikova pot skozi središče ter kje ješ in popraviš kolo."
+seoTitle: "Kako preživeti dan na kolesu v Ljubljani?"
+description: "Prevozi 33 km dolgo Pot spominov in tovarištva ali sledi Plečnikovim delom skozi središče. Izberi pot glede na čas, ki ga imaš."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -52,7 +52,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o krajih in poteh, s strani Visit Ljubljana in Visit Kranj o poteh ter s spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Ljubljana s kolesom je za en dan preprosta: skozi mesto pelje štirinajst označenih poti, dve od njih ga sploh ne zapustita. Pot spominov in tovarištva obkroži mesto v 33 km, Plečnikova pot pa te 19 km vodi mimo arhitektovih mostov in trgov v središču. Tu je, kako ju sestaviš v en dan, kje ješ ob poti in kam, če želiš daljšo vožnjo iz mesta.
+Če imaš za Ljubljano le en dan, začni s kratkim odsekom skozi središče in se nato po eni od označenih povezav odpelji iz mesta. Pot spominov in tovarištva obkroži mesto v 33 km, Plečnikova pot pa te 19 km vodi mimo arhitektovih mostov in trgov v središču. Tu je, kako ju sestaviš v en dan, kje ješ ob poti in kam, če želiš daljšo vožnjo iz mesta.
 
 :::facts
 :::

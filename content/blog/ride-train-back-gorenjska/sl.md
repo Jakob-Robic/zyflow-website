@@ -3,10 +3,10 @@ status: published
 translationKey: ride-train-back-gorenjska
 slug: kolo-na-vlaku-gorenjska
 title: Tja s kolesom, nazaj z vlakom
-seoTitle: "Kolo na vlaku: tja s kolesom, nazaj z vlakom"
-description: "Po Gorenjskem se lahko pelješ ob Savi navzdol ali po Bohinjski dolini navzgor, nazaj pa vzameš kolo na vlak. Katere postaje so prave in kaj preveriti."
+seoTitle: "Kam na Gorenjskem s kolesom in nazaj z vlakom?"
+description: "Zapelji se ob Savi ali proti Bohinju. Pred odhodom izberi postajo za vrnitev in preveri, na katere vlake lahko vzameš kolo."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: practical
 hubLevel: guide
@@ -25,7 +25,7 @@ hero:
   licence: cc-by-sa-4.0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:%C5%BDelezni%C5%A1ka_postaja_Lesce.jpg"
 facts:
-  bestSeason: Apr–Oct
+  bestSeason: april–oktober
 sources:
   - kind: desk-checked
     note: "Preverjeno z viri spodaj in podatki Zyflow, 19. 12. 2026."
@@ -47,7 +47,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Slovenskih železnic in podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
-Kolo na vlaku je na Gorenjskem najlažji način za vožnjo v eno smer: prevoziš del, ki ti je všeč, navzdol ali po dolini navzgor, nazaj na izhodišče pa te pripelje vlak. Za to sta pravi dve progi: proga Ljubljana–Jesenice ob Savi in bohinjska proga z Jesenic čez Bled. Tu izveš, kako vsako združiš z označeno kolesarsko potjo.
+Za vrnitev s kolesom ob Savi preveri progo Ljubljana–Jesenice, za izlet čez Bled proti Bohinju pa bohinjsko progo. V [voznem redu Slovenskih železnic](https://potniski.sz.si/) poišči odhod za izbrani datum in preveri [pogoje za prevoz kolesa](https://potniski.sz.si/dobro-je-vedeti/s-kolesom-na-vlak/).
 
 Vozovnice, doplačilo za kolo, zložljiva kolesa in vlake iz Avstrije ali Italije opisuje naš vodnik [s kolesom z vlakom](/sl/vodniki/s-kolesom-z-vlakom). Ta zapis govori samo o turah.
 
@@ -60,7 +60,7 @@ Pot pelje skozi tri kraje s postajo na progi Ljubljana–Jesenice: Jesenice, Kra
 - **Z Jesenic v Kranj.** Pot doseže Jesenice okoli 25. kilometra in Kranj okoli 65., torej je to približno 40 km vožnje. Zjutraj se z vlakom pelješ na Jesenice, prevoziš pot navzdol in se z vlakom vrneš iz Kranja.
 - **Z Jesenic v Ljubljano.** Celoten spodnji del, približno 71 km, mimo Radovljice, Kranja in Medvod. Na cestnem ali gravel kolesu je to dolg dan, na e-kolesu pa skoraj brez klancev.
 
-Kaj narediš: začni zgoraj in vozi s tokom reke, vzpon naj opravi vlak.
+Začni zgoraj in vozi s tokom reke, vzpon naj opravi vlak.
 
 ## Po Bohinjski dolini gor, z vlakom nazaj
 
@@ -73,7 +73,7 @@ Bohinjska proga pelje z Jesenic čez Vintgar, Bled Jezero, Bohinjsko Belo in Boh
 
 Poletni letak za to progo je za leto 2026 navajal prostor za kolesa za vsak vlak posebej, od 10 do 50 koles. Ta vozni red je veljal do 30. avgusta 2026, zato pred odhodom preveri trenutnega.
 
-Kaj narediš: zjutraj se pelji po dolini navzgor in vlak za nazaj izberi že pred odhodom, enega kasnejšega pa imej v rezervi.
+Zjutraj se pelji po dolini navzgor in vlak za nazaj izberi že pred odhodom, enega kasnejšega pa imej v rezervi.
 
 > Vozi s tokom reke, vzpon naj opravi vlak.
 
@@ -81,7 +81,7 @@ Kaj narediš: zjutraj se pelji po dolini navzgor in vlak za nazaj izberi že pre
 
 Slovenske železnice kolesa ne rezervirajo, osebje pa lahko kolo zavrne, ko je vlak poln. Opozarjajo na gnečo na vlakih do turističnih krajev in nazaj ob koncih tedna in praznikih, enako piše na letaku za bohinjsko progo. Zaradi kratkih peronov na bohinjski progi lahko v drugi del vlaka iz dveh garnitur vstopiš in izstopiš le na nekaterih postajah.
 
-Kaj narediš: imej v mislih še en vlak in rezervni načrt, če te zavrnejo. Skupine s kolesi morajo vožnjo Slovenskim železnicam najaviti nekaj delovnih dni prej.
+Imej v mislih še en vlak in rezervni načrt, če te zavrnejo. Skupine s kolesi morajo vožnjo Slovenskim železnicam najaviti nekaj delovnih dni prej.
 
 ## Pravila za e-kolesa
 
@@ -92,7 +92,7 @@ E-kolo se na slovenskih vlakih pelje z enakim doplačilom kot navadno kolo, Slov
 - Na vlaku ga ne smeš polniti.
 - Na nadomestnih avtobusih med deli na progi kolesa sploh niso dovoljena.
 
-Kaj narediš: dan začni s polno baterijo, polnjenje načrtuj na poti, ne na vlaku, in večer prej preveri, ali so na progi dela.
+Dan začni s polno baterijo, polnjenje načrtuj na poti, ne na vlaku, in večer prej preveri, ali so na progi dela.
 
 ## Načrtuj v Zyflow
 

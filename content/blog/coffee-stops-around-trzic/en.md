@@ -3,8 +3,8 @@ status: published
 translationKey: coffee-stops-around-trzic
 slug: coffee-stops-trzic
 title: Coffee stops around Tržič
-seoTitle: "Cafés in Tržič for cyclists: coffee and hut stops"
-description: "Cafés in Tržič and the stops on its rides: a café on the main square, terraces by the road, a gostilna with bike parking and two mountain huts."
+seoTitle: "Where to stop for coffee on a ride around Tržič"
+description: "Choose a café in town or a mountain hut on your climb. Match a coffee or lunch stop to the cycling route you plan to ride."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic
@@ -66,7 +66,7 @@ Café · Trg svobode 24, Tržič · on the main square
 
 Brodar is the café in the middle of Tržič, which makes it the natural meeting point before a ride and the place to finish one. [Tržičanka](/blog/key:trzicanka-easy-loop) passes through Tržič, so it is an easy stop on the loop.
 
-OpenStreetMap lists it as open from 06:00 on weekdays, from 07:00 on Saturday and from 10:00 on Sunday, until 22:00 or later. Bike parking at the café is not confirmed yet, so bring a lock.
+OpenStreetMap lists it as open from 06:00 on weekdays, from 07:00 on Saturday and from 10:00 on Sunday, until 22:00 or later. Bring a lock as we couldn’t verify racks at the café.
 
 ## Apolo
 
@@ -74,7 +74,7 @@ Café · Cesta Ste Marie aux Mines 34, Tržič · about 1.1 km from the square
 
 Apolo sits on the main road south of the centre, the road you take towards Bistrica and Kranj. It is a quick stop on the way in or out without riding into the square.
 
-Opening hours and outdoor seating are not confirmed yet.
+Ask about opening hours and outdoor tables.
 
 ## Laterna
 
@@ -82,7 +82,7 @@ Café · southern edge of Tržič · about 1.7 km from the square · outdoor sea
 
 Laterna is listed as a coffee shop with outdoor seating, which is what you want with a bike: you can sit where you can see it. OpenStreetMap gives the hours as 06:30 to 22:00 Monday to Thursday, to midnight on Friday and Saturday, and 08:00 to 17:00 on Sunday.
 
-The exact address is not confirmed yet. Find it on the map in Zyflow before you set off.
+Confirm the location before making a detour. Find it on the map in Zyflow before you set off.
 
 ## Gostilna Pri Bajdu
 
@@ -98,7 +98,7 @@ Restaurant · Podljubelj 297 · about 8 km north, on the road to the Ljubelj pas
 
 Karavla 297 is on the valley road towards Ljubelj, so it is the last proper stop before the climb on [Prelaz Ljubelj](/tours/k35-prelaz-ljubelj). If you are riding the pass, read [Ljubelj pass by bike](/blog/key:prelaz-ljubelj) first.
 
-Opening hours are not confirmed yet. Check their website, karavla297.si, before you plan to eat there.
+Check meal times at karavla297.si before riding there.
 
 ## Dom pod Storžičem
 
@@ -120,7 +120,7 @@ A coffee here is earned. Plan the ride for one of the open days, and carry water
 
 - Most of these stops have no confirmed bike parking. Bring a lock.
 - The huts keep their own days. Check the day before you ride.
-- Mountain hut seasons can change with snow. When they open in spring is not confirmed yet.
+- Mountain hut seasons can change with snow. Check the spring opening dates directly.
 - For water on the way, see [drinking water in Gorenjska](/blog/key:drinking-water-gorenjska), and for the wider region, [cycling in Gorenjska](/cycling/gorenjska).
 
 If you run a café near Tržič and want riders to find you, [list it on Zyflow](/business/places).
@@ -131,7 +131,7 @@ Brodar on Trg svobode, the main square, is the café in the centre in our data. 
 ### Is there a café at the top of the Tržič climbs?
 The routes to Dom pod Storžičem and Dobrča end at mountain huts. Dom pod Storžičem is listed as open Friday to Sunday and on holidays, and Koča na Dobrči Thursday to Sunday.
 ### Where can I leave my bike near Tržič?
-Gostilna Pri Bajdu is the one stop near Tržič with bike parking in our data. At the others, bike parking is not confirmed yet.
+Gostilna Pri Bajdu is the one stop near Tržič with bike parking in our data. Bring a lock for stops where racks aren’t listed.
 :::
 
 :::app-cta

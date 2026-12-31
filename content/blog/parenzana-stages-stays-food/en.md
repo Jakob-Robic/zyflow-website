@@ -3,8 +3,8 @@ status: published
 translationKey: parenzana-stages-stays-food
 slug: parenzana-bike-trail-stages
 title: "Parenzana: stages, stays, food"
-seoTitle: "Parenzana bike trail: stages, where to stay and eat"
-description: "The Parenzana bike trail from Muggia to Poreč: 118 km on an old railway, split into two or three days, with stays, food and repair along the line."
+seoTitle: "How to ride the Parenzana in two or three days"
+description: "Split the 118 km railway trail from Muggia to Poreč into daily stages. Find places for lunch and overnight stops along the way."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic
@@ -90,9 +90,9 @@ The first 39 km are flat and busy. You reach Slovenia after 4 km, ride through K
 
 After the Croatian border the line turns inland and climbs slowly through the Buje area, 19 km of it, to Grožnjan at 309 m.
 
-**Stay and eat:** In Buje, Sergio is about 160 m off the Parenzana; the [Buje town page](/cycling/croatia/buje) lists more stays. Stays and food in Grožnjan and Motovun are not confirmed yet in our data; the official site lists Bike&Bed hosts and bike hotels along the line.
+**Stay and eat:** In Buje, Sergio is about 160 m off the Parenzana; the [Buje town page](/cycling/croatia/buje) lists more stays. For stays around Grožnjan and Motovun, consult the official list of Bike&Bed hosts and bike hotels, then check meal times directly.
 
-**Water:** refill on the coast. Water points in the Croatian part are not confirmed yet in our data.
+**Water:** refill on the coast. Carry a reserve through Croatia as we couldn’t verify refills.
 
 ## Down to Poreč
 

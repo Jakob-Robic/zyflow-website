@@ -3,8 +3,8 @@ status: published
 translationKey: bikes-buses-flixbus-others
 slug: kolo-na-avtobusu
 title: Kolo na avtobusu
-seoTitle: "Kolo na avtobusu: FlixBus in avtobusi za kolesarje"
-description: "FlixBus kolo pelje na nekaterih vožnjah, rezervirano vnaprej, e-kolesa pa ne. Njegova pravila in sezonski avtobusi za kolesa na poteh Alpe-Adria in Parenzana."
+seoTitle: "Ali lahko na FlixBus vzameš kolo ali e-kolo?"
+description: "Preveri, katera kolesa sprejema FlixBus in kako rezerviraš prostor. Za e-kolo primerjaj še druge možnosti avtobusnega prevoza."
 datePublished: 2026-12-24
 dateUpdated: 2026-12-24
 author: jakob-robic
@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani FlixBus o kolesih, uradnih strani poti Alpe Adria Radweg in Parenzana ter našega vodnika o vlakih, Zyflow pa ga je preveril po teh virih."
 ---
 
-Kolo na avtobusu FlixBus lahko pelješ na nekaterih vožnjah, če ga rezerviraš skupaj z vozovnico, e-kolesa pa nikoli. Za veliko kolesarjev, ki prihajajo v Slovenijo, to izključi medkrajevni avtobus, ostanejo pa vlak in nekaj sezonskih avtobusov za kolesa ob mejah. Tu so pravila FlixBusa, avtobusi za kolesa na dolgih poteh okoli Slovenije in kaj nismo mogli potrditi.
+FlixBus sprejema kolesa le na nekaterih odhodih. Pri iskanju dodaj kolo in preveri, ali lahko zanj rezerviraš mesto na vseh odsekih. Sama vozovnica za potnika ti mesta za kolo ne zagotavlja.
 
 ## FlixBus: kolo rezerviraj z vozovnico
 
@@ -58,7 +58,7 @@ Po strani FlixBusa o kolesih:
 - **Lastnik potuje zraven.** Kolo se lahko pelje samo z osebo, ki ga je rezervirala.
 - **Cena** velja za posamezno vožnjo in jo določa država odhoda; FlixBus ima zanjo posebno stran.
 
-Kaj narediš: rezerviraj zgodaj, ker je mest za kolesa malo, in preveri, da kolo brez torb tehta manj kot 20 kg.
+Rezerviraj zgodaj, ker je mest za kolesa malo, in preveri, da kolo brez torb tehta manj kot 20 kg.
 
 > Na FlixBusu e-kolo ostane doma. Na vlaku se pelje.
 
@@ -74,13 +74,13 @@ Blizu Slovenije vozi nekaj avtobusov, narejenih za kolesarje. Vozijo v sezonah, 
 - **Bike-Bus, Trst–Poreč.** Brezplačen, za potnike s kolesi, z obvezno rezervacijo. Leta 2026 je vozil ob koncih tedna in praznikih od 28. marca do 26. julija in od 5. septembra do 1. novembra, iz Trsta ob 14.00, iz Poreča ob 18.00. To je preprost povratek s [Parenzane](/sl/tours/parenzana); več v zapisu [kako nazaj v Trst](/blog/key:parenzana-getting-back-trieste).
 - **Prevozi iz Gradeža v Avstrijo.** Uradna stran poti Alpe-Adria navaja avtobuse za kolesa do Beljaka, Salzburga in Münchna, na primer Bacher-Reisen in Rudigier-Reisen. Cene še niso potrjene.
 
-Kaj narediš: zadnji dan ture prilagodi avtobusu, ne obratno.
+Zadnji dan ture prilagodi avtobusu, ne obratno.
 
 ## Slovenski regionalni avtobusi: najprej vprašaj
 
 Ali slovenski medkrajevni in regionalni avtobusi sprejmejo kolo v prtljažnik, še ni potrjeno. Angleške strani s pomočjo Arrive Slovenija, ki smo jih prebrali, o kolesih ne pišejo nič. Preden računaš na avtobus, vprašaj prevoznika, kot rezervni načrt pa imej vlak.
 
-Kaj narediš: za avtobus po Sloveniji dan prej pokliči ali piši prevozniku.
+Za avtobus po Sloveniji dan prej pokliči ali piši prevozniku.
 
 ## Preden vstopiš
 

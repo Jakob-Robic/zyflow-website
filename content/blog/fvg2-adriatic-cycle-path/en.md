@@ -3,8 +3,8 @@ status: published
 translationKey: fvg2-adriatic-cycle-path
 slug: fvg2-adriatic-cycle-path-trieste-grado
 title: "The Adriatic cycle path, Trieste to Lignano"
-seoTitle: "Adriatic cycle path: Muggia, Trieste, Grado, Lignano"
-description: "The Adriatic cycle path runs 155 km along the Adriatic from Muggia past Trieste, Grado and Aquileia to Lignano, with only about 170 m of climbing."
+seoTitle: "Cycling the Adriatic coast from Muggia to Lignano"
+description: "Follow the 155 km route past Trieste, Grado and Aquileia. Choose where to break the journey and what to see along the coast."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -88,7 +88,7 @@ The last part runs through a string of small municipalities: Cervignano del Friu
 
 ## Getting back
 
-How to get back from Lignano with a bike is not confirmed yet, so plan it before you leave. You can ride back along the coast, or end the trip in Grado instead. For the Trieste end, our post on [getting back to Trieste from the Parenzana](/blog/key:parenzana-getting-back-trieste) covers the options there.
+Arrange bike transport from Lignano in advance. You can ride back along the coast, or end the trip in Grado instead. For the Trieste end, our post on [getting back to Trieste from the Parenzana](/blog/key:parenzana-getting-back-trieste) covers the options there.
 
 ## Where to stop
 

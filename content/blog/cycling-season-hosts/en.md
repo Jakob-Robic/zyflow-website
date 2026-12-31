@@ -3,8 +3,8 @@ status: published
 translationKey: cycling-season-hosts
 slug: cycling-season-slovenia-hosts
 title: The cycling season for hosts
-seoTitle: "Cycling season in Slovenia: a monthly plan for hosts"
-description: "The cycling season in Slovenia for hosts: when riders come to the coast, the valleys and the Alps, how full summer gets and what to prepare."
+seoTitle: "When to welcome cycling guests in Slovenia"
+description: "Plan your cycling offer month by month. See when riders head to the coast, the valleys and the Alps and prepare for their arrival."
 datePublished: 2026-12-28
 dateUpdated: 2026-12-28
 author: jakob-robic
@@ -43,7 +43,7 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the ARSO, SURS and DRSI figures in our best-time Guide and the Zyflow for Businesses pages, and checked against them by Zyflow."
 ---
 
-The cycling season in Slovenia does not start and end on the same day everywhere. The coast is ready in April, the valleys in May, the Alps in June, and September is good almost anywhere. For a host, that means the riders who come to you, and what they need, change month by month. This plan uses the figures from our [guide to the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia), which draws on ARSO climate data and SURS statistics, and turns them into what to prepare when.
+Plan for cycling guests from April on the coast, May in the valleys and June in the Alps. September can work across all three. Treat these as planning windows and check local conditions before recommending routes. The monthly plan draws on ARSO climate data and SURS statistics in our [guide to the best time to cycle in Slovenia](/guides/best-time-to-cycle-slovenia).
 
 ## December to March: get ready
 

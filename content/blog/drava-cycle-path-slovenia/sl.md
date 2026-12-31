@@ -3,8 +3,8 @@ status: published
 translationKey: drava-cycle-path-slovenia
 slug: dravska-kolesarska-pot
 title: Dravska kolesarska pot v Sloveniji
-seoTitle: "Dravska kolesarska pot: od Dravograda do Ptuja in Ormoža"
-description: "Dravska kolesarska pot v Sloveniji: 147 km od Dravograda mimo Maribora in Ptuja do hrvaške meje, z enim pravim klancem, in kje se ustaviš."
+seoTitle: "Po Dravski kolesarski poti od Dravograda do Ormoža"
+description: "Sledi Dravi mimo Maribora in Ptuja proti hrvaški meji. Preveri, kje te čaka največji vzpon in kako razdeliti 147 km na etape."
 datePublished: 2026-12-22
 dateUpdated: 2026-12-22
 author: jakob-robic
@@ -52,7 +52,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov poti Zyflow, strani Slovenske turistične organizacije in podatkov SŽ o postajah, Zyflow pa ga je preveril po teh virih."
 ---
 
-Dravska kolesarska pot v Sloveniji sledi reki od avstrijske meje pri Dravogradu mimo Maribora in Ptuja do Središča ob Dravi na hrvaški meji. Naša trasa meri 147 km; Slovenska turistična organizacija navaja 145 km in piše, da kolesarji iz Avstrije pridejo čez mejna prehoda Libeliče ali Vič. S tokom reke te čaka okoli 710 m vzpona, velik del na enem klancu stran od reke med Podvelko in Rušami. Tu izveš, kako pot poteka, kako jo razdeliš in kje se ustaviš.
+Slovenski del Dravske kolesarske poti vodi od avstrijske meje pri Dravogradu čez Maribor in Ptuj do Središča ob Dravi na meji s Hrvaško. Za načrtovanje etap računaj na približno 145 do 147 km. Krajšo razdaljo navaja Slovenska turistična organizacija, daljšo izmeri naša sled.
 
 :::facts
 :::
@@ -71,7 +71,7 @@ Iz Dravograda [pot](/sl/tours/drava-cycle-route) sledi Dravi proti vzhodu skozi 
 
 Vodo na tem delu zlahka načrtuješ: javna pitna mesta blizu poti imajo Dravograd, Radlje ob Dravi, Lovrenc na Pohorju in Selnica ob Dravi.
 
-Kaj narediš: iz Dravograda odrini zgodaj in prihrani moč za klanec za Podvelko.
+Iz Dravograda odrini zgodaj in prihrani moč za klanec za Podvelko.
 
 ## Od Maribora do Ptuja
 
@@ -85,7 +85,7 @@ V Mariboru popraviš vse: naši podatki kažejo več kolesarskih trgovin in javn
 
 Bidone napolni na Ptuju ali v Markovcih: po naših podatkih je med Markovci in koncem le eno javno pitno mesto, v Središču ob Dravi.
 
-Kaj narediš: prespi na Ptuju in zadnji del prevozi naslednje jutro, z vlakom nazaj v mislih. Postaje so v zapisu [z vlakom nazaj z Dravske poti](/blog/key:drava-path-train-back).
+Prespi na Ptuju in zadnji del prevozi naslednje jutro, z vlakom nazaj v mislih. Postaje so v zapisu [z vlakom nazaj z Dravske poti](/blog/key:drava-path-train-back).
 
 > En klanec nad Dravo, vse drugo opravi reka.
 

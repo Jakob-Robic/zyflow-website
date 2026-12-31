@@ -3,8 +3,8 @@ status: published
 translationKey: campsites-cyclists-sava
 slug: campsites-sava-cycling
 title: Campsites for cyclists on the Sava
-seoTitle: "Campsites on the Sava for cycling: Bohinj to Ljubljana"
-description: "Campsites close to the Sava cycle routes, from Gozd Martuljek and Bohinj via Lesce and Radovljica to Medvode and Ljubljana, with what each offers riders."
+seoTitle: "Where to camp on a cycling trip along the Sava"
+description: "Compare campsites between Bohinj and Ljubljana. Choose an overnight stop that fits your daily distance and check access from the route."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic
@@ -60,7 +60,7 @@ Wild camping is a different matter: read [wild camping in Slovenia: the rules](/
 
 Campsite · Jezerci 15, Gozd Martuljek · about 300 m from the Rateče–Ljubljana route at km 12
 
-The first campsite on the way down from Kranjska Gora, close to the route line. Opening months, prices and anything for bikes are not confirmed yet. It suits a first night after arriving from Austria or Italy, or a start the next morning. More on the area on [cycling in Kranjska Gora](/cycling/kranjska-gora).
+The first campsite on the way down from Kranjska Gora, close to the route line. Ask for dates, rates and bike facilities before booking. It suits a first night after arriving from Austria or Italy, or a start the next morning. More on the area on [cycling in Kranjska Gora](/cycling/kranjska-gora).
 
 ## Kamp Danica, Bohinjska Bistrica
 
@@ -74,13 +74,13 @@ It is about 700 m from the Lesce–Bohinj route at km 36. If you are deciding ho
 
 Campsite · east of Bled · about 300 m from the Lesce–Bohinj route at km 7
 
-River Camping sits east of the lake, close to the route between Lesce and Bled. Opening months and bike facilities are not confirmed yet. Check rivercamping-bled.si.
+River Camping sits east of the lake, close to the route between Lesce and Bled. Check the season and bike storage with reception. Check rivercamping-bled.si.
 
 ## Camping Šobec, Lesce
 
 Campsite · Šobčeva cesta 25, Lesce · about 1 km from the Lesce–Bohinj route at km 6 · bike rental, storage, repair
 
-Šobec lists "bicycle rental, depot and repair service" on its website. It describes river views and says Lake Bled is five minutes away by car. Opening dates are not on its main page and are not confirmed yet.
+Šobec lists "bicycle rental, depot and repair service" on its website. It describes river views and says Lake Bled is five minutes away by car. Contact the campsite directly for opening dates.
 
 ## Camping Radovljica
 
@@ -92,7 +92,7 @@ Not on the river, but useful: it is next to the town swimming pools, a short wal
 
 Three campsites · on the Sava below Radovljica · 1.3 to 2.1 km from the Rateče–Ljubljana route around km 48 to 52
 
-Kamp Tinaraft, ECO River Camp in Globoko and Camping Green Garden Park in Mišače sit by the Sava between Radovljica and Kranj. They are a short detour from the route. Opening months and bike facilities are not confirmed yet.
+Kamp Tinaraft, ECO River Camp in Globoko and Camping Green Garden Park in Mišače sit by the Sava between Radovljica and Kranj. They are a short detour from the route. Confirm the opening dates and bike facilities for your trip.
 
 ## DM Camp Smlednik, near Medvode
 

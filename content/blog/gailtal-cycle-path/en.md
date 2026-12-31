@@ -3,8 +3,8 @@ status: published
 translationKey: gailtal-cycle-path
 slug: gailtal-cycle-path-villach
 title: The Gailtal cycle path to Villach
-seoTitle: "Gailtal cycle path: Kötschach-Mauthen to Villach by bike"
-description: "The Gailtal cycle path runs 85 km down the Gail valley from Kötschach-Mauthen to Villach, with only about 50 m of climbing. Stops, stays, charging."
+seoTitle: "How easy is the Gailtal cycle path to Villach?"
+description: "The 85 km ride from Kötschach-Mauthen to Villach has about 50 m of climbing. Check the route and choose your stops in the valley."
 datePublished: 2026-12-25
 dateUpdated: 2026-12-25
 author: jakob-robic
@@ -66,7 +66,7 @@ The Gailtal cycle path, the Gailtal Radweg, follows the Gail valley in Carinthia
 
 ## Getting to the start
 
-Villach is the easy end to reach: six direct trains a day run between Villach and Ljubljana. Austrian regional trains take bikes without a reservation when there is space; EuroCity and Railjet trains need a bike reservation. The [train guide](/guides/train-to-slovenia-with-a-bike) has the rules. Whether you can reach Kötschach-Mauthen by train or bus with a bike is not confirmed yet, so check before you plan a one-way ride. Many riders will start in Hermagor or simply ride up the valley first.
+Villach is the easy end to reach: six direct trains a day run between Villach and Ljubljana. Austrian regional trains take bikes without a reservation when there is space; EuroCity and Railjet trains need a bike reservation. The [train guide](/guides/train-to-slovenia-with-a-bike) has the rules. Confirm bike carriage to Kötschach-Mauthen before booking a one-way trip. Many riders will start in Hermagor or simply ride up the valley first.
 
 ## Kötschach-Mauthen to Hermagor
 

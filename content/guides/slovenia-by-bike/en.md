@@ -2,8 +2,8 @@
 status: published
 slug: slovenia-by-bike
 question: Can you tour Slovenia by bike?
-seoTitle: "Slovenia by bike: routes, regions and which map to use"
-description: Around the Alps, along an old railway or beside the Drava? Slovenia's long cycle routes, and which map to use.
+seoTitle: "How to plan a cycling holiday in Slovenia"
+description: "Ride around the Julian Alps, follow the Drava or take the old railway to the coast. Compare long routes and choose a map for your trip."
 answer: >-
   Yes, and the hard part is choosing. Circle the Julian Alps on Juliana Bike,
   follow an old railway to the sea on the Parenzana, or ride beside the Drava.
@@ -70,9 +70,9 @@ related: [slovenia-cycling-rules, train-to-slovenia-with-bike, best-time-to-cycl
 ## For the mountains
 
 Got a week and good legs? Juliana Bike is a 290 km loop around and across the
-Julian Alps.
+[Julian Alps](/cycling/julian-alps).
 
-Got a day? Ride from Bled to Bohinj, lake to lake. A cycle route of almost 28
+Got a day? Ride from [Bled to Bohinj](/blog/bled-to-bohinj-by-bike), lake to lake. A cycle route of almost 28
 km opened in July 2026. Through Bohinjska Bela it runs on the village road, so
 watch for cars there.
 
@@ -81,13 +81,15 @@ Slovenj Gradec and is rated very difficult.
 
 ## For rivers, wine and the sea
 
-The Drava Cycling Route is the easy one: 145 km in Slovenia, from Dravograd
+The [Drava Cycling Route](/tours/drava-cycle-route) is the easy one: 145 km in Slovenia, from Dravograd
 past Maribor and Ptuj to Ormož.
 
-In the west, Trans Dinarica starts its Slovenian part in the Soča valley, then
-runs through Brda and the Vipava valley to the Karst.
+For a ride in the east, follow EuroVelo 9 from Šentilj to [Celje](/cycling/celje).
 
-On the coast, trains once ran where you ride. The Parenzana follows the old
+In the west, Trans Dinarica starts its Slovenian part in the Soča valley, then
+runs through [Brda](/cycling/brda) and the Vipava valley to the Karst.
+
+On the coast, trains once ran where you ride. The [Parenzana](/tours/parenzana) follows the old
 line from Trieste to Poreč, and its Slovenian part goes from Koper to the
 Sečovlje saltpans.
 

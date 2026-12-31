@@ -3,10 +3,10 @@ status: published
 translationKey: kranjska-gora-routes
 slug: kranjska-gora-cycling
 title: "Kranjska Gora by bike: routes and map"
-seoTitle: "Kranjska Gora cycling: routes, map, MTB and bike park"
-description: "Kranjska Gora cycling, from the flat valley path to forest climbs, MTB routes and the bike park: which ride suits your day and where to stop."
+seoTitle: "Which cycling route in Kranjska Gora suits you?"
+description: "Try the 5.7 km path towards Rateče or a longer loop from Mojstrana. Compare valley rides and mountain trails on the cycling map."
 datePublished: 2026-12-19
-dateUpdated: 2026-12-19
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -29,6 +29,7 @@ hero:
   licence: cc-by-sa-4.0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_Center.jpg"
 facts:
+  exampleRide: Mojstrana valley loop
   distanceKm: 47.7
   climbM: 310
   difficulty: easy
@@ -55,17 +56,27 @@ aiAssisted: true
 howWeMade: "Drafted with AI help from the Kranjska Gora tourist board's route pages and Zyflow route and place data, and checked against them by Zyflow."
 ---
 
-Kranjska Gora cycling starts on an easy path along the old railway line and climbs from there into the side valleys, onto forest roads and down the bike park. The town sits at the top of the Upper Sava Valley, close to Austria and Italy, so you can ride three countries in a day. This guide sorts the routes by the kind of day you want, with the map and the stops for each.
+For an easy ride from Kranjska Gora, take the paved railway path 5.7 km towards Rateče. For a mountain bike day, choose a forest climb or the downhill trails on Vitranc. Open the [Kranjska Gora cycling map](/cycling/kranjska-gora) to compare routes and find food, water and places to stay.
 
 :::facts
 :::
 
+## Which ride fits your day?
+
+| Ride | Distance | What to expect |
+| --- | --- | --- |
+| Towards Rateče | 5.7 km | Flat paved path shared with walkers |
+| Mojstrana loop | 47.7 km | 310 m of climbing over three to five hours |
+| Vrata valley | 23.6 km | Ride to Aljažev dom and return the same way |
+| Krma and Radovna | 22.7 km | Cross Kosmačev preval to reach Zasipska planina |
+
+Only the Mojstrana figure includes the full loop. Allow time for the return on the other rides.
+
 ## Before you go
 
 - **Season.** May to September. Snow still lies on some April days at Rateče, and September is the calmer month with warm days.
-- **Bike.** The valley path suits any bike. For the forest roads take a gravel bike or a mountain bike. The tourist board lists a rental shop in Kranjska Gora with regular bikes and e-bikes; its name and prices are not confirmed yet.
+- **Bike.** The valley path suits any bike. For the forest roads take a gravel bike or a mountain bike. The tourist board lists both conventional bikes and e-bikes for hire. Check prices and sizes locally.
 - **Helmet.** The tourist board's route pages list sports clothing and a cycling helmet as mandatory equipment.
-- **Map.** Our [Kranjska Gora page](/cycling/kranjska-gora) shows the signed routes, stays and stops on one map. Whether a printed map is free at the tourist offices is not confirmed yet.
 - **Water and charging.** Public water points and e-bike chargers sit along the valley. Open the app for the nearest one.
 
 ## The valley path
@@ -84,13 +95,13 @@ With children, ride the flat Rateče stretch: 5.7 km, wide and paved, from Kranj
 
 ## Mountain bike routes and the bike park
 
-Three long mountain bike routes cross the municipality: STKP (Slovenska turnokolesarska pot) for 35 km, Trans Karavanke for 42 km of its 165 km, and SICAI Ciclo for 10 km of its 92 km. Bike Park Kranjska Gora is on Vitranc above the town. Slovenia's tourist board describes it as fit for beginners and for experts, with northshore, enduro and downhill trails. Its lift, season and day-pass prices are not confirmed yet; check before you go.
+Three long mountain bike routes cross the municipality: STKP (Slovenska turnokolesarska pot) for 35 km, Trans Karavanke for 42 km of its 165 km, and SICAI Ciclo for 10 km of its 92 km. Bike Park Kranjska Gora is on Vitranc above the town. Slovenia's tourist board describes it as fit for beginners and for experts, with northshore, enduro and downhill trails. Check lift operations and day-pass prices for your date.
 
 ## Road rides from the town
 
 The Sava Cycle Route starts in Rateče and runs 96 km to Ljubljana with about 160 m of climbing, downhill nearly all the way. Ride it one way and plan the way back first: the railway up the valley closed in 1966. See the [Sava Cycle Route page](/tours/d2-ratece-ljubljana) for the stops on the way.
 
-Going over the border? The ride to [Villach](/cycling/austria/villach) runs through Rateče and Tarvisio to the Drava; our Kranjska Gora to Villach guide covers it. From Kranjska Gora the main road also climbs towards the Vršič pass; this guide does not cover that climb yet.
+Going over the border? The ride to [Villach](/cycling/austria/villach) runs through Rateče and Tarvisio to the Drava; see [Kranjska Gora to Villach by bike](/blog/key:kranjska-gora-villach). From Kranjska Gora the main road also climbs towards the Vršič pass; this guide does not cover that climb yet.
 
 ## Where to stop
 
@@ -105,6 +116,11 @@ Going over the border? The ride to [Villach](/cycling/austria/villach) runs thro
 Open Kranjska Gora in Zyflow to see every stay, stop, water point and charger on the map.
 
 Read next: [Kranjska Gora for mountain bikers](/blog/key:kranjska-gora-mountain-bikers) and [Vršič pass by bike](/blog/key:vrsic-pass-bike).
+
+## Further reading
+
+- [Kranjska Gora · Route to Rateče](https://kranjska-gora.si/aktivnosti/kolesarska-pot-ratece)
+- [Kranjska Gora · Karavanke mountain bike loops](https://kranjska-gora.si/aktivnosti/karavanske-kolesarske-pentlje)
 
 :::faq
 ### Is there a cycle path in Kranjska Gora?

@@ -3,10 +3,10 @@ status: published
 translationKey: kriva-jelka-climb-starts
 slug: kriva-jelka-s-kolesom
 title: "Kriva jelka: kje se vzpon zares začne"
-seoTitle: "Kriva jelka s kolesom: kje se iz Tržiča začne vzpon"
-description: "Do Krive jelke s kolesom iz Tržiča: 24 km skozi vasi pod Udin borštom in en sam kratek gozdni vzpon, ki se začne za Strahinjem."
+seoTitle: "Kje se začne vzpon do Krive jelke?"
+description: "Večji del 24 km dolge ture vodi skozi vasi ob Udin borštu. Poglej, kje zaviješ s ceste na kratek gozdni vzpon."
 datePublished: 2026-12-20
-dateUpdated: 2026-12-20
+dateUpdated: 2026-12-22
 author: jakob-robic
 type: route-guide
 hubLevel: guide
@@ -30,8 +30,8 @@ hero:
 facts:
   distanceKm: 24
   climbM: 386
-  difficulty: easy
-  bestSeason: Apr–Oct
+  difficulty: lahka
+  bestSeason: april–oktober
   eat: Gostišče Smuk, Križe
 sources:
   - kind: desk-checked
@@ -56,7 +56,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz opisa poti Visit Tržič ter podatkov o poti in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Do Krive jelke s kolesom iz Tržiča večinoma pelješ po ravnem skozi vasi, vmes pa je en sam kratek vzpon v gozd. Pot je dolga 24 km: iz Tržiča ob robu Udin boršta do Strahinja, nato skozi gozd do znamenitega drevesa, ki mu pravijo Kriva jelka, in nazaj čez Žiganjo vas in Križe. Največ ljudi zanima, kje se vzpon sploh začne. Začne se, ko se za Strahinjem konča asfalt, zares pa šteje 3,4 km položne gozdne ceste.
+Glavni vzpon do Krive jelke se začne, ko pri Strahinju zaviješ v gozd. Do tja iz Tržiča večinoma kolesariš po ravnem skozi vasi. Pot je dolga 24 km: iz Tržiča ob robu Udin boršta do Strahinja, nato skozi gozd do znamenitega drevesa, ki mu pravijo Kriva jelka, in nazaj čez Žiganjo vas in Križe. Največ ljudi zanima, kje se vzpon sploh začne. Začne se, ko se za Strahinjem konča asfalt, zares pa šteje 3,4 km položne gozdne ceste.
 
 :::facts
 :::
@@ -102,6 +102,10 @@ V gozdu ni ne hrane ne vode, zato bidon napolni v Tržiču. Odpri [pot do Krive 
 
 :::tour-cards k53-kriva-jelka k51-udin-borst
 :::
+
+## Uporabne povezave
+
+- [Visit Tržič · Na Udin boršt do Krive jelke](https://visit-trzic.com/sl/poti/kolesarske-poti/k53-na-udin-borst-do-krive-jelke)
 
 :::faq
 ### Kje se začne vzpon do Krive jelke?

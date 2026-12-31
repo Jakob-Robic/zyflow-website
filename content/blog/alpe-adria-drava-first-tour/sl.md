@@ -3,8 +3,8 @@ status: published
 translationKey: alpe-adria-drava-first-tour
 slug: alpe-adria-ali-drava
 title: Alpe-Adria ali Drava za prvo turo
-seoTitle: "Alpe Adria ali Drava: katera pot za prvo kolesarsko turo"
-description: "Alpe Adria ali Drava za tvojo prvo večdnevno turo: dolžina, vzpon, vlak skozi Ture, pot domov in komu je katera pot pisana na kožo."
+seoTitle: "Alpe Adria ali Drava za prvo večdnevno turo?"
+description: "Primerjaj vzpone, dolžino etap in možnosti za vrnitev. Izberi pot, ki ustreza tvoji pripravljenosti in času za izlet."
 datePublished: 2026-12-23
 dateUpdated: 2026-12-23
 author: jakob-robic
@@ -26,7 +26,7 @@ hero:
   licence: cc-by-sa-4.0
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Moggio_Udinese_veduta_01.jpg"
 facts:
-  bestSeason: May–Jun, Sep
+  bestSeason: maj–junij, september
 sources:
   - kind: desk-checked
     note: "Preverjeno po straneh turistične regije Beljak (visitvillach.at), turistične strani Gradeža (grado.it) in podatkih o poteh Zyflow, 19. 12. 2026."
@@ -46,7 +46,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov o poteh Zyflow ter turističnih strani Beljaka in Gradeža, Zyflow pa ga je preveril po teh virih."
 ---
 
-Alpe Adria ali Drava je prvo vprašanje, ko načrtuješ prvo večdnevno kolesarsko turo v tem kotu Evrope. Obe poti sta dolgi, označeni in imata ob trasi dovolj prenočišč, srečata pa se v Beljaku. Od tebe zahtevata različno: pot Alpe Adria prečka Alpe do morja, Dravska pot pa sledi eni reki in se skoraj ne vzpenja. Tu je primerjava po naših podatkih in nasvet, kako izbrati.
+Za prvo večdnevno turo z manj vzponi izberi pot ob Dravi. Če si želiš čez Alpe vse do Jadrana, izberi Alpe Adria. Poti se srečata v Beljaku, zato lahko tam tudi zamenjaš smer.
 
 ## Najprej številke
 

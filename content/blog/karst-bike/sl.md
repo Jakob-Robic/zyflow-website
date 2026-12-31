@@ -3,8 +3,8 @@ status: published
 translationKey: karst-bike
 slug: kras-s-kolesom-sezana
 title: Kras s kolesom
-seoTitle: "Kras s kolesom: poti GEOMOB iz Sežane, jame in postanki"
-description: "Kras s kolesom iz Sežane: štiri kratke poti GEOMOB do Komna in vasi okoli njega, Jakobova pot skozi Tomaj in Dutovlje ter kje ješ in spiš."
+seoTitle: "Štirje krajši kolesarski izleti iz Sežane po Krasu"
+description: "Primerjaj štiri poti GEOMOB proti Komnu in okoliškim vasem. Poglej, kje se priključiš Jakobovi poti in kje si lahko oddahneš."
 datePublished: 2026-12-26
 dateUpdated: 2026-12-26
 author: jakob-robic
@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o krajih in poteh ter s spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Kras s kolesom pomeni mirne ceste med kamnitimi vasmi, vinogradi terana in gozdovi na planoti nad Trstom. Izhodišče je Sežana. Iz mesta vodijo štiri kratke označene poti GEOMOB do Komna in vasi okoli njega, najdaljša meri 20 km s 160 m vzpona, skozi občino pa pelje tudi Jakobova pot proti Trstu. Tu so poti, postanki in jame, ki so vredne ovinka.
+Za krajše kolesarske izlete po Krasu začni v Sežani in izberi eno od štirih označenih poti GEOMOB. Iz mesta vodijo do Komna in vasi okoli njega, najdaljša meri 20 km s 160 m vzpona, skozi občino pa pelje tudi Jakobova pot proti Trstu. Tu so poti, postanki in jame, ki so vredne ovinka.
 
 :::facts
 :::

@@ -2,8 +2,8 @@
 status: published
 slug: train-to-slovenia-with-a-bike
 question: Can bikes go by train to Slovenia?
-seoTitle: "Train to Slovenia with a bike: tickets and reservations"
-description: Bikes ride Slovenian trains for €3. Coming from Austria, the EuroCity needs a bike reservation. What to book, where and when.
+seoTitle: "How to take a bike on the train to Slovenia"
+description: "Check bike fares and booking rules for trains in Slovenia and connections from Austria and Italy. See when your bike needs a reservation."
 answer: >-
   Yes, and your bike travels cheaply. In Slovenia, it is a €3 supplement, paid
   on board, on trains marked with a bike symbol. Direct trains reach Ljubljana
@@ -78,9 +78,11 @@ Good to know before you reach the platform:
 - The ICS tilting train between Maribor and Ljubljana takes no bikes.
 - Neither do replacement buses during track works.
 
+[Ride one way in Gorenjska and take the train back](/blog/bike-on-train-gorenjska).
+
 ## From Austria
 
-Six direct trains a day run from Villach to Ljubljana, three from Graz, and
+Six direct trains a day run from [Villach](/cycling/austria/villach) to [Ljubljana](/cycling/ljubljana), three from Graz, and
 one EuroCity from Vienna.
 
 For a EuroCity, Railjet or Nightjet, your bike needs its own ticket and a
