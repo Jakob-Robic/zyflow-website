@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani Zyflow za podjetja in podatkov o poteh Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Na zemljevidu ob opisu nastanitve označi vhod, najbližji priključek na kolesarsko pot in smer do njega. Gostu povej tudi, koliko je med njima vožnje. Zemljevid z dvema ali tremi turami izpred vrat, kavarnami in servisi ob njih ter datoteko, ki jo gost naloži na kolesarski računalnik, pa. Tu je, kaj potrebuje dober zemljevid, v kakšni obliki ga lahko vstaviš in kaj preveriš, preden ga objaviš.
+Na zemljevidu ob opisu nastanitve označi vhod, najbližji priključek na kolesarsko pot in smer do njega. Gostu povej tudi, koliko je med njima vožnje. Dodaj dve ali tri ture izpred vrat, kavarne in servise ob njih ter datoteko, ki jo gost naloži na kolesarski računalnik. Tu je, kaj potrebuje dober zemljevid, v kakšni obliki ga lahko vstaviš in kaj preveriš, preden ga objaviš.
 
 ## Kaj gost potrebuje od zemljevida
 

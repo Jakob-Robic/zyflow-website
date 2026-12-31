@@ -50,7 +50,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow za tri trase Jakobove poti, Zyflow pa ga je preveril z njimi."
 ---
 
-Na slovenskem delu Jakobove poti lahko s kolesom slediš trem krakom, ki se srečajo v Ljubljani. Ni ena trasa, ampak tri, ki se srečajo v Ljubljani. Glavna vodi 299 km od Slovenske vasi pri Brežicah do Trsta, z okoli 3.310 m vzpona. Gorenjski krak pride od italijanske meje mimo Bleda, tretji pa prečka Štajersko do Prekmurja. Vodnik ti pomaga izbrati traso in jo razdeliti na dneve.
+Na slovenskem delu Jakobove poti lahko s kolesom slediš trem krakom, ki se srečajo v Ljubljani. Glavna vodi 299 km od Slovenske vasi pri Brežicah do Trsta, z okoli 3.310 m vzpona. Gorenjski krak pride od italijanske meje mimo Bleda, tretji pa prečka Štajersko do Prekmurja. Vodnik ti pomaga izbrati traso in jo razdeliti na dneve.
 
 :::facts
 :::

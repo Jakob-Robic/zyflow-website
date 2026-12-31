@@ -55,7 +55,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz strani turističnih organizacij Bled in Kranjska Gora ter podatkov Zyflow, Zyflow ga je preveril z njimi."
 ---
 
-Iz Mojstrane do Bleda skozi dolino Radovne prevoziš približno 23 km. Iz Mojstrane se vzpneš do Zgornje Radovne na 865 m in se spustiš po dolini med Mežaklo in Pokljuko do Gorij in Bleda, skupaj okoli 23 km. Dolina leži na robu Triglavskega narodnega parka, turistična organizacija Bled pa njeno kolesarsko pot opisuje kot primerno za družine.
+Iz Mojstrane do Bleda skozi dolino Radovne prevoziš približno 23 km. Najprej se vzpneš do Zgornje Radovne na 865 m in se spustiš po dolini med Mežaklo in Pokljuko do Gorij in Bleda. Dolina leži na robu Triglavskega narodnega parka, turistična organizacija Bled pa njeno kolesarsko pot opisuje kot primerno za družine.
 
 :::facts
 :::

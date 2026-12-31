@@ -51,7 +51,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o poti in krajih ter strani Turizma Kranjska Gora, Zyflow pa ga je preveril z njimi."
 ---
 
-Od Trbiža do Bleda lahko v enem dnevu prekolesariš del gorenjskega kraka Jakobove poti. Pelješ po gorenjskem kraku Jakobove poti, kolesarske različice romarske poti: iz Trbiža mimo Bele Peči, čez mejo pri Ratečah, po dolinski poti do Kranjske Gore in Mojstrane, nato navzgor po mirni dolini Radovne in navzdol do Blejskega jezera. Na naši trasi je to okoli 53 km. Tu izveš, kako tura poteka, kje se ustaviti in kako razporediti baterijo.
+Od Trbiža do Bleda lahko prekolesariš v enem dnevu. Pelješ po gorenjskem kraku Jakobove poti, kolesarske različice romarske poti: iz Trbiža mimo Bele Peči, čez mejo pri Ratečah, po dolinski poti do Kranjske Gore in Mojstrane, nato navzgor po mirni dolini Radovne in navzdol do Blejskega jezera. Na naši trasi je to okoli 53 km. Tu izveš, kako tura poteka, kje se ustaviti in kako razporediti baterijo.
 
 :::facts
 :::

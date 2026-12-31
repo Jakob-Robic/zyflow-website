@@ -52,7 +52,7 @@ Zapis govori samo o nosilcu. Za čelado, luči in druga pravila na cesti preberi
 
 Avto parkiraj z nameščenim nosilcem in kolesi, naloženimi tako, kot se boš peljal. Izmeri razdaljo od najbolj zadnje točke karoserije, navadno odbijača, do najbolj zadnje točke tovora: zadnjega kolesa, pedala ali konca krmila.
 
-To je previs. [ZPrCP v 74. členu](https://pisrs.si/pregledPredpisa?id=ZAKO5793) največji dovoljeni zadnji previs tovora za običajen prevoz z osebnim avtomobilom. Znaša 1,5 m.
+To je previs. [ZPrCP v 74. členu](https://pisrs.si/pregledPredpisa?id=ZAKO5793) določa največji dovoljeni zadnji previs tovora za običajen prevoz z osebnim avtomobilom: 1,5 m.
 
 ## Kdaj moraš označiti zadnji previs?
 

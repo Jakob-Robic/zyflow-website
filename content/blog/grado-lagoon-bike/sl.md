@@ -45,7 +45,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz turistične strani Gradeža ter podatkov o poteh in krajih Zyflow, Zyflow pa ga je preveril po teh virih."
 ---
 
-Za kratek izlet ob laguni izberi približno 12 km dolgo ravninsko vožnjo iz Ogleja v Gradež. Mesto leži na 2 m nadmorske višine ob laguni in Jadranu, kratka pot iz Ogleja pa do njega pelje 12 km, brez enega metra vzpona. V Gradežu se konča tudi pot Alpe Adria iz Salzburga, skozi mesto pa peljeta še dve obalni poti. Tu so vožnja iz Ogleja, cilj dolge poti in ladje, ki te poleti s kolesom vred odpeljejo naprej.
+Za kratek izlet ob laguni izberi približno 12 km dolgo ravninsko vožnjo iz Ogleja v Gradež. Mesto leži na 2 m nadmorske višine ob laguni in Jadranu, na poti iz Ogleja pa ni niti metra vzpona. V Gradežu se konča tudi pot Alpe Adria iz Salzburga, skozi mesto pa peljeta še dve obalni poti. Tu so vožnja iz Ogleja, cilj dolge poti in ladje, ki te poleti s kolesom vred odpeljejo naprej.
 
 :::facts
 :::

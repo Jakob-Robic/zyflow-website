@@ -78,7 +78,7 @@ Skozi Dellach pelješ v Kirchbach, ki ima 13 km poti. Gasthof Michal je 13 m od 
 
 ## Dva kroga iz Šmohorja
 
-Če ostaneš čez noč, ima Šmohor dve kratki turi. Presseggersee Radweg je 14 km dolg krog okoli jezera z okoli 30 m vzpona. Lake & Mountain Resort Pressegger See, okoli 110 m od tega kroga, ima shrambo za kolesa. Weissensee-Radweg pride iz Gitschtala, 13 km in skoraj po ravnem. Obe sta na strani kraja Šmohor.
+Če ostaneš čez noč, ima Šmohor dve kratki turi. Presseggersee Radweg je 14 km dolg krog okoli jezera z okoli 30 m vzpona. Lake & Mountain Resort Pressegger See, okoli 110 m od tega kroga, ima shrambo za kolesa. Weissensee-Radweg pride iz Gitschtala, 13 km in skoraj po ravnem. Obe najdeš na strani o kolesarjenju v Šmohorju.
 
 ## Od Šmohorja do Beljaka
 

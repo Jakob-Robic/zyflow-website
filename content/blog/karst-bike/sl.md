@@ -48,7 +48,7 @@ aiAssisted: true
 howWeMade: "Osnutek je nastal s pomočjo umetne inteligence iz podatkov Zyflow o krajih in poteh ter s spletnih strani krajev, Zyflow pa ga je preveril z njimi."
 ---
 
-Za krajše kolesarske izlete po Krasu začni v Sežani in izberi eno od štirih označenih poti GEOMOB. Izhodišče je Sežana. Iz mesta vodijo štiri kratke označene poti GEOMOB do Komna in vasi okoli njega, najdaljša meri 20 km s 160 m vzpona, skozi občino pa pelje tudi Jakobova pot proti Trstu. Tu so poti, postanki in jame, ki so vredne ovinka.
+Za krajše kolesarske izlete po Krasu začni v Sežani in izberi eno od štirih označenih poti GEOMOB. Iz mesta vodijo do Komna in vasi okoli njega, najdaljša meri 20 km s 160 m vzpona, skozi občino pa pelje tudi Jakobova pot proti Trstu. Tu so poti, postanki in jame, ki so vredne ovinka.
 
 :::facts
 :::
