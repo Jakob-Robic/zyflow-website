@@ -1,6 +1,6 @@
 # Politika zasebnosti Zyflow
 
-**Različica:** 2.10 · **Datum začetka veljavnosti:** 23. 12. 2026 · Nadomešča različico 2.9 z dne 26. 11. 2026
+**Različica:** 2.11 · **Datum začetka veljavnosti:** 31. 12. 2026 · Nadomešča različico 2.10 z dne 23. 12. 2026
 
 Ta politika zasebnosti pojasnjuje, kako družba HERKO d.o.o. obdeluje osebne podatke, ko uporabljate mobilno aplikacijo Zyflow (iOS in Android) ter spletna mesta [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) in [navigate.zyflow.eu](https://navigate.zyflow.eu) in ko Zyflow uporabljate v pomočniku UI, na primer v ChatGPT ali Claudu. Pripravljena je v skladu s Splošno uredbo o varstvu podatkov (GDPR, v nadaljevanju: Splošna uredba), Zakonom o varstvu osebnih podatkov (ZVOP-2) in Zakonom o elektronskih komunikacijah (ZEKom-2).
 
@@ -271,7 +271,7 @@ Povezava, ki jo dobite od pomočnika, vsebuje ključ, s katerim lahko vožnjo iz
 | Uporabniški račun, poti, lokacijske funkcije, knjižica žigov, kolesarski potni list, deljenje s skupnostjo, zemljevidi/iskanje/izračun poti/vreme, obvestila v zvezi s storitvijo | Pogodba, točka (b) 6(1) |
 | Obvestila o vaših vožnjah, krajih in prispevkih (potisna in v nabiralniku) | Pogodba, točka (b) 6(1) |
 | Povezane storitve (Strava, Garmin, Wahoo, Hammerhead, Ride with GPS, Suunto), le če jih povežete | Pogodba, točka (b) prvega odstavka 6. člena |
-| Prijave in predlogi krajev, spremljanje napak, varnost in omejevanje zahtev, povezave Stay22, podpora | Zakoniti interes, točka (f) 6(1) |
+| Prijave in predlogi krajev, zapisi o delu naše ekipe, spremljanje napak, varnost in omejevanje zahtev, povezave Stay22, podpora | Zakoniti interes, točka (f) 6(1) |
 | Anonimna statistika uporabe (PostHog brez identifikatorja, dnevni seštevki) | Zakoniti interes, točka (f) 6(1) |
 | Zyflow v pomočnikih UI (odgovori, shranjene vožnje, omejitve, štetje, poročila o napakah) | Zakoniti interes, točka (f) 6(1) |
 | Analitika uporabe (PostHog) | Privolitev, točka (a) 6(1) |
@@ -339,6 +339,7 @@ Podatki aplikacije so shranjeni v EU (Irska). Nekateri uporabniki imajo sedež v
 | Poti, deljene s skupnostjo, njihove fotografije in slike zemljevidov | Deljena pot in njene fotografije se izbrišejo, ko pot odstranite ali izbrišete račun; njene slike zemljevidov izbrišemo iz hrambe datotek na zahtevo v 30 dneh, ob izbrisu računa pa samodejno (glej točko 9) |
 | Kolesarski potni list in fotografije kolesa | Do izbrisa računa; fotografijo kolesa izbrišemo iz hrambe datotek, ko jo odstranite ali izbrišete račun (glej točko 9) |
 | Prijave krajev in predlogi manjkajočih krajev | Do izbrisa računa; odobreni kraji ostanejo v bazi krajev brez povezave z vami |
+| Zapis o tem, kaj je naša ekipa naredila za kraje in poslovne račune (na primer odobren kraj, sprememba paketa ali vabilo z imenom ali e-naslovom povabljene osebe) | 12 mesecev, tudi če ta oseba izbriše svoj račun |
 | Žigi in obiski za žige (kraj, stopnja, datum in čas, oddaljenost in natančnost GPS) | Do izbrisa računa |
 | Žigi iz vaših voženj (kraj, stopnja, datum in čas postanka, oddaljenost) | Do izbrisa računa; ob odklopu Strave ostanejo |
 | Napredek branja vaših voženj za žige (števila in datum; brez voženj in krajev) | Do izbrisa računa |
