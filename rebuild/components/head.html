@@ -129,8 +129,44 @@
     };
   })(window, document);
   /* cookie-answer:end */
-  /* Restore the saved cookie answer before GTM starts, so GA4 can fire.
-     Only an answer with the current revision counts; old ones are removed. */
+  /* tag-manager:start
+     Google Tag Manager is not loaded, or even requested, until the visitor accepts analytics
+     or advertising. Everything it starts (GA4, Meta, ChatGPT Ads) waits with it. */
+  (function (w, d) {
+    var requested = false;
+    var ready = false;
+    var waiting = [];
+    function load() {
+      if (requested) return;
+      requested = true;
+      w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+      var script = d.createElement("script");
+      script.async = true;
+      script.src = "https://www.googletagmanager.com/gtm.js?id=GTM-W8XX2TWZ";
+      script.onload = function () {
+        ready = true;
+        waiting.splice(0).forEach(function (fn) {
+          fn();
+        });
+      };
+      d.head.appendChild(script);
+    }
+    w.ZyflowTagManager = {
+      load: load,
+      isRequested: function () {
+        return requested;
+      },
+      /* Runs fn once GTM is here; never if it was not allowed or could not load. */
+      whenReady: function (fn) {
+        if (ready) fn();
+        else waiting.push(fn);
+      },
+    };
+  })(window, document);
+  /* tag-manager:end */
+  /* saved-answer:start
+     A returning visitor's Yes counts from the first moment of the page. Only an answer
+     with the current revision counts; old ones are removed. */
   (function () {
     try {
       var cc = window.ZyflowCookieAnswer.migrate();
@@ -144,23 +180,11 @@
         ad_user_data: ads ? "granted" : "denied",
         ad_personalization: ads ? "granted" : "denied",
       });
+      if (analytics || ads) window.ZyflowTagManager.load();
     } catch (e) {}
   })();
+  /* saved-answer:end */
 </script>
-<!-- Google Tag Manager -->
-<script>
-  (function (w, d, s, l, i) {
-    w[l] = w[l] || [];
-    w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-    var f = d.getElementsByTagName(s)[0],
-      j = d.createElement(s),
-      dl = l != "dataLayer" ? "&l=" + l : "";
-    j.async = true;
-    j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-    f.parentNode.insertBefore(j, f);
-  })(window, document, "script", "dataLayer", "GTM-W8XX2TWZ");
-</script>
-<!-- End Google Tag Manager -->
 <!-- Blocking on purpose. cookieconsent focuses a node in the banner ~100ms
      after inserting it; if this sheet is still pending, that focus scrolls
      the page to the footer. -->

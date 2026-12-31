@@ -1,6 +1,6 @@
 # Marketing site analytics
 
-The rebuild site (`www.zyflow.eu`) ships two analytics stacks. Google Tag Manager is unchanged. Client PostHog is loaded from this repo only after cookie consent. A separate **server-side** page-view counter (no client script) records anonymous HTML hits independently of consent.
+The rebuild site (`www.zyflow.eu`) ships two analytics stacks. Both wait for the cookie answer: Google Tag Manager loads only after a Yes to analytics or advertising, client PostHog only after a Yes to analytics. A separate **server-side** page-view counter (no client script) records anonymous HTML hits independently of consent.
 
 ## Server-side page views (no cookies, no identifiers)
 
@@ -56,10 +56,10 @@ The vanilla-cookieconsent banner (categories `necessary` / `analytics` / `advert
 
 | Choice | Behaviour |
 | --- | --- |
-| No choice yet / reject optional | GTM stays in denied Consent Mode. `posthog-js` is **not** downloaded. Store links may still receive first-party UTM query values (no `ph_id`). |
-| Accept **analytics** | Consent Mode sets `analytics_storage=granted`. GA4 can fire via GTM. `posthog-js` is fetched from `eu-assets.i.posthog.com`, then `opt_in_capturing()` runs. |
-| Withdraw analytics | Consent Mode returns to denied. `opt_out_capturing()` runs. PostHog cookies matching `ph_*` / `phc_*` are auto-cleared. Store links are rewritten without `ph_id`. |
-| Accept **advertisement** | Unchanged: Meta / ChatGPT Ads pixels via GTM. `oppref` is still captured in `sessionStorage` for dataLayer events. |
+| No choice yet / reject optional | Neither GTM nor `posthog-js` is requested. Clicks are not kept for later. Store links may still receive first-party UTM query values (no `ph_id`). |
+| Accept **analytics** | Consent Mode sets `analytics_storage=granted`, then `ZyflowTagManager.load()` (in `components/head.html`) loads GTM and GA4 can fire. `posthog-js` is fetched from `eu-assets.i.posthog.com`, then `opt_in_capturing()` runs. |
+| Withdraw analytics | Consent Mode returns to denied and `ga-disable-<GA4 ID>` stops GA4 on the open page. `opt_out_capturing()` runs. PostHog cookies matching `ph_*` / `phc_*` are auto-cleared. Store links are rewritten without `ph_id`. |
+| Accept **advertisement** | GTM loads Meta / ChatGPT Ads pixels. `oppref` is kept in `sessionStorage` for dataLayer events, only while this category is accepted. |
 
 PostHog init (after consent only):
 

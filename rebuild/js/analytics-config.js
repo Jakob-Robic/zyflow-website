@@ -4,6 +4,7 @@
  * documented so tags can be created without hunting through chat history.
  */
 window.ZYFLOW_ANALYTICS = {
+  /** Loaded by components/head.html, only after a Yes to analytics or advertising. */
   gtmId: "GTM-W8XX2TWZ",
   ga4MeasurementId: "G-6YK1EKLMGS",
   /** ChatGPT Ads Measurement Pixel — configured in GTM Custom HTML tags. */

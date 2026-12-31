@@ -118,8 +118,8 @@ test("the early reader and the library use the shared helper", () => {
   assert.doesNotMatch(head, /document\.cookie\.match\(/);
   assert.match(head, /window\.ZyflowCookieAnswer\.migrate\(\)/);
   assert.ok(
-    head.indexOf("/* cookie-answer:end */") < head.indexOf("googletagmanager.com/gtm.js"),
-    "the answer is read before GTM starts"
+    head.indexOf("/* cookie-answer:end */") < head.indexOf("/* saved-answer:start"),
+    "the helper exists before the saved answer is read"
   );
   assert.match(config, /revision: cookieAnswer\.revision/);
   assert.match(config, /name: cookieAnswer\.name/);
@@ -132,4 +132,113 @@ test("the early reader and the library use the shared helper", () => {
   for (const name of ["necessary", "analytics", "advertisement"]) {
     assert.match(config, new RegExp(`= "${name}";`));
   }
+});
+
+/** Runs the head's Tag Manager and saved-answer blocks with a given cookie answer. */
+function openPage(answer) {
+  const cut = (from, to) => head.slice(head.indexOf(from), head.indexOf(to));
+  const requested = [];
+  const document = {
+    cookie: answer ? cookie(answer) : "",
+    createElement: () => ({}),
+    head: { appendChild: (el) => requested.push(el) },
+  };
+  const window = { location: { hostname: "www.zyflow.eu" }, dataLayer: [] };
+  const code = [
+    block(),
+    cut("/* tag-manager:start", "/* tag-manager:end */"),
+    "function gtag() { window.dataLayer.push(arguments); }",
+    cut("/* saved-answer:start", "/* saved-answer:end */"),
+  ].join("\n");
+  vm.runInNewContext(code, { window, document });
+  return { window, requested };
+}
+
+test("Tag Manager is requested only after a Yes", () => {
+  assert.equal(openPage(null).requested.length, 0, "no answer yet");
+  assert.equal(openPage({ categories: ["necessary"], revision: 2 }).requested.length, 0, "No");
+  assert.equal(openPage(OLD).requested.length, 0, "an old answer");
+
+  for (const yes of ["analytics", "advertisement"]) {
+    const { window, requested } = openPage({ categories: ["necessary", yes], revision: 2 });
+    assert.equal(requested.length, 1, yes);
+    assert.match(requested[0].src, /^https:\/\/www\.googletagmanager\.com\/gtm\.js\?id=GTM-/);
+    // The answer goes into the queue before Tag Manager starts.
+    assert.equal(window.dataLayer[0][0], "consent");
+    assert.equal(window.dataLayer[1].event, "gtm.js");
+    window.ZyflowTagManager.load();
+    assert.equal(requested.length, 1, "never loaded twice");
+  }
+});
+
+test("no page asks for Tag Manager without JavaScript, where nobody can answer", () => {
+  assert.doesNotMatch(head, /googletagmanager\.com\/ns\.html/);
+  assert.ok(!fs.existsSync(path.join(ROOT, "components/gtm-noscript.html")));
+});
+
+test("clicks made before a Yes are not kept for later", () => {
+  const events = fs.readFileSync(path.join(ROOT, "js/analytics-events.js"), "utf8");
+  const stored = new Map();
+  const window = { location: { search: "?oppref=click-1", hostname: "www.zyflow.eu" } };
+  const context = {
+    window,
+    URLSearchParams,
+    sessionStorage: {
+      getItem: (k) => stored.get(k) ?? null,
+      setItem: (k, v) => stored.set(k, v),
+      removeItem: (k) => stored.delete(k),
+    },
+    document: { readyState: "loading", addEventListener() {}, querySelectorAll: () => [] },
+  };
+  vm.runInNewContext(events, context);
+  let allowed = false;
+  window.ZyflowTagManager = { isRequested: () => allowed };
+
+  window.ZyflowAnalytics.pushContactSubmit({ topic: "x" });
+  assert.equal((window.dataLayer || []).length, 0);
+  assert.equal(stored.size, 0, "the ad click is not stored before a Yes");
+
+  allowed = true;
+  window.ZyflowAnalytics.pushContactSubmit({ topic: "x" });
+  assert.equal(window.dataLayer.length, 1);
+  assert.equal(window.dataLayer[0].oppref, "", "analytics alone does not share the ad click");
+
+  window.ZyflowAnalytics.setAdConsent(true);
+  assert.equal(stored.get("zyflow_oppref"), "click-1");
+  window.ZyflowAnalytics.setAdConsent(false);
+  assert.equal(stored.size, 0);
+});
+
+test("Google Analytics is switched off by a No or a withdrawal, and on again by a new Yes", () => {
+  const start = config.indexOf("function switchGa4()");
+  const update = config.indexOf("function updateGtagConsent()");
+  assert.ok(start !== -1 && update > start);
+  let granted = false;
+  const window = { ZYFLOW_ANALYTICS: { ga4MeasurementId: "G-TEST" } };
+  const context = vm.createContext({ window, analyticsGranted: () => granted });
+  vm.runInContext(config.slice(start, update), context);
+  for (const yes of [false, true, false, true]) {
+    granted = yes;
+    vm.runInContext("switchGa4()", context);
+    assert.equal(window["ga-disable-G-TEST"], !yes);
+  }
+
+  // Google Analytics must be off before it hears about the withdrawal.
+  const body = config.slice(update);
+  assert.ok(body.indexOf("switchGa4();") < body.indexOf('gtag("consent", "update"'));
+  // The switch uses the same ID as the tag; the ID file loads before the banner.
+  const boot = fs.readFileSync(path.join(ROOT, "components/analytics-boot.html"), "utf8");
+  const ids = (head + boot).indexOf("analytics-config.js");
+  assert.ok(ids !== -1 && ids < (head + boot).indexOf("cookieconsent-config.js"));
+});
+
+test("Meta is never told to go on after a withdrawal: it would send the clicks it kept", () => {
+  assert.match(config, /window\.fbq\("consent", "revoke"\)/);
+  assert.doesNotMatch(config, /fbq\([^)]*"grant"/);
+});
+
+test("PostHog alone sends the page view, so each page counts once", () => {
+  const boot = fs.readFileSync(path.join(ROOT, "js/posthog-boot.js"), "utf8");
+  assert.match(boot, /capture_pageview: true/);
+  assert.doesNotMatch(boot, /capture\(\s*["']\$pageview["']/);
 });

@@ -7,7 +7,6 @@
   var initialized = false;
   var loading = false;
   var loadWaiters = [];
-  var capturedInitialPageview = false;
 
   function analyticsIds() {
     return window.ZYFLOW_ANALYTICS || {};
@@ -102,6 +101,7 @@
         api_host: apiHost(),
         ui_host: "https://eu.posthog.com",
         person_profiles: "always",
+        // PostHog sends the page view itself, once per page. Do not capture "$pageview" as well.
         capture_pageview: true,
         cross_subdomain_cookie: true,
         persistence: "localStorage+cookie",
@@ -115,10 +115,6 @@
           }
           if (granted) {
             ph.opt_in_capturing();
-            if (!capturedInitialPageview) {
-              capturedInitialPageview = true;
-              ph.capture("$pageview");
-            }
           }
           applyAttribution();
         },
