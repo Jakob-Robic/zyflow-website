@@ -1,6 +1,6 @@
 # Politika zasebnosti Zyflow
 
-**Različica:** 2.11 · **Datum začetka veljavnosti:** 31. 12. 2026 · Nadomešča različico 2.10 z dne 23. 12. 2026
+**Različica:** 2.12 · **Datum začetka veljavnosti:** 31. 12. 2026 · Nadomešča različico 2.11 z dne 31. 12. 2026
 
 Ta politika zasebnosti pojasnjuje, kako družba HERKO d.o.o. obdeluje osebne podatke, ko uporabljate mobilno aplikacijo Zyflow (iOS in Android) ter spletna mesta [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) in [navigate.zyflow.eu](https://navigate.zyflow.eu) in ko Zyflow uporabljate v pomočniku UI, na primer v ChatGPT ali Claudu. Pripravljena je v skladu s Splošno uredbo o varstvu podatkov (GDPR, v nadaljevanju: Splošna uredba), Zakonom o varstvu osebnih podatkov (ZVOP-2) in Zakonom o elektronskih komunikacijah (ZEKom-2).
 
@@ -116,9 +116,9 @@ Za hrambo kontaktnih podatkov (e-naslov, ime in priimek ter identifikator uporab
 
 **Pravna podlaga:** naš zakoniti interes za merjenje in izboljševanje aplikacije (točka (f) prvega odstavka 6. člena Splošne uredbe). Za ta namen na vaši napravi ne shranimo in z nje ne beremo nobenega identifikatorja. Temu lahko kadar koli ugovarjate v Nastavitvah → Anonimna statistika uporabe (prikazano, dokler se ne odločite glede analitike uporabe). Če ste analitiko uporabe zavrnili, aplikacija storitvi PostHog ne pošilja ničesar.
 
-**Analitika uporabe (z vašo privolitvijo).** Če privolite, uporabljamo PostHog (oblak v EU) za razumevanje, kako se aplikacija uporablja skozi čas, in za njeno izboljševanje. Pošiljamo psevdonimni **identifikator uporabnika (ne vašega e-naslova ali imena)**, izbrane dogodke v aplikaciji (na primer »pot načrtovana« ali »izvoz GPX«), različico aplikacije in osnovne podatke o napravi. Če privolite, PostHog beleži tudi tehnične podrobnosti o napakah v aplikaciji (sporočilo o napaki in mesto v aplikaciji, kjer je nastala), da jih lahko odpravimo. Samodejnega zajema vseh interakcij in snemanja sej v aplikaciji ne uporabljamo. PostHog je nastavljen tako, da **vašega naslova IP ne shrani**. Ko privolite, aplikacija začne z novim identifikatorjem; kar ste počeli pred privolitvijo, ostane anonimno in se z vami ne poveže.
+**Analitika uporabe (z vašo privolitvijo).** Če privolite, uporabljamo PostHog (oblak v EU) za razumevanje, kako se aplikacija uporablja skozi čas, in za njeno izboljševanje. Pošiljamo psevdonimni **identifikator uporabnika (ne vašega e-naslova ali imena)**, izbrane dogodke v aplikaciji (na primer »pot načrtovana« ali »izvoz GPX«), različico aplikacije in osnovne podatke o napravi, PostHog pa iz vašega naslova IP določi vašo približno lokacijo (državo in mesto), preden ga zavrže. Če privolite, PostHog beleži tudi tehnične podrobnosti o napakah v aplikaciji (sporočilo o napaki in mesto v aplikaciji, kjer je nastala), da jih lahko odpravimo. Samodejnega zajema vseh interakcij in snemanja sej v aplikaciji ne uporabljamo. PostHog je nastavljen tako, da **vašega naslova IP ne shrani**. Ko privolite, aplikacija začne z novim identifikatorjem; kar ste počeli pred privolitvijo, ostane anonimno in se z vami ne poveže.
 
-**Pravna podlaga:** vaša privolitev (točka (a) prvega odstavka 6. člena Splošne uredbe in ZEKom-2). Aplikacija vas vpraša, preden se ta analitika vklopi; dokler ne privolite, je izklopljena. Privolitev lahko kadar koli prekličete v Nastavitvah → Deli statistiko uporabe; preklic ne vpliva na obdelavo pred preklicem.
+**Pravna podlaga:** vaša privolitev (točka (a) prvega odstavka 6. člena Splošne uredbe in ZEKom-2). Ta analitika je izklopljena, dokler je sami ne vklopite v Nastavitvah → Deli statistiko uporabe. Privolitev lahko kadar koli prekličete na istem mestu; preklic ne vpliva na obdelavo pred preklicem.
 
 ### 3.10 Spremljanje napak in delovanja
 
@@ -272,10 +272,10 @@ Povezava, ki jo dobite od pomočnika, vsebuje ključ, s katerim lahko vožnjo iz
 | Obvestila o vaših vožnjah, krajih in prispevkih (potisna in v nabiralniku) | Pogodba, točka (b) 6(1) |
 | Povezane storitve (Strava, Garmin, Wahoo, Hammerhead, Ride with GPS, Suunto), le če jih povežete | Pogodba, točka (b) prvega odstavka 6. člena |
 | Prijave in predlogi krajev, zapisi o delu naše ekipe, spremljanje napak, varnost in omejevanje zahtev, povezave Stay22, podpora | Zakoniti interes, točka (f) 6(1) |
-| Anonimna statistika uporabe (PostHog brez identifikatorja, dnevni seštevki) | Zakoniti interes, točka (f) 6(1) |
+| Anonimna statistika uporabe (PostHog brez identifikatorja, dnevni seštevki), anonimno štetje ogledov na zyflow.eu, statistika prošenj za dostop in sprememb krajev v partnerskem portalu, zaščita pred boti | Zakoniti interes, točka (f) 6(1) |
 | Zyflow v pomočnikih UI (odgovori, shranjene vožnje, omejitve, štetje, poročila o napakah) | Zakoniti interes, točka (f) 6(1) |
 | Analitika uporabe (PostHog) | Privolitev, točka (a) 6(1) |
-| Trženjska e-pošta, obvestila o novicah in ponudbah, piškotki in sledilne kode na spletnem mestu (ko bodo uvedeni) | Privolitev, točka (a) 6(1) (za piškotke in trženjsko e-pošto tudi ZEKom-2) |
+| Trženjska e-pošta, obvestila o novicah in ponudbah, analitični in oglaševalski piškotki na naših spletnih mestih | Privolitev, točka (a) 6(1) (za piškotke in trženjsko e-pošto tudi ZEKom-2) |
 | Odgovarjanje na zahteve za uveljavljanje pravic, računovodske in druge zakonske obveznosti | Zakonska obveznost, točka (c) 6(1) |
 
 Kadar se opiramo na zakoniti interes, imate pravico do ugovora (glej točko 8).
@@ -289,9 +289,13 @@ Uporabljamo naslednje ponudnike storitev. Obdelovalci podatke obdelujejo samo po
 | Supabase, Inc. (obdelovalec) | Podatkovna baza, avtentikacija, hramba datotek, zaledne funkcije | Vsi zgoraj opisani podatki aplikacije | EU (Irska, eu-west-1); matična družba v ZDA: glej točko 6 |
 | Brevo (Sendinblue SAS, Francija) (obdelovalec) | Hramba kontaktov in pošiljanje e-pošte | E-naslov, ime in priimek, identifikator uporabnika, članstvo na poštnem seznamu (le s privolitvijo), vsebina sporočil | Družba s sedežem v Franciji (EU); zaščitni ukrepi ob morebitnem prenosu zunaj EU/EGP: glej točko 6 |
 | Expo (650 Industries, Inc.) (obdelovalec) | Dostava potisnih obvestil, le če obvestila dovolite | Žeton za potisna obvestila, naslov in besedilo obvestila, identifikator obvestila | ZDA; glej točko 6 |
-| PostHog (oblak v EU) (obdelovalec) | Analitika uporabe in anonimna statistika uporabe | S privolitvijo: identifikator uporabnika, dogodki v aplikaciji, podatki o napravi/aplikaciji; anonimna statistika: dogodki v aplikaciji in podatki o napravi/aplikaciji brez identifikatorja; naslov IP se ne shrani; Zyflow v pomočnikih UI: uporabljena funkcija, pomočnik, trajanje in izid, brez identifikatorja | EU |
+| PostHog (oblak v EU) (obdelovalec) | Analitika uporabe in anonimna statistika uporabe | S privolitvijo: identifikator uporabnika, dogodki v aplikaciji, podatki o napravi/aplikaciji; anonimna statistika: dogodki v aplikaciji in podatki o napravi/aplikaciji brez identifikatorja; naslov IP se ne shrani; na naših spletnih mestih s privolitvijo za piškotke: identifikator obiskovalca, strani, kliki, približna lokacija, podatki o brskalniku in napravi, identifikator uporabnika, če ste prijavljeni; anonimno štetje ogledov brez identifikatorja; v partnerskem portalu: prošnje za dostop in spremembe krajev z vašim identifikatorjem uporabnika; Zyflow v pomočnikih UI: uporabljena funkcija, pomočnik, trajanje in izid, brez identifikatorja | EU |
 | Sentry (Functional Software, Inc.), hramba v EU (obdelovalec) | Spremljanje napak in delovanja | Identifikator uporabnika, naslov IP, podatki o napravi in napaki; Zyflow v pomočnikih UI: samo tehnični podatki o napaki | Hramba v EU; družba iz ZDA: glej točko 6 |
 | Vercel, Inc. (obdelovalec) | Gostovanje naših spletnih mest in strežnika za pomočnike UI | Naslov IP, tehnični podatki o zahtevi; pri pomočnikih UI tudi vprašanje in odgovor | Globalno omrežje, vključno z ZDA: glej točko 6 |
+| Google Ireland Ltd. (obdelovalec za Google Analytics in Google Tag Manager; samostojni upravljavec za svoje oglaševalske storitve) | Statistika spletnega mesta zyflow.eu (Google Analytics 4, Google Tag Manager), le s privolitvijo za piškotke | Identifikator obiskovalca, strani, dejanja, tehnični podatki o brskalniku, naslov IP | EU; matična družba v ZDA: glej točko 6 |
+| Meta Platforms Ireland Ltd. (obdelovalec pri merjenju naših oglasov; za druge namene družbe Meta skupni upravljavec z nami pri zbiranju in pošiljanju podatkov, nato samostojni upravljavec) | Merjenje naših oglasov (Meta Pixel na zyflow.eu), le s privolitvijo za piškotke | Identifikator brskalnika, strani, kliki, identifikator klika na oglas, tehnični podatki o brskalniku, naslov IP | EU; matična družba v ZDA: glej točko 6 |
+| OpenAI | Merjenje naših oglasov v ChatGPT (ChatGPT Ads pixel na zyflow.eu), le s privolitvijo za piškotke | Identifikator brskalnika, strani, dejanja, identifikator klika na oglas, tehnični podatki o brskalniku, naslov IP | ZDA: glej točko 6 |
+| Cloudflare, Inc. (Turnstile) (obdelovalec pri zaznavanju botov; samostojni upravljavec pri izboljševanju zaznavanja botov) | Zaščita prijave na naših spletnih mestih pred boti | Naslov IP, tehnični podatki o brskalniku | Globalno omrežje, vključno z ZDA: glej točko 6 |
 | Apple / Google (samostojna upravljavca) | Prijava z Apple / Google (če jo izberete) | Podatki za prijavo, e-naslov, ime, povezava do profilne slike (Google) | Subjekti v EU in ZDA: glej točko 6 |
 | Apple (Apple Push Notification service) / Google (Firebase Cloud Messaging) | Dostava potisnih obvestil v vaš telefon, le če jih dovolite | Žeton za potisna obvestila, naslov in besedilo obvestila | Subjekti v EU in ZDA: glej točko 6 |
 | MapTiler AG | Zemljevidne ploščice | Naslov IP, območje zemljevida | Družba s sedežem v Švici; glej točko 6 |
@@ -321,7 +325,7 @@ Uporabljamo naslednje ponudnike storitev. Obdelovalci podatke obdelujejo samo po
 
 ## 6. Prenosi zunaj EU/EGP
 
-Podatki aplikacije so shranjeni v EU (Irska). Nekateri uporabniki imajo sedež v tretjih državah zunaj EU/EGP ali lahko do podatkov dostopajo iz njih, zlasti iz ZDA (na primer Apple, Google, Vercel, Expo ter matični družbi Supabase in Sentry v ZDA). Podatke prenašamo le, če je zagotovljena ustrezna raven varstva. Glede na ponudnika se opiramo na sklep Evropske komisije o ustreznosti (vključno z okvirom EU-ZDA za zasebnost podatkov za družbe iz ZDA, ki so vanj vključene) ali na standardne pogodbene klavzule Evropske komisije (46. člen Splošne uredbe). Podrobnosti o zaščitnih ukrepih pri posameznem ponudniku so na voljo na zahtevo na [legal@zyflow.eu](mailto:legal@zyflow.eu).
+Podatki aplikacije so shranjeni v EU (Irska). Nekateri uporabniki imajo sedež v tretjih državah zunaj EU/EGP ali lahko do podatkov dostopajo iz njih, zlasti iz ZDA (na primer Apple, Google, Meta, OpenAI, Cloudflare, Vercel, Expo ter matični družbi Supabase in Sentry v ZDA). Podatke prenašamo le, če je zagotovljena ustrezna raven varstva. Glede na ponudnika se opiramo na sklep Evropske komisije o ustreznosti (vključno z okvirom EU-ZDA za zasebnost podatkov za družbe iz ZDA, ki so vanj vključene) ali na standardne pogodbene klavzule Evropske komisije (46. člen Splošne uredbe). Podrobnosti o zaščitnih ukrepih pri posameznem ponudniku so na voljo na zahtevo na [legal@zyflow.eu](mailto:legal@zyflow.eu).
 
 Če povežete Stravo, Garmin, Wahoo, Hammerhead, Ride with GPS ali Suunto (3.15), poti, ki jih pošljete, prejme ta storitev, ki jih lahko obdeluje v ZDA, Švici ali, pri Suuntu, na Kitajskem v skladu s svojo politiko zasebnosti in zaščitnimi ukrepi za prenos.
 
@@ -351,6 +355,10 @@ Podatki aplikacije so shranjeni v EU (Irska). Nekateri uporabniki imajo sedež v
 | Dnevniki pošiljanja e-pošte v storitvi Brevo | Le toliko časa, kolikor je potrebno za dostavo e-pošte in odpravo težav pri dostavi, v skladu z nastavitvami ponudnika |
 | Analitika uporabe (PostHog) | 12 mesecev; ob izbrisu računa se samodejno izbriše |
 | Anonimna statistika uporabe (PostHog, brez identifikatorja) | 12 mesecev |
+| Statistika spletnih mest (PostHog, s privolitvijo za piškotke) ter statistika prošenj za dostop in sprememb krajev v partnerskem portalu | 12 mesecev; kar je povezano z vašim identifikatorjem uporabnika, se ob izbrisu računa samodejno izbriše |
+| Anonimno štetje ogledov na zyflow.eu (PostHog, brez identifikatorja) | 12 mesecev |
+| Statistika Google Analytics 4 | Podatki, povezani z identifikatorjem obiskovalca: največ 14 mesecev. Seštevki brez identifikatorja lahko ostanejo dlje |
+| Podatki pri družbah Meta in OpenAI iz njunih pixlov | V skladu z njunima politikama zasebnosti; trajanje piškotkov je v naši Politiki piškotkov |
 | Dnevni seštevki zagonov aplikacije in ključnih trenutkov (brez identifikatorja) | Hranimo jih kot seštevke; osebnih podatkov ne vsebujejo |
 | Poročila o napakah in delovanju (Sentry) | Do 90 dni |
 | Podatki za omejevanje iskalnih zahtev (naslov IP in števci) | Le toliko časa, kolikor je potrebno za preprečevanje zlorab; redno se brišejo |
@@ -403,17 +411,33 @@ Zyflow je namenjen osebam, starim **16 let ali več**, in je na voljo samo v EU.
 
 ## 12. Spletno mesto in piškotki
 
-> **Spletno mesto in piškotki** ([zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu), [navigate.zyflow.eu](https://navigate.zyflow.eu))
->
-> Naša spletna mesta gostuje Vercel. Ob obisku Vercel obdeluje vaš naslov IP in tehnične podatke o zahtevi, da prikaže spletno mesto in zagotovi njegovo varnost (zakoniti interes, točka (f) prvega odstavka 6. člena Splošne uredbe).
->
-> Na spletnih mestih trenutno ne uporabljamo analitičnih ali trženjskih piškotkov. Načrtujemo uvedbo orodij Google Tag Manager, Google Analytics 4, PostHog (produktna analitika v oblaku EU; na marketinški strani brez snemanja sej) in Meta (Facebook) Pixel. **Ta orodja se bodo naložila šele, ko boste v pasici za piškotke dali privolitev** (točka (a) prvega odstavka 6. člena Splošne uredbe in ZEKom-2). Privolitev lahko kadar koli spremenite ali prekličete prek povezave »Nastavitve piškotkov« v nogi spletnega mesta. Pred njihovo uvedbo bomo to politiko dopolnili s podatki o družbah Google, PostHog in Meta kot uporabnikih podatkov ter o morebitnih prenosih v ZDA.
->
-> Podrobnosti o vseh piškotkih so v ločeni Politiki piškotkov: [https://www.zyflow.eu/legal-pages/cookie-policy](https://www.zyflow.eu/legal-pages/cookie-policy).
->
-> Mobilna aplikacija ne uporablja brskalniških piškotkov; o podatkih, shranjenih na napravi, glej točko 3.14.
->
-> Brez piškotkov in brez izvajanja kakršne koli kode na vaši napravi naš strežnik anonimno šteje oglede strani: za vsako zahtevo strani našemu ponudniku analitike PostHog (oblak v EU, ki deluje kot naš obdelovalec) pošlje le naslov strani, jezik in domeno spletnega mesta, s katerega ste prišli, brez naslova IP, podatkov o napravi ali identifikatorja, za merjenje dosega spletnega mesta (zakoniti interes, točka (f) prvega odstavka 6. člena Splošne uredbe o varstvu podatkov).
+**Spletno mesto in piškotki** ([zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu), [navigate.zyflow.eu](https://navigate.zyflow.eu))
+
+Naša spletna mesta gostuje Vercel. Ob obisku Vercel obdeluje vaš naslov IP in tehnične podatke o zahtevi, da prikaže spletno mesto in zagotovi njegovo varnost (zakoniti interes, točka (f) prvega odstavka 6. člena Splošne uredbe).
+
+**Vaša izbira.** Analitične in oglaševalske piškotke uporabljamo le, če v pasici za piškotke privolite (vaša privolitev, točka (a) prvega odstavka 6. člena Splošne uredbe in ZEKom-2). Sprejmete lahko oboje, samo eno ali nič. Vaš odgovor velja za vsa tri spletna mesta. Kadar koli ga lahko spremenite ali prekličete pod »Nastavitve piškotkov«; preklic ne vpliva na obdelavo pred preklicem.
+
+Dokler ne privolite, se nobeno od teh orodij ne naloži.
+
+**Analitika, če privolite.** S statistiko ugotavljamo, kako se naša spletna mesta uporabljajo, in jih izboljšujemo.
+
+- **PostHog** (oblak v EU, naš obdelovalec) na vseh treh spletnih mestih. Prejme naključni identifikator obiskovalca, naslove strani, ki jih odprete, kdaj jih zapustite, spletno mesto ali kampanjo, od koder ste prišli, vrsto brskalnika in naprave, vašo približno lokacijo (državo in mesto), hitrost nalaganja strani in tehnične podrobnosti o napakah. Na zyflow.eu in app.zyflow.eu prejme tudi, kaj kliknete, vključno z besedilom gumba ali povezave; na navigate.zyflow.eu prejme položaj vaših klikov na strani. PostHog vaš naslov IP zavrže. Vašega zaslona ali seje ne snemamo.
+- **V načrtovalniku** (navigate.zyflow.eu) PostHog prejme tudi podatek, da ste se registrirali ali prijavili in kako (z e-naslovom, Google ali Apple), da ste odprli ali shranili deljeno vožnjo ter da ste pot načrtovali, shranili ali izvozili. Pri poti pošljemo le število postankov, kako se je začela (na primer nova, shranjena ali deljena) in ali ste jo shranili ponovno. Ti dogodki ne vsebujejo poti, njenega imena ali krajev na njej. Če načrtovalnik odprete prek povezave, ki vsebuje začetek, cilj ali kraj, je ta podatek del naslova strani.
+- **Če ste prijavljeni** v načrtovalnik ali partnerski portal (app.zyflow.eu), PostHog prejme tudi vaš identifikator uporabnika, ne pa vašega e-naslova ali imena. S tem identifikatorjem je nato mogoče povezati vaše obiske v istem brskalniku od privolitve dalje in vašo uporabo aplikacije, če ste v njej vklopili statistiko uporabe.
+- **Google Analytics 4** samo na zyflow.eu, naložen prek orodja Google Tag Manager. Google prejme naključni identifikator obiskovalca, strani, ki jih odprete, tehnične podatke o brskalniku in vaš naslov IP ter izve, kdaj pošljete kontaktni obrazec ali se dotaknete povezave za prenos aplikacije. Izve tudi, kdaj se prijavite na naše e-novice (brez vašega e-naslova) in kdaj kliknete povezavo do našega načrtovalnika ali do obrazca za partnerje, skupaj z besedilom in mestom gumba, naslovom povezave in, pri partnerjih, na kaj se prošnja nanaša (na primer namestitev ali poti).
+
+**Oglaševanje, če privolite.** Samo na zyflow.eu uporabljamo **Meta Pixel** in **ChatGPT Ads pixel** (OpenAI), da merimo, ali naši oglasi delujejo. Meta in OpenAI prejmeta stran, ki ste jo odprli, identifikator vašega brskalnika, tehnične podatke o brskalniku, vaš naslov IP in, če ste prišli z njunega oglasa, identifikator tega klika. Izvesta tudi, kdaj pošljete kontaktni obrazec ali se dotaknete povezave za prenos aplikacije; Meta izve tudi, katere gumbe kliknete. Če privolite v analitiko in oglaševanje, Google Analytics podatke pošlje tudi Googlovim oglaševalskim storitvam.
+
+**Brez piškotkov in brez vaše privolitve** na podlagi zakonitega interesa (točka (f) prvega odstavka 6. člena Splošne uredbe) obdelujemo naslednje. Temu lahko ugovarjate (glej točko 8).
+
+- **Anonimno štetje ogledov na zyflow.eu.** Naš strežnik šteje oglede strani, ne da bi na vaši napravi izvajal kakršno koli kodo. Za vsako stran storitvi PostHog pošlje le naslov strani, jezik in domeno spletnega mesta, s katerega ste prišli, brez naslova IP, podatkov o napravi ali identifikatorja. Deljeno vožnjo štejemo brez njene povezave.
+- **Partnerski portal.** Ko zaprosite za dostop za svoje podjetje ali spremenite svoj kraj, naš strežnik storitvi PostHog sporoči, da se je to zgodilo, z vašim identifikatorjem uporabnika, vrsto podjetja ali kraja, identifikatorjem kraja, imeni spremenjenih polj in načinom prijave. Tako ugotavljamo, kako se portal uporablja.
+- **Napake.** Sentry (hramba v EU, naš obdelovalec) prejme tehnične podatke o napakah in nalaganju strani na naših spletnih mestih skupaj z vašim naslovom IP, da lahko težave odpravimo.
+- **Zaščita pred boti.** Ob prijavi v načrtovalnik ali partnerski portal Cloudflare Turnstile preveri, da niste bot. Cloudflare prejme vaš naslov IP in tehnične podatke o brskalniku.
+
+Vsi piškotki z namenom in trajanjem so navedeni v Politiki piškotkov: [https://www.zyflow.eu/legal-pages/cookie-policy](https://www.zyflow.eu/legal-pages/cookie-policy).
+
+Mobilna aplikacija ne uporablja brskalniških piškotkov; o podatkih, shranjenih na napravi, glej točko 3.14.
 
 ## 13. Varnost
 

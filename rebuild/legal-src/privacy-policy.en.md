@@ -1,6 +1,6 @@
 # Zyflow privacy policy
 
-**Version:** 2.11 · **Effective date:** 31 December 2026 · Replaces version 2.10 of 23 December 2026
+**Version:** 2.12 · **Effective date:** 31 December 2026 · Replaces version 2.11 of 31 December 2026
 
 This Privacy Policy explains how HERKO d.o.o. processes personal data when you use the Zyflow mobile app (iOS and Android) and the Zyflow websites [zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu) and [navigate.zyflow.eu](https://navigate.zyflow.eu), and when you use Zyflow inside an AI assistant such as ChatGPT or Claude. It is written to meet the requirements of the EU General Data Protection Regulation (GDPR), the Slovenian Personal Data Protection Act (ZVOP-2) and the Slovenian Electronic Communications Act (ZEKom-2).
 
@@ -116,9 +116,9 @@ We use Brevo to store your contact details (email address, full name and user ID
 
 **Legal basis:** our legitimate interest in measuring and improving the app (Art. 6(1)(f) GDPR). No identifier is stored on or read from your device for this purpose. You can object at any time in Settings → Anonymous usage statistics (shown until you decide about product analytics). If you said no to product analytics, the app sends nothing to PostHog.
 
-**Product analytics (with your consent).** If you agree, we use PostHog (EU cloud) to understand how the app is used over time and to improve it. We send a pseudonymous **user ID (not your email address or name)**, selected in-app events (for example "route planned" or "GPX exported"), app version and basic device information. If you agree, PostHog also records technical details of app errors (the error message and where in the app it happened) so we can fix them. Automatic capture of all interactions and session recording are not used in the app. PostHog is set to **discard your IP address**. When you agree, the app starts with a new identifier; what you did before agreeing stays anonymous and is not linked to you.
+**Product analytics (with your consent).** If you agree, we use PostHog (EU cloud) to understand how the app is used over time and to improve it. We send a pseudonymous **user ID (not your email address or name)**, selected in-app events (for example "route planned" or "GPX exported"), app version and basic device information, and PostHog works out your approximate location (country and city) from your IP address before discarding it. If you agree, PostHog also records technical details of app errors (the error message and where in the app it happened) so we can fix them. Automatic capture of all interactions and session recording are not used in the app. PostHog is set to **discard your IP address**. When you agree, the app starts with a new identifier; what you did before agreeing stays anonymous and is not linked to you.
 
-**Legal basis:** your consent (Art. 6(1)(a) GDPR and ZEKom-2). The app asks you before these analytics start; they are off until you agree. You can withdraw consent at any time in Settings → Share usage statistics; this does not affect processing before withdrawal.
+**Legal basis:** your consent (Art. 6(1)(a) GDPR and ZEKom-2). These analytics are off until you turn them on yourself in Settings → Share usage statistics. You can withdraw consent at any time in the same place; this does not affect processing before withdrawal.
 
 ### 3.10 Crash and performance monitoring
 
@@ -272,10 +272,10 @@ If you contact us, we process your email address, the content of your message an
 | Notifications about your rides, places and contributions (push and inbox) | Contract, Art. 6(1)(b) |
 | Connected services (Strava, Garmin, Wahoo, Hammerhead, Ride with GPS, Suunto), only if you connect them | Contract, Art. 6(1)(b) |
 | Place reports and submissions, records of our team's work, crash monitoring, security and rate limiting, Stay22 links, support | Legitimate interest, Art. 6(1)(f) |
-| Anonymous usage statistics (PostHog without identifier, daily counts) | Legitimate interest, Art. 6(1)(f) |
+| Anonymous usage statistics (PostHog without identifier, daily counts), anonymous page counts on zyflow.eu, statistics on access requests and place changes in the partner portal, protection against bots | Legitimate interest, Art. 6(1)(f) |
 | Zyflow in AI assistants (answers, saved rides, limits, counts, error reports) | Legitimate interest, Art. 6(1)(f) |
 | Product analytics (PostHog) | Consent, Art. 6(1)(a) |
-| Marketing emails, news and offers notifications, website cookies and pixels (when introduced) | Consent, Art. 6(1)(a) (and ZEKom-2 for cookies and marketing emails) |
+| Marketing emails, news and offers notifications, analytics and advertising cookies on our websites | Consent, Art. 6(1)(a) (and ZEKom-2 for cookies and marketing emails) |
 | Answering rights requests, accounting and legal obligations | Legal obligation, Art. 6(1)(c) |
 
 Where we rely on legitimate interest, you have the right to object (see section 8).
@@ -289,9 +289,13 @@ We use the following service providers. Processors act only on our instructions 
 | Supabase, Inc. (processor) | Database, authentication, file storage, backend functions | All app data described above | EU (Ireland, eu-west-1); US parent company: see section 6 |
 | Brevo (Sendinblue SAS, France) (processor) | Contact store and email delivery | Email, full name, user ID, mailing-list membership (only with your consent), email content | Company based in France (EU); safeguards for any transfer outside the EU/EEA: see section 6 |
 | Expo (650 Industries, Inc.) (processor) | Push notification delivery, only if you allow notifications | Push token, notification title and text, notification ID | USA; see section 6 |
-| PostHog (EU cloud) (processor) | Product analytics and anonymous usage statistics | With consent: user ID, app events, device/app info; anonymous statistics: app events and device/app info without any identifier; IP discarded; Zyflow in AI assistants: function used, assistant, duration and result, without any identifier | EU |
+| PostHog (EU cloud) (processor) | Product analytics and anonymous usage statistics | With consent: user ID, app events, device/app info; anonymous statistics: app events and device/app info without any identifier; IP discarded; on our websites, with your cookie consent: visitor ID, pages, clicks, approximate location, browser and device info, user ID if you are signed in; anonymous page counts without any identifier; in the partner portal: access requests and place changes with your user ID; Zyflow in AI assistants: function used, assistant, duration and result, without any identifier | EU |
 | Sentry (Functional Software, Inc.), EU data region (processor) | Crash and performance monitoring | User ID, IP address, device and error data; Zyflow in AI assistants: technical error data only | EU storage; US company: see section 6 |
 | Vercel, Inc. (processor) | Hosting of our websites and of the server for AI assistants | IP address, technical request data; for AI assistants also the question and the answer | Global network incl. USA: see section 6 |
+| Google Ireland Ltd. (processor for Google Analytics and Google Tag Manager; independent controller for its advertising services) | Website statistics on zyflow.eu (Google Analytics 4, Google Tag Manager), only with your cookie consent | Visitor ID, pages, actions, technical browser data, IP address | EU; parent company in the USA: see section 6 |
+| Meta Platforms Ireland Ltd. (processor for measuring our ads; for Meta's other purposes joint controller with us for collecting and sending the data, then independent controller) | Measuring our ads (Meta Pixel on zyflow.eu), only with your cookie consent | Browser ID, pages, clicks, ad click ID, technical browser data, IP address | EU; parent company in the USA: see section 6 |
+| OpenAI | Measuring our ads in ChatGPT (ChatGPT Ads pixel on zyflow.eu), only with your cookie consent | Browser ID, pages, actions, ad click ID, technical browser data, IP address | USA: see section 6 |
+| Cloudflare, Inc. (Turnstile) (processor for detecting bots; independent controller for improving its bot detection) | Protecting sign-in on our websites against bots | IP address, technical browser data | Global network incl. USA: see section 6 |
 | Apple / Google (separate controllers) | Sign in with Apple / Google (if you choose it) | Sign-in data, email, name, profile picture link (Google) | Entities in the EU and the USA: see section 6 |
 | Apple (Apple Push Notification service) / Google (Firebase Cloud Messaging) | Delivering push notifications to your phone, only if you allow them | Push token, notification title and text | Entities in the EU and the USA: see section 6 |
 | MapTiler AG | Map tiles | IP address, map area | Company based in Switzerland; see section 6 |
@@ -321,7 +325,7 @@ We use the following service providers. Processors act only on our instructions 
 
 ## 6. Transfers outside the EU/EEA
 
-Your app data is stored in the EU (Ireland). Some recipients are based in, or may access data from, countries outside the EU/EEA, in particular the USA (for example Apple, Google, Vercel, Expo and the US parent companies of Supabase and Sentry). We transfer data only where an adequate level of protection is ensured. Depending on the provider, we rely on an adequacy decision of the European Commission (including the EU-US Data Privacy Framework for certified US companies) or on the European Commission's Standard Contractual Clauses (Art. 46 GDPR). Details on the safeguards used for a specific provider are available on request at [legal@zyflow.eu](mailto:legal@zyflow.eu).
+Your app data is stored in the EU (Ireland). Some recipients are based in, or may access data from, countries outside the EU/EEA, in particular the USA (for example Apple, Google, Meta, OpenAI, Cloudflare, Vercel, Expo and the US parent companies of Supabase and Sentry). We transfer data only where an adequate level of protection is ensured. Depending on the provider, we rely on an adequacy decision of the European Commission (including the EU-US Data Privacy Framework for certified US companies) or on the European Commission's Standard Contractual Clauses (Art. 46 GDPR). Details on the safeguards used for a specific provider are available on request at [legal@zyflow.eu](mailto:legal@zyflow.eu).
 
 If you connect Strava, Garmin, Wahoo, Hammerhead, Ride with GPS or Suunto (3.15), the routes you send go to that service, which may process them in the USA, Switzerland or, for Suunto, China under its own privacy policy and transfer safeguards.
 
@@ -351,6 +355,10 @@ If you connect Strava, Garmin, Wahoo, Hammerhead, Ride with GPS or Suunto (3.15)
 | Email sending logs at Brevo | Only as long as needed to deliver emails and resolve delivery problems, in line with the provider's retention settings |
 | Product analytics (PostHog) | 12 months; deleted automatically when you delete your account |
 | Anonymous usage statistics (PostHog, no identifier) | 12 months |
+| Website statistics (PostHog, with your cookie consent) and statistics on access requests and place changes in the partner portal | 12 months; what is linked to your user ID is deleted automatically when you delete your account |
+| Anonymous page counts on zyflow.eu (PostHog, no identifier) | 12 months |
+| Google Analytics 4 statistics | Data linked to a visitor ID: at most 14 months. Totals without a visitor ID can stay longer |
+| Data at Meta and OpenAI from their pixels | According to their own privacy policies; cookie durations are in our Cookie Policy |
 | Daily counts of app starts and key moments (no identifier) | Kept as totals; they contain no personal data |
 | Crash and performance reports (Sentry) | Up to 90 days |
 | Search rate-limit data (IP address and counters) | Only as long as needed to prevent abuse; regularly deleted |
@@ -403,17 +411,33 @@ Zyflow is intended for people aged **16 and over** and is offered in the EU only
 
 ## 12. Website and cookies
 
-> **Website and cookies** ([zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu), [navigate.zyflow.eu](https://navigate.zyflow.eu))
->
-> Our websites are hosted by Vercel. When you visit them, Vercel processes your IP address and technical request data to deliver the site and keep it secure (legitimate interest, Art. 6(1)(f) GDPR).
->
-> We currently do not use analytics or marketing cookies on our websites. We plan to introduce Google Tag Manager, Google Analytics 4, PostHog (EU-hosted product analytics; no session recording on the marketing site) and the Meta (Facebook) Pixel. **These tools will only load after you give consent in our cookie banner** (Art. 6(1)(a) GDPR and ZEKom-2). You can change or withdraw your consent at any time via the "Cookie settings" link in the website footer. Before they are introduced, we will update this policy with details of Google, PostHog and Meta as recipients and of any transfers to the USA.
->
-> Details of all cookies are in our separate Cookie Policy: [https://www.zyflow.eu/legal-pages/cookie-policy](https://www.zyflow.eu/legal-pages/cookie-policy).
->
-> The mobile app does not use browser cookies; see section 3.14 for data stored on your device.
->
-> Without using cookies or running any code on your device, our hosting server counts page views anonymously: for each page request it sends only the page address, language and the referring website's domain to our analytics provider PostHog (EU cloud, acting as our processor), with no IP address, device information or identifier, to measure website reach (legitimate interest, Art. 6(1)(f) GDPR).
+**Website and cookies** ([zyflow.eu](https://www.zyflow.eu), [app.zyflow.eu](https://app.zyflow.eu), [navigate.zyflow.eu](https://navigate.zyflow.eu))
+
+Our websites are hosted by Vercel. When you visit them, Vercel processes your IP address and technical request data to deliver the site and keep it secure (legitimate interest, Art. 6(1)(f) GDPR).
+
+**Your choice.** We use analytics and advertising cookies only if you agree in our cookie banner (your consent, Art. 6(1)(a) GDPR and ZEKom-2). You can accept both, only one, or none. Your answer counts for all three websites. You can change or withdraw it at any time under "Cookie preferences"; this does not affect processing before withdrawal.
+
+Until you agree, none of these tools is loaded.
+
+**Analytics, if you agree.** We use the statistics to see how our websites are used and to improve them.
+
+- **PostHog** (EU cloud, our processor) on all three websites. It receives a random visitor ID, the addresses of the pages you open, when you leave them, the website or campaign you came from, your browser and device type, your approximate location (country and city), how fast pages load and technical details of errors. On zyflow.eu and app.zyflow.eu it also receives what you click, including the text of the button or link; on navigate.zyflow.eu it receives the position of your clicks on the page. PostHog discards your IP address. We do not record your screen or session.
+- **In the planner** (navigate.zyflow.eu) PostHog also receives that you signed up or signed in and how (email, Google or Apple), that you opened or kept a shared ride, and that you planned, saved or exported a route. For a route we send only the number of stops, how it began (for example new, saved or shared) and whether you saved it again. These events do not contain the route, its name or its places. If you open the planner through a link that contains a start, a destination or a place, that information is part of the page address.
+- **If you are signed in** to the planner or the partner portal (app.zyflow.eu), PostHog also receives your user ID, but not your email address or name. Your visits in the same browser since you agreed, and your use of the app if you turned on usage statistics there, can then be linked to that ID.
+- **Google Analytics 4** on zyflow.eu only, loaded through Google Tag Manager. Google receives a random visitor ID, the pages you open, technical browser data and your IP address, and learns when you send the contact form or tap a link to download the app. It also learns when you sign up for our newsletter (without your email address) and when you click a link to our planner or to the request form for partners, together with the text and place of the button, the address of the link and, for partners, what the request is about (for example a stay or routes).
+
+**Advertising, if you agree.** On zyflow.eu only, we use the **Meta Pixel** and the **ChatGPT Ads pixel** (OpenAI) to measure whether our ads work. Meta and OpenAI receive the page you opened, an ID for your browser, technical browser data, your IP address and, if you came from one of their ads, the ID of that click. They also learn when you send the contact form or tap a link to download the app; Meta also learns which buttons you click. If you agree to both analytics and advertising, Google Analytics also sends data to Google's advertising services.
+
+**Without cookies and without your consent** we process the following, on the basis of our legitimate interest (Art. 6(1)(f) GDPR). You can object (see section 8).
+
+- **Anonymous page counts on zyflow.eu.** Our hosting server counts page views without running any code on your device. For each page it sends PostHog only the page address, the language and the domain of the website you came from, with no IP address, device information or identifier. A shared ride is counted without its link.
+- **Partner portal.** When you ask for access for your business or change your place, our server tells PostHog that this happened, with your user ID, the type of business or place, the ID of the place, the names of the changed fields and the way you sign in. We use this to see how the portal is used.
+- **Errors.** Sentry (EU data region, our processor) receives technical data about errors and page loads on our websites, together with your IP address, so that we can fix problems.
+- **Protection against bots.** When you sign in to the planner or the partner portal, Cloudflare Turnstile checks that you are not a bot. Cloudflare receives your IP address and technical browser data.
+
+All cookies, with their purpose and duration, are listed in our Cookie Policy: [https://www.zyflow.eu/legal-pages/cookie-policy](https://www.zyflow.eu/legal-pages/cookie-policy).
+
+The mobile app does not use browser cookies; see section 3.14 for data stored on your device.
 
 ## 13. Security
 
