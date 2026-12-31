@@ -106,6 +106,8 @@ At click time, **current URL** `utm_*` params win; otherwise the stored first-to
 | `app_cta_click` | `event_id`, `cta_location`, `cta_label`, `link_url`, `oppref` |
 | `contact_submit` | `event_id`, `form_id`, `form_topic`, `oppref` |
 | `newsletter_subscribe` | `event_id`, `form_id`, `oppref` |
+| `partner_request_click` | `event_id`, `partner_type` (`stays`, `places`, `routes`, `general`), `cta_location`, `cta_label`, `link_url`. Links to `app.zyflow.eu/request` |
+| `planner_click` | `event_id`, `cta_location`, `cta_label`, `link_url`. Links to `navigate.zyflow.eu` |
 
 Do not edit the GTM container from this repo. Snippets under `rebuild/gtm/` are documentation for tags that already live in GTM-W8XX2TWZ.
 

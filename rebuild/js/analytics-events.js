@@ -174,7 +174,40 @@
     }
   }
 
-  function initAppDownloadTracking() {
+  /** The link without campaign values and visitor IDs; those do not belong in an event. */
+  function plainLink(el) {
+    var url = new URL(el.href);
+    Array.from(url.searchParams.keys()).forEach(function (key) {
+      if (/^utm_/.test(key) || key === "ph_id") url.searchParams.delete(key);
+    });
+    return url.toString();
+  }
+
+  /** "List your place", "Publish your routes": a business goes to the partner request form. */
+  function pushPartnerRequestClick(el) {
+    var params = new URL(el.href).searchParams;
+    dataLayerPush({
+      event: "partner_request_click",
+      event_id: eventId(),
+      partner_type: params.get("for") || params.get("as") || "general",
+      cta_location: ctaLocation(el),
+      cta_label: linkLabel(el),
+      link_url: plainLink(el),
+    });
+  }
+
+  /** Any link to the route planner. */
+  function pushPlannerClick(el) {
+    dataLayerPush({
+      event: "planner_click",
+      event_id: eventId(),
+      cta_location: ctaLocation(el),
+      cta_label: linkLabel(el),
+      link_url: plainLink(el),
+    });
+  }
+
+  function initClickTracking() {
     document.addEventListener(
       "click",
       function (e) {
@@ -189,7 +222,17 @@
         );
         if (store) {
           pushAppStoreClick(store);
+          return;
         }
+
+        var partner = e.target.closest('a[href^="https://app.zyflow.eu/request"]');
+        if (partner) {
+          pushPartnerRequestClick(partner);
+          return;
+        }
+
+        var planner = e.target.closest('a[href^="https://navigate.zyflow.eu"]');
+        if (planner) pushPlannerClick(planner);
       },
       true
     );
@@ -581,7 +624,7 @@
     initNewsletterForm();
   }
 
-  initAppDownloadTracking();
+  initClickTracking();
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", bootForms);
   } else {
